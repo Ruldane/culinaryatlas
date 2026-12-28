@@ -15,7 +15,7 @@ docker compose up --build --wait
 - API: http://localhost:8010/docs
 - Emails sent by the site: http://localhost:8025
 
-Migrations run by themselves before the API starts. Change the ports in `.env` if they are taken.
+Migrations run by themselves before the API starts, and add sample recipes that carry an AI label. Change the ports in `.env` if they are taken.
 
 | Need | Command |
 |---|---|

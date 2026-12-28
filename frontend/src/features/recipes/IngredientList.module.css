@@ -1,0 +1,46 @@
+.list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.list li {
+  display: flex;
+  align-items: baseline;
+  gap: var(--space-3);
+  border-block-end: 1px solid var(--color-border);
+}
+
+.list input {
+  flex: none;
+  inline-size: 1.25rem;
+  block-size: 1.25rem;
+  accent-color: var(--color-ink);
+  transform: translateY(0.2rem);
+}
+
+.list label {
+  flex: 1;
+  padding-block: var(--space-3);
+  cursor: pointer;
+  overflow-wrap: anywhere;
+}
+
+.list input:checked + label {
+  color: var(--color-muted);
+  text-decoration: line-through;
+}
+
+.section {
+  margin-block: var(--space-5) var(--space-2);
+  font-size: var(--text-lead);
+}
+
+.detail,
+.note {
+  color: var(--color-muted);
+}
+
+.note {
+  font-size: var(--text-small);
+}

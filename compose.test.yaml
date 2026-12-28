@@ -78,7 +78,7 @@ services:
 
   migrate:
     <<: *backend
-    command: [alembic, upgrade, head]
+    command: [sh, -c, "alembic upgrade head && python -m app.manage load-samples"]
     depends_on:
       create-database: { condition: service_completed_successfully }
 

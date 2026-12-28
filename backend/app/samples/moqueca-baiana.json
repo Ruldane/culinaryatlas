@@ -1,0 +1,32 @@
+{
+  "title": "Moqueca baiana",
+  "description": "Fish stewed in coconut milk and red palm oil, without a drop of water.",
+  "servings": 4,
+  "prep_minutes": 30,
+  "cook_minutes": 30,
+  "total_minutes": 60,
+  "difficulty": "medium",
+  "countries": ["BR"],
+  "terms": [
+    {"kind": "region", "name": "Bahia", "country": "BR"},
+    {"kind": "specialty", "name": "Moqueca", "country": "BR"}
+  ],
+  "ingredients": [
+    {"name": "firm white fish", "ingredient": "White fish", "quantity": "800", "unit": "g", "note": "in thick pieces"},
+    {"name": "limes", "ingredient": "Lime", "quantity": "2", "note": "juiced"},
+    {"name": "onions", "ingredient": "Onion", "quantity": "2", "note": "in rings"},
+    {"name": "peppers of two colours", "ingredient": "Red pepper", "quantity": "2", "note": "in rings"},
+    {"name": "tomatoes", "ingredient": "Tomato", "quantity": "4", "note": "in slices"},
+    {"name": "coconut milk", "ingredient": "Coconut milk", "quantity": "400", "unit": "ml"},
+    {"name": "red palm oil (dendê)", "ingredient": "Red palm oil", "quantity": "3", "unit": "tbsp"},
+    {"name": "garlic", "ingredient": "Garlic", "quantity": "3", "unit": "clove", "note": "crushed"},
+    {"name": "coriander", "ingredient": "Coriander", "quantity": "1", "unit": "bunch"}
+  ],
+  "steps": [
+    {"instruction": "Rub the fish with the lime, the garlic and some salt, and leave it in the fridge.", "duration_seconds": 1200},
+    {"instruction": "Layer half of the onions, the peppers and the tomatoes in a wide pot. Lay the fish on top, then the rest of the vegetables."},
+    {"instruction": "Pour in the coconut milk, cover, and cook on a medium heat without stirring.", "duration_seconds": 1200},
+    {"instruction": "Add the palm oil and the coriander, and shake the pot gently.", "duration_seconds": 300},
+    {"instruction": "Serve from the pot, with rice and farofa."}
+  ]
+}

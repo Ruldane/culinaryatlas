@@ -1,0 +1,28 @@
+{
+  "title": "Potato tortilla",
+  "description": "Potatoes cooked slowly in oil, then set in egg. Good hot, better at room temperature.",
+  "servings": 4,
+  "prep_minutes": 15,
+  "cook_minutes": 40,
+  "total_minutes": 55,
+  "difficulty": "medium",
+  "countries": ["ES"],
+  "terms": [
+    {"kind": "specialty", "name": "Tortilla española", "country": "ES"}
+  ],
+  "ingredients": [
+    {"name": "waxy potatoes", "ingredient": "Potato", "quantity": "700", "unit": "g", "note": "in thin slices"},
+    {"name": "large onion", "ingredient": "Onion", "quantity": "1", "note": "thinly sliced"},
+    {"name": "eggs", "ingredient": "Egg", "quantity": "6"},
+    {"name": "olive oil", "ingredient": "Olive oil", "quantity": "250", "unit": "ml", "note": "most of it is drained"},
+    {"name": "salt", "ingredient": "Salt", "quantity": "1", "unit": "tsp"}
+  ],
+  "steps": [
+    {"instruction": "Warm the oil in a deep pan. Add the potatoes and the onion, and cook them gently until they are soft but pale.", "duration_seconds": 1500},
+    {"instruction": "Drain them well and keep the oil for another day."},
+    {"instruction": "Beat the eggs with the salt, stir in the potatoes, and let them soak.", "duration_seconds": 600},
+    {"instruction": "Heat a spoon of the oil in a small pan. Pour in the mixture and cook until the edge is set.", "duration_seconds": 300},
+    {"instruction": "Cover with a plate, turn the pan over, slide the tortilla back and cook the other side.", "duration_seconds": 180},
+    {"instruction": "Let it rest before you cut it."}
+  ]
+}

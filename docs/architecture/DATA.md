@@ -31,17 +31,16 @@ A conversation must enforce membership and block/recipient-policy checks on ever
 
 | Table | Important fields / constraints |
 |---|---|
-| countries | stable code, display_name, localized names |
-| regions | country/culture context, parent region optional |
-| cuisines | slug, name, optional geographic relation |
-| specialties | slug, name, descriptive taxonomy |
-| recipes | id, owner_id nullable for licensed source, slug, visibility, status, current_published_version_id |
-| recipe_versions | recipe_id, revision, title, description, servings, prep/cook time, difficulty, language, content_origin, parent_version_id |
-| ingredients | canonical name, aliases, category, known allergen tags, allergen review status |
-| recipe_ingredients | version_id, ingredient_id optional, quantity decimal, unit, original_text, preparation, optional, position |
-| recipe_steps | version_id, position, instruction, duration_seconds, temp_value/unit optional |
-| recipe_taxonomies | version/recipe link to countries, regions, cuisines, specialties, source evidence |
-| recipe_equipment | version_id, appliance/equipment reference |
+| countries | ISO code, name, continent; filled by the migrations |
+| terms | kind (cuisine, region, specialty), slug, name, country_code; one table, because the three are searched and linked in the same way |
+| recipes | id, owner_id nullable for licensed source, unique slug that never changes, published_version_id, published_at, retracted_at |
+| recipe_versions | recipe_id, revision, title, description, language, origin; servings, prep/cook/total minutes and difficulty are null when unknown; parent_version_id comes with F12 |
+| recipe_sources | version_id, title, url, attribution, license, license_url, revision, retrieved_at, changes; required for an import, refused otherwise |
+| ingredients | slug, common name; allergen tags and their review come with Phase 2 |
+| recipe_ingredients | version_id, position, section, ingredient_id, quantity and quantity_max (decimals), unit, name, note, text; without a quantity only the text is shown |
+| recipe_steps | version_id, position, instruction, duration_seconds |
+| recipe_countries, recipe_terms | version links; the countries keep their order |
+| recipe_equipment | version_id, appliance/equipment reference; comes with F12 |
 | media_assets | owner, storage_key, mime, size, alt_text, origin/license, processing status |
 | recipe_media | version_id, media_id, position, role |
 | favorites | user_id, recipe_id unique pair |

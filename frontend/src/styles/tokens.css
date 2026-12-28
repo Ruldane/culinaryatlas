@@ -6,6 +6,8 @@
   --color-accent: #b84b2a;
   /* For fills only: text on it is ink, and it is never text itself. */
   --color-warm: #e2a933;
+  /* For drawings only, beside the two colors above. */
+  --color-leaf: #6d8a45;
   --color-muted: #58655b;
   /* For decorative lines only. Controls use --color-control-border. */
   --color-border: #e2d9cb;

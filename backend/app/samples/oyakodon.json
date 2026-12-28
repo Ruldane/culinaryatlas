@@ -1,0 +1,31 @@
+{
+  "title": "Oyakodon",
+  "description": "Chicken and egg over rice, ready in the time it takes to set the table.",
+  "servings": 2,
+  "prep_minutes": 10,
+  "cook_minutes": 15,
+  "total_minutes": 25,
+  "difficulty": "easy",
+  "countries": ["JP"],
+  "terms": [
+    {"kind": "specialty", "name": "Donburi", "country": "JP"}
+  ],
+  "ingredients": [
+    {"name": "chicken thigh", "ingredient": "Chicken", "quantity": "250", "unit": "g", "note": "in small pieces"},
+    {"name": "onion", "ingredient": "Onion", "quantity": "1", "note": "sliced"},
+    {"name": "eggs", "ingredient": "Egg", "quantity": "3", "note": "barely beaten"},
+    {"name": "dashi", "ingredient": "Dashi", "quantity": "150", "unit": "ml"},
+    {"name": "soy sauce", "ingredient": "Soy sauce", "quantity": "2", "unit": "tbsp"},
+    {"name": "mirin", "ingredient": "Mirin", "quantity": "2", "unit": "tbsp"},
+    {"name": "sugar", "ingredient": "Sugar", "quantity": "1", "unit": "tsp"},
+    {"name": "cooked rice", "ingredient": "Rice", "quantity": "300", "unit": "g", "note": "hot"},
+    {"name": "spring onion", "ingredient": "Spring onion", "quantity": "1", "note": "sliced"}
+  ],
+  "steps": [
+    {"instruction": "Bring the dashi, the soy sauce, the mirin and the sugar to a simmer in a small pan with the onion.", "duration_seconds": 180},
+    {"instruction": "Add the chicken in one layer and cook it through.", "duration_seconds": 360},
+    {"instruction": "Pour in two thirds of the egg in a circle and cover until it is almost set.", "duration_seconds": 60},
+    {"instruction": "Add the rest of the egg, turn off the heat, and keep the lid on.", "duration_seconds": 30},
+    {"instruction": "Slide everything over bowls of hot rice and scatter the spring onion."}
+  ]
+}

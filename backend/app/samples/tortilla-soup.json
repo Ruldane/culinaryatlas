@@ -1,0 +1,33 @@
+{
+  "title": "Tortilla soup",
+  "description": "A smoky tomato broth poured over crisp tortilla strips at the table.",
+  "servings": 4,
+  "prep_minutes": 15,
+  "cook_minutes": 35,
+  "total_minutes": 50,
+  "difficulty": "medium",
+  "countries": ["MX"],
+  "terms": [
+    {"kind": "cuisine", "name": "Central Mexican", "country": "MX"}
+  ],
+  "ingredients": [
+    {"name": "corn tortillas", "ingredient": "Corn tortilla", "quantity": "8", "note": "in strips, a day old"},
+    {"name": "tomatoes", "ingredient": "Tomato", "quantity": "500", "unit": "g"},
+    {"name": "onion", "ingredient": "Onion", "quantity": "0.5"},
+    {"name": "garlic", "ingredient": "Garlic", "quantity": "2", "unit": "clove"},
+    {"name": "dried pasilla chillies", "ingredient": "Pasilla chilli", "quantity": "2", "note": "seeded"},
+    {"name": "chicken stock", "ingredient": "Stock", "quantity": "1", "unit": "l"},
+    {"name": "avocado", "ingredient": "Avocado", "quantity": "1", "note": "diced"},
+    {"name": "fresh cheese", "ingredient": "Fresh cheese", "quantity": "120", "unit": "g", "note": "crumbled"},
+    {"name": "lime", "ingredient": "Lime", "quantity": "1"},
+    {"name": "neutral oil", "ingredient": "Vegetable oil", "quantity": "100", "unit": "ml"}
+  ],
+  "steps": [
+    {"instruction": "Toast the chillies in a dry pan for a few seconds on each side. Fry them, once cool, and set them aside for the end.", "duration_seconds": 30},
+    {"instruction": "Blacken the tomatoes, the onion and the garlic in the same pan.", "duration_seconds": 600},
+    {"instruction": "Blend them, then fry the sauce in a spoon of oil until it darkens.", "duration_seconds": 480},
+    {"instruction": "Add the stock and simmer.", "duration_seconds": 900},
+    {"instruction": "Fry the tortilla strips in the rest of the oil until crisp, and drain them.", "duration_seconds": 180},
+    {"instruction": "Share the strips between the bowls, pour the hot soup over them, and pass the avocado, the cheese, the chillies and the lime."}
+  ]
+}

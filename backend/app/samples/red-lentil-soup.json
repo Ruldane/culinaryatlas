@@ -1,0 +1,32 @@
+{
+  "title": "Red lentil soup",
+  "description": "A bowl from the south east of Türkiye, finished with butter, mint and lemon.",
+  "servings": 4,
+  "prep_minutes": 10,
+  "cook_minutes": 30,
+  "total_minutes": 40,
+  "difficulty": "easy",
+  "countries": ["TR"],
+  "terms": [
+    {"kind": "cuisine", "name": "Anatolian", "country": "TR"},
+    {"kind": "specialty", "name": "Lentil soup"}
+  ],
+  "ingredients": [
+    {"name": "red lentils", "ingredient": "Red lentil", "quantity": "200", "unit": "g", "note": "rinsed"},
+    {"name": "onion", "ingredient": "Onion", "quantity": "1", "note": "chopped"},
+    {"name": "carrot", "ingredient": "Carrot", "quantity": "1", "note": "diced"},
+    {"name": "tomato paste", "ingredient": "Tomato paste", "quantity": "2", "unit": "tbsp"},
+    {"name": "water or stock", "ingredient": "Stock", "quantity": "1.2", "unit": "l"},
+    {"name": "butter", "ingredient": "Butter", "quantity": "40", "unit": "g"},
+    {"name": "dried mint", "ingredient": "Mint", "quantity": "2", "unit": "tsp"},
+    {"name": "Aleppo pepper", "ingredient": "Aleppo pepper", "quantity": "1", "unit": "tsp"},
+    {"name": "lemon", "ingredient": "Lemon", "quantity": "1", "note": "in wedges"}
+  ],
+  "steps": [
+    {"instruction": "Soften the onion and the carrot in half of the butter.", "duration_seconds": 420},
+    {"instruction": "Stir in the tomato paste and let it darken.", "duration_seconds": 60},
+    {"instruction": "Add the lentils and the water. Simmer until the lentils fall apart.", "duration_seconds": 1200},
+    {"instruction": "Blend until smooth and season with salt."},
+    {"instruction": "Melt the rest of the butter with the mint and the pepper until it foams. Pour it over the bowls and serve with lemon."}
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "title": "Green papaya salad",
+  "description": "Sour, salty, sweet and hot in one bowl. Pound it gently: this is a salad, not a paste.",
+  "servings": 2,
+  "prep_minutes": 20,
+  "total_minutes": 20,
+  "difficulty": "easy",
+  "countries": ["TH", "LA"],
+  "terms": [
+    {"kind": "region", "name": "Isan", "country": "TH"}
+  ],
+  "ingredients": [
+    {"name": "green papaya", "ingredient": "Green papaya", "quantity": "300", "unit": "g", "note": "shredded"},
+    {"name": "cherry tomatoes", "ingredient": "Tomato", "quantity": "8", "note": "halved"},
+    {"name": "green beans", "ingredient": "Green bean", "quantity": "50", "unit": "g", "note": "in short pieces"},
+    {"name": "garlic", "ingredient": "Garlic", "quantity": "2", "unit": "clove"},
+    {"name": "bird's eye chillies", "ingredient": "Chilli", "quantity": "1", "quantity_max": "3"},
+    {"name": "fish sauce", "ingredient": "Fish sauce", "quantity": "1.5", "unit": "tbsp"},
+    {"name": "lime juice", "ingredient": "Lime", "quantity": "1.5", "unit": "tbsp"},
+    {"name": "palm sugar", "ingredient": "Palm sugar", "quantity": "1", "unit": "tbsp"},
+    {"name": "dried shrimp", "ingredient": "Dried shrimp", "quantity": "1", "unit": "tbsp"},
+    {"name": "roasted peanuts", "ingredient": "Peanut", "quantity": "30", "unit": "g"}
+  ],
+  "steps": [
+    {"instruction": "Pound the garlic and the chillies in a mortar until they are broken, not smooth."},
+    {"instruction": "Add the sugar, the shrimp, the beans and the tomatoes, and bruise them."},
+    {"instruction": "Pour in the fish sauce and the lime juice, and stir until the sugar melts."},
+    {"instruction": "Add the papaya. Pound and turn with a spoon until everything is coated.", "duration_seconds": 60},
+    {"instruction": "Taste and correct: no flavour should win. Scatter the peanuts on top."}
+  ]
+}

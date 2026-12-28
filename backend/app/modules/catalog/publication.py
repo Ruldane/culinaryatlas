@@ -1,0 +1,113 @@
+"""Write recipes: new versions, publication and retraction."""
+
+import secrets
+from uuid import UUID
+
+from sqlalchemy import func, select
+from sqlalchemy.dialects.postgresql import insert
+from sqlalchemy.orm import Session
+
+from app.modules.catalog.content import RecipeContent, TermName
+from app.modules.catalog.models import (
+    Ingredient,
+    Origin,
+    Recipe,
+    RecipeCountry,
+    RecipeIngredient,
+    RecipeSource,
+    RecipeStep,
+    RecipeTerm,
+    RecipeVersion,
+    Term,
+)
+from app.modules.catalog.names import slugify
+
+
+def create_recipe(db: Session, title: str, owner_id: UUID | None) -> Recipe:
+    """Create a recipe without content. Its address never changes afterwards."""
+    slug = slugify(title) or "recipe"
+    if db.scalar(select(Recipe.id).where(Recipe.slug == slug)):
+        slug = f"{slug}-{secrets.token_hex(3)}"
+    recipe = Recipe(slug=slug, owner_id=owner_id)
+    db.add(recipe)
+    db.flush()
+    return recipe
+
+
+def add_version(
+    db: Session, recipe: Recipe, content: RecipeContent, origin: Origin
+) -> RecipeVersion:
+    """Store new content beside the published one, which readers keep seeing."""
+    if (origin is Origin.IMPORTED) != (content.source is not None):
+        raise ValueError("an imported recipe needs its source, and only an imported one has it")
+    # The lock makes two saves at the same time take two different numbers.
+    db.execute(select(Recipe.id).where(Recipe.id == recipe.id).with_for_update())
+    latest = db.scalar(
+        select(func.max(RecipeVersion.revision)).where(RecipeVersion.recipe_id == recipe.id)
+    )
+    version = RecipeVersion(
+        recipe_id=recipe.id,
+        revision=(latest or 0) + 1,
+        origin=origin,
+        **content.model_dump(exclude={"countries", "terms", "ingredients", "steps", "source"}),
+    )
+    db.add(version)
+    db.flush()
+    _add_parts(db, version.id, content)
+    db.flush()
+    return version
+
+
+def _add_parts(db: Session, version_id: UUID, content: RecipeContent) -> None:
+    for position, line in enumerate(content.ingredients, start=1):
+        db.add(
+            RecipeIngredient(
+                version_id=version_id,
+                position=position,
+                ingredient_id=_find_ingredient(db, line.ingredient or line.name),
+                text=line.full_text(),
+                **line.model_dump(exclude={"ingredient", "text"}),
+            )
+        )
+    for position, step in enumerate(content.steps, start=1):
+        db.add(RecipeStep(version_id=version_id, position=position, **step.model_dump()))
+    for position, code in enumerate(dict.fromkeys(content.countries), start=1):
+        db.add(RecipeCountry(version_id=version_id, country_code=code, position=position))
+    for term_id in {_find_term(db, term) for term in content.terms}:
+        db.add(RecipeTerm(version_id=version_id, term_id=term_id))
+    if content.source:
+        values = content.source.model_dump()
+        values |= {"url": str(values["url"]), "license_url": str(values["license_url"])}
+        db.add(RecipeSource(version_id=version_id, **values))
+
+
+def _find_ingredient(db: Session, name: str) -> UUID:
+    slug = slugify(name)
+    db.execute(insert(Ingredient).values(slug=slug, name=name).on_conflict_do_nothing())
+    return db.scalars(select(Ingredient.id).where(Ingredient.slug == slug)).one()
+
+
+def _find_term(db: Session, term: TermName) -> UUID:
+    slug = slugify(term.name)
+    db.execute(
+        insert(Term)
+        .values(slug=slug, name=term.name, kind=term.kind, country_code=term.country)
+        .on_conflict_do_nothing()
+    )
+    return db.scalars(select(Term.id).where(Term.slug == slug)).one()
+
+
+def publish(db: Session, recipe: Recipe, version: RecipeVersion) -> None:
+    """Show a version to the readers. They see the old one or the new one, never a mix."""
+    if version.recipe_id != recipe.id:
+        raise ValueError("this version belongs to another recipe")
+    recipe.published_version_id = version.id
+    if recipe.published_at is None:
+        recipe.published_at = func.now()
+    db.flush()
+
+
+def retract(db: Session, recipe: Recipe) -> None:
+    """Hide a recipe from everyone, at once."""
+    recipe.retracted_at = func.now()
+    db.flush()

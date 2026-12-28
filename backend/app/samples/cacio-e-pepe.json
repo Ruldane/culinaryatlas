@@ -1,0 +1,27 @@
+{
+  "title": "Cacio e pepe",
+  "description": "Three ingredients and one trick: the cheese must never meet boiling water.",
+  "servings": 2,
+  "prep_minutes": 5,
+  "cook_minutes": 15,
+  "total_minutes": 20,
+  "difficulty": "medium",
+  "countries": ["IT"],
+  "terms": [
+    {"kind": "region", "name": "Lazio", "country": "IT"},
+    {"kind": "specialty", "name": "Pasta", "country": "IT"}
+  ],
+  "ingredients": [
+    {"name": "spaghetti", "ingredient": "Spaghetti", "quantity": "200", "unit": "g"},
+    {"name": "Pecorino Romano", "ingredient": "Pecorino Romano", "quantity": "120", "unit": "g", "note": "very finely grated"},
+    {"name": "black peppercorns", "ingredient": "Black pepper", "quantity": "2", "unit": "tsp"},
+    {"name": "salt for the water", "ingredient": "Salt", "text": "Salt for the water, less than usual"}
+  ],
+  "steps": [
+    {"instruction": "Toast the peppercorns in a dry pan until they smell strong, then crush them roughly.", "duration_seconds": 60},
+    {"instruction": "Cook the pasta in lightly salted water, two minutes less than the packet says.", "duration_seconds": 480},
+    {"instruction": "Mix the cheese with a few spoons of warm, not hot, cooking water until it is a smooth cream."},
+    {"instruction": "Finish the pasta in the pan with the pepper and a ladle of its water, tossing all the time.", "duration_seconds": 120},
+    {"instruction": "Take the pan off the heat and wait a moment. Add the cheese cream and toss until it coats every strand."}
+  ]
+}

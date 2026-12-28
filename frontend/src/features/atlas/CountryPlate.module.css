@@ -1,0 +1,117 @@
+.plate {
+  display: block;
+  block-size: auto;
+  aspect-ratio: 1;
+}
+
+.saffron {
+  --china-line: var(--color-accent);
+  --food: var(--color-warm);
+  --garnish: var(--color-ink);
+}
+
+.terracotta {
+  --china-line: var(--color-ink);
+  --food: var(--color-accent);
+  --garnish: var(--color-warm);
+}
+
+.herb {
+  --china-line: var(--color-warm);
+  --food: var(--color-leaf);
+  --garnish: var(--color-surface);
+}
+
+.forest {
+  --china-line: var(--color-accent);
+  --food: var(--color-ink);
+  --garnish: var(--color-warm);
+}
+
+.china {
+  fill: var(--color-surface);
+  stroke: var(--color-ink);
+  stroke-width: 12;
+}
+
+/* The well of the plate, slightly darker than its rim. */
+.well {
+  fill: var(--color-background);
+  stroke: var(--color-ink);
+  stroke-width: 8;
+}
+
+.ticks,
+.pearls,
+.lines,
+.teeth,
+.thin {
+  fill: none;
+  stroke: var(--china-line);
+}
+
+/* The circles count 360 units, so the patterns always close. */
+.ticks {
+  stroke-width: 70;
+  stroke-dasharray: 1.5 8.5;
+}
+
+.pearls {
+  stroke-width: 44;
+  stroke-dasharray: 0.01 8.99;
+  stroke-linecap: round;
+}
+
+.lines {
+  stroke-width: 46;
+}
+
+.thin {
+  stroke-width: 12;
+}
+
+.teeth {
+  stroke-width: 100;
+  stroke-dasharray: 7.5 7.5;
+}
+
+.shadow {
+  fill: var(--color-ink);
+  opacity: 0.22;
+}
+
+.food {
+  fill: var(--food);
+  stroke: var(--food);
+  stroke-width: 14;
+  stroke-linejoin: round;
+}
+
+.garnish,
+.garnishDots {
+  fill: none;
+  stroke: var(--garnish);
+  stroke-linecap: round;
+  stroke-width: 9;
+  opacity: 0.75;
+}
+
+.garnishDots {
+  stroke-width: 20;
+}
+
+.garnishLeaf {
+  fill: var(--garnish);
+  opacity: 0.8;
+}
+
+.dish {
+  animation: serve 320ms ease-out both;
+}
+
+@keyframes serve {
+  from {
+    opacity: 0;
+    transform: scale(0.94);
+  }
+}

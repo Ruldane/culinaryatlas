@@ -1,0 +1,30 @@
+{
+  "title": "Misir wat",
+  "description": "Red lentils in a deep berbere sauce, to scoop up with injera.",
+  "servings": 4,
+  "prep_minutes": 10,
+  "cook_minutes": 50,
+  "total_minutes": 60,
+  "difficulty": "easy",
+  "countries": ["ET"],
+  "terms": [
+    {"kind": "specialty", "name": "Wat", "country": "ET"}
+  ],
+  "ingredients": [
+    {"name": "red lentils", "ingredient": "Red lentil", "quantity": "250", "unit": "g", "note": "rinsed"},
+    {"name": "red onions", "ingredient": "Red onion", "quantity": "3", "note": "very finely chopped"},
+    {"name": "spiced butter (niter kibbeh)", "ingredient": "Niter kibbeh", "quantity": "60", "unit": "g", "note": "or oil"},
+    {"name": "berbere", "ingredient": "Berbere", "quantity": "3", "unit": "tbsp"},
+    {"name": "garlic", "ingredient": "Garlic", "quantity": "4", "unit": "clove", "note": "grated"},
+    {"name": "ginger", "ingredient": "Ginger", "quantity": "1", "unit": "tbsp", "note": "grated"},
+    {"name": "tomato paste", "ingredient": "Tomato paste", "quantity": "2", "unit": "tbsp"},
+    {"name": "water", "ingredient": "Water", "quantity": "800", "unit": "ml"}
+  ],
+  "steps": [
+    {"instruction": "Cook the onions in a dry pan on a low heat until they lose their water and start to colour.", "duration_seconds": 900},
+    {"instruction": "Add the butter and the berbere, and let the spices bloom without burning.", "duration_seconds": 300},
+    {"instruction": "Stir in the garlic, the ginger and the tomato paste.", "duration_seconds": 120},
+    {"instruction": "Add the lentils and the water, and simmer until thick, stirring often.", "duration_seconds": 1800},
+    {"instruction": "Season with salt and serve with injera."}
+  ]
+}

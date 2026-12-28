@@ -5,6 +5,22 @@ export type ClientOptions = {
 };
 
 /**
+ * CountryName
+ *
+ * A country.
+ */
+export type CountryName = {
+    /**
+     * Code
+     */
+    code: string;
+    /**
+     * Name
+     */
+    name: string;
+};
+
+/**
  * Credentials
  *
  * Sign-in form. The limits of a new password do not apply to an existing one.
@@ -75,6 +91,42 @@ export type Health = {
      * Status
      */
     status?: 'ok';
+};
+
+/**
+ * IngredientItem
+ *
+ * One line of the list. Without a quantity, show `text` and never scale it.
+ */
+export type IngredientItem = {
+    /**
+     * Section
+     */
+    section: string | null;
+    /**
+     * Quantity
+     */
+    quantity: string | null;
+    /**
+     * Quantity Max
+     */
+    quantity_max: string | null;
+    /**
+     * Unit
+     */
+    unit: string | null;
+    /**
+     * Name
+     */
+    name: string;
+    /**
+     * Note
+     */
+    note: string | null;
+    /**
+     * Text
+     */
+    text: string;
 };
 
 /**
@@ -236,6 +288,67 @@ export type ReadinessReport = {
 };
 
 /**
+ * RecipeDetail
+ *
+ * A whole recipe. What is unknown is null.
+ */
+export type RecipeDetail = {
+    /**
+     * Slug
+     */
+    slug: string;
+    /**
+     * Title
+     */
+    title: string;
+    /**
+     * Description
+     */
+    description: string;
+    /**
+     * Total Minutes
+     */
+    total_minutes: number | null;
+    /**
+     * Difficulty
+     */
+    difficulty: 'easy' | 'medium' | 'hard' | null;
+    /**
+     * Origin
+     */
+    origin: 'user' | 'imported' | 'ai';
+    /**
+     * Countries
+     */
+    countries: Array<CountryName>;
+    /**
+     * Servings
+     */
+    servings: number | null;
+    /**
+     * Prep Minutes
+     */
+    prep_minutes: number | null;
+    /**
+     * Cook Minutes
+     */
+    cook_minutes: number | null;
+    /**
+     * Terms
+     */
+    terms: Array<TermLink>;
+    /**
+     * Ingredients
+     */
+    ingredients: Array<IngredientItem>;
+    /**
+     * Steps
+     */
+    steps: Array<StepItem>;
+    source: SourceCredit | null;
+};
+
+/**
  * Registration
  *
  * Registration form.
@@ -274,6 +387,82 @@ export type SessionState = {
      * Csrf Token
      */
     csrf_token: string | null;
+};
+
+/**
+ * SourceCredit
+ *
+ * Credits of an imported recipe.
+ */
+export type SourceCredit = {
+    /**
+     * Title
+     */
+    title: string;
+    /**
+     * Url
+     */
+    url: string;
+    /**
+     * Attribution
+     */
+    attribution: string;
+    /**
+     * License
+     */
+    license: string;
+    /**
+     * License Url
+     */
+    license_url: string;
+    /**
+     * Revision
+     */
+    revision: string | null;
+    /**
+     * Retrieved At
+     */
+    retrieved_at: string;
+    /**
+     * Changes
+     */
+    changes: string | null;
+};
+
+/**
+ * StepItem
+ *
+ * One step of the method.
+ */
+export type StepItem = {
+    /**
+     * Instruction
+     */
+    instruction: string;
+    /**
+     * Duration Seconds
+     */
+    duration_seconds: number | null;
+};
+
+/**
+ * TermLink
+ *
+ * A cuisine, a region or a specialty.
+ */
+export type TermLink = {
+    /**
+     * Kind
+     */
+    kind: 'cuisine' | 'region' | 'specialty';
+    /**
+     * Slug
+     */
+    slug: string;
+    /**
+     * Name
+     */
+    name: string;
 };
 
 export type GetHealthData = {
@@ -640,3 +829,33 @@ export type CreateInvitationResponses = {
 };
 
 export type CreateInvitationResponse = CreateInvitationResponses[keyof CreateInvitationResponses];
+
+export type GetRecipeData = {
+    body?: never;
+    path: {
+        /**
+         * Slug
+         */
+        slug: string;
+    };
+    query?: never;
+    url: '/api/v1/recipes/{slug}';
+};
+
+export type GetRecipeErrors = {
+    /**
+     * The request was refused
+     */
+    '4XX': ErrorResponse;
+};
+
+export type GetRecipeError = GetRecipeErrors[keyof GetRecipeErrors];
+
+export type GetRecipeResponses = {
+    /**
+     * Successful Response
+     */
+    200: RecipeDetail;
+};
+
+export type GetRecipeResponse = GetRecipeResponses[keyof GetRecipeResponses];

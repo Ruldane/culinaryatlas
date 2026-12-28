@@ -1,0 +1,22 @@
+{
+  "title": "Quick cucumber pickles",
+  "description": "Crisp, salty and ready before the rest of the meal.",
+  "difficulty": "easy",
+  "countries": ["JP"],
+  "terms": [
+    {"kind": "specialty", "name": "Tsukemono", "country": "JP"}
+  ],
+  "ingredients": [
+    {"name": "small cucumbers", "ingredient": "Cucumber", "quantity": "2"},
+    {"name": "salt", "ingredient": "Salt", "quantity": "1", "unit": "tsp"},
+    {"name": "rice vinegar", "ingredient": "Rice vinegar", "quantity": "2", "unit": "tbsp"},
+    {"name": "sugar", "ingredient": "Sugar", "quantity": "1", "unit": "tsp"},
+    {"name": "sesame seeds", "ingredient": "Sesame seed", "quantity": "1", "unit": "tsp", "note": "toasted"},
+    {"name": "a few drops of sesame oil", "ingredient": "Sesame oil", "text": "A few drops of sesame oil"}
+  ],
+  "steps": [
+    {"instruction": "Slice the cucumbers thinly, toss them with the salt and leave them to give up their water.", "duration_seconds": 600},
+    {"instruction": "Squeeze them firmly."},
+    {"instruction": "Dissolve the sugar in the vinegar, add the cucumbers, and finish with the sesame."}
+  ]
+}

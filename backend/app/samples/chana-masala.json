@@ -1,0 +1,35 @@
+{
+  "title": "Chana masala",
+  "description": "Chickpeas in a sharp, dark tomato sauce. Dried mango powder makes the difference.",
+  "servings": 4,
+  "prep_minutes": 15,
+  "cook_minutes": 40,
+  "total_minutes": 55,
+  "difficulty": "easy",
+  "countries": ["IN"],
+  "terms": [
+    {"kind": "region", "name": "Punjab", "country": "IN"},
+    {"kind": "specialty", "name": "Curry"}
+  ],
+  "ingredients": [
+    {"name": "chickpeas", "ingredient": "Chickpea", "quantity": "2", "unit": "can", "note": "drained, 400 g each"},
+    {"name": "onions", "ingredient": "Onion", "quantity": "2", "note": "finely chopped"},
+    {"name": "tomatoes", "ingredient": "Tomato", "quantity": "400", "unit": "g", "note": "chopped"},
+    {"name": "garlic", "ingredient": "Garlic", "quantity": "4", "unit": "clove", "note": "crushed"},
+    {"name": "ginger", "ingredient": "Ginger", "quantity": "1", "unit": "tbsp", "note": "grated"},
+    {"name": "green chillies", "ingredient": "Chilli", "quantity": "2", "note": "slit"},
+    {"name": "cumin seeds", "ingredient": "Cumin", "quantity": "2", "unit": "tsp"},
+    {"name": "ground coriander", "ingredient": "Coriander seed", "quantity": "1", "unit": "tbsp"},
+    {"name": "garam masala", "ingredient": "Garam masala", "quantity": "1", "unit": "tsp"},
+    {"name": "dried mango powder (amchur)", "ingredient": "Amchur", "quantity": "1", "unit": "tsp"},
+    {"name": "neutral oil", "ingredient": "Vegetable oil", "quantity": "3", "unit": "tbsp"}
+  ],
+  "steps": [
+    {"instruction": "Fry the cumin seeds in the oil until they crackle.", "duration_seconds": 30},
+    {"instruction": "Add the onions and brown them slowly and well.", "duration_seconds": 900},
+    {"instruction": "Stir in the garlic, the ginger, the chillies and the coriander.", "duration_seconds": 120},
+    {"instruction": "Add the tomatoes and cook until the oil separates.", "duration_seconds": 600},
+    {"instruction": "Add the chickpeas and a glass of water, crush a few against the side, and simmer.", "duration_seconds": 900},
+    {"instruction": "Finish with the garam masala and the mango powder."}
+  ]
+}

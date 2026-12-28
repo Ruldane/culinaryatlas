@@ -1,8 +1,9 @@
 import { accounts } from './en/accounts';
 import { common } from './en/common';
+import { recipes } from './en/recipes';
 
 /** Every text of the interface. A new language provides the same keys. */
-const en = { ...common, ...accounts } as const;
+const en = { ...common, ...accounts, ...recipes } as const;
 
 export type MessageKey = keyof typeof en;
 

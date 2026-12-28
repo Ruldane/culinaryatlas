@@ -23,6 +23,7 @@ Working visual concept, not a final brand name. Design should feel like an illus
 | muted text | #58655B |
 | border | #E2D9CB (decorative lines only) |
 | control border | #7D8A80 (inputs and controls) |
+| leaf | #6D8A45 (drawings only) |
 
 Measured contrast on the background: ink 12.0, muted text 5.7, accent 4.8, control border 3.3, warm accent 2.0, border 1.3. Text needs 4.5 and control outlines need 3.0. Ink on the warm accent reaches 6.1. A unit test keeps these ratios in place.
 
@@ -58,6 +59,10 @@ Use CSS custom properties / design tokens for colors, typography, spacing, radii
 - Structured creation form and preview, drafts and upload progress.
 - Creator profile, follow controls, feed, comments and message permission states.
 - Inbox layout with safe attachment policy; no dark patterns around following.
+
+## Drawn plates
+
+A recipe without a photo gets a drawn plate: the outline of its first country is the dish. The address of the recipe picks one of four rims, four garnishes and four color sets, so a recipe always keeps its plate. It is plainly a drawing, never a picture of a result. Outlines come from Natural Earth (public domain, borders as controlled on the ground) and are drawn once by `npm run shapes`, so no map library reaches the browser.
 
 ## Motion language
 

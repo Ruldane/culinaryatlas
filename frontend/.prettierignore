@@ -4,3 +4,4 @@ playwright-report
 test-results
 src/lib/api/generated
 package-lock.json
+src/features/atlas/shapes/*.json

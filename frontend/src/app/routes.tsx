@@ -9,6 +9,7 @@ import { SignInPage } from '@/pages/accounts/SignInPage';
 import { InvitationsPage } from '@/pages/admin/InvitationsPage';
 import { HomePage } from '@/pages/HomePage';
 import { NotFoundPage } from '@/pages/NotFoundPage';
+import { RecipePage } from '@/pages/recipes/RecipePage';
 
 import { Layout } from './Layout';
 import { RouteError } from './RouteError';
@@ -19,6 +20,7 @@ export const routes: RouteObject[] = [
     errorElement: <RouteError />,
     children: [
       { path: '/', element: <HomePage /> },
+      { path: '/recipes/:slug', element: <RecipePage /> },
       { path: '/sign-in', element: <SignInPage /> },
       { path: '/register', element: <RegisterPage /> },
       { path: '/verify-email', element: <EmailLinkPage key="verify" kind="verify" /> },

@@ -1,0 +1,22 @@
+.origin {
+  max-inline-size: 44ch;
+  margin: 0;
+  padding-inline-start: var(--space-3);
+  border-inline-start: 4px solid var(--color-ink);
+  font-size: var(--text-small);
+}
+
+.origin[data-origin='ai'] {
+  border-color: var(--color-accent);
+}
+
+.credits {
+  max-inline-size: 70ch;
+  padding: var(--space-6) var(--page-gutter);
+  font-size: var(--text-small);
+}
+
+.credits h2 {
+  margin: 0;
+  font-size: var(--text-lead);
+}

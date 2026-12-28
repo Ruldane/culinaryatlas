@@ -1,0 +1,32 @@
+{
+  "title": "Focaccia genovese",
+  "description": "A wet dough, a long rest, and salted water poured over the top before the oven.",
+  "servings": 8,
+  "prep_minutes": 30,
+  "cook_minutes": 25,
+  "total_minutes": 960,
+  "difficulty": "hard",
+  "countries": ["IT"],
+  "terms": [
+    {"kind": "region", "name": "Liguria", "country": "IT"},
+    {"kind": "specialty", "name": "Bread"}
+  ],
+  "ingredients": [
+    {"name": "strong white flour", "ingredient": "Flour", "quantity": "500", "unit": "g"},
+    {"name": "water", "ingredient": "Water", "quantity": "400", "unit": "ml", "note": "for the dough"},
+    {"name": "dry yeast", "ingredient": "Yeast", "quantity": "4", "unit": "g"},
+    {"name": "fine salt", "ingredient": "Salt", "quantity": "12", "unit": "g"},
+    {"name": "olive oil", "ingredient": "Olive oil", "quantity": "60", "unit": "ml"},
+    {"name": "warm water", "ingredient": "Water", "quantity": "60", "unit": "ml", "note": "for the brine"},
+    {"name": "coarse salt", "ingredient": "Salt", "quantity": "5", "unit": "g", "note": "for the brine"}
+  ],
+  "steps": [
+    {"instruction": "Mix the flour, the yeast and the water. Wait, then work in the fine salt and a spoon of the oil.", "duration_seconds": 1800},
+    {"instruction": "Fold the dough on itself a few times, cover, and leave it in the fridge overnight.", "duration_seconds": 43200},
+    {"instruction": "Oil a tray, turn out the dough and let it relax before you stretch it to the edges.", "duration_seconds": 5400},
+    {"instruction": "Dissolve the coarse salt in the warm water with the rest of the oil."},
+    {"instruction": "Press deep dimples with your fingers, pour the brine over them, and let it rise once more.", "duration_seconds": 2700},
+    {"instruction": "Bake at 230 °C until deep golden.", "duration_seconds": 1320},
+    {"instruction": "Brush with a little more oil and eat it the same day."}
+  ]
+}

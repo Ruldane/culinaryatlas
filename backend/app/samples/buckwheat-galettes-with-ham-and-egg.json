@@ -1,0 +1,31 @@
+{
+  "title": "Buckwheat galettes with ham and egg",
+  "description": "Crisp lace at the edges, a soft egg in the middle. The batter only needs time to rest.",
+  "servings": 4,
+  "prep_minutes": 20,
+  "cook_minutes": 25,
+  "total_minutes": 105,
+  "difficulty": "medium",
+  "countries": ["FR"],
+  "terms": [
+    {"kind": "region", "name": "Brittany", "country": "FR"},
+    {"kind": "specialty", "name": "Galette", "country": "FR"}
+  ],
+  "ingredients": [
+    {"name": "buckwheat flour", "ingredient": "Buckwheat flour", "quantity": "250", "unit": "g"},
+    {"name": "cold water", "ingredient": "Water", "quantity": "600", "unit": "ml"},
+    {"name": "salt", "ingredient": "Salt", "quantity": "1", "unit": "tsp"},
+    {"name": "butter", "ingredient": "Butter", "quantity": "40", "unit": "g", "note": "for the pan"},
+    {"name": "eggs", "ingredient": "Egg", "quantity": "4"},
+    {"name": "cooked ham", "ingredient": "Ham", "quantity": "4", "unit": "slice"},
+    {"name": "Gruyère", "ingredient": "Gruyère", "quantity": "120", "unit": "g", "note": "grated"}
+  ],
+  "steps": [
+    {"instruction": "Whisk the flour and the salt, then add the water little by little until the batter falls from the whisk in a ribbon."},
+    {"instruction": "Cover the bowl and let the batter rest in the fridge.", "duration_seconds": 3600},
+    {"instruction": "Heat a wide pan until a drop of water dances on it. Rub it with a little butter."},
+    {"instruction": "Pour a ladle of batter and turn the pan at once to spread it. Cook until the edge lifts by itself.", "duration_seconds": 120},
+    {"instruction": "Break an egg in the middle and spread the white with a spatula. Add a slice of ham and some cheese."},
+    {"instruction": "Fold the four sides towards the yolk, leave it on the heat until the white is set, and serve at once.", "duration_seconds": 90}
+  ]
+}

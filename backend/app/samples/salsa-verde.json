@@ -1,0 +1,25 @@
+{
+  "title": "Salsa verde",
+  "description": "Tomatillos, charred or raw. This one is charred.",
+  "prep_minutes": 5,
+  "cook_minutes": 15,
+  "total_minutes": 20,
+  "difficulty": "easy",
+  "countries": ["MX"],
+  "terms": [
+    {"kind": "specialty", "name": "Salsa", "country": "MX"}
+  ],
+  "ingredients": [
+    {"name": "tomatillos", "ingredient": "Tomatillo", "quantity": "500", "unit": "g", "note": "husked and washed"},
+    {"name": "serrano chillies", "ingredient": "Chilli", "quantity": "2"},
+    {"name": "white onion", "ingredient": "Onion", "quantity": "0.5"},
+    {"name": "garlic", "ingredient": "Garlic", "quantity": "1", "unit": "clove"},
+    {"name": "coriander", "ingredient": "Coriander", "quantity": "0.5", "unit": "bunch"},
+    {"name": "salt", "ingredient": "Salt", "text": "Salt, at the end"}
+  ],
+  "steps": [
+    {"instruction": "Char the tomatillos, the chillies, the onion and the garlic in a dry pan until they are marked all over.", "duration_seconds": 720},
+    {"instruction": "Let them cool a little, then blend with the coriander, in short bursts."},
+    {"instruction": "Salt it once it is cold: the taste changes."}
+  ]
+}

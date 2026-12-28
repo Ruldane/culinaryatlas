@@ -1,0 +1,31 @@
+{
+  "title": "Anzac biscuits",
+  "description": "Oats, coconut and golden syrup. Take them out while they still look too soft.",
+  "servings": 24,
+  "prep_minutes": 15,
+  "cook_minutes": 15,
+  "total_minutes": 30,
+  "difficulty": "easy",
+  "countries": ["AU", "NZ"],
+  "terms": [
+    {"kind": "specialty", "name": "Biscuit"}
+  ],
+  "ingredients": [
+    {"name": "plain flour", "ingredient": "Flour", "quantity": "150", "unit": "g"},
+    {"name": "rolled oats", "ingredient": "Rolled oats", "quantity": "100", "unit": "g"},
+    {"name": "desiccated coconut", "ingredient": "Coconut", "quantity": "80", "unit": "g"},
+    {"name": "brown sugar", "ingredient": "Sugar", "quantity": "150", "unit": "g"},
+    {"name": "butter", "ingredient": "Butter", "quantity": "125", "unit": "g"},
+    {"name": "golden syrup", "ingredient": "Golden syrup", "quantity": "2", "unit": "tbsp"},
+    {"name": "baking soda", "ingredient": "Baking soda", "quantity": "0.5", "unit": "tsp"},
+    {"name": "boiling water", "ingredient": "Water", "quantity": "2", "unit": "tbsp"}
+  ],
+  "steps": [
+    {"instruction": "Heat the oven to 160 °C and line two trays with paper."},
+    {"instruction": "Mix the flour, the oats, the coconut and the sugar."},
+    {"instruction": "Melt the butter with the syrup. Stir the baking soda into the boiling water, and pour it into the butter: it will foam."},
+    {"instruction": "Combine everything and roll into walnut-sized balls. Leave space between them."},
+    {"instruction": "Bake until golden at the edge.", "duration_seconds": 840},
+    {"instruction": "Leave them on the tray until they are firm.", "duration_seconds": 600}
+  ]
+}

@@ -524,10 +524,72 @@
           }
         }
       }
+    },
+    "/api/v1/recipes/{slug}": {
+      "get": {
+        "tags": [
+          "catalog"
+        ],
+        "summary": "Get Recipe",
+        "description": "Return a published recipe, with its origin and its credits.",
+        "operationId": "getRecipe",
+        "parameters": [
+          {
+            "name": "slug",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "title": "Slug"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/RecipeDetail"
+                }
+              }
+            }
+          },
+          "4XX": {
+            "description": "The request was refused",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      }
     }
   },
   "components": {
     "schemas": {
+      "CountryName": {
+        "properties": {
+          "code": {
+            "type": "string",
+            "title": "Code"
+          },
+          "name": {
+            "type": "string",
+            "title": "Name"
+          }
+        },
+        "type": "object",
+        "required": [
+          "code",
+          "name"
+        ],
+        "title": "CountryName",
+        "description": "A country."
+      },
       "Credentials": {
         "properties": {
           "email": {
@@ -638,6 +700,85 @@
         "type": "object",
         "title": "Health",
         "description": "The process is alive."
+      },
+      "IngredientItem": {
+        "properties": {
+          "section": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Section"
+          },
+          "quantity": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Quantity"
+          },
+          "quantity_max": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Quantity Max"
+          },
+          "unit": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Unit"
+          },
+          "name": {
+            "type": "string",
+            "title": "Name"
+          },
+          "note": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Note"
+          },
+          "text": {
+            "type": "string",
+            "title": "Text"
+          }
+        },
+        "type": "object",
+        "required": [
+          "section",
+          "quantity",
+          "quantity_max",
+          "unit",
+          "name",
+          "note",
+          "text"
+        ],
+        "title": "IngredientItem",
+        "description": "One line of the list. Without a quantity, show `text` and never scale it."
       },
       "InvitationList": {
         "properties": {
@@ -859,6 +1000,148 @@
         "title": "ReadinessReport",
         "description": "State of each dependency, without the reason of a failure."
       },
+      "RecipeDetail": {
+        "properties": {
+          "slug": {
+            "type": "string",
+            "title": "Slug"
+          },
+          "title": {
+            "type": "string",
+            "title": "Title"
+          },
+          "description": {
+            "type": "string",
+            "title": "Description"
+          },
+          "total_minutes": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Total Minutes"
+          },
+          "difficulty": {
+            "anyOf": [
+              {
+                "type": "string",
+                "enum": [
+                  "easy",
+                  "medium",
+                  "hard"
+                ]
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Difficulty"
+          },
+          "origin": {
+            "type": "string",
+            "enum": [
+              "user",
+              "imported",
+              "ai"
+            ],
+            "title": "Origin"
+          },
+          "countries": {
+            "items": {
+              "$ref": "#/components/schemas/CountryName"
+            },
+            "type": "array",
+            "title": "Countries"
+          },
+          "servings": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Servings"
+          },
+          "prep_minutes": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Prep Minutes"
+          },
+          "cook_minutes": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Cook Minutes"
+          },
+          "terms": {
+            "items": {
+              "$ref": "#/components/schemas/TermLink"
+            },
+            "type": "array",
+            "title": "Terms"
+          },
+          "ingredients": {
+            "items": {
+              "$ref": "#/components/schemas/IngredientItem"
+            },
+            "type": "array",
+            "title": "Ingredients"
+          },
+          "steps": {
+            "items": {
+              "$ref": "#/components/schemas/StepItem"
+            },
+            "type": "array",
+            "title": "Steps"
+          },
+          "source": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/SourceCredit"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          }
+        },
+        "type": "object",
+        "required": [
+          "slug",
+          "title",
+          "description",
+          "total_minutes",
+          "difficulty",
+          "origin",
+          "countries",
+          "servings",
+          "prep_minutes",
+          "cook_minutes",
+          "terms",
+          "ingredients",
+          "steps",
+          "source"
+        ],
+        "title": "RecipeDetail",
+        "description": "A whole recipe. What is unknown is null."
+      },
       "Registration": {
         "properties": {
           "invitation": {
@@ -934,6 +1217,125 @@
         ],
         "title": "SessionState",
         "description": "Who is signed in, and the token that every change must carry."
+      },
+      "SourceCredit": {
+        "properties": {
+          "title": {
+            "type": "string",
+            "title": "Title"
+          },
+          "url": {
+            "type": "string",
+            "title": "Url"
+          },
+          "attribution": {
+            "type": "string",
+            "title": "Attribution"
+          },
+          "license": {
+            "type": "string",
+            "title": "License"
+          },
+          "license_url": {
+            "type": "string",
+            "title": "License Url"
+          },
+          "revision": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Revision"
+          },
+          "retrieved_at": {
+            "type": "string",
+            "format": "date-time",
+            "title": "Retrieved At"
+          },
+          "changes": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Changes"
+          }
+        },
+        "type": "object",
+        "required": [
+          "title",
+          "url",
+          "attribution",
+          "license",
+          "license_url",
+          "revision",
+          "retrieved_at",
+          "changes"
+        ],
+        "title": "SourceCredit",
+        "description": "Credits of an imported recipe."
+      },
+      "StepItem": {
+        "properties": {
+          "instruction": {
+            "type": "string",
+            "title": "Instruction"
+          },
+          "duration_seconds": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Duration Seconds"
+          }
+        },
+        "type": "object",
+        "required": [
+          "instruction",
+          "duration_seconds"
+        ],
+        "title": "StepItem",
+        "description": "One step of the method."
+      },
+      "TermLink": {
+        "properties": {
+          "kind": {
+            "type": "string",
+            "enum": [
+              "cuisine",
+              "region",
+              "specialty"
+            ],
+            "title": "Kind"
+          },
+          "slug": {
+            "type": "string",
+            "title": "Slug"
+          },
+          "name": {
+            "type": "string",
+            "title": "Name"
+          }
+        },
+        "type": "object",
+        "required": [
+          "kind",
+          "slug",
+          "name"
+        ],
+        "title": "TermLink",
+        "description": "A cuisine, a region or a specialty."
       }
     }
   }

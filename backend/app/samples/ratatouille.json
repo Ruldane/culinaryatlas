@@ -1,0 +1,32 @@
+{
+  "title": "Ratatouille",
+  "description": "Each vegetable is browned on its own, so that it keeps its taste when they all meet.",
+  "servings": 6,
+  "prep_minutes": 30,
+  "cook_minutes": 60,
+  "total_minutes": 90,
+  "difficulty": "easy",
+  "countries": ["FR"],
+  "terms": [
+    {"kind": "region", "name": "Provence", "country": "FR"}
+  ],
+  "ingredients": [
+    {"name": "aubergines", "ingredient": "Aubergine", "quantity": "2", "note": "in large cubes"},
+    {"name": "courgettes", "ingredient": "Courgette", "quantity": "3", "note": "in thick slices"},
+    {"name": "red peppers", "ingredient": "Red pepper", "quantity": "2", "note": "in strips"},
+    {"name": "onions", "ingredient": "Onion", "quantity": "2", "note": "sliced"},
+    {"name": "ripe tomatoes", "ingredient": "Tomato", "quantity": "800", "unit": "g", "note": "chopped"},
+    {"name": "garlic", "ingredient": "Garlic", "quantity": "4", "unit": "clove", "note": "crushed"},
+    {"name": "olive oil", "ingredient": "Olive oil", "quantity": "6", "unit": "tbsp"},
+    {"name": "thyme", "ingredient": "Thyme", "quantity": "3", "unit": "sprig"},
+    {"name": "salt and black pepper", "ingredient": "Salt", "text": "Salt and black pepper"}
+  ],
+  "steps": [
+    {"instruction": "Salt the aubergines and leave them in a colander, then pat them dry.", "duration_seconds": 1200},
+    {"instruction": "Brown the aubergines in a third of the oil, then set them aside. Do the same with the courgettes."},
+    {"instruction": "Soften the onions and the peppers in the rest of the oil.", "duration_seconds": 600},
+    {"instruction": "Add the garlic, the tomatoes and the thyme, and let the sauce thicken.", "duration_seconds": 900},
+    {"instruction": "Put the aubergines and the courgettes back and simmer on a low heat, without stirring too much.", "duration_seconds": 1500},
+    {"instruction": "Taste, season, and serve warm or the next day."}
+  ]
+}
