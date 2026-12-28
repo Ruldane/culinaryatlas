@@ -23,7 +23,7 @@ For each feature, check only after implementation, required tests, docs and acce
 - [ ] F06 Media, built: [upload](../backend/tests/features/media/test_upload.py), [visibility](../backend/tests/features/media/test_visibility.py), [photo on the plate](../frontend/src/pages/recipes/recipe.test.tsx), [upload journey](../frontend/tests/e2e/studio.spec.ts).
 - [ ] F07 Favorites and collections, built: [API tests](../backend/tests/features/library/test_library.py), [screen tests](../frontend/src/pages/library/library.test.tsx), [browser journey](../frontend/tests/e2e/library.spec.ts).
 - [ ] F08 Authorized ingestion, built: [API tests](../backend/tests/features/imports/test_imports.py), [source tests](../backend/tests/unit/test_wikimedia.py), [screen tests](../frontend/src/pages/admin/imports.test.tsx), [browser journey](../frontend/tests/e2e/imports.spec.ts).
-- [ ] F09 Conversational RAG
+- [ ] F09 Conversational RAG, search built: [search tests](../backend/tests/features/ai/test_retrieval.py), [measures](DECISIONS.md#search-by-meaning-phase-2).
 - [ ] F10 Ingredient matching, built: [food list](../backend/tests/unit/test_foods.py), [API tests](../backend/tests/features/household/test_matching.py), [screen tests](../frontend/src/pages/household/household.test.tsx), [browser journey](../frontend/tests/e2e/household.spec.ts).
 - [ ] F11 Original recipe generation
 - [ ] F12 Adaptation and substitutions
@@ -44,11 +44,13 @@ For each feature, check only after implementation, required tests, docs and acce
 
 ## Latest evidence
 
+- [Phase 1 report](delivery/reports/2026-12-28-phase-1.md): F01 to F08, gate evidence, the real import and its limits.
 - [Phase 0 report](delivery/reports/2026-12-28-phase-0.md): scope, commands, results and limits.
 
 ## Open issues
 
 - The CI workflow has never run on GitHub: no remote repository exists yet.
-- Corpus rights and real AI quality cannot be confirmed before Phases 1 and 2.
+- The 57 imported recipes wait for the owner at `/admin/reviews`. Their license is checked, their cooking is not.
+- Real AI quality cannot be confirmed before the Anthropic key is there.
 
 Archive detailed completed slice reports in docs/delivery/reports/ as separate focused Markdown files rather than growing this tracker indefinitely.
