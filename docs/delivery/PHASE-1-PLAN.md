@@ -1,10 +1,10 @@
 # Phase 1 plan: recipe catalog and discovery
 
-Status: proposed on 2026-12-28, waiting for the owner's approval. No Phase 1 code exists yet.
+Status: approved by the owner on 2026-12-28, including the countries, the recipe source and choices 025 to 030. Slices 1 to 4 come first, then checkpoint A.
 
 Goal: a person with an invitation can create an account, explore a small real catalog by country, cook from a recipe, save it, and publish their own after an administrator approves it. Features F01 to F08.
 
-## Decisions for the owner
+## Decisions approved by the owner
 
 | # | Question | Proposal |
 |---|---|---|
@@ -40,7 +40,7 @@ Indonesia (31 read, 30 structured) can replace any of them. Morocco, Lebanon, Se
 - MyPlate Kitchen (USDA) is kept as a later option: partner recipes and photos have unclear rights.
 - Recipes that Claude writes would carry the AI-generated label, so they serve only as test and development data. They never fill the public catalog.
 
-## Technical choices to approve
+## Technical choices approved
 
 | ADR | Choice | Reason |
 |---|---|---|
@@ -81,7 +81,7 @@ Slices 1 to 8 run in order: each uses the tables of the earlier ones.
 
 **Origin.** The server sets the origin: written by a user, imported, or AI-generated. Editing never removes it.
 
-**Emails and background work.** An `outbox` row is written in the same transaction as the change, then the worker sends the email or processes the image. A retry never sends or publishes twice.
+**Emails and background work.** An `outbox` row is written in the same transaction as the change, then the worker sends the email or processes the image. A retry never publishes twice. An email may be sent twice if the worker dies between sending and recording it, which is better than never.
 
 **Media.** The type is read from the bytes. Images have a pixel limit, are re-encoded and lose their EXIF data. A draft's images are visible only to its owner and to administrators.
 

@@ -43,10 +43,21 @@ The owner approved ADR 001 to 017 on 2026-12-28, with the amendments below, and 
 - **023:** Python tests, linters and type checks run in Docker, never in a local virtual environment. Windows application control blocks unsigned interpreters, and every computer gets the same result.
 - **024:** npm `overrides` force patched versions of three packages used by the client generator (cross-spawn, js-yaml, semver). Remove them once `@hey-api/openapi-ts` updates its own.
 
+## Phase 1 choices approved on 2026-12-28
+
+Details and reasons are in the [Phase 1 plan](delivery/PHASE-1-PLAN.md).
+
+- **025:** uploads go through the API and images are served from the site's own address.
+- **026:** SeaweedFS in single-container `mini` mode, telemetry off.
+- **027:** Mailpit as the local email catcher.
+- **028:** closed registration through single-use invitation links.
+- **029:** search with PostgreSQL full text, trigrams and `unaccent`.
+- **030:** atlas drawn as SVG from Natural Earth shapes, beside an equivalent list.
+- **Corpus:** twelve countries from the Wikibooks Cookbook (CC BY-SA 4.0), plus the owner's own recipes.
+
 ## Owner decisions still needed
 
 - (Before launch) Product/brand name and final visual identity.
-- (Phase 1) Countries, recipe source and technical choices 025 to 030, proposed in the [Phase 1 plan](delivery/PHASE-1-PLAN.md).
 - (Phase 2) Anthropic budget, exact open-source embedding model and evaluation benchmarks.
 - (Before launch) Opening of registration, production region and hosting.
 - (Phase 3) Exact messaging opt-in policy and retention.
