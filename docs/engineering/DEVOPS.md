@@ -43,18 +43,12 @@ Frontend receives only public configuration. No model keys exposed through Vite 
 
 ## Required developer commands
 
-Actual names can vary, but provide scripts with equivalent functionality and document them in README:
+The README lists the exact commands. Migrations are a startup dependency: `docker compose up --build --wait` applies them before the API and the worker start, so there is no separate migration command. `python scripts/check.py` runs every check. A seed command arrives with the first recipes in Phase 1.
 
-```bash
-cp .env.example .env
-docker compose up --build -d
-docker compose run --rm migrate
-# documented seed command creates synthetic demo content and accounts
-# documented lint/type/unit/integration/e2e commands
-docker compose ps
-docker compose logs -f api worker
-docker compose down
-```
+| File | Role |
+|---|---|
+| compose.yaml | Development stack, with named volumes and hot reload through `docker compose watch` |
+| compose.test.yaml | Isolated stack for checks; its database lives in memory, so it cannot reach development data |
 
 Ensure the first-start ordering works with migrations and healthchecks; if migration is a startup dependency, document the correct single command instead of requiring a redundant migration. Do not provide destructive volume-reset as routine setup. Add explicit test stack commands that cannot target production data.
 

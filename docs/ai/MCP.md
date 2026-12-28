@@ -42,6 +42,16 @@ Start with local stdio for development and authenticated HTTP transport for appr
 
 Optional resource templates: public recipe by ID, cuisine taxonomy. Keep output bounded and structured, preserve origin/source fields. A future pantry tool requires separate consent, identity scoping and an ADR. Do not expose private messages, admin ingestion, arbitrary source fetch, shell, SQL or publication tools in the initial MCP.
 
+### Delivered in Phase 0
+
+The server runs over stdio with one read-only tool, `get_service_status`. It proves the path from an MCP client to the API; the tools above arrive in Phase 2. With the development stack running, a client starts it with:
+
+```bash
+docker compose run --rm -T mcp
+```
+
+The SDK checks no token over stdio: whoever starts the process is trusted. A scoped credential in its environment is therefore required before the first tool that reads private data.
+
 ## Identity and authorization
 
 - MCP server authenticates and validates user/token scopes; actor context is passed to the backend without trusting model-supplied user IDs.
@@ -54,7 +64,7 @@ Optional resource templates: public recipe by ID, cuisine taxonomy. Keep output 
 
 ## Developer MCP for Claude
 
-Configure a project-local .mcp.json after checking the official Playwright MCP installation and pinning a version. Use it to inspect the local site, navigate, capture screenshots and reproduce UX problems. Require explicit permission before opening external or authenticated personal websites. Do not auto-enable arbitrary third-party servers or broad file/system access.
+The project-local .mcp.json starts the version of `@playwright/mcp` pinned in frontend/package.json, with the installed Chrome, no window and a profile kept in memory. Its origin list limits mistakes; it is not a security boundary. Use it to inspect the local site, navigate, capture screenshots and reproduce UX problems. Require explicit permission before opening external or authenticated personal websites. Do not auto-enable arbitrary third-party servers or broad file/system access.
 
 Use the actual versioned Playwright E2E suite under frontend/tests/e2e for reproducible assertions. MCP manual exploration alone is insufficient.
 

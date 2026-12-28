@@ -41,6 +41,9 @@ The owner approved ADR 001 to 017 on 2026-12-28, with the amendments below. Keep
 - **021:** an email catcher runs locally from Phase 1, because F01 verifies addresses.
 - **022:** ESLint 9 no longer receives support. It stays only until eslint-plugin-jsx-a11y accepts ESLint 10.
 
+- **023:** Python tests, linters and type checks run in Docker, never in a local virtual environment. Windows application control blocks unsigned interpreters, and every computer gets the same result.
+- **024:** npm `overrides` force patched versions of three packages used by the client generator (cross-spawn, js-yaml, semver). Remove them once `@hey-api/openapi-ts` updates its own.
+
 ## Owner decisions still needed
 
 - (Before launch) Product/brand name and final visual identity.

@@ -1,6 +1,6 @@
 # Implementation progress
 
-Status: planning pack only. No application code, orchestration, MCP server or tests have been implemented or executed yet.
+Status: the Phase 0 scaffold is built and its checks pass locally. It awaits the owner's review. No product feature (F01 to F26) exists yet.
 
 ## Phases
 
@@ -44,12 +44,12 @@ For each feature, check only after implementation, required tests, docs and acce
 
 ## Latest evidence
 
-- Plan authored; no application repo or running service exists in this delivery.
-- First expected validation: Phase 0 owner approval, then scaffold and test smoke evidence.
+- [Phase 0 report](delivery/reports/2026-12-28-phase-0.md): scope, commands, results and limits.
 
 ## Open issues
 
-- Decisions in DECISIONS.md need owner review.
-- Corpus rights/coverage and actual AI quality cannot be confirmed until implementation and evaluation.
+- The CI workflow has never run on GitHub: no remote repository exists yet.
+- Implementation choices 018 to 024 in DECISIONS.md need the owner's confirmation.
+- Corpus rights and real AI quality cannot be confirmed before Phases 1 and 2.
 
 Archive detailed completed slice reports in docs/delivery/reports/ as separate focused Markdown files rather than growing this tracker indefinitely.
