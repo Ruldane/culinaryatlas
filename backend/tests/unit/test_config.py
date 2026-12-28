@@ -1,0 +1,42 @@
+"""Settings are validated once, at startup."""
+
+import pytest
+from pydantic import ValidationError
+
+from app.core.config import Settings
+
+VALID = {
+    "app_env": "test",
+    "database_url": "postgresql+psycopg://user:pass@db/culinary",
+    "redis_jobs_url": "redis://redis:6379/0",
+}
+
+
+def test_reads_the_environment(monkeypatch: pytest.MonkeyPatch) -> None:
+    for name, value in VALID.items():
+        monkeypatch.setenv(name.upper(), value)
+
+    settings = Settings()
+
+    assert settings.app_env == "test"
+    assert settings.database_url.get_secret_value() == VALID["database_url"]
+
+
+@pytest.mark.parametrize("missing", ["database_url", "redis_jobs_url"])
+def test_refuses_to_start_without_a_required_service(
+    monkeypatch: pytest.MonkeyPatch, missing: str
+) -> None:
+    for name in VALID:
+        monkeypatch.delenv(name.upper(), raising=False)
+
+    with pytest.raises(ValidationError, match=missing):
+        Settings(**{key: value for key, value in VALID.items() if key != missing})
+
+
+def test_refuses_a_database_driver_the_project_does_not_use() -> None:
+    with pytest.raises(ValidationError, match="database_url"):
+        Settings(**VALID | {"database_url": "sqlite:///local.db"})
+
+
+def test_never_prints_credentials() -> None:
+    assert "pass" not in repr(Settings(**VALID))
