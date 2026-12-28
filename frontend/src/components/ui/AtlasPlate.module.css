@@ -1,0 +1,61 @@
+.plate {
+  display: block;
+  block-size: auto;
+  aspect-ratio: 1;
+  /* The needle turns inside the plate, never outside its box. */
+  overflow: hidden;
+}
+
+.china {
+  fill: var(--color-surface);
+  stroke: var(--color-ink);
+  stroke-width: 2.5;
+}
+
+.band {
+  fill: none;
+  stroke: var(--color-accent);
+  stroke-width: 7;
+}
+
+.globe {
+  fill: var(--color-background);
+  stroke: var(--color-ink);
+  stroke-width: 2.5;
+}
+
+.line {
+  fill: none;
+  stroke: var(--color-ink);
+  stroke-width: 1.2;
+}
+
+.needle {
+  fill: var(--color-ink);
+  stroke: var(--color-surface);
+  stroke-width: 2;
+  transform: rotate(38deg);
+  animation: settle 900ms cubic-bezier(0.3, 1.5, 0.5, 1) both;
+}
+
+/* Hides the lines of the plate between the tines. */
+.tines {
+  fill: var(--color-surface);
+  stroke: none;
+}
+
+.blade {
+  fill: var(--color-accent);
+}
+
+.pivot {
+  fill: var(--color-warm);
+  stroke: var(--color-ink);
+}
+
+/* One short entrance, like a compass finding its bearing. */
+@keyframes settle {
+  from {
+    transform: rotate(-20deg);
+  }
+}

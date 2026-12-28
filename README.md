@@ -1,12 +1,61 @@
-# Culinary AI project planning pack
+# Culinary Atlas
 
-This folder contains a modular English-language implementation specification for Claude Code. It is not application source code.
+An AI-first cookbook laid out like an atlas. "Culinary Atlas" is a working title. Phase 0, the technical foundation, is built; no recipe feature exists yet. See [docs/PROGRESS.md](docs/PROGRESS.md).
 
-1. Read [MASTER_PLAN.md](MASTER_PLAN.md).
-2. Keep [AGENTS.md](AGENTS.md) and [CLAUDE.md](CLAUDE.md) at the repository root.
-3. Keep the docs/ reference tree intact.
-4. Start with Phase 0 in [docs/delivery/ROADMAP.md](docs/delivery/ROADMAP.md).
-5. Obtain approval of [docs/DECISIONS.md](docs/DECISIONS.md), then implement and test in small slices.
-6. Maintain [docs/PROGRESS.md](docs/PROGRESS.md).
+## Start
 
-All technical documentation is deliberately split into files of a few hundred lines or less.
+You need Docker with Compose 2.30 or later.
+
+```bash
+cp .env.example .env    # then choose a POSTGRES_PASSWORD
+docker compose up --build --wait
+```
+
+- Site: http://localhost:5180
+- API: http://localhost:8010/docs
+
+Migrations run by themselves before the API starts. Change the ports in `.env` if they are taken.
+
+| Need | Command |
+|---|---|
+| Update containers as files change | `docker compose watch` |
+| Read the logs | `docker compose logs -f api worker` |
+| Stop, and keep the data | `docker compose down` |
+
+## Check
+
+You also need Node 24 and Python 3.13 or later. Python packages stay inside Docker.
+
+```bash
+npm ci --prefix frontend
+npx --prefix frontend playwright install chromium
+python scripts/check.py            # everything, in parallel
+python scripts/check.py --no-e2e   # without the browser tests
+docker compose -f compose.test.yaml --profile e2e down    # stop the test stack
+```
+
+One backend test, for example:
+
+```bash
+docker compose -f compose.test.yaml run --rm --no-deps backend-tools pytest tests/unit/test_config.py
+```
+
+After a change of the API, update the contract and the typed client:
+
+```bash
+docker compose -f compose.test.yaml run --rm --no-deps backend-tools python -m app.openapi_export
+npm run api:generate --prefix frontend
+```
+
+## Find your way
+
+| Folder | Content |
+|---|---|
+| [frontend/](frontend) | React application, and the nginx configuration that serves it |
+| [backend/](backend) | FastAPI application and Celery worker, from one code base |
+| [mcp/](mcp) | MCP server, a client of the API |
+| [contracts/](contracts) | OpenAPI file shared by the backend and the frontend |
+| [scripts/](scripts) | Checks of the whole repository |
+| [docs/](docs) | Specification; start with [MASTER_PLAN.md](MASTER_PLAN.md) |
+
+Rules for contributors and agents are in [AGENTS.md](AGENTS.md).

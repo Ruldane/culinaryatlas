@@ -1,0 +1,117 @@
+# Local development. Start: `docker compose up --build --wait`, with `.env` in place.
+# Add `docker compose watch` in another terminal to update containers as files change.
+name: culinary
+
+x-backend: &backend
+  build: { context: backend, target: production }
+  image: culinary-backend:local
+  environment: &backend-environment
+    APP_ENV: development
+    LOG_LEVEL: ${LOG_LEVEL:-INFO}
+    DATABASE_URL: postgresql+psycopg://culinary:${POSTGRES_PASSWORD:?copy .env.example to .env}@postgres:5432/culinary
+    REDIS_JOBS_URL: redis://redis:6379/0
+  security_opt: ["no-new-privileges:true"]
+  cap_drop: [ALL]
+
+services:
+  postgres:
+    image: pgvector/pgvector:0.8.7-pg18
+    environment:
+      POSTGRES_USER: culinary
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?copy .env.example to .env}
+      POSTGRES_DB: culinary
+    volumes: ["postgres-data:/var/lib/postgresql"]
+    healthcheck:
+      test: [CMD-SHELL, "pg_isready -h 127.0.0.1 -U culinary -d culinary"]
+      interval: 2s
+      timeout: 3s
+      retries: 30
+    restart: unless-stopped
+
+  redis:
+    image: redis:7.4.12-alpine
+    # Jobs must survive a restart, and none may be evicted to make room.
+    command: [redis-server, --appendonly, "yes", --maxmemory-policy, noeviction]
+    volumes: ["redis-data:/data"]
+    healthcheck:
+      test: [CMD, redis-cli, ping]
+      interval: 2s
+      timeout: 3s
+      retries: 30
+    restart: unless-stopped
+
+  # Runs once at each start. The API and the worker wait until it has succeeded.
+  migrate:
+    <<: *backend
+    command: [alembic, upgrade, head]
+    depends_on:
+      postgres: { condition: service_healthy }
+
+  api:
+    <<: *backend
+    command: [uvicorn, app.main:create_app, --factory, --host, 0.0.0.0, --port, "8000", --reload]
+    ports: ["127.0.0.1:${API_PORT:-8010}:8000"]
+    depends_on: &backend-dependencies
+      migrate: { condition: service_completed_successfully }
+      redis: { condition: service_healthy }
+    healthcheck:
+      test: [CMD, python, -c, "import urllib.request as r; r.urlopen('http://127.0.0.1:8000/ready', timeout=5)"]
+      interval: 5s
+      timeout: 8s
+      retries: 12
+    restart: unless-stopped
+    develop:
+      watch:
+        - { action: sync, path: backend/app, target: /workspace/backend/app }
+        - { action: rebuild, path: backend/uv.lock }
+
+  worker:
+    <<: *backend
+    command: [celery, -A, app.worker.main, worker, --concurrency, "2"]
+    depends_on: *backend-dependencies
+    healthcheck:
+      test: [CMD-SHELL, "celery -A app.worker.main inspect ping --destination celery@$$HOSTNAME --timeout 5"]
+      interval: 15s
+      timeout: 12s
+      retries: 5
+      start_period: 20s
+      start_interval: 3s
+    restart: unless-stopped
+    develop:
+      watch:
+        - { action: sync+restart, path: backend/app, target: /workspace/backend/app }
+        - { action: rebuild, path: backend/uv.lock }
+
+  frontend:
+    build: { context: frontend, target: dev }
+    image: culinary-frontend:dev
+    environment:
+      API_PROXY_TARGET: http://api:8000
+    ports: ["127.0.0.1:${WEB_PORT:-5180}:5173"]
+    depends_on:
+      api: { condition: service_healthy }
+    healthcheck:
+      test: [CMD, node, -e, "fetch('http://127.0.0.1:5173/').then(r => process.exit(r.ok ? 0 : 1), () => process.exit(1))"]
+      interval: 3s
+      timeout: 5s
+      retries: 20
+    restart: unless-stopped
+    develop:
+      watch:
+        - { action: sync, path: frontend/src, target: /srv/frontend/src }
+        - { action: sync, path: frontend/public, target: /srv/frontend/public }
+        - { action: rebuild, path: frontend/package-lock.json }
+
+  # An MCP client starts it on demand: docker compose run --rm -T mcp
+  mcp:
+    profiles: [mcp]
+    build: { context: mcp, target: production }
+    image: culinary-mcp:local
+    environment:
+      CULINARY_API_URL: http://api:8000
+    security_opt: ["no-new-privileges:true"]
+    cap_drop: [ALL]
+
+volumes:
+  postgres-data:
+  redis-data:

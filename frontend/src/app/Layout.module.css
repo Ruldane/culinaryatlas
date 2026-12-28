@@ -1,0 +1,50 @@
+.shell {
+  display: grid;
+  grid-template-rows: auto 1fr auto;
+  min-block-size: 100dvb;
+  /* The saffron field of the home page runs behind the header and off the right edge. */
+  overflow-x: clip;
+}
+
+.skip {
+  position: absolute;
+  inset: var(--space-2) auto auto var(--space-2);
+  z-index: 2;
+  padding: var(--space-2) var(--space-4);
+  background: var(--color-ink);
+  color: var(--color-background);
+  transform: translateY(-200%);
+}
+
+.skip:focus {
+  transform: none;
+}
+
+.header,
+.footer {
+  position: relative;
+  z-index: 1;
+  padding: var(--space-5) var(--page-gutter);
+}
+
+.brand {
+  font-family: var(--font-display);
+  font-size: var(--text-lead);
+  text-decoration: none;
+}
+
+.main:focus {
+  outline: none;
+}
+
+.footer {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: var(--space-2) var(--space-6);
+  color: var(--color-muted);
+}
+
+.footer p {
+  margin: 0;
+}

@@ -1,0 +1,103 @@
+# Isolated stack for automated checks. It never reads .env and keeps no data:
+# the database lives in memory and disappears with the container.
+name: culinary-test
+
+x-backend: &backend
+  profiles: [e2e]
+  build: { context: backend, target: production }
+  image: culinary-backend:e2e
+  environment:
+    APP_ENV: development
+    DATABASE_URL: postgresql+psycopg://culinary:test-only@postgres:5432/culinary_e2e
+    REDIS_JOBS_URL: redis://redis:6379/1
+
+services:
+  postgres:
+    image: pgvector/pgvector:0.8.7-pg18
+    environment:
+      POSTGRES_USER: culinary
+      POSTGRES_PASSWORD: test-only
+      POSTGRES_DB: culinary_test
+    tmpfs: [/var/lib/postgresql]
+    healthcheck:
+      test: [CMD-SHELL, "pg_isready -h 127.0.0.1 -U culinary -d culinary_test"]
+      interval: 1s
+      timeout: 3s
+      retries: 30
+
+  redis:
+    image: redis:7.4.12-alpine
+    command: [redis-server, --save, "", --appendonly, "no"]
+    healthcheck:
+      test: [CMD, redis-cli, ping]
+      interval: 1s
+      timeout: 3s
+      retries: 30
+
+  # Runs any backend command: docker compose -f compose.test.yaml run --rm backend-tools pytest
+  backend-tools:
+    profiles: [tools]
+    build: { context: backend, target: dev }
+    image: culinary-backend:dev
+    volumes: [".:/workspace"]
+    environment:
+      MYPY_CACHE_DIR: /tmp/mypy
+      RUFF_CACHE_DIR: /tmp/ruff
+      COVERAGE_FILE: /tmp/coverage
+      TEST_DATABASE_URL: postgresql+psycopg://culinary:test-only@postgres:5432/culinary_test
+      TEST_REDIS_URL: redis://redis:6379/0
+
+  # Same idea for the MCP server: ... run --rm --no-deps mcp-tools pytest
+  mcp-tools:
+    profiles: [tools]
+    build: { context: mcp, target: dev }
+    image: culinary-mcp:dev
+    volumes: [".:/workspace"]
+    environment:
+      MYPY_CACHE_DIR: /tmp/mypy
+      RUFF_CACHE_DIR: /tmp/ruff
+
+  # The production images, for Playwright: docker compose -f compose.test.yaml --profile e2e up
+  # A second database, because the integration tests drop the schema of theirs.
+  create-database:
+    profiles: [e2e]
+    image: pgvector/pgvector:0.8.7-pg18
+    environment: { PGPASSWORD: test-only }
+    entrypoint: [sh, -c]
+    command:
+      - >-
+        psql -h postgres -U culinary -d culinary_test -tAc
+        "SELECT 1 FROM pg_database WHERE datname = 'culinary_e2e'" | grep -q 1
+        || createdb -h postgres -U culinary culinary_e2e
+    depends_on:
+      postgres: { condition: service_healthy }
+
+  migrate:
+    <<: *backend
+    command: [alembic, upgrade, head]
+    depends_on:
+      create-database: { condition: service_completed_successfully }
+
+  api:
+    <<: *backend
+    depends_on:
+      migrate: { condition: service_completed_successfully }
+      redis: { condition: service_healthy }
+    healthcheck:
+      test: [CMD, python, -c, "import urllib.request as r; r.urlopen('http://127.0.0.1:8000/ready', timeout=5)"]
+      interval: 1s
+      timeout: 5s
+      retries: 30
+
+  web:
+    profiles: [e2e]
+    build: { context: frontend, target: production }
+    image: culinary-web:e2e
+    ports: ["127.0.0.1:${E2E_PORT:-5181}:8080"]
+    depends_on:
+      api: { condition: service_healthy }
+    healthcheck:
+      test: [CMD, wget, -qO-, "http://127.0.0.1:8080/health"]
+      interval: 1s
+      timeout: 5s
+      retries: 30

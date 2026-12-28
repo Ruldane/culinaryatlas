@@ -47,6 +47,18 @@ U = unit; I = integration/API; C = frontend component; E = Playwright end-to-end
 | F25 | U/I/C/E/Q | Ranking, preference changes, opt-out, private scope, cold start and explainability |
 | F26 | U/I | MCP discovery/tool call, scoped auth, no source hallucination, denied tool, bad schema, timeout |
 
+## Phase 0 foundation coverage
+
+| Behavior | Tests |
+|---|---|
+| Settings, readiness, logs, worker safety | backend/tests/unit |
+| Probes, error envelope, request ID, contract drift | backend/tests/api |
+| Migrations both ways and concurrent, real worker job | backend/tests/integration |
+| Home, not found, crash, service states, contrast, globe | frontend/src/**/*.test.ts(x) |
+| Full stack, keyboard, axe, overflow, reduced motion, headers | frontend/tests/e2e |
+| Tool list, results, failures, stdio transport | mcp/tests |
+| File-size gate | scripts/tests |
+
 ## Playwright implementation
 
 - Tests grouped by domain: auth, atlas, recipes, assistant, studio, community, messaging, household, administration.

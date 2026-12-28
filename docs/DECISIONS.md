@@ -1,35 +1,55 @@
 # Architecture decision log
 
-All decisions below are proposed defaults, not final approvals. Claude must review them with the owner in Phase 0. Keep completed ADRs in docs/architecture/adr/ as separate small files if needed; this index stays concise.
+The owner approved ADR 001 to 017 on 2026-12-28, with the amendments below, and confirmed 018 to 024 the same day at the Phase 0 gate. Keep completed ADRs in docs/architecture/adr/ as separate small files if needed; this index stays concise.
 
-| ADR | Proposed decision | Reason / alternative | Status |
+| ADR | Decision | Reason / alternative | Status |
 |---|---|---|---|
-| 001 | React + TypeScript + Vite | React required; Vite for independent SPA build | Proposed |
-| 002 | FastAPI + Python modular monolith | Required stack; less complexity than immediate microservices | Proposed |
-| 003 | PostgreSQL + pgvector + FTS | One transactional source of truth and hybrid RAG; dedicated search later if measured need | Proposed |
-| 004 | Celery + Redis, isolated job/cache namespaces | Durable background processing with idempotent jobs; consider simpler queue if justified | Proposed |
-| 005 | S3-compatible media storage | Local Docker and deployable abstraction; approve exact implementation and licensing | Proposed |
-| 006 | Cookie sessions + CSRF; scoped MCP tokens | Browser security and separate client identity; confirm login/email provider and recovery | Proposed |
-| 007 | Typed workflow orchestration instead of autonomous multi-agent swarm | Predictable costs, security, testability; evaluate framework only if warranted | Proposed |
-| 008 | Generation and embedding adapters | Choose approved model API/local embeddings independently; benchmark cost and multilingual relevance | Proposed |
-| 009 | Product MCP + developer Playwright MCP | User requires MCP; controlled product access and visual dev workflow | Proposed |
-| 010 | English project and initial UI, localization-ready | Owner preference; possible translations later | Proposed |
-| 011 | Living Culinary Atlas visual concept | Distinct original design; confirm tokens and motion with owner | Proposed |
-| 012 | Follower + recipient policy for DMs, text-only initially | Prevent harassment; confirm unfollow/history policy | Proposed |
-| 013 | Original/licensed corpus + review and provenance | Avoid unauthorized copying and untraceable generated claims | Proposed |
-| 014 | ≤280 source lines / ≤250 Markdown lines | Small focused files; documented generated exceptions | Proposed |
-| 015 | Full test matrix and owner phase gates | Reliable incremental implementation, transparent validation | Proposed |
-| 016 | No mandatory paid non-AI services for local MVP | Minimize operational cost; external provider or production hosting needs approval | Proposed |
-| 017 | Polling initially for messaging, real-time later | Simpler reliable MVP; evaluate UX need | Proposed |
+| 001 | React + TypeScript + Vite | React required; Vite for independent SPA build | Accepted |
+| 002 | FastAPI + Python modular monolith | Required stack; less complexity than immediate microservices | Accepted |
+| 003 | PostgreSQL + pgvector + FTS | One transactional source of truth and hybrid RAG; dedicated search later if measured need | Accepted |
+| 004 | Celery + Redis, isolated job/cache namespaces | Durable background processing with idempotent jobs; consider simpler queue if justified | Accepted |
+| 005 | S3-compatible media storage | Local Docker and deployable abstraction; approve exact implementation and licensing | Accepted |
+| 006 | Cookie sessions + CSRF; scoped MCP tokens | Browser security and separate client identity; confirm login/email provider and recovery | Accepted |
+| 007 | Typed workflow orchestration instead of autonomous multi-agent swarm | Predictable costs, security, testability; evaluate framework only if warranted | Accepted |
+| 008 | Generation and embedding adapters | Choose approved model API/local embeddings independently; benchmark cost and multilingual relevance | Accepted |
+| 009 | Product MCP + developer Playwright MCP | User requires MCP; controlled product access and visual dev workflow | Accepted |
+| 010 | English project and initial UI, localization-ready | Owner preference; possible translations later | Accepted |
+| 011 | Living Culinary Atlas visual concept | Distinct original design; confirm tokens and motion with owner | Accepted |
+| 012 | Follower + recipient policy for DMs, text-only initially | Prevent harassment; confirm unfollow/history policy | Accepted |
+| 013 | Original/licensed corpus + review and provenance | Avoid unauthorized copying and untraceable generated claims | Accepted |
+| 014 | ≤280 source lines / ≤250 Markdown lines | Small focused files; documented generated exceptions | Accepted |
+| 015 | Full test matrix and owner phase gates | Reliable incremental implementation, transparent validation | Accepted |
+| 016 | No mandatory paid non-AI services for local MVP | Minimize operational cost; external provider or production hosting needs approval | Accepted |
+| 017 | Polling initially for messaging, real-time later | Simpler reliable MVP; evaluate UX need | Accepted |
+| 018 | CSS Modules with design tokens, no Tailwind | SYSTEM.md allowed an equivalent; the editorial layouts are bespoke and one less tool is needed | Accepted |
+
+## Amendments approved on 2026-12-28
+
+- **004:** assistant runs execute in the worker and the API relays progress; one general `outbox` table.
+- **005:** SeaweedFS (Apache 2.0) replaces MinIO, whose repository is archived and whose Docker Hub image is gone. Added in Phase 1.
+- **006:** database tables for scoped API tokens and email tokens. The MCP server stays local over stdio, where the SDK applies no token check, so its credential comes from its environment.
+- **008:** provider choice, embedding model and budget are decided in Phase 2. Until then only fakes run.
+- **011:** saffron is a fill, never text; a darker border outlines controls.
+- **012, 013:** administrator approval before publication and closed registration until F17 is delivered; saved exclusions move to Phase 2.
+- **Versions:** TypeScript 6.0 and ESLint 9, because typescript-eslint stops below TypeScript 6.1 and eslint-plugin-jsx-a11y stops at ESLint 9. Review when both support newer releases.
+
+## Implementation choices confirmed at the Phase 0 gate
+
+- **018:** CSS Modules instead of Tailwind.
+- **019:** synchronous domain code (SQLAlchemy sessions, FastAPI thread pool), because Celery tasks are synchronous and both processes share the same services.
+- **020:** one browser origin: the web server forwards API paths, so session cookies need no cross-origin rules.
+- **021:** an email catcher runs locally from Phase 1, because F01 verifies addresses.
+- **022:** ESLint 9 no longer receives support. It stays only until eslint-plugin-jsx-a11y accepts ESLint 10.
+- **023:** Python tests, linters and type checks run in Docker, never in a local virtual environment. Windows application control blocks unsigned interpreters, and every computer gets the same result.
+- **024:** npm `overrides` force patched versions of three packages used by the client generator (cross-spawn, js-yaml, semver). Remove them once `@hey-api/openapi-ts` updates its own.
 
 ## Owner decisions still needed
 
-- Product/brand name and final visual identity.
-- Initial corpus countries, recipe counts, available licensed datasets and partner permissions.
-- AI provider, embedding model, budget and evaluation benchmarks.
-- Public registration/moderation model and production deployment region/hosting.
-- Exact messaging opt-in policy and retention.
-- Initial MVP boundary: whether advanced household features belong in first launch.
+- (Before launch) Product/brand name and final visual identity.
+- (Phase 1) Initial corpus countries, recipe counts, available licensed datasets and partner permissions.
+- (Phase 2) AI provider, embedding model, budget and evaluation benchmarks.
+- (Before launch) Opening of registration, production region and hosting.
+- (Phase 3) Exact messaging opt-in policy and retention.
 
 ## ADR template
 

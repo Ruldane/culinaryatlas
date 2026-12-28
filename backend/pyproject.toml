@@ -1,0 +1,65 @@
+[project]
+name = "culinary-backend"
+version = "0.1.0"
+description = "FastAPI application and Celery worker of the culinary platform"
+requires-python = ">=3.13,<3.14"
+dependencies = [
+  "alembic>=1.20.1,<2",
+  "celery[redis]>=5.7,<6",
+  "fastapi>=0.169,<0.170",
+  "psycopg[binary]>=3.2,<4",
+  "pydantic-settings>=2.10,<3",
+  "redis>=8,<9",
+  "sqlalchemy>=2.1,<2.2",
+  "uvicorn[standard]>=0.38,<1",
+]
+
+[dependency-groups]
+dev = [
+  "httpx2>=2.10,<3",
+  "mypy>=2.5,<3",
+  "pytest>=9.2,<10",
+  "pytest-cov>=7,<8",
+  "ruff>=0.17,<0.18",
+]
+
+[tool.uv]
+package = false
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+addopts = "-ra --strict-markers -p no:cacheprovider"
+filterwarnings = ["error"]
+markers = ["integration: needs the PostgreSQL and Redis of compose.test.yaml"]
+
+[tool.coverage.run]
+source = ["app"]
+branch = true
+
+[tool.ruff]
+line-length = 100
+target-version = "py313"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "N", "B", "UP", "S", "C4", "SIM", "RUF", "ANN", "PT", "D1"]
+ignore = ["D107"]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/**" = ["S101", "D1"]
+"alembic/versions/**" = ["D1"]
+
+[tool.mypy]
+python_version = "3.13"
+strict = true
+packages = ["app"]
+plugins = ["pydantic.mypy"]
+
+[[tool.mypy.overrides]]
+module = ["celery.*"]
+ignore_missing_imports = true
+
+# Celery has no type information, so its decorator hides the type of the jobs.
+[[tool.mypy.overrides]]
+module = ["app.worker.tasks"]
+disallow_untyped_decorators = false

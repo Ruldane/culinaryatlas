@@ -1,6 +1,6 @@
 # Culinary AI Platform — Master Implementation Plan
 
-**Status:** Proposed architecture, awaiting owner approval before implementation  
+**Status:** Architecture approved on 2026-12-28 with the amendments in [docs/DECISIONS.md](docs/DECISIONS.md)  
 **Audience:** Claude Code or another implementation agent  
 **Language:** English for the entire project, including UI defaults, source code, comments, commits, tests, documentation and prompts.
 

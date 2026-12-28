@@ -20,6 +20,8 @@ Features: F01–F08.
 - Auth/profile and role model.
 - Recipe domain/versioning, ingredients, taxonomy and original seed corpus.
 - Home, world atlas, browse/filter/search, recipe details, portion scaling and cooking mode.
+- Closed registration, and administrator approval before a recipe becomes public, until Phase 3 moderation exists.
+- Local email catcher (needed by F01) and SeaweedFS media storage (needed by F06).
 - Creator studio, media upload, drafts/publish, list/favorites/collections.
 - Authorized ingestion staging, review, deduplication, source metadata, job status and retraction.
 - Responsive and accessible screen designs; original/authorized imagery.
@@ -31,6 +33,7 @@ Features: F01–F08.
 Features: F09–F12, F26.
 
 - Build versioned chunk/embedding pipeline, lexical/vector search, ranking, filters and citations.
+- Bring forward the exclusions and allergens part of F20, so the assistant applies saved exclusions from its first release.
 - Implement bounded intent router, recipe discovery and ingredient matching.
 - Add validated original generation, substitutions, appliance adaptation and quality/safety checks.
 - Assistant UI with streaming/status, no-match, explicit origin and save-as-draft action.

@@ -61,6 +61,10 @@ Represent countries with stable ISO codes where applicable and separate regions/
 - Moderation policy covers spam, harassment, unsafe advice, impersonation, privacy and infringements.
 - Prominently distinguish user-authored, verified/curated, imported and AI-generated recipes.
 
+## First release boundary
+
+The first release covers Phases 1 and 2 with closed registration. Until moderation (F17) exists, an administrator approves every recipe before it becomes public. Community features follow.
+
 ## Explicit non-goals for first release
 
 No payments, advertising marketplace, grocery delivery integration, unrestricted web scraping, full social-media clone, native mobile app or nutrition/medical diagnosis engine. Do not implement all P2 items before validating core adoption.

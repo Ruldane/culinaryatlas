@@ -6,11 +6,11 @@
 |---|---|
 | Frontend | React, TypeScript, Vite, React Router |
 | Server state/forms | TanStack Query, React Hook Form, Zod |
-| UI/motion | CSS design tokens, Tailwind CSS or equivalent, accessible primitives, Motion |
+| UI/motion | CSS design tokens and CSS Modules (ADR 018), accessible primitives, Motion when a feature needs it |
 | Backend | FastAPI, Python, Pydantic, SQLAlchemy 2, Alembic |
 | Database | PostgreSQL, pgvector, full-text search, trigram indexes |
 | Background jobs | Celery + Redis (queue and cache namespaces separated) |
-| Media | S3-compatible storage, local MinIO or approved equivalent |
+| Media | S3-compatible storage, SeaweedFS locally (from Phase 1, ADR 005) |
 | AI | Typed provider interfaces, OpenAI/Anthropic option, configurable embedding adapter |
 | MCP | Python MCP SDK, separate entry point and transport |
 | Test | pytest, HTTPX, React Testing Library, Vitest, MSW, Playwright, axe |
@@ -108,6 +108,13 @@ Use dependency inversion at meaningful boundaries (repository, model provider, s
 ```
 
 Create modules only when their phase needs them; avoid empty speculative boilerplate. Each feature can own components/hooks/api/types/tests in frontend and routes/schemas/service/repository/models in backend as appropriate. Split larger modules by use case.
+
+## Execution model (ADR 004)
+
+- Domain code and SQLAlchemy sessions are synchronous. FastAPI runs those handlers in its thread pool and Celery runs the same services, so one implementation serves both processes.
+- Long work, including every assistant run, executes in the worker. The API stores the run, returns 202 and relays recorded events to the browser, so a dropped connection loses nothing.
+- Work that must follow a database change is written to the `outbox` table in the same transaction, then dispatched to Celery.
+- The browser sees one origin. The web server forwards API paths to FastAPI, so the session cookie needs no cross-origin rules.
 
 ## Example request flow
 
