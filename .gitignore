@@ -1,1 +1,31 @@
+# Local secrets and overrides
+.env
+.env.*
+!.env.example
+
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Node
+node_modules/
+dist/
+*.tsbuildinfo
+coverage/
+test-results/
+playwright-report/
+.playwright-mcp/
+
+# Tools and system files
+.claude/settings.local.json
+.DS_Store
+Thumbs.db
+
+# Original archive of the planning pack, already unpacked in docs/
 CULINARY_AI_PROJECT_PLAN.zip

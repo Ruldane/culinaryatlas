@@ -31,7 +31,7 @@ Prefer semantically meaningful recipe-level chunks instead of arbitrary fixed to
 - Appliance/variation notes where provided.
 - Provenance: source IDs and version references retained as metadata.
 
-Chunk metadata includes recipe version, publication status, owner/visibility scope, language, taxonomy, times, equipment, ingredient identifiers and content origin. Select chunk sizes empirically; store embedding model identity and index version.
+Publication status and owner scope are read from the recipe tables at query time through a join, never copied to the chunk, so hiding a recipe takes effect at once. Chunk metadata includes recipe version, language, taxonomy, times, equipment, ingredient identifiers and content origin. Select chunk sizes empirically; store embedding model identity and index version.
 
 ## Query pipeline
 
@@ -55,6 +55,7 @@ Hard constraints (e.g. allergy/exclusion, privacy, published status) must not be
 
 ## Retrieval ranking
 
+- Start with exact vector search, without an approximate index. It keeps full recall when hard filters are strict; add an HNSW index only when measured latency requires it.
 - Match title and ingredient terms lexically; normalize synonyms and singular/plural forms.
 - Retrieve semantically similar recipes through vector search.
 - Fuse result sets; prioritize ingredient coverage, fewer missing essentials, relevance, and validated constraints.

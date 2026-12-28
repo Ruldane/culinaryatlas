@@ -19,9 +19,12 @@ Working visual concept, not a final brand name. Design should feel like an illus
 | surface | #FFFDF8 |
 | ink | #20362B |
 | accent | #B84B2A |
-| warm accent | #E2A933 |
+| warm accent | #E2A933 (fills only, with ink text) |
 | muted text | #58655B |
-| border | #E2D9CB |
+| border | #E2D9CB (decorative lines only) |
+| control border | #7D8A80 (inputs and controls) |
+
+Measured contrast on the background: ink 12.0, muted text 5.7, accent 4.8, control border 3.3, warm accent 2.0, border 1.3. Text needs 4.5 and control outlines need 3.0. Ink on the warm accent reaches 6.1. A unit test keeps these ratios in place.
 
 Use CSS custom properties / design tokens for colors, typography, spacing, radii, shadows and motion. Choose licensed or locally bundled fonts with readable system fallbacks. Do not rely on color alone for meaning.
 

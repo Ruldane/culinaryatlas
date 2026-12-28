@@ -9,10 +9,10 @@
 | worker | Celery worker using same backend image with distinct entry point |
 | postgres | PostgreSQL with pgvector extension |
 | redis | Jobs/cache (separate logical namespace or instance as appropriate) |
-| media | S3-compatible local object store |
+| media | SeaweedFS, S3-compatible local object store (from Phase 1) |
 | migrate | One-shot migration service with controlled startup |
 | mcp | Optional local controlled MCP server (profile) |
-| mail | Optional local email catcher (profile) |
+| mail | Local email catcher, required from Phase 1 because F01 verifies addresses |
 | test-runner | Isolated E2E/CI execution profile if appropriate |
 
 Only publish frontend/local API entry ports; keep database, cache and storage administration internal by default. Local developer overrides can expose explicitly selected ports. Use named volumes for persistent DB/media, healthchecks, dependency readiness, restart policies and pinned image versions. Do not assume service start order implies readiness.
