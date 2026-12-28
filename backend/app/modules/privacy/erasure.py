@@ -14,6 +14,7 @@ from app.modules.media.models import MediaAsset
 from app.modules.media.service import remove_assets
 from app.modules.moderation.models import Appeal, ModerationAction, Report
 from app.modules.outbox.service import enqueue
+from app.modules.privacy.models import ErasedAccount
 from app.modules.studio.models import RecipeDraft
 from app.modules.studio.service import delete_recipe
 
@@ -43,9 +44,12 @@ def erase(db: Session, user_id: UUID) -> bool:
     db.flush()
     # The rest follows through the foreign keys.
     found = db.execute(delete(User).where(User.id == user_id).returning(User.id)).first()
-    # The number alone names nobody once the row is gone. The operator needs it after a restore.
+    if found is None:
+        return False
+    # The number alone names nobody once the row is gone.
+    db.merge(ErasedAccount(user_id=user_id))
     logger.info("Account %s is erased", user_id)
-    return found is not None
+    return True
 
 
 def _refuse_last_administrator(db: Session) -> None:

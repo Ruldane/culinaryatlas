@@ -1,6 +1,6 @@
 # Culinary Atlas
 
-An AI-first cookbook laid out like an atlas. "Culinary Atlas" is a working title. Phase 1, the recipe catalog, is in progress. See [docs/PROGRESS.md](docs/PROGRESS.md).
+An AI-first cookbook laid out like an atlas. "Culinary Atlas" is a working title. Everything runs on one computer; nothing is online yet. State of the work: [docs/PROGRESS.md](docs/PROGRESS.md).
 
 ## Start
 
@@ -22,6 +22,8 @@ Migrations run by themselves before the API starts, and add sample recipes that 
 | Update containers as files change | `docker compose watch` |
 | Invite yourself as administrator | `docker compose exec api python -m app.manage invite --administrator` |
 | Invite a member | the same without `--administrator`, or the Invitations page |
+| See what waits or failed | `docker compose exec api python -m app.manage status`, or `/admin/status` |
+| Turn the assistant on | put `ANTHROPIC_API_KEY` in `.env`, then start again ([ASSISTANT](docs/ai/ASSISTANT.md)) |
 | Read the logs | `docker compose logs -f api worker` |
 | Stop, and keep the data | `docker compose down` |
 
@@ -50,6 +52,14 @@ docker compose -f compose.test.yaml run --rm --no-deps backend-tools python -m a
 npm run api:generate --prefix frontend
 ```
 
+## Put it online
+
+Read [OPERATIONS](docs/engineering/OPERATIONS.md). Before that, rehearse on your computer. The script starts the production site under another name, destroys it, restores it, and removes what it made:
+
+```bash
+python scripts/rehearse_production.py
+```
+
 ## Find your way
 
 | Folder | Content |
@@ -58,7 +68,8 @@ npm run api:generate --prefix frontend
 | [backend/](backend) | FastAPI application and Celery worker, from one code base |
 | [mcp/](mcp) | MCP server, a client of the API |
 | [contracts/](contracts) | OpenAPI file shared by the backend and the frontend |
-| [scripts/](scripts) | Checks of the whole repository |
+| [deploy/](deploy) | Configuration of the production door |
+| [scripts/](scripts) | Checks, backups and the rehearsal |
 | [docs/](docs) | Specification; start with [MASTER_PLAN.md](MASTER_PLAN.md) |
 
 Rules for contributors and agents are in [AGENTS.md](AGENTS.md).

@@ -2,6 +2,7 @@
 .env
 .env.*
 !.env.example
+!.env.production.example
 
 # Python
 .venv/
@@ -29,3 +30,6 @@ Thumbs.db
 
 # Original archive of the planning pack, already unpacked in docs/
 CULINARY_AI_PROJECT_PLAN.zip
+
+# Backups hold the words of real people
+backups/

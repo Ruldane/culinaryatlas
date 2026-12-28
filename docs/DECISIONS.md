@@ -67,6 +67,7 @@ The owner lifted the phase gates and asked for the whole project to be built, wi
 
 - **032:** `cryptography` encrypts the secrets of the second factor, with the key `APP_SECRET_KEY`. The codes themselves need the standard library only.
 - **033:** `qrcode.react` draws the QR code in the page, so the secret never goes to another service.
+- **034:** Caddy 2.11 in front of the production site, for certificates and HTTPS.
 
 ## Search by meaning (Phase 2)
 

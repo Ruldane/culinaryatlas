@@ -7,7 +7,7 @@ from app.core.config import Settings
 
 VALID = {
     "app_env": "test",
-    "database_url": "postgresql+psycopg://user:pass@db/culinary",
+    "database_url": "postgresql+psycopg://user:hidden-word@db/culinary",
     "redis_jobs_url": "redis://redis:6379/0",
     "app_base_url": "http://localhost:5180",
     "smtp_host": "mail",
@@ -56,6 +56,7 @@ def test_refuses_an_address_that_no_browser_would_send(address: str) -> None:
         ({"app_base_url": "https://site.example", "rate_limit_multiplier": 50}, "multiplier"),
         ({"app_base_url": "https://site.example", "admin_second_factor": False}, "second_factor"),
         ({"app_base_url": "https://site.example"}, "app_secret_key"),
+        ({"app_base_url": "https://site.example", "app_secret_key": "x" * 32}, "smtp_security"),
     ],
 )
 def test_production_refuses_the_settings_of_a_developer(
@@ -66,4 +67,4 @@ def test_production_refuses_the_settings_of_a_developer(
 
 
 def test_never_prints_credentials() -> None:
-    assert "pass" not in repr(Settings(**VALID))
+    assert "hidden-word" not in repr(Settings(**VALID))

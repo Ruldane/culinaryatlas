@@ -1,5 +1,6 @@
 """What the commands of the operator do. `manage.py` reads their arguments."""
 
+import sys
 from argparse import Namespace
 from collections.abc import Callable, Iterator
 from contextlib import contextmanager
@@ -24,8 +25,10 @@ from app.modules.accounts.models import Role, User
 from app.modules.catalog.samples import load_samples
 from app.modules.catalog.search_index import ask_for_vectors, index_recipes
 from app.modules.imports.service import request_imports
+from app.modules.operations.files import read_archive, write_archive
 from app.modules.operations.status import read_status
 from app.modules.privacy.erasure import erase
+from app.modules.privacy.models import ErasedAccount
 
 Command = Callable[[Settings, Namespace], None]
 
@@ -111,6 +114,26 @@ def erase_account(settings: Settings, options: Namespace) -> None:
     with _change(settings) as db:
         for user_id in options.ids:
             print(f"{user_id}: {'erased' if erase(db, UUID(user_id)) else 'not here'}")
+
+
+def list_erased(settings: Settings, _: Namespace) -> None:
+    """Print the numbers of the accounts that a backup could bring back."""
+    with open_sessions(settings) as factory, factory() as db:
+        for number in db.scalars(select(ErasedAccount.user_id).order_by(ErasedAccount.erased_at)):
+            print(number)
+
+
+def export_files(settings: Settings, _: Namespace) -> None:
+    """Write the photos on the standard output."""
+    count = write_archive(FileStore(settings), sys.stdout.buffer)
+    print(f"{count} photos", file=sys.stderr)
+
+
+def import_files(settings: Settings, _: Namespace) -> None:
+    """Read the photos from the standard input."""
+    store = FileStore(settings)
+    store.prepare()
+    print(f"{read_archive(store, sys.stdin.buffer)} photos")
 
 
 def status(settings: Settings, _: Namespace) -> None:

@@ -11,6 +11,7 @@ Use UUID primary keys for domain objects, UTC timestamps, foreign keys, transact
 | sessions | token_hash, user_id, expiry; signing out deletes the row |
 | second_factors | user_id, secret (encrypted with `APP_SECRET_KEY`), confirmed, last_step (no code works twice), recovery_hashes |
 | email_tokens | token_hash, user_id, purpose (verify, recover), expiry; deleted when used or replaced |
+| erased_accounts | user_id, erased_at; the numbers of deleted accounts, kept 60 days because backups live 30 |
 | invitations | token_hash, role, created_by, expiry, used_at, used_by; one link opens one account |
 | outbox | kind, payload, attempts, available_at, failed_at, last_error; written with the change it follows |
 | api_tokens | token_hash, user_id, name, scopes, expiry, last_used_at; revoking deletes the row |
@@ -96,7 +97,7 @@ Do not retain raw third-party page text if rights do not permit it. Use versione
 | Costs of the model, without words | 400 days |
 | Background work that was given up, unused invitations | 30 days |
 
-Deleting an account removes its rows, its recipes and its files. Decisions of moderation stay without a name and without the words. The log keeps the number of the account, so that `erase-account` can repeat the deletion after a backup is restored. `test_export.py` fails when a new table names a person and is neither exported nor explained.
+Deleting an account removes its rows, its recipes and its files. Decisions of moderation stay without a name and without the words. The number of the account stays for 60 days, so that the deletion is repeated after a backup is restored. `test_export.py` fails when a new table names a person and is neither exported nor explained.
 
 ## Integrity and lifecycle
 

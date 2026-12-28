@@ -16,6 +16,7 @@ from app.modules.moderation import models as moderation
 from app.modules.notifications import models as notifications
 from app.modules.outbox import models as outbox
 from app.modules.planning import models as planning
+from app.modules.privacy import models as privacy
 from app.modules.studio import models as studio
 
 __all__ = [
@@ -33,6 +34,7 @@ __all__ = [
     "outbox",
     "photos",
     "planning",
+    "privacy",
     "retrieval",
     "studio",
     "translation",

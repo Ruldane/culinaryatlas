@@ -1,0 +1,20 @@
+# Added to compose.production.yaml by scripts/rehearse_production.py, never on a server.
+# A mail server that asks for encryption and a password, as a real one does.
+services:
+  mail:
+    image: axllent/mailpit:v1.35.1
+    environment:
+      MP_DISABLE_VERSION_CHECK: "true"
+      MP_SMTP_AUTH: "site:${SMTP_PASSWORD:?}"
+      MP_SMTP_REQUIRE_STARTTLS: "true"
+      MP_SMTP_TLS_CERT: /certificates/mail.crt
+      MP_SMTP_TLS_KEY: /certificates/mail.key
+    volumes: ["${REHEARSAL_FOLDER:?}:/certificates:ro"]
+    ports: ["127.0.0.1:8545:8025"]
+    networks: [data, outside]
+
+  worker:
+    environment:
+      # The only certificate that the worker trusts here. On a server, the usual ones apply.
+      SSL_CERT_FILE: /certificates/mail.crt
+    volumes: ["${REHEARSAL_FOLDER:?}/mail.crt:/certificates/mail.crt:ro"]

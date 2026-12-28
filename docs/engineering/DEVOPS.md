@@ -29,25 +29,19 @@ Only publish frontend/local API entry ports; keep database, cache and storage ad
 
 ## Environment configuration
 
-.env.example contains documented, safe placeholders only. Separate compose defaults from secrets. Suggested keys:
-- APP_ENV, APP_BASE_URL, LOG_LEVEL
-- DATABASE_URL, REDIS_URL
-- SESSION_SECRET, CSRF_SECRET, ALLOWED_ORIGINS
-- STORAGE_URL, STORAGE_BUCKET, STORAGE_ACCESS_KEY, STORAGE_SECRET_KEY
-- AI_PROVIDER, AI_MODEL, EMBEDDING_PROVIDER, EMBEDDING_MODEL, MODEL_BUDGET
-- Provider API key(s), optional in mock mode
-- MCP API endpoint and scoped credential (only when enabled)
-- SMTP configuration when needed
+`.env.example` (development) and `.env.production.example` list every key with a comment. `backend/app/core/config.py` checks them at startup, and refuses in production: plain HTTP, email without encryption, a short `APP_SECRET_KEY`, fake providers, looser limits, or administrators without a second factor.
 
 Frontend receives only public configuration. No model keys exposed through Vite environment variables. Provider choice and model settings can be configured through backend settings; future admin UI may manage non-secret options but secret changes require privileged handling.
 
 ## Required developer commands
 
-The README lists the exact commands. Migrations are a startup dependency: `docker compose up --build --wait` applies them before the API and the worker start, so there is no separate migration command. `python scripts/check.py` runs every check. A seed command arrives with the first recipes in Phase 1.
+The README lists the exact commands. Migrations are a startup dependency: `docker compose up --build --wait` applies them before the API and the worker start, so there is no separate migration command. `python scripts/check.py` runs every check.
 
 | File | Role |
 |---|---|
 | compose.yaml | Development stack, with named volumes and hot reload through `docker compose watch` |
+| compose.production.yaml | The site for real people: [OPERATIONS](OPERATIONS.md) |
+| compose.rehearsal.yaml | A mail server for `scripts/rehearse_production.py`, which starts the production stack here, destroys it and restores it |
 | compose.test.yaml | Isolated stack for checks; its database lives in memory, so it cannot reach development data |
 
 Ensure the first-start ordering works with migrations and healthchecks; if migration is a startup dependency, document the correct single command instead of requiring a redundant migration. Do not provide destructive volume-reset as routine setup. Add explicit test stack commands that cannot target production data.
@@ -68,6 +62,6 @@ Use separate CI jobs with caches where helpful, explicit timeouts and job logs. 
 
 ## Observability and operations
 
-Structured logs with correlation/request/job IDs, traces around retrieval/model calls, counters for errors, token use, latency, queue depth, retries and ingestion stage. Provide a small administrator dashboard or documented metrics endpoint protected by role. Define baseline SLOs after measurement.
+As built: logs in JSON with a request identifier and never the words of people; `/admin/status` and `app.manage status` for the queue, failures, costs of the model and missing vectors. There are no traces and no history of measures: the monitoring of the host does that part.
 
-Database backups, media backup policy, restore test, migration rollback/forward strategy and deployment rollback. Protect production secrets and establish alerting and incident/takedown handling before launch.
+Backups, restore, deployment, going back and incidents: [OPERATIONS](OPERATIONS.md).

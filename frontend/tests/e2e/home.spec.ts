@@ -30,7 +30,9 @@ test('the first Tab reaches the link that skips to the content', async ({ page }
   await expect(page.getByRole('main')).toBeFocused();
 });
 
-for (const path of ['/', '/atlas', '/atlas/JP', '/atlas/IS', '/recipes', '/no/such/page']) {
+const PAGES = ['/', '/atlas', '/atlas/JP', '/atlas/IS', '/recipes', '/privacy', '/rules'];
+
+for (const path of [...PAGES, '/no/such/page']) {
   test(`axe finds no accessibility problem on ${path}`, async ({ page }) => {
     await page.goto(path);
     await expect(page.getByRole('contentinfo').getByRole('status')).toHaveText('Service online');

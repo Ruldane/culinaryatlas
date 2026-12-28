@@ -1,0 +1,39 @@
+# The only door of the site. Certificates are asked for and renewed by Caddy.
+# For localhost, Caddy signs one itself: that is how the rehearsal works.
+{
+	admin off
+	email {$OPERATOR_EMAIL:operator@localhost}
+	servers {
+		timeouts {
+			read_header 10s
+			read_body 60s
+			idle 2m
+		}
+	}
+}
+
+{$SITE_HOST:localhost} {
+	encode zstd gzip
+	header {
+		Strict-Transport-Security "max-age=31536000"
+		?X-Content-Type-Options "nosniff"
+		-Server
+		-Via
+	}
+	request_body {
+		max_size 11MB
+	}
+
+	# Straight to the API, so that it sees the address that Caddy saw. Caddy ignores the
+	# X-Forwarded-For of visitors, and nobody else can reach the API.
+	@api path /api/* /health /ready
+	handle @api {
+		reverse_proxy api:8000 {
+			# Answers are sent as they come.
+			flush_interval -1
+		}
+	}
+	handle {
+		reverse_proxy web:8080
+	}
+}

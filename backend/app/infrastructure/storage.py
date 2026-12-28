@@ -1,5 +1,6 @@
 """Files in an S3-compatible store. The browser never talks to it."""
 
+from collections.abc import Iterator
 from typing import Any
 
 import boto3
@@ -53,6 +54,13 @@ class FileStore:
             return None
         content: bytes = answer["Body"].read()
         return content
+
+    def list(self, prefix: str) -> Iterator[str]:
+        """Name every file under a prefix."""
+        pages = self._client.get_paginator("list_objects_v2")
+        for page in pages.paginate(Bucket=self._bucket, Prefix=prefix):
+            for file in page.get("Contents", []):
+                yield file["Key"]
 
     def delete(self, *keys: str) -> None:
         """Remove files. A missing one is not an error."""

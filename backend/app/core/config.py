@@ -45,6 +45,10 @@ class Settings(BaseSettings):
     admin_second_factor: bool = True
     smtp_host: str
     smtp_port: int = 1025
+    # "starttls" is usual on port 587, "tls" on port 465.
+    smtp_security: Literal["none", "starttls", "tls"] = "none"
+    smtp_user: str = ""
+    smtp_password: SecretStr = SecretStr("")
     mail_from: str = "Culinary Atlas <hello@culinary-atlas.example>"
     # Above 1 in the browser test stack only, where every visitor shares one address.
     rate_limit_multiplier: int = Field(default=1, ge=1)
@@ -72,17 +76,22 @@ class Settings(BaseSettings):
 
     @model_validator(mode="after")
     def protect_production(self) -> Self:
-        """Refuse to serve real people without encryption or without rate limits."""
-        if self.app_env == "production" and not self.uses_https:
-            raise ValueError("app_base_url must use https in production")
-        if self.app_env == "production" and self.rate_limit_multiplier != 1:
-            raise ValueError("rate_limit_multiplier must stay 1 in production")
-        if self.app_env == "production" and self.embeddings_url == "fake":
-            raise ValueError("embeddings_url cannot be fake in production")
-        if self.app_env == "production" and self.anthropic_api_key.get_secret_value() == "fake":
-            raise ValueError("anthropic_api_key cannot be fake in production")
-        if self.app_env == "production" and not self.admin_second_factor:
-            raise ValueError("admin_second_factor must stay on in production")
-        if self.app_env == "production" and len(self.app_secret_key.get_secret_value()) < 32:
-            raise ValueError("app_secret_key must hold at least 32 characters in production")
+        """Refuse to serve real people with the settings of a developer."""
+        if self.app_env != "production":
+            return self
+        refused = {
+            "app_base_url must use https": not self.uses_https,
+            "rate_limit_multiplier must stay 1": self.rate_limit_multiplier != 1,
+            "embeddings_url cannot be fake": self.embeddings_url == "fake",
+            "anthropic_api_key cannot be fake": self.anthropic_api_key.get_secret_value() == "fake",
+            "admin_second_factor must stay on": not self.admin_second_factor,
+            "app_secret_key must hold at least 32 characters": len(
+                self.app_secret_key.get_secret_value()
+            )
+            < 32,
+            "smtp_security cannot be none": self.smtp_security == "none",
+        }
+        for reason, found in refused.items():
+            if found:
+                raise ValueError(f"{reason} in production")
         return self

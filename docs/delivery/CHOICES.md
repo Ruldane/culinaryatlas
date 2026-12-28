@@ -127,3 +127,6 @@ How it works, its safety rules and its settings are in [ASSISTANT](../ai/ASSISTA
 - Delays: 180 days for the assistant, 90 for the news, 1 year for closed reports, 2 years for decisions. All are guesses to have checked.
 - The pages "Privacy" and "House rules" are drafts, and say so. Someone who knows the law must read them, and the name and address of the publisher are missing.
 - The state of the site is a page and a command. Nothing sends an alert by itself: the command answers 1 when something is wrong, for the monitoring that the host offers.
+- Production is one server with Docker Compose, not a cluster: the site is small, and one person can operate it. A new version stops it for some seconds.
+- Caddy is the door, because it renews certificates by itself. nginx keeps serving the pages, as in development.
+- One backup each night, kept 30 days. Losing a day of writing is accepted.

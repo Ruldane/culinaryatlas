@@ -10,6 +10,7 @@ from app.modules.accounts.models import Invitation
 from app.modules.moderation.models import ModerationAction, Report
 from app.modules.notifications.models import Notification
 from app.modules.outbox.models import OutboxEvent
+from app.modules.privacy.models import ErasedAccount
 
 ASSISTANT = timedelta(days=180)
 NEWS = timedelta(days=90)
@@ -20,6 +21,8 @@ DECISIONS = timedelta(days=2 * 365)
 MODEL_CALLS = timedelta(days=400)
 FAILED_WORK = timedelta(days=30)
 UNUSED_INVITATIONS = timedelta(days=30)
+# Longer than any backup, so that a restored one can be cleaned.
+ERASED_ACCOUNTS = timedelta(days=60)
 
 
 def forget_old(db: Session) -> None:
@@ -33,6 +36,7 @@ def forget_old(db: Session) -> None:
         delete(AiCall).where(AiCall.created_at < now - MODEL_CALLS),
         # Its payload can hold an address.
         delete(OutboxEvent).where(OutboxEvent.failed_at < now - FAILED_WORK),
+        delete(ErasedAccount).where(ErasedAccount.erased_at < now - ERASED_ACCOUNTS),
         delete(Invitation).where(
             Invitation.used_at.is_(None), Invitation.expires_at < now - UNUSED_INVITATIONS
         ),
