@@ -1,0 +1,151 @@
+# What is in each food. One entry: the groups, a colon, then the foods. It goes on while the
+# lines are indented.
+# "a=b" means that b is another name of a. The longest name wins: "coconut milk" is not milk.
+# "varies" marks a prepared food whose recipe changes from one maker to the next.
+# A food that is not in this file is never said to be free of anything.
+
+plain: tomato=roma tomato=plum tomato=cherry tomato=grape tomato, passata, tomato paste=tomato
+  puree=tomato concentrate, onion=shallot, spring onion=scallion=green onion, garlic=garlic
+  powder=garlic clove=clove garlic=clove of garlic=head of garlic, leek, chive, ginger=ginger root,
+  galangal, turmeric=curcuma, potato=russet potato, sweet potato, yam, carrot, parsnip, turnip,
+  rutabaga=swede, beet=beetroot, radish, daikon=white radish, cabbage=savoy cabbage=napa cabbage,
+  kale=cavolo nero, collard=collard green, spinach, chard=swiss chard, lettuce=romaine,
+  arugula=rocket, watercress, cauliflower, broccoli, brussels sprout, asparagus, artichoke,
+  fennel=fennel seed, cucumber, gherkin, zucchini=courgette, eggplant=aubergine, pumpkin,
+  squash=butternut squash=butternut, pepper=bell pepper=capsicum=sweet pepper, okra, celery cabbage
+plain: chili=chile=chilli=chili pepper=chile pepper=chilli pepper=jalapeno=serrano=habanero=scotch
+  bonnet=pasilla=ancho=poblano=chipotle=finger pepper=bird s eye chilli=bird s eye chili=bird eye
+  chilli=bird eye chili, chili powder=chile powder=chilli powder=chili flake=chile flake=chilli
+  flake=red pepper flake=crushed red pepper=cayenne=cayenne pepper=aleppo pepper=piri piri,
+  paprika, black pepper=white pepper=peppercorn=ground pepper=pink peppercorn
+plain: corn=sweetcorn=maize, corn tortilla, masa=masa harina=masa lista, corn flour=cornstarch=corn
+  starch=cornflour, cornmeal=polenta, pea=snow pea, split pea, green bean=string bean=haricot
+  vert=french bean, bean, black bean, kidney bean=rajma, pinto bean, white bean=navy bean=haricot
+  bean=cannellini bean=haricot, broad bean=fava bean, butter bean=lima bean, mung bean, bean sprout,
+  chickpea=garbanzo=garbanzo bean, chickpea flour=gram flour=besan, lentil=dal=dhal=chana
+  dal=channa dal=chana dhal=urad dal=black gram, mushroom=button mushroom=cremini,
+  shiitake, oyster mushroom, porcini, chanterelle, tomatillo, olive=kalamata, caper, papaya=green
+  papaya, avocado, cassava=manioc, cassava flour=tapioca=tapioca flour=manioc flour, farofa,
+  plantain, banana, banana leaf, seaweed=nori=wakame=kombu=nori sheet
+plain: lemon=lemon juice=lemon zest=lemon peel, preserved lemon, lime=lime juice=lime zest, lime
+  leaf=kaffir lime=kaffir lime leaf, orange=orange juice=orange zest=tangerine=mandarin, apple,
+  pear, peach=nectarine, apricot, plum, prune, cherry, grape, strawberry, raspberry, blueberry,
+  blackberry, berry, cranberry, mango, mango powder=amchur, pineapple, coconut=desiccated
+  coconut=dessicated coconut=shredded coconut=coconut flake, coconut milk=coconut cream, coconut
+  water, date, fig, pomegranate, rhubarb, melon, watermelon, passion fruit, kiwi, tamarind=tamarind
+  paste, fruit
+plain: rice=basmati=basmati rice=jasmine rice=arborio=arborio rice=short grain rice=long grain
+  rice=brown rice=white rice=wild rice=japanese rice=spanish rice, sticky rice=glutinous rice, rice
+  flour=glutinous rice flour, rice noodle=rice vermicelli, rice paper, potato starch, arrowroot,
+  buckwheat flour=buckwheat, quinoa, millet, sorghum, teff=teff flour, sunflower seed, pumpkin seed,
+  poppy seed, flaxseed, chia seed
+plain: water, ice, salt=sea salt=kosher salt=table salt, sugar=caster sugar=icing sugar=powdered
+  sugar=cane sugar=granulated sugar, palm sugar=jaggery=muscovado, golden syrup, maple syrup, corn
+  syrup, molasses=treacle, agave, oil=olive oil=vegetable oil=sunflower oil=canola oil=rapeseed
+  oil=corn oil=cooking oil=neutral oil, coconut oil, palm oil=red palm oil=dende=dende oil=azeite de
+  dende, vinegar=white vinegar=cider vinegar=rice vinegar=apple cider vinegar, baking
+  soda=bicarbonate=bicarbonate of soda=soda bicarbonate, baking powder, cream of tartar, yeast,
+  agar=agar agar, pectin, vanilla=vanilla extract=vanilla bean=vanilla essence,
+  cocoa=cocoa powder=cacao, coffee=espresso, tea, rose water=rosewater, orange blossom water,
+  annatto=annatto seed=achiote
+plain: parsley, coriander=cilantro=coriander leaf=cilantro leaf=cilantro stem, coriander
+  seed=ground coriander=coriander powder, basil, thai basil=holy basil, mint=spearmint, thyme,
+  rosemary, oregano=marjoram, sage, dill, tarragon, bay=bay leaf=laurel, lemongrass=lemon grass,
+  cumin=cumin seed, cinnamon=cinnamon stick, clove, nutmeg=mace, cardamom=cardamom seed,
+  allspice=pimento=allspice berry, star anise, anise=aniseed, caraway, fenugreek=fenugreek
+  seed=fenugreek leaf, saffron, sumac, curry leaf, juniper=juniper berry, asafoetida=hing=hing
+  powder, nigella=nigella seed, herb=mixed herb=herbes de provence=bouquet garni
+
+gluten: flour=wheat=wheat flour=plain flour=white flour=self raising flour=strong flour=strong
+  white flour=bread flour=cake flour, whole wheat flour, semolina, couscous, bulgur, spelt, rye,
+  barley, farro, seitan, malt=malt vinegar, oat=rolled oat=oatmeal, breadcrumb=bread crumb=panko,
+  pasta=spaghetti=macaroni=linguine=penne=lasagne=lasagna=fettuccine=tonnarelli, noodle=udon=ramen
+  =soba=wheat noodle, vermicelli, flour tortilla=wheat tortilla
+gluten varies: bread=baguette=toast=french bread=sourdough=ciabatta, pita, naan, bun, crouton, puff
+  pastry, pastry=pie crust=shortcrust pastry, phyllo=filo, injera, tortilla
+gluten eggs milk varies: brioche, sponge cake, cake, biscuit=cookie, cracker, ladyfinger
+gluten eggs: egg noodle
+gluten alcohol: beer=ale=lager, stout
+crustaceans: shrimp=prawn, dried shrimp, shrimp paste, crayfish=crawfish, crab, lobster,
+  langoustine
+crustaceans fish molluscs varies: seafood
+molluscs: mussel, clam, oyster, scallop, squid=calamari, octopus, snail=escargot, cuttlefish
+molluscs soy gluten varies: oyster sauce
+eggs: egg=egg yolk=egg white=yolk=egg wash
+eggs varies: meringue
+eggs mustard varies: mayonnaise=mayo, aioli
+fish: fish=white fish=cod=haddock=pollock=hake=halibut=sea bass=snapper=tilapia=catfish=monkfish
+  =sole=grouper, trout, mackerel, sardine, herring, swordfish, salmon, smoked salmon, tuna, anchovy,
+  fish sauce=nam pla=nuoc mam, bonito=bonito flake=katsuobushi, caviar=roe, fish stock
+fish varies: worcestershire sauce=worcestershire, dashi
+peanuts: peanut=groundnut, peanut butter, peanut oil=groundnut oil
+soy: soybean=soya=soy bean=soy, edamame, soy milk, tofu=bean curd=cake tofu=silken tofu, tempeh
+soy gluten: soy sauce=shoyu
+soy varies: tamari, miso=miso paste
+soy gluten varies: hoisin=hoisin sauce, teriyaki=teriyaki sauce, okonomiyaki sauce
+milk: milk=milk powder, buttermilk, condensed milk, evaporated milk,
+  butter=clarified butter=ghee=spiced butter=niter kibbeh=spiced clarified butter, cream=heavy
+  cream=double cream=whipping cream=single cream, sour cream, creme fraiche, yogurt=yoghurt=curd,
+  cheese, cream cheese, cottage cheese, fresh cheese=ayib=ethiopian cheese, queso fresco, blue
+  cheese, goat cheese, cheddar=cheddar cheese, parmesan=parmigiano=parmesan cheese, pecorino=pecorino
+  romano, mozzarella=mozzarella cheese, gruyere=gruyere cheese, feta=feta cheese, ricotta, mascarpone,
+  emmental, halloumi, paneer, brie, camembert, roquefort, manchego, gouda, comte
+milk varies: ice cream, custard, dulce de leche, white chocolate, milk chocolate
+nuts: almond=ground almond, almond flour, almond milk, almond extract, walnut, hazelnut, cashew=cashew
+  nut, pistachio, pecan, macadamia, brazil nut, nut, marzipan=almond paste, pine nut
+nuts milk varies: pesto, praline, nutella
+celery: celery=celery stalk, celery seed, celery salt, celeriac=celery root
+mustard: mustard=dijon=dijon mustard, mustard seed=mustard powder, mustard oil
+sesame: sesame=sesame seed, sesame oil, tahini
+sesame varies: hummus, zaatar=za atar, dukkah
+sulphites alcohol: wine=white wine, red wine=red port wine, port=port wine, sherry, marsala,
+  champagne, vermouth, madeira, sake=rice wine, mirin, shaoxing wine
+sulphites: wine vinegar=red wine vinegar=white wine vinegar=sherry vinegar, balsamic
+  vinegar=balsamic, raisin=sultana=currant, dried apricot, dried fruit
+lupin: lupin=lupin flour
+
+meat: beef=steak=brisket=oxtail=filet mignon=short rib=beef mince, jerked beef, veal, lamb=mutton,
+  goat, chicken=hen, turkey, duck, duck fat, goose, goose fat, rabbit, venison=game, meat, liver,
+  tripe, marrow, tallow=suet
+meat varies: chicken stock=chicken broth=chicken bouillon=chicken flavor bouillon, beef stock=beef
+  broth, meat stock, veal stock=demi glace, sausage=merguez, meat pie, gelatin=gelatine
+meat pork: pork=pork chop=pork belly=pork shoulder=pork rib=pork loin=pork butt, pork rind,
+  bacon=pancetta=guanciale=lardon, ham=prosciutto=serrano ham=ham steak, lard, pig ear, pig trotter
+meat pork varies: chorizo, salami, pepperoni, mortadella, andouille, kielbasa
+alcohol: rum, brandy=cognac, vodka, whisky=whiskey=bourbon, tequila, gin, cachaca, liqueur, triple
+  sec=cointreau=grand marnier, kirsch
+honey: honey
+
+varies: stock=broth=bouillon=stock cube=bouillon cube, vegetable stock=vegetable broth, curry
+  powder, garam masala, berbere=berbere spice=berbere spice blend, ras el hanout, chaat masala,
+  tandoori masala, curry paste, red curry paste, green curry paste, spice blend=spice, mitmita=mitmita
+  spice blend, awaze=awaze sauce, five spice, tempero baiano, masala, seasoning, taco seasoning,
+  cajun seasoning, ketchup, barbecue sauce=bbq sauce, tomato sauce, salsa, pico de gallo, hot
+  sauce=tabasco=tabasco sauce, sriracha, harissa, sambal, gochujang, chili sauce, chili paste,
+  chocolate=dark chocolate=chocolate chip, chocolate icing, chocolate sprinkle, margarine=shortening
+  =vegetable shortening, cooking spray, jam=marmalade=jelly, umeboshi=pickled plum, pickle, soup, pea
+  soup, food coloring=food colouring, vegetable=mixed vegetable
+
+# Words that say how much, how it is cut or what it is for. They add no food.
+silent: a an and or of the to for with without in on at as if by from into your you some any few
+  little bit more less than about approximately plus extra additional optional optionally
+  preferably needed desired required according taste usual serve serving garnish garnishing
+  decoration frying fry deep cooking cook brushing greasing dusting pan dough brine g kg mg
+  ml cl dl l oz fl lb lbs gram kilogram liter litre ounce pound tsp tbsp teaspoon tablespoon
+  cup can tin jar bottle package packet pack box bag knob pinch dash splash drop handful
+  piece slice stick sprig bunch head stalk stem clove cube sheet wedge ring strip round inch
+  cm mm size sized large medium small mid big thin thick thinly finely coarsely roughly
+  freshly generous scant heaping rounded level fresh dried dry frozen canned cooked uncooked
+  raw ripe firm soft hard cold hot warm boiling lukewarm room temperature chopped sliced
+  diced minced mince grated ground crushed pressed peeled seeded deseeded pitted shredded
+  halved quartered cut torn beaten barely melted softened toasted roasted smoked salted
+  unsalted sweet sour bitter plain whole half boneless skinless skinned bone skin lean fatty
+  organic good best quality favorite favourite other alternative substitute see note
+  julienned trimmed washed rinsed drained soaked moistened stale crusty waxy starchy red
+  green yellow white black brown fine coarse granulated color colour one two three four five
+  six seven eight nine ten each per person all purpose very not but it is are be will
+  removed divided separated packed loosely tightly sifted cubed picked juice juiced squeezed
+  zest seed leaf thigh breast fillet wing drumstick leg such like type style mild spicy
+  light dark then day old end short long wide circular crumbled powder powdered paste
+  extract flat strong clear e p s blanched husked slit split par boiled most added stone
+  heavy duty aluminium foil

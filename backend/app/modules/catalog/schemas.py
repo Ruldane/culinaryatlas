@@ -5,9 +5,10 @@ from decimal import Decimal
 from typing import Annotated, Literal
 from uuid import UUID
 
-from pydantic import BaseModel, ConfigDict, Field, PlainSerializer
+from pydantic import BaseModel, ConfigDict, Field, PlainSerializer, computed_field
 
 from app.modules.catalog.content import Difficulty
+from app.modules.catalog.foods import FoodGroup, read_foods
 
 # "1.5", never "1.500" and never a binary float.
 Quantity = Annotated[Decimal, PlainSerializer(lambda value: f"{value.normalize():f}", str)]
@@ -113,6 +114,20 @@ class RecipeDetail(RecipeSummary):
     source: SourceCredit | None
     photo: PhotoCredit | None
     author: AuthorName | None
+
+    @computed_field  # type: ignore[prop-decorator]
+    @property
+    def contains(self) -> list[FoodGroup]:
+        """Allergens and other groups that the ingredient lines name."""
+        return sorted(
+            {group for line in self.ingredients for group in read_foods(line.text).groups}
+        )
+
+    @computed_field  # type: ignore[prop-decorator]
+    @property
+    def unchecked(self) -> list[str]:
+        """Ingredients that can hold more than their name says."""
+        return [line.name for line in self.ingredients if not read_foods(line.text).checked]
 
 
 class RecipeList(BaseModel):

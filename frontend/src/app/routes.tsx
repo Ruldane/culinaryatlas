@@ -13,6 +13,8 @@ import { ReviewsPage } from '@/pages/admin/ReviewsPage';
 import { AtlasPage } from '@/pages/atlas/AtlasPage';
 import { CountryPage } from '@/pages/atlas/CountryPage';
 import { HomePage } from '@/pages/HomePage';
+import { MatchPage } from '@/pages/household/MatchPage';
+import { PreferencesPage } from '@/pages/household/PreferencesPage';
 import { KitchenPage } from '@/pages/KitchenPage';
 import { CollectionPage } from '@/pages/library/CollectionPage';
 import { SavedPage } from '@/pages/library/SavedPage';
@@ -46,6 +48,8 @@ export const routes: RouteObject[] = [
       { path: '/account', element: <AccountPage /> },
       { path: '/cooks/:handle', element: <CookPage /> },
       { path: '/kitchen', element: <KitchenPage /> },
+      { path: '/match', element: <MatchPage /> },
+      { path: '/preferences', element: <PreferencesPage /> },
       { path: '/saved', element: <SavedPage /> },
       { path: '/saved/:id', element: <CollectionPage /> },
       { path: '/studio', element: <StudioPage /> },

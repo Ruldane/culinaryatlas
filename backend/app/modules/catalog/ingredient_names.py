@@ -17,17 +17,24 @@ _HARMLESS = frozenset(
 )
 # Here the leaf is the ingredient.
 _LEAVES = {(plant, "leaf") for plant in ("bay", "curry", "lime", "vine", "banana")}
-_PLURALS = {"leaves": "leaf", "loaves": "loaf", "halves": "half"}
+_PLURALS = {
+    "leaves": "leaf",
+    "loaves": "loaf",
+    "halves": "half",
+    "chilies": "chili",
+    "chillies": "chilli",
+}
 
 
-def _singular(word: str) -> str:
+def singular(word: str) -> str:
+    """Return the singular of an English word, well enough for a kitchen."""
     if word in _PLURALS:
         return _PLURALS[word]
     if word.endswith("ies") and len(word) > 4:
         return f"{word[:-3]}y"
     if word.endswith(("oes", "ches", "shes", "sses", "xes")):
         return word[:-2]
-    if word.endswith("s") and not word.endswith(("ss", "us", "is")):
+    if len(word) > 2 and word.endswith("s") and not word.endswith(("ss", "us", "is")):
         return word[:-1]
     return word
 
@@ -38,7 +45,7 @@ def ingredient_key(name: str) -> str:
     Of "butter or oil", the first one counts.
     """
     first = re.split(r",|\(|\s(?:and/)?or\s", name)[0]
-    words = [_singular(word) for word in slugify(first).split("-")]
+    words = [singular(word) for word in slugify(first).split("-")]
     if tuple(words[-2:]) in _LEAVES:
         return "-".join(words[-2:])
     kept = [word for word in words if word not in _HARMLESS]

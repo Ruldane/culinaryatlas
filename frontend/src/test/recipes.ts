@@ -36,6 +36,8 @@ export const tagine: RecipeDetail = {
   author: null,
   countries: [{ code: 'MA', name: 'Morocco' }],
   photo: null,
+  contains: ['meat'],
+  unchecked: [],
   terms: [{ kind: 'specialty', slug: 'tagine', name: 'Tagine' }],
   ingredients: [
     ingredient('1.2', 'kg', 'chicken thighs'),

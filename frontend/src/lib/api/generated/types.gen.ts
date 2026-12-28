@@ -5,6 +5,13 @@ export type ClientOptions = {
 };
 
 /**
+ * Appliance
+ *
+ * What a kitchen can have.
+ */
+export type Appliance = 'oven' | 'stovetop' | 'microwave' | 'air_fryer' | 'slow_cooker' | 'pressure_cooker' | 'rice_cooker' | 'steamer' | 'grill' | 'blender' | 'stand_mixer';
+
+/**
  * Approval
  *
  * The version that the administrator has read.
@@ -474,6 +481,13 @@ export type ErrorResponse = {
 };
 
 /**
+ * FoodGroup
+ *
+ * The 14 allergens that the European Union asks to declare, then other groups.
+ */
+export type FoodGroup = 'gluten' | 'crustaceans' | 'eggs' | 'fish' | 'peanuts' | 'soy' | 'milk' | 'nuts' | 'celery' | 'mustard' | 'sesame' | 'sulphites' | 'lupin' | 'molluscs' | 'meat' | 'pork' | 'alcohol' | 'honey';
+
+/**
  * Health
  *
  * The process is alive.
@@ -734,6 +748,59 @@ export type LinkToken = {
 };
 
 /**
+ * Match
+ *
+ * A recipe, with what the person has and what is missing.
+ */
+export type Match = {
+    recipe: RecipeSummary;
+    /**
+     * Have
+     */
+    have: Array<string>;
+    /**
+     * Missing
+     */
+    missing: Array<string>;
+    /**
+     * Staples
+     */
+    staples: Array<string>;
+    /**
+     * Unchecked
+     */
+    unchecked: Array<string>;
+};
+
+/**
+ * MatchList
+ *
+ * The best matches first.
+ */
+export type MatchList = {
+    /**
+     * Items
+     */
+    items: Array<Match>;
+    /**
+     * Unknown
+     *
+     * Ingredients that the lists do not know.
+     */
+    unknown: Array<string>;
+    /**
+     * Left Out Groups
+     *
+     * Asked now, or saved by the person.
+     */
+    left_out_groups: Array<FoodGroup>;
+    /**
+     * Left Out Foods
+     */
+    left_out_foods: Array<string>;
+};
+
+/**
  * Me
  *
  * What a person sees of the own account.
@@ -916,6 +983,54 @@ export type PhotoLink = {
 };
 
 /**
+ * Preferences
+ *
+ * What the person confirmed. An empty list of appliances means that nothing was said.
+ */
+export type Preferences = {
+    /**
+     * Household Size
+     */
+    household_size: number | null;
+    /**
+     * Excluded Groups
+     */
+    excluded_groups: Array<FoodGroup>;
+    /**
+     * Excluded Foods
+     */
+    excluded_foods: Array<string>;
+    /**
+     * Appliances
+     */
+    appliances: Array<Appliance>;
+};
+
+/**
+ * PreferencesChange
+ *
+ * The fields to change. Those left out stay as they are.
+ */
+export type PreferencesChange = {
+    /**
+     * Household Size
+     */
+    household_size?: number | null;
+    /**
+     * Excluded Groups
+     */
+    excluded_groups?: Array<FoodGroup>;
+    /**
+     * Excluded Foods
+     */
+    excluded_foods?: Array<string>;
+    /**
+     * Appliances
+     */
+    appliances?: Array<Appliance>;
+};
+
+/**
  * ProfileUpdate
  *
  * Fields of the own profile. Those left out do not change.
@@ -1030,6 +1145,18 @@ export type RecipeDetail = {
     steps: Array<StepItem>;
     source: SourceCredit | null;
     author: AuthorName | null;
+    /**
+     * Contains
+     *
+     * Allergens and other groups that the ingredient lines name.
+     */
+    readonly contains: Array<FoodGroup>;
+    /**
+     * Unchecked
+     *
+     * Ingredients that can hold more than their name says.
+     */
+    readonly unchecked: Array<string>;
 };
 
 /**
@@ -1380,6 +1507,105 @@ export type WaitingRecipe = {
      * Submitted At
      */
     submitted_at: string;
+};
+
+/**
+ * RecipeDetail
+ *
+ * A whole recipe. What is unknown is null.
+ */
+export type RecipeDetailWritable = {
+    /**
+     * Slug
+     */
+    slug: string;
+    /**
+     * Title
+     */
+    title: string;
+    /**
+     * Description
+     */
+    description: string;
+    /**
+     * Total Minutes
+     */
+    total_minutes: number | null;
+    /**
+     * Difficulty
+     */
+    difficulty: 'easy' | 'medium' | 'hard' | null;
+    /**
+     * Origin
+     */
+    origin: 'user' | 'imported' | 'ai';
+    /**
+     * Countries
+     */
+    countries: Array<CountryName>;
+    photo: PhotoCredit | null;
+    /**
+     * Servings
+     */
+    servings: number | null;
+    /**
+     * Prep Minutes
+     */
+    prep_minutes: number | null;
+    /**
+     * Cook Minutes
+     */
+    cook_minutes: number | null;
+    /**
+     * Terms
+     */
+    terms: Array<TermLink>;
+    /**
+     * Ingredients
+     */
+    ingredients: Array<IngredientItem>;
+    /**
+     * Steps
+     */
+    steps: Array<StepItem>;
+    source: SourceCredit | null;
+    author: AuthorName | null;
+};
+
+/**
+ * ReviewPage
+ *
+ * A waiting recipe as readers would see it.
+ */
+export type ReviewPageWritable = {
+    /**
+     * Id
+     */
+    id: string;
+    /**
+     * Version Id
+     */
+    version_id: string;
+    /**
+     * Title
+     */
+    title: string;
+    /**
+     * Origin
+     */
+    origin: 'user' | 'imported' | 'ai';
+    author: AuthorName | null;
+    /**
+     * First Time
+     *
+     * Readers have never seen this recipe.
+     */
+    first_time: boolean;
+    /**
+     * Submitted At
+     */
+    submitted_at: string;
+    recipe: RecipeDetailWritable;
 };
 
 export type GetHealthData = {
@@ -1989,6 +2215,102 @@ export type ListIngredientsResponses = {
 };
 
 export type ListIngredientsResponse = ListIngredientsResponses[keyof ListIngredientsResponses];
+
+export type GetPreferencesData = {
+    body?: never;
+    path?: never;
+    query?: never;
+    url: '/api/v1/me/preferences';
+};
+
+export type GetPreferencesErrors = {
+    /**
+     * The request was refused
+     */
+    '4XX': ErrorResponse;
+};
+
+export type GetPreferencesError = GetPreferencesErrors[keyof GetPreferencesErrors];
+
+export type GetPreferencesResponses = {
+    /**
+     * Successful Response
+     */
+    200: Preferences;
+};
+
+export type GetPreferencesResponse = GetPreferencesResponses[keyof GetPreferencesResponses];
+
+export type ChangePreferencesData = {
+    body: PreferencesChange;
+    path?: never;
+    query?: never;
+    url: '/api/v1/me/preferences';
+};
+
+export type ChangePreferencesErrors = {
+    /**
+     * The request was refused
+     */
+    '4XX': ErrorResponse;
+};
+
+export type ChangePreferencesError = ChangePreferencesErrors[keyof ChangePreferencesErrors];
+
+export type ChangePreferencesResponses = {
+    /**
+     * Successful Response
+     */
+    200: Preferences;
+};
+
+export type ChangePreferencesResponse = ChangePreferencesResponses[keyof ChangePreferencesResponses];
+
+export type MatchIngredientsData = {
+    body?: never;
+    path?: never;
+    query: {
+        /**
+         * Have
+         */
+        have: Array<string>;
+        /**
+         * Without Group
+         */
+        without_group?: Array<FoodGroup>;
+        /**
+         * Without
+         */
+        without?: Array<string>;
+        /**
+         * Max Time
+         */
+        max_time?: number | null;
+        /**
+         * Limit
+         */
+        limit?: number;
+    };
+    url: '/api/v1/matches';
+};
+
+export type MatchIngredientsErrors = {
+    /**
+     * The request was refused
+     */
+    '4XX': ErrorResponse;
+};
+
+export type MatchIngredientsError = MatchIngredientsErrors[keyof MatchIngredientsErrors];
+
+export type MatchIngredientsResponses = {
+    /**
+     * Successful Response
+     */
+    200: MatchList;
+};
+
+export type MatchIngredientsResponse = MatchIngredientsResponses[keyof MatchIngredientsResponses];
 
 export type ListImportsData = {
     body?: never;

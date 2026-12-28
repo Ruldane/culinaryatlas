@@ -1,0 +1,25 @@
+.contains {
+  margin-block-start: var(--space-5);
+}
+
+.contains h3 {
+  margin-block: 0 var(--space-2);
+  font-size: var(--text-lead);
+}
+
+.contains p {
+  margin-block: 0 var(--space-2);
+  overflow-wrap: anywhere;
+}
+
+.contains small {
+  color: var(--color-muted);
+  font-size: var(--text-small);
+}
+
+.contains .warning {
+  padding: var(--space-3) var(--space-4);
+  border: 2px solid var(--color-accent);
+  border-radius: var(--radius-control);
+  font-weight: 650;
+}

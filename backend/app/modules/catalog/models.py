@@ -5,8 +5,17 @@ from decimal import Decimal
 from enum import StrEnum
 from uuid import UUID
 
-from sqlalchemy import CheckConstraint, ForeignKey, Index, Numeric, UniqueConstraint, func, text
-from sqlalchemy.dialects.postgresql import TSVECTOR
+from sqlalchemy import (
+    CheckConstraint,
+    ForeignKey,
+    Index,
+    Numeric,
+    Text,
+    UniqueConstraint,
+    func,
+    text,
+)
+from sqlalchemy.dialects.postgresql import ARRAY, TSVECTOR
 from sqlalchemy.orm import Mapped, mapped_column, relationship
 
 from app.infrastructure.orm import Base
@@ -232,10 +241,17 @@ class RecipeSearch(Base):
     """Words of a published recipe. Hidden recipes may stay here: queries leave them out."""
 
     __tablename__ = "recipe_search"
-    __table_args__ = (Index(None, "document", postgresql_using="gin"),)
+    __table_args__ = (
+        Index(None, "document", postgresql_using="gin"),
+        Index(None, "foods", postgresql_using="gin"),
+    )
 
     recipe_id: Mapped[UUID] = mapped_column(
         ForeignKey(Recipe.id, ondelete="CASCADE"), primary_key=True
     )
     document: Mapped[str] = mapped_column(TSVECTOR)
     names: Mapped[str]
+    # What the ingredient lines say, as `foods.py` reads them.
+    foods: Mapped[list[str]] = mapped_column(ARRAY(Text), server_default=text("'{}'"))
+    words: Mapped[list[str]] = mapped_column(ARRAY(Text), server_default=text("'{}'"))
+    groups: Mapped[list[str]] = mapped_column(ARRAY(Text), server_default=text("'{}'"))

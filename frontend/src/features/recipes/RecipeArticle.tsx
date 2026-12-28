@@ -3,6 +3,7 @@ import type { ReactNode } from 'react';
 import { t } from '@/i18n';
 import type { RecipeDetail } from '@/lib/api';
 
+import { Contains } from './Contains';
 import { IngredientList } from './IngredientList';
 import { Credits, OriginLabel } from './Provenance';
 import { formatDuration } from './quantity';
@@ -46,6 +47,7 @@ export function RecipeArticle({ recipe, actions }: RecipeArticleProps) {
             onChange={setScale}
           />
           <IngredientList items={recipe.ingredients} factor={factor} />
+          <Contains recipe={recipe} />
         </section>
         <section aria-labelledby="method-title">
           <h2 id="method-title">{t('recipe.method')}</h2>

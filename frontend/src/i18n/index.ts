@@ -2,6 +2,7 @@ import { accounts } from './en/accounts';
 import { atlas } from './en/atlas';
 import { common } from './en/common';
 import { cooking } from './en/cooking';
+import { household } from './en/household';
 import { imports } from './en/imports';
 import { library } from './en/library';
 import { recipes } from './en/recipes';
@@ -17,6 +18,7 @@ const en = {
   ...studio,
   ...library,
   ...imports,
+  ...household,
 } as const;
 
 export type MessageKey = keyof typeof en;
@@ -38,6 +40,13 @@ export function hasMessage(key: string): key is MessageKey {
 /** Say how many recipes there are, with the right plural. */
 export function countRecipes(count: number): string {
   return count === 1 ? t('count.recipes.one') : t('count.recipes.many', { count });
+}
+
+const lists = new Intl.ListFormat('en', { type: 'conjunction' });
+
+/** Write names one after the other: "eggs, milk, and nuts". */
+export function joinNames(names: readonly string[]): string {
+  return lists.format(names);
 }
 
 const dates = new Intl.DateTimeFormat('en', { dateStyle: 'medium' });

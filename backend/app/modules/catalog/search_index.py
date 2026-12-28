@@ -1,9 +1,13 @@
 """Keep the words of each published recipe ready to be searched."""
 
+from typing import Any
 from uuid import UUID
 
-from sqlalchemy import text
+from sqlalchemy import select, text, update
 from sqlalchemy.orm import Session
+
+from app.modules.catalog.foods import read_foods, words_of
+from app.modules.catalog.models import Recipe, RecipeIngredient, RecipeSearch
 
 # The title counts most, then what is in the dish and where it is from, then the description.
 _INDEX = """
@@ -38,3 +42,24 @@ SET document = excluded.document, names = excluded.names
 def index_recipes(db: Session, recipe_id: UUID | None = None) -> None:
     """Index one published recipe, or all of them after a change of the rules above."""
     db.execute(text(_INDEX), {"recipe_id": recipe_id})
+    lines = select(RecipeSearch.recipe_id, RecipeIngredient.text).join_from(
+        Recipe, RecipeSearch, RecipeSearch.recipe_id == Recipe.id
+    )
+    lines = lines.join(RecipeIngredient, RecipeIngredient.version_id == Recipe.published_version_id)
+    if recipe_id:
+        lines = lines.where(Recipe.id == recipe_id)
+    texts: dict[UUID, list[str]] = {}
+    for owner, line in db.execute(lines):
+        texts.setdefault(owner, []).append(line)
+    if texts:
+        db.execute(update(RecipeSearch), [_read(owner, found) for owner, found in texts.items()])
+
+
+def _read(recipe_id: UUID, lines: list[str]) -> dict[str, Any]:
+    readings = [read_foods(line) for line in lines]
+    return {
+        "recipe_id": recipe_id,
+        "foods": sorted({food for reading in readings for food in reading.foods}),
+        "words": sorted({word for line in lines for word in words_of(line)}),
+        "groups": sorted({group for reading in readings for group in reading.groups}),
+    }

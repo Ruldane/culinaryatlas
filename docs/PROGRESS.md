@@ -24,7 +24,7 @@ For each feature, check only after implementation, required tests, docs and acce
 - [ ] F07 Favorites and collections, built: [API tests](../backend/tests/features/library/test_library.py), [screen tests](../frontend/src/pages/library/library.test.tsx), [browser journey](../frontend/tests/e2e/library.spec.ts).
 - [ ] F08 Authorized ingestion, built: [API tests](../backend/tests/features/imports/test_imports.py), [source tests](../backend/tests/unit/test_wikimedia.py), [screen tests](../frontend/src/pages/admin/imports.test.tsx), [browser journey](../frontend/tests/e2e/imports.spec.ts).
 - [ ] F09 Conversational RAG
-- [ ] F10 Ingredient matching
+- [ ] F10 Ingredient matching, built: [food list](../backend/tests/unit/test_foods.py), [API tests](../backend/tests/features/household/test_matching.py), [screen tests](../frontend/src/pages/household/household.test.tsx), [browser journey](../frontend/tests/e2e/household.spec.ts).
 - [ ] F11 Original recipe generation
 - [ ] F12 Adaptation and substitutions
 - [ ] F13 Creator following
@@ -34,7 +34,7 @@ For each feature, check only after implementation, required tests, docs and acce
 - [ ] F17 Moderation
 - [ ] F18 Pantry
 - [ ] F19 Meal planning and shopping
-- [ ] F20 Household preferences
+- [ ] F20 Household preferences, first part built (what is left out, appliances, size): [API tests](../backend/tests/features/household/test_preferences.py).
 - [ ] F21 Notifications
 - [ ] F22 Pantry photo
 - [ ] F23 Localization

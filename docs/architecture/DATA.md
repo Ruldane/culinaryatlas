@@ -13,7 +13,7 @@ Use UUID primary keys for domain objects, UTC timestamps, foreign keys, transact
 | invitations | token_hash, role, created_by, expiry, used_at, used_by; one link opens one account |
 | outbox | kind, payload, attempts, available_at, failed_at, last_error; written with the change it follows |
 | api_tokens | token_hash, user_id, name, scopes, expiry, revoked_at; used by MCP clients |
-| user_preferences | user_id, household_size, locale, dietary exclusions, appliances, messaging_policy |
+| user_preferences | user_id, household_size, excluded_groups, excluded_foods, appliances; locale and messaging_policy come later |
 | follows | follower_id, followed_id, unique pair, no self-follow |
 | blocks | blocker_id, blocked_id, unique pair |
 | comments | recipe_id, author_id, body, parent_id optional, moderation_status |
@@ -36,10 +36,10 @@ A conversation must enforce membership and block/recipient-policy checks on ever
 | recipes | id, owner_id nullable for licensed source, unique slug that never changes, published_version_id, published_at, retracted_at |
 | recipe_versions | recipe_id, revision, title, description, language, origin; servings, prep/cook/total minutes and difficulty are null when unknown; parent_version_id comes with F12 |
 | recipe_sources | version_id, title, url, attribution, license, license_url, revision, retrieved_at, changes; required for an import, refused otherwise |
-| ingredients | slug, common name; allergen tags and their review come with Phase 2 |
+| ingredients | slug, common name; allergens are read from `app/modules/catalog/foods.txt` |
 | recipe_ingredients | version_id, position, section, ingredient_id, quantity and quantity_max (decimals), unit, name, note, text; without a quantity only the text is shown |
 | recipe_steps | version_id, position, instruction, duration_seconds |
-| recipe_search | recipe_id, document (weighted words without accents), names (for close spellings); written in the transaction that publishes, rebuilt by `python -m app.manage reindex` |
+| recipe_search | recipe_id, document (weighted words without accents), names (for close spellings), foods, words and groups (what the ingredient lines hold); written in the transaction that publishes, rebuilt by `python -m app.manage reindex` |
 | recipe_countries, recipe_terms | version links; the countries keep their order |
 | recipe_equipment | version_id, appliance/equipment reference; comes with F12 |
 | media_assets | owner_id, folder (random), status, width, height |
@@ -79,7 +79,7 @@ Do not retain raw third-party page text if rights do not permit it. Use versione
 ## Integrity and lifecycle
 
 - `content_origin` is set by the server and stays with every later revision: an edited AI recipe remains labeled as AI-generated.
-- An allergen check returns contains, none recorded or unknown. An ingredient line without a reviewed `ingredient_id` is always unknown.
+- An allergen check returns contains, none recorded or unknown. A line is unknown when a word of it is not in the checked list, or when the food changes from one maker to the next.
 - Unique normalized emails/handles; avoid leaking account existence in recovery response.
 - Use decimal quantities and explicit unit dimensions. Convert only compatible units unless a documented ingredient-specific density exists.
 - Record recipe source and origin independently from creator ownership.

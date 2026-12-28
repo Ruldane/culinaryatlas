@@ -46,3 +46,12 @@ On 2026-12-28 the owner approved F01 to F04, then lifted the phase gates: the re
 - One request at a time, with a pause, and the delay that the site asks for. The program names itself without naming its owner.
 - When the site says "slow down", the whole import stops for as long as it asks, or 10 minutes when it does not say.
 - The browser tests never call the real site. The whole path is tested through the API with the real worker code and a page prepared by the tests.
+
+## What can I cook, and allergies (F10, first part of F20)
+
+- No AI takes part. A list of foods written by hand (`foods.txt`) says what each food is and which groups it belongs to: the 14 allergens of the European Union, then meat, pork, alcohol and honey.
+- The list was written by an AI and tried on 448 real ingredient lines. No food specialist has read it. Each page says that it is not a guarantee.
+- A food that the list does not know is "not checked", never "free of". So are foods that change with the maker, such as stock or curry paste.
+- A recipe that contains what a person leaves out is never suggested. A recipe with an ingredient that is not checked stays, with a warning. Hiding those too would hide nearly every stew.
+- The first recipe is the one that uses the largest share of its ingredients from what is there, then the one with the fewest missing. Water, salt, pepper, oil and sugar do not count.
+- Saved exclusions apply to suggestions only. The search and the atlas still show every recipe, and the recipe page warns.

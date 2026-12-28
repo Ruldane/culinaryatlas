@@ -8,8 +8,10 @@ import styles from './KitchenPage.module.css';
 
 /** Everything that belongs to one person, as the lines of a menu. */
 const ROOMS = [
+  ['/match', t('kitchen.match'), t('kitchen.match.text')],
   ['/saved', t('kitchen.saved'), t('kitchen.saved.text')],
   ['/studio', t('kitchen.studio'), t('kitchen.studio.text')],
+  ['/preferences', t('kitchen.preferences'), t('kitchen.preferences.text')],
 ] as const;
 
 const OFFICE = [

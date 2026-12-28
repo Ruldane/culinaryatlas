@@ -5,11 +5,13 @@ description = "FastAPI application and Celery worker of the culinary platform"
 requires-python = ">=3.13,<3.14"
 dependencies = [
   "alembic>=1.20.1,<2",
+  "anthropic>=2.25,<3",
   "argon2-cffi>=25.1,<26",
   "boto3>=1.45,<2",
   "celery[redis]>=5.7,<6",
   "email-validator>=2.2,<3",
   "fastapi>=0.169,<0.170",
+  "httpx2>=2.10,<3",
   "pillow>=13,<14",
   "psycopg[binary]>=3.2,<4",
   "pydantic-settings>=2.10,<3",
@@ -20,7 +22,6 @@ dependencies = [
 
 [dependency-groups]
 dev = [
-  "httpx2>=2.10,<3",
   "mypy>=2.5,<3",
   "pytest>=9.2,<10",
   "pytest-cov>=7,<8",

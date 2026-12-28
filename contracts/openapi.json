@@ -933,6 +933,190 @@
         }
       }
     },
+    "/api/v1/me/preferences": {
+      "get": {
+        "tags": [
+          "household"
+        ],
+        "summary": "Get Preferences",
+        "description": "Return what the person confirmed about the household.",
+        "operationId": "getPreferences",
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Preferences"
+                }
+              }
+            }
+          },
+          "4XX": {
+            "description": "The request was refused",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      },
+      "patch": {
+        "tags": [
+          "household"
+        ],
+        "summary": "Patch Preferences",
+        "description": "Change what is left out, the appliances or the size of the household.",
+        "operationId": "changePreferences",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/PreferencesChange"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Preferences"
+                }
+              }
+            }
+          },
+          "4XX": {
+            "description": "The request was refused",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/matches": {
+      "get": {
+        "tags": [
+          "household"
+        ],
+        "summary": "Match Ingredients",
+        "description": "Find recipes for what is at hand. What a signed-in person leaves out always applies.",
+        "operationId": "matchIngredients",
+        "parameters": [
+          {
+            "name": "have",
+            "in": "query",
+            "required": true,
+            "schema": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 60,
+                "pattern": "^[^\\x00]*$"
+              },
+              "minItems": 1,
+              "maxItems": 30,
+              "title": "Have"
+            }
+          },
+          {
+            "name": "without_group",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "array",
+              "items": {
+                "$ref": "#/components/schemas/FoodGroup"
+              },
+              "maxItems": 18,
+              "default": [],
+              "title": "Without Group"
+            }
+          },
+          {
+            "name": "without",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 60,
+                "pattern": "^[^\\x00]*$"
+              },
+              "maxItems": 30,
+              "default": [],
+              "title": "Without"
+            }
+          },
+          {
+            "name": "max_time",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "type": "integer",
+                  "maximum": 100000,
+                  "exclusiveMinimum": 0
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "Max Time"
+            }
+          },
+          {
+            "name": "limit",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "integer",
+              "maximum": 30,
+              "minimum": 1,
+              "default": 12,
+              "title": "Limit"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/MatchList"
+                }
+              }
+            }
+          },
+          "4XX": {
+            "description": "The request was refused",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
     "/api/v1/admin/imports": {
       "get": {
         "tags": [
@@ -2209,6 +2393,24 @@
   },
   "components": {
     "schemas": {
+      "Appliance": {
+        "type": "string",
+        "enum": [
+          "oven",
+          "stovetop",
+          "microwave",
+          "air_fryer",
+          "slow_cooker",
+          "pressure_cooker",
+          "rice_cooker",
+          "steamer",
+          "grill",
+          "blender",
+          "stand_mixer"
+        ],
+        "title": "Appliance",
+        "description": "What a kitchen can have."
+      },
       "Approval": {
         "properties": {
           "version_id": {
@@ -2990,6 +3192,31 @@
         "title": "ErrorResponse",
         "description": "Envelope of every error."
       },
+      "FoodGroup": {
+        "type": "string",
+        "enum": [
+          "gluten",
+          "crustaceans",
+          "eggs",
+          "fish",
+          "peanuts",
+          "soy",
+          "milk",
+          "nuts",
+          "celery",
+          "mustard",
+          "sesame",
+          "sulphites",
+          "lupin",
+          "molluscs",
+          "meat",
+          "pork",
+          "alcohol",
+          "honey"
+        ],
+        "title": "FoodGroup",
+        "description": "The 14 allergens that the European Union asks to declare, then other groups."
+      },
       "Health": {
         "properties": {
           "status": {
@@ -3402,6 +3629,94 @@
         "title": "LinkToken",
         "description": "The token of a verification link."
       },
+      "Match": {
+        "properties": {
+          "recipe": {
+            "$ref": "#/components/schemas/RecipeSummary"
+          },
+          "have": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Have"
+          },
+          "missing": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Missing"
+          },
+          "staples": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Staples"
+          },
+          "unchecked": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Unchecked"
+          }
+        },
+        "type": "object",
+        "required": [
+          "recipe",
+          "have",
+          "missing",
+          "staples",
+          "unchecked"
+        ],
+        "title": "Match",
+        "description": "A recipe, with what the person has and what is missing."
+      },
+      "MatchList": {
+        "properties": {
+          "items": {
+            "items": {
+              "$ref": "#/components/schemas/Match"
+            },
+            "type": "array",
+            "title": "Items"
+          },
+          "unknown": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Unknown",
+            "description": "Ingredients that the lists do not know."
+          },
+          "left_out_groups": {
+            "items": {
+              "$ref": "#/components/schemas/FoodGroup"
+            },
+            "type": "array",
+            "title": "Left Out Groups",
+            "description": "Asked now, or saved by the person."
+          },
+          "left_out_foods": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Left Out Foods"
+          }
+        },
+        "type": "object",
+        "required": [
+          "items",
+          "unknown",
+          "left_out_groups",
+          "left_out_foods"
+        ],
+        "title": "MatchList",
+        "description": "The best matches first."
+      },
       "Me": {
         "properties": {
           "handle": {
@@ -3690,6 +4005,102 @@
         "title": "PhotoLink",
         "description": "A photo, served at /api/v1/media/{media_id}/{small, medium or large}."
       },
+      "Preferences": {
+        "properties": {
+          "household_size": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Household Size"
+          },
+          "excluded_groups": {
+            "items": {
+              "$ref": "#/components/schemas/FoodGroup"
+            },
+            "type": "array",
+            "title": "Excluded Groups"
+          },
+          "excluded_foods": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Excluded Foods"
+          },
+          "appliances": {
+            "items": {
+              "$ref": "#/components/schemas/Appliance"
+            },
+            "type": "array",
+            "title": "Appliances"
+          }
+        },
+        "type": "object",
+        "required": [
+          "household_size",
+          "excluded_groups",
+          "excluded_foods",
+          "appliances"
+        ],
+        "title": "Preferences",
+        "description": "What the person confirmed. An empty list of appliances means that nothing was said."
+      },
+      "PreferencesChange": {
+        "properties": {
+          "household_size": {
+            "anyOf": [
+              {
+                "type": "integer",
+                "maximum": 20.0,
+                "minimum": 1.0
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Household Size"
+          },
+          "excluded_groups": {
+            "items": {
+              "$ref": "#/components/schemas/FoodGroup"
+            },
+            "type": "array",
+            "maxItems": 18,
+            "title": "Excluded Groups",
+            "default": []
+          },
+          "excluded_foods": {
+            "items": {
+              "type": "string",
+              "maxLength": 60,
+              "minLength": 1,
+              "pattern": "^[^\\x00]*$"
+            },
+            "type": "array",
+            "maxItems": 30,
+            "title": "Excluded Foods",
+            "default": []
+          },
+          "appliances": {
+            "items": {
+              "$ref": "#/components/schemas/Appliance"
+            },
+            "type": "array",
+            "maxItems": 11,
+            "title": "Appliances",
+            "default": []
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "title": "PreferencesChange",
+        "description": "The fields to change. Those left out stay as they are."
+      },
       "ProfileUpdate": {
         "properties": {
           "display_name": {
@@ -3901,6 +4312,24 @@
                 "type": "null"
               }
             ]
+          },
+          "contains": {
+            "items": {
+              "$ref": "#/components/schemas/FoodGroup"
+            },
+            "type": "array",
+            "title": "Contains",
+            "description": "Allergens and other groups that the ingredient lines name.",
+            "readOnly": true
+          },
+          "unchecked": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Unchecked",
+            "description": "Ingredients that can hold more than their name says.",
+            "readOnly": true
           }
         },
         "type": "object",
@@ -3920,7 +4349,9 @@
           "ingredients",
           "steps",
           "source",
-          "author"
+          "author",
+          "contains",
+          "unchecked"
         ],
         "title": "RecipeDetail",
         "description": "A whole recipe. What is unknown is null."

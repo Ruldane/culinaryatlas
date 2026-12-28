@@ -26,6 +26,7 @@ All endpoints are under /api/v1 except health/readiness and generated documentat
 | F06 | POST /media; GET /media/{id}; GET /media/{id}/{small, medium or large} |
 | F07 | GET /me/favorites; PUT/DELETE /me/favorites/{slug}; GET/POST /me/collections; GET/PATCH/DELETE /me/collections/{id}; PUT/DELETE /me/collections/{id}/recipes/{slug}; GET /me/kept/{slug} says where one recipe is kept |
 | F08 | GET/POST /admin/imports; the recipes then use the review, visibility and deletion endpoints of F05 |
+| F10 (built) | GET /matches?have=&without_group=&without=&max_time=&limit=; `have`, `without_group` and `without` can be repeated. What a signed-in person saved as left out always applies. Each match lists what is there, missing, a staple, or not checked |
 | F09–12 | POST /assistant/runs; GET /assistant/runs/{id}; GET /assistant/runs/{id}/events; POST /assistant/runs/{id}/cancel |
 | F13–14 | PUT/DELETE /profiles/{handle}/follow; GET /me/feed |
 | F15 | GET/POST /recipes/{id}/comments; PATCH/DELETE /comments/{id}; PUT/DELETE reactions |
@@ -33,7 +34,7 @@ All endpoints are under /api/v1 except health/readiness and generated documentat
 | F17 | POST /reports; PUT/DELETE /me/blocks/{id}; GET/PATCH /admin/reports/{id} |
 | F18 | CRUD /me/pantry/items |
 | F19 | CRUD /me/meal-plans; POST /me/shopping-lists/from-plan; CRUD shopping items |
-| F20 | GET/PATCH /me/preferences |
+| F20 (first part built) | GET/PATCH /me/preferences; the fields left out of a change stay as they are |
 | F21 | GET /me/notifications; PATCH read-state/preferences |
 | F22–24 | POST /assistant/ingredient-images; POST translation and voice job endpoints when implemented |
 | F26 | Scoped MCP tools call existing authorized APIs or approved internal interfaces |

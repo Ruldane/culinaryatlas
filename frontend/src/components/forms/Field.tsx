@@ -18,7 +18,10 @@ interface FieldProps extends Omit<ComponentProps<'input'>, 'name'> {
 /** A labelled input. Its error comes from the form around it. */
 export function Field({ name, label, hint, lines, choices, ...input }: FieldProps) {
   const id = useId();
-  const refused = useContext(RefusedFields).includes(name);
+  // One wrong line of a list makes the whole box wrong: `foods.0` belongs to `foods`.
+  const refused = useContext(RefusedFields).some(
+    (field) => field === name || field.replace(/\.\d+$/, '') === name,
+  );
   // Every line of a list has the same texts, whatever its number.
   const errorKey = `field.${name.replace(/\.\d+/g, '')}.invalid`;
   const error = refused && hasMessage(errorKey) ? t(errorKey) : undefined;

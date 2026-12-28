@@ -1,0 +1,123 @@
+"""Find what can be cooked with what is in the kitchen. No AI: only the checked lists."""
+
+from dataclasses import dataclass, field
+from typing import Any
+
+from pydantic import BaseModel
+from sqlalchemy import ColumnElement, Text, and_, cast, not_, select
+from sqlalchemy.dialects.postgresql import ARRAY
+from sqlalchemy.orm import Session, selectinload
+
+from app.modules.catalog.foods import FoodGroup, is_staple, read_foods, same_food, words_of
+from app.modules.catalog.models import Recipe, RecipeIngredient, RecipeSearch, RecipeVersion
+from app.modules.catalog.reading import is_public, summarize
+from app.modules.catalog.schemas import RecipeSummary
+
+# Enough to rank well, small enough to read at once.
+CANDIDATES = 300
+
+
+@dataclass(frozen=True)
+class LeftOut:
+    """What must not be in the dish. No search and no answer may set it aside."""
+
+    groups: frozenset[FoodGroup] = frozenset()
+    foods: frozenset[str] = field(default_factory=frozenset)
+
+    def __or__(self, other: "LeftOut") -> "LeftOut":
+        """Leave out what either of the two leaves out."""
+        return LeftOut(self.groups | other.groups, self.foods | other.foods)
+
+    def found_in(self, line: str) -> list[str]:
+        """Return what a line holds although it must not."""
+        reading, words = read_foods(line), set(words_of(line))
+        groups = [str(group) for group in sorted(self.groups & reading.groups)]
+        return groups + [
+            food
+            for food in sorted(self.foods)
+            if set(read_foods(food).foods) & set(reading.foods) or set(words_of(food)) <= words
+        ]
+
+
+class Match(BaseModel):
+    """A recipe, with what the person has and what is missing."""
+
+    recipe: RecipeSummary
+    have: list[str]
+    missing: list[str]
+    staples: list[str]
+    unchecked: list[str]
+
+
+def _array(values: Any) -> Any:  # noqa: ANN401
+    return cast(sorted(values), ARRAY(Text))
+
+
+def allows(left_out: LeftOut) -> ColumnElement[bool]:
+    """Tell which recipes hold nothing that must be left out, as far as the lists know."""
+    rules = [not_(RecipeSearch.groups.bool_op("&&")(_array(left_out.groups)))]
+    for food in left_out.foods:
+        rules.append(not_(RecipeSearch.foods.bool_op("&&")(_array(read_foods(food).foods))))
+        rules.append(not_(RecipeSearch.words.bool_op("@>")(_array(words_of(food)))))
+    return and_(*rules)
+
+
+def match_line(have: list[tuple[str, ...]], line: RecipeIngredient) -> bool:
+    """Tell whether the kitchen has what this line asks for."""
+    offered = read_foods(line.text).foods
+    return any(same_food(food, offered) for food in have)
+
+
+def compare(have: list[str], slug: str, version: RecipeVersion) -> Match:
+    """Sort the lines of a recipe: at hand, missing, or in every kitchen."""
+    kitchen = [read_foods(item).foods for item in have]
+    match = Match(
+        recipe=summarize(slug, version),
+        have=[],
+        missing=[],
+        staples=[],
+        unchecked=unchecked(version),
+    )
+    for line in version.ingredients:
+        if match_line(kitchen, line):
+            match.have.append(line.name)
+        elif is_staple(read_foods(line.text).foods):
+            match.staples.append(line.name)
+        else:
+            match.missing.append(line.name)
+    return match
+
+
+def unchecked(version: RecipeVersion) -> list[str]:
+    """Return the lines that nobody can vouch for."""
+    return [line.name for line in version.ingredients if not read_foods(line.text).checked]
+
+
+def find_matches(
+    db: Session, have: list[str], left_out: LeftOut, max_time: int | None, limit: int
+) -> list[Match]:
+    """Return the recipes that use the most of what is there and ask for the least."""
+    foods = {food for item in have for food in read_foods(item).foods}
+    query = (
+        select(Recipe.slug, RecipeVersion)
+        .join(RecipeVersion, RecipeVersion.id == Recipe.published_version_id)
+        .join(RecipeSearch, RecipeSearch.recipe_id == Recipe.id)
+        .where(is_public(), allows(left_out), RecipeSearch.foods.bool_op("&&")(_array(foods)))
+        .order_by(Recipe.published_at.desc())
+        .limit(CANDIDATES)
+        .options(
+            selectinload(RecipeVersion.countries),
+            selectinload(RecipeVersion.photo),
+            selectinload(RecipeVersion.ingredients),
+        )
+    )
+    if max_time:
+        query = query.where(RecipeVersion.total_minutes <= max_time)
+    matches = [compare(have, slug, version) for slug, version in db.execute(query)]
+    # Stable: between two equal matches, the newest recipe comes first.
+    matches.sort(key=lambda match: (-_coverage(match), len(match.missing)))
+    return [match for match in matches if match.have][:limit]
+
+
+def _coverage(match: Match) -> float:
+    return len(match.have) / (len(match.have) + len(match.missing))
