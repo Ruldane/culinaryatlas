@@ -1,4 +1,4 @@
-import { screen, within } from '@testing-library/react';
+import { screen, waitFor, within } from '@testing-library/react';
 import userEvent from '@testing-library/user-event';
 import { http, HttpResponse } from 'msw';
 import { expect, test } from 'vitest';
@@ -17,23 +17,32 @@ test('lists the countries by continent and says which ones are empty', async () 
   expect(screen.getAllByText('1 place without a recipe yet')).toHaveLength(2);
 });
 
+/** The shapes load apart from the page. */
+async function findOnMap(container: HTMLElement, code: string) {
+  return waitFor(() => {
+    const country = container.querySelector(`svg [data-code="${code}"]`);
+    expect(country).toBeInTheDocument();
+    return country;
+  });
+}
+
 test('the map stays out of the way of the keyboard and of screen readers', async () => {
   const { container } = renderApp('/atlas');
-  await screen.findByRole('link', { name: 'Morocco' });
 
-  const drawn = await screen.findAllByRole('link', { hidden: true });
-  const inMap = drawn.filter((link) => link.closest('svg'));
-  expect(container.querySelector('svg [data-code="MA"]')).toBeInTheDocument();
-  expect(inMap.every((link) => link.getAttribute('tabindex') === '-1')).toBe(true);
+  const morocco = await findOnMap(container, 'MA');
+
+  expect(morocco).toHaveAttribute('tabindex', '-1');
+  expect(morocco?.closest('[aria-hidden="true"]')).toBeInTheDocument();
 });
 
 test('a name points out its country on the map', async () => {
   const { container } = renderApp('/atlas');
+  const morocco = await findOnMap(container, 'MA');
 
   await userEvent.hover(await screen.findByRole('link', { name: 'Morocco' }));
 
-  expect(container.querySelector('svg [data-code="MA"]')).toHaveAttribute('data-active');
-  expect(container.querySelector('svg [data-code="IS"]')).not.toHaveAttribute('data-active');
+  expect(morocco).toHaveAttribute('data-active');
+  expect(await findOnMap(container, 'IS')).not.toHaveAttribute('data-active');
 });
 
 test('a country shows its recipes and what they are about', async () => {
