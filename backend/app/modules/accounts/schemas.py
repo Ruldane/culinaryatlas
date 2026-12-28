@@ -34,6 +34,8 @@ def _refuse_repetition(password: str) -> str:
 
 Email = Annotated[EmailStr, AfterValidator(str.lower), Field(max_length=254)]
 Token = Annotated[str, Field(min_length=1, max_length=128)]
+# Six digits of the phone, or a recovery code.
+Code = Annotated[str, StringConstraints(strip_whitespace=True, max_length=40)]
 NewPassword = Annotated[
     str, Field(min_length=12, max_length=128), AfterValidator(_refuse_repetition)
 ]
@@ -67,6 +69,14 @@ class Credentials(_Input):
 
     email: Annotated[str, StringConstraints(strip_whitespace=True, to_lower=True, max_length=254)]
     password: Annotated[str, Field(min_length=1, max_length=128)]
+    code: Code = Field(default="", description="Needed when the second factor is on.")
+
+
+class CurrentPassword(_Input):
+    """Proof that the person is still the one who signed in."""
+
+    password: Annotated[str, Field(min_length=1, max_length=128)]
+    code: Code = Field(default="", description="Needed when the second factor is on.")
 
 
 class EmailRequest(_Input):
@@ -110,6 +120,10 @@ class Me(PublicProfile):
 
     email: str
     role: Literal["member", "administrator"]
+    second_factor: bool
+    needs_second_factor: bool = Field(
+        description="This administrator can do nothing more than a member until it is on."
+    )
 
 
 class SessionState(BaseModel):

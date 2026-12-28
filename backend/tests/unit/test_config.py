@@ -54,9 +54,11 @@ def test_refuses_an_address_that_no_browser_would_send(address: str) -> None:
     [
         ({}, "https"),
         ({"app_base_url": "https://site.example", "rate_limit_multiplier": 50}, "multiplier"),
+        ({"app_base_url": "https://site.example", "admin_second_factor": False}, "second_factor"),
+        ({"app_base_url": "https://site.example"}, "app_secret_key"),
     ],
 )
-def test_production_requires_https_and_real_rate_limits(
+def test_production_refuses_the_settings_of_a_developer(
     change: dict[str, object], reason: str
 ) -> None:
     with pytest.raises(ValidationError, match=reason):

@@ -31,9 +31,9 @@ class Browser:
     def delete(self, path: str, **options: Any) -> Any:  # noqa: ANN401
         return self.request("DELETE", path, **options)
 
-    def sign_in(self, email: str, password: str) -> Any:  # noqa: ANN401
+    def sign_in(self, email: str, password: str, code: str = "") -> Any:  # noqa: ANN401
         """Sign in, and keep the CSRF token as the frontend does."""
-        response = self.post("/auth/login", {"email": email, "password": password})
+        response = self.post("/auth/login", {"email": email, "password": password, "code": code})
         if response.status_code == 200:
             self.headers["X-CSRF-Token"] = response.json()["csrf_token"]
         return response

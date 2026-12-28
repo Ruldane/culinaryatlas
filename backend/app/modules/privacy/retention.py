@@ -1,0 +1,40 @@
+"""How long the site keeps what nobody deletes. The privacy page repeats these numbers."""
+
+from datetime import timedelta
+
+from sqlalchemy import delete, func
+from sqlalchemy.orm import Session
+
+from app.ai.orchestration.models import AiCall, AssistantThread
+from app.modules.accounts.models import Invitation
+from app.modules.moderation.models import ModerationAction, Report
+from app.modules.notifications.models import Notification
+from app.modules.outbox.models import OutboxEvent
+
+ASSISTANT = timedelta(days=180)
+NEWS = timedelta(days=90)
+CLOSED_REPORTS = timedelta(days=365)
+# Longer than the reports: they show whether the same person was already warned.
+DECISIONS = timedelta(days=2 * 365)
+# Costs and delays only, without words.
+MODEL_CALLS = timedelta(days=400)
+FAILED_WORK = timedelta(days=30)
+UNUSED_INVITATIONS = timedelta(days=30)
+
+
+def forget_old(db: Session) -> None:
+    """Delete what is older than its delay."""
+    now = func.now()
+    for statement in (
+        delete(AssistantThread).where(AssistantThread.updated_at < now - ASSISTANT),
+        delete(Notification).where(Notification.created_at < now - NEWS),
+        delete(Report).where(Report.closed_at < now - CLOSED_REPORTS),
+        delete(ModerationAction).where(ModerationAction.created_at < now - DECISIONS),
+        delete(AiCall).where(AiCall.created_at < now - MODEL_CALLS),
+        # Its payload can hold an address.
+        delete(OutboxEvent).where(OutboxEvent.failed_at < now - FAILED_WORK),
+        delete(Invitation).where(
+            Invitation.used_at.is_(None), Invitation.expires_at < now - UNUSED_INVITATIONS
+        ),
+    ):
+        db.execute(statement)

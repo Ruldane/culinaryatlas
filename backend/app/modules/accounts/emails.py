@@ -16,6 +16,7 @@ from app.modules.accounts.models import TokenPurpose, User
 
 VERIFY = "accounts.send_verification"
 RECOVER = "accounts.send_recovery"
+DELETED = "accounts.send_goodbye"
 
 VERIFY_TEXT = """Hello {name},
 
@@ -36,6 +37,13 @@ The link works once, for one hour. If you did not ask for it, ignore this email:
 password stays the same.
 """
 
+DELETED_TEXT = """Hello {name},
+
+Your account on Culinary Atlas is deleted, with your recipes, comments and messages.
+
+If you did not ask for it, answer this email as soon as you can.
+"""
+
 
 class AccountEmails:
     """Handlers for the outbox."""
@@ -49,7 +57,11 @@ class AccountEmails:
 
     def handlers(self) -> dict[str, Callable[[dict[str, Any]], None]]:
         """Map each kind of work to its method."""
-        return {VERIFY: self.send_verification, RECOVER: self.send_recovery}
+        return {
+            VERIFY: self.send_verification,
+            RECOVER: self.send_recovery,
+            DELETED: self.send_goodbye,
+        }
 
     def send_verification(self, payload: dict[str, Any]) -> None:
         """Send a verification link, unless the address is unknown or already verified."""
@@ -71,6 +83,18 @@ class AccountEmails:
             RECOVER_TEXT,
         )
 
+    def send_goodbye(self, payload: dict[str, Any]) -> None:
+        """Tell the person, in case someone else asked for it. The account is already gone."""
+        text = DELETED_TEXT.format(name=payload["name"])
+        self._send_text(payload["email"], "Your account is deleted", text)
+
+    def _send_text(self, to: str, subject: str, text: str) -> None:
+        message = EmailMessage()
+        message["To"] = to
+        message["Subject"] = subject
+        message.set_content(text)
+        self._send(message)
+
     def _send_link(
         self, email: str, purpose: TokenPurpose, path: str, subject: str, text: str
     ) -> None:
@@ -80,9 +104,6 @@ class AccountEmails:
                 return
             name = user.profile.display_name
             token = replace_email_token(db, user.id, purpose)
-        message = EmailMessage()
-        message["To"] = email
-        message["Subject"] = subject
         # After the #, so that the token never reaches the logs of a web server.
-        message.set_content(text.format(name=name, link=f"{self._base_url}{path}#token={token}"))
-        self._send(message)
+        link = f"{self._base_url}{path}#token={token}"
+        self._send_text(email, subject, text.format(name=name, link=link))

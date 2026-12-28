@@ -1,5 +1,5 @@
 import type { ReactNode } from 'react';
-import { Navigate, useLocation } from 'react-router';
+import { Link, Navigate, useLocation } from 'react-router';
 
 import { Notice } from '@/components/ui/Notice';
 import { Waiting } from '@/components/ui/Waiting';
@@ -21,6 +21,13 @@ export function RequireUser({ administrator = false, children }: RequireUserProp
   if (user === null) return <Navigate to="/sign-in" replace state={{ from: pathname + search }} />;
   if (administrator && user.role !== 'administrator') {
     return <Notice title={t('forbidden.title')} text={t('forbidden.text')} />;
+  }
+  if (administrator && user.needs_second_factor) {
+    return (
+      <Notice title={t('forbidden.second.title')} text={t('forbidden.second.text')}>
+        <Link to="/account/security">{t('forbidden.second.go')}</Link>
+      </Notice>
+    );
   }
   return children(user);
 }

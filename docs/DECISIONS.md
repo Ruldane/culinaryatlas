@@ -65,6 +65,9 @@ Details and reasons are in the [Phase 1 plan](delivery/PHASE-1-PLAN.md).
 
 The owner lifted the phase gates and asked for the whole project to be built, with the Anthropic key added at the end. Choices made since then are listed in [CHOICES](delivery/CHOICES.md) and wait for the owner's final review.
 
+- **032:** `cryptography` encrypts the secrets of the second factor, with the key `APP_SECRET_KEY`. The codes themselves need the standard library only.
+- **033:** `qrcode.react` draws the QR code in the page, so the secret never goes to another service.
+
 ## Search by meaning (Phase 2)
 
 - **031:** the embedding model is `intfloat/multilingual-e5-small` (MIT, 384 dimensions), served by Text Embeddings Inference 1.10 in its own container. Measured on 2026-12-28 with `python -m app.manage evaluate-search`: 70 questions over 73 recipes.

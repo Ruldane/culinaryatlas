@@ -2,9 +2,11 @@ import type { RouteObject } from 'react-router';
 
 import { AccountPage } from '@/pages/accounts/AccountPage';
 import { CookPage } from '@/pages/accounts/CookPage';
+import { DataPage } from '@/pages/accounts/DataPage';
 import { EmailLinkPage } from '@/pages/accounts/EmailLinkPage';
 import { EmailRequestPage } from '@/pages/accounts/EmailRequestPage';
 import { RegisterPage } from '@/pages/accounts/RegisterPage';
+import { SecurityPage } from '@/pages/accounts/SecurityPage';
 import { TokensPage } from '@/pages/accounts/TokensPage';
 import { SignInPage } from '@/pages/accounts/SignInPage';
 import { ImportsPage } from '@/pages/admin/ImportsPage';
@@ -12,6 +14,7 @@ import { InvitationsPage } from '@/pages/admin/InvitationsPage';
 import { ModerationPage } from '@/pages/admin/ModerationPage';
 import { ReviewPage } from '@/pages/admin/ReviewPage';
 import { ReviewsPage } from '@/pages/admin/ReviewsPage';
+import { StatusPage } from '@/pages/admin/StatusPage';
 import { AssistantPage } from '@/pages/assistant/AssistantPage';
 import { AtlasPage } from '@/pages/atlas/AtlasPage';
 import { CountryPage } from '@/pages/atlas/CountryPage';
@@ -23,6 +26,7 @@ import { HomePage } from '@/pages/HomePage';
 import { MatchPage } from '@/pages/household/MatchPage';
 import { PreferencesPage } from '@/pages/household/PreferencesPage';
 import { KitchenPage } from '@/pages/KitchenPage';
+import { PrivacyPage, RulesPage } from '@/pages/legal/LegalPages';
 import { CollectionPage } from '@/pages/library/CollectionPage';
 import { SavedPage } from '@/pages/library/SavedPage';
 import { ConversationPage } from '@/pages/messages/ConversationPage';
@@ -62,6 +66,8 @@ export const routes: RouteObject[] = [
       { path: '/resend', element: <EmailRequestPage key="resend" kind="resend" /> },
       { path: '/account', element: <AccountPage /> },
       { path: '/account/tokens', element: <TokensPage /> },
+      { path: '/account/security', element: <SecurityPage /> },
+      { path: '/account/data', element: <DataPage /> },
       { path: '/account/community', element: <CommunityPage /> },
       { path: '/account/decisions', element: <DecisionsPage /> },
       { path: '/feed', element: <FeedPage /> },
@@ -90,6 +96,9 @@ export const routes: RouteObject[] = [
       { path: '/admin/moderation', element: <ModerationPage /> },
       { path: '/admin/reviews', element: <ReviewsPage /> },
       { path: '/admin/reviews/:id', element: <ReviewPage /> },
+      { path: '/admin/status', element: <StatusPage /> },
+      { path: '/privacy', element: <PrivacyPage /> },
+      { path: '/rules', element: <RulesPage /> },
       { path: '*', element: <NotFoundPage /> },
     ],
   },

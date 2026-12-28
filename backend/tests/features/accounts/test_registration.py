@@ -32,6 +32,8 @@ def test_invited_person_registers_verifies_and_signs_in(
         "display_name": "Ada",
         "biography": "",
         "role": "member",
+        "second_factor": False,
+        "needs_second_factor": False,
     }
 
 

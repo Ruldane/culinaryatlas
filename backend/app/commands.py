@@ -1,0 +1,123 @@
+"""What the commands of the operator do. `manage.py` reads their arguments."""
+
+from argparse import Namespace
+from collections.abc import Callable, Iterator
+from contextlib import contextmanager
+from uuid import UUID
+
+from sqlalchemy import func, select
+from sqlalchemy.orm import Session
+
+from app.ai.evaluation.assistant_quality import evaluate_assistant
+from app.ai.evaluation.photo_quality import evaluate_photos
+from app.ai.evaluation.search_quality import evaluate_search
+from app.ai.orchestration.meter import Meter
+from app.ai.providers import create_model
+from app.ai.providers.base import LanguageModel
+from app.core.config import Settings
+from app.infrastructure.embeddings import create_embedder
+from app.infrastructure.orm import open_sessions
+from app.infrastructure.storage import FileStore
+from app.modules.accounts import second_factor
+from app.modules.accounts.invitations import create_invitation
+from app.modules.accounts.models import Role, User
+from app.modules.catalog.samples import load_samples
+from app.modules.catalog.search_index import ask_for_vectors, index_recipes
+from app.modules.imports.service import request_imports
+from app.modules.operations.status import read_status
+from app.modules.privacy.erasure import erase
+
+Command = Callable[[Settings, Namespace], None]
+
+
+@contextmanager
+def _change(settings: Settings) -> Iterator[Session]:
+    with open_sessions(settings) as factory, factory.begin() as db:
+        yield db
+
+
+def _need_model(settings: Settings) -> LanguageModel:
+    model = create_model(settings)
+    if model is None:
+        raise SystemExit("Set ANTHROPIC_API_KEY first.")
+    return model
+
+
+def invite(settings: Settings, options: Namespace) -> None:
+    """Create an invitation and print its link."""
+    role = Role.ADMINISTRATOR if options.administrator else Role.MEMBER
+    with _change(settings) as db:
+        token = create_invitation(db, role=role, created_by=None)
+    print(f"{settings.app_base_url}/register#invitation={token}")
+
+
+def prepare_storage(settings: Settings, _: Namespace) -> None:
+    """Create the place where photos are kept."""
+    FileStore(settings).prepare()
+
+
+def add_samples(settings: Settings, _: Namespace) -> None:
+    """Add the sample recipes. Refused in production."""
+    with _change(settings) as db:
+        print(f"{load_samples(db, settings.app_env)} sample recipes added")
+
+
+def reindex(settings: Settings, _: Namespace) -> None:
+    """Rebuild the search index."""
+    with _change(settings) as db:
+        index_recipes(db)
+        ask_for_vectors(db)
+
+
+def try_assistant(settings: Settings, _: Namespace) -> None:
+    """Ask the real model the questions of the evaluation."""
+    model = _need_model(settings)
+    with open_sessions(settings) as factory:
+        print(evaluate_assistant(factory, create_embedder(settings), model))
+
+
+def try_photos(settings: Settings, options: Namespace) -> None:
+    """Show the real model photos whose foods are known."""
+    model = _need_model(settings)
+    with open_sessions(settings) as factory:
+        print(evaluate_photos(Meter(factory, model, settings.ai_daily_budget), options.folder))
+
+
+def try_search(settings: Settings, _: Namespace) -> None:
+    """Measure the search on known questions."""
+    with open_sessions(settings) as factory:
+        print(evaluate_search(factory, create_embedder(settings)))
+
+
+def import_recipes(settings: Settings, options: Namespace) -> None:
+    """Ask the worker to read pages of the approved cookbook."""
+    with _change(settings) as db:
+        request_imports(db, options.pages, options.country, admin_id=None)
+    print("The worker reads them now. The recipes wait for an administrator.")
+
+
+def reset_second_factor(settings: Settings, options: Namespace) -> None:
+    """Let a person who lost their phone and their codes sign in with the password alone."""
+    with _change(settings) as db:
+        user = db.scalar(select(User).where(func.lower(User.email) == options.email.lower()))
+        if user is None:
+            raise SystemExit("Nobody uses this address.")
+        second_factor.remove(db, user)
+    print("The second factor is off. The person can set it up again.")
+
+
+def erase_account(settings: Settings, options: Namespace) -> None:
+    """Repeat a deletion that a restored backup has brought back."""
+    with _change(settings) as db:
+        for user_id in options.ids:
+            print(f"{user_id}: {'erased' if erase(db, UUID(user_id)) else 'not here'}")
+
+
+def status(settings: Settings, _: Namespace) -> None:
+    """Print the state of the site. The exit code is 1 when it needs a person."""
+    with open_sessions(settings) as factory, factory() as db:
+        report = read_status(
+            db, settings.ai_daily_budget, searches_by_meaning=bool(settings.embeddings_url)
+        )
+    print(report.model_dump_json(indent=2))
+    raise SystemExit(1 if report.problems else 0)

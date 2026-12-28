@@ -15,6 +15,8 @@ export const ada: Me = {
   display_name: 'Ada',
   biography: '',
   role: 'member',
+  second_factor: false,
+  needs_second_factor: false,
 };
 
 /** Answer as the API does when it refuses. */

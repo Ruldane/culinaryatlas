@@ -11,7 +11,7 @@ from sqlalchemy.orm import Session
 from app.core.errors import ApiError
 from app.infrastructure.orm import SessionFactory
 from app.infrastructure.storage import FileStore
-from app.modules.accounts.models import Role, User
+from app.modules.accounts.models import User
 from app.modules.catalog.models import Recipe, RecipePhoto
 from app.modules.catalog.reading import is_public
 from app.modules.media.images import SIZES, ImageRefusedError, check_image, render_copies
@@ -69,9 +69,7 @@ def find_asset(db: Session, media_id: UUID, visitor: User | None) -> MediaAsset:
 
 
 def _is_own(asset: MediaAsset, visitor: User | None) -> bool:
-    return visitor is not None and (
-        asset.owner_id == visitor.id or visitor.role == Role.ADMINISTRATOR
-    )
+    return visitor is not None and (asset.owner_id == visitor.id or visitor.is_administrator)
 
 
 def _is_published(db: Session, media_id: UUID) -> bool:

@@ -4,7 +4,17 @@ from datetime import datetime
 from enum import StrEnum
 from uuid import UUID
 
-from sqlalchemy import ARRAY, CheckConstraint, ForeignKey, Text, func, text
+from sqlalchemy import (
+    ARRAY,
+    BigInteger,
+    CheckConstraint,
+    ForeignKey,
+    LargeBinary,
+    Text,
+    false,
+    func,
+    text,
+)
 from sqlalchemy.orm import Mapped, mapped_column, relationship
 
 from app.infrastructure.orm import Base
@@ -47,6 +57,20 @@ class User(Base):
     created_at: Mapped[datetime] = mapped_column(server_default=func.now())
 
     profile: Mapped["Profile"] = relationship(lazy="joined", innerjoin=True)
+    second_factor: Mapped["SecondFactor | None"] = relationship(lazy="joined", viewonly=True)
+
+    # Set for an administrator who has no second factor while the site asks for one.
+    held_back = False
+
+    @property
+    def has_second_factor(self) -> bool:
+        """Whether a sign-in needs a code."""
+        return self.second_factor is not None and self.second_factor.confirmed
+
+    @property
+    def is_administrator(self) -> bool:
+        """Whether this person may act as an administrator now."""
+        return self.role == Role.ADMINISTRATOR and not self.held_back
 
 
 class Profile(Base):
@@ -58,6 +82,22 @@ class Profile(Base):
     handle: Mapped[str] = mapped_column(unique=True)
     display_name: Mapped[str]
     biography: Mapped[str] = mapped_column(server_default="")
+
+
+class SecondFactor(Base):
+    """What the phone of a person knows. The secret is encrypted with a key of the server."""
+
+    __tablename__ = "second_factors"
+
+    user_id: Mapped[UUID] = mapped_column(ForeignKey(User.id, ondelete="CASCADE"), primary_key=True)
+    secret: Mapped[bytes]
+    confirmed: Mapped[bool] = mapped_column(server_default=false())
+    # The period of the last code, so that nobody can use it again.
+    last_step: Mapped[int] = mapped_column(BigInteger, server_default=text("0"))
+    recovery_hashes: Mapped[list[bytes]] = mapped_column(
+        ARRAY(LargeBinary), server_default=text("'{}'")
+    )
+    created_at: Mapped[datetime] = mapped_column(server_default=func.now())
 
 
 class UserSession(Base):

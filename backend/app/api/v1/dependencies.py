@@ -68,9 +68,18 @@ def check_origin(request: Request, settings: AppSettings) -> None:
         raise ApiError(403, "origin_invalid", "This request comes from another site.")
 
 
-def get_visitor(db: Db, session: SessionToken = None) -> User | None:
+def hold_back(user: User, settings: Settings) -> None:
+    """Take the powers of an administrator who has not set up the second factor yet."""
+    missing = user.role == Role.ADMINISTRATOR and not user.has_second_factor
+    user.held_back = missing and settings.admin_second_factor
+
+
+def get_visitor(db: Db, settings: AppSettings, session: SessionToken = None) -> User | None:
     """Return the signed-in person, or nothing."""
-    return find_session_user(db, session) if session else None
+    user = find_session_user(db, session) if session else None
+    if user:
+        hold_back(user, settings)
+    return user
 
 
 Visitor = Annotated[User | None, Depends(get_visitor)]
@@ -97,6 +106,8 @@ def require_administrator(user: CurrentUser) -> User:
     """Return the signed-in administrator."""
     if user.role != Role.ADMINISTRATOR:
         raise ApiError(403, "forbidden", "Only an administrator can do this.")
+    if not user.is_administrator:
+        raise ApiError(403, "second_factor_required", "Turn the second factor on first.")
     return user
 
 

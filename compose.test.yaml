@@ -9,6 +9,8 @@ x-backend: &backend
   environment: &backend-environment
     APP_ENV: development
     APP_BASE_URL: http://localhost:${E2E_PORT:-5181}
+    APP_SECRET_KEY: test-only
+    ADMIN_SECOND_FACTOR: "false"
     SMTP_HOST: mail
     STORAGE_URL: http://storage:8333
     STORAGE_ACCESS_KEY: culinary

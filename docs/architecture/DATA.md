@@ -9,6 +9,7 @@ Use UUID primary keys for domain objects, UTC timestamps, foreign keys, transact
 | users | id, normalized unique email, password_hash, status, role, email_verified_at, created_at |
 | profiles | user_id unique, handle unique, display_name, biography; later avatar_media_id |
 | sessions | token_hash, user_id, expiry; signing out deletes the row |
+| second_factors | user_id, secret (encrypted with `APP_SECRET_KEY`), confirmed, last_step (no code works twice), recovery_hashes |
 | email_tokens | token_hash, user_id, purpose (verify, recover), expiry; deleted when used or replaced |
 | invitations | token_hash, role, created_by, expiry, used_at, used_by; one link opens one account |
 | outbox | kind, payload, attempts, available_at, failed_at, last_error; written with the change it follows |
@@ -80,6 +81,22 @@ Do not retain raw third-party page text if rights do not permit it. Use versione
 | shopping_items | list_id, name, quantity, unit, sources (titles), at_home (pantry, staple: to check, not to buy), bought |
 
 `user_preferences.personal_suggestions` is the consent to suggestions made from favorites, collections, reactions and follows. It is false until the person agrees.
+
+## How long it is kept
+
+`app/modules/privacy/retention.py` holds the delays, and the worker applies them every hour. A test compares them with the privacy page.
+
+| What | Until |
+|---|---|
+| Account, words, lists, messages | the person deletes them |
+| Photo of a pantry | it was read; its list and any leftover file go after 1 day |
+| Conversation with the assistant | 180 days after the last question |
+| News | 90 days |
+| Closed reports, decisions | 1 year, 2 years |
+| Costs of the model, without words | 400 days |
+| Background work that was given up, unused invitations | 30 days |
+
+Deleting an account removes its rows, its recipes and its files. Decisions of moderation stay without a name and without the words. The log keeps the number of the account, so that `erase-account` can repeat the deletion after a backup is restored. `test_export.py` fails when a new table names a person and is neither exported nor explained.
 
 ## Integrity and lifecycle
 

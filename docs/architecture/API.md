@@ -39,6 +39,8 @@ All endpoints are under /api/v1 except health/readiness and generated documentat
 | F22 (built) | POST /assistant/ingredient-images (the photo is the body, 202); GET /assistant/ingredient-images/{id} until its status is final |
 | F23 (built) | GET /recipes/{slug}/translations/{language}, public; POST the same address to ask for one (202) |
 | F24 (built) | No route: the voice stays between the person and their browser |
+| Accounts, Phase 5 (built) | `code` in /auth/login: 401 `code_required` only after a right password. POST /me/second-factor (password, answers a secret), /me/second-factor/confirm (first code, answers 10 recovery codes), /me/second-factor/remove (password and code). GET /me/export; POST /me/delete (password, and a code when it is on) |
+| Operation, Phase 5 (built) | GET /admin/status: numbers and codes of problems, never words of anybody |
 | F26 (built) | GET/POST /me/tokens; DELETE /me/tokens/{id}. With `Authorization: Bearer`, a token opens the public catalog and /matches (`recipe:read`), POST /assistant/runs and GET /assistant/runs/{id} (`assistant:run`) |
 
 Exact naming is provisional. Record final API contract in an ADR before publishing externally.
@@ -57,7 +59,7 @@ A run is `queued`, `running`, `succeeded`, `failed` or `canceled`. Only the chec
 | AI run | Requesting user, plus narrowly scoped admin troubleshooting policy |
 | Conversation | Its two members only; every send checks the follow, the choice of the recipient, the accounts and the blocks |
 | Report | Its administrators; a reported message is copied into the report, and the rest of the conversation stays closed |
-| Admin ingestion/moderation | Explicit administrator/moderator roles |
+| Admin ingestion/moderation | Administrators whose second factor is on (403 `second_factor_required` until then) |
 | Media | Visibility inherited from asset/resource; signed private access where needed |
 
 A follow is not blanket messaging permission. Check recipient preference (followers, closed, etc.), account status, valid relationship and blocks on every send. Do not rely on frontend visibility of the message button.

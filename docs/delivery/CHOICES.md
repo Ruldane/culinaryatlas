@@ -116,3 +116,14 @@ How it works, its safety rules and its settings are in [ASSISTANT](../ai/ASSISTA
 - Emails, the search and the list of known foods stay in English. The French page asks for foods in English.
 - Cups, ounces and pounds become ml and g, and Celsius is added after Fahrenheit. Cups become volumes, never weights, because no density is invented. Spoons stay.
 - Reading aloud and listening are done by the browser. Listening starts after a consent, because some browsers send the sound to their maker. Only a phrase that is exactly a command counts.
+
+## Accounts, privacy and operation (Phase 5)
+
+- The second proof is required for administrators in production, and offered to everyone. It is off for administrators on a developer's computer.
+- Someone who loses the phone and the recovery codes needs the operator, who runs `reset-second-factor`. Recovering the password does not turn the second proof off.
+- An account is deleted at once, without a waiting period. Its recipes and messages go too, for everyone. An email says it was done.
+- The last administrator cannot leave.
+- The export holds the messages of both people, because the person can already read them on the site.
+- Delays: 180 days for the assistant, 90 for the news, 1 year for closed reports, 2 years for decisions. All are guesses to have checked.
+- The pages "Privacy" and "House rules" are drafts, and say so. Someone who knows the law must read them, and the name and address of the publisher are missing.
+- The state of the site is a page and a command. Nothing sends an alert by itself: the command answers 1 when something is wrong, for the monitoring that the host offers.

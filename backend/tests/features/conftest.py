@@ -55,6 +55,8 @@ def feature_settings() -> Settings:
         storage_bucket=f"features-{WORKER}",
         anthropic_api_key=SecretStr("fake"),
         ai_open_to="everyone",
+        # Has its own tests. The others use administrators without a phone.
+        admin_second_factor=False,
     )
     environment = os.environ | {
         "APP_ENV": "test",

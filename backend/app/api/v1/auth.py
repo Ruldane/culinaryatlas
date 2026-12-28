@@ -11,7 +11,9 @@ from app.api.v1.dependencies import (
     SessionToken,
     Visitor,
     client_address,
+    hold_back,
 )
+from app.core.config import Settings
 from app.infrastructure.rate_limit import RateLimiter
 from app.modules.accounts import service
 from app.modules.accounts.models import User
@@ -39,10 +41,19 @@ def describe(user: User) -> Me:
         {
             "email": user.email,
             "role": user.role,
+            "second_factor": user.has_second_factor,
+            "needs_second_factor": user.held_back,
             "handle": profile.handle,
             "display_name": profile.display_name,
             "biography": profile.biography,
         }
+    )
+
+
+def forget_session(response: Response, settings: Settings) -> None:
+    """Remove the cookie of this browser."""
+    response.delete_cookie(
+        SESSION_COOKIE, httponly=True, samesite="lax", secure=settings.uses_https
     )
 
 
@@ -92,7 +103,10 @@ def login(
     """Open a session in this browser."""
     limiter.hit("login-address", client_address(request), 100, QUARTER)
     limiter.hit("login", form.email, 10, QUARTER)
-    user, token = service.sign_in(db, form.email, form.password)
+    user = service.check_credentials(db, form.email, form.password)
+    service.check_second_factor(db, limiter, user, form.code, settings.app_secret_key)
+    hold_back(user, settings)
+    token = service.open_session(db, user)
     response.set_cookie(
         SESSION_COOKIE,
         token,
@@ -110,9 +124,7 @@ def logout(
 ) -> None:
     """End the session of this browser."""
     service.sign_out(db, session or "")
-    response.delete_cookie(
-        SESSION_COOKIE, httponly=True, samesite="lax", secure=settings.uses_https
-    )
+    forget_session(response, settings)
 
 
 @router.post("/recover", operation_id="requestRecovery", status_code=202)

@@ -572,6 +572,232 @@
         }
       }
     },
+    "/api/v1/me/second-factor": {
+      "post": {
+        "tags": [
+          "accounts"
+        ],
+        "summary": "Start",
+        "description": "Prepare a secret for an authenticator application. Nothing changes until the first code.",
+        "operationId": "startSecondFactor",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/CurrentPassword"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/SecondFactorSetup"
+                }
+              }
+            }
+          },
+          "4XX": {
+            "description": "The request was refused",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/me/second-factor/confirm": {
+      "post": {
+        "tags": [
+          "accounts"
+        ],
+        "summary": "Confirm",
+        "description": "Turn the second factor on. The other sessions of this person end.",
+        "operationId": "confirmSecondFactor",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/ConfirmCode"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/RecoveryCodes"
+                }
+              }
+            }
+          },
+          "4XX": {
+            "description": "The request was refused",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/me/second-factor/remove": {
+      "post": {
+        "tags": [
+          "accounts"
+        ],
+        "summary": "Remove",
+        "description": "Turn it off, with the password and a code.",
+        "operationId": "removeSecondFactor",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/CurrentPassword"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "204": {
+            "description": "Successful Response"
+          },
+          "4XX": {
+            "description": "The request was refused",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/me/export": {
+      "get": {
+        "tags": [
+          "accounts"
+        ],
+        "summary": "Export My Data",
+        "description": "Return everything that the site keeps about the signed-in person.",
+        "operationId": "exportMyData",
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "additionalProperties": {
+                    "items": {
+                      "additionalProperties": true,
+                      "type": "object"
+                    },
+                    "type": "array"
+                  },
+                  "type": "object",
+                  "title": "Response Exportmydata"
+                }
+              }
+            }
+          },
+          "4XX": {
+            "description": "The request was refused",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/me/delete": {
+      "post": {
+        "tags": [
+          "accounts"
+        ],
+        "summary": "Delete My Account",
+        "description": "Delete the account for good, with its recipes, photos, comments and messages.",
+        "operationId": "deleteMyAccount",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/CurrentPassword"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "204": {
+            "description": "Successful Response"
+          },
+          "4XX": {
+            "description": "The request was refused",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/admin/status": {
+      "get": {
+        "tags": [
+          "admin"
+        ],
+        "summary": "Get Status",
+        "description": "Return what waits, what failed and what the model costs.",
+        "operationId": "readSiteStatus",
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/SiteStatus"
+                }
+              }
+            }
+          },
+          "4XX": {
+            "description": "The request was refused",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
     "/api/v1/admin/invitations": {
       "get": {
         "tags": [
@@ -5671,6 +5897,22 @@
         "title": "CommunityChoices",
         "description": "Who may write to the person, and what they do not want to hear about."
       },
+      "ConfirmCode": {
+        "properties": {
+          "code": {
+            "type": "string",
+            "maxLength": 40,
+            "title": "Code"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "code"
+        ],
+        "title": "ConfirmCode",
+        "description": "The first code of the application."
+      },
       "ConversationItem": {
         "properties": {
           "person": {
@@ -5915,6 +6157,13 @@
             "maxLength": 128,
             "minLength": 1,
             "title": "Password"
+          },
+          "code": {
+            "type": "string",
+            "maxLength": 40,
+            "title": "Code",
+            "description": "Needed when the second factor is on.",
+            "default": ""
           }
         },
         "additionalProperties": false,
@@ -5925,6 +6174,30 @@
         ],
         "title": "Credentials",
         "description": "Sign-in form. The limits of a new password do not apply to an existing one."
+      },
+      "CurrentPassword": {
+        "properties": {
+          "password": {
+            "type": "string",
+            "maxLength": 128,
+            "minLength": 1,
+            "title": "Password"
+          },
+          "code": {
+            "type": "string",
+            "maxLength": 40,
+            "title": "Code",
+            "description": "Needed when the second factor is on.",
+            "default": ""
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "password"
+        ],
+        "title": "CurrentPassword",
+        "description": "Proof that the person is still the one who signed in."
       },
       "Decision": {
         "properties": {
@@ -6452,6 +6725,38 @@
         ],
         "title": "ErrorResponse",
         "description": "Envelope of every error."
+      },
+      "Failure": {
+        "properties": {
+          "kind": {
+            "type": "string",
+            "title": "Kind"
+          },
+          "error": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Error"
+          },
+          "failed_at": {
+            "type": "string",
+            "format": "date-time",
+            "title": "Failed At"
+          }
+        },
+        "type": "object",
+        "required": [
+          "kind",
+          "error",
+          "failed_at"
+        ],
+        "title": "Failure",
+        "description": "Work that was tried eight times. Its content is not shown."
       },
       "Feed": {
         "properties": {
@@ -7343,6 +7648,15 @@
               "administrator"
             ],
             "title": "Role"
+          },
+          "second_factor": {
+            "type": "boolean",
+            "title": "Second Factor"
+          },
+          "needs_second_factor": {
+            "type": "boolean",
+            "title": "Needs Second Factor",
+            "description": "This administrator can do nothing more than a member until it is on."
           }
         },
         "type": "object",
@@ -7351,7 +7665,9 @@
           "display_name",
           "biography",
           "email",
-          "role"
+          "role",
+          "second_factor",
+          "needs_second_factor"
         ],
         "title": "Me",
         "description": "What a person sees of the own account."
@@ -9056,6 +9372,23 @@
         "title": "RecipeSummary",
         "description": "A recipe in a list."
       },
+      "RecoveryCodes": {
+        "properties": {
+          "codes": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Codes"
+          }
+        },
+        "type": "object",
+        "required": [
+          "codes"
+        ],
+        "title": "RecoveryCodes",
+        "description": "Each one replaces a code of the phone, once."
+      },
       "Registration": {
         "properties": {
           "invitation": {
@@ -9603,6 +9936,26 @@
         "title": "Scope",
         "description": "What a token opens."
       },
+      "SecondFactorSetup": {
+        "properties": {
+          "secret": {
+            "type": "string",
+            "title": "Secret"
+          },
+          "address": {
+            "type": "string",
+            "title": "Address",
+            "description": "The content of the QR code."
+          }
+        },
+        "type": "object",
+        "required": [
+          "secret",
+          "address"
+        ],
+        "title": "SecondFactorSetup",
+        "description": "What an authenticator application needs. Shown once."
+      },
       "SessionState": {
         "properties": {
           "user": {
@@ -9668,6 +10021,100 @@
         ],
         "title": "Shopping",
         "description": "A list with its lines."
+      },
+      "SiteStatus": {
+        "properties": {
+          "problems": {
+            "items": {
+              "type": "string",
+              "enum": [
+                "work_late",
+                "work_failed",
+                "ai_budget_spent",
+                "ai_failing",
+                "vectors_missing"
+              ]
+            },
+            "type": "array",
+            "title": "Problems"
+          },
+          "work_waiting": {
+            "type": "integer",
+            "title": "Work Waiting"
+          },
+          "work_failed": {
+            "type": "integer",
+            "title": "Work Failed"
+          },
+          "failures": {
+            "items": {
+              "$ref": "#/components/schemas/Failure"
+            },
+            "type": "array",
+            "title": "Failures"
+          },
+          "ai_calls": {
+            "type": "integer",
+            "title": "Ai Calls",
+            "description": "Calls to the model in the last 24 hours."
+          },
+          "ai_calls_failed": {
+            "type": "integer",
+            "title": "Ai Calls Failed"
+          },
+          "ai_spent": {
+            "type": "string",
+            "title": "Ai Spent",
+            "description": "Dollars in the last 24 hours."
+          },
+          "ai_budget": {
+            "type": "string",
+            "title": "Ai Budget"
+          },
+          "people": {
+            "type": "integer",
+            "title": "People"
+          },
+          "recipes": {
+            "type": "integer",
+            "title": "Recipes"
+          },
+          "recipes_without_vectors": {
+            "type": "integer",
+            "title": "Recipes Without Vectors"
+          },
+          "reviews_waiting": {
+            "type": "integer",
+            "title": "Reviews Waiting"
+          },
+          "reports_waiting": {
+            "type": "integer",
+            "title": "Reports Waiting"
+          },
+          "appeals_waiting": {
+            "type": "integer",
+            "title": "Appeals Waiting"
+          }
+        },
+        "type": "object",
+        "required": [
+          "problems",
+          "work_waiting",
+          "work_failed",
+          "failures",
+          "ai_calls",
+          "ai_calls_failed",
+          "ai_spent",
+          "ai_budget",
+          "people",
+          "recipes",
+          "recipes_without_vectors",
+          "reviews_waiting",
+          "reports_waiting",
+          "appeals_waiting"
+        ],
+        "title": "SiteStatus",
+        "description": "The state of the site now. `problems` is empty when nothing needs a person."
       },
       "Slot": {
         "type": "string",

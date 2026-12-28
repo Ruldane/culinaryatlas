@@ -2,11 +2,15 @@
 
 from datetime import timedelta
 
+from pydantic import SecretStr
 from sqlalchemy import delete, func, select
 from sqlalchemy.exc import IntegrityError
 from sqlalchemy.orm import Session
 
+from app.core.config import Settings
 from app.core.errors import ApiError
+from app.infrastructure.rate_limit import RateLimiter
+from app.modules.accounts import second_factor
 from app.modules.accounts.email_tokens import use_email_token
 from app.modules.accounts.emails import RECOVER, VERIFY
 from app.modules.accounts.invitations import claim_invitation
@@ -18,7 +22,7 @@ from app.modules.accounts.models import (
     User,
     UserSession,
 )
-from app.modules.accounts.schemas import ProfileUpdate, Registration
+from app.modules.accounts.schemas import CurrentPassword, ProfileUpdate, Registration
 from app.modules.accounts.secrets import (
     hash_password,
     hash_token,
@@ -68,14 +72,42 @@ def verify_email(db: Session, token: str) -> None:
     user.email_verified_at = func.now()
 
 
-def sign_in(db: Session, email: str, password: str) -> tuple[User, str]:
-    """Open a session and return its token."""
+def check_credentials(db: Session, email: str, password: str) -> User:
+    """Return the person who knows this password."""
     user = db.scalar(select(User).where(User.email == email, User.status == "active"))
     if not password_matches(password, user.password_hash if user else None) or user is None:
         raise ApiError(401, "credentials_invalid", "The address or the password is wrong.")
     if user.email_verified_at is None:
         # Only said to someone who knows the password.
         raise ApiError(403, "email_not_verified", "Confirm your address first.")
+    return user
+
+
+def check_second_factor(
+    db: Session, limiter: RateLimiter, user: User, code: str, key: SecretStr
+) -> None:
+    """Ask for the code of the phone when the person turned that on."""
+    if not user.has_second_factor:
+        return
+    if not code:
+        raise ApiError(401, "code_required", "Enter the code of your authenticator application.")
+    # Only reached with the right password, so nobody else can use up these attempts.
+    limiter.hit("second-factor", str(user.id), limit=20, seconds=3600)
+    second_factor.check(db, user, code, key)
+
+
+def confirm_password(
+    db: Session, limiter: RateLimiter, user: User, proof: CurrentPassword, settings: Settings
+) -> None:
+    """Ask again who is there before a change that matters."""
+    limiter.hit("password", str(user.id), limit=10, seconds=900)
+    if not password_matches(proof.password, user.password_hash):
+        raise ApiError(403, "password_wrong", "This password is wrong.", fields=["password"])
+    check_second_factor(db, limiter, user, proof.code, settings.app_secret_key)
+
+
+def open_session(db: Session, user: User) -> str:
+    """Open a session and return its token."""
     token = new_token()
     db.add(
         UserSession(
@@ -84,7 +116,7 @@ def sign_in(db: Session, email: str, password: str) -> tuple[User, str]:
             expires_at=func.now() + SESSION_LIFETIME,
         )
     )
-    return user, token
+    return token
 
 
 def find_session_user(db: Session, token: str) -> User | None:

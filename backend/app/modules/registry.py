@@ -1,7 +1,9 @@
 """Import every model, so that relationships and checks know the whole schema."""
 
 from app.ai.orchestration import models as assistant
+from app.ai.photos import models as photos
 from app.ai.retrieval import models as retrieval
+from app.ai.translation import models as translation
 from app.modules.accounts import models as accounts
 from app.modules.catalog import models as catalog
 from app.modules.community import models as community
@@ -29,7 +31,9 @@ __all__ = [
     "moderation",
     "notifications",
     "outbox",
+    "photos",
     "planning",
     "retrieval",
     "studio",
+    "translation",
 ]

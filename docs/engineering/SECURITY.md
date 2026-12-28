@@ -10,7 +10,7 @@ This is an engineering checklist, not legal or food-safety certification. Review
 - Rate-limit sign-in, recovery, creation and expensive AI routes; prevent enumeration via generic errors.
 - Verify emails and use time-limited, single-use recovery/verification tokens.
 - Explicit RBAC and ownership checks on every backend use case, including signed media and AI run retrieval.
-- MFA for admin accounts before production, or an approved equivalent strong identity solution.
+- MFA for admin accounts before production, or an approved equivalent strong identity solution. As built (Phase 5): codes of an authenticator application (TOTP, RFC 6238), each usable once, with 10 recovery codes stored as hashes. Everyone can turn it on. In production an administrator acts as a member until it is on. Changing it, or deleting the account, asks for the password again.
 - Treat frontend access checks as UX only.
 
 ## Private messaging and community
@@ -55,7 +55,7 @@ This is an engineering checklist, not legal or food-safety certification. Review
 
 ## Privacy and reliability
 
-- Data export and deletion workflow, consent/preference tracking, retention schedule and backup purge policy.
+- Data export and deletion workflow, consent/preference tracking, retention schedule and backup purge policy. As built (Phase 5): [how long it is kept](../architecture/DATA.md#how-long-it-is-kept).
 - Delete/retract indexed content across storage, search, embeddings and caches with tracked jobs.
 - Secure secrets with environment/secret stores; no secrets in .env.example, .mcp.json, screenshots or logs.
 - TLS, restricted network exposure, minimal container privileges, dependency scans, pinned dependencies and patch process.

@@ -8,6 +8,9 @@ x-backend: &backend
   environment: &backend-environment
     APP_ENV: development
     APP_BASE_URL: http://localhost:${WEB_PORT:-5180}
+    APP_SECRET_KEY: ${APP_SECRET_KEY:-development only}
+    # Always on in production. Here it would stand in the way.
+    ADMIN_SECOND_FACTOR: ${ADMIN_SECOND_FACTOR:-false}
     SMTP_HOST: mail
     STORAGE_URL: http://storage:8333
     STORAGE_ACCESS_KEY: culinary

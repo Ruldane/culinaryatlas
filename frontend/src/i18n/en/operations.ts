@@ -1,0 +1,36 @@
+/** Texts of the page that watches the site. */
+export const operations = {
+  'kitchen.status': 'State of the site',
+  'kitchen.status.text': 'What waits, what failed, and what the assistant costs.',
+  'state.title': 'State of the site',
+  'state.text': 'Counted when you open the page. No words of anybody are shown here.',
+  'state.fine': 'Nothing needs you.',
+  'state.problems': 'What needs you',
+  'state.problem.work_late':
+    'Work has waited for more than ten minutes. The worker is stopped or cannot keep up.',
+  'state.problem.work_failed': 'Some work was given up after eight attempts. See the list below.',
+  'state.problem.ai_budget_spent':
+    'The assistant has spent its budget for 24 hours. It only searches until then.',
+  'state.problem.ai_failing': 'More than half of the calls to the model failed in 24 hours.',
+  'state.problem.vectors_missing':
+    'Some recipes are missing from the search by meaning. The model of the search may be down.',
+  'state.numbers': 'Numbers',
+  'state.waiting': 'Waiting for you',
+  'state.reviews_waiting': 'Recipes to review',
+  'state.reports_waiting': 'Reports',
+  'state.appeals_waiting': 'Answers to decisions',
+  'state.site': 'The site',
+  'state.people': 'Accounts',
+  'state.recipes': 'Published recipes',
+  'state.recipes_without_vectors': 'Not in the search by meaning yet',
+  'state.work': 'Background work',
+  'state.work_waiting': 'Waiting',
+  'state.work_failed': 'Given up',
+  'state.ai': 'Assistant, last 24 hours',
+  'state.ai_calls': 'Calls',
+  'state.ai_calls_failed': 'Failed calls',
+  'state.ai_spent': 'Spent',
+  'state.ai_spent.of': '${spent} of ${budget}',
+  'state.failures': 'Work that was given up',
+  'state.failure': '{kind}: {error}, {date}',
+} as const;

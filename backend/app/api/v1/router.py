@@ -13,12 +13,15 @@ from app.api.v1 import (
     media,
     messages,
     moderation,
+    operations,
     pantry,
     photos,
     planning,
+    privacy,
     profiles,
     recipes,
     reviews,
+    second_factor,
     studio,
     suggestions,
     tokens,
@@ -35,6 +38,9 @@ router = APIRouter(
 router.include_router(auth.router)
 router.include_router(profiles.router)
 router.include_router(tokens.router)
+router.include_router(second_factor.router)
+router.include_router(privacy.router)
+router.include_router(operations.router)
 router.include_router(admin.router)
 router.include_router(recipes.router)
 router.include_router(translations.router)

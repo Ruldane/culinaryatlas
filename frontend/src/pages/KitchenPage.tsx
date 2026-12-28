@@ -26,6 +26,7 @@ const OFFICE = [
   ['/admin/moderation', t('kitchen.moderation'), t('kitchen.moderation.text')],
   ['/admin/imports', t('kitchen.imports'), t('kitchen.imports.text')],
   ['/admin/invitations', t('kitchen.invitations'), t('kitchen.invitations.text')],
+  ['/admin/status', t('kitchen.status'), t('kitchen.status.text')],
 ] as const;
 
 export function KitchenPage() {

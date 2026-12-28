@@ -1,0 +1,55 @@
+.steps {
+  display: grid;
+  justify-items: start;
+  gap: var(--space-4);
+}
+
+.steps > * {
+  min-inline-size: 0;
+  max-inline-size: 100%;
+  margin: 0;
+}
+
+.steps h2:focus {
+  outline: none;
+}
+
+.steps form {
+  inline-size: 100%;
+}
+
+.picture {
+  block-size: auto;
+  border-radius: var(--radius-control);
+}
+
+.codes {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(14rem, 1fr));
+  gap: var(--space-2) var(--space-5);
+  inline-size: 100%;
+  padding: var(--space-4) var(--space-4) var(--space-4) var(--space-6);
+  border-radius: var(--radius-control);
+  background: var(--color-warm);
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-3);
+}
+
+.steps + .steps {
+  margin-block-start: var(--space-6);
+  padding-block-start: var(--space-5);
+  border-block-start: 1px solid var(--color-border);
+}
+
+.steps details {
+  inline-size: 100%;
+}
+
+.steps summary {
+  padding-block: var(--space-3);
+  cursor: pointer;
+}

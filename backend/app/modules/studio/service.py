@@ -8,7 +8,7 @@ from sqlalchemy import delete, func, or_, select
 from sqlalchemy.orm import Session
 
 from app.core.errors import ApiError
-from app.modules.accounts.models import Role, User
+from app.modules.accounts.models import User
 from app.modules.catalog.models import Origin, Recipe, RecipePhoto, RecipeVersion
 from app.modules.catalog.publication import add_version
 from app.modules.media.models import MediaAsset
@@ -59,7 +59,7 @@ def _write(draft: RecipeDraft, content: DraftContent) -> None:
 def _may_edit(recipe: Recipe, user: User) -> bool:
     """A cook edits their recipes. Administrators look after those without a cook."""
     if recipe.owner_id is None:
-        return user.role == Role.ADMINISTRATOR
+        return user.is_administrator
     return recipe.owner_id == user.id
 
 
@@ -133,7 +133,7 @@ def save_draft(
 
 def _refuse_borrowed(db: Session, media_id: UUID, user: User) -> None:
     """Refuse the photo of another cook, even a public one."""
-    if db.get_one(MediaAsset, media_id).owner_id != user.id and user.role != Role.ADMINISTRATOR:
+    if db.get_one(MediaAsset, media_id).owner_id != user.id and not user.is_administrator:
         raise ApiError(404, "not_found", "This photo does not exist.")
 
 

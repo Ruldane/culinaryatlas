@@ -33,6 +33,10 @@ export function Layout() {
       </main>
       <footer className={styles.footer}>
         <p>{t('app.workingTitle')}</p>
+        <p className={styles.links}>
+          <Link to="/privacy">{t('app.privacy')}</Link>
+          <Link to="/rules">{t('app.rules')}</Link>
+        </p>
         <LanguageChoice />
         <ServiceStatus />
       </footer>

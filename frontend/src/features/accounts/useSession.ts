@@ -20,22 +20,24 @@ export function useCurrentUser() {
 
 export function useSignIn() {
   const queries = useQueryClient();
-  return async (email: string, password: string) => {
-    const state = remember(await dataOf(signIn({ body: { email, password } })));
+  return async (email: string, password: string, code = '') => {
+    const state = remember(await dataOf(signIn({ body: { email, password, code } })));
     queries.setQueryData(sessionQuery.queryKey, state);
   };
 }
 
-export function useSignOut() {
+/** Leave nothing private on the screen or in memory. */
+export function useForgetSession() {
   const queries = useQueryClient();
-  return useMutation({
-    mutationFn: () => dataOf(signOut()),
-    // Even when the session had already ended, nothing private may stay on the screen.
-    onSettled: () => {
-      setCsrfToken(null);
-      // Replaced, not removed: the screens that are open must see the change.
-      queries.setQueryData(sessionQuery.queryKey, { user: null, csrf_token: null });
-      queries.removeQueries({ predicate: ({ queryKey }) => queryKey[0] !== 'session' });
-    },
-  });
+  return () => {
+    setCsrfToken(null);
+    // Replaced, not removed: the screens that are open must see the change.
+    queries.setQueryData(sessionQuery.queryKey, { user: null, csrf_token: null });
+    queries.removeQueries({ predicate: ({ queryKey }) => queryKey[0] !== 'session' });
+  };
+}
+
+export function useSignOut() {
+  // Even when the session had already ended.
+  return useMutation({ mutationFn: () => dataOf(signOut()), onSettled: useForgetSession() });
 }

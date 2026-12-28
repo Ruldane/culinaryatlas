@@ -23,11 +23,13 @@ from app.modules.accounts.service import purge_expired
 from app.modules.imports.work import ImportWork
 from app.modules.media.service import MediaWork, purge_unused
 from app.modules.outbox.service import process_outbox
+from app.modules.privacy.retention import forget_old
 
 CHECK_DEPENDENCIES = "system.check_dependencies"
 DISPATCH_OUTBOX = "outbox.dispatch"
 PURGE_ACCOUNTS = "accounts.purge_expired"
 PURGE_MEDIA = "media.purge_unused"
+FORGET = "privacy.forget_old"
 
 
 def register_tasks(celery: Celery, settings: Settings) -> None:
@@ -70,3 +72,9 @@ def register_tasks(celery: Celery, settings: Settings) -> None:
         with open_sessions(settings) as factory, factory.begin() as db:
             purge_unused(db)
             purge_photos(db, FileStore(settings))
+
+    @celery.task(name=FORGET, shared=False, ignore_result=True)
+    def forget() -> None:
+        """Delete what is older than the delays of the privacy page."""
+        with open_sessions(settings) as factory, factory.begin() as db:
+            forget_old(db)

@@ -302,6 +302,18 @@ export type CommunityChoices = {
 };
 
 /**
+ * ConfirmCode
+ *
+ * The first code of the application.
+ */
+export type ConfirmCode = {
+    /**
+     * Code
+     */
+    code: string;
+};
+
+/**
  * ConversationItem
  *
  * A conversation in the list.
@@ -485,6 +497,30 @@ export type Credentials = {
      * Password
      */
     password: string;
+    /**
+     * Code
+     *
+     * Needed when the second factor is on.
+     */
+    code?: string;
+};
+
+/**
+ * CurrentPassword
+ *
+ * Proof that the person is still the one who signed in.
+ */
+export type CurrentPassword = {
+    /**
+     * Password
+     */
+    password: string;
+    /**
+     * Code
+     *
+     * Needed when the second factor is on.
+     */
+    code?: string;
 };
 
 /**
@@ -758,6 +794,26 @@ export type ErrorDetail = {
  */
 export type ErrorResponse = {
     error: ErrorDetail;
+};
+
+/**
+ * Failure
+ *
+ * Work that was tried eight times. Its content is not shown.
+ */
+export type Failure = {
+    /**
+     * Kind
+     */
+    kind: string;
+    /**
+     * Error
+     */
+    error: string | null;
+    /**
+     * Failed At
+     */
+    failed_at: string;
 };
 
 /**
@@ -1295,6 +1351,16 @@ export type Me = {
      * Role
      */
     role: 'member' | 'administrator';
+    /**
+     * Second Factor
+     */
+    second_factor: boolean;
+    /**
+     * Needs Second Factor
+     *
+     * This administrator can do nothing more than a member until it is on.
+     */
+    needs_second_factor: boolean;
 };
 
 /**
@@ -2213,6 +2279,18 @@ export type RecipeSummary = {
 };
 
 /**
+ * RecoveryCodes
+ *
+ * Each one replaces a code of the phone, once.
+ */
+export type RecoveryCodes = {
+    /**
+     * Codes
+     */
+    codes: Array<string>;
+};
+
+/**
  * Registration
  *
  * Registration form.
@@ -2502,6 +2580,24 @@ export type SavedRecipe = {
 export type Scope = 'recipe:read' | 'assistant:run';
 
 /**
+ * SecondFactorSetup
+ *
+ * What an authenticator application needs. Shown once.
+ */
+export type SecondFactorSetup = {
+    /**
+     * Secret
+     */
+    secret: string;
+    /**
+     * Address
+     *
+     * The content of the QR code.
+     */
+    address: string;
+};
+
+/**
  * SessionState
  *
  * Who is signed in, and the token that every change must carry.
@@ -2536,6 +2632,74 @@ export type Shopping = {
      * Items
      */
     items: Array<Item>;
+};
+
+/**
+ * SiteStatus
+ *
+ * The state of the site now. `problems` is empty when nothing needs a person.
+ */
+export type SiteStatus = {
+    /**
+     * Problems
+     */
+    problems: Array<'work_late' | 'work_failed' | 'ai_budget_spent' | 'ai_failing' | 'vectors_missing'>;
+    /**
+     * Work Waiting
+     */
+    work_waiting: number;
+    /**
+     * Work Failed
+     */
+    work_failed: number;
+    /**
+     * Failures
+     */
+    failures: Array<Failure>;
+    /**
+     * Ai Calls
+     *
+     * Calls to the model in the last 24 hours.
+     */
+    ai_calls: number;
+    /**
+     * Ai Calls Failed
+     */
+    ai_calls_failed: number;
+    /**
+     * Ai Spent
+     *
+     * Dollars in the last 24 hours.
+     */
+    ai_spent: string;
+    /**
+     * Ai Budget
+     */
+    ai_budget: string;
+    /**
+     * People
+     */
+    people: number;
+    /**
+     * Recipes
+     */
+    recipes: number;
+    /**
+     * Recipes Without Vectors
+     */
+    recipes_without_vectors: number;
+    /**
+     * Reviews Waiting
+     */
+    reviews_waiting: number;
+    /**
+     * Reports Waiting
+     */
+    reports_waiting: number;
+    /**
+     * Appeals Waiting
+     */
+    appeals_waiting: number;
 };
 
 /**
@@ -3639,6 +3803,162 @@ export type RevokeTokenResponses = {
 };
 
 export type RevokeTokenResponse = RevokeTokenResponses[keyof RevokeTokenResponses];
+
+export type StartSecondFactorData = {
+    body: CurrentPassword;
+    path?: never;
+    query?: never;
+    url: '/api/v1/me/second-factor';
+};
+
+export type StartSecondFactorErrors = {
+    /**
+     * The request was refused
+     */
+    '4XX': ErrorResponse;
+};
+
+export type StartSecondFactorError = StartSecondFactorErrors[keyof StartSecondFactorErrors];
+
+export type StartSecondFactorResponses = {
+    /**
+     * Successful Response
+     */
+    200: SecondFactorSetup;
+};
+
+export type StartSecondFactorResponse = StartSecondFactorResponses[keyof StartSecondFactorResponses];
+
+export type ConfirmSecondFactorData = {
+    body: ConfirmCode;
+    path?: never;
+    query?: never;
+    url: '/api/v1/me/second-factor/confirm';
+};
+
+export type ConfirmSecondFactorErrors = {
+    /**
+     * The request was refused
+     */
+    '4XX': ErrorResponse;
+};
+
+export type ConfirmSecondFactorError = ConfirmSecondFactorErrors[keyof ConfirmSecondFactorErrors];
+
+export type ConfirmSecondFactorResponses = {
+    /**
+     * Successful Response
+     */
+    200: RecoveryCodes;
+};
+
+export type ConfirmSecondFactorResponse = ConfirmSecondFactorResponses[keyof ConfirmSecondFactorResponses];
+
+export type RemoveSecondFactorData = {
+    body: CurrentPassword;
+    path?: never;
+    query?: never;
+    url: '/api/v1/me/second-factor/remove';
+};
+
+export type RemoveSecondFactorErrors = {
+    /**
+     * The request was refused
+     */
+    '4XX': ErrorResponse;
+};
+
+export type RemoveSecondFactorError = RemoveSecondFactorErrors[keyof RemoveSecondFactorErrors];
+
+export type RemoveSecondFactorResponses = {
+    /**
+     * Successful Response
+     */
+    204: void;
+};
+
+export type RemoveSecondFactorResponse = RemoveSecondFactorResponses[keyof RemoveSecondFactorResponses];
+
+export type ExportMyDataData = {
+    body?: never;
+    path?: never;
+    query?: never;
+    url: '/api/v1/me/export';
+};
+
+export type ExportMyDataErrors = {
+    /**
+     * The request was refused
+     */
+    '4XX': ErrorResponse;
+};
+
+export type ExportMyDataError = ExportMyDataErrors[keyof ExportMyDataErrors];
+
+export type ExportMyDataResponses = {
+    /**
+     * Response Exportmydata
+     *
+     * Successful Response
+     */
+    200: {
+        [key: string]: Array<{
+            [key: string]: unknown;
+        }>;
+    };
+};
+
+export type ExportMyDataResponse = ExportMyDataResponses[keyof ExportMyDataResponses];
+
+export type DeleteMyAccountData = {
+    body: CurrentPassword;
+    path?: never;
+    query?: never;
+    url: '/api/v1/me/delete';
+};
+
+export type DeleteMyAccountErrors = {
+    /**
+     * The request was refused
+     */
+    '4XX': ErrorResponse;
+};
+
+export type DeleteMyAccountError = DeleteMyAccountErrors[keyof DeleteMyAccountErrors];
+
+export type DeleteMyAccountResponses = {
+    /**
+     * Successful Response
+     */
+    204: void;
+};
+
+export type DeleteMyAccountResponse = DeleteMyAccountResponses[keyof DeleteMyAccountResponses];
+
+export type ReadSiteStatusData = {
+    body?: never;
+    path?: never;
+    query?: never;
+    url: '/api/v1/admin/status';
+};
+
+export type ReadSiteStatusErrors = {
+    /**
+     * The request was refused
+     */
+    '4XX': ErrorResponse;
+};
+
+export type ReadSiteStatusError = ReadSiteStatusErrors[keyof ReadSiteStatusErrors];
+
+export type ReadSiteStatusResponses = {
+    /**
+     * Successful Response
+     */
+    200: SiteStatus;
+};
+
+export type ReadSiteStatusResponse = ReadSiteStatusResponses[keyof ReadSiteStatusResponses];
 
 export type ListInvitationsData = {
     body?: never;

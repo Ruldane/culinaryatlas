@@ -40,6 +40,12 @@ function Account({ user }: { user: Me }) {
             <li>
               <Link to="/account/tokens">{t('account.tokens')}</Link>
             </li>
+            <li>
+              <Link to="/account/security">{t('account.security')}</Link>
+            </li>
+            <li>
+              <Link to="/account/data">{t('account.data')}</Link>
+            </li>
           </ul>
           <button
             type="button"

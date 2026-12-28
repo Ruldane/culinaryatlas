@@ -1,0 +1,53 @@
+.status {
+  display: grid;
+  gap: var(--space-5);
+}
+
+.status h2 {
+  margin-block: 0 var(--space-2);
+  font-size: var(--text-lead);
+}
+
+.status li {
+  overflow-wrap: anywhere;
+}
+
+.fine,
+.problems {
+  margin: 0;
+  padding: var(--space-4);
+  border-radius: var(--radius-control);
+}
+
+.fine {
+  border: 1px solid var(--color-border);
+  background: var(--color-surface);
+}
+
+.problems {
+  background: var(--color-warm);
+}
+
+.problems ul {
+  margin: 0;
+  padding-inline-start: var(--space-4);
+}
+
+.numbers {
+  margin: 0;
+}
+
+.numbers > div {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: var(--space-4);
+  padding-block: var(--space-2);
+  border-block-end: 1px solid var(--color-border);
+}
+
+.numbers dd {
+  margin: 0;
+  font-variant-numeric: tabular-nums;
+  text-align: end;
+}

@@ -38,6 +38,11 @@ class Settings(BaseSettings):
     ai_daily_budget: Decimal = Field(default=Decimal(2), ge=0)
     # Real answers are for administrators until their quality is checked.
     ai_open_to: Literal["administrators", "everyone"] = "administrators"
+    # Encrypts the secrets that the server must read again. Losing it turns every second
+    # factor off for good, so keep a copy outside the server.
+    app_secret_key: SecretStr = SecretStr("development only")
+    # Administrators need a second factor. Off on a developer's computer only.
+    admin_second_factor: bool = True
     smtp_host: str
     smtp_port: int = 1025
     mail_from: str = "Culinary Atlas <hello@culinary-atlas.example>"
@@ -76,4 +81,8 @@ class Settings(BaseSettings):
             raise ValueError("embeddings_url cannot be fake in production")
         if self.app_env == "production" and self.anthropic_api_key.get_secret_value() == "fake":
             raise ValueError("anthropic_api_key cannot be fake in production")
+        if self.app_env == "production" and not self.admin_second_factor:
+            raise ValueError("admin_second_factor must stay on in production")
+        if self.app_env == "production" and len(self.app_secret_key.get_secret_value()) < 32:
+            raise ValueError("app_secret_key must hold at least 32 characters in production")
         return self
