@@ -102,6 +102,13 @@ class AuthorName(_Output):
     display_name: str
 
 
+class ParentRecipe(_Output):
+    """The recipe that this one adapts."""
+
+    slug: str
+    title: str
+
+
 class RecipeDetail(RecipeSummary):
     """A whole recipe. What is unknown is null."""
 
@@ -114,6 +121,8 @@ class RecipeDetail(RecipeSummary):
     source: SourceCredit | None
     photo: PhotoCredit | None
     author: AuthorName | None
+    # Null also when the original is no longer public.
+    adapted_from: ParentRecipe | None
 
     @computed_field  # type: ignore[prop-decorator]
     @property

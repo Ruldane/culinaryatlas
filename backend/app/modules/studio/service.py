@@ -26,6 +26,7 @@ def create_draft(
     *,
     origin: Origin = Origin.USER,
     source: dict[str, Any] | None = None,
+    parent: RecipeVersion | None = None,
 ) -> RecipeDraft:
     """Start a recipe. It gets its public address when it is published."""
     if owner_id:
@@ -36,7 +37,12 @@ def create_draft(
     db.add(recipe)
     db.flush()
     draft = RecipeDraft(
-        recipe=recipe, origin=origin, source=source, status=DraftStatus.EDITING, revision=1
+        recipe=recipe,
+        origin=origin,
+        source=source,
+        parent_version_id=parent.id if parent else None,
+        status=DraftStatus.EDITING,
+        revision=1,
     )
     _write(draft, content or DraftContent())
     db.add(draft)
@@ -89,6 +95,7 @@ def open_published(db: Session, user: User, slug: str) -> RecipeDraft:
         recipe=recipe,
         origin=version.origin,
         source=copy_source(version),
+        parent_version_id=version.parent_version_id,
         status=DraftStatus.PUBLISHED,
         revision=1,
     )
@@ -139,7 +146,7 @@ def submit(db: Session, draft: RecipeDraft) -> None:
     """Freeze the words in a new version, for the administrator to read."""
     _refuse_submitted(draft)
     content = complete(DraftContent.model_validate(draft.content), draft.source)
-    version = add_version(db, draft.recipe, content, Origin(draft.origin))
+    version = add_version(db, draft.recipe, content, Origin(draft.origin), draft.parent_version_id)
     draft.submitted_version_id = version.id
     draft.status = DraftStatus.SUBMITTED
     draft.note = None

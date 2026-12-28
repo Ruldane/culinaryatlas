@@ -125,6 +125,10 @@ class RecipeVersion(Base):
     cook_minutes: Mapped[int | None]
     total_minutes: Mapped[int | None]
     difficulty: Mapped[str | None]
+    # The version that this one adapts.
+    parent_version_id: Mapped[UUID | None] = mapped_column(
+        ForeignKey("recipe_versions.id", ondelete="SET NULL"), index=True
+    )
     created_at: Mapped[datetime] = mapped_column(server_default=func.now())
 
     ingredients: Mapped[list["RecipeIngredient"]] = relationship(

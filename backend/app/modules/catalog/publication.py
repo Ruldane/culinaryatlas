@@ -49,11 +49,17 @@ def _free_address(db: Session, title: str, recipe_id: UUID | None = None) -> str
 
 
 def add_version(
-    db: Session, recipe: Recipe, content: RecipeContent, origin: Origin
+    db: Session,
+    recipe: Recipe,
+    content: RecipeContent,
+    origin: Origin,
+    parent_version_id: UUID | None = None,
 ) -> RecipeVersion:
     """Store new content beside the published one, which readers keep seeing."""
-    if (origin is Origin.IMPORTED) != (content.source is not None):
-        raise ValueError("an imported recipe needs its source, and only an imported one has it")
+    if origin is Origin.IMPORTED and content.source is None:
+        raise ValueError("an imported recipe needs its source")
+    if origin is Origin.USER and content.source is not None:
+        raise ValueError("only an import, or an adaptation of one, has a source")
     # The lock makes two saves at the same time take two different numbers.
     db.execute(select(Recipe.id).where(Recipe.id == recipe.id).with_for_update())
     latest = db.scalar(
@@ -63,6 +69,7 @@ def add_version(
         recipe_id=recipe.id,
         revision=(latest or 0) + 1,
         origin=origin,
+        parent_version_id=parent_version_id,
         **content.model_dump(exclude=PARTS),
     )
     db.add(version)

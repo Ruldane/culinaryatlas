@@ -58,9 +58,9 @@ Draft changes must not silently overwrite a published version. Publishing is tra
 |---|---|
 | import_items | page unique, country_code, status (waiting, staged, refused), reason, content_hash unique, recipe_id, requested_by; the retries belong to the outbox |
 | retrieval_chunks | version_id, model, kind (overview, ingredients, method), text, embedding (384 numbers); one row per part and per model, and no copy of visibility |
-| assistant_threads | user_id, title, current constraints, timestamps; distinct from private-message conversations |
-| ai_runs | thread_id, user_id, trace id, request class, model/prompt versions, latency, usage, status |
-| ai_outputs | run_id, structured output reference, provenance, validation status |
+| assistant_threads | user_id, title, timestamps; distinct from private-message conversations |
+| ai_runs | thread_id, user_id, request_key, kind, question, options, parent_version_id, status, stage, checked result, error, saved_recipe_id |
+| ai_calls | run_id, task, model, prompt version, outcome, tokens, cost, latency; no text, and kept without its run when the conversation is deleted, for the budget |
 | outbox | event type, resource IDs, payload, status, attempts; covers indexing, notifications and deletion cleanup |
 
 Do not retain raw third-party page text if rights do not permit it. Use versioned embeddings or separate index generations when model dimensions change; never mix incompatible models in one similarity calculation.

@@ -1,0 +1,78 @@
+"""Claude, through the official library of Anthropic."""
+
+import json
+import logging
+from typing import Any
+
+import anthropic
+import httpx2
+from anthropic.types.beta import BetaMessage
+from pydantic import BaseModel, ValidationError
+
+from app.ai.prompts import read_prompt
+from app.ai.providers.base import ModelError, Reply, Task, Usage
+
+logger = logging.getLogger(__name__)
+
+# When the first model declines a harmless request, the API may ask another one.
+FALLBACK = "server-side-fallback-2026-07-01"
+
+
+class Claude:
+    """Sends the data of one task, and nothing that names the person."""
+
+    def __init__(self, key: str, model: str, http_client: httpx2.Client | None = None) -> None:
+        self.name = model
+        self._client = anthropic.Anthropic(api_key=key, http_client=http_client)
+
+    def answer[Output: BaseModel](
+        self, task: Task[Output], data: dict[str, Any], seconds: float
+    ) -> Reply[Output]:
+        """Ask once, and once more if the network or the service fails."""
+        client = self._client.with_options(timeout=seconds / 2, max_retries=1)
+        schema = anthropic.transform_schema(task.output)
+        try:
+            message = client.beta.messages.create(
+                model=self.name,
+                max_tokens=task.max_tokens,
+                # The same for everyone, so that the service can keep it ready.
+                system=[
+                    {
+                        "type": "text",
+                        "text": read_prompt(task.name).text,
+                        "cache_control": {"type": "ephemeral"},
+                    }
+                ],
+                messages=[{"role": "user", "content": json.dumps(data, ensure_ascii=False)}],
+                output_config={
+                    "effort": task.effort,
+                    "format": {"type": "json_schema", "schema": schema},
+                },
+                betas=[FALLBACK],
+                fallbacks="default",
+            )
+        except anthropic.APIError as error:
+            # Only the type: the text of an error can repeat the request.
+            logger.warning("Claude does not answer (%s)", type(error).__name__)
+            raise ModelError("model_unavailable") from error
+        return self._read(task, message)
+
+    def _read[Output: BaseModel](self, task: Task[Output], message: BetaMessage) -> Reply[Output]:
+        used = message.usage
+        usage = Usage(
+            model=message.model,
+            input_tokens=used.input_tokens,
+            output_tokens=used.output_tokens,
+            cache_read_tokens=used.cache_read_input_tokens or 0,
+            cache_write_tokens=used.cache_creation_input_tokens or 0,
+        )
+        if message.stop_reason == "refusal":
+            raise ModelError("model_refused", usage)
+        text = "".join(block.text for block in message.content if block.type == "text")
+        try:
+            if message.stop_reason != "end_turn":
+                raise ValueError(message.stop_reason)
+            return Reply(task.output.model_validate_json(text), usage)
+        except (ValidationError, ValueError) as error:
+            logger.warning("Unusable answer to %s (%s)", task.name, message.stop_reason)
+            raise ModelError("model_invalid", usage) from error

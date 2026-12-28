@@ -5,6 +5,9 @@ from email.message import EmailMessage
 
 from sqlalchemy.orm import Session, sessionmaker
 
+from app.ai.orchestration.work import AssistantWork
+from app.ai.providers.base import LanguageModel
+from app.ai.providers.fake import FakeModel
 from app.ai.retrieval.indexing import EmbeddingWork
 from app.core.config import Settings
 from app.infrastructure.embeddings import FakeEmbedder
@@ -23,6 +26,9 @@ class Mailbox:
         self._factory = factory
         self.messages: list[EmailMessage] = []
         self.broken = False
+        # A test may put another model here, or none.
+        self.model: LanguageModel | None = FakeModel()
+        self.budget = settings.ai_daily_budget
         emails = AccountEmails(settings.app_base_url, factory, self._send)
         store = FileStore(settings)
         media = MediaWork(factory, store)
@@ -41,7 +47,8 @@ class Mailbox:
     def deliver(self) -> list[EmailMessage]:
         """Do the waiting work, and return the emails that it sent."""
         already = len(self.messages)
-        process_outbox(self._factory, self._handlers)
+        assistant = AssistantWork(self._factory, FakeEmbedder(), self.model, self.budget)
+        process_outbox(self._factory, self._handlers | assistant.handlers())
         return self.messages[already:]
 
     def link_token(self) -> str:

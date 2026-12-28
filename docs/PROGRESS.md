@@ -23,10 +23,10 @@ For each feature, check only after implementation, required tests, docs and acce
 - [ ] F06 Media, built: [upload](../backend/tests/features/media/test_upload.py), [visibility](../backend/tests/features/media/test_visibility.py), [photo on the plate](../frontend/src/pages/recipes/recipe.test.tsx), [upload journey](../frontend/tests/e2e/studio.spec.ts).
 - [ ] F07 Favorites and collections, built: [API tests](../backend/tests/features/library/test_library.py), [screen tests](../frontend/src/pages/library/library.test.tsx), [browser journey](../frontend/tests/e2e/library.spec.ts).
 - [ ] F08 Authorized ingestion, built: [API tests](../backend/tests/features/imports/test_imports.py), [source tests](../backend/tests/unit/test_wikimedia.py), [screen tests](../frontend/src/pages/admin/imports.test.tsx), [browser journey](../frontend/tests/e2e/imports.spec.ts).
-- [ ] F09 Conversational RAG, search built: [search tests](../backend/tests/features/ai/test_retrieval.py), [measures](DECISIONS.md#search-by-meaning-phase-2).
+- [ ] F09 Conversational RAG, built with a fake model: [search tests](../backend/tests/features/ai/test_retrieval.py), [measures](DECISIONS.md#search-by-meaning-phase-2), [conversation tests](../backend/tests/features/ai/test_assistant.py), [life of a run](../backend/tests/features/ai/test_runs.py), [screen tests](../frontend/src/pages/assistant/assistant.test.tsx), [browser journey](../frontend/tests/e2e/assistant.spec.ts).
 - [ ] F10 Ingredient matching, built: [food list](../backend/tests/unit/test_foods.py), [API tests](../backend/tests/features/household/test_matching.py), [screen tests](../frontend/src/pages/household/household.test.tsx), [browser journey](../frontend/tests/e2e/household.spec.ts).
-- [ ] F11 Original recipe generation
-- [ ] F12 Adaptation and substitutions
+- [ ] F11 Original recipe generation, built with a fake model: [API tests](../backend/tests/features/ai/test_written_recipes.py), [safety rules](../backend/tests/unit/test_safety.py).
+- [ ] F12 Adaptation and substitutions, built with a fake model: [API tests](../backend/tests/features/ai/test_written_recipes.py), [browser journey](../frontend/tests/e2e/assistant.spec.ts).
 - [ ] F13 Creator following
 - [ ] F14 Feed
 - [ ] F15 Comments/reactions

@@ -1,0 +1,56 @@
+# The assistant (F09, F11, F12)
+
+## A run
+
+A question is stored as a run, and the worker does it. The page reads the run every 1.5 seconds until it is over. A run is never done twice: if the worker stops in the middle, the run fails and the person asks again.
+
+1. **Understand:** one call turns the words into an intent, a search in English, ingredients, exclusions and limits.
+2. **Search:** no model. The saved exclusions of the person are added, and nothing in a request can remove them.
+3. **Answer, create or adapt:** one call, with the recipes that were found. Without any recipe there is no call.
+4. **Check:** fixed rules read the result. A recipe that breaks them is sent back once with its problems, then refused.
+
+At most 3 calls and 200 seconds for each run.
+
+## What the model receives and can do
+
+It has no tool and no access to the site. It receives the request, the earlier questions of the conversation, and the public recipes that were found. It never receives a name, an address or an account. Text inside a request or a recipe is marked as data. An answer can only name recipes by the short names of its own request, so an invented recipe is dropped.
+
+## When it does not answer
+
+Without a key, above the budget, or when the model fails or declines, the person gets the results of the search, and the page says that no AI wrote them. An adaptation has no such substitute, so it fails with its reason.
+
+## Recipes that it writes
+
+- Marked as written by an AI, on every page and for good, even after a cook edits them.
+- Private until the cook saves them in the studio, sends them, and an administrator approves them.
+- No country and no claim of tradition for a new recipe. An adaptation keeps the places, the credits and the license of the original, and links to it.
+- The fields, the exclusions in the list and in the steps, the time and the servings are checked by code.
+
+## Safety rules
+
+[safety.py](../../backend/app/ai/safety.py) holds them. They read words, and no model can remove them.
+
+- Temperatures: the chart of the [USDA](https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart), read on 2026-12-28 through a search engine, because the page refuses programs. Poultry 74 °C, ground meat and egg dishes 71 °C, whole cuts and fish 63 °C.
+- Home canning, curing, raw poultry or pork, garlic kept in oil and foraged plants are declined. The [CDC](https://www.cdc.gov/botulism/prevention/home-canned-foods.html) asks to follow tested recipes only.
+- A request about a baby, a pregnancy, an allergy or an illness gets a warning to ask a health professional.
+- These rules find words, not every danger. No food safety specialist has read them.
+
+## Settings
+
+| Name | Meaning |
+|---|---|
+| ANTHROPIC_API_KEY | Empty: search only |
+| AI_MODEL | `claude-opus-5-6` (default) or `claude-sonnet-5-6` |
+| AI_DAILY_BUDGET | Dollars for 24 hours, for the whole site. Checked before each call, so runs already started can pass it by a few cents |
+| AI_OPEN_TO | `administrators` until the quality is checked, then `everyone` |
+
+When the model declines a harmless request, the API may ask another model of the same company. Anthropic keeps the requests to Claude Opus 5.6 for 30 days.
+
+## Before opening it to everyone
+
+1. Put the key in `.env`, then `docker compose up -d --wait`.
+2. Run `docker compose exec worker python -m app.manage evaluate-assistant`. It asks 17 requests and prints each verdict, each answer and the cost.
+3. Read the answers. The fixed rules see a forbidden food, not a bad dish.
+4. Try it as an administrator, then set `AI_OPEN_TO=everyone`.
+
+The tests of the project use a fake model. They prove the rules above, and say nothing about the quality of real answers.

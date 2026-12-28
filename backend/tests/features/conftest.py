@@ -53,6 +53,8 @@ def feature_settings() -> Settings:
         storage_access_key=SecretStr(os.environ["TEST_STORAGE_ACCESS_KEY"]),
         storage_secret_key=SecretStr(os.environ["TEST_STORAGE_SECRET_KEY"]),
         storage_bucket=f"features-{WORKER}",
+        anthropic_api_key=SecretStr("fake"),
+        ai_open_to="everyone",
     )
     environment = os.environ | {
         "APP_ENV": "test",

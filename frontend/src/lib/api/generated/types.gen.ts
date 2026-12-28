@@ -869,6 +869,13 @@ export type NewInvitation = {
 };
 
 /**
+ * Note
+ *
+ * Warnings of the site. They come from fixed rules, never from the model.
+ */
+export type Note = 'poultry' | 'ground_meat' | 'whole_meat' | 'fish' | 'eggs' | 'appliance' | 'allergens' | 'vulnerable' | 'health';
+
+/**
  * OwnRecipe
  *
  * A recipe in the list of its cook.
@@ -912,6 +919,22 @@ export type OwnRecipeList = {
      * Items
      */
     items: Array<OwnRecipe>;
+};
+
+/**
+ * ParentRecipe
+ *
+ * The recipe that this one adapts.
+ */
+export type ParentRecipe = {
+    /**
+     * Slug
+     */
+    slug: string;
+    /**
+     * Title
+     */
+    title: string;
 };
 
 /**
@@ -1145,6 +1168,7 @@ export type RecipeDetail = {
     steps: Array<StepItem>;
     source: SourceCredit | null;
     author: AuthorName | null;
+    adapted_from: ParentRecipe | null;
     /**
      * Contains
      *
@@ -1303,6 +1327,152 @@ export type ReviewPage = {
 };
 
 /**
+ * Run
+ *
+ * A request and, once it is done, its answer. Ask again until `status` is final.
+ */
+export type Run = {
+    /**
+     * Id
+     */
+    id: string;
+    /**
+     * Thread Id
+     */
+    thread_id: string;
+    /**
+     * Kind
+     */
+    kind: 'ask' | 'adapt';
+    /**
+     * Question
+     */
+    question: string;
+    /**
+     * Status
+     */
+    status: 'queued' | 'running' | 'succeeded' | 'failed' | 'canceled';
+    /**
+     * Stage
+     */
+    stage: string | null;
+    /**
+     * Error
+     */
+    error: string | null;
+    /**
+     * Created At
+     */
+    created_at: string;
+    answer: RunAnswer | null;
+    /**
+     * Saved Recipe Id
+     */
+    saved_recipe_id: string | null;
+};
+
+/**
+ * RunAnswer
+ *
+ * The answer. `written_by` tells whether a model wrote any of its words.
+ */
+export type RunAnswer = {
+    /**
+     * Kind
+     */
+    kind: 'recipes' | 'recipe' | 'question' | 'nothing' | 'declined';
+    /**
+     * Written By
+     */
+    written_by: 'ai' | 'site';
+    /**
+     * Fallback
+     *
+     * Why the site answered alone.
+     */
+    fallback: string | null;
+    /**
+     * Message
+     */
+    message: string;
+    /**
+     * Enough
+     *
+     * False: the recipes are only neighbors of the request.
+     */
+    enough: boolean;
+    /**
+     * Recipes
+     */
+    recipes: Array<SuggestedRecipe>;
+    /**
+     * A recipe written by AI. It is not public.
+     */
+    recipe: RecipeDetail | null;
+    /**
+     * Changes
+     */
+    changes: Array<string>;
+    /**
+     * Notes
+     */
+    notes: Array<Note>;
+    /**
+     * Ingredients
+     */
+    ingredients: Array<string>;
+    /**
+     * Left Out Groups
+     */
+    left_out_groups: Array<FoodGroup>;
+    /**
+     * Left Out Foods
+     */
+    left_out_foods: Array<string>;
+    /**
+     * Max Minutes
+     */
+    max_minutes: number | null;
+};
+
+/**
+ * RunRequest
+ *
+ * A question, or with `recipe` a change to make to that recipe.
+ */
+export type RunRequest = {
+    /**
+     * Question
+     */
+    question: string;
+    /**
+     * Thread Id
+     */
+    thread_id?: string | null;
+    /**
+     * Recipe
+     */
+    recipe?: string | null;
+    /**
+     * Servings
+     */
+    servings?: number | null;
+    appliance?: Appliance | null;
+};
+
+/**
+ * SavedRecipe
+ *
+ * The private draft made from an answer.
+ */
+export type SavedRecipe = {
+    /**
+     * Recipe Id
+     */
+    recipe_id: string;
+};
+
+/**
  * SessionState
  *
  * Who is signed in, and the token that every change must carry.
@@ -1384,6 +1554,19 @@ export type Submission = {
 };
 
 /**
+ * SuggestedRecipe
+ *
+ * A recipe of the atlas. `why` is empty when no model wrote it.
+ */
+export type SuggestedRecipe = {
+    recipe: RecipeSummary;
+    /**
+     * Why
+     */
+    why: string;
+};
+
+/**
  * TermCount
  *
  * A term with the number of its recipes.
@@ -1444,6 +1627,68 @@ export type TermList = {
      * Items
      */
     items: Array<TermCount>;
+};
+
+/**
+ * Thread
+ *
+ * A conversation.
+ */
+export type Thread = {
+    /**
+     * Id
+     */
+    id: string;
+    /**
+     * Title
+     */
+    title: string;
+    /**
+     * Updated At
+     */
+    updated_at: string;
+};
+
+/**
+ * ThreadDetail
+ *
+ * A conversation with its requests.
+ */
+export type ThreadDetail = {
+    /**
+     * Id
+     */
+    id: string;
+    /**
+     * Title
+     */
+    title: string;
+    /**
+     * Updated At
+     */
+    updated_at: string;
+    /**
+     * Runs
+     */
+    runs: Array<Run>;
+};
+
+/**
+ * ThreadList
+ *
+ * The conversations of the person.
+ */
+export type ThreadList = {
+    /**
+     * Items
+     */
+    items: Array<Thread>;
+    /**
+     * Writes
+     *
+     * False: no model answers, the assistant only searches.
+     */
+    writes: boolean;
 };
 
 /**
@@ -1570,6 +1815,7 @@ export type RecipeDetailWritable = {
     steps: Array<StepItem>;
     source: SourceCredit | null;
     author: AuthorName | null;
+    adapted_from: ParentRecipe | null;
 };
 
 /**
@@ -1606,6 +1852,139 @@ export type ReviewPageWritable = {
      */
     submitted_at: string;
     recipe: RecipeDetailWritable;
+};
+
+/**
+ * Run
+ *
+ * A request and, once it is done, its answer. Ask again until `status` is final.
+ */
+export type RunWritable = {
+    /**
+     * Id
+     */
+    id: string;
+    /**
+     * Thread Id
+     */
+    thread_id: string;
+    /**
+     * Kind
+     */
+    kind: 'ask' | 'adapt';
+    /**
+     * Question
+     */
+    question: string;
+    /**
+     * Status
+     */
+    status: 'queued' | 'running' | 'succeeded' | 'failed' | 'canceled';
+    /**
+     * Stage
+     */
+    stage: string | null;
+    /**
+     * Error
+     */
+    error: string | null;
+    /**
+     * Created At
+     */
+    created_at: string;
+    answer: RunAnswerWritable | null;
+    /**
+     * Saved Recipe Id
+     */
+    saved_recipe_id: string | null;
+};
+
+/**
+ * RunAnswer
+ *
+ * The answer. `written_by` tells whether a model wrote any of its words.
+ */
+export type RunAnswerWritable = {
+    /**
+     * Kind
+     */
+    kind: 'recipes' | 'recipe' | 'question' | 'nothing' | 'declined';
+    /**
+     * Written By
+     */
+    written_by: 'ai' | 'site';
+    /**
+     * Fallback
+     *
+     * Why the site answered alone.
+     */
+    fallback: string | null;
+    /**
+     * Message
+     */
+    message: string;
+    /**
+     * Enough
+     *
+     * False: the recipes are only neighbors of the request.
+     */
+    enough: boolean;
+    /**
+     * Recipes
+     */
+    recipes: Array<SuggestedRecipe>;
+    /**
+     * A recipe written by AI. It is not public.
+     */
+    recipe: RecipeDetailWritable | null;
+    /**
+     * Changes
+     */
+    changes: Array<string>;
+    /**
+     * Notes
+     */
+    notes: Array<Note>;
+    /**
+     * Ingredients
+     */
+    ingredients: Array<string>;
+    /**
+     * Left Out Groups
+     */
+    left_out_groups: Array<FoodGroup>;
+    /**
+     * Left Out Foods
+     */
+    left_out_foods: Array<string>;
+    /**
+     * Max Minutes
+     */
+    max_minutes: number | null;
+};
+
+/**
+ * ThreadDetail
+ *
+ * A conversation with its requests.
+ */
+export type ThreadDetailWritable = {
+    /**
+     * Id
+     */
+    id: string;
+    /**
+     * Title
+     */
+    title: string;
+    /**
+     * Updated At
+     */
+    updated_at: string;
+    /**
+     * Runs
+     */
+    runs: Array<RunWritable>;
 };
 
 export type GetHealthData = {
@@ -2215,6 +2594,212 @@ export type ListIngredientsResponses = {
 };
 
 export type ListIngredientsResponse = ListIngredientsResponses[keyof ListIngredientsResponses];
+
+export type StartRunData = {
+    body: RunRequest;
+    headers: {
+        /**
+         * Idempotency-Key
+         */
+        'idempotency-key': string;
+    };
+    path?: never;
+    query?: never;
+    url: '/api/v1/assistant/runs';
+};
+
+export type StartRunErrors = {
+    /**
+     * The request was refused
+     */
+    '4XX': ErrorResponse;
+};
+
+export type StartRunError = StartRunErrors[keyof StartRunErrors];
+
+export type StartRunResponses = {
+    /**
+     * Successful Response
+     */
+    202: Run;
+};
+
+export type StartRunResponse = StartRunResponses[keyof StartRunResponses];
+
+export type GetRunData = {
+    body?: never;
+    path: {
+        /**
+         * Run Id
+         */
+        run_id: string;
+    };
+    query?: never;
+    url: '/api/v1/assistant/runs/{run_id}';
+};
+
+export type GetRunErrors = {
+    /**
+     * The request was refused
+     */
+    '4XX': ErrorResponse;
+};
+
+export type GetRunError = GetRunErrors[keyof GetRunErrors];
+
+export type GetRunResponses = {
+    /**
+     * Successful Response
+     */
+    200: Run;
+};
+
+export type GetRunResponse = GetRunResponses[keyof GetRunResponses];
+
+export type CancelRunData = {
+    body?: never;
+    path: {
+        /**
+         * Run Id
+         */
+        run_id: string;
+    };
+    query?: never;
+    url: '/api/v1/assistant/runs/{run_id}/cancel';
+};
+
+export type CancelRunErrors = {
+    /**
+     * The request was refused
+     */
+    '4XX': ErrorResponse;
+};
+
+export type CancelRunError = CancelRunErrors[keyof CancelRunErrors];
+
+export type CancelRunResponses = {
+    /**
+     * Successful Response
+     */
+    200: Run;
+};
+
+export type CancelRunResponse = CancelRunResponses[keyof CancelRunResponses];
+
+export type SaveRunRecipeData = {
+    body?: never;
+    path: {
+        /**
+         * Run Id
+         */
+        run_id: string;
+    };
+    query?: never;
+    url: '/api/v1/assistant/runs/{run_id}/save';
+};
+
+export type SaveRunRecipeErrors = {
+    /**
+     * The request was refused
+     */
+    '4XX': ErrorResponse;
+};
+
+export type SaveRunRecipeError = SaveRunRecipeErrors[keyof SaveRunRecipeErrors];
+
+export type SaveRunRecipeResponses = {
+    /**
+     * Successful Response
+     */
+    200: SavedRecipe;
+};
+
+export type SaveRunRecipeResponse = SaveRunRecipeResponses[keyof SaveRunRecipeResponses];
+
+export type ListThreadsData = {
+    body?: never;
+    path?: never;
+    query?: never;
+    url: '/api/v1/assistant/threads';
+};
+
+export type ListThreadsErrors = {
+    /**
+     * The request was refused
+     */
+    '4XX': ErrorResponse;
+};
+
+export type ListThreadsError = ListThreadsErrors[keyof ListThreadsErrors];
+
+export type ListThreadsResponses = {
+    /**
+     * Successful Response
+     */
+    200: ThreadList;
+};
+
+export type ListThreadsResponse = ListThreadsResponses[keyof ListThreadsResponses];
+
+export type DeleteThreadData = {
+    body?: never;
+    path: {
+        /**
+         * Thread Id
+         */
+        thread_id: string;
+    };
+    query?: never;
+    url: '/api/v1/assistant/threads/{thread_id}';
+};
+
+export type DeleteThreadErrors = {
+    /**
+     * The request was refused
+     */
+    '4XX': ErrorResponse;
+};
+
+export type DeleteThreadError = DeleteThreadErrors[keyof DeleteThreadErrors];
+
+export type DeleteThreadResponses = {
+    /**
+     * Successful Response
+     */
+    204: void;
+};
+
+export type DeleteThreadResponse = DeleteThreadResponses[keyof DeleteThreadResponses];
+
+export type GetThreadData = {
+    body?: never;
+    path: {
+        /**
+         * Thread Id
+         */
+        thread_id: string;
+    };
+    query?: never;
+    url: '/api/v1/assistant/threads/{thread_id}';
+};
+
+export type GetThreadErrors = {
+    /**
+     * The request was refused
+     */
+    '4XX': ErrorResponse;
+};
+
+export type GetThreadError = GetThreadErrors[keyof GetThreadErrors];
+
+export type GetThreadResponses = {
+    /**
+     * Successful Response
+     */
+    200: ThreadDetail;
+};
+
+export type GetThreadResponse = GetThreadResponses[keyof GetThreadResponses];
 
 export type GetPreferencesData = {
     body?: never;

@@ -2,7 +2,9 @@
 
 import argparse
 
+from app.ai.evaluation.assistant_quality import evaluate_assistant
 from app.ai.evaluation.search_quality import evaluate_search
+from app.ai.providers import create_model
 from app.core.config import Settings
 from app.infrastructure.embeddings import create_embedder
 from app.infrastructure.orm import open_sessions
@@ -32,6 +34,7 @@ def main() -> None:
     commands.add_parser("prepare-storage", help="create the place where photos are kept")
     commands.add_parser("load-samples", help="add the sample recipes, never in production")
     commands.add_parser("reindex", help="rebuild the search index of the recipes")
+    commands.add_parser("evaluate-assistant", help="try the assistant, for about one dollar")
     commands.add_parser("evaluate-search", help="measure the search on known questions")
     command = commands.add_parser("import-recipes", help="ask for pages of the approved cookbook")
     command.add_argument("--country", required=True, help="two letters, such as FR")
@@ -49,6 +52,13 @@ def main() -> None:
         with open_sessions(settings) as factory, factory.begin() as db:
             index_recipes(db)
             ask_for_vectors(db)
+        return
+    if options.command == "evaluate-assistant":
+        model = create_model(settings)
+        if model is None:
+            raise SystemExit("Set ANTHROPIC_API_KEY first.")
+        with open_sessions(settings) as factory:
+            print(evaluate_assistant(factory, create_embedder(settings), model))
         return
     if options.command == "evaluate-search":
         with open_sessions(settings) as factory:

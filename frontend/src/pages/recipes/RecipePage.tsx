@@ -31,6 +31,7 @@ export function RecipePage() {
               {t('cook.start')}
             </Link>
             <KeepRecipe slug={recipe.slug} />
+            <Link to={`/assistant?recipe=${recipe.slug}`}>{t('assistant.adapt')}</Link>
           </>
         )}
       />

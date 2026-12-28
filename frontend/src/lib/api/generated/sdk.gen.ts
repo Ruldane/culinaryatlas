@@ -2,7 +2,7 @@
 
 import type { Client, ClientMeta, Options as Options2, RequestResult, TDataShape } from './client';
 import { client } from './client.gen';
-import type { AddFavoriteData, AddFavoriteErrors, AddFavoriteResponses, AddToCollectionData, AddToCollectionErrors, AddToCollectionResponses, ApproveRecipeData, ApproveRecipeErrors, ApproveRecipeResponses, ChangePreferencesData, ChangePreferencesErrors, ChangePreferencesResponses, ChangeVisibilityData, ChangeVisibilityErrors, ChangeVisibilityResponses, CreateCollectionData, CreateCollectionErrors, CreateCollectionResponses, CreateInvitationData, CreateInvitationErrors, CreateInvitationResponses, DeleteCollectionData, DeleteCollectionErrors, DeleteCollectionResponses, DeleteRecipeData, DeleteRecipeErrors, DeleteRecipeResponses, GetCollectionData, GetCollectionErrors, GetCollectionResponses, GetCountryData, GetCountryErrors, GetCountryResponses, GetDraftData, GetDraftErrors, GetDraftResponses, GetHealthData, GetHealthResponses, GetKeptData, GetKeptErrors, GetKeptResponses, GetMeData, GetMeErrors, GetMeResponses, GetPhotoData, GetPhotoErrors, GetPhotoFileData, GetPhotoFileErrors, GetPhotoFileResponses, GetPhotoResponses, GetPreferencesData, GetPreferencesErrors, GetPreferencesResponses, GetProfileData, GetProfileErrors, GetProfileResponses, GetReadinessData, GetReadinessErrors, GetReadinessResponses, GetRecipeData, GetRecipeErrors, GetRecipeResponses, GetReviewData, GetReviewErrors, GetReviewResponses, GetSessionData, GetSessionErrors, GetSessionResponses, ListCollectionsData, ListCollectionsErrors, ListCollectionsResponses, ListCountriesData, ListCountriesErrors, ListCountriesResponses, ListCuisinesData, ListCuisinesErrors, ListCuisinesResponses, ListFavoritesData, ListFavoritesErrors, ListFavoritesResponses, ListHiddenRecipesData, ListHiddenRecipesErrors, ListHiddenRecipesResponses, ListImportsData, ListImportsErrors, ListImportsResponses, ListIngredientsData, ListIngredientsErrors, ListIngredientsResponses, ListInvitationsData, ListInvitationsErrors, ListInvitationsResponses, ListOwnRecipesData, ListOwnRecipesErrors, ListOwnRecipesResponses, ListRecipesData, ListRecipesErrors, ListRecipesResponses, ListRegionsData, ListRegionsErrors, ListRegionsResponses, ListReviewsData, ListReviewsErrors, ListReviewsResponses, ListSpecialtiesData, ListSpecialtiesErrors, ListSpecialtiesResponses, MatchIngredientsData, MatchIngredientsErrors, MatchIngredientsResponses, PreviewDraftData, PreviewDraftErrors, PreviewDraftResponses, RegisterData, RegisterErrors, RegisterResponses, RemoveFavoriteData, RemoveFavoriteErrors, RemoveFavoriteResponses, RemoveFromCollectionData, RemoveFromCollectionErrors, RemoveFromCollectionResponses, RenameCollectionData, RenameCollectionErrors, RenameCollectionResponses, RequestImportsData, RequestImportsErrors, RequestImportsResponses, RequestRecoveryData, RequestRecoveryErrors, RequestRecoveryResponses, RequestVerificationData, RequestVerificationErrors, RequestVerificationResponses, ResetPasswordData, ResetPasswordErrors, ResetPasswordResponses, ReturnRecipeData, ReturnRecipeErrors, ReturnRecipeResponses, SaveDraftData, SaveDraftErrors, SaveDraftResponses, SignInData, SignInErrors, SignInResponses, SignOutData, SignOutErrors, SignOutResponses, StartRecipeData, StartRecipeErrors, StartRecipeResponses, SubmitDraftData, SubmitDraftErrors, SubmitDraftResponses, UpdateMeData, UpdateMeErrors, UpdateMeResponses, UploadPhotoData, UploadPhotoErrors, UploadPhotoResponses, VerifyEmailData, VerifyEmailErrors, VerifyEmailResponses, WithdrawDraftData, WithdrawDraftErrors, WithdrawDraftResponses } from './types.gen';
+import type { AddFavoriteData, AddFavoriteErrors, AddFavoriteResponses, AddToCollectionData, AddToCollectionErrors, AddToCollectionResponses, ApproveRecipeData, ApproveRecipeErrors, ApproveRecipeResponses, CancelRunData, CancelRunErrors, CancelRunResponses, ChangePreferencesData, ChangePreferencesErrors, ChangePreferencesResponses, ChangeVisibilityData, ChangeVisibilityErrors, ChangeVisibilityResponses, CreateCollectionData, CreateCollectionErrors, CreateCollectionResponses, CreateInvitationData, CreateInvitationErrors, CreateInvitationResponses, DeleteCollectionData, DeleteCollectionErrors, DeleteCollectionResponses, DeleteRecipeData, DeleteRecipeErrors, DeleteRecipeResponses, DeleteThreadData, DeleteThreadErrors, DeleteThreadResponses, GetCollectionData, GetCollectionErrors, GetCollectionResponses, GetCountryData, GetCountryErrors, GetCountryResponses, GetDraftData, GetDraftErrors, GetDraftResponses, GetHealthData, GetHealthResponses, GetKeptData, GetKeptErrors, GetKeptResponses, GetMeData, GetMeErrors, GetMeResponses, GetPhotoData, GetPhotoErrors, GetPhotoFileData, GetPhotoFileErrors, GetPhotoFileResponses, GetPhotoResponses, GetPreferencesData, GetPreferencesErrors, GetPreferencesResponses, GetProfileData, GetProfileErrors, GetProfileResponses, GetReadinessData, GetReadinessErrors, GetReadinessResponses, GetRecipeData, GetRecipeErrors, GetRecipeResponses, GetReviewData, GetReviewErrors, GetReviewResponses, GetRunData, GetRunErrors, GetRunResponses, GetSessionData, GetSessionErrors, GetSessionResponses, GetThreadData, GetThreadErrors, GetThreadResponses, ListCollectionsData, ListCollectionsErrors, ListCollectionsResponses, ListCountriesData, ListCountriesErrors, ListCountriesResponses, ListCuisinesData, ListCuisinesErrors, ListCuisinesResponses, ListFavoritesData, ListFavoritesErrors, ListFavoritesResponses, ListHiddenRecipesData, ListHiddenRecipesErrors, ListHiddenRecipesResponses, ListImportsData, ListImportsErrors, ListImportsResponses, ListIngredientsData, ListIngredientsErrors, ListIngredientsResponses, ListInvitationsData, ListInvitationsErrors, ListInvitationsResponses, ListOwnRecipesData, ListOwnRecipesErrors, ListOwnRecipesResponses, ListRecipesData, ListRecipesErrors, ListRecipesResponses, ListRegionsData, ListRegionsErrors, ListRegionsResponses, ListReviewsData, ListReviewsErrors, ListReviewsResponses, ListSpecialtiesData, ListSpecialtiesErrors, ListSpecialtiesResponses, ListThreadsData, ListThreadsErrors, ListThreadsResponses, MatchIngredientsData, MatchIngredientsErrors, MatchIngredientsResponses, PreviewDraftData, PreviewDraftErrors, PreviewDraftResponses, RegisterData, RegisterErrors, RegisterResponses, RemoveFavoriteData, RemoveFavoriteErrors, RemoveFavoriteResponses, RemoveFromCollectionData, RemoveFromCollectionErrors, RemoveFromCollectionResponses, RenameCollectionData, RenameCollectionErrors, RenameCollectionResponses, RequestImportsData, RequestImportsErrors, RequestImportsResponses, RequestRecoveryData, RequestRecoveryErrors, RequestRecoveryResponses, RequestVerificationData, RequestVerificationErrors, RequestVerificationResponses, ResetPasswordData, ResetPasswordErrors, ResetPasswordResponses, ReturnRecipeData, ReturnRecipeErrors, ReturnRecipeResponses, SaveDraftData, SaveDraftErrors, SaveDraftResponses, SaveRunRecipeData, SaveRunRecipeErrors, SaveRunRecipeResponses, SignInData, SignInErrors, SignInResponses, SignOutData, SignOutErrors, SignOutResponses, StartRecipeData, StartRecipeErrors, StartRecipeResponses, StartRunData, StartRunErrors, StartRunResponses, SubmitDraftData, SubmitDraftErrors, SubmitDraftResponses, UpdateMeData, UpdateMeErrors, UpdateMeResponses, UploadPhotoData, UploadPhotoErrors, UploadPhotoResponses, VerifyEmailData, VerifyEmailErrors, VerifyEmailResponses, WithdrawDraftData, WithdrawDraftErrors, WithdrawDraftResponses } from './types.gen';
 
 export type Options<TData extends TDataShape = TDataShape, ThrowOnError extends boolean = boolean, TResponse = unknown> = Options2<TData, ThrowOnError, TResponse> & {
     /**
@@ -227,6 +227,62 @@ export const listSpecialties = <ThrowOnError extends boolean = false>(options?: 
  * Return the ingredients in use, for the filter.
  */
 export const listIngredients = <ThrowOnError extends boolean = false>(options?: Options<ListIngredientsData, ThrowOnError>): RequestResult<ListIngredientsResponses, ListIngredientsErrors, ThrowOnError> => (options?.client ?? client).get<ListIngredientsResponses, ListIngredientsErrors, ThrowOnError>({ url: '/api/v1/ingredients', ...options });
+
+/**
+ * Start Run
+ *
+ * Ask a question. The answer comes later: read the run until it is over.
+ */
+export const startRun = <ThrowOnError extends boolean = false>(options: Options<StartRunData, ThrowOnError>): RequestResult<StartRunResponses, StartRunErrors, ThrowOnError> => (options.client ?? client).post<StartRunResponses, StartRunErrors, ThrowOnError>({
+    url: '/api/v1/assistant/runs',
+    ...options,
+    headers: {
+        'Content-Type': 'application/json',
+        ...options.headers
+    }
+});
+
+/**
+ * Get Run
+ *
+ * Return a request and its answer.
+ */
+export const getRun = <ThrowOnError extends boolean = false>(options: Options<GetRunData, ThrowOnError>): RequestResult<GetRunResponses, GetRunErrors, ThrowOnError> => (options.client ?? client).get<GetRunResponses, GetRunErrors, ThrowOnError>({ url: '/api/v1/assistant/runs/{run_id}', ...options });
+
+/**
+ * Cancel Run
+ *
+ * Stop a request. One that is over stays as it is.
+ */
+export const cancelRun = <ThrowOnError extends boolean = false>(options: Options<CancelRunData, ThrowOnError>): RequestResult<CancelRunResponses, CancelRunErrors, ThrowOnError> => (options.client ?? client).post<CancelRunResponses, CancelRunErrors, ThrowOnError>({ url: '/api/v1/assistant/runs/{run_id}/cancel', ...options });
+
+/**
+ * Save Recipe
+ *
+ * Copy the recipe of an answer to the studio, as a private draft.
+ */
+export const saveRunRecipe = <ThrowOnError extends boolean = false>(options: Options<SaveRunRecipeData, ThrowOnError>): RequestResult<SaveRunRecipeResponses, SaveRunRecipeErrors, ThrowOnError> => (options.client ?? client).post<SaveRunRecipeResponses, SaveRunRecipeErrors, ThrowOnError>({ url: '/api/v1/assistant/runs/{run_id}/save', ...options });
+
+/**
+ * List Threads
+ *
+ * List the conversations, the latest first.
+ */
+export const listThreads = <ThrowOnError extends boolean = false>(options?: Options<ListThreadsData, ThrowOnError>): RequestResult<ListThreadsResponses, ListThreadsErrors, ThrowOnError> => (options?.client ?? client).get<ListThreadsResponses, ListThreadsErrors, ThrowOnError>({ url: '/api/v1/assistant/threads', ...options });
+
+/**
+ * Delete Thread
+ *
+ * Delete a conversation for good. The recipes saved from it stay.
+ */
+export const deleteThread = <ThrowOnError extends boolean = false>(options: Options<DeleteThreadData, ThrowOnError>): RequestResult<DeleteThreadResponses, DeleteThreadErrors, ThrowOnError> => (options.client ?? client).delete<DeleteThreadResponses, DeleteThreadErrors, ThrowOnError>({ url: '/api/v1/assistant/threads/{thread_id}', ...options });
+
+/**
+ * Get Thread
+ *
+ * Return a conversation and all its answers.
+ */
+export const getThread = <ThrowOnError extends boolean = false>(options: Options<GetThreadData, ThrowOnError>): RequestResult<GetThreadResponses, GetThreadErrors, ThrowOnError> => (options.client ?? client).get<GetThreadResponses, GetThreadErrors, ThrowOnError>({ url: '/api/v1/assistant/threads/{thread_id}', ...options });
 
 /**
  * Get Preferences

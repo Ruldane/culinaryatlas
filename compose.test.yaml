@@ -14,6 +14,8 @@ x-backend: &backend
     STORAGE_ACCESS_KEY: culinary
     STORAGE_SECRET_KEY: test-only
     EMBEDDINGS_URL: fake
+    ANTHROPIC_API_KEY: fake
+    AI_OPEN_TO: everyone
     # Every browser of the tests has the same address. The real limits have their own tests.
     RATE_LIMIT_MULTIPLIER: "100"
     DATABASE_URL: postgresql+psycopg://culinary:test-only@postgres:5432/culinary_e2e

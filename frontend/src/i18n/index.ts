@@ -1,4 +1,5 @@
 import { accounts } from './en/accounts';
+import { assistant } from './en/assistant';
 import { atlas } from './en/atlas';
 import { common } from './en/common';
 import { cooking } from './en/cooking';
@@ -14,6 +15,7 @@ const en = {
   ...accounts,
   ...recipes,
   ...atlas,
+  ...assistant,
   ...cooking,
   ...studio,
   ...library,

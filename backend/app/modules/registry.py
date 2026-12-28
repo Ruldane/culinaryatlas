@@ -1,5 +1,6 @@
 """Import every model, so that relationships and checks know the whole schema."""
 
+from app.ai.orchestration import models as assistant
 from app.ai.retrieval import models as retrieval
 from app.modules.accounts import models as accounts
 from app.modules.catalog import models as catalog
@@ -12,6 +13,7 @@ from app.modules.studio import models as studio
 
 __all__ = [
     "accounts",
+    "assistant",
     "catalog",
     "household",
     "imports",

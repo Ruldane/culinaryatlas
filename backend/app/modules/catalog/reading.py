@@ -8,7 +8,7 @@ from sqlalchemy.orm import Session
 from app.core.errors import ApiError
 from app.modules.accounts.models import Profile, User
 from app.modules.catalog.models import Recipe, RecipeVersion
-from app.modules.catalog.schemas import AuthorName, RecipeDetail, RecipeSummary
+from app.modules.catalog.schemas import AuthorName, ParentRecipe, RecipeDetail, RecipeSummary
 
 
 def is_public() -> ColumnElement[bool]:
@@ -40,10 +40,26 @@ def describe_version(db: Session, recipe: Recipe, version: RecipeVersion) -> Rec
     values = {
         name: getattr(version, name)
         for name in RecipeDetail.model_fields
-        if name not in ("slug", "author")
+        if name not in ("slug", "author", "adapted_from")
     }
-    author = find_author(db, recipe.owner_id)
-    return RecipeDetail.model_validate(values | {"slug": recipe.slug, "author": author})
+    values |= {
+        "slug": recipe.slug,
+        "author": find_author(db, recipe.owner_id),
+        "adapted_from": find_parent(db, version.parent_version_id),
+    }
+    return RecipeDetail.model_validate(values)
+
+
+def find_parent(db: Session, version_id: UUID | None) -> ParentRecipe | None:
+    """Return the public recipe that a version adapts."""
+    if version_id is None:
+        return None
+    row = db.execute(
+        select(Recipe.slug, RecipeVersion.title)
+        .join(RecipeVersion, RecipeVersion.recipe_id == Recipe.id)
+        .where(RecipeVersion.id == version_id, is_public())
+    ).one_or_none()
+    return ParentRecipe(slug=row.slug, title=row.title) if row else None
 
 
 def find_author(db: Session, owner_id: UUID | None) -> AuthorName | None:

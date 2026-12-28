@@ -62,3 +62,13 @@ On 2026-12-28 the owner approved F01 to F04, then lifted the phase gates: the re
 - It feeds the assistant. The search page keeps its exact words, because a reader expects them there.
 - The vectors are computed by the worker after a publication. Until then, and whenever the model does not answer, the words alone are used.
 - The measure publishes the waiting recipes inside a transaction that is always undone.
+
+## The assistant (F09, F11, F12)
+
+How it works, its safety rules and its settings are in [ASSISTANT](../ai/ASSISTANT.md).
+
+- The page asks for the result every 1.5 seconds instead of receiving it word by word. A recipe is only useful once it was checked, and nothing unchecked is ever shown.
+- Without a key the assistant still searches. With a key, the real model answers administrators only, until the owner has read the results of `evaluate-assistant`.
+- 2 dollars a day at most for the whole site, 30 requests an hour and one at a time for each person. All are guesses to adjust.
+- An adaptation of an imported recipe keeps its license and credits. The rule that only imports have a source was relaxed for this.
+- Another machine is named in the steps. There is no separate table of equipment, because nothing would read it yet.

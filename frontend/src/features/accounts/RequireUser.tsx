@@ -16,9 +16,9 @@ interface RequireUserProps {
 /** Ask for a sign-in before showing a page. The API checks again on every request. */
 export function RequireUser({ administrator = false, children }: RequireUserProps) {
   const user = useCurrentUser();
-  const { pathname } = useLocation();
+  const { pathname, search } = useLocation();
   if (user === undefined) return <Waiting />;
-  if (user === null) return <Navigate to="/sign-in" replace state={{ from: pathname }} />;
+  if (user === null) return <Navigate to="/sign-in" replace state={{ from: pathname + search }} />;
   if (administrator && user.role !== 'administrator') {
     return <Notice title={t('forbidden.title')} text={t('forbidden.text')} />;
   }

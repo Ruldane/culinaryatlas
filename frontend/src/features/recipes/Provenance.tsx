@@ -1,3 +1,4 @@
+import { useId } from 'react';
 import { Link } from 'react-router';
 
 import { formatDate, t } from '@/i18n';
@@ -8,7 +9,7 @@ import styles from './Provenance.module.css';
 /** Where the recipe comes from, near its title. */
 export function OriginLabel({ recipe }: { recipe: RecipeDetail }) {
   const source = recipe.source?.title ?? '';
-  const { author } = recipe;
+  const { adapted_from: parent, author } = recipe;
   return (
     <p className={styles.origin} data-origin={recipe.origin}>
       {recipe.origin === 'user' && author ? (
@@ -18,17 +19,24 @@ export function OriginLabel({ recipe }: { recipe: RecipeDetail }) {
       ) : (
         t(`recipe.origin.${recipe.origin}`, { source })
       )}
+      {parent && (
+        <>
+          {' '}
+          {t('recipe.adaptedFrom')} <Link to={`/recipes/${parent.slug}`}>{parent.title}</Link>.
+        </>
+      )}
     </p>
   );
 }
 
 /** Credits that the license of an imported recipe requires. */
 export function Credits({ recipe }: { recipe: RecipeDetail }) {
+  const id = useId();
   const { source, photo } = recipe;
   if (!source && photo?.rights !== 'licensed') return null;
   return (
-    <section className={styles.credits} aria-labelledby="credits-title">
-      <h2 id="credits-title">{t('recipe.credits')}</h2>
+    <section className={styles.credits} aria-labelledby={id}>
+      <h2 id={id}>{t('recipe.credits')}</h2>
       {source && <SourceCredit source={source} />}
       {photo?.rights === 'licensed' && <PhotoCredit photo={photo} />}
     </section>

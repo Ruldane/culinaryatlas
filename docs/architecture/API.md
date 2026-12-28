@@ -27,7 +27,7 @@ All endpoints are under /api/v1 except health/readiness and generated documentat
 | F07 | GET /me/favorites; PUT/DELETE /me/favorites/{slug}; GET/POST /me/collections; GET/PATCH/DELETE /me/collections/{id}; PUT/DELETE /me/collections/{id}/recipes/{slug}; GET /me/kept/{slug} says where one recipe is kept |
 | F08 | GET/POST /admin/imports; the recipes then use the review, visibility and deletion endpoints of F05 |
 | F10 (built) | GET /matches?have=&without_group=&without=&max_time=&limit=; `have`, `without_group` and `without` can be repeated. What a signed-in person saved as left out always applies. Each match lists what is there, missing, a staple, or not checked |
-| F09–12 | POST /assistant/runs; GET /assistant/runs/{id}; GET /assistant/runs/{id}/events; POST /assistant/runs/{id}/cancel |
+| F09, F11, F12 (built) | POST /assistant/runs (202, with an `Idempotency-Key`); GET /assistant/runs/{id}; POST /assistant/runs/{id}/cancel, /save; GET /assistant/threads; GET/DELETE /assistant/threads/{id}. With `recipe`, a run adapts that recipe. Read the run until its status is final |
 | F13–14 | PUT/DELETE /profiles/{handle}/follow; GET /me/feed |
 | F15 | GET/POST /recipes/{id}/comments; PATCH/DELETE /comments/{id}; PUT/DELETE reactions |
 | F16 | POST /conversations; GET /conversations; GET/POST /conversations/{id}/messages; POST read-state |
@@ -41,13 +41,9 @@ All endpoints are under /api/v1 except health/readiness and generated documentat
 
 Exact naming is provisional. Record final API contract in an ADR before publishing externally.
 
-## AI request and response shape (conceptual)
+## Answers of the assistant
 
-Request: prompt, optional intent, locale, servings, available ingredients, exclusions, appliances, maximum time, reference recipe ID, optional conversation/run ID.
-
-Result: request ID, status, intent, structured candidate recipes, missing ingredients, source references, generated draft if applicable, warnings, clarification question, retrieval confidence metadata, provider usage when permitted by role.
-
-SSE events (or polling fallback): queued, started, retrieval_complete, response_delta, validated_result, error, canceled. Use authenticated access and reconnect rules. The validated final object is authoritative; streamed partial text must not be interpreted as a complete recipe.
+A run is `queued`, `running`, `succeeded`, `failed` or `canceled`. Only the checked result is ever returned, never a partial text. `answer.kind` is `recipes`, `recipe`, `question`, `nothing` or `declined`. `written_by` tells whether a model wrote any word, and `fallback` why it did not. `error` and `fallback` are codes that the interface explains. Details: [ASSISTANT](../ai/ASSISTANT.md).
 
 ## Access rules
 

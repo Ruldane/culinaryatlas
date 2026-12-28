@@ -34,6 +34,7 @@ export const tagine: RecipeDetail = {
   origin: 'user',
   source: null,
   author: null,
+  adapted_from: null,
   countries: [{ code: 'MA', name: 'Morocco' }],
   photo: null,
   contains: ['meat'],

@@ -4,6 +4,7 @@ from fastapi import APIRouter, Depends
 
 from app.api.v1 import (
     admin,
+    assistant,
     auth,
     household,
     imports,
@@ -26,6 +27,7 @@ router.include_router(auth.router)
 router.include_router(profiles.router)
 router.include_router(admin.router)
 router.include_router(recipes.router)
+router.include_router(assistant.router)
 router.include_router(household.router)
 router.include_router(imports.router)
 router.include_router(library.router)

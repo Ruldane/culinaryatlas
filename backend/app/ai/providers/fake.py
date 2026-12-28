@@ -1,0 +1,82 @@
+"""A model for the tests: no network, no cost, always the same answers."""
+
+from typing import Any
+
+from pydantic import BaseModel
+
+from app.ai.providers.base import Reply, Task, Usage
+from app.modules.catalog.foods import FoodGroup, read_foods
+
+
+class FakeModel:
+    """Reads the data with simple rules. It never judges the quality of real answers."""
+
+    name = "fake"
+
+    def answer[Output: BaseModel](
+        self, task: Task[Output], data: dict[str, Any], seconds: float
+    ) -> Reply[Output]:
+        """Build an answer that depends only on the data."""
+        del seconds
+        values = getattr(self, f"_{task.name}")(data)
+        usage = Usage(self.name, input_tokens=100, output_tokens=50)
+        return Reply(task.output.model_validate(values), usage)
+
+    def _understand(self, data: dict[str, Any]) -> dict[str, Any]:
+        request = data["request"].lower()
+        left_out = [group for group in FoodGroup if f"without {group}" in request]
+        start, found, listed = request.partition("i have ")
+        items = listed.split(".")[0].replace(" and ", ",").split(",") if found else []
+        return {
+            "intent": "create" if "invent" in request else "find",
+            "search": start if found and start.strip() else data["request"],
+            "ingredients": [item.strip() for item in items if read_foods(item).known],
+            "leave_out_groups": left_out,
+            "leave_out_foods": [],
+            "max_minutes": 30 if "quick" in request else None,
+            "servings": None,
+            "question_back": "What are you allergic to?" if "allergic?" in request else None,
+        }
+
+    def _answer(self, data: dict[str, Any]) -> dict[str, Any]:
+        recipes = data["recipes"][:3]
+        return {
+            "message": f"{recipes[0]['title']} is the closest to what you asked.",
+            "recipes": [
+                {"id": recipe["id"], "why": f"It has {recipe['ingredients'][0]}."}
+                for recipe in recipes
+            ],
+            "enough": True,
+        }
+
+    def _create(self, data: dict[str, Any]) -> dict[str, Any]:
+        foods = data["ingredients"] or ["potato"]
+        return self._recipe(f"Pan of {foods[0]}", foods, data["servings"] or 2)
+
+    def _adapt(self, data: dict[str, Any]) -> dict[str, Any]:
+        written = self._recipe(
+            f"{data['recipe']['title']}, adapted", ["rice", "carrot"], data["servings"] or 2
+        )
+        return written | {"changes": ["Rice replaces the main ingredient, for the same bite."]}
+
+    def _recipe(self, title: str, foods: list[str], servings: int) -> dict[str, Any]:
+        return {
+            "message": "Taste it before you serve it.",
+            "title": title[:120],
+            "description": "A short pan dish for a weeknight.",
+            "servings": servings,
+            "prep_minutes": 10,
+            "cook_minutes": 15,
+            "total_minutes": 25,
+            "difficulty": "easy",
+            "ingredients": [
+                {"quantity": "200", "unit": "g", "name": food, "note": ""} for food in foods
+            ],
+            "steps": [
+                {"instruction": f"Cut the {' and the '.join(foods)}.", "minutes": None},
+                {"instruction": "Cook in a hot pan until tender.", "minutes": 15},
+            ],
+            "leaves_out_groups": [],
+            "leaves_out_foods": [],
+            "changes": [],
+        }

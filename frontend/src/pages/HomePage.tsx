@@ -14,7 +14,7 @@ import styles from './HomePage.module.css';
 // The home page shows the countries with the most recipes. The atlas has them all.
 const MOST = 18;
 
-const PLAN = ['kitchen', 'assistant'] as const;
+const PLAN = ['kitchen'] as const;
 
 export function HomePage() {
   return (
@@ -26,6 +26,9 @@ export function HomePage() {
           <h1 className={styles.title}>{t('home.title')}</h1>
           <p className={styles.intro}>{t('home.intro')}</p>
           <QuickSearch />
+          <p>
+            <Link to="/assistant">{t('home.assistant')}</Link>
+          </p>
         </div>
       </section>
       <Countries />

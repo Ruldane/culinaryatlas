@@ -933,6 +933,303 @@
         }
       }
     },
+    "/api/v1/assistant/runs": {
+      "post": {
+        "tags": [
+          "assistant"
+        ],
+        "summary": "Start Run",
+        "description": "Ask a question. The answer comes later: read the run until it is over.",
+        "operationId": "startRun",
+        "parameters": [
+          {
+            "name": "idempotency-key",
+            "in": "header",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "uuid",
+              "title": "Idempotency-Key"
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/RunRequest"
+              }
+            }
+          }
+        },
+        "responses": {
+          "202": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Run"
+                }
+              }
+            }
+          },
+          "4XX": {
+            "description": "The request was refused",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/assistant/runs/{run_id}": {
+      "get": {
+        "tags": [
+          "assistant"
+        ],
+        "summary": "Get Run",
+        "description": "Return a request and its answer.",
+        "operationId": "getRun",
+        "parameters": [
+          {
+            "name": "run_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "uuid",
+              "title": "Run Id"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Run"
+                }
+              }
+            }
+          },
+          "4XX": {
+            "description": "The request was refused",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/assistant/runs/{run_id}/cancel": {
+      "post": {
+        "tags": [
+          "assistant"
+        ],
+        "summary": "Cancel Run",
+        "description": "Stop a request. One that is over stays as it is.",
+        "operationId": "cancelRun",
+        "parameters": [
+          {
+            "name": "run_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "uuid",
+              "title": "Run Id"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Run"
+                }
+              }
+            }
+          },
+          "4XX": {
+            "description": "The request was refused",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/assistant/runs/{run_id}/save": {
+      "post": {
+        "tags": [
+          "assistant"
+        ],
+        "summary": "Save Recipe",
+        "description": "Copy the recipe of an answer to the studio, as a private draft.",
+        "operationId": "saveRunRecipe",
+        "parameters": [
+          {
+            "name": "run_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "uuid",
+              "title": "Run Id"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/SavedRecipe"
+                }
+              }
+            }
+          },
+          "4XX": {
+            "description": "The request was refused",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/assistant/threads": {
+      "get": {
+        "tags": [
+          "assistant"
+        ],
+        "summary": "List Threads",
+        "description": "List the conversations, the latest first.",
+        "operationId": "listThreads",
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ThreadList"
+                }
+              }
+            }
+          },
+          "4XX": {
+            "description": "The request was refused",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/assistant/threads/{thread_id}": {
+      "get": {
+        "tags": [
+          "assistant"
+        ],
+        "summary": "Get Thread",
+        "description": "Return a conversation and all its answers.",
+        "operationId": "getThread",
+        "parameters": [
+          {
+            "name": "thread_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "uuid",
+              "title": "Thread Id"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ThreadDetail"
+                }
+              }
+            }
+          },
+          "4XX": {
+            "description": "The request was refused",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      },
+      "delete": {
+        "tags": [
+          "assistant"
+        ],
+        "summary": "Delete Thread",
+        "description": "Delete a conversation for good. The recipes saved from it stay.",
+        "operationId": "deleteThread",
+        "parameters": [
+          {
+            "name": "thread_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "uuid",
+              "title": "Thread Id"
+            }
+          }
+        ],
+        "responses": {
+          "204": {
+            "description": "Successful Response"
+          },
+          "4XX": {
+            "description": "The request was refused",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
     "/api/v1/me/preferences": {
       "get": {
         "tags": [
@@ -3812,6 +4109,22 @@
         "title": "NewInvitation",
         "description": "The link, shown once."
       },
+      "Note": {
+        "type": "string",
+        "enum": [
+          "poultry",
+          "ground_meat",
+          "whole_meat",
+          "fish",
+          "eggs",
+          "appliance",
+          "allergens",
+          "vulnerable",
+          "health"
+        ],
+        "title": "Note",
+        "description": "Warnings of the site. They come from fixed rules, never from the model."
+      },
       "OwnRecipe": {
         "properties": {
           "id": {
@@ -3883,6 +4196,25 @@
         ],
         "title": "OwnRecipeList",
         "description": "Recipes of the signed-in cook."
+      },
+      "ParentRecipe": {
+        "properties": {
+          "slug": {
+            "type": "string",
+            "title": "Slug"
+          },
+          "title": {
+            "type": "string",
+            "title": "Title"
+          }
+        },
+        "type": "object",
+        "required": [
+          "slug",
+          "title"
+        ],
+        "title": "ParentRecipe",
+        "description": "The recipe that this one adapts."
       },
       "PasswordReset": {
         "properties": {
@@ -4313,6 +4645,16 @@
               }
             ]
           },
+          "adapted_from": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/ParentRecipe"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
           "contains": {
             "items": {
               "$ref": "#/components/schemas/FoodGroup"
@@ -4350,6 +4692,7 @@
           "steps",
           "source",
           "author",
+          "adapted_from",
           "contains",
           "unchecked"
         ],
@@ -4607,6 +4950,313 @@
         "title": "ReviewPage",
         "description": "A waiting recipe as readers would see it."
       },
+      "Run": {
+        "properties": {
+          "id": {
+            "type": "string",
+            "format": "uuid",
+            "title": "Id"
+          },
+          "thread_id": {
+            "type": "string",
+            "format": "uuid",
+            "title": "Thread Id"
+          },
+          "kind": {
+            "type": "string",
+            "enum": [
+              "ask",
+              "adapt"
+            ],
+            "title": "Kind"
+          },
+          "question": {
+            "type": "string",
+            "title": "Question"
+          },
+          "status": {
+            "type": "string",
+            "enum": [
+              "queued",
+              "running",
+              "succeeded",
+              "failed",
+              "canceled"
+            ],
+            "title": "Status"
+          },
+          "stage": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Stage"
+          },
+          "error": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Error"
+          },
+          "created_at": {
+            "type": "string",
+            "format": "date-time",
+            "title": "Created At"
+          },
+          "answer": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/RunAnswer"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "saved_recipe_id": {
+            "anyOf": [
+              {
+                "type": "string",
+                "format": "uuid"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Saved Recipe Id"
+          }
+        },
+        "type": "object",
+        "required": [
+          "id",
+          "thread_id",
+          "kind",
+          "question",
+          "status",
+          "stage",
+          "error",
+          "created_at",
+          "answer",
+          "saved_recipe_id"
+        ],
+        "title": "Run",
+        "description": "A request and, once it is done, its answer. Ask again until `status` is final."
+      },
+      "RunAnswer": {
+        "properties": {
+          "kind": {
+            "type": "string",
+            "enum": [
+              "recipes",
+              "recipe",
+              "question",
+              "nothing",
+              "declined"
+            ],
+            "title": "Kind"
+          },
+          "written_by": {
+            "type": "string",
+            "enum": [
+              "ai",
+              "site"
+            ],
+            "title": "Written By"
+          },
+          "fallback": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Fallback",
+            "description": "Why the site answered alone."
+          },
+          "message": {
+            "type": "string",
+            "title": "Message"
+          },
+          "enough": {
+            "type": "boolean",
+            "title": "Enough",
+            "description": "False: the recipes are only neighbors of the request."
+          },
+          "recipes": {
+            "items": {
+              "$ref": "#/components/schemas/SuggestedRecipe"
+            },
+            "type": "array",
+            "title": "Recipes"
+          },
+          "recipe": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/RecipeDetail"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "description": "A recipe written by AI. It is not public."
+          },
+          "changes": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Changes"
+          },
+          "notes": {
+            "items": {
+              "$ref": "#/components/schemas/Note"
+            },
+            "type": "array",
+            "title": "Notes"
+          },
+          "ingredients": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Ingredients"
+          },
+          "left_out_groups": {
+            "items": {
+              "$ref": "#/components/schemas/FoodGroup"
+            },
+            "type": "array",
+            "title": "Left Out Groups"
+          },
+          "left_out_foods": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Left Out Foods"
+          },
+          "max_minutes": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Max Minutes"
+          }
+        },
+        "type": "object",
+        "required": [
+          "kind",
+          "written_by",
+          "fallback",
+          "message",
+          "enough",
+          "recipes",
+          "recipe",
+          "changes",
+          "notes",
+          "ingredients",
+          "left_out_groups",
+          "left_out_foods",
+          "max_minutes"
+        ],
+        "title": "RunAnswer",
+        "description": "The answer. `written_by` tells whether a model wrote any of its words."
+      },
+      "RunRequest": {
+        "properties": {
+          "question": {
+            "type": "string",
+            "maxLength": 1000,
+            "minLength": 2,
+            "pattern": "^[^\\x00]*$",
+            "title": "Question"
+          },
+          "thread_id": {
+            "anyOf": [
+              {
+                "type": "string",
+                "format": "uuid"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Thread Id"
+          },
+          "recipe": {
+            "anyOf": [
+              {
+                "type": "string",
+                "maxLength": 200
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Recipe"
+          },
+          "servings": {
+            "anyOf": [
+              {
+                "type": "integer",
+                "maximum": 50.0,
+                "minimum": 1.0
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Servings"
+          },
+          "appliance": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/Appliance"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "question"
+        ],
+        "title": "RunRequest",
+        "description": "A question, or with `recipe` a change to make to that recipe."
+      },
+      "SavedRecipe": {
+        "properties": {
+          "recipe_id": {
+            "type": "string",
+            "format": "uuid",
+            "title": "Recipe Id"
+          }
+        },
+        "type": "object",
+        "required": [
+          "recipe_id"
+        ],
+        "title": "SavedRecipe",
+        "description": "The private draft made from an answer."
+      },
       "SessionState": {
         "properties": {
           "user": {
@@ -4744,6 +5394,24 @@
         "title": "Submission",
         "description": "The cook declares that they may publish the text."
       },
+      "SuggestedRecipe": {
+        "properties": {
+          "recipe": {
+            "$ref": "#/components/schemas/RecipeSummary"
+          },
+          "why": {
+            "type": "string",
+            "title": "Why"
+          }
+        },
+        "type": "object",
+        "required": [
+          "recipe",
+          "why"
+        ],
+        "title": "SuggestedRecipe",
+        "description": "A recipe of the atlas. `why` is empty when no model wrote it."
+      },
       "TermCount": {
         "properties": {
           "kind": {
@@ -4833,6 +5501,89 @@
         ],
         "title": "TermList",
         "description": "Terms in use."
+      },
+      "Thread": {
+        "properties": {
+          "id": {
+            "type": "string",
+            "format": "uuid",
+            "title": "Id"
+          },
+          "title": {
+            "type": "string",
+            "title": "Title"
+          },
+          "updated_at": {
+            "type": "string",
+            "format": "date-time",
+            "title": "Updated At"
+          }
+        },
+        "type": "object",
+        "required": [
+          "id",
+          "title",
+          "updated_at"
+        ],
+        "title": "Thread",
+        "description": "A conversation."
+      },
+      "ThreadDetail": {
+        "properties": {
+          "id": {
+            "type": "string",
+            "format": "uuid",
+            "title": "Id"
+          },
+          "title": {
+            "type": "string",
+            "title": "Title"
+          },
+          "updated_at": {
+            "type": "string",
+            "format": "date-time",
+            "title": "Updated At"
+          },
+          "runs": {
+            "items": {
+              "$ref": "#/components/schemas/Run"
+            },
+            "type": "array",
+            "title": "Runs"
+          }
+        },
+        "type": "object",
+        "required": [
+          "id",
+          "title",
+          "updated_at",
+          "runs"
+        ],
+        "title": "ThreadDetail",
+        "description": "A conversation with its requests."
+      },
+      "ThreadList": {
+        "properties": {
+          "items": {
+            "items": {
+              "$ref": "#/components/schemas/Thread"
+            },
+            "type": "array",
+            "title": "Items"
+          },
+          "writes": {
+            "type": "boolean",
+            "title": "Writes",
+            "description": "False: no model answers, the assistant only searches."
+          }
+        },
+        "type": "object",
+        "required": [
+          "items",
+          "writes"
+        ],
+        "title": "ThreadList",
+        "description": "The conversations of the person."
       },
       "Visibility": {
         "properties": {

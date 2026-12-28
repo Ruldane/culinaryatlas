@@ -1,6 +1,7 @@
 """Application settings, read from the environment and validated at startup."""
 
 import re
+from decimal import Decimal
 from typing import Literal, Self
 
 from pydantic import Field, SecretStr, field_validator, model_validator
@@ -30,6 +31,13 @@ class Settings(BaseSettings):
     # Open source model for the search by meaning. Empty: words only. "fake": tests only.
     embeddings_url: str = ""
     embeddings_model: str = "intfloat/multilingual-e5-small"
+    # Key of the language model. Empty: the assistant only searches. "fake": tests only.
+    anthropic_api_key: SecretStr = SecretStr("")
+    ai_model: Literal["claude-opus-5-6", "claude-sonnet-5-6"] = "claude-opus-5-6"
+    # Dollars for 24 hours, for the whole site. Beyond, the assistant only searches.
+    ai_daily_budget: Decimal = Field(default=Decimal(2), ge=0)
+    # Real answers are for administrators until their quality is checked.
+    ai_open_to: Literal["administrators", "everyone"] = "administrators"
     smtp_host: str
     smtp_port: int = 1025
     mail_from: str = "Culinary Atlas <hello@culinary-atlas.example>"
@@ -66,4 +74,6 @@ class Settings(BaseSettings):
             raise ValueError("rate_limit_multiplier must stay 1 in production")
         if self.app_env == "production" and self.embeddings_url == "fake":
             raise ValueError("embeddings_url cannot be fake in production")
+        if self.app_env == "production" and self.anthropic_api_key.get_secret_value() == "fake":
+            raise ValueError("anthropic_api_key cannot be fake in production")
         return self

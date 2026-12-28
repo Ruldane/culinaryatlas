@@ -57,6 +57,10 @@ class RecipeDraft(Base):
     origin: Mapped[str]
     # Credits of an import. The editor cannot change them.
     source: Mapped[dict[str, Any] | None] = mapped_column(JSONB(none_as_null=True))
+    # The version that this recipe adapts.
+    parent_version_id: Mapped[UUID | None] = mapped_column(
+        ForeignKey(RecipeVersion.id, ondelete="SET NULL"), index=True
+    )
     status: Mapped[str] = mapped_column(server_default=text("'editing'"), index=True)
     submitted_version_id: Mapped[UUID | None] = mapped_column(
         ForeignKey(RecipeVersion.id), index=True

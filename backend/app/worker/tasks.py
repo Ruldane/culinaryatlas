@@ -4,6 +4,8 @@ from typing import Any
 
 from celery import Celery
 
+from app.ai.orchestration.work import AssistantWork
+from app.ai.providers import create_model
 from app.ai.retrieval.indexing import EmbeddingWork
 from app.core.config import Settings
 from app.core.readiness import check_readiness
@@ -43,8 +45,11 @@ def register_tasks(celery: Celery, settings: Settings) -> None:
             store = FileStore(settings)
             media = MediaWork(factory, store)
             imports = ImportWork(factory, store, Wikimedia(), media)
-            vectors = EmbeddingWork(factory, create_embedder(settings))
-            workers = (emails, media, imports, vectors)
+            embedder = create_embedder(settings)
+            vectors = EmbeddingWork(factory, embedder)
+            model, budget = create_model(settings), settings.ai_daily_budget
+            assistant = AssistantWork(factory, embedder, model, budget)
+            workers = (emails, media, imports, vectors, assistant)
             process_outbox(factory, {k: do for w in workers for k, do in w.handlers().items()})
 
     @celery.task(name=PURGE_ACCOUNTS, shared=False, ignore_result=True)

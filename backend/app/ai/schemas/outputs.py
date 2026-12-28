@@ -1,0 +1,74 @@
+"""What the model must return for each task. Limits of length are checked after it answers."""
+
+from typing import Annotated, Literal
+
+from pydantic import BaseModel, ConfigDict, Field
+
+from app.modules.catalog.content import Difficulty, Unit
+from app.modules.catalog.foods import FoodGroup
+
+
+class _Output(BaseModel):
+    model_config = ConfigDict(extra="forbid")
+
+
+class Understood(_Output):
+    """What the person wants, in fields that the search can use."""
+
+    intent: Literal["find", "create", "other"]
+    search: Annotated[str, Field(max_length=400)]
+    ingredients: Annotated[list[str], Field(max_length=30)]
+    leave_out_groups: list[FoodGroup]
+    leave_out_foods: Annotated[list[str], Field(max_length=30)]
+    max_minutes: Annotated[int, Field(gt=0)] | None
+    servings: Annotated[int, Field(gt=0, le=100)] | None
+    question_back: Annotated[str, Field(max_length=400)] | None
+
+
+class Pick(_Output):
+    """A recipe of the website that helps."""
+
+    id: str
+    why: Annotated[str, Field(max_length=500)]
+
+
+class Answer(_Output):
+    """An answer made from the recipes that were found."""
+
+    message: Annotated[str, Field(min_length=1, max_length=1500)]
+    recipes: list[Pick]
+    enough: bool
+
+
+class WrittenIngredient(_Output):
+    """One line of the list."""
+
+    quantity: Annotated[str, Field(max_length=40)]
+    unit: Unit | None
+    name: Annotated[str, Field(min_length=1, max_length=200)]
+    note: Annotated[str, Field(max_length=200)]
+
+
+class WrittenStep(_Output):
+    """One step, with its time."""
+
+    instruction: Annotated[str, Field(min_length=1, max_length=2000)]
+    minutes: Annotated[int, Field(ge=0, le=1440)] | None
+
+
+class WrittenRecipe(_Output):
+    """A whole recipe, new or adapted."""
+
+    message: Annotated[str, Field(max_length=1000)]
+    title: Annotated[str, Field(min_length=1, max_length=120)]
+    description: Annotated[str, Field(min_length=1, max_length=600)]
+    servings: Annotated[int, Field(gt=0, le=100)]
+    prep_minutes: Annotated[int, Field(ge=0, le=20160)]
+    cook_minutes: Annotated[int, Field(ge=0, le=20160)]
+    total_minutes: Annotated[int, Field(gt=0, le=20160)]
+    difficulty: Difficulty
+    ingredients: Annotated[list[WrittenIngredient], Field(min_length=1, max_length=80)]
+    steps: Annotated[list[WrittenStep], Field(min_length=1, max_length=60)]
+    leaves_out_groups: list[FoodGroup]
+    leaves_out_foods: Annotated[list[str], Field(max_length=30)]
+    changes: Annotated[list[Annotated[str, Field(max_length=400)]], Field(max_length=30)]

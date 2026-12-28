@@ -14,9 +14,6 @@ export const common = {
   'home.plan.kitchen.title': 'Your kitchen',
   'home.plan.kitchen.text':
     'Keep the recipes you like, write your own, and add photos of what you made.',
-  'home.plan.assistant.title': 'The assistant',
-  'home.plan.assistant.text':
-    'Tell it what you have. It answers from the catalog and labels what it invents.',
 
   'notFound.title': 'Off the map',
   'notFound.text': 'There is no page at this address.',

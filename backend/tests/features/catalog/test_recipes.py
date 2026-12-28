@@ -79,7 +79,7 @@ def test_shows_the_source_and_the_license_of_an_import(
 
 @pytest.mark.parametrize(
     ("origin", "source"),
-    [(Origin.IMPORTED, None), (Origin.USER, "a source"), (Origin.AI, "a source")],
+    [(Origin.IMPORTED, None), (Origin.USER, "a source")],
 )
 def test_the_source_must_agree_with_the_origin(
     add_recipe: AddRecipe, origin: Origin, source: str | None
