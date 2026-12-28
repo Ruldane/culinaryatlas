@@ -1,6 +1,6 @@
 # Implementation progress
 
-Status: Phase 0 was approved by the owner on 2026-12-28 and merged into main. The [Phase 1 plan](delivery/PHASE-1-PLAN.md) was approved the same day; slices 1 to 4 are built and wait for the owner's design review (checkpoint A, [report](delivery/reports/PHASE-1-CHECKPOINT-A.md)).
+Status: Phase 0 was approved by the owner on 2026-12-28 and merged into main. The [Phase 1 plan](delivery/PHASE-1-PLAN.md) was approved the same day; slices 1 to 4 are built and wait for the owner's design review (checkpoint A, [report](delivery/reports/2026-12-28-phase-1-checkpoint-a.md)).
 
 ## Phases
 
