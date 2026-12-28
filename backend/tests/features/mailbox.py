@@ -5,7 +5,9 @@ from email.message import EmailMessage
 
 from sqlalchemy.orm import Session, sessionmaker
 
+from app.ai.retrieval.indexing import EmbeddingWork
 from app.core.config import Settings
+from app.infrastructure.embeddings import FakeEmbedder
 from app.infrastructure.storage import FileStore
 from app.modules.accounts.emails import AccountEmails
 from app.modules.imports.work import ImportWork
@@ -26,7 +28,10 @@ class Mailbox:
         media = MediaWork(factory, store)
         self.library = FakeLibrary()
         imports = ImportWork(factory, store, self.library, media)
-        self._handlers = emails.handlers() | media.handlers() | imports.handlers()
+        vectors = EmbeddingWork(factory, FakeEmbedder())
+        self._handlers = (
+            emails.handlers() | media.handlers() | imports.handlers() | vectors.handlers()
+        )
 
     def _send(self, message: EmailMessage) -> None:
         if self.broken:

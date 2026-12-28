@@ -4,9 +4,11 @@ from typing import Any
 
 from celery import Celery
 
+from app.ai.retrieval.indexing import EmbeddingWork
 from app.core.config import Settings
 from app.core.readiness import check_readiness
 from app.infrastructure.dependencies import open_services
+from app.infrastructure.embeddings import create_embedder
 from app.infrastructure.mail import create_mailer
 from app.infrastructure.orm import open_sessions
 from app.infrastructure.storage import FileStore
@@ -41,7 +43,9 @@ def register_tasks(celery: Celery, settings: Settings) -> None:
             store = FileStore(settings)
             media = MediaWork(factory, store)
             imports = ImportWork(factory, store, Wikimedia(), media)
-            process_outbox(factory, emails.handlers() | media.handlers() | imports.handlers())
+            vectors = EmbeddingWork(factory, create_embedder(settings))
+            workers = (emails, media, imports, vectors)
+            process_outbox(factory, {k: do for w in workers for k, do in w.handlers().items()})
 
     @celery.task(name=PURGE_ACCOUNTS, shared=False, ignore_result=True)
     def purge_accounts() -> None:

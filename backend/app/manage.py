@@ -2,13 +2,15 @@
 
 import argparse
 
+from app.ai.evaluation.search_quality import evaluate_search
 from app.core.config import Settings
+from app.infrastructure.embeddings import create_embedder
 from app.infrastructure.orm import open_sessions
 from app.infrastructure.storage import FileStore
 from app.modules.accounts.invitations import create_invitation
 from app.modules.accounts.models import Role
 from app.modules.catalog.samples import load_samples
-from app.modules.catalog.search_index import index_recipes
+from app.modules.catalog.search_index import ask_for_vectors, index_recipes
 from app.modules.imports.service import request_imports
 
 
@@ -30,6 +32,7 @@ def main() -> None:
     commands.add_parser("prepare-storage", help="create the place where photos are kept")
     commands.add_parser("load-samples", help="add the sample recipes, never in production")
     commands.add_parser("reindex", help="rebuild the search index of the recipes")
+    commands.add_parser("evaluate-search", help="measure the search on known questions")
     command = commands.add_parser("import-recipes", help="ask for pages of the approved cookbook")
     command.add_argument("--country", required=True, help="two letters, such as FR")
     command.add_argument("pages", nargs="+", help="titles or addresses")
@@ -45,6 +48,11 @@ def main() -> None:
     if options.command == "reindex":
         with open_sessions(settings) as factory, factory.begin() as db:
             index_recipes(db)
+            ask_for_vectors(db)
+        return
+    if options.command == "evaluate-search":
+        with open_sessions(settings) as factory:
+            print(evaluate_search(factory, create_embedder(settings)))
         return
     if options.command == "import-recipes":
         with open_sessions(settings) as factory, factory.begin() as db:

@@ -65,10 +65,23 @@ Details and reasons are in the [Phase 1 plan](delivery/PHASE-1-PLAN.md).
 
 The owner lifted the phase gates and asked for the whole project to be built, with the Anthropic key added at the end. Choices made since then are listed in [CHOICES](delivery/CHOICES.md) and wait for the owner's final review.
 
+## Search by meaning (Phase 2)
+
+- **031:** the embedding model is `intfloat/multilingual-e5-small` (MIT, 384 dimensions), served by Text Embeddings Inference 1.10 in its own container. Measured on 2026-12-28 with `python -m app.manage evaluate-search`: 70 questions over 73 recipes.
+
+| Search | Recall@5 | Found, of 62 | In other languages, of 10 |
+|---|---|---|---|
+| Words only | 67% | 44 | 3 |
+| Words and paraphrase-multilingual-MiniLM-L12-v2, equal parts | 84% | 54 | 8 |
+| Words and multilingual-e5-small, equal parts | 89% | 57 | 9 |
+| Words (0.2) and multilingual-e5-small (1), kept | 95% | 60 | 10 |
+
+A third model, granite-embedding-107m-multilingual, does not run in this server. The target was 85%. The figures are optimistic: an AI wrote the questions knowing the recipes, the same questions chose the weight, and 73 recipes are few. Measure again when the catalog grows. A question about something else is recognized (3 of 3), but a dish that the atlas does not have (5 questions) still brings its neighbors, so an answer must say that they are neighbors.
+
 ## Owner decisions still needed
 
 - (Before launch) Product/brand name and final visual identity.
-- (Phase 2) Anthropic budget, exact open-source embedding model and evaluation benchmarks.
+- (Phase 2) Anthropic budget and key.
 - (Before launch) Opening of registration, production region and hosting.
 - (Phase 3) Exact messaging opt-in policy and retention.
 

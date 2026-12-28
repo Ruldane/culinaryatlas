@@ -13,6 +13,7 @@ x-backend: &backend
     STORAGE_URL: http://storage:8333
     STORAGE_ACCESS_KEY: culinary
     STORAGE_SECRET_KEY: test-only
+    EMBEDDINGS_URL: fake
     # Every browser of the tests has the same address. The real limits have their own tests.
     RATE_LIMIT_MULTIPLIER: "100"
     DATABASE_URL: postgresql+psycopg://culinary:test-only@postgres:5432/culinary_e2e
@@ -111,7 +112,7 @@ services:
 
   worker:
     <<: *backend
-    command: [celery, -A, app.worker.main, worker, --concurrency, "2", --beat, --schedule, /tmp/beat]
+    command: [celery, -A, app.worker.main, worker, --concurrency, "4", --beat, --schedule, /tmp/beat]
     depends_on:
       migrate: { condition: service_completed_successfully }
       redis: { condition: service_healthy }

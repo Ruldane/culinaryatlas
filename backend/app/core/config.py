@@ -27,6 +27,9 @@ class Settings(BaseSettings):
     storage_access_key: SecretStr
     storage_secret_key: SecretStr
     storage_bucket: str = "media"
+    # Open source model for the search by meaning. Empty: words only. "fake": tests only.
+    embeddings_url: str = ""
+    embeddings_model: str = "intfloat/multilingual-e5-small"
     smtp_host: str
     smtp_port: int = 1025
     mail_from: str = "Culinary Atlas <hello@culinary-atlas.example>"
@@ -61,4 +64,6 @@ class Settings(BaseSettings):
             raise ValueError("app_base_url must use https in production")
         if self.app_env == "production" and self.rate_limit_multiplier != 1:
             raise ValueError("rate_limit_multiplier must stay 1 in production")
+        if self.app_env == "production" and self.embeddings_url == "fake":
+            raise ValueError("embeddings_url cannot be fake in production")
         return self

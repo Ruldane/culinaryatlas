@@ -8,6 +8,10 @@ from sqlalchemy.orm import Session
 
 from app.modules.catalog.foods import read_foods, words_of
 from app.modules.catalog.models import Recipe, RecipeIngredient, RecipeSearch
+from app.modules.outbox.service import enqueue
+
+# Asks the worker for the vectors of one recipe, or of all of them.
+EMBED = "search.embed"
 
 # The title counts most, then what is in the dish and where it is from, then the description.
 _INDEX = """
@@ -53,6 +57,11 @@ def index_recipes(db: Session, recipe_id: UUID | None = None) -> None:
         texts.setdefault(owner, []).append(line)
     if texts:
         db.execute(update(RecipeSearch), [_read(owner, found) for owner, found in texts.items()])
+
+
+def ask_for_vectors(db: Session, recipe_id: UUID | None = None) -> None:
+    """Let the worker prepare the search by meaning of one recipe, or of all of them."""
+    enqueue(db, EMBED, {"recipe_id": str(recipe_id)} if recipe_id else {})
 
 
 def _read(recipe_id: UUID, lines: list[str]) -> dict[str, Any]:

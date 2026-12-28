@@ -12,6 +12,7 @@ x-backend: &backend
     STORAGE_URL: http://storage:8333
     STORAGE_ACCESS_KEY: culinary
     STORAGE_SECRET_KEY: ${STORAGE_SECRET_KEY:?copy .env.example to .env}
+    EMBEDDINGS_URL: http://embeddings:80
     LOG_LEVEL: ${LOG_LEVEL:-INFO}
     DATABASE_URL: postgresql+psycopg://culinary:${POSTGRES_PASSWORD:?copy .env.example to .env}@postgres:5432/culinary
     REDIS_JOBS_URL: redis://redis:6379/0
@@ -60,6 +61,26 @@ services:
       retries: 40
     restart: unless-stopped
 
+  # Open source model for the search by meaning (ADR 031). The first start downloads 465 MB.
+  # Nothing waits for it: until it answers, the search uses the words alone.
+  embeddings:
+    image: ghcr.io/huggingface/text-embeddings-inference:cpu-1.10
+    # Small batches: 1.2 GB of memory instead of 4.5 GB, for the same vectors.
+    command:
+      - --model-id=intfloat/multilingual-e5-small
+      - --revision=614241f622f53c4eeff9890bdc4f31cfecc418b3
+      - --max-batch-tokens=2048
+      - --tokenization-workers=2
+    environment: { HF_HUB_DISABLE_TELEMETRY: "1" }
+    volumes: ["models-data:/data"]
+    healthcheck:
+      test: [CMD, curl, -fsS, "http://127.0.0.1:80/health"]
+      interval: 5s
+      timeout: 5s
+      retries: 60
+      start_period: 300s
+    restart: unless-stopped
+
   # Catches every email of the application. Read them on http://localhost:8025
   mail:
     image: axllent/mailpit:v1.35.1
@@ -99,7 +120,7 @@ services:
 
   worker:
     <<: *backend
-    command: [celery, -A, app.worker.main, worker, --concurrency, "2", --beat, --schedule, /tmp/beat]
+    command: [celery, -A, app.worker.main, worker, --concurrency, "4", --beat, --schedule, /tmp/beat]
     depends_on: *backend-dependencies
     healthcheck:
       test: [CMD-SHELL, "celery -A app.worker.main inspect ping --destination celery@$$HOSTNAME --timeout 5"]
@@ -148,3 +169,4 @@ volumes:
   postgres-data:
   redis-data:
   storage-data:
+  models-data:

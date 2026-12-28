@@ -26,7 +26,7 @@ from app.modules.catalog.models import (
     Term,
 )
 from app.modules.catalog.names import slugify
-from app.modules.catalog.search_index import index_recipes
+from app.modules.catalog.search_index import ask_for_vectors, index_recipes
 from app.modules.media.models import MediaAsset, MediaStatus
 
 # Stored in their own tables.
@@ -136,6 +136,7 @@ def publish(db: Session, recipe: Recipe, version: RecipeVersion) -> None:
         recipe.published_at = func.now()
     db.flush()
     index_recipes(db, recipe.id)
+    ask_for_vectors(db, recipe.id)
 
 
 def retract(db: Session, recipe: Recipe) -> None:

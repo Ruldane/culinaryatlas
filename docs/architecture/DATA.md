@@ -57,8 +57,7 @@ Draft changes must not silently overwrite a published version. Publishing is tra
 | Table | Important fields / constraints |
 |---|---|
 | import_items | page unique, country_code, status (waiting, staged, refused), reason, content_hash unique, recipe_id, requested_by; the retries belong to the outbox |
-| retrieval_chunks | chunk_id, recipe_version/document_id, text, chunk kind, locale, content_hash, embedding_version; no copy of visibility |
-| embeddings | chunk_id, model/version, vector of configured dimension |
+| retrieval_chunks | version_id, model, kind (overview, ingredients, method), text, embedding (384 numbers); one row per part and per model, and no copy of visibility |
 | assistant_threads | user_id, title, current constraints, timestamps; distinct from private-message conversations |
 | ai_runs | thread_id, user_id, trace id, request class, model/prompt versions, latency, usage, status |
 | ai_outputs | run_id, structured output reference, provenance, validation status |

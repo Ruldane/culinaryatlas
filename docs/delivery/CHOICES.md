@@ -55,3 +55,10 @@ On 2026-12-28 the owner approved F01 to F04, then lifted the phase gates: the re
 - A recipe that contains what a person leaves out is never suggested. A recipe with an ingredient that is not checked stays, with a warning. Hiding those too would hide nearly every stew.
 - The first recipe is the one that uses the largest share of its ingredients from what is there, then the one with the fewest missing. Water, salt, pepper, oil and sugar do not count.
 - Saved exclusions apply to suggestions only. The search and the atlas still show every recipe, and the recipe page warns.
+
+## Search by meaning (F09)
+
+- The model and its measures are in ADR 031 of [DECISIONS](../DECISIONS.md). It runs on the owner's computer, and no text leaves it.
+- It feeds the assistant. The search page keeps its exact words, because a reader expects them there.
+- The vectors are computed by the worker after a publication. Until then, and whenever the model does not answer, the words alone are used.
+- The measure publishes the waiting recipes inside a transaction that is always undone.
