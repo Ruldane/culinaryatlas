@@ -6,9 +6,11 @@ requires-python = ">=3.13,<3.14"
 dependencies = [
   "alembic>=1.20.1,<2",
   "argon2-cffi>=25.1,<26",
+  "boto3>=1.45,<2",
   "celery[redis]>=5.7,<6",
   "email-validator>=2.2,<3",
   "fastapi>=0.169,<0.170",
+  "pillow>=13,<14",
   "psycopg[binary]>=3.2,<4",
   "pydantic-settings>=2.10,<3",
   "redis>=8,<9",
@@ -22,6 +24,7 @@ dev = [
   "mypy>=2.5,<3",
   "pytest>=9.2,<10",
   "pytest-cov>=7,<8",
+  "pytest-xdist>=3.8,<4",
   "ruff>=0.17,<0.18",
 ]
 
@@ -58,7 +61,7 @@ packages = ["app"]
 plugins = ["pydantic.mypy"]
 
 [[tool.mypy.overrides]]
-module = ["celery.*"]
+module = ["boto3.*", "botocore.*", "celery.*"]
 ignore_missing_imports = true
 
 # Celery has no type information, so its decorator hides the type of the jobs.

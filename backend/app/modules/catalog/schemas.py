@@ -3,6 +3,7 @@
 from datetime import datetime
 from decimal import Decimal
 from typing import Annotated, Literal
+from uuid import UUID
 
 from pydantic import BaseModel, ConfigDict, Field, PlainSerializer
 
@@ -63,6 +64,23 @@ class SourceCredit(_Output):
     changes: str | None
 
 
+class PhotoLink(_Output):
+    """A photo, served at /api/v1/media/{media_id}/{small, medium or large}."""
+
+    media_id: UUID
+    alt_text: str
+
+
+class PhotoCredit(PhotoLink):
+    """A photo with its rights."""
+
+    rights: Literal["own", "licensed"]
+    attribution: str | None
+    license: str | None
+    license_url: str | None
+    source_url: str | None
+
+
 class RecipeSummary(_Output):
     """A recipe in a list."""
 
@@ -73,6 +91,7 @@ class RecipeSummary(_Output):
     difficulty: Difficulty | None
     origin: Literal["user", "imported", "ai"]
     countries: list[CountryName]
+    photo: PhotoLink | None
 
 
 class RecipeDetail(RecipeSummary):
@@ -85,6 +104,7 @@ class RecipeDetail(RecipeSummary):
     ingredients: list[IngredientItem]
     steps: list[StepItem]
     source: SourceCredit | None
+    photo: PhotoCredit | None
 
 
 class RecipeList(BaseModel):

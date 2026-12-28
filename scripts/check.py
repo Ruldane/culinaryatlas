@@ -84,7 +84,7 @@ def prepare(e2e: bool) -> list[Result]:
     build = run("build images", [*COMPOSE, *profiles, "build"])
     if not build.passed:
         return [build]
-    services = ["web"] if e2e else ["postgres", "redis"]
+    services = ["web"] if e2e else ["postgres", "redis", "storage"]
     # `web` depends on every other service, so starting it starts the whole stack.
     profile = ["--profile", "e2e"] if e2e else []
     return [build, run("start services", [*COMPOSE, *profile, "up", "-d", "--wait", *services])]
@@ -110,7 +110,10 @@ def main() -> int:
                     "pytest -q tests/unit tests/api ../scripts/tests",
                 ),
                 pool.submit(
-                    in_container, "backend features", "backend-tools", "pytest -q tests/features"
+                    in_container,
+                    "backend features",
+                    "backend-tools",
+                    "pytest -q -n 3 tests/features",
                 ),
                 pool.submit(
                     in_container,

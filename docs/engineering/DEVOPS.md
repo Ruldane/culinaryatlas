@@ -33,7 +33,7 @@ Only publish frontend/local API entry ports; keep database, cache and storage ad
 - APP_ENV, APP_BASE_URL, LOG_LEVEL
 - DATABASE_URL, REDIS_URL
 - SESSION_SECRET, CSRF_SECRET, ALLOWED_ORIGINS
-- OBJECT_STORAGE_ENDPOINT, BUCKET, ACCESS_KEY, SECRET_KEY
+- STORAGE_URL, STORAGE_BUCKET, STORAGE_ACCESS_KEY, STORAGE_SECRET_KEY
 - AI_PROVIDER, AI_MODEL, EMBEDDING_PROVIDER, EMBEDDING_MODEL, MODEL_BUDGET
 - Provider API key(s), optional in mock mode
 - MCP API endpoint and scoped credential (only when enabled)

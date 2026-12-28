@@ -69,7 +69,7 @@ def search_recipes(db: Session, filters: RecipeFilters) -> RecipeList:
     rows = db.execute(
         page.order_by(order.desc(), Recipe.id.desc())
         .limit(filters.limit + 1)
-        .options(selectinload(RecipeVersion.countries))
+        .options(selectinload(RecipeVersion.countries), selectinload(RecipeVersion.photo))
     ).all()
 
     shown = rows[: filters.limit]

@@ -6,9 +6,9 @@ from typing import Any
 
 import pytest
 
-from tests.features.accounts.conftest import PASSWORD, Invite
 from tests.features.browser import Browser, error_code
 from tests.features.mailbox import Mailbox
+from tests.features.people import PASSWORD, Invite
 
 Form = Callable[..., dict[str, str]]
 Scalar = Callable[..., Any]

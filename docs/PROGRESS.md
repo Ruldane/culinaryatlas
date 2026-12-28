@@ -1,6 +1,6 @@
 # Implementation progress
 
-Status: Phase 0 was approved by the owner on 2026-12-28 and merged into main. The [Phase 1 plan](delivery/PHASE-1-PLAN.md) was approved the same day; the owner approved the design of slices 1 to 4 at checkpoint A ([report](delivery/reports/2026-12-28-phase-1-checkpoint-a.md)). Slices 5 to 8 are in progress.
+Status: Phase 0 was approved by the owner on 2026-12-28 and merged into main. The [Phase 1 plan](delivery/PHASE-1-PLAN.md) was approved the same day; the owner approved the design of slices 1 to 4 at checkpoint A ([report](delivery/reports/2026-12-28-phase-1-checkpoint-a.md)). The same day the owner asked for the rest of the project without stopping at the phase gates: see [CHOICES](delivery/CHOICES.md). "Built" means finished and tested, not yet reviewed by the owner.
 
 ## Phases
 
@@ -20,7 +20,7 @@ For each feature, check only after implementation, required tests, docs and acce
 - [x] F03 Recipe discovery: [API tests](../backend/tests/features/catalog/test_search.py), [screen tests](../frontend/src/pages/recipes/search.test.tsx), [browser journey](../frontend/tests/e2e/atlas.spec.ts).
 - [x] F04 Recipe detail/cooking mode: [quantity rules](../frontend/src/features/recipes/quantity.test.ts), [recipe screen](../frontend/src/pages/recipes/recipe.test.tsx), [cooking mode](../frontend/src/pages/recipes/cooking.test.tsx), [browser journey](../frontend/tests/e2e/cooking.spec.ts).
 - [ ] F05 Recipe creation/publishing
-- [ ] F06 Media
+- [ ] F06 Media, built: [upload](../backend/tests/features/media/test_upload.py), [visibility](../backend/tests/features/media/test_visibility.py), [photo on the plate](../frontend/src/pages/recipes/recipe.test.tsx).
 - [ ] F07 Favorites and collections
 - [ ] F08 Authorized ingestion
 - [ ] F09 Conversational RAG

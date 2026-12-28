@@ -4,6 +4,7 @@ import argparse
 
 from app.core.config import Settings
 from app.infrastructure.orm import open_sessions
+from app.infrastructure.storage import FileStore
 from app.modules.accounts.invitations import create_invitation
 from app.modules.accounts.models import Role
 from app.modules.catalog.samples import load_samples
@@ -25,6 +26,7 @@ def main() -> None:
     command.add_argument(
         "--administrator", action="store_true", help="the person can also administer the site"
     )
+    commands.add_parser("prepare-storage", help="create the place where photos are kept")
     commands.add_parser("load-samples", help="add the sample recipes, never in production")
     commands.add_parser("reindex", help="rebuild the search index of the recipes")
     options = parser.parse_args()
@@ -32,6 +34,9 @@ def main() -> None:
     if options.command == "load-samples":
         with open_sessions(settings) as factory, factory.begin() as db:
             print(f"{load_samples(db, settings.app_env)} sample recipes added")
+        return
+    if options.command == "prepare-storage":
+        FileStore(settings).prepare()
         return
     if options.command == "reindex":
         with open_sessions(settings) as factory, factory.begin() as db:

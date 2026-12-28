@@ -2,7 +2,7 @@
 
 import type { Client, ClientMeta, Options as Options2, RequestResult, TDataShape } from './client';
 import { client } from './client.gen';
-import type { CreateInvitationData, CreateInvitationErrors, CreateInvitationResponses, GetCountryData, GetCountryErrors, GetCountryResponses, GetHealthData, GetHealthResponses, GetMeData, GetMeErrors, GetMeResponses, GetProfileData, GetProfileErrors, GetProfileResponses, GetReadinessData, GetReadinessErrors, GetReadinessResponses, GetRecipeData, GetRecipeErrors, GetRecipeResponses, GetSessionData, GetSessionErrors, GetSessionResponses, ListCountriesData, ListCountriesErrors, ListCountriesResponses, ListCuisinesData, ListCuisinesErrors, ListCuisinesResponses, ListIngredientsData, ListIngredientsErrors, ListIngredientsResponses, ListInvitationsData, ListInvitationsErrors, ListInvitationsResponses, ListRecipesData, ListRecipesErrors, ListRecipesResponses, ListRegionsData, ListRegionsErrors, ListRegionsResponses, ListSpecialtiesData, ListSpecialtiesErrors, ListSpecialtiesResponses, RegisterData, RegisterErrors, RegisterResponses, RequestRecoveryData, RequestRecoveryErrors, RequestRecoveryResponses, RequestVerificationData, RequestVerificationErrors, RequestVerificationResponses, ResetPasswordData, ResetPasswordErrors, ResetPasswordResponses, SignInData, SignInErrors, SignInResponses, SignOutData, SignOutErrors, SignOutResponses, UpdateMeData, UpdateMeErrors, UpdateMeResponses, VerifyEmailData, VerifyEmailErrors, VerifyEmailResponses } from './types.gen';
+import type { CreateInvitationData, CreateInvitationErrors, CreateInvitationResponses, GetCountryData, GetCountryErrors, GetCountryResponses, GetHealthData, GetHealthResponses, GetMeData, GetMeErrors, GetMeResponses, GetPhotoData, GetPhotoErrors, GetPhotoFileData, GetPhotoFileErrors, GetPhotoFileResponses, GetPhotoResponses, GetProfileData, GetProfileErrors, GetProfileResponses, GetReadinessData, GetReadinessErrors, GetReadinessResponses, GetRecipeData, GetRecipeErrors, GetRecipeResponses, GetSessionData, GetSessionErrors, GetSessionResponses, ListCountriesData, ListCountriesErrors, ListCountriesResponses, ListCuisinesData, ListCuisinesErrors, ListCuisinesResponses, ListIngredientsData, ListIngredientsErrors, ListIngredientsResponses, ListInvitationsData, ListInvitationsErrors, ListInvitationsResponses, ListRecipesData, ListRecipesErrors, ListRecipesResponses, ListRegionsData, ListRegionsErrors, ListRegionsResponses, ListSpecialtiesData, ListSpecialtiesErrors, ListSpecialtiesResponses, RegisterData, RegisterErrors, RegisterResponses, RequestRecoveryData, RequestRecoveryErrors, RequestRecoveryResponses, RequestVerificationData, RequestVerificationErrors, RequestVerificationResponses, ResetPasswordData, ResetPasswordErrors, ResetPasswordResponses, SignInData, SignInErrors, SignInResponses, SignOutData, SignOutErrors, SignOutResponses, UpdateMeData, UpdateMeErrors, UpdateMeResponses, UploadPhotoData, UploadPhotoErrors, UploadPhotoResponses, VerifyEmailData, VerifyEmailErrors, VerifyEmailResponses } from './types.gen';
 
 export type Options<TData extends TDataShape = TDataShape, ThrowOnError extends boolean = boolean, TResponse = unknown> = Options2<TData, ThrowOnError, TResponse> & {
     /**
@@ -227,3 +227,32 @@ export const listSpecialties = <ThrowOnError extends boolean = false>(options?: 
  * Return the ingredients in use, for the filter.
  */
 export const listIngredients = <ThrowOnError extends boolean = false>(options?: Options<ListIngredientsData, ThrowOnError>): RequestResult<ListIngredientsResponses, ListIngredientsErrors, ThrowOnError> => (options?.client ?? client).get<ListIngredientsResponses, ListIngredientsErrors, ThrowOnError>({ url: '/api/v1/ingredients', ...options });
+
+/**
+ * Upload Photo
+ *
+ * Receive a photo as the body of the request. Its copies are prepared afterwards.
+ */
+export const uploadPhoto = <ThrowOnError extends boolean = false>(options: Options<UploadPhotoData, ThrowOnError>): RequestResult<UploadPhotoResponses, UploadPhotoErrors, ThrowOnError> => (options.client ?? client).post<UploadPhotoResponses, UploadPhotoErrors, ThrowOnError>({
+    bodySerializer: null,
+    url: '/api/v1/media',
+    ...options,
+    headers: {
+        'Content-Type': 'application/octet-stream',
+        ...options.headers
+    }
+});
+
+/**
+ * Get Photo
+ *
+ * Tell whether a photo is ready.
+ */
+export const getPhoto = <ThrowOnError extends boolean = false>(options: Options<GetPhotoData, ThrowOnError>): RequestResult<GetPhotoResponses, GetPhotoErrors, ThrowOnError> => (options.client ?? client).get<GetPhotoResponses, GetPhotoErrors, ThrowOnError>({ url: '/api/v1/media/{media_id}', ...options });
+
+/**
+ * Get Photo File
+ *
+ * Return one copy of a photo.
+ */
+export const getPhotoFile = <ThrowOnError extends boolean = false>(options: Options<GetPhotoFileData, ThrowOnError>): RequestResult<GetPhotoFileResponses, GetPhotoFileErrors, ThrowOnError> => (options.client ?? client).get<GetPhotoFileResponses, GetPhotoFileErrors, ThrowOnError>({ url: '/api/v1/media/{media_id}/{size}', ...options });

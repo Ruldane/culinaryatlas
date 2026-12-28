@@ -10,6 +10,7 @@ from sqlalchemy.orm import Session
 from app.core.config import Settings
 from app.core.errors import ApiError
 from app.infrastructure.rate_limit import RateLimiter
+from app.infrastructure.storage import FileStore
 from app.modules.accounts.models import Role, User
 from app.modules.accounts.secrets import csrf_matches
 from app.modules.accounts.service import find_session_user
@@ -31,6 +32,11 @@ def _get_limiter(request: Request) -> RateLimiter:
     return limiter
 
 
+def _get_store(request: Request) -> FileStore:
+    store: FileStore = request.app.state.store
+    return store
+
+
 def _get_db(request: Request) -> Iterator[Session]:
     with request.app.state.session_factory() as db:
         with db.begin():
@@ -49,6 +55,7 @@ def _wake_worker(request: Request) -> None:
 
 AppSettings = Annotated[Settings, Depends(_get_settings)]
 Limiter = Annotated[RateLimiter, Depends(_get_limiter)]
+Store = Annotated[FileStore, Depends(_get_store)]
 # "function": the transaction is committed before the answer leaves, never after.
 Db = Annotated[Session, Depends(_get_db, scope="function")]
 SessionToken = Annotated[str | None, Cookie(alias=SESSION_COOKIE, include_in_schema=False)]

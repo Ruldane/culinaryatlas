@@ -61,6 +61,10 @@ Details and reasons are in the [Phase 1 plan](delivery/PHASE-1-PLAN.md).
 - **Forms:** the account forms use native validation and the errors of the API, so React Hook Form and Zod wait for the recipe editor (slice 6), whose lists need them.
 - **Corpus:** twelve countries from the Wikibooks Cookbook (CC BY-SA 4.0), plus the owner's own recipes.
 
+## Mandate of 2026-12-28
+
+The owner lifted the phase gates and asked for the whole project to be built, with the Anthropic key added at the end. Choices made since then are listed in [CHOICES](delivery/CHOICES.md) and wait for the owner's final review.
+
 ## Owner decisions still needed
 
 - (Before launch) Product/brand name and final visual identity.

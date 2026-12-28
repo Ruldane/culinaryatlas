@@ -28,6 +28,9 @@ def main() -> None:
             "redis_jobs_url": "redis://unused",
             "app_base_url": "http://unused",
             "smtp_host": "unused",
+            "storage_url": "http://unused",
+            "storage_access_key": "unused",
+            "storage_secret_key": "unused",
         }
     )
     CONTRACT_PATH.write_text(render_contract(create_app(settings)), encoding="utf-8", newline="\n")

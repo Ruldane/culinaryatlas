@@ -1,4 +1,4 @@
-"""Run the background work and keep the emails instead of sending them."""
+"""Run the background work, and keep the emails instead of sending them."""
 
 import re
 from email.message import EmailMessage
@@ -6,7 +6,9 @@ from email.message import EmailMessage
 from sqlalchemy.orm import Session, sessionmaker
 
 from app.core.config import Settings
+from app.infrastructure.storage import FileStore
 from app.modules.accounts.emails import AccountEmails
+from app.modules.media.service import MediaWork
 from app.modules.outbox.service import process_outbox
 
 
@@ -17,7 +19,9 @@ class Mailbox:
         self._factory = factory
         self.messages: list[EmailMessage] = []
         self.broken = False
-        self._handlers = AccountEmails(settings.app_base_url, factory, self._send).handlers()
+        emails = AccountEmails(settings.app_base_url, factory, self._send)
+        media = MediaWork(factory, FileStore(settings))
+        self._handlers = emails.handlers() | media.handlers()
 
     def _send(self, message: EmailMessage) -> None:
         if self.broken:

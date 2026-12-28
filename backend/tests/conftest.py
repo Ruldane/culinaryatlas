@@ -14,6 +14,9 @@ UNREACHABLE = {
     "redis_jobs_url": "redis://127.0.0.1:1/0",
     "app_base_url": "http://testserver",
     "smtp_host": "127.0.0.1",
+    "storage_url": "http://127.0.0.1:1",
+    "storage_access_key": "nobody",
+    "storage_secret_key": "nothing",
 }
 
 

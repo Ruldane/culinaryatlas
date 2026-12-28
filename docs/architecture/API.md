@@ -23,7 +23,7 @@ All endpoints are under /api/v1 except health/readiness and generated documentat
 | F03 | GET /recipes?query=&country=&term=&ingredient=&max_time=&difficulty=&cursor=&limit=, GET /ingredients; `ingredient` can be repeated and all must be present; an unknown time never passes `max_time`; `approximate` says that only close spellings were found |
 | F04 | GET /recipes/{slug}; the browser scales the quantities, without AI |
 | F05 | POST /recipes; PATCH /recipes/{id}/draft; POST /recipes/{id}/publish; DELETE /recipes/{id} |
-| F06 | POST /media/uploads; POST /media/{id}/complete; GET /media/{id}/status |
+| F06 | POST /media; GET /media/{id}; GET /media/{id}/{small, medium or large} |
 | F07 | PUT/DELETE /me/favorites/{recipe_id}; CRUD /me/collections; collection item endpoints |
 | F08 | POST /admin/ingestion/jobs; GET /admin/ingestion/jobs/{id}; POST review/approve/retract endpoints |
 | F09–12 | POST /assistant/runs; GET /assistant/runs/{id}; GET /assistant/runs/{id}/events; POST /assistant/runs/{id}/cancel |

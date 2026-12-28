@@ -3,9 +3,9 @@
 from sqlalchemy import text
 from sqlalchemy.orm import Session
 
-from tests.features.accounts.conftest import PASSWORD, Join
 from tests.features.browser import Browser, error_code
 from tests.features.mailbox import Mailbox
+from tests.features.people import PASSWORD, Join
 
 NEW_PASSWORD = "a brand new password"  # noqa: S105
 

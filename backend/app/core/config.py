@@ -22,6 +22,11 @@ class Settings(BaseSettings):
     dependency_timeout_seconds: int = Field(default=3, ge=1, le=30)
     # The address people see. Links in emails and the origin check rely on it.
     app_base_url: str
+    # Files, in any store that speaks S3. Only the API and the worker reach it.
+    storage_url: str
+    storage_access_key: SecretStr
+    storage_secret_key: SecretStr
+    storage_bucket: str = "media"
     smtp_host: str
     smtp_port: int = 1025
     mail_from: str = "Culinary Atlas <hello@culinary-atlas.example>"

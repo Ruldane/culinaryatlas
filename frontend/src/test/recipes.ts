@@ -14,6 +14,7 @@ export const tagineSummary: RecipeSummary = {
   difficulty: 'easy',
   origin: 'user',
   countries: [{ code: 'MA', name: 'Morocco' }],
+  photo: null,
 };
 
 export function page(items: RecipeSummary[], changes: Partial<RecipeList> = {}): RecipeList {
@@ -33,6 +34,7 @@ export const tagine: RecipeDetail = {
   origin: 'user',
   source: null,
   countries: [{ code: 'MA', name: 'Morocco' }],
+  photo: null,
   terms: [{ kind: 'specialty', slug: 'tagine', name: 'Tagine' }],
   ingredients: [
     ingredient('1.2', 'kg', 'chicken thighs'),

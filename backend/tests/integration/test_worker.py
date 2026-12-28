@@ -28,4 +28,7 @@ def test_worker_runs_a_job_and_reports_its_dependencies(service_settings: Settin
 
     result = celery.send_task("system.check_dependencies").get(timeout=30)
 
-    assert result == {"ready": True, "checks": {"database": "ok", "queue": "ok"}}
+    assert result == {
+        "ready": True,
+        "checks": {"database": "ok", "queue": "ok", "storage": "ok"},
+    }

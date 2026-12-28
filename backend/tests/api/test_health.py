@@ -16,5 +16,5 @@ def test_ready_answers_503_and_names_what_is_down(client: TestClient) -> None:
     assert response.status_code == 503
     assert response.json() == {
         "ready": False,
-        "checks": {"database": "unavailable", "queue": "unavailable"},
+        "checks": dict.fromkeys(("database", "queue", "storage"), "unavailable"),
     }

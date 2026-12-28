@@ -5,7 +5,7 @@ from collections.abc import Callable
 from celery import Celery
 
 from app.core.config import Settings
-from app.worker.tasks import DISPATCH_OUTBOX, PURGE_ACCOUNTS, register_tasks
+from app.worker.tasks import DISPATCH_OUTBOX, PURGE_ACCOUNTS, PURGE_MEDIA, register_tasks
 
 SOFT_LIMIT_SECONDS = 270
 HARD_LIMIT_SECONDS = 300
@@ -35,6 +35,7 @@ def create_celery(settings: Settings) -> Celery:
         beat_schedule={
             "outbox": {"task": DISPATCH_OUTBOX, "schedule": 10, "options": {"expires": 10}},
             "accounts": {"task": PURGE_ACCOUNTS, "schedule": 3600, "options": {"expires": 3600}},
+            "media": {"task": PURGE_MEDIA, "schedule": 3600, "options": {"expires": 3600}},
         },
     )
     register_tasks(celery, settings)

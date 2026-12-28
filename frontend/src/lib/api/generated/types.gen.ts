@@ -298,6 +298,22 @@ export type Me = {
 };
 
 /**
+ * MediaState
+ *
+ * A photo and how far its preparation is.
+ */
+export type MediaState = {
+    /**
+     * Id
+     */
+    id: string;
+    /**
+     * Status
+     */
+    status: 'processing' | 'ready' | 'refused';
+};
+
+/**
  * NewInvitation
  *
  * The link, shown once.
@@ -323,6 +339,58 @@ export type PasswordReset = {
      * Password
      */
     password: string;
+};
+
+/**
+ * PhotoCredit
+ *
+ * A photo with its rights.
+ */
+export type PhotoCredit = {
+    /**
+     * Media Id
+     */
+    media_id: string;
+    /**
+     * Alt Text
+     */
+    alt_text: string;
+    /**
+     * Rights
+     */
+    rights: 'own' | 'licensed';
+    /**
+     * Attribution
+     */
+    attribution: string | null;
+    /**
+     * License
+     */
+    license: string | null;
+    /**
+     * License Url
+     */
+    license_url: string | null;
+    /**
+     * Source Url
+     */
+    source_url: string | null;
+};
+
+/**
+ * PhotoLink
+ *
+ * A photo, served at /api/v1/media/{media_id}/{small, medium or large}.
+ */
+export type PhotoLink = {
+    /**
+     * Media Id
+     */
+    media_id: string;
+    /**
+     * Alt Text
+     */
+    alt_text: string;
 };
 
 /**
@@ -413,6 +481,7 @@ export type RecipeDetail = {
      * Countries
      */
     countries: Array<CountryName>;
+    photo: PhotoCredit | null;
     /**
      * Servings
      */
@@ -500,6 +569,7 @@ export type RecipeSummary = {
      * Countries
      */
     countries: Array<CountryName>;
+    photo: PhotoLink | null;
 };
 
 /**
@@ -1262,3 +1332,90 @@ export type ListIngredientsResponses = {
 };
 
 export type ListIngredientsResponse = ListIngredientsResponses[keyof ListIngredientsResponses];
+
+export type UploadPhotoData = {
+    body: Blob | File;
+    path?: never;
+    query?: never;
+    url: '/api/v1/media';
+};
+
+export type UploadPhotoErrors = {
+    /**
+     * The request was refused
+     */
+    '4XX': ErrorResponse;
+};
+
+export type UploadPhotoError = UploadPhotoErrors[keyof UploadPhotoErrors];
+
+export type UploadPhotoResponses = {
+    /**
+     * Successful Response
+     */
+    202: MediaState;
+};
+
+export type UploadPhotoResponse = UploadPhotoResponses[keyof UploadPhotoResponses];
+
+export type GetPhotoData = {
+    body?: never;
+    path: {
+        /**
+         * Media Id
+         */
+        media_id: string;
+    };
+    query?: never;
+    url: '/api/v1/media/{media_id}';
+};
+
+export type GetPhotoErrors = {
+    /**
+     * The request was refused
+     */
+    '4XX': ErrorResponse;
+};
+
+export type GetPhotoError = GetPhotoErrors[keyof GetPhotoErrors];
+
+export type GetPhotoResponses = {
+    /**
+     * Successful Response
+     */
+    200: MediaState;
+};
+
+export type GetPhotoResponse = GetPhotoResponses[keyof GetPhotoResponses];
+
+export type GetPhotoFileData = {
+    body?: never;
+    path: {
+        /**
+         * Media Id
+         */
+        media_id: string;
+        /**
+         * Size
+         */
+        size: 'small' | 'medium' | 'large';
+    };
+    query?: never;
+    url: '/api/v1/media/{media_id}/{size}';
+};
+
+export type GetPhotoFileErrors = {
+    /**
+     * The request was refused
+     */
+    '4XX': ErrorResponse;
+};
+
+export type GetPhotoFileError = GetPhotoFileErrors[keyof GetPhotoFileErrors];
+
+export type GetPhotoFileResponses = {
+    /**
+     * Successful Response
+     */
+    200: unknown;
+};

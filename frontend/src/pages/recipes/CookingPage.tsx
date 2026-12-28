@@ -5,7 +5,6 @@ import { describeProblem } from '@/components/forms/problems';
 import { Notice } from '@/components/ui/Notice';
 import { PageTitle } from '@/components/ui/PageTitle';
 import { Waiting } from '@/components/ui/Waiting';
-import { CountryPlate } from '@/features/atlas/CountryPlate';
 import { StepTimer } from '@/features/cooking/StepTimer';
 import { TimerBar } from '@/features/cooking/TimerBar';
 import { useTimers } from '@/features/cooking/useTimers';
@@ -13,6 +12,7 @@ import { useWakeLock } from '@/features/cooking/useWakeLock';
 import { IngredientList } from '@/features/recipes/IngredientList';
 import { useScale } from '@/features/recipes/scaling';
 import { useRecipe } from '@/features/recipes/useRecipe';
+import { RecipePlate } from '@/features/recipes/RecipePlate';
 import { t } from '@/i18n';
 import type { RecipeDetail } from '@/lib/api';
 
@@ -80,13 +80,7 @@ function Cooking({ recipe }: { recipe: RecipeDetail }) {
             </>
           )}
         </div>
-        {!current && (
-          <CountryPlate
-            className={styles.plate}
-            country={recipe.countries[0]?.code}
-            seed={recipe.slug}
-          />
-        )}
+        {!current && <RecipePlate recipe={recipe} size="medium" className={styles.plate} />}
         {current?.duration_seconds && (
           <StepTimer {...timers} step={step} seconds={current.duration_seconds} />
         )}

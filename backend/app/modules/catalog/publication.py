@@ -1,12 +1,15 @@
 """Write recipes: new versions, publication and retraction."""
 
 import secrets
+from typing import Any
 from uuid import UUID
 
+from pydantic import AnyUrl, BaseModel
 from sqlalchemy import func, select
 from sqlalchemy.dialects.postgresql import insert
 from sqlalchemy.orm import Session
 
+from app.core.errors import ApiError
 from app.modules.catalog.content import RecipeContent, TermName
 from app.modules.catalog.models import (
     Ingredient,
@@ -14,6 +17,7 @@ from app.modules.catalog.models import (
     Recipe,
     RecipeCountry,
     RecipeIngredient,
+    RecipePhoto,
     RecipeSource,
     RecipeStep,
     RecipeTerm,
@@ -22,6 +26,10 @@ from app.modules.catalog.models import (
 )
 from app.modules.catalog.names import slugify
 from app.modules.catalog.search_index import index_recipes
+from app.modules.media.models import MediaAsset, MediaStatus
+
+# Stored in their own tables.
+PARTS = {"countries", "terms", "ingredients", "steps", "source", "photo"}
 
 
 def create_recipe(db: Session, title: str, owner_id: UUID | None) -> Recipe:
@@ -50,7 +58,7 @@ def add_version(
         recipe_id=recipe.id,
         revision=(latest or 0) + 1,
         origin=origin,
-        **content.model_dump(exclude={"countries", "terms", "ingredients", "steps", "source"}),
+        **content.model_dump(exclude=PARTS),
     )
     db.add(version)
     db.flush()
@@ -76,10 +84,20 @@ def _add_parts(db: Session, version_id: UUID, content: RecipeContent) -> None:
         db.add(RecipeCountry(version_id=version_id, country_code=code, position=position))
     for term_id in {_find_term(db, term) for term in content.terms}:
         db.add(RecipeTerm(version_id=version_id, term_id=term_id))
+    if content.photo:
+        if db.get_one(MediaAsset, content.photo.media_id).status != MediaStatus.READY:
+            raise ApiError(409, "photo_not_ready", "The photo is still being prepared.")
+        db.add(RecipePhoto(version_id=version_id, **_plain(content.photo)))
     if content.source:
-        values = content.source.model_dump()
-        values |= {"url": str(values["url"]), "license_url": str(values["license_url"])}
-        db.add(RecipeSource(version_id=version_id, **values))
+        db.add(RecipeSource(version_id=version_id, **_plain(content.source)))
+
+
+def _plain(part: BaseModel) -> dict[str, Any]:
+    """Return the values of a part, with its addresses as text."""
+    return {
+        name: str(value) if isinstance(value, AnyUrl) else value
+        for name, value in part.model_dump().items()
+    }
 
 
 def _find_ingredient(db: Session, name: str) -> UUID:

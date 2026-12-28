@@ -9,6 +9,9 @@ x-backend: &backend
     APP_ENV: development
     APP_BASE_URL: http://localhost:${WEB_PORT:-5180}
     SMTP_HOST: mail
+    STORAGE_URL: http://storage:8333
+    STORAGE_ACCESS_KEY: culinary
+    STORAGE_SECRET_KEY: ${STORAGE_SECRET_KEY:?copy .env.example to .env}
     LOG_LEVEL: ${LOG_LEVEL:-INFO}
     DATABASE_URL: postgresql+psycopg://culinary:${POSTGRES_PASSWORD:?copy .env.example to .env}@postgres:5432/culinary
     REDIS_JOBS_URL: redis://redis:6379/0
@@ -42,6 +45,21 @@ services:
       retries: 30
     restart: unless-stopped
 
+  # Photos. Reached by the API and the worker only, so no port is published.
+  storage:
+    image: chrislusf/seaweedfs:4.59
+    command: [mini, -dir=/data]
+    environment:
+      AWS_ACCESS_KEY_ID: culinary
+      AWS_SECRET_ACCESS_KEY: ${STORAGE_SECRET_KEY:?copy .env.example to .env}
+    volumes: ["storage-data:/data"]
+    healthcheck:
+      test: [CMD-SHELL, "wget -qO- http://127.0.0.1:8333/healthz || exit 1"]
+      interval: 2s
+      timeout: 3s
+      retries: 40
+    restart: unless-stopped
+
   # Catches every email of the application. Read them on http://localhost:8025
   mail:
     image: axllent/mailpit:v1.35.1
@@ -52,9 +70,10 @@ services:
   # Runs once at each start. The API and the worker wait until it has succeeded.
   migrate:
     <<: *backend
-    command: [sh, -c, "alembic upgrade head && python -m app.manage reindex && python -m app.manage load-samples"]
+    command: [sh, -c, "alembic upgrade head && python -m app.manage prepare-storage && python -m app.manage reindex && python -m app.manage load-samples"]
     depends_on:
       postgres: { condition: service_healthy }
+      storage: { condition: service_healthy }
 
   api:
     <<: *backend
@@ -128,3 +147,4 @@ services:
 volumes:
   postgres-data:
   redis-data:
+  storage-data:

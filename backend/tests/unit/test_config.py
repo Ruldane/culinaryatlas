@@ -11,6 +11,9 @@ VALID = {
     "redis_jobs_url": "redis://redis:6379/0",
     "app_base_url": "http://localhost:5180",
     "smtp_host": "mail",
+    "storage_url": "http://storage:8333",
+    "storage_access_key": "key",
+    "storage_secret_key": "secret",
 }
 
 

@@ -42,8 +42,8 @@ A conversation must enforce membership and block/recipient-policy checks on ever
 | recipe_search | recipe_id, document (weighted words without accents), names (for close spellings); written in the transaction that publishes, rebuilt by `python -m app.manage reindex` |
 | recipe_countries, recipe_terms | version links; the countries keep their order |
 | recipe_equipment | version_id, appliance/equipment reference; comes with F12 |
-| media_assets | owner, storage_key, mime, size, alt_text, origin/license, processing status |
-| recipe_media | version_id, media_id, position, role |
+| media_assets | owner_id, folder (random), status, width, height |
+| recipe_photos | version_id, media_id, alt_text, rights, attribution, license, license_url, source_url |
 | favorites | user_id, recipe_id unique pair |
 | collections | user_id, name, visibility |
 | collection_items | collection_id, recipe_id, position, unique pair |

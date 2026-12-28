@@ -2,6 +2,7 @@
 
 from app.modules.accounts import models as accounts
 from app.modules.catalog import models as catalog
+from app.modules.media import models as media
 from app.modules.outbox import models as outbox
 
-__all__ = ["accounts", "catalog", "outbox"]
+__all__ = ["accounts", "catalog", "media", "outbox"]

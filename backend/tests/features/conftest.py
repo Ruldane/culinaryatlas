@@ -13,17 +13,23 @@ from typing import Any
 import pytest
 from fastapi import FastAPI
 from fastapi.testclient import TestClient
+from pydantic import SecretStr
 from redis import Redis
 from sqlalchemy import Engine, create_engine, make_url, text
 from sqlalchemy.orm import Session, sessionmaker
 
 from app.core.config import Settings
+from app.infrastructure.storage import FileStore
 from app.main import create_app
 from tests.features.browser import Browser
+from tests.features.catalog.recipes import add_recipe  # noqa: F401
 from tests.features.mailbox import Mailbox
+from tests.features.people import form, invite, join  # noqa: F401
 
 BACKEND = Path(__file__).resolve().parents[2]
-DATABASE = "culinary_features_test"
+# With "pytest -n", every worker has its own data: gw0, gw1...
+WORKER = os.environ.get("PYTEST_XDIST_WORKER", "gw0")
+DATABASE = f"culinary_features_{WORKER}_test"
 ORIGIN = "http://testserver"
 
 
@@ -35,7 +41,7 @@ def feature_settings() -> Settings:
         connection.execute(text(f"DROP DATABASE IF EXISTS {DATABASE} WITH (FORCE)"))
         connection.execute(text(f"CREATE DATABASE {DATABASE}"))
     admin.dispose()
-    redis_url = make_url(os.environ["TEST_REDIS_URL"]).set(database="2")
+    redis_url = make_url(os.environ["TEST_REDIS_URL"]).set(database=str(2 + int(WORKER[2:])))
     settings = Settings(
         app_env="test",
         app_base_url=ORIGIN,
@@ -43,6 +49,10 @@ def feature_settings() -> Settings:
         redis_jobs_url=redis_url.render_as_string(hide_password=False),
         smtp_host="127.0.0.1",
         smtp_port=1,
+        storage_url=os.environ["TEST_STORAGE_URL"],
+        storage_access_key=SecretStr(os.environ["TEST_STORAGE_ACCESS_KEY"]),
+        storage_secret_key=SecretStr(os.environ["TEST_STORAGE_SECRET_KEY"]),
+        storage_bucket=f"features-{WORKER}",
     )
     environment = os.environ | {
         "APP_ENV": "test",
@@ -50,9 +60,13 @@ def feature_settings() -> Settings:
         "DATABASE_URL": settings.database_url.get_secret_value(),
         "REDIS_JOBS_URL": settings.redis_jobs_url.get_secret_value(),
         "SMTP_HOST": "127.0.0.1",
+        "STORAGE_URL": settings.storage_url,
+        "STORAGE_ACCESS_KEY": settings.storage_access_key.get_secret_value(),
+        "STORAGE_SECRET_KEY": settings.storage_secret_key.get_secret_value(),
     }
     command = [sys.executable, "-m", "alembic", "upgrade", "head"]
     subprocess.run(command, cwd=BACKEND, env=environment, check=True)  # noqa: S603
+    FileStore(settings).prepare()
     return settings
 
 

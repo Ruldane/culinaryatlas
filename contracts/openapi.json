@@ -932,6 +932,147 @@
           }
         }
       }
+    },
+    "/api/v1/media": {
+      "post": {
+        "tags": [
+          "media"
+        ],
+        "summary": "Upload Photo",
+        "description": "Receive a photo as the body of the request. Its copies are prepared afterwards.",
+        "operationId": "uploadPhoto",
+        "requestBody": {
+          "content": {
+            "application/octet-stream": {
+              "schema": {
+                "type": "string",
+                "format": "binary"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "202": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/MediaState"
+                }
+              }
+            }
+          },
+          "4XX": {
+            "description": "The request was refused",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/media/{media_id}": {
+      "get": {
+        "tags": [
+          "media"
+        ],
+        "summary": "Get Photo",
+        "description": "Tell whether a photo is ready.",
+        "operationId": "getPhoto",
+        "parameters": [
+          {
+            "name": "media_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "uuid",
+              "title": "Media Id"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/MediaState"
+                }
+              }
+            }
+          },
+          "4XX": {
+            "description": "The request was refused",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/media/{media_id}/{size}": {
+      "get": {
+        "tags": [
+          "media"
+        ],
+        "summary": "Get Photo File",
+        "description": "Return one copy of a photo.",
+        "operationId": "getPhotoFile",
+        "parameters": [
+          {
+            "name": "media_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "uuid",
+              "title": "Media Id"
+            }
+          },
+          {
+            "name": "size",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "enum": [
+                "small",
+                "medium",
+                "large"
+              ],
+              "type": "string",
+              "title": "Size"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "image/webp": {}
+            }
+          },
+          "4XX": {
+            "description": "The request was refused",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      }
     }
   },
   "components": {
@@ -1375,6 +1516,31 @@
         "title": "Me",
         "description": "What a person sees of the own account."
       },
+      "MediaState": {
+        "properties": {
+          "id": {
+            "type": "string",
+            "format": "uuid",
+            "title": "Id"
+          },
+          "status": {
+            "type": "string",
+            "enum": [
+              "processing",
+              "ready",
+              "refused"
+            ],
+            "title": "Status"
+          }
+        },
+        "type": "object",
+        "required": [
+          "id",
+          "status"
+        ],
+        "title": "MediaState",
+        "description": "A photo and how far its preparation is."
+      },
       "NewInvitation": {
         "properties": {
           "link": {
@@ -1412,6 +1578,103 @@
         ],
         "title": "PasswordReset",
         "description": "The token of a recovery link, with the new password."
+      },
+      "PhotoCredit": {
+        "properties": {
+          "media_id": {
+            "type": "string",
+            "format": "uuid",
+            "title": "Media Id"
+          },
+          "alt_text": {
+            "type": "string",
+            "title": "Alt Text"
+          },
+          "rights": {
+            "type": "string",
+            "enum": [
+              "own",
+              "licensed"
+            ],
+            "title": "Rights"
+          },
+          "attribution": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Attribution"
+          },
+          "license": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "License"
+          },
+          "license_url": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "License Url"
+          },
+          "source_url": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Source Url"
+          }
+        },
+        "type": "object",
+        "required": [
+          "media_id",
+          "alt_text",
+          "rights",
+          "attribution",
+          "license",
+          "license_url",
+          "source_url"
+        ],
+        "title": "PhotoCredit",
+        "description": "A photo with its rights."
+      },
+      "PhotoLink": {
+        "properties": {
+          "media_id": {
+            "type": "string",
+            "format": "uuid",
+            "title": "Media Id"
+          },
+          "alt_text": {
+            "type": "string",
+            "title": "Alt Text"
+          }
+        },
+        "type": "object",
+        "required": [
+          "media_id",
+          "alt_text"
+        ],
+        "title": "PhotoLink",
+        "description": "A photo, served at /api/v1/media/{media_id}/{small, medium or large}."
       },
       "ProfileUpdate": {
         "properties": {
@@ -1541,6 +1804,16 @@
             "type": "array",
             "title": "Countries"
           },
+          "photo": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/PhotoCredit"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
           "servings": {
             "anyOf": [
               {
@@ -1615,6 +1888,7 @@
           "difficulty",
           "origin",
           "countries",
+          "photo",
           "servings",
           "prep_minutes",
           "cook_minutes",
@@ -1722,6 +1996,16 @@
             },
             "type": "array",
             "title": "Countries"
+          },
+          "photo": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/PhotoLink"
+              },
+              {
+                "type": "null"
+              }
+            ]
           }
         },
         "type": "object",
@@ -1732,7 +2016,8 @@
           "total_minutes",
           "difficulty",
           "origin",
-          "countries"
+          "countries",
+          "photo"
         ],
         "title": "RecipeSummary",
         "description": "A recipe in a list."

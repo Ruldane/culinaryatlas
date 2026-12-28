@@ -27,6 +27,7 @@ def create_app(settings: Settings | None = None) -> FastAPI:
             app.state.dependency_checks = services.checks
             app.state.session_factory = services.sessions
             app.state.rate_limiter = services.rate_limiter
+            app.state.store = services.store
             yield
 
     app = FastAPI(title="Culinary platform API", version="0.1.0", lifespan=lifespan)

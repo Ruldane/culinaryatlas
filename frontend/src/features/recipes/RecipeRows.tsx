@@ -1,10 +1,10 @@
 import { Link } from 'react-router';
 
-import { CountryPlate } from '@/features/atlas/CountryPlate';
 import { t } from '@/i18n';
 import type { RecipeSummary } from '@/lib/api';
 
 import { formatMinutes } from './quantity';
+import { RecipePlate } from './RecipePlate';
 import styles from './RecipeRows.module.css';
 
 interface RecipeRowsProps {
@@ -19,11 +19,7 @@ export function RecipeRows({ recipes, heading: Heading = 'h3' }: RecipeRowsProps
     <ul className={styles.rows}>
       {recipes.map((recipe) => (
         <li key={recipe.slug}>
-          <CountryPlate
-            className={styles.plate}
-            country={recipe.countries[0]?.code}
-            seed={recipe.slug}
-          />
+          <RecipePlate recipe={recipe} size="small" className={styles.plate} />
           <div className={styles.words}>
             <Heading>
               <Link to={`/recipes/${recipe.slug}`}>{recipe.title}</Link>

@@ -1,4 +1,4 @@
-import { screen, within } from '@testing-library/react';
+import { fireEvent, screen, within } from '@testing-library/react';
 import userEvent from '@testing-library/user-event';
 import { http, HttpResponse } from 'msw';
 import { expect, test } from 'vitest';
@@ -85,6 +85,40 @@ test('an imported recipe credits its source and its license', async () => {
   );
   expect(credits.getByText(/Wikibooks contributors/)).toBeInTheDocument();
   expect(credits.getByText(/Version 4412, read on Jan 5, 2026.*split/)).toBeInTheDocument();
+});
+
+const photo = {
+  media_id: '01890000-0000-7000-8000-000000000000',
+  alt_text: 'A clay pot, half open',
+  rights: 'licensed' as const,
+  attribution: 'Someone',
+  license: 'CC BY 4.0',
+  license_url: 'https://creativecommons.org/licenses/by/4.0/',
+  source_url: 'https://commons.wikimedia.org/wiki/File:Tagine.jpg',
+};
+
+test('the photo of the dish is on the plate, with its credits', async () => {
+  await open({ ...tagine, photo });
+
+  const plate = screen.getByRole('img', { name: 'A clay pot, half open' });
+  expect(plate.querySelector('image')).toHaveAttribute(
+    'href',
+    '/api/v1/media/01890000-0000-7000-8000-000000000000/large',
+  );
+  const credits = within(screen.getByRole('region', { name: 'Credits' }));
+  expect(credits.getByText(/by Someone, under the license/)).toBeInTheDocument();
+  expect(credits.getByRole('link', { name: 'Photo' })).toHaveAttribute('href', photo.source_url);
+  expect(credits.getByRole('link', { name: 'CC BY 4.0' })).toBeInTheDocument();
+});
+
+test('a photo that does not load gives its place back to the drawing', async () => {
+  await open({ ...tagine, photo: { ...photo, rights: 'own' } });
+  const plate = screen.getByRole('img', { name: 'A clay pot, half open' });
+
+  fireEvent.error(plate.querySelector('image') ?? plate);
+
+  expect(screen.queryByRole('img', { name: 'A clay pot, half open' })).not.toBeInTheDocument();
+  expect(screen.queryByRole('region', { name: 'Credits' })).not.toBeInTheDocument();
 });
 
 test('a recipe that does not exist is not presented as a failure', async () => {

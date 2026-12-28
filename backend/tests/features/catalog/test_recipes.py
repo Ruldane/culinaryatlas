@@ -9,7 +9,7 @@ from app.modules.catalog.content import RecipeContent
 from app.modules.catalog.models import Ingredient, Origin
 from app.modules.catalog.publication import add_version, publish, retract
 from tests.features.browser import Browser, error_code
-from tests.features.catalog.conftest import TAGINE, AddRecipe
+from tests.features.catalog.recipes import TAGINE, AddRecipe
 
 
 def test_shows_the_whole_recipe(browser: Browser, add_recipe: AddRecipe) -> None:

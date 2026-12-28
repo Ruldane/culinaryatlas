@@ -20,6 +20,9 @@ export const recipes = {
   'recipe.method': 'Method',
   'recipe.credits': 'Credits',
   'recipe.credits.by': 'By {attribution}, under the license',
+  'recipe.credits.photo': 'Photo',
+  'recipe.credits.photo.by': 'by {attribution}, under the license',
+  'recipe.credits.photo.changes': ', resized and cropped to a circle.',
   'recipe.credits.version': 'Version {revision}, read on {date}.',
 
   'time.seconds': '{seconds} s',

@@ -22,5 +22,5 @@ def test_the_dependency_job_reports_failures(offline_settings: Settings) -> None
 
     assert report == {
         "ready": False,
-        "checks": {"database": "unavailable", "queue": "unavailable"},
+        "checks": dict.fromkeys(("database", "queue", "storage"), "unavailable"),
     }

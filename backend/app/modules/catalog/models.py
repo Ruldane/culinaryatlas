@@ -11,6 +11,7 @@ from sqlalchemy.orm import Mapped, mapped_column, relationship
 
 from app.infrastructure.orm import Base
 from app.modules.accounts.models import User
+from app.modules.media.models import MediaAsset
 
 
 class Origin(StrEnum):
@@ -126,6 +127,7 @@ class RecipeVersion(Base):
     )
     terms: Mapped[list[Term]] = relationship(secondary="recipe_terms", order_by=Term.name)
     source: Mapped["RecipeSource | None"] = relationship()
+    photo: Mapped["RecipePhoto | None"] = relationship()
 
 
 def _version_key() -> Mapped[UUID]:
@@ -180,6 +182,29 @@ class RecipeSource(Base):
     revision: Mapped[str | None]
     retrieved_at: Mapped[datetime]
     changes: Mapped[str | None]
+
+
+class RecipePhoto(Base):
+    """The photo of a version, with its description and its rights."""
+
+    __tablename__ = "recipe_photos"
+    __table_args__ = (
+        CheckConstraint("rights IN ('own', 'licensed')", name="rights"),
+        CheckConstraint(
+            "rights = 'own' OR attribution IS NOT NULL "
+            "AND license IS NOT NULL AND license_url IS NOT NULL",
+            name="credits",
+        ),
+    )
+
+    version_id: Mapped[UUID] = _version_key()
+    media_id: Mapped[UUID] = mapped_column(ForeignKey(MediaAsset.id), index=True)
+    alt_text: Mapped[str]
+    rights: Mapped[str]
+    attribution: Mapped[str | None]
+    license: Mapped[str | None]
+    license_url: Mapped[str | None]
+    source_url: Mapped[str | None]
 
 
 class RecipeCountry(Base):

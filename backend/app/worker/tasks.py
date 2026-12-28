@@ -9,13 +9,16 @@ from app.core.readiness import check_readiness
 from app.infrastructure.dependencies import open_services
 from app.infrastructure.mail import create_mailer
 from app.infrastructure.orm import open_sessions
+from app.infrastructure.storage import FileStore
 from app.modules.accounts.emails import AccountEmails
 from app.modules.accounts.service import purge_expired
+from app.modules.media.service import MediaWork, purge_unused
 from app.modules.outbox.service import process_outbox
 
 CHECK_DEPENDENCIES = "system.check_dependencies"
 DISPATCH_OUTBOX = "outbox.dispatch"
 PURGE_ACCOUNTS = "accounts.purge_expired"
+PURGE_MEDIA = "media.purge_unused"
 
 
 def register_tasks(celery: Celery, settings: Settings) -> None:
@@ -33,10 +36,17 @@ def register_tasks(celery: Celery, settings: Settings) -> None:
         """Do the work that waits in the outbox."""
         with open_sessions(settings) as factory:
             emails = AccountEmails(settings.app_base_url, factory, create_mailer(settings))
-            process_outbox(factory, emails.handlers())
+            media = MediaWork(factory, FileStore(settings))
+            process_outbox(factory, emails.handlers() | media.handlers())
 
     @celery.task(name=PURGE_ACCOUNTS, shared=False, ignore_result=True)
     def purge_accounts() -> None:
         """Forget expired sessions and links."""
         with open_sessions(settings) as factory, factory.begin() as db:
             purge_expired(db)
+
+    @celery.task(name=PURGE_MEDIA, shared=False, ignore_result=True)
+    def purge_media() -> None:
+        """Forget the photos that no recipe uses."""
+        with open_sessions(settings) as factory, factory.begin() as db:
+            purge_unused(db)

@@ -15,11 +15,39 @@ export function OriginLabel({ recipe }: { recipe: RecipeDetail }) {
 
 /** Credits that the license of an imported recipe requires. */
 export function Credits({ recipe }: { recipe: RecipeDetail }) {
-  const { source } = recipe;
-  if (!source) return null;
+  const { source, photo } = recipe;
+  if (!source && photo?.rights !== 'licensed') return null;
   return (
     <section className={styles.credits} aria-labelledby="credits-title">
       <h2 id="credits-title">{t('recipe.credits')}</h2>
+      {source && <SourceCredit source={source} />}
+      {photo?.rights === 'licensed' && <PhotoCredit photo={photo} />}
+    </section>
+  );
+}
+
+function PhotoCredit({ photo }: { photo: NonNullable<RecipeDetail['photo']> }) {
+  return (
+    <p>
+      {photo.source_url ? (
+        <a href={photo.source_url} rel="external noreferrer">
+          {t('recipe.credits.photo')}
+        </a>
+      ) : (
+        t('recipe.credits.photo')
+      )}{' '}
+      {t('recipe.credits.photo.by', { attribution: photo.attribution ?? '' })}{' '}
+      <a href={photo.license_url ?? ''} rel="license noreferrer">
+        {photo.license}
+      </a>
+      {t('recipe.credits.photo.changes')}
+    </p>
+  );
+}
+
+function SourceCredit({ source }: { source: NonNullable<RecipeDetail['source']> }) {
+  return (
+    <>
       <p>
         <a href={source.url} rel="external noreferrer">
           {source.title}
@@ -39,6 +67,6 @@ export function Credits({ recipe }: { recipe: RecipeDetail }) {
           })}{' '}
         {source.changes}
       </p>
-    </section>
+    </>
   );
 }

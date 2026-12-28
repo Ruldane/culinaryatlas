@@ -3,6 +3,7 @@
 from datetime import datetime
 from decimal import Decimal
 from typing import Annotated, Literal, Self
+from uuid import UUID
 
 from pydantic import BaseModel, ConfigDict, Field, HttpUrl, StringConstraints, model_validator
 
@@ -99,6 +100,27 @@ class Source(_Part):
     changes: Annotated[str, _text(500)] | None = None
 
 
+class Photo(_Part):
+    """The photo of the dish. Without a description or without rights, it is refused."""
+
+    media_id: UUID
+    alt_text: Line
+    rights: Literal["own", "licensed"]
+    attribution: Line | None = None
+    license: Line | None = None
+    license_url: HttpUrl | None = None
+    source_url: HttpUrl | None = None
+
+    @model_validator(mode="after")
+    def check_credits(self) -> Self:
+        """The photo of someone else needs its author and its license."""
+        if self.rights == "licensed" and not (
+            self.attribution and self.license and self.license_url
+        ):
+            raise ValueError("a licensed photo needs its author, its license and its address")
+        return self
+
+
 class RecipeContent(_Part):
     """Everything a version holds, except its origin, which the server decides."""
 
@@ -115,6 +137,7 @@ class RecipeContent(_Part):
     terms: Annotated[list[TermName], Field(max_length=10)] = []
     ingredients: Annotated[list[IngredientLine], Field(min_length=1, max_length=80)]
     steps: Annotated[list[Step], Field(min_length=1, max_length=60)]
+    photo: Photo | None = None
     source: Source | None = None
 
     @model_validator(mode="after")

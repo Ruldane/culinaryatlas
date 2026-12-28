@@ -3,7 +3,7 @@ from sqlalchemy.orm import Session
 
 from app.modules.catalog.publication import retract
 from tests.features.browser import Browser, error_code
-from tests.features.catalog.conftest import AddRecipe
+from tests.features.catalog.recipes import AddRecipe
 
 SOUP = {
     "title": "Bœuf & leek soup",

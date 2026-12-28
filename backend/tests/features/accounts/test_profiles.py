@@ -3,8 +3,8 @@
 import pytest
 
 from app.modules.accounts.models import Role
-from tests.features.accounts.conftest import Join
 from tests.features.browser import Browser, error_code
+from tests.features.people import Join
 
 
 def test_a_member_edits_only_the_own_profile(join: Join) -> None:

@@ -2,7 +2,7 @@ server {
     listen 8080;
     server_tokens off;
     root /usr/share/nginx/html;
-    client_max_body_size 1m;
+    client_max_body_size 11m;
 
     # The name is resolved again after a restart of the API, thanks to the variable below.
     resolver 127.0.0.11 valid=10s;

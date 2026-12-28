@@ -4,11 +4,11 @@ import { describeProblem } from '@/components/forms/problems';
 import { Notice } from '@/components/ui/Notice';
 import { PageTitle } from '@/components/ui/PageTitle';
 import { Waiting } from '@/components/ui/Waiting';
-import { CountryPlate } from '@/features/atlas/CountryPlate';
 import { IngredientList } from '@/features/recipes/IngredientList';
 import { Credits, OriginLabel } from '@/features/recipes/Provenance';
 import { formatDuration } from '@/features/recipes/quantity';
 import { RecipeFacts } from '@/features/recipes/RecipeFacts';
+import { RecipePlate } from '@/features/recipes/RecipePlate';
 import { ScaleControl } from '@/features/recipes/ScaleControl';
 import { useScale } from '@/features/recipes/scaling';
 import { useRecipe } from '@/features/recipes/useRecipe';
@@ -46,11 +46,7 @@ function Recipe({ recipe }: { recipe: RecipeDetail }) {
             {t('cook.start')}
           </Link>
         </div>
-        <CountryPlate
-          className={styles.plate}
-          country={recipe.countries[0]?.code}
-          seed={recipe.slug}
-        />
+        <RecipePlate recipe={recipe} size="large" className={styles.plate} />
       </header>
       <div className={styles.body}>
         <section className={styles.ingredients} aria-labelledby="ingredients-title">

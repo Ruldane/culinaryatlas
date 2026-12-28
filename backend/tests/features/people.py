@@ -1,4 +1,4 @@
-"""People with an account."""
+"""People with an account. The fixtures are imported by conftest.py."""
 
 from collections.abc import Callable
 
