@@ -3,6 +3,8 @@ import { setupServer } from 'msw/node';
 
 import type { Me, SessionState } from '@/lib/api';
 
+import { countries, page, tagineSummary } from './recipes';
+
 export const readyReport = { ready: true, checks: { database: 'ok', queue: 'ok' } };
 
 export const visitor: SessionState = { user: null, csrf_token: null };
@@ -24,6 +26,11 @@ export function refusal(status: number, code: string, fields?: string[], headers
 export const server = setupServer(
   http.get('*/ready', () => HttpResponse.json(readyReport)),
   http.get('*/api/v1/auth/session', () => HttpResponse.json(visitor)),
+  http.get('*/api/v1/countries', () => HttpResponse.json({ items: countries })),
+  http.get('*/api/v1/recipes', () => HttpResponse.json(page([tagineSummary]))),
+  http.get('*/api/v1/ingredients', () =>
+    HttpResponse.json({ items: [{ slug: 'lemon', name: 'Lemon' }] }),
+  ),
 );
 
 export function signedInAs(user: Me) {

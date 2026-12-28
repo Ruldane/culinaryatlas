@@ -1,4 +1,24 @@
-import type { RecipeDetail } from '@/lib/api';
+import type { CountryItem, RecipeDetail, RecipeList, RecipeSummary } from '@/lib/api';
+
+export const countries: CountryItem[] = [
+  { code: 'IS', name: 'Iceland', continent: 'Europe', recipe_count: 0 },
+  { code: 'MA', name: 'Morocco', continent: 'Africa', recipe_count: 1 },
+  { code: 'SN', name: 'Senegal', continent: 'Africa', recipe_count: 0 },
+];
+
+export const tagineSummary: RecipeSummary = {
+  slug: 'chicken-tagine',
+  title: 'Chicken tagine',
+  description: 'Slow cooked with preserved lemon.',
+  total_minutes: 80,
+  difficulty: 'easy',
+  origin: 'user',
+  countries: [{ code: 'MA', name: 'Morocco' }],
+};
+
+export function page(items: RecipeSummary[], changes: Partial<RecipeList> = {}): RecipeList {
+  return { items, total: items.length, approximate: false, next_cursor: null, ...changes };
+}
 
 /** Quantities, a range, a line without quantity, and two timers. */
 export const tagine: RecipeDetail = {

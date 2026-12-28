@@ -35,9 +35,60 @@
   font-size: var(--text-lead);
 }
 
-.notOpen {
-  max-inline-size: 40ch;
-  color: var(--color-muted);
+.search {
+  display: flex;
+  align-items: end;
+  gap: var(--space-3);
+  max-inline-size: 32rem;
+  margin-block-start: var(--space-5);
+}
+
+.search > :first-child {
+  flex: 1;
+  min-inline-size: 0;
+}
+
+.search button {
+  min-block-size: 3rem;
+}
+
+.countries,
+.recent {
+  padding: var(--space-6) var(--page-gutter);
+}
+
+.recent {
+  background: var(--color-surface);
+}
+
+.countries h2,
+.recent h2 {
+  margin-block: 0 var(--space-4);
+  font-size: var(--text-lead);
+}
+
+.countries ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 var(--space-5);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.countries a {
+  font-family: var(--font-display);
+  font-size: var(--text-title);
+  line-height: 1.25;
+  text-decoration: none;
+}
+
+.countries li:nth-child(3n + 2) a {
+  color: var(--color-accent);
+}
+
+.countries a:hover {
+  text-decoration: underline;
 }
 
 .plan {

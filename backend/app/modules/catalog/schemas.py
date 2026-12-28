@@ -4,7 +4,7 @@ from datetime import datetime
 from decimal import Decimal
 from typing import Annotated, Literal
 
-from pydantic import BaseModel, ConfigDict, PlainSerializer
+from pydantic import BaseModel, ConfigDict, Field, PlainSerializer
 
 from app.modules.catalog.content import Difficulty
 
@@ -85,3 +85,56 @@ class RecipeDetail(RecipeSummary):
     ingredients: list[IngredientItem]
     steps: list[StepItem]
     source: SourceCredit | None
+
+
+class RecipeList(BaseModel):
+    """One page of recipes. `next_cursor` leads to the next one."""
+
+    items: list[RecipeSummary]
+    total: int
+    approximate: bool = Field(description="No recipe has these words: these have similar ones.")
+    next_cursor: str | None
+
+
+class CountryItem(CountryName):
+    """A country in the atlas."""
+
+    continent: str
+    recipe_count: int
+
+
+class CountryList(BaseModel):
+    """Every country."""
+
+    items: list[CountryItem]
+
+
+class TermCount(TermLink):
+    """A term with the number of its recipes."""
+
+    recipe_count: int
+
+
+class TermList(BaseModel):
+    """Terms in use."""
+
+    items: list[TermCount]
+
+
+class CountryDetail(CountryItem):
+    """A country and what its recipes are about."""
+
+    terms: list[TermCount]
+
+
+class IngredientName(_Output):
+    """An ingredient that a filter accepts."""
+
+    slug: str
+    name: str
+
+
+class IngredientNames(BaseModel):
+    """Ingredients in use."""
+
+    items: list[IngredientName]

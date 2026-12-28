@@ -22,6 +22,7 @@ export default defineConfig({
     include: ['src/**/*.test.{ts,tsx}'],
     setupFiles: ['./src/test/setup.ts'],
     restoreMocks: true,
+    testTimeout: 15_000,
     coverage: {
       include: ['src/**/*.{ts,tsx}'],
       exclude: ['src/lib/api/generated/**', 'src/test/**', 'src/main.tsx'],

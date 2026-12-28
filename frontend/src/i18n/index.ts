@@ -1,9 +1,10 @@
 import { accounts } from './en/accounts';
+import { atlas } from './en/atlas';
 import { common } from './en/common';
 import { recipes } from './en/recipes';
 
 /** Every text of the interface. A new language provides the same keys. */
-const en = { ...common, ...accounts, ...recipes } as const;
+const en = { ...common, ...accounts, ...recipes, ...atlas } as const;
 
 export type MessageKey = keyof typeof en;
 
@@ -19,6 +20,11 @@ export function t(key: MessageKey, values: MessageValues = {}): string {
 /** Tell whether a key built at run time, such as an error code, has a text. */
 export function hasMessage(key: string): key is MessageKey {
   return key in en;
+}
+
+/** Say how many recipes there are, with the right plural. */
+export function countRecipes(count: number): string {
+  return count === 1 ? t('count.recipes.one') : t('count.recipes.many', { count });
 }
 
 const dates = new Intl.DateTimeFormat('en', { dateStyle: 'medium' });

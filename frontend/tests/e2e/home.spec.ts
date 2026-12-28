@@ -7,7 +7,7 @@ test('the home page shows the state of the real services', async ({ page }) => {
   await expect(page.getByRole('heading', { level: 1 })).toHaveText(
     'A cookbook laid out like an atlas.',
   );
-  await expect(page.getByRole('status')).toHaveText('Service online');
+  await expect(page.getByRole('contentinfo').getByRole('status')).toHaveText('Service online');
 });
 
 test('an unknown address leads back home, from the keyboard', async ({ page }) => {
@@ -29,13 +29,24 @@ test('the first Tab reaches the link that skips to the content', async ({ page }
   await expect(page.getByRole('main')).toBeFocused();
 });
 
-for (const path of ['/', '/no/such/page']) {
+for (const path of ['/', '/atlas', '/atlas/JP', '/atlas/IS', '/recipes', '/no/such/page']) {
   test(`axe finds no accessibility problem on ${path}`, async ({ page }) => {
     await page.goto(path);
-    await expect(page.getByRole('status')).toHaveText('Service online');
+    await expect(page.getByRole('contentinfo').getByRole('status')).toHaveText('Service online');
 
     const { violations } = await new AxeBuilder({ page }).analyze();
     expect(violations).toEqual([]);
+  });
+}
+
+for (const path of ['/atlas', '/atlas/GB', '/recipes?query=soup']) {
+  test(`${path} fits a narrow screen`, async ({ page }) => {
+    await page.setViewportSize({ width: 320, height: 800 });
+    await page.goto(path);
+    await expect(page.getByRole('heading', { level: 1 })).toBeVisible();
+    await page.waitForLoadState('networkidle');
+
+    expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBe(320);
   });
 }
 
@@ -43,7 +54,7 @@ for (const width of [320, 768, 1440]) {
   test(`nothing overflows at ${width}px`, async ({ page }, testInfo) => {
     await page.setViewportSize({ width, height: 900 });
     await page.goto('/');
-    await expect(page.getByRole('status')).toHaveText('Service online');
+    await expect(page.getByRole('contentinfo').getByRole('status')).toHaveText('Service online');
 
     const scrollWidth = await page.evaluate(() => document.documentElement.scrollWidth);
     expect(scrollWidth).toBeLessThanOrEqual(width);

@@ -1,0 +1,47 @@
+/** Texts of the atlas and of the search. */
+export const atlas = {
+  'nav.atlas': 'Atlas',
+  'nav.recipes': 'Recipes',
+
+  'count.recipes.one': '1 recipe',
+  'count.recipes.many': '{count} recipes',
+
+  'atlas.title': 'The atlas',
+  'atlas.intro': 'The countries in red have recipes. The others are waiting for their first one.',
+  'atlas.continents': 'Countries by continent',
+  'atlas.empty.one': '1 place without a recipe yet',
+  'atlas.empty.many': '{count} places without a recipe yet',
+  'atlas.none': 'no recipe yet',
+
+  'country.missing.title': 'This country is not in the atlas',
+  'country.missing.text': 'Look for it in the list of the atlas.',
+  'country.toAtlas': 'Back to the atlas',
+  'country.none': 'There is no recipe from {name} yet.',
+  'country.terms': 'What people cook there',
+
+  'search.title': 'Recipes',
+  'search.label': 'Search the recipes',
+  'search.query': 'Dish, ingredient or place',
+  'search.country': 'Country',
+  'search.anyCountry': 'Anywhere',
+  'search.ingredient': 'Must contain',
+  'search.ingredient.hint': 'One ingredient at a time. Each search adds one.',
+  'search.maxTime': 'Ready in',
+  'search.anyTime': 'Any time',
+  'search.maxTime.option': '{time} or less',
+  'search.difficulty': 'Difficulty',
+  'search.anyDifficulty': 'Any',
+  'search.submit': 'Search',
+  'search.active': 'Active filters',
+  'search.remove': 'Remove {filter}',
+  'search.clear': 'Remove everything',
+  'search.approximate': 'No recipe has these exact words. These come close.',
+  'search.nothing.title': 'Nothing on this shelf',
+  'search.nothing.text': 'No recipe matches all of this. Try to remove a filter.',
+  'search.unknownTimes': 'Recipes that do not give their time are left out.',
+  'search.more': 'Show more recipes',
+
+  'home.browse': 'Where to first?',
+  'home.recent': 'Just added',
+  'home.allRecipes': 'All the recipes',
+} as const;

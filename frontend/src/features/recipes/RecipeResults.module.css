@@ -1,0 +1,21 @@
+.news {
+  margin: 0;
+  color: var(--color-muted);
+}
+
+.news:empty {
+  display: none;
+}
+
+.nothing h2 {
+  margin-block: var(--space-5) var(--space-3);
+  font-size: var(--text-title);
+}
+
+.nothing p {
+  max-inline-size: 44ch;
+}
+
+.more {
+  margin-block-start: var(--space-5);
+}

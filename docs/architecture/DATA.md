@@ -39,6 +39,7 @@ A conversation must enforce membership and block/recipient-policy checks on ever
 | ingredients | slug, common name; allergen tags and their review come with Phase 2 |
 | recipe_ingredients | version_id, position, section, ingredient_id, quantity and quantity_max (decimals), unit, name, note, text; without a quantity only the text is shown |
 | recipe_steps | version_id, position, instruction, duration_seconds |
+| recipe_search | recipe_id, document (weighted words without accents), names (for close spellings); written in the transaction that publishes, rebuilt by `python -m app.manage reindex` |
 | recipe_countries, recipe_terms | version links; the countries keep their order |
 | recipe_equipment | version_id, appliance/equipment reference; comes with F12 |
 | media_assets | owner, storage_key, mime, size, alt_text, origin/license, processing status |

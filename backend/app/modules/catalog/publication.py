@@ -21,6 +21,7 @@ from app.modules.catalog.models import (
     Term,
 )
 from app.modules.catalog.names import slugify
+from app.modules.catalog.search_index import index_recipes
 
 
 def create_recipe(db: Session, title: str, owner_id: UUID | None) -> Recipe:
@@ -105,6 +106,7 @@ def publish(db: Session, recipe: Recipe, version: RecipeVersion) -> None:
     if recipe.published_at is None:
         recipe.published_at = func.now()
     db.flush()
+    index_recipes(db, recipe.id)
 
 
 def retract(db: Session, recipe: Recipe) -> None:

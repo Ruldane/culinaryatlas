@@ -52,7 +52,7 @@ services:
   # Runs once at each start. The API and the worker wait until it has succeeded.
   migrate:
     <<: *backend
-    command: [sh, -c, "alembic upgrade head && python -m app.manage load-samples"]
+    command: [sh, -c, "alembic upgrade head && python -m app.manage reindex && python -m app.manage load-samples"]
     depends_on:
       postgres: { condition: service_healthy }
 

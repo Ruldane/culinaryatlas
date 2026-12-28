@@ -525,6 +525,168 @@
         }
       }
     },
+    "/api/v1/recipes": {
+      "get": {
+        "tags": [
+          "catalog"
+        ],
+        "summary": "List Recipes",
+        "description": "Search the published recipes. Without words, the newest come first.",
+        "operationId": "listRecipes",
+        "parameters": [
+          {
+            "name": "query",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string",
+              "maxLength": 100,
+              "default": "",
+              "title": "Query"
+            }
+          },
+          {
+            "name": "country",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "pattern": "^[A-Z]{2}$"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "Country"
+            }
+          },
+          {
+            "name": "term",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "maxLength": 100
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "Term"
+            }
+          },
+          {
+            "name": "ingredient",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "maxLength": 100
+              },
+              "maxItems": 5,
+              "default": [],
+              "title": "Ingredient"
+            }
+          },
+          {
+            "name": "max_time",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "type": "integer",
+                  "maximum": 100000,
+                  "exclusiveMinimum": 0
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "Max Time"
+            }
+          },
+          {
+            "name": "difficulty",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "enum": [
+                    "easy",
+                    "medium",
+                    "hard"
+                  ],
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "Difficulty"
+            }
+          },
+          {
+            "name": "cursor",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "maxLength": 300
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "Cursor"
+            }
+          },
+          {
+            "name": "limit",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "integer",
+              "maximum": 50,
+              "minimum": 1,
+              "default": 12,
+              "title": "Limit"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/RecipeList"
+                }
+              }
+            }
+          },
+          "4XX": {
+            "description": "The request was refused",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
     "/api/v1/recipes/{slug}": {
       "get": {
         "tags": [
@@ -567,10 +729,296 @@
           }
         }
       }
+    },
+    "/api/v1/countries": {
+      "get": {
+        "tags": [
+          "catalog"
+        ],
+        "summary": "List Countries",
+        "description": "Return every country with the number of its recipes, which can be zero.",
+        "operationId": "listCountries",
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/CountryList"
+                }
+              }
+            }
+          },
+          "4XX": {
+            "description": "The request was refused",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/countries/{code}": {
+      "get": {
+        "tags": [
+          "catalog"
+        ],
+        "summary": "Get Country",
+        "description": "Return a country, with the regions, cuisines and specialties of its recipes.",
+        "operationId": "getCountry",
+        "parameters": [
+          {
+            "name": "code",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "title": "Code"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/CountryDetail"
+                }
+              }
+            }
+          },
+          "4XX": {
+            "description": "The request was refused",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/cuisines": {
+      "get": {
+        "tags": [
+          "catalog"
+        ],
+        "summary": "List Cuisines",
+        "description": "Return the cuisines in use.",
+        "operationId": "listCuisines",
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/TermList"
+                }
+              }
+            }
+          },
+          "4XX": {
+            "description": "The request was refused",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/regions": {
+      "get": {
+        "tags": [
+          "catalog"
+        ],
+        "summary": "List Regions",
+        "description": "Return the regions in use.",
+        "operationId": "listRegions",
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/TermList"
+                }
+              }
+            }
+          },
+          "4XX": {
+            "description": "The request was refused",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/specialties": {
+      "get": {
+        "tags": [
+          "catalog"
+        ],
+        "summary": "List Specialties",
+        "description": "Return the specialties in use.",
+        "operationId": "listSpecialties",
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/TermList"
+                }
+              }
+            }
+          },
+          "4XX": {
+            "description": "The request was refused",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/ingredients": {
+      "get": {
+        "tags": [
+          "catalog"
+        ],
+        "summary": "List Ingredients",
+        "description": "Return the ingredients in use, for the filter.",
+        "operationId": "listIngredients",
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/IngredientNames"
+                }
+              }
+            }
+          },
+          "4XX": {
+            "description": "The request was refused",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      }
     }
   },
   "components": {
     "schemas": {
+      "CountryDetail": {
+        "properties": {
+          "code": {
+            "type": "string",
+            "title": "Code"
+          },
+          "name": {
+            "type": "string",
+            "title": "Name"
+          },
+          "continent": {
+            "type": "string",
+            "title": "Continent"
+          },
+          "recipe_count": {
+            "type": "integer",
+            "title": "Recipe Count"
+          },
+          "terms": {
+            "items": {
+              "$ref": "#/components/schemas/TermCount"
+            },
+            "type": "array",
+            "title": "Terms"
+          }
+        },
+        "type": "object",
+        "required": [
+          "code",
+          "name",
+          "continent",
+          "recipe_count",
+          "terms"
+        ],
+        "title": "CountryDetail",
+        "description": "A country and what its recipes are about."
+      },
+      "CountryItem": {
+        "properties": {
+          "code": {
+            "type": "string",
+            "title": "Code"
+          },
+          "name": {
+            "type": "string",
+            "title": "Name"
+          },
+          "continent": {
+            "type": "string",
+            "title": "Continent"
+          },
+          "recipe_count": {
+            "type": "integer",
+            "title": "Recipe Count"
+          }
+        },
+        "type": "object",
+        "required": [
+          "code",
+          "name",
+          "continent",
+          "recipe_count"
+        ],
+        "title": "CountryItem",
+        "description": "A country in the atlas."
+      },
+      "CountryList": {
+        "properties": {
+          "items": {
+            "items": {
+              "$ref": "#/components/schemas/CountryItem"
+            },
+            "type": "array",
+            "title": "Items"
+          }
+        },
+        "type": "object",
+        "required": [
+          "items"
+        ],
+        "title": "CountryList",
+        "description": "Every country."
+      },
       "CountryName": {
         "properties": {
           "code": {
@@ -779,6 +1227,42 @@
         ],
         "title": "IngredientItem",
         "description": "One line of the list. Without a quantity, show `text` and never scale it."
+      },
+      "IngredientName": {
+        "properties": {
+          "slug": {
+            "type": "string",
+            "title": "Slug"
+          },
+          "name": {
+            "type": "string",
+            "title": "Name"
+          }
+        },
+        "type": "object",
+        "required": [
+          "slug",
+          "name"
+        ],
+        "title": "IngredientName",
+        "description": "An ingredient that a filter accepts."
+      },
+      "IngredientNames": {
+        "properties": {
+          "items": {
+            "items": {
+              "$ref": "#/components/schemas/IngredientName"
+            },
+            "type": "array",
+            "title": "Items"
+          }
+        },
+        "type": "object",
+        "required": [
+          "items"
+        ],
+        "title": "IngredientNames",
+        "description": "Ingredients in use."
       },
       "InvitationList": {
         "properties": {
@@ -1142,6 +1626,117 @@
         "title": "RecipeDetail",
         "description": "A whole recipe. What is unknown is null."
       },
+      "RecipeList": {
+        "properties": {
+          "items": {
+            "items": {
+              "$ref": "#/components/schemas/RecipeSummary"
+            },
+            "type": "array",
+            "title": "Items"
+          },
+          "total": {
+            "type": "integer",
+            "title": "Total"
+          },
+          "approximate": {
+            "type": "boolean",
+            "title": "Approximate",
+            "description": "No recipe has these words: these have similar ones."
+          },
+          "next_cursor": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Next Cursor"
+          }
+        },
+        "type": "object",
+        "required": [
+          "items",
+          "total",
+          "approximate",
+          "next_cursor"
+        ],
+        "title": "RecipeList",
+        "description": "One page of recipes. `next_cursor` leads to the next one."
+      },
+      "RecipeSummary": {
+        "properties": {
+          "slug": {
+            "type": "string",
+            "title": "Slug"
+          },
+          "title": {
+            "type": "string",
+            "title": "Title"
+          },
+          "description": {
+            "type": "string",
+            "title": "Description"
+          },
+          "total_minutes": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Total Minutes"
+          },
+          "difficulty": {
+            "anyOf": [
+              {
+                "type": "string",
+                "enum": [
+                  "easy",
+                  "medium",
+                  "hard"
+                ]
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Difficulty"
+          },
+          "origin": {
+            "type": "string",
+            "enum": [
+              "user",
+              "imported",
+              "ai"
+            ],
+            "title": "Origin"
+          },
+          "countries": {
+            "items": {
+              "$ref": "#/components/schemas/CountryName"
+            },
+            "type": "array",
+            "title": "Countries"
+          }
+        },
+        "type": "object",
+        "required": [
+          "slug",
+          "title",
+          "description",
+          "total_minutes",
+          "difficulty",
+          "origin",
+          "countries"
+        ],
+        "title": "RecipeSummary",
+        "description": "A recipe in a list."
+      },
       "Registration": {
         "properties": {
           "invitation": {
@@ -1308,6 +1903,40 @@
         "title": "StepItem",
         "description": "One step of the method."
       },
+      "TermCount": {
+        "properties": {
+          "kind": {
+            "type": "string",
+            "enum": [
+              "cuisine",
+              "region",
+              "specialty"
+            ],
+            "title": "Kind"
+          },
+          "slug": {
+            "type": "string",
+            "title": "Slug"
+          },
+          "name": {
+            "type": "string",
+            "title": "Name"
+          },
+          "recipe_count": {
+            "type": "integer",
+            "title": "Recipe Count"
+          }
+        },
+        "type": "object",
+        "required": [
+          "kind",
+          "slug",
+          "name",
+          "recipe_count"
+        ],
+        "title": "TermCount",
+        "description": "A term with the number of its recipes."
+      },
       "TermLink": {
         "properties": {
           "kind": {
@@ -1336,6 +1965,23 @@
         ],
         "title": "TermLink",
         "description": "A cuisine, a region or a specialty."
+      },
+      "TermList": {
+        "properties": {
+          "items": {
+            "items": {
+              "$ref": "#/components/schemas/TermCount"
+            },
+            "type": "array",
+            "title": "Items"
+          }
+        },
+        "type": "object",
+        "required": [
+          "items"
+        ],
+        "title": "TermList",
+        "description": "Terms in use."
       }
     }
   }

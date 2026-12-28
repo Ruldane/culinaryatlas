@@ -1,0 +1,76 @@
+.hero {
+  display: grid;
+  gap: var(--space-5);
+  padding: var(--space-4) var(--page-gutter) var(--space-6);
+}
+
+.words {
+  min-inline-size: 0;
+}
+
+.words h1 {
+  margin-block: var(--space-2) var(--space-4);
+  font-size: var(--text-hero);
+  line-height: 0.95;
+  overflow-wrap: break-word;
+}
+
+.words p {
+  margin: 0;
+}
+
+.count {
+  font-size: var(--text-lead);
+}
+
+.terms {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2) var(--space-4);
+  margin-block-start: var(--space-5);
+}
+
+.terms a {
+  padding-block: var(--space-2);
+}
+
+.outline,
+.emptyOutline {
+  justify-self: end;
+  inline-size: min(80vw, 24rem);
+  block-size: auto;
+}
+
+.outline {
+  fill: var(--color-accent);
+}
+
+/* Nothing cooked there yet: the shape waits to be filled. */
+.emptyOutline {
+  fill: none;
+  stroke: var(--color-ink);
+  stroke-dasharray: 14 12;
+  stroke-width: 7;
+}
+
+.recipes {
+  padding: var(--space-6) var(--page-gutter);
+  background: var(--color-surface);
+}
+
+.recipes h2 {
+  margin-block: 0 var(--space-4);
+  font-size: var(--text-title);
+}
+
+@media (min-width: 52rem) {
+  .hero {
+    grid-template-columns: 7fr 5fr;
+    align-items: center;
+  }
+
+  .outline,
+  .emptyOutline {
+    inline-size: min(40vw, 34rem);
+  }
+}

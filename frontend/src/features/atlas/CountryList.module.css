@@ -1,0 +1,68 @@
+.continent {
+  display: grid;
+  gap: var(--space-3) var(--space-5);
+  padding-block: var(--space-5);
+  border-block-start: 2px solid var(--color-ink);
+}
+
+.continent h2 {
+  margin: 0;
+  font-size: var(--text-lead);
+}
+
+.continent ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.cooked {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2) var(--space-5);
+}
+
+.cooked li {
+  max-inline-size: 100%;
+}
+
+.cooked a {
+  font-family: var(--font-display);
+  font-size: var(--text-title);
+  line-height: 1.15;
+  text-decoration: none;
+  overflow-wrap: anywhere;
+}
+
+.cooked a:hover,
+.cooked a[data-active] {
+  color: var(--color-accent);
+}
+
+.cooked small {
+  color: var(--color-muted);
+  font-size: var(--text-small);
+  white-space: nowrap;
+}
+
+.empty summary {
+  inline-size: fit-content;
+  padding-block: var(--space-3);
+  color: var(--color-muted);
+  cursor: pointer;
+}
+
+.empty ul {
+  columns: 13rem;
+}
+
+.empty a {
+  display: inline-block;
+  padding-block: var(--space-1);
+}
+
+@media (min-width: 52rem) {
+  .continent {
+    grid-template-columns: 2fr 10fr;
+  }
+}

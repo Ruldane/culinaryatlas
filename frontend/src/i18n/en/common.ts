@@ -10,14 +10,10 @@ export const common = {
   'home.title': 'A cookbook laid out like an atlas.',
   'home.intro':
     'Pick a place, find what people cook there, and make it with what is in your kitchen.',
-  'home.notOpen': 'We are still setting the table: there are no recipes to browse yet.',
   'home.plan.title': 'On the way',
-  'home.plan.atlas.title': 'The atlas',
-  'home.plan.atlas.text':
-    'Recipes by country, region and specialty. A place without recipes will say so.',
-  'home.plan.recipes.title': 'The recipes',
-  'home.plan.recipes.text':
-    'Quantities that follow your servings, steps with timers, and a source for each recipe.',
+  'home.plan.kitchen.title': 'Your kitchen',
+  'home.plan.kitchen.text':
+    'Keep the recipes you like, write your own, and add photos of what you made.',
   'home.plan.assistant.title': 'The assistant',
   'home.plan.assistant.text':
     'Tell it what you have. It answers from the catalog and labels what it invents.',

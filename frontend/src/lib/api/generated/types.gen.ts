@@ -5,6 +5,70 @@ export type ClientOptions = {
 };
 
 /**
+ * CountryDetail
+ *
+ * A country and what its recipes are about.
+ */
+export type CountryDetail = {
+    /**
+     * Code
+     */
+    code: string;
+    /**
+     * Name
+     */
+    name: string;
+    /**
+     * Continent
+     */
+    continent: string;
+    /**
+     * Recipe Count
+     */
+    recipe_count: number;
+    /**
+     * Terms
+     */
+    terms: Array<TermCount>;
+};
+
+/**
+ * CountryItem
+ *
+ * A country in the atlas.
+ */
+export type CountryItem = {
+    /**
+     * Code
+     */
+    code: string;
+    /**
+     * Name
+     */
+    name: string;
+    /**
+     * Continent
+     */
+    continent: string;
+    /**
+     * Recipe Count
+     */
+    recipe_count: number;
+};
+
+/**
+ * CountryList
+ *
+ * Every country.
+ */
+export type CountryList = {
+    /**
+     * Items
+     */
+    items: Array<CountryItem>;
+};
+
+/**
  * CountryName
  *
  * A country.
@@ -127,6 +191,34 @@ export type IngredientItem = {
      * Text
      */
     text: string;
+};
+
+/**
+ * IngredientName
+ *
+ * An ingredient that a filter accepts.
+ */
+export type IngredientName = {
+    /**
+     * Slug
+     */
+    slug: string;
+    /**
+     * Name
+     */
+    name: string;
+};
+
+/**
+ * IngredientNames
+ *
+ * Ingredients in use.
+ */
+export type IngredientNames = {
+    /**
+     * Items
+     */
+    items: Array<IngredientName>;
 };
 
 /**
@@ -349,6 +441,68 @@ export type RecipeDetail = {
 };
 
 /**
+ * RecipeList
+ *
+ * One page of recipes. `next_cursor` leads to the next one.
+ */
+export type RecipeList = {
+    /**
+     * Items
+     */
+    items: Array<RecipeSummary>;
+    /**
+     * Total
+     */
+    total: number;
+    /**
+     * Approximate
+     *
+     * No recipe has these words: these have similar ones.
+     */
+    approximate: boolean;
+    /**
+     * Next Cursor
+     */
+    next_cursor: string | null;
+};
+
+/**
+ * RecipeSummary
+ *
+ * A recipe in a list.
+ */
+export type RecipeSummary = {
+    /**
+     * Slug
+     */
+    slug: string;
+    /**
+     * Title
+     */
+    title: string;
+    /**
+     * Description
+     */
+    description: string;
+    /**
+     * Total Minutes
+     */
+    total_minutes: number | null;
+    /**
+     * Difficulty
+     */
+    difficulty: 'easy' | 'medium' | 'hard' | null;
+    /**
+     * Origin
+     */
+    origin: 'user' | 'imported' | 'ai';
+    /**
+     * Countries
+     */
+    countries: Array<CountryName>;
+};
+
+/**
  * Registration
  *
  * Registration form.
@@ -446,6 +600,30 @@ export type StepItem = {
 };
 
 /**
+ * TermCount
+ *
+ * A term with the number of its recipes.
+ */
+export type TermCount = {
+    /**
+     * Kind
+     */
+    kind: 'cuisine' | 'region' | 'specialty';
+    /**
+     * Slug
+     */
+    slug: string;
+    /**
+     * Name
+     */
+    name: string;
+    /**
+     * Recipe Count
+     */
+    recipe_count: number;
+};
+
+/**
  * TermLink
  *
  * A cuisine, a region or a specialty.
@@ -463,6 +641,18 @@ export type TermLink = {
      * Name
      */
     name: string;
+};
+
+/**
+ * TermList
+ *
+ * Terms in use.
+ */
+export type TermList = {
+    /**
+     * Items
+     */
+    items: Array<TermCount>;
 };
 
 export type GetHealthData = {
@@ -830,6 +1020,64 @@ export type CreateInvitationResponses = {
 
 export type CreateInvitationResponse = CreateInvitationResponses[keyof CreateInvitationResponses];
 
+export type ListRecipesData = {
+    body?: never;
+    path?: never;
+    query?: {
+        /**
+         * Query
+         */
+        query?: string;
+        /**
+         * Country
+         */
+        country?: string | null;
+        /**
+         * Term
+         */
+        term?: string | null;
+        /**
+         * Ingredient
+         */
+        ingredient?: Array<string>;
+        /**
+         * Max Time
+         */
+        max_time?: number | null;
+        /**
+         * Difficulty
+         */
+        difficulty?: 'easy' | 'medium' | 'hard' | null;
+        /**
+         * Cursor
+         */
+        cursor?: string | null;
+        /**
+         * Limit
+         */
+        limit?: number;
+    };
+    url: '/api/v1/recipes';
+};
+
+export type ListRecipesErrors = {
+    /**
+     * The request was refused
+     */
+    '4XX': ErrorResponse;
+};
+
+export type ListRecipesError = ListRecipesErrors[keyof ListRecipesErrors];
+
+export type ListRecipesResponses = {
+    /**
+     * Successful Response
+     */
+    200: RecipeList;
+};
+
+export type ListRecipesResponse = ListRecipesResponses[keyof ListRecipesResponses];
+
 export type GetRecipeData = {
     body?: never;
     path: {
@@ -859,3 +1107,158 @@ export type GetRecipeResponses = {
 };
 
 export type GetRecipeResponse = GetRecipeResponses[keyof GetRecipeResponses];
+
+export type ListCountriesData = {
+    body?: never;
+    path?: never;
+    query?: never;
+    url: '/api/v1/countries';
+};
+
+export type ListCountriesErrors = {
+    /**
+     * The request was refused
+     */
+    '4XX': ErrorResponse;
+};
+
+export type ListCountriesError = ListCountriesErrors[keyof ListCountriesErrors];
+
+export type ListCountriesResponses = {
+    /**
+     * Successful Response
+     */
+    200: CountryList;
+};
+
+export type ListCountriesResponse = ListCountriesResponses[keyof ListCountriesResponses];
+
+export type GetCountryData = {
+    body?: never;
+    path: {
+        /**
+         * Code
+         */
+        code: string;
+    };
+    query?: never;
+    url: '/api/v1/countries/{code}';
+};
+
+export type GetCountryErrors = {
+    /**
+     * The request was refused
+     */
+    '4XX': ErrorResponse;
+};
+
+export type GetCountryError = GetCountryErrors[keyof GetCountryErrors];
+
+export type GetCountryResponses = {
+    /**
+     * Successful Response
+     */
+    200: CountryDetail;
+};
+
+export type GetCountryResponse = GetCountryResponses[keyof GetCountryResponses];
+
+export type ListCuisinesData = {
+    body?: never;
+    path?: never;
+    query?: never;
+    url: '/api/v1/cuisines';
+};
+
+export type ListCuisinesErrors = {
+    /**
+     * The request was refused
+     */
+    '4XX': ErrorResponse;
+};
+
+export type ListCuisinesError = ListCuisinesErrors[keyof ListCuisinesErrors];
+
+export type ListCuisinesResponses = {
+    /**
+     * Successful Response
+     */
+    200: TermList;
+};
+
+export type ListCuisinesResponse = ListCuisinesResponses[keyof ListCuisinesResponses];
+
+export type ListRegionsData = {
+    body?: never;
+    path?: never;
+    query?: never;
+    url: '/api/v1/regions';
+};
+
+export type ListRegionsErrors = {
+    /**
+     * The request was refused
+     */
+    '4XX': ErrorResponse;
+};
+
+export type ListRegionsError = ListRegionsErrors[keyof ListRegionsErrors];
+
+export type ListRegionsResponses = {
+    /**
+     * Successful Response
+     */
+    200: TermList;
+};
+
+export type ListRegionsResponse = ListRegionsResponses[keyof ListRegionsResponses];
+
+export type ListSpecialtiesData = {
+    body?: never;
+    path?: never;
+    query?: never;
+    url: '/api/v1/specialties';
+};
+
+export type ListSpecialtiesErrors = {
+    /**
+     * The request was refused
+     */
+    '4XX': ErrorResponse;
+};
+
+export type ListSpecialtiesError = ListSpecialtiesErrors[keyof ListSpecialtiesErrors];
+
+export type ListSpecialtiesResponses = {
+    /**
+     * Successful Response
+     */
+    200: TermList;
+};
+
+export type ListSpecialtiesResponse = ListSpecialtiesResponses[keyof ListSpecialtiesResponses];
+
+export type ListIngredientsData = {
+    body?: never;
+    path?: never;
+    query?: never;
+    url: '/api/v1/ingredients';
+};
+
+export type ListIngredientsErrors = {
+    /**
+     * The request was refused
+     */
+    '4XX': ErrorResponse;
+};
+
+export type ListIngredientsError = ListIngredientsErrors[keyof ListIngredientsErrors];
+
+export type ListIngredientsResponses = {
+    /**
+     * Successful Response
+     */
+    200: IngredientNames;
+};
+
+export type ListIngredientsResponse = ListIngredientsResponses[keyof ListIngredientsResponses];

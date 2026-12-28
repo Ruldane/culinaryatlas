@@ -16,8 +16,8 @@ Status: Phase 0 was approved by the owner on 2026-12-28 and merged into main. Th
 For each feature, check only after implementation, required tests, docs and acceptance review are complete. Add links to test files/reports as work progresses.
 
 - [ ] F01 Account and profile (built): [API tests](../backend/tests/features/accounts), [screen tests](../frontend/src/pages/accounts/accounts.test.tsx), [browser journey](../frontend/tests/e2e/accounts.spec.ts). Awaits the owner's review.
-- [ ] F02 Worldwide cuisine atlas
-- [ ] F03 Recipe discovery
+- [ ] F02 Worldwide cuisine atlas (built): [API tests](../backend/tests/features/catalog/test_search.py), [screen tests](../frontend/src/pages/atlas/atlas.test.tsx), [browser journey](../frontend/tests/e2e/atlas.spec.ts). Awaits the owner's review.
+- [ ] F03 Recipe discovery (built): [API tests](../backend/tests/features/catalog/test_search.py), [screen tests](../frontend/src/pages/recipes/search.test.tsx), [browser journey](../frontend/tests/e2e/atlas.spec.ts). Awaits the owner's review.
 - [ ] F04 Recipe detail/cooking mode
 - [ ] F05 Recipe creation/publishing
 - [ ] F06 Media

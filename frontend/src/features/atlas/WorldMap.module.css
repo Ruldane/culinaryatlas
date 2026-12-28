@@ -1,0 +1,53 @@
+.map {
+  position: relative;
+}
+
+.map svg {
+  display: block;
+  inline-size: 100%;
+  block-size: auto;
+}
+
+.empty,
+.cooked {
+  stroke: var(--color-warm);
+  stroke-width: 4;
+  outline: none;
+  transition: fill var(--duration-feedback);
+}
+
+.empty {
+  fill: var(--color-background);
+}
+
+.cooked {
+  fill: var(--color-accent);
+}
+
+.map [data-active] {
+  fill: var(--color-ink);
+}
+
+/* Over the South Pacific, where there is nothing to hide. */
+.caption {
+  position: absolute;
+  inset: auto auto 8% 0;
+  max-inline-size: 26%;
+  margin: 0;
+  line-height: 1.2;
+  pointer-events: none;
+}
+
+.caption strong {
+  display: block;
+  font-family: var(--font-display);
+  font-size: var(--text-title);
+  font-weight: 400;
+  line-height: 1;
+}
+
+@media (max-width: 52rem) {
+  .caption {
+    display: none;
+  }
+}

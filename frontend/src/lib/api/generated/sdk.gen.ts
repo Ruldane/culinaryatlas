@@ -2,7 +2,7 @@
 
 import type { Client, ClientMeta, Options as Options2, RequestResult, TDataShape } from './client';
 import { client } from './client.gen';
-import type { CreateInvitationData, CreateInvitationErrors, CreateInvitationResponses, GetHealthData, GetHealthResponses, GetMeData, GetMeErrors, GetMeResponses, GetProfileData, GetProfileErrors, GetProfileResponses, GetReadinessData, GetReadinessErrors, GetReadinessResponses, GetRecipeData, GetRecipeErrors, GetRecipeResponses, GetSessionData, GetSessionErrors, GetSessionResponses, ListInvitationsData, ListInvitationsErrors, ListInvitationsResponses, RegisterData, RegisterErrors, RegisterResponses, RequestRecoveryData, RequestRecoveryErrors, RequestRecoveryResponses, RequestVerificationData, RequestVerificationErrors, RequestVerificationResponses, ResetPasswordData, ResetPasswordErrors, ResetPasswordResponses, SignInData, SignInErrors, SignInResponses, SignOutData, SignOutErrors, SignOutResponses, UpdateMeData, UpdateMeErrors, UpdateMeResponses, VerifyEmailData, VerifyEmailErrors, VerifyEmailResponses } from './types.gen';
+import type { CreateInvitationData, CreateInvitationErrors, CreateInvitationResponses, GetCountryData, GetCountryErrors, GetCountryResponses, GetHealthData, GetHealthResponses, GetMeData, GetMeErrors, GetMeResponses, GetProfileData, GetProfileErrors, GetProfileResponses, GetReadinessData, GetReadinessErrors, GetReadinessResponses, GetRecipeData, GetRecipeErrors, GetRecipeResponses, GetSessionData, GetSessionErrors, GetSessionResponses, ListCountriesData, ListCountriesErrors, ListCountriesResponses, ListCuisinesData, ListCuisinesErrors, ListCuisinesResponses, ListIngredientsData, ListIngredientsErrors, ListIngredientsResponses, ListInvitationsData, ListInvitationsErrors, ListInvitationsResponses, ListRecipesData, ListRecipesErrors, ListRecipesResponses, ListRegionsData, ListRegionsErrors, ListRegionsResponses, ListSpecialtiesData, ListSpecialtiesErrors, ListSpecialtiesResponses, RegisterData, RegisterErrors, RegisterResponses, RequestRecoveryData, RequestRecoveryErrors, RequestRecoveryResponses, RequestVerificationData, RequestVerificationErrors, RequestVerificationResponses, ResetPasswordData, ResetPasswordErrors, ResetPasswordResponses, SignInData, SignInErrors, SignInResponses, SignOutData, SignOutErrors, SignOutResponses, UpdateMeData, UpdateMeErrors, UpdateMeResponses, VerifyEmailData, VerifyEmailErrors, VerifyEmailResponses } from './types.gen';
 
 export type Options<TData extends TDataShape = TDataShape, ThrowOnError extends boolean = boolean, TResponse = unknown> = Options2<TData, ThrowOnError, TResponse> & {
     /**
@@ -173,8 +173,57 @@ export const listInvitations = <ThrowOnError extends boolean = false>(options?: 
 export const createInvitation = <ThrowOnError extends boolean = false>(options?: Options<CreateInvitationData, ThrowOnError>): RequestResult<CreateInvitationResponses, CreateInvitationErrors, ThrowOnError> => (options?.client ?? client).post<CreateInvitationResponses, CreateInvitationErrors, ThrowOnError>({ url: '/api/v1/admin/invitations', ...options });
 
 /**
+ * List Recipes
+ *
+ * Search the published recipes. Without words, the newest come first.
+ */
+export const listRecipes = <ThrowOnError extends boolean = false>(options?: Options<ListRecipesData, ThrowOnError>): RequestResult<ListRecipesResponses, ListRecipesErrors, ThrowOnError> => (options?.client ?? client).get<ListRecipesResponses, ListRecipesErrors, ThrowOnError>({ url: '/api/v1/recipes', ...options });
+
+/**
  * Get Recipe
  *
  * Return a published recipe, with its origin and its credits.
  */
 export const getRecipe = <ThrowOnError extends boolean = false>(options: Options<GetRecipeData, ThrowOnError>): RequestResult<GetRecipeResponses, GetRecipeErrors, ThrowOnError> => (options.client ?? client).get<GetRecipeResponses, GetRecipeErrors, ThrowOnError>({ url: '/api/v1/recipes/{slug}', ...options });
+
+/**
+ * List Countries
+ *
+ * Return every country with the number of its recipes, which can be zero.
+ */
+export const listCountries = <ThrowOnError extends boolean = false>(options?: Options<ListCountriesData, ThrowOnError>): RequestResult<ListCountriesResponses, ListCountriesErrors, ThrowOnError> => (options?.client ?? client).get<ListCountriesResponses, ListCountriesErrors, ThrowOnError>({ url: '/api/v1/countries', ...options });
+
+/**
+ * Get Country
+ *
+ * Return a country, with the regions, cuisines and specialties of its recipes.
+ */
+export const getCountry = <ThrowOnError extends boolean = false>(options: Options<GetCountryData, ThrowOnError>): RequestResult<GetCountryResponses, GetCountryErrors, ThrowOnError> => (options.client ?? client).get<GetCountryResponses, GetCountryErrors, ThrowOnError>({ url: '/api/v1/countries/{code}', ...options });
+
+/**
+ * List Cuisines
+ *
+ * Return the cuisines in use.
+ */
+export const listCuisines = <ThrowOnError extends boolean = false>(options?: Options<ListCuisinesData, ThrowOnError>): RequestResult<ListCuisinesResponses, ListCuisinesErrors, ThrowOnError> => (options?.client ?? client).get<ListCuisinesResponses, ListCuisinesErrors, ThrowOnError>({ url: '/api/v1/cuisines', ...options });
+
+/**
+ * List Regions
+ *
+ * Return the regions in use.
+ */
+export const listRegions = <ThrowOnError extends boolean = false>(options?: Options<ListRegionsData, ThrowOnError>): RequestResult<ListRegionsResponses, ListRegionsErrors, ThrowOnError> => (options?.client ?? client).get<ListRegionsResponses, ListRegionsErrors, ThrowOnError>({ url: '/api/v1/regions', ...options });
+
+/**
+ * List Specialties
+ *
+ * Return the specialties in use.
+ */
+export const listSpecialties = <ThrowOnError extends boolean = false>(options?: Options<ListSpecialtiesData, ThrowOnError>): RequestResult<ListSpecialtiesResponses, ListSpecialtiesErrors, ThrowOnError> => (options?.client ?? client).get<ListSpecialtiesResponses, ListSpecialtiesErrors, ThrowOnError>({ url: '/api/v1/specialties', ...options });
+
+/**
+ * List Ingredients
+ *
+ * Return the ingredients in use, for the filter.
+ */
+export const listIngredients = <ThrowOnError extends boolean = false>(options?: Options<ListIngredientsData, ThrowOnError>): RequestResult<ListIngredientsResponses, ListIngredientsErrors, ThrowOnError> => (options?.client ?? client).get<ListIngredientsResponses, ListIngredientsErrors, ThrowOnError>({ url: '/api/v1/ingredients', ...options });

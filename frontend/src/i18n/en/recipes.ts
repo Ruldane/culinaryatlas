@@ -13,6 +13,7 @@ export const recipes = {
   'recipe.difficulty.hard': 'Hard',
   'recipe.origin.user': 'Written by a cook of the site',
   'recipe.origin.ai': 'Written by an AI. Nobody has tested it in a kitchen.',
+  'recipe.origin.ai.short': 'Written by an AI',
   'recipe.origin.imported': 'Imported from {source}',
   'recipe.ingredients': 'Ingredients',
   'recipe.unscaled': 'Lines without a quantity stay as they are: go by taste.',

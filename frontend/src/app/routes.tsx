@@ -7,9 +7,12 @@ import { EmailRequestPage } from '@/pages/accounts/EmailRequestPage';
 import { RegisterPage } from '@/pages/accounts/RegisterPage';
 import { SignInPage } from '@/pages/accounts/SignInPage';
 import { InvitationsPage } from '@/pages/admin/InvitationsPage';
+import { AtlasPage } from '@/pages/atlas/AtlasPage';
+import { CountryPage } from '@/pages/atlas/CountryPage';
 import { HomePage } from '@/pages/HomePage';
 import { NotFoundPage } from '@/pages/NotFoundPage';
 import { RecipePage } from '@/pages/recipes/RecipePage';
+import { RecipesPage } from '@/pages/recipes/RecipesPage';
 
 import { Layout } from './Layout';
 import { RouteError } from './RouteError';
@@ -20,6 +23,9 @@ export const routes: RouteObject[] = [
     errorElement: <RouteError />,
     children: [
       { path: '/', element: <HomePage /> },
+      { path: '/atlas', element: <AtlasPage /> },
+      { path: '/atlas/:code', element: <CountryPage /> },
+      { path: '/recipes', element: <RecipesPage /> },
       { path: '/recipes/:slug', element: <RecipePage /> },
       { path: '/sign-in', element: <SignInPage /> },
       { path: '/register', element: <RegisterPage /> },

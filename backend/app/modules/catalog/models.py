@@ -6,6 +6,7 @@ from enum import StrEnum
 from uuid import UUID
 
 from sqlalchemy import CheckConstraint, ForeignKey, Index, Numeric, UniqueConstraint, func, text
+from sqlalchemy.dialects.postgresql import TSVECTOR
 from sqlalchemy.orm import Mapped, mapped_column, relationship
 
 from app.infrastructure.orm import Base
@@ -200,3 +201,16 @@ class RecipeTerm(Base):
 
     version_id: Mapped[UUID] = _version_key()
     term_id: Mapped[UUID] = mapped_column(ForeignKey(Term.id), primary_key=True, index=True)
+
+
+class RecipeSearch(Base):
+    """Words of a published recipe. Hidden recipes may stay here: queries leave them out."""
+
+    __tablename__ = "recipe_search"
+    __table_args__ = (Index(None, "document", postgresql_using="gin"),)
+
+    recipe_id: Mapped[UUID] = mapped_column(
+        ForeignKey(Recipe.id, ondelete="CASCADE"), primary_key=True
+    )
+    document: Mapped[str] = mapped_column(TSVECTOR)
+    names: Mapped[str]

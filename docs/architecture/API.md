@@ -20,7 +20,7 @@ All endpoints are under /api/v1 except health/readiness and generated documentat
 |---|---|
 | F01 (built) | POST /auth/register, /auth/login, /auth/logout, /auth/verify, /auth/verification, /auth/recover, /auth/reset; GET /auth/session; GET/PATCH /me; GET /profiles/{handle}; GET/POST /admin/invitations |
 | F02 | GET /countries, /countries/{code}, /cuisines, /regions, /specialties |
-| F03 | GET /recipes?query=&country=&ingredient=&max_time=&cursor= |
+| F03 | GET /recipes?query=&country=&term=&ingredient=&max_time=&difficulty=&cursor=&limit=, GET /ingredients; `ingredient` can be repeated and all must be present; an unknown time never passes `max_time`; `approximate` says that only close spellings were found |
 | F04 | GET /recipes/{slug}; the browser scales the quantities, without AI |
 | F05 | POST /recipes; PATCH /recipes/{id}/draft; POST /recipes/{id}/publish; DELETE /recipes/{id} |
 | F06 | POST /media/uploads; POST /media/{id}/complete; GET /media/{id}/status |

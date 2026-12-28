@@ -8,14 +8,24 @@ import { renderApp } from '@/test/render';
 import { App } from './App';
 import { RouteError } from './RouteError';
 
-test('home presents the project and says plainly that nothing is open yet', async () => {
+test('home offers a search, the countries and the newest recipes', async () => {
   renderApp();
 
   expect(await screen.findByRole('heading', { level: 1 })).toHaveTextContent(
     'A cookbook laid out like an atlas.',
   );
-  expect(screen.getByText(/no recipes to browse yet/i)).toBeInTheDocument();
-  expect(screen.queryByRole('textbox')).not.toBeInTheDocument();
+  expect(await screen.findByRole('link', { name: 'Morocco' })).toHaveAttribute('href', '/atlas/MA');
+  expect(screen.queryByRole('link', { name: 'Iceland' })).not.toBeInTheDocument();
+  expect(await screen.findByRole('link', { name: 'Chicken tagine' })).toBeInTheDocument();
+});
+
+test('the search of the home page leads to the results', async () => {
+  renderApp();
+
+  await userEvent.type(await screen.findByRole('searchbox'), 'lemon{Enter}');
+
+  expect(await screen.findByRole('heading', { level: 1, name: 'Recipes' })).toBeInTheDocument();
+  expect(screen.getByRole('searchbox')).toHaveValue('lemon');
 });
 
 test('offers a way to skip to the content', async () => {
