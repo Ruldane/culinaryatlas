@@ -1,0 +1,32 @@
+/* Design tokens from docs/product/DESIGN.md. tokens.test.ts guards the contrast ratios. */
+:root {
+  --color-background: #faf6ee;
+  --color-surface: #fffdf8;
+  --color-ink: #20362b;
+  --color-accent: #b84b2a;
+  /* For fills only: text on it is ink, and it is never text itself. */
+  --color-warm: #e2a933;
+  --color-muted: #58655b;
+  /* For decorative lines only. Controls use --color-control-border. */
+  --color-border: #e2d9cb;
+  --color-control-border: #7d8a80;
+
+  --font-display: 'Caprasimo', Georgia, serif;
+  --font-body: 'Hanken Grotesk Variable', 'Segoe UI', sans-serif;
+  --text-body: clamp(1rem, 0.96rem + 0.2vw, 1.125rem);
+  --text-lead: clamp(1.2rem, 1.1rem + 0.5vw, 1.5rem);
+  --text-title: clamp(2rem, 1.5rem + 2.4vw, 3.5rem);
+  --text-hero: clamp(3rem, 1.4rem + 5vw, 6.5rem);
+
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1.25rem;
+  --space-5: 2rem;
+  --space-6: 3rem;
+  --space-7: 5rem;
+  --page-gutter: clamp(1.25rem, 5vw, 5rem);
+
+  --radius-control: 0.4rem;
+  --duration-feedback: 180ms;
+}

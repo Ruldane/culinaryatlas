@@ -1,0 +1,7 @@
+.notice {
+  padding: var(--space-7) var(--page-gutter);
+}
+
+.notice h1 {
+  font-size: var(--text-title);
+}
