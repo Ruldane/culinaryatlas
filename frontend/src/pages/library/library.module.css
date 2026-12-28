@@ -1,0 +1,69 @@
+.page {
+  display: grid;
+  gap: var(--space-6);
+  padding: var(--space-5) var(--page-gutter) var(--space-7);
+}
+
+.page > * {
+  min-inline-size: 0;
+}
+
+.page h1 {
+  margin: 0;
+  font-size: var(--text-title);
+  overflow-wrap: anywhere;
+}
+
+.page section > h2 {
+  margin-block: 0 var(--space-3);
+  font-size: var(--text-lead);
+}
+
+.page button {
+  justify-self: start;
+}
+
+/* The labels of jars on a shelf. */
+.shelves {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-4);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.shelves li {
+  display: grid;
+  min-inline-size: 10rem;
+  max-inline-size: 100%;
+  padding: var(--space-4);
+  border: 2px solid var(--color-ink);
+  border-block-start-width: 0.75rem;
+  border-radius: var(--radius-control);
+  background: var(--color-surface);
+}
+
+.shelves a {
+  font-family: var(--font-display);
+  font-size: var(--text-lead);
+  overflow-wrap: anywhere;
+}
+
+.shelves small {
+  color: var(--color-muted);
+}
+
+.manage {
+  max-inline-size: 30rem;
+}
+
+.manage summary {
+  padding-block: var(--space-3);
+  cursor: pointer;
+}
+
+.manage > div,
+.manage > button {
+  margin-block-start: var(--space-5);
+}

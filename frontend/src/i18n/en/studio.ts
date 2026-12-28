@@ -1,6 +1,5 @@
 /** Texts of the studio and of the approval. */
 export const studio = {
-  'nav.studio': 'Studio',
   'confirm.keep': 'Keep it',
 
   'studio.title': 'Your studio',
@@ -134,8 +133,6 @@ export const studio = {
   'tools.hide.reason': 'Reason',
   'tools.hide.hint': 'Kept with the decision. Readers do not see it.',
 
-  'account.studio': 'Your studio',
-  'account.reviews': 'Recipes to approve',
   'reviews.title': 'Recipes to approve',
   'reviews.text': 'Read each one as a reader would. Nothing is published without you.',
   'reviews.empty': 'Nothing is waiting.',

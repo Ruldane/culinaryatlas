@@ -1,0 +1,51 @@
+import { Link } from 'react-router';
+
+import { PageTitle } from '@/components/ui/PageTitle';
+import { RequireUser } from '@/features/accounts/RequireUser';
+import { t } from '@/i18n';
+
+import styles from './KitchenPage.module.css';
+
+/** Everything that belongs to one person, as the lines of a menu. */
+const ROOMS = [
+  ['/saved', t('kitchen.saved'), t('kitchen.saved.text')],
+  ['/studio', t('kitchen.studio'), t('kitchen.studio.text')],
+] as const;
+
+const OFFICE = [
+  ['/admin/reviews', t('kitchen.reviews'), t('kitchen.reviews.text')],
+  ['/admin/invitations', t('kitchen.invitations'), t('kitchen.invitations.text')],
+] as const;
+
+export function KitchenPage() {
+  return (
+    <RequireUser>
+      {(user) => (
+        <div className={styles.page}>
+          <PageTitle>{t('kitchen.title')}</PageTitle>
+          <h1>{t('kitchen.title')}</h1>
+          <Rooms rooms={ROOMS} />
+          {user.role === 'administrator' && (
+            <section aria-labelledby="office-title">
+              <h2 id="office-title">{t('kitchen.office')}</h2>
+              <Rooms rooms={OFFICE} />
+            </section>
+          )}
+        </div>
+      )}
+    </RequireUser>
+  );
+}
+
+function Rooms({ rooms }: { rooms: readonly (readonly [string, string, string])[] }) {
+  return (
+    <ul className={styles.rooms}>
+      {rooms.map(([path, name, text]) => (
+        <li key={path}>
+          <Link to={path}>{name}</Link>
+          <p>{text}</p>
+        </li>
+      ))}
+    </ul>
+  );
+}

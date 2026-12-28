@@ -26,7 +26,8 @@ test('a cook writes a recipe with a photo, and readers see it once approved', as
   const cook = newHandle('cook');
   const dish = `Lentils of ${cook}`;
   await join(page, invite(), cook);
-  await page.getByRole('link', { name: 'Studio', exact: true }).click();
+  await page.getByRole('navigation').getByRole('link', { name: 'My kitchen' }).click();
+  await page.getByRole('link', { name: 'Studio' }).click();
   await page.getByRole('button', { name: 'Write a recipe' }).click();
 
   await page.getByLabel('Name of the dish').fill(dish);
@@ -70,6 +71,7 @@ test('a cook writes a recipe with a photo, and readers see it once approved', as
 
   const admin = await browser.newPage();
   await join(admin, invite('administrator'), newHandle('chief'));
+  await admin.goto('/kitchen');
   await admin.getByRole('link', { name: 'Recipes to approve' }).click();
   await admin.getByRole('link', { name: dish }).click();
   await expect(admin.getByText('Simmer until soft.')).toBeVisible();

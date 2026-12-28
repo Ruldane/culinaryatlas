@@ -1,0 +1,41 @@
+/** Texts of the personal pages: kitchen, favorites and collections. */
+export const library = {
+  'nav.kitchen': 'My kitchen',
+  'kitchen.title': 'My kitchen',
+  'kitchen.saved': 'Saved recipes',
+  'kitchen.saved.text': 'Your favorites and your collections. Only you can see them.',
+  'kitchen.studio': 'Studio',
+  'kitchen.studio.text': 'Write your own recipes and follow their approval.',
+  'kitchen.office': 'Administration',
+  'kitchen.reviews': 'Recipes to approve',
+  'kitchen.reviews.text': 'Nothing is published without you.',
+  'kitchen.invitations': 'Invitations',
+  'kitchen.invitations.text': 'Let someone open an account.',
+
+  'keep.signIn': 'Sign in to keep this recipe',
+  'keep.favorite': 'Favorite',
+  'keep.collections': 'Collections',
+  'keep.name': 'Name of the collection',
+  'keep.create': 'Create and add',
+  'field.name.invalid': 'Choose a name of 1 to 80 characters that you do not use yet.',
+
+  'saved.title': 'Saved recipes',
+  'saved.collections': 'Collections',
+  'saved.collections.empty': 'Open a recipe to start a collection, such as “Sunday lunch”.',
+  'saved.favorites': 'Favorites',
+  'saved.empty': 'No favorite yet.',
+  'saved.browse': 'Look through the recipes',
+
+  'collection.missing': 'This collection cannot be shown',
+  'collection.empty': 'This collection is empty.',
+  'collection.takeOut': 'Take out',
+  'collection.takeOut.label': 'Take {title} out of this collection',
+  'collection.manage': 'Rename or delete',
+  'collection.rename': 'Rename',
+  'collection.delete': 'Delete this collection',
+  'collection.delete.question': 'Delete the collection? Its recipes stay in the atlas.',
+  'collection.delete.confirm': 'Delete the collection',
+
+  'problem.name_taken': 'You already use this name.',
+  'problem.too_many_collections': 'You have reached the largest number of collections.',
+} as const;

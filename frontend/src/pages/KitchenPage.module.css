@@ -1,0 +1,51 @@
+.page {
+  display: grid;
+  gap: var(--space-6);
+  padding: var(--space-5) var(--page-gutter) var(--space-7);
+}
+
+.page h1 {
+  margin: 0;
+  font-size: var(--text-hero);
+}
+
+.page h2 {
+  font-size: var(--text-lead);
+}
+
+.rooms {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.rooms li {
+  display: grid;
+  gap: var(--space-1) var(--space-5);
+  align-items: baseline;
+  padding-block: var(--space-4);
+  border-block-end: 2px solid var(--color-ink);
+}
+
+.rooms a {
+  font-family: var(--font-display);
+  font-size: var(--text-title);
+  line-height: 1.1;
+  text-decoration: none;
+}
+
+.rooms a:hover {
+  color: var(--color-accent);
+}
+
+.rooms p {
+  max-inline-size: 44ch;
+  margin: 0;
+  color: var(--color-muted);
+}
+
+@media (min-width: 52rem) {
+  .rooms li {
+    grid-template-columns: 7fr 5fr;
+  }
+}

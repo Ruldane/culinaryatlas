@@ -62,7 +62,6 @@ export const accounts = {
   'account.saved': 'Saved.',
   'account.public': 'See my public page',
   'account.signOut': 'Sign out',
-  'account.invitations': 'Invitations',
 
   'cook.empty': 'No introduction yet.',
   'cook.missing.title': 'Nobody by that name',

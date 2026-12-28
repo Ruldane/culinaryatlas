@@ -27,3 +27,10 @@ On 2026-12-28 the owner approved F01 to F04, then lifted the phase gates: the re
 - Deleting is immediate and for good, after a second question. The photo goes too. The record of the decisions stays.
 - "Fresh tomatoes, chopped" is searched as "tomato". Words that change the ingredient, such as smoked, ground or milk, are kept.
 - React Hook Form holds the lists of the editor. Zod was not added: the server already checks every rule and names the fields.
+
+## Favorites and collections (F07)
+
+- Both are always private. Sharing a collection would need moderation, and nothing asked for it.
+- The last recipe added comes first. There is no manual order.
+- A recipe that an administrator hides leaves the lists, and comes back if it is shown again.
+- "My kitchen" gathers every personal page, so that the header stays short.

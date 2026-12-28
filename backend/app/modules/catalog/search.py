@@ -22,8 +22,8 @@ from app.modules.catalog.models import (
     Term,
 )
 from app.modules.catalog.names import slugify
-from app.modules.catalog.reading import is_public
-from app.modules.catalog.schemas import RecipeList, RecipeSummary
+from app.modules.catalog.reading import is_public, summarize
+from app.modules.catalog.schemas import RecipeList
 
 # How close a misspelled word must be: "tajine" is at 0.4 of "tagine", "leek" at 0.2 of
 # "lemon".
@@ -75,18 +75,13 @@ def search_recipes(db: Session, filters: RecipeFilters) -> RecipeList:
 
     shown = rows[: filters.limit]
     return RecipeList(
-        items=[_summarize(slug, version) for _, slug, version, _ in shown],
+        items=[summarize(slug, version) for _, slug, version, _ in shown],
         total=total,
         approximate=approximate and total > 0,
         next_cursor=(
             encode_cursor(shown[-1].place, shown[-1].id) if len(rows) > len(shown) else None
         ),
     )
-
-
-def _summarize(slug: str, version: RecipeVersion) -> RecipeSummary:
-    fields = {name: getattr(version, name) for name in RecipeSummary.model_fields if name != "slug"}
-    return RecipeSummary.model_validate(fields | {"slug": slug})
 
 
 def _match_words(db: Session, matches: Select[Any], words: str) -> tuple[Select[Any], Any, bool]:

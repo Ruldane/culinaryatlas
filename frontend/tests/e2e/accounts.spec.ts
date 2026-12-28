@@ -64,6 +64,7 @@ test('a forgotten password is replaced, which signs out the other browser', asyn
 test('an administrator invites a member, whose link works once', async ({ page, browser }) => {
   test.slow();
   await join(page, invite('administrator'), newHandle('root'));
+  await page.goto('/kitchen');
   await page.getByRole('link', { name: 'Invitations' }).click();
   await page.getByRole('button', { name: 'Create a link' }).click();
   const link = (await page.locator('code').textContent()) ?? '';

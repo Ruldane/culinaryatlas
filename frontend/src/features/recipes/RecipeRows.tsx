@@ -1,3 +1,4 @@
+import type { ReactNode } from 'react';
 import { Link } from 'react-router';
 
 import { t } from '@/i18n';
@@ -11,10 +12,12 @@ interface RecipeRowsProps {
   recipes: RecipeSummary[];
   /** Level of the titles: one below the title of the section around them. */
   heading?: 'h2' | 'h3';
+  /** What can be done with each line. */
+  action?: (recipe: RecipeSummary) => ReactNode;
 }
 
 /** Recipes as the lines of a menu. */
-export function RecipeRows({ recipes, heading: Heading = 'h3' }: RecipeRowsProps) {
+export function RecipeRows({ recipes, heading: Heading = 'h3', action }: RecipeRowsProps) {
   return (
     <ul className={styles.rows}>
       {recipes.map((recipe) => (
@@ -25,6 +28,7 @@ export function RecipeRows({ recipes, heading: Heading = 'h3' }: RecipeRowsProps
               <Link to={`/recipes/${recipe.slug}`}>{recipe.title}</Link>
             </Heading>
             <p>{recipe.description}</p>
+            {action?.(recipe)}
           </div>
           <p className={styles.facts}>
             <span>{recipe.countries.map(({ name }) => name).join(', ')}</span>

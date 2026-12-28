@@ -2,7 +2,7 @@
 
 import type { Client, ClientMeta, Options as Options2, RequestResult, TDataShape } from './client';
 import { client } from './client.gen';
-import type { ApproveRecipeData, ApproveRecipeErrors, ApproveRecipeResponses, ChangeVisibilityData, ChangeVisibilityErrors, ChangeVisibilityResponses, CreateInvitationData, CreateInvitationErrors, CreateInvitationResponses, DeleteRecipeData, DeleteRecipeErrors, DeleteRecipeResponses, GetCountryData, GetCountryErrors, GetCountryResponses, GetDraftData, GetDraftErrors, GetDraftResponses, GetHealthData, GetHealthResponses, GetMeData, GetMeErrors, GetMeResponses, GetPhotoData, GetPhotoErrors, GetPhotoFileData, GetPhotoFileErrors, GetPhotoFileResponses, GetPhotoResponses, GetProfileData, GetProfileErrors, GetProfileResponses, GetReadinessData, GetReadinessErrors, GetReadinessResponses, GetRecipeData, GetRecipeErrors, GetRecipeResponses, GetReviewData, GetReviewErrors, GetReviewResponses, GetSessionData, GetSessionErrors, GetSessionResponses, ListCountriesData, ListCountriesErrors, ListCountriesResponses, ListCuisinesData, ListCuisinesErrors, ListCuisinesResponses, ListHiddenRecipesData, ListHiddenRecipesErrors, ListHiddenRecipesResponses, ListIngredientsData, ListIngredientsErrors, ListIngredientsResponses, ListInvitationsData, ListInvitationsErrors, ListInvitationsResponses, ListOwnRecipesData, ListOwnRecipesErrors, ListOwnRecipesResponses, ListRecipesData, ListRecipesErrors, ListRecipesResponses, ListRegionsData, ListRegionsErrors, ListRegionsResponses, ListReviewsData, ListReviewsErrors, ListReviewsResponses, ListSpecialtiesData, ListSpecialtiesErrors, ListSpecialtiesResponses, PreviewDraftData, PreviewDraftErrors, PreviewDraftResponses, RegisterData, RegisterErrors, RegisterResponses, RequestRecoveryData, RequestRecoveryErrors, RequestRecoveryResponses, RequestVerificationData, RequestVerificationErrors, RequestVerificationResponses, ResetPasswordData, ResetPasswordErrors, ResetPasswordResponses, ReturnRecipeData, ReturnRecipeErrors, ReturnRecipeResponses, SaveDraftData, SaveDraftErrors, SaveDraftResponses, SignInData, SignInErrors, SignInResponses, SignOutData, SignOutErrors, SignOutResponses, StartRecipeData, StartRecipeErrors, StartRecipeResponses, SubmitDraftData, SubmitDraftErrors, SubmitDraftResponses, UpdateMeData, UpdateMeErrors, UpdateMeResponses, UploadPhotoData, UploadPhotoErrors, UploadPhotoResponses, VerifyEmailData, VerifyEmailErrors, VerifyEmailResponses, WithdrawDraftData, WithdrawDraftErrors, WithdrawDraftResponses } from './types.gen';
+import type { AddFavoriteData, AddFavoriteErrors, AddFavoriteResponses, AddToCollectionData, AddToCollectionErrors, AddToCollectionResponses, ApproveRecipeData, ApproveRecipeErrors, ApproveRecipeResponses, ChangeVisibilityData, ChangeVisibilityErrors, ChangeVisibilityResponses, CreateCollectionData, CreateCollectionErrors, CreateCollectionResponses, CreateInvitationData, CreateInvitationErrors, CreateInvitationResponses, DeleteCollectionData, DeleteCollectionErrors, DeleteCollectionResponses, DeleteRecipeData, DeleteRecipeErrors, DeleteRecipeResponses, GetCollectionData, GetCollectionErrors, GetCollectionResponses, GetCountryData, GetCountryErrors, GetCountryResponses, GetDraftData, GetDraftErrors, GetDraftResponses, GetHealthData, GetHealthResponses, GetKeptData, GetKeptErrors, GetKeptResponses, GetMeData, GetMeErrors, GetMeResponses, GetPhotoData, GetPhotoErrors, GetPhotoFileData, GetPhotoFileErrors, GetPhotoFileResponses, GetPhotoResponses, GetProfileData, GetProfileErrors, GetProfileResponses, GetReadinessData, GetReadinessErrors, GetReadinessResponses, GetRecipeData, GetRecipeErrors, GetRecipeResponses, GetReviewData, GetReviewErrors, GetReviewResponses, GetSessionData, GetSessionErrors, GetSessionResponses, ListCollectionsData, ListCollectionsErrors, ListCollectionsResponses, ListCountriesData, ListCountriesErrors, ListCountriesResponses, ListCuisinesData, ListCuisinesErrors, ListCuisinesResponses, ListFavoritesData, ListFavoritesErrors, ListFavoritesResponses, ListHiddenRecipesData, ListHiddenRecipesErrors, ListHiddenRecipesResponses, ListIngredientsData, ListIngredientsErrors, ListIngredientsResponses, ListInvitationsData, ListInvitationsErrors, ListInvitationsResponses, ListOwnRecipesData, ListOwnRecipesErrors, ListOwnRecipesResponses, ListRecipesData, ListRecipesErrors, ListRecipesResponses, ListRegionsData, ListRegionsErrors, ListRegionsResponses, ListReviewsData, ListReviewsErrors, ListReviewsResponses, ListSpecialtiesData, ListSpecialtiesErrors, ListSpecialtiesResponses, PreviewDraftData, PreviewDraftErrors, PreviewDraftResponses, RegisterData, RegisterErrors, RegisterResponses, RemoveFavoriteData, RemoveFavoriteErrors, RemoveFavoriteResponses, RemoveFromCollectionData, RemoveFromCollectionErrors, RemoveFromCollectionResponses, RenameCollectionData, RenameCollectionErrors, RenameCollectionResponses, RequestRecoveryData, RequestRecoveryErrors, RequestRecoveryResponses, RequestVerificationData, RequestVerificationErrors, RequestVerificationResponses, ResetPasswordData, ResetPasswordErrors, ResetPasswordResponses, ReturnRecipeData, ReturnRecipeErrors, ReturnRecipeResponses, SaveDraftData, SaveDraftErrors, SaveDraftResponses, SignInData, SignInErrors, SignInResponses, SignOutData, SignOutErrors, SignOutResponses, StartRecipeData, StartRecipeErrors, StartRecipeResponses, SubmitDraftData, SubmitDraftErrors, SubmitDraftResponses, UpdateMeData, UpdateMeErrors, UpdateMeResponses, UploadPhotoData, UploadPhotoErrors, UploadPhotoResponses, VerifyEmailData, VerifyEmailErrors, VerifyEmailResponses, WithdrawDraftData, WithdrawDraftErrors, WithdrawDraftResponses } from './types.gen';
 
 export type Options<TData extends TDataShape = TDataShape, ThrowOnError extends boolean = boolean, TResponse = unknown> = Options2<TData, ThrowOnError, TResponse> & {
     /**
@@ -227,6 +227,97 @@ export const listSpecialties = <ThrowOnError extends boolean = false>(options?: 
  * Return the ingredients in use, for the filter.
  */
 export const listIngredients = <ThrowOnError extends boolean = false>(options?: Options<ListIngredientsData, ThrowOnError>): RequestResult<ListIngredientsResponses, ListIngredientsErrors, ThrowOnError> => (options?.client ?? client).get<ListIngredientsResponses, ListIngredientsErrors, ThrowOnError>({ url: '/api/v1/ingredients', ...options });
+
+/**
+ * Get Kept
+ *
+ * Tell where the person keeps this recipe.
+ */
+export const getKept = <ThrowOnError extends boolean = false>(options: Options<GetKeptData, ThrowOnError>): RequestResult<GetKeptResponses, GetKeptErrors, ThrowOnError> => (options.client ?? client).get<GetKeptResponses, GetKeptErrors, ThrowOnError>({ url: '/api/v1/me/kept/{slug}', ...options });
+
+/**
+ * List Favorites
+ *
+ * List the favorites.
+ */
+export const listFavorites = <ThrowOnError extends boolean = false>(options?: Options<ListFavoritesData, ThrowOnError>): RequestResult<ListFavoritesResponses, ListFavoritesErrors, ThrowOnError> => (options?.client ?? client).get<ListFavoritesResponses, ListFavoritesErrors, ThrowOnError>({ url: '/api/v1/me/favorites', ...options });
+
+/**
+ * Remove Favorite
+ *
+ * Stop keeping a recipe.
+ */
+export const removeFavorite = <ThrowOnError extends boolean = false>(options: Options<RemoveFavoriteData, ThrowOnError>): RequestResult<RemoveFavoriteResponses, RemoveFavoriteErrors, ThrowOnError> => (options.client ?? client).delete<RemoveFavoriteResponses, RemoveFavoriteErrors, ThrowOnError>({ url: '/api/v1/me/favorites/{slug}', ...options });
+
+/**
+ * Add Favorite
+ *
+ * Keep a recipe.
+ */
+export const addFavorite = <ThrowOnError extends boolean = false>(options: Options<AddFavoriteData, ThrowOnError>): RequestResult<AddFavoriteResponses, AddFavoriteErrors, ThrowOnError> => (options.client ?? client).put<AddFavoriteResponses, AddFavoriteErrors, ThrowOnError>({ url: '/api/v1/me/favorites/{slug}', ...options });
+
+/**
+ * List Collections
+ *
+ * List the collections.
+ */
+export const listCollections = <ThrowOnError extends boolean = false>(options?: Options<ListCollectionsData, ThrowOnError>): RequestResult<ListCollectionsResponses, ListCollectionsErrors, ThrowOnError> => (options?.client ?? client).get<ListCollectionsResponses, ListCollectionsErrors, ThrowOnError>({ url: '/api/v1/me/collections', ...options });
+
+/**
+ * Create Collection
+ *
+ * Start an empty collection.
+ */
+export const createCollection = <ThrowOnError extends boolean = false>(options: Options<CreateCollectionData, ThrowOnError>): RequestResult<CreateCollectionResponses, CreateCollectionErrors, ThrowOnError> => (options.client ?? client).post<CreateCollectionResponses, CreateCollectionErrors, ThrowOnError>({
+    url: '/api/v1/me/collections',
+    ...options,
+    headers: {
+        'Content-Type': 'application/json',
+        ...options.headers
+    }
+});
+
+/**
+ * Delete Collection
+ *
+ * Delete a collection. Its recipes stay in the atlas.
+ */
+export const deleteCollection = <ThrowOnError extends boolean = false>(options: Options<DeleteCollectionData, ThrowOnError>): RequestResult<DeleteCollectionResponses, DeleteCollectionErrors, ThrowOnError> => (options.client ?? client).delete<DeleteCollectionResponses, DeleteCollectionErrors, ThrowOnError>({ url: '/api/v1/me/collections/{collection_id}', ...options });
+
+/**
+ * Get Collection
+ *
+ * Return a collection with its recipes.
+ */
+export const getCollection = <ThrowOnError extends boolean = false>(options: Options<GetCollectionData, ThrowOnError>): RequestResult<GetCollectionResponses, GetCollectionErrors, ThrowOnError> => (options.client ?? client).get<GetCollectionResponses, GetCollectionErrors, ThrowOnError>({ url: '/api/v1/me/collections/{collection_id}', ...options });
+
+/**
+ * Rename Collection
+ *
+ * Rename a collection.
+ */
+export const renameCollection = <ThrowOnError extends boolean = false>(options: Options<RenameCollectionData, ThrowOnError>): RequestResult<RenameCollectionResponses, RenameCollectionErrors, ThrowOnError> => (options.client ?? client).patch<RenameCollectionResponses, RenameCollectionErrors, ThrowOnError>({
+    url: '/api/v1/me/collections/{collection_id}',
+    ...options,
+    headers: {
+        'Content-Type': 'application/json',
+        ...options.headers
+    }
+});
+
+/**
+ * Remove Recipe
+ *
+ * Take a recipe out of a collection.
+ */
+export const removeFromCollection = <ThrowOnError extends boolean = false>(options: Options<RemoveFromCollectionData, ThrowOnError>): RequestResult<RemoveFromCollectionResponses, RemoveFromCollectionErrors, ThrowOnError> => (options.client ?? client).delete<RemoveFromCollectionResponses, RemoveFromCollectionErrors, ThrowOnError>({ url: '/api/v1/me/collections/{collection_id}/recipes/{slug}', ...options });
+
+/**
+ * Add Recipe
+ *
+ * Put a recipe in a collection.
+ */
+export const addToCollection = <ThrowOnError extends boolean = false>(options: Options<AddToCollectionData, ThrowOnError>): RequestResult<AddToCollectionResponses, AddToCollectionErrors, ThrowOnError> => (options.client ?? client).put<AddToCollectionResponses, AddToCollectionErrors, ThrowOnError>({ url: '/api/v1/me/collections/{collection_id}/recipes/{slug}', ...options });
 
 /**
  * Upload Photo

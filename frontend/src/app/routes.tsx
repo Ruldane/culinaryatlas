@@ -12,6 +12,9 @@ import { ReviewsPage } from '@/pages/admin/ReviewsPage';
 import { AtlasPage } from '@/pages/atlas/AtlasPage';
 import { CountryPage } from '@/pages/atlas/CountryPage';
 import { HomePage } from '@/pages/HomePage';
+import { KitchenPage } from '@/pages/KitchenPage';
+import { CollectionPage } from '@/pages/library/CollectionPage';
+import { SavedPage } from '@/pages/library/SavedPage';
 import { NotFoundPage } from '@/pages/NotFoundPage';
 import { CookingPage } from '@/pages/recipes/CookingPage';
 import { RecipePage } from '@/pages/recipes/RecipePage';
@@ -41,6 +44,9 @@ export const routes: RouteObject[] = [
       { path: '/resend', element: <EmailRequestPage key="resend" kind="resend" /> },
       { path: '/account', element: <AccountPage /> },
       { path: '/cooks/:handle', element: <CookPage /> },
+      { path: '/kitchen', element: <KitchenPage /> },
+      { path: '/saved', element: <SavedPage /> },
+      { path: '/saved/:id', element: <CollectionPage /> },
       { path: '/studio', element: <StudioPage /> },
       { path: '/studio/:id', element: <DraftPage /> },
       { path: '/studio/:id/preview', element: <PreviewPage /> },

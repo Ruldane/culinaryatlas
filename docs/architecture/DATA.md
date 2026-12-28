@@ -47,8 +47,8 @@ A conversation must enforce membership and block/recipient-policy checks on ever
 | recipe_drafts | recipe_id, content (JSON), revision, status, note, media_id, submitted_version_id; the only words that a cook can change |
 | recipe_reviews | recipe_id, title, reviewer_id, decision, note; kept when the recipe is deleted |
 | favorites | user_id, recipe_id unique pair |
-| collections | user_id, name, visibility |
-| collection_items | collection_id, recipe_id, position, unique pair |
+| collections | user_id, name unique for its owner; always private |
+| collection_items | collection_id, recipe_id unique pair, created_at |
 
 Draft changes must not silently overwrite a published version. Publishing is transactional; readers see the previously published revision until the new one passes validation. A derivative recipe stores the parent revision and appropriate attribution.
 

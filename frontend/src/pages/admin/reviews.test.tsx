@@ -89,7 +89,7 @@ test.each([
   renderApp('/recipes/chicken-tagine');
 
   expect(await screen.findByRole('link', { name: 'Bob' })).toHaveAttribute('href', '/cooks/bob');
-  await screen.findByRole('link', { name: 'Studio' });
+  await screen.findByRole('link', { name: 'My kitchen' });
   for (const name of seen) expect(screen.getByText(name)).toBeInTheDocument();
   for (const name of hidden) expect(screen.queryByText(name)).not.toBeInTheDocument();
 });

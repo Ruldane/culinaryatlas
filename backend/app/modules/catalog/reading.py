@@ -8,12 +8,18 @@ from sqlalchemy.orm import Session
 from app.core.errors import ApiError
 from app.modules.accounts.models import Profile, User
 from app.modules.catalog.models import Recipe, RecipeVersion
-from app.modules.catalog.schemas import AuthorName, RecipeDetail
+from app.modules.catalog.schemas import AuthorName, RecipeDetail, RecipeSummary
 
 
 def is_public() -> ColumnElement[bool]:
     """Tell which recipes everyone may see. Every public query must use it."""
     return and_(Recipe.published_version_id.is_not(None), Recipe.retracted_at.is_(None))
+
+
+def summarize(slug: str, version: RecipeVersion) -> RecipeSummary:
+    """Return what the lists show of a recipe."""
+    fields = {name: getattr(version, name) for name in RecipeSummary.model_fields if name != "slug"}
+    return RecipeSummary.model_validate(fields | {"slug": slug})
 
 
 def get_recipe(db: Session, slug: str) -> RecipeDetail:

@@ -4,6 +4,7 @@ import { describeProblem } from '@/components/forms/problems';
 import { Notice } from '@/components/ui/Notice';
 import { PageTitle } from '@/components/ui/PageTitle';
 import { Waiting } from '@/components/ui/Waiting';
+import { KeepRecipe } from '@/features/library/KeepRecipe';
 import { RecipeArticle } from '@/features/recipes/RecipeArticle';
 import { useRecipe } from '@/features/recipes/useRecipe';
 import { RecipeTools } from '@/features/studio/RecipeTools';
@@ -25,9 +26,12 @@ export function RecipePage() {
         key={recipe.slug}
         recipe={recipe}
         actions={(search) => (
-          <Link className="button" to={{ pathname: `/recipes/${recipe.slug}/cook`, search }}>
-            {t('cook.start')}
-          </Link>
+          <>
+            <Link className="button" to={{ pathname: `/recipes/${recipe.slug}/cook`, search }}>
+              {t('cook.start')}
+            </Link>
+            <KeepRecipe slug={recipe.slug} />
+          </>
         )}
       />
       <RecipeTools recipe={recipe} />
