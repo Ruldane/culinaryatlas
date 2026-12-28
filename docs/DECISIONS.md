@@ -28,7 +28,7 @@ The owner approved ADR 001 to 017 on 2026-12-28, with the amendments below, and 
 - **004:** assistant runs execute in the worker and the API relays progress; one general `outbox` table.
 - **005:** SeaweedFS (Apache 2.0) replaces MinIO, whose repository is archived and whose Docker Hub image is gone. Added in Phase 1.
 - **006:** database tables for scoped API tokens and email tokens. The MCP server stays local over stdio, where the SDK applies no token check, so its credential comes from its environment.
-- **008:** provider choice, embedding model and budget are decided in Phase 2. Until then only fakes run.
+- **008:** Anthropic generates text; an open-source embedding model runs on our own infrastructure (owner's choice, 2026-12-28). Phase 2 compares multilingual models on real recipes to pick the exact one, and sets the Anthropic budget. Until then only fakes run.
 - **011:** saffron is a fill, never text; a darker border outlines controls.
 - **012, 013:** administrator approval before publication and closed registration until F17 is delivered; saved exclusions move to Phase 2.
 - **Versions:** TypeScript 6.0 and ESLint 9, because typescript-eslint stops below TypeScript 6.1 and eslint-plugin-jsx-a11y stops at ESLint 9. Review when both support newer releases.
@@ -47,7 +47,7 @@ The owner approved ADR 001 to 017 on 2026-12-28, with the amendments below, and 
 
 - (Before launch) Product/brand name and final visual identity.
 - (Phase 1) Initial corpus countries, recipe counts, available licensed datasets and partner permissions.
-- (Phase 2) AI provider, embedding model, budget and evaluation benchmarks.
+- (Phase 2) Anthropic budget, exact open-source embedding model and evaluation benchmarks.
 - (Before launch) Opening of registration, production region and hosting.
 - (Phase 3) Exact messaging opt-in policy and retention.
 

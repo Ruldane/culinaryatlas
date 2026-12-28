@@ -11,7 +11,7 @@
 | Database | PostgreSQL, pgvector, full-text search, trigram indexes |
 | Background jobs | Celery + Redis (queue and cache namespaces separated) |
 | Media | S3-compatible storage, SeaweedFS locally (from Phase 1, ADR 005) |
-| AI | Typed provider interfaces, OpenAI/Anthropic option, configurable embedding adapter |
+| AI | Typed provider interfaces, Anthropic for generation, self-hosted open-source embedding model (ADR 008) |
 | MCP | Python MCP SDK, separate entry point and transport |
 | Test | pytest, HTTPX, React Testing Library, Vitest, MSW, Playwright, axe |
 | Quality | Ruff, mypy or Pyright, ESLint, TypeScript checks, Prettier, line-size check |

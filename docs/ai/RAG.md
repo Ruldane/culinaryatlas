@@ -76,7 +76,7 @@ Validate output against Pydantic schemas; allow a single bounded repair attempt,
 
 ## Embeddings and providers
 
-Define EmbeddingProvider and GenerationProvider independently. Claude or another generation provider need not offer embeddings. Use a configured local multilingual embedding model or approved embedding API; pin embedding dimension/model per index. Fake deterministic embeddings are for pipeline tests only, not retrieval-quality claims.
+Define EmbeddingProvider and GenerationProvider independently. Anthropic is the generation provider. Embeddings come from an open-source multilingual model that we run ourselves, chosen by benchmark in Phase 2; pin embedding dimension/model per index. Fake deterministic embeddings are for pipeline tests only, not retrieval-quality claims.
 
 Re-embedding rebuilds a new versioned index with resumable jobs. Switch active index only after checks; retain rollback option. Compare relevance, cost and latency before choosing model/provider.
 
