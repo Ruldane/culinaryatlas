@@ -22,6 +22,7 @@ export const recipes = {
   'recipe.credits.by': 'By {attribution}, under the license',
   'recipe.credits.version': 'Version {revision}, read on {date}.',
 
+  'time.seconds': '{seconds} s',
   'time.minutes': '{minutes} min',
   'time.hours': '{hours} h',
   'time.both': '{hours} h {minutes} min',

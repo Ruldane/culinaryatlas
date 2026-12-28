@@ -1,0 +1,18 @@
+.timer {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-3) var(--space-4);
+}
+
+.left {
+  font-family: var(--font-display);
+  font-size: var(--text-title);
+  line-height: 1;
+  font-variant-numeric: tabular-nums;
+}
+
+.timer button {
+  min-block-size: 3.25rem;
+  padding-inline: var(--space-5);
+}

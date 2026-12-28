@@ -1,6 +1,6 @@
 import { describe, expect, test } from 'vitest';
 
-import { formatMinutes, formatQuantity } from './quantity';
+import { formatDuration, formatMinutes, formatQuantity } from './quantity';
 
 const line = (quantity: string | null, unit: string | null = null, max: string | null = null) => ({
   quantity,
@@ -61,4 +61,13 @@ test.each([
   [960, '16 h'],
 ])('%d minutes read %s', (minutes, text) => {
   expect(formatMinutes(minutes)).toBe(text);
+});
+
+test.each([
+  [45, '45 s'],
+  [90, '1 min 30 s'],
+  [600, '10 min'],
+  [5400, '1 h 30 min'],
+])('a timer of %d seconds reads %s', (seconds, text) => {
+  expect(formatDuration(seconds)).toBe(text);
 });

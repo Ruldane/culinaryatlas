@@ -28,7 +28,8 @@ a {
   text-underline-offset: 0.2em;
 }
 
-button {
+button,
+.button {
   min-block-size: 2.75rem;
   padding: var(--space-2) var(--space-4);
   border: 2px solid var(--color-ink);
@@ -40,13 +41,30 @@ button {
   transition: opacity var(--duration-feedback);
 }
 
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+}
+
 button.quiet {
   background: transparent;
   color: var(--color-ink);
 }
 
-button:hover {
+button:hover,
+.button:hover {
   opacity: 0.88;
+}
+
+.visually-hidden {
+  position: absolute;
+  inline-size: 1px;
+  block-size: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
 }
 
 :focus-visible {

@@ -1,0 +1,165 @@
+.page {
+  display: grid;
+  grid-template-rows: auto auto auto 1fr auto auto;
+  min-block-size: 100dvb;
+
+  outline: none;
+}
+
+/* The bar of timers holds two places, and is often empty. */
+.page > * {
+  min-inline-size: 0;
+}
+
+.header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: var(--space-2) var(--space-5);
+  padding: var(--space-4) var(--page-gutter);
+}
+
+.header a {
+  padding-block: var(--space-2);
+}
+
+.header h1 {
+  margin: 0;
+  font-size: var(--text-lead);
+}
+
+.ingredients {
+  padding-inline: var(--page-gutter);
+}
+
+.ingredients summary {
+  inline-size: fit-content;
+  padding-block: var(--space-3);
+  font-weight: 650;
+  cursor: pointer;
+}
+
+.stage {
+  display: grid;
+  align-content: center;
+  gap: var(--space-5);
+  padding: var(--space-5) var(--page-gutter);
+}
+
+.step {
+  display: grid;
+  gap: var(--space-3) var(--space-6);
+}
+
+.step h2 {
+  margin: 0;
+  color: var(--color-accent);
+  font-size: clamp(5rem, 2rem + 14vw, 15rem);
+  line-height: 0.8;
+}
+
+.step h2.done {
+  max-inline-size: 9ch;
+  color: var(--color-ink);
+  font-size: var(--text-hero);
+  line-height: 0.95;
+}
+
+.step p {
+  max-inline-size: 24ch;
+  margin: 0;
+  font-size: clamp(1.75rem, 1.1rem + 2.8vw, 3.75rem);
+  line-height: 1.2;
+  text-wrap: pretty;
+}
+
+.plate {
+  justify-self: end;
+  inline-size: min(70vw, 26rem);
+}
+
+/* Always within reach of a thumb. */
+.controls {
+  position: sticky;
+  inset-block-end: 0;
+  display: grid;
+  grid-template-columns: 1fr auto 2fr;
+  align-items: center;
+  gap: var(--space-3) var(--space-4);
+  padding: 0 var(--page-gutter) var(--space-4);
+  background: var(--color-background);
+}
+
+.controls p {
+  margin: 0;
+  color: var(--color-muted);
+}
+
+.controls button,
+.controls a {
+  min-block-size: 4.5rem;
+  font-size: var(--text-lead);
+}
+
+.controls [aria-disabled='true'] {
+  opacity: 0.4;
+  cursor: default;
+}
+
+.controls progress {
+  grid-column: 1 / -1;
+  inline-size: 100%;
+  block-size: 0.5rem;
+  border: 0;
+  appearance: none;
+  background: var(--color-border);
+}
+
+.controls progress::-webkit-progress-bar {
+  background: var(--color-border);
+}
+
+.controls progress::-webkit-progress-value {
+  background: var(--color-accent);
+}
+
+.controls progress::-moz-progress-bar {
+  background: var(--color-accent);
+}
+
+.help {
+  margin: 0;
+  padding: 0 var(--page-gutter) var(--space-3);
+  color: var(--color-muted);
+  font-size: var(--text-small);
+}
+
+@media (max-width: 30rem) {
+  .controls {
+    grid-template-columns: 1fr 1.4fr;
+  }
+
+  .controls p {
+    display: none;
+  }
+}
+
+/* Arrow keys help nobody on a phone. */
+@media (hover: none) {
+  .help {
+    display: none;
+  }
+}
+
+@media (min-width: 52rem) {
+  .stage:has(.plate) {
+    grid-template-columns: 7fr 5fr;
+    align-items: center;
+  }
+
+  .step:not(:has(.done)) {
+    grid-template-columns: auto 1fr;
+    align-items: start;
+  }
+}

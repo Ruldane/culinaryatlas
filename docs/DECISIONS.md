@@ -55,6 +55,8 @@ Details and reasons are in the [Phase 1 plan](delivery/PHASE-1-PLAN.md).
 - **030:** atlas drawn as SVG from Natural Earth shapes, beside an equivalent list.
 - **Terms:** cuisines, regions and specialties share one table, `terms`, with a kind. They are stored, searched and linked in the same way, and the API still has one address for each.
 - **Close spellings:** the search only uses them when no recipe has the exact words, and the page says so. Otherwise "soup" would also bring "sour cream".
+- **Quantities:** the page scales them, not the AI. Weights and volumes are rounded as a kitchen scale reads, spoons and pieces use fractions, and a line without a quantity never changes. Cooking times are never scaled, and the page says so.
+- **Timers:** a timer stores when it ends, not how many seconds went by, because browsers slow down hidden pages. Timers live in the tab (`sessionStorage`) and survive a reload. A closed tab cannot ring.
 - **Samples:** `backend/app/samples` holds recipes written by an AI for development and tests. They carry that label, and the command that loads them refuses production.
 - **Forms:** the account forms use native validation and the errors of the API, so React Hook Form and Zod wait for the recipe editor (slice 6), whose lists need them.
 - **Corpus:** twelve countries from the Wikibooks Cookbook (CC BY-SA 4.0), plus the owner's own recipes.

@@ -1,0 +1,78 @@
+.scale {
+  margin-block-end: var(--space-4);
+}
+
+.servings,
+.multiples {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-2) var(--space-3);
+}
+
+.multiples {
+  gap: var(--space-2) var(--space-4);
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+.multiples legend {
+  padding: 0;
+  font-weight: 650;
+}
+
+.multiples label {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  min-block-size: 2.75rem;
+  cursor: pointer;
+}
+
+.multiples input {
+  inline-size: 1.25rem;
+  block-size: 1.25rem;
+  margin: 0;
+  accent-color: var(--color-ink);
+}
+
+.servings > span {
+  font-weight: 650;
+}
+
+.servings button {
+  inline-size: 2.75rem;
+  padding: 0;
+  font-size: var(--text-lead);
+  line-height: 1;
+}
+
+.servings button[aria-disabled='true'] {
+  opacity: 0.5;
+  cursor: default;
+}
+
+.servings output {
+  min-inline-size: 2ch;
+  font-family: var(--font-display);
+  font-size: var(--text-title);
+  line-height: 1;
+  text-align: center;
+}
+
+.servings .reset {
+  inline-size: auto;
+  border: 0;
+  background: none;
+  color: var(--color-ink);
+  font-size: var(--text-small);
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+
+.note {
+  margin-block: var(--space-2) 0;
+  color: var(--color-muted);
+  font-size: var(--text-small);
+}

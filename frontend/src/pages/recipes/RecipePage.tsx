@@ -1,4 +1,4 @@
-import { useParams } from 'react-router';
+import { Link, useParams } from 'react-router';
 
 import { describeProblem } from '@/components/forms/problems';
 import { Notice } from '@/components/ui/Notice';
@@ -7,7 +7,10 @@ import { Waiting } from '@/components/ui/Waiting';
 import { CountryPlate } from '@/features/atlas/CountryPlate';
 import { IngredientList } from '@/features/recipes/IngredientList';
 import { Credits, OriginLabel } from '@/features/recipes/Provenance';
+import { formatDuration } from '@/features/recipes/quantity';
 import { RecipeFacts } from '@/features/recipes/RecipeFacts';
+import { ScaleControl } from '@/features/recipes/ScaleControl';
+import { useScale } from '@/features/recipes/scaling';
 import { useRecipe } from '@/features/recipes/useRecipe';
 import { t } from '@/i18n';
 import { ApiFailure, type RecipeDetail } from '@/lib/api';
@@ -26,6 +29,7 @@ export function RecipePage() {
 }
 
 function Recipe({ recipe }: { recipe: RecipeDetail }) {
+  const { servings, factor, search, setScale } = useScale(recipe.servings);
   return (
     <article className={styles.recipe}>
       <PageTitle>{recipe.title}</PageTitle>
@@ -38,6 +42,9 @@ function Recipe({ recipe }: { recipe: RecipeDetail }) {
           <p className={styles.description}>{recipe.description}</p>
           <RecipeFacts recipe={recipe} />
           <OriginLabel recipe={recipe} />
+          <Link className="button" to={{ pathname: `/recipes/${recipe.slug}/cook`, search }}>
+            {t('cook.start')}
+          </Link>
         </div>
         <CountryPlate
           className={styles.plate}
@@ -48,7 +55,13 @@ function Recipe({ recipe }: { recipe: RecipeDetail }) {
       <div className={styles.body}>
         <section className={styles.ingredients} aria-labelledby="ingredients-title">
           <h2 id="ingredients-title">{t('recipe.ingredients')}</h2>
-          <IngredientList items={recipe.ingredients} />
+          <ScaleControl
+            written={recipe.servings}
+            servings={servings}
+            factor={factor}
+            onChange={setScale}
+          />
+          <IngredientList items={recipe.ingredients} factor={factor} />
         </section>
         <section aria-labelledby="method-title">
           <h2 id="method-title">{t('recipe.method')}</h2>
@@ -56,6 +69,9 @@ function Recipe({ recipe }: { recipe: RecipeDetail }) {
             {recipe.steps.map((step) => (
               <li key={step.instruction}>
                 <p>{step.instruction}</p>
+                {step.duration_seconds !== null && (
+                  <small>{t('timer.set', { time: formatDuration(step.duration_seconds) })}</small>
+                )}
               </li>
             ))}
           </ol>

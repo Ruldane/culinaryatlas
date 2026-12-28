@@ -82,3 +82,11 @@ export function formatMinutes(total: number): string {
   if (hours === 0) return t('time.minutes', { minutes });
   return minutes === 0 ? t('time.hours', { hours }) : t('time.both', { hours, minutes });
 }
+
+/** Length of a timer. Whole minutes need no seconds. */
+export function formatDuration(seconds: number): string {
+  const minutes = Math.floor(seconds / 60);
+  if (seconds % 60 === 0) return formatMinutes(minutes);
+  const rest = t('time.seconds', { seconds: seconds % 60 });
+  return minutes === 0 ? rest : `${formatMinutes(minutes)} ${rest}`;
+}

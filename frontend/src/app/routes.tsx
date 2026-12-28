@@ -11,6 +11,7 @@ import { AtlasPage } from '@/pages/atlas/AtlasPage';
 import { CountryPage } from '@/pages/atlas/CountryPage';
 import { HomePage } from '@/pages/HomePage';
 import { NotFoundPage } from '@/pages/NotFoundPage';
+import { CookingPage } from '@/pages/recipes/CookingPage';
 import { RecipePage } from '@/pages/recipes/RecipePage';
 import { RecipesPage } from '@/pages/recipes/RecipesPage';
 
@@ -39,4 +40,6 @@ export const routes: RouteObject[] = [
       { path: '*', element: <NotFoundPage /> },
     ],
   },
+  // Outside the layout: in the kitchen, only the step matters.
+  { path: '/recipes/:slug/cook', element: <CookingPage />, errorElement: <RouteError /> },
 ];
