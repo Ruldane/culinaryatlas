@@ -13,10 +13,13 @@ from app.api.v1 import (
     media,
     messages,
     moderation,
+    pantry,
+    planning,
     profiles,
     recipes,
     reviews,
     studio,
+    suggestions,
     tokens,
 )
 from app.api.v1.dependencies import check_origin
@@ -38,6 +41,9 @@ router.include_router(messages.router)
 router.include_router(moderation.router)
 router.include_router(moderation.admin_router)
 router.include_router(household.router)
+router.include_router(pantry.router)
+router.include_router(planning.router)
+router.include_router(suggestions.router)
 router.include_router(imports.router)
 router.include_router(library.router)
 router.include_router(media.router)

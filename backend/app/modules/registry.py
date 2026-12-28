@@ -13,6 +13,7 @@ from app.modules.messaging import models as messaging
 from app.modules.moderation import models as moderation
 from app.modules.notifications import models as notifications
 from app.modules.outbox import models as outbox
+from app.modules.planning import models as planning
 from app.modules.studio import models as studio
 
 __all__ = [
@@ -28,6 +29,7 @@ __all__ = [
     "moderation",
     "notifications",
     "outbox",
+    "planning",
     "retrieval",
     "studio",
 ]

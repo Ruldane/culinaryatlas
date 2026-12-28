@@ -8,17 +8,30 @@ import { FACTORS, MOST_SERVINGS, type Scale } from './scaling';
 interface ScaleControlProps extends Scale {
   /** Servings of the recipe as written. */
   written: number | null;
+  /** People at the table of the reader, when they said it. */
+  household?: number | null;
   onChange: (scale: Scale) => void;
 }
 
 /** Choose the servings, or a multiple when the recipe does not say how many it serves. */
-export function ScaleControl({ written, servings, factor, onChange }: ScaleControlProps) {
+export function ScaleControl({
+  written,
+  servings,
+  factor,
+  household,
+  onChange,
+}: ScaleControlProps) {
   return (
     <div className={styles.scale}>
       {written === null || servings === null ? (
         <Multiples factor={factor} onChange={onChange} />
       ) : (
-        <Servings written={written} servings={servings} onChange={onChange} />
+        <Servings
+          written={written}
+          servings={servings}
+          household={household ?? written}
+          onChange={onChange}
+        />
       )}
       {factor !== 1 && <p className={styles.note}>{t('scale.times')}</p>}
     </div>
@@ -28,10 +41,11 @@ export function ScaleControl({ written, servings, factor, onChange }: ScaleContr
 interface ServingsProps {
   written: number;
   servings: number;
+  household: number;
   onChange: (scale: Scale) => void;
 }
 
-function Servings({ written, servings, onChange }: ServingsProps) {
+function Servings({ written, servings, household, onChange }: ServingsProps) {
   const id = useId();
   const change = (wanted: number) => {
     onChange({ servings: wanted, factor: wanted / written });
@@ -73,6 +87,17 @@ function Servings({ written, servings, onChange }: ServingsProps) {
           }}
         >
           {t('scale.reset', { servings: written })}
+        </button>
+      )}
+      {household !== servings && household !== written && (
+        <button
+          type="button"
+          className={styles.reset}
+          onClick={() => {
+            change(household);
+          }}
+        >
+          {t('scale.household', { servings: household })}
         </button>
       )}
     </div>

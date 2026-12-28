@@ -21,23 +21,6 @@ export type LineValues = Record<'quantity' | 'unit' | 'name' | 'note' | 'section
 export const EMPTY_LINE: LineValues = { quantity: '', unit: '', name: '', note: '', section: '' };
 export const EMPTY_STEP = { instruction: '', minutes: '' };
 
-export const UNITS = [
-  'g',
-  'kg',
-  'ml',
-  'l',
-  'tsp',
-  'tbsp',
-  'cup',
-  'oz',
-  'lb',
-  'clove',
-  'slice',
-  'sprig',
-  'bunch',
-  'can',
-] as const;
-
 function write(value: number | null | undefined): string {
   return value ? String(value) : '';
 }

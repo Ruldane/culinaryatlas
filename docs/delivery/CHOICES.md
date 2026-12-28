@@ -93,3 +93,14 @@ How it works, its safety rules and its settings are in [ASSISTANT](../ai/ASSISTA
 - An administrator can change nothing, hide, or close the account. The author reads the reason, but not who decided or who reported. The author can answer once, and an administrator can undo any decision.
 - A closed account cannot sign in, so its owner cannot answer on the site. The recipes of a closed account stay until an administrator hides them.
 - Nobody can close the account of an administrator from the site.
+
+## Pantry, meals and shopping (F18, F19, F20, F25)
+
+- The date of an item is the one that the person reads on the package. After it, the item is marked and no longer counts for meals or shopping. The site never says that food is good or bad.
+- The same thing with the same unit and date is one line, whose quantity grows.
+- Meals are planned by day, with four slots. The servings start from the size of the household.
+- A shopping list adds only the same words: shallots are not bought as onions. Weights, volumes and counts stay on separate lines, because no density is invented.
+- A cup is 240 ml and an ounce 28.35 g. In a range such as "2 to 3", the larger number is bought. What is counted is rounded up.
+- Salt, pepper, oil and sugar, and what the pantry seems to have, go under "Check at home first". Water is never on the list.
+- A plan never changes the pantry. What was bought goes there when the person asks.
+- Suggestions are not personal until the person agrees. They compare countries, ingredients and followed cooks, with a reason for each recipe. No model takes part.

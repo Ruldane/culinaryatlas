@@ -11,7 +11,7 @@ from app.ai.retrieval.search import Limits, search
 from app.ai.schemas.outputs import Answer, Understood
 from app.ai.schemas.results import Suggestion
 from app.infrastructure.embeddings import Embedder
-from app.modules.catalog.matching import compare, find_matches
+from app.modules.catalog.matching import Kitchen, compare, find_matches
 from app.modules.catalog.models import Recipe, RecipeVersion
 from app.modules.catalog.reading import is_public
 from app.modules.catalog.schemas import RecipeDetail
@@ -66,7 +66,7 @@ def describe_evidence(
             "method": method[:METHOD_LENGTH],
         }
         if have:
-            match = compare(have, recipe.slug, version)
+            match = compare(Kitchen(have), recipe.slug, version)
             entry |= {"have": match.have, "missing": match.missing}
         evidence.append(entry)
     return evidence

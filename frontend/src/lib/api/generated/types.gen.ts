@@ -108,6 +108,13 @@ export type Approval = {
 };
 
 /**
+ * AtHome
+ *
+ * Why an item is probably not worth buying.
+ */
+export type AtHome = 'pantry' | 'staple';
+
+/**
  * AuthorName
  *
  * The cook who wrote a recipe on this site.
@@ -1003,6 +1010,72 @@ export type InvitationSummary = {
 };
 
 /**
+ * Item
+ *
+ * One line of a list.
+ */
+export type Item = {
+    /**
+     * Id
+     */
+    id: string;
+    /**
+     * Name
+     */
+    name: string;
+    /**
+     * Quantity
+     */
+    quantity: string | null;
+    /**
+     * Unit
+     */
+    unit: string | null;
+    /**
+     * Sources
+     *
+     * Recipes that ask for it.
+     */
+    sources: Array<string>;
+    /**
+     * Probably there already: to check, not to buy.
+     */
+    at_home: AtHome | null;
+    /**
+     * Bought
+     */
+    bought: boolean;
+};
+
+/**
+ * ItemChange
+ *
+ * The fields to change. Those left out stay as they are.
+ */
+export type ItemChange = {
+    /**
+     * Name
+     */
+    name?: string;
+    /**
+     * Quantity
+     */
+    quantity?: number | string | null;
+    /**
+     * Unit
+     */
+    unit?: 'g' | 'kg' | 'ml' | 'l' | 'tsp' | 'tbsp' | 'cup' | 'oz' | 'lb' | 'clove' | 'slice' | 'sprig' | 'bunch' | 'can' | null;
+    /**
+     * Bought
+     */
+    bought?: boolean;
+    /**
+     * At Home
+     */
+    at_home?: null;
+};
+
+/**
  * KeptRecipes
  *
  * One page of kept recipes, the last added first.
@@ -1051,6 +1124,46 @@ export type LinkToken = {
      * Token
      */
     token: string;
+};
+
+/**
+ * ListOfLists
+ *
+ * The lists of a person, the latest first.
+ */
+export type ListOfLists = {
+    /**
+     * Items
+     */
+    items: Array<ListSummary>;
+};
+
+/**
+ * ListSummary
+ *
+ * A list among the others.
+ */
+export type ListSummary = {
+    /**
+     * Id
+     */
+    id: string;
+    /**
+     * Name
+     */
+    name: string;
+    /**
+     * Created At
+     */
+    created_at: string;
+    /**
+     * Left
+     */
+    left: number;
+    /**
+     * Bought
+     */
+    bought: number;
 };
 
 /**
@@ -1132,6 +1245,59 @@ export type Me = {
      * Role
      */
     role: 'member' | 'administrator';
+};
+
+/**
+ * Meal
+ *
+ * A recipe on a day. Its recipe is null when it is no longer public.
+ */
+export type Meal = {
+    /**
+     * Id
+     */
+    id: string;
+    /**
+     * Day
+     */
+    day: string;
+    slot: Slot;
+    /**
+     * Servings
+     *
+     * Null: the recipe does not say how many it serves.
+     */
+    servings: number | null;
+    recipe: RecipeSummary | null;
+};
+
+/**
+ * MealChange
+ *
+ * The fields to change. Those left out stay as they are.
+ */
+export type MealChange = {
+    /**
+     * Day
+     */
+    day?: string;
+    slot?: Slot;
+    /**
+     * Servings
+     */
+    servings?: number;
+};
+
+/**
+ * MealPlan
+ *
+ * The meals of a period, in order.
+ */
+export type MealPlan = {
+    /**
+     * Items
+     */
+    items: Array<Meal>;
 };
 
 /**
@@ -1235,6 +1401,95 @@ export type NewInvitation = {
      * Link
      */
     link: string;
+};
+
+/**
+ * NewItem
+ *
+ * A line to add by hand.
+ */
+export type NewItem = {
+    /**
+     * Quantity
+     */
+    quantity?: number | string | null;
+    /**
+     * Unit
+     */
+    unit?: 'g' | 'kg' | 'ml' | 'l' | 'tsp' | 'tbsp' | 'cup' | 'oz' | 'lb' | 'clove' | 'slice' | 'sprig' | 'bunch' | 'can' | null;
+    /**
+     * Name
+     */
+    name: string;
+};
+
+/**
+ * NewList
+ *
+ * An empty list, or a new name.
+ */
+export type NewList = {
+    /**
+     * Name
+     */
+    name: string;
+};
+
+/**
+ * NewMeal
+ *
+ * A recipe to cook. Without `servings`, the size of the household is used.
+ */
+export type NewMeal = {
+    /**
+     * Slug
+     */
+    slug: string;
+    /**
+     * Day
+     */
+    day: string;
+    slot: Slot;
+    /**
+     * Servings
+     */
+    servings?: number | null;
+};
+
+/**
+ * NewPantryItem
+ *
+ * Something at home. The date is the one that the person read on it.
+ */
+export type NewPantryItem = {
+    /**
+     * Quantity
+     */
+    quantity?: number | string | null;
+    /**
+     * Unit
+     */
+    unit?: 'g' | 'kg' | 'ml' | 'l' | 'tsp' | 'tbsp' | 'cup' | 'oz' | 'lb' | 'clove' | 'slice' | 'sprig' | 'bunch' | 'can' | null;
+    /**
+     * Name
+     */
+    name: string;
+    /**
+     * Expires On
+     */
+    expires_on?: string | null;
+};
+
+/**
+ * NewPantryItems
+ *
+ * Things to add at once. What is there already grows.
+ */
+export type NewPantryItems = {
+    /**
+     * Items
+     */
+    items: Array<NewPantryItem>;
 };
 
 /**
@@ -1439,6 +1694,96 @@ export type OwnRecipeList = {
 };
 
 /**
+ * Pantry
+ *
+ * What is at home, what must be used first at the top.
+ */
+export type Pantry = {
+    /**
+     * Items
+     */
+    items: Array<PantryEntry>;
+};
+
+/**
+ * PantryChange
+ *
+ * The fields to change. Those left out stay as they are.
+ */
+export type PantryChange = {
+    /**
+     * Name
+     */
+    name?: string;
+    /**
+     * Quantity
+     */
+    quantity?: number | string | null;
+    /**
+     * Unit
+     */
+    unit?: 'g' | 'kg' | 'ml' | 'l' | 'tsp' | 'tbsp' | 'cup' | 'oz' | 'lb' | 'clove' | 'slice' | 'sprig' | 'bunch' | 'can' | null;
+    /**
+     * Expires On
+     */
+    expires_on?: string | null;
+};
+
+/**
+ * PantryEntry
+ *
+ * Something at home.
+ */
+export type PantryEntry = {
+    /**
+     * Id
+     */
+    id: string;
+    /**
+     * Name
+     */
+    name: string;
+    /**
+     * Quantity
+     */
+    quantity: string | null;
+    /**
+     * Unit
+     */
+    unit: string | null;
+    /**
+     * Expires On
+     */
+    expires_on: string | null;
+};
+
+/**
+ * PantryMatches
+ *
+ * What can be cooked now, the best matches first.
+ */
+export type PantryMatches = {
+    /**
+     * Items
+     */
+    items: Array<Match>;
+    /**
+     * Past Date
+     *
+     * Not counted: the date written on them is over.
+     */
+    past_date: Array<string>;
+    /**
+     * Left Out Groups
+     */
+    left_out_groups: Array<FoodGroup>;
+    /**
+     * Left Out Foods
+     */
+    left_out_foods: Array<string>;
+};
+
+/**
  * ParentRecipe
  *
  * The recipe that this one adapts.
@@ -1523,6 +1868,30 @@ export type PhotoLink = {
 };
 
 /**
+ * PlanToBuy
+ *
+ * Turn the meals of a period into a list.
+ */
+export type PlanToBuy = {
+    /**
+     * Start
+     */
+    start: string;
+    /**
+     * End
+     */
+    end: string;
+    /**
+     * Name
+     */
+    name?: string | null;
+    /**
+     * Use Pantry
+     */
+    use_pantry?: boolean;
+};
+
+/**
  * Preferences
  *
  * What the person confirmed. An empty list of appliances means that nothing was said.
@@ -1544,6 +1913,12 @@ export type Preferences = {
      * Appliances
      */
     appliances: Array<Appliance>;
+    /**
+     * Personal Suggestions
+     *
+     * True: what the person keeps, likes and follows may choose suggestions.
+     */
+    personal_suggestions: boolean;
 };
 
 /**
@@ -1568,6 +1943,10 @@ export type PreferencesChange = {
      * Appliances
      */
     appliances?: Array<Appliance>;
+    /**
+     * Personal Suggestions
+     */
+    personal_suggestions?: boolean;
 };
 
 /**
@@ -1991,7 +2370,7 @@ export type RunAnswer = {
     /**
      * Recipes
      */
-    recipes: Array<SuggestedRecipe>;
+    recipes: Array<AppAiOrchestrationReadingSuggestedRecipe>;
     /**
      * A recipe written by AI. It is not public.
      */
@@ -2080,6 +2459,37 @@ export type SessionState = {
 };
 
 /**
+ * Shopping
+ *
+ * A list with its lines.
+ */
+export type Shopping = {
+    /**
+     * Id
+     */
+    id: string;
+    /**
+     * Name
+     */
+    name: string;
+    /**
+     * Created At
+     */
+    created_at: string;
+    /**
+     * Items
+     */
+    items: Array<Item>;
+};
+
+/**
+ * Slot
+ *
+ * The meals of a day, in their order.
+ */
+export type Slot = 'breakfast' | 'lunch' | 'dinner' | 'snack';
+
+/**
  * SourceCredit
  *
  * Credits of an imported recipe.
@@ -2148,16 +2558,39 @@ export type Submission = {
 };
 
 /**
- * SuggestedRecipe
+ * SuggestionReason
  *
- * A recipe of the atlas. `why` is empty when no model wrote it.
+ * Why a recipe is here. "because" is the title of a recipe that the person kept.
  */
-export type SuggestedRecipe = {
-    recipe: RecipeSummary;
+export type SuggestionReason = {
     /**
-     * Why
+     * Kind
      */
-    why: string;
+    kind: 'country' | 'food' | 'cook' | 'new';
+    /**
+     * Name
+     */
+    name?: string | null;
+    /**
+     * Because
+     */
+    because?: string | null;
+};
+
+/**
+ * Suggestions
+ *
+ * Recipes to discover. Not personal: only the newest.
+ */
+export type Suggestions = {
+    /**
+     * Personal
+     */
+    personal: boolean;
+    /**
+     * Items
+     */
+    items: Array<AppModulesSuggestionsServiceSuggestedRecipe>;
 };
 
 /**
@@ -2434,6 +2867,29 @@ export type WaitingRecipe = {
 };
 
 /**
+ * SuggestedRecipe
+ *
+ * A recipe of the atlas. `why` is empty when no model wrote it.
+ */
+export type AppAiOrchestrationReadingSuggestedRecipe = {
+    recipe: RecipeSummary;
+    /**
+     * Why
+     */
+    why: string;
+};
+
+/**
+ * SuggestedRecipe
+ *
+ * A recipe with its reason.
+ */
+export type AppModulesSuggestionsServiceSuggestedRecipe = {
+    recipe: RecipeSummary;
+    reason: SuggestionReason;
+};
+
+/**
  * RecipeDetail
  *
  * A whole recipe. What is unknown is null.
@@ -2611,7 +3067,7 @@ export type RunAnswerWritable = {
     /**
      * Recipes
      */
-    recipes: Array<SuggestedRecipe>;
+    recipes: Array<AppAiOrchestrationReadingSuggestedRecipe>;
     /**
      * A recipe written by AI. It is not public.
      */
@@ -4557,6 +5013,587 @@ export type MatchIngredientsResponses = {
 };
 
 export type MatchIngredientsResponse = MatchIngredientsResponses[keyof MatchIngredientsResponses];
+
+export type ListPantryData = {
+    body?: never;
+    path?: never;
+    query?: never;
+    url: '/api/v1/me/pantry/items';
+};
+
+export type ListPantryErrors = {
+    /**
+     * The request was refused
+     */
+    '4XX': ErrorResponse;
+};
+
+export type ListPantryError = ListPantryErrors[keyof ListPantryErrors];
+
+export type ListPantryResponses = {
+    /**
+     * Successful Response
+     */
+    200: Pantry;
+};
+
+export type ListPantryResponse = ListPantryResponses[keyof ListPantryResponses];
+
+export type AddToPantryData = {
+    body: NewPantryItems;
+    path?: never;
+    query?: never;
+    url: '/api/v1/me/pantry/items';
+};
+
+export type AddToPantryErrors = {
+    /**
+     * The request was refused
+     */
+    '4XX': ErrorResponse;
+};
+
+export type AddToPantryError = AddToPantryErrors[keyof AddToPantryErrors];
+
+export type AddToPantryResponses = {
+    /**
+     * Successful Response
+     */
+    201: Pantry;
+};
+
+export type AddToPantryResponse = AddToPantryResponses[keyof AddToPantryResponses];
+
+export type RemovePantryItemData = {
+    body?: never;
+    path: {
+        /**
+         * Item Id
+         */
+        item_id: string;
+    };
+    query?: never;
+    url: '/api/v1/me/pantry/items/{item_id}';
+};
+
+export type RemovePantryItemErrors = {
+    /**
+     * The request was refused
+     */
+    '4XX': ErrorResponse;
+};
+
+export type RemovePantryItemError = RemovePantryItemErrors[keyof RemovePantryItemErrors];
+
+export type RemovePantryItemResponses = {
+    /**
+     * Successful Response
+     */
+    204: void;
+};
+
+export type RemovePantryItemResponse = RemovePantryItemResponses[keyof RemovePantryItemResponses];
+
+export type ChangePantryItemData = {
+    body: PantryChange;
+    path: {
+        /**
+         * Item Id
+         */
+        item_id: string;
+    };
+    query?: never;
+    url: '/api/v1/me/pantry/items/{item_id}';
+};
+
+export type ChangePantryItemErrors = {
+    /**
+     * The request was refused
+     */
+    '4XX': ErrorResponse;
+};
+
+export type ChangePantryItemError = ChangePantryItemErrors[keyof ChangePantryItemErrors];
+
+export type ChangePantryItemResponses = {
+    /**
+     * Successful Response
+     */
+    200: PantryEntry;
+};
+
+export type ChangePantryItemResponse = ChangePantryItemResponses[keyof ChangePantryItemResponses];
+
+export type MatchPantryData = {
+    body?: never;
+    path?: never;
+    query?: {
+        /**
+         * Max Time
+         */
+        max_time?: number | null;
+        /**
+         * Limit
+         */
+        limit?: number;
+    };
+    url: '/api/v1/me/pantry/matches';
+};
+
+export type MatchPantryErrors = {
+    /**
+     * The request was refused
+     */
+    '4XX': ErrorResponse;
+};
+
+export type MatchPantryError = MatchPantryErrors[keyof MatchPantryErrors];
+
+export type MatchPantryResponses = {
+    /**
+     * Successful Response
+     */
+    200: PantryMatches;
+};
+
+export type MatchPantryResponse = MatchPantryResponses[keyof MatchPantryResponses];
+
+export type GetMealPlanData = {
+    body?: never;
+    path?: never;
+    query: {
+        /**
+         * Start
+         */
+        start: string;
+        /**
+         * End
+         */
+        end: string;
+    };
+    url: '/api/v1/me/meal-plan';
+};
+
+export type GetMealPlanErrors = {
+    /**
+     * The request was refused
+     */
+    '4XX': ErrorResponse;
+};
+
+export type GetMealPlanError = GetMealPlanErrors[keyof GetMealPlanErrors];
+
+export type GetMealPlanResponses = {
+    /**
+     * Successful Response
+     */
+    200: MealPlan;
+};
+
+export type GetMealPlanResponse = GetMealPlanResponses[keyof GetMealPlanResponses];
+
+export type AddMealData = {
+    body: NewMeal;
+    path?: never;
+    query?: never;
+    url: '/api/v1/me/meal-plan/entries';
+};
+
+export type AddMealErrors = {
+    /**
+     * The request was refused
+     */
+    '4XX': ErrorResponse;
+};
+
+export type AddMealError = AddMealErrors[keyof AddMealErrors];
+
+export type AddMealResponses = {
+    /**
+     * Successful Response
+     */
+    201: Meal;
+};
+
+export type AddMealResponse = AddMealResponses[keyof AddMealResponses];
+
+export type RemoveMealData = {
+    body?: never;
+    path: {
+        /**
+         * Entry Id
+         */
+        entry_id: string;
+    };
+    query?: never;
+    url: '/api/v1/me/meal-plan/entries/{entry_id}';
+};
+
+export type RemoveMealErrors = {
+    /**
+     * The request was refused
+     */
+    '4XX': ErrorResponse;
+};
+
+export type RemoveMealError = RemoveMealErrors[keyof RemoveMealErrors];
+
+export type RemoveMealResponses = {
+    /**
+     * Successful Response
+     */
+    204: void;
+};
+
+export type RemoveMealResponse = RemoveMealResponses[keyof RemoveMealResponses];
+
+export type ChangeMealData = {
+    body: MealChange;
+    path: {
+        /**
+         * Entry Id
+         */
+        entry_id: string;
+    };
+    query?: never;
+    url: '/api/v1/me/meal-plan/entries/{entry_id}';
+};
+
+export type ChangeMealErrors = {
+    /**
+     * The request was refused
+     */
+    '4XX': ErrorResponse;
+};
+
+export type ChangeMealError = ChangeMealErrors[keyof ChangeMealErrors];
+
+export type ChangeMealResponses = {
+    /**
+     * Successful Response
+     */
+    200: Meal;
+};
+
+export type ChangeMealResponse = ChangeMealResponses[keyof ChangeMealResponses];
+
+export type ListShoppingListsData = {
+    body?: never;
+    path?: never;
+    query?: never;
+    url: '/api/v1/me/shopping-lists';
+};
+
+export type ListShoppingListsErrors = {
+    /**
+     * The request was refused
+     */
+    '4XX': ErrorResponse;
+};
+
+export type ListShoppingListsError = ListShoppingListsErrors[keyof ListShoppingListsErrors];
+
+export type ListShoppingListsResponses = {
+    /**
+     * Successful Response
+     */
+    200: ListOfLists;
+};
+
+export type ListShoppingListsResponse = ListShoppingListsResponses[keyof ListShoppingListsResponses];
+
+export type CreateShoppingListData = {
+    body: NewList;
+    path?: never;
+    query?: never;
+    url: '/api/v1/me/shopping-lists';
+};
+
+export type CreateShoppingListErrors = {
+    /**
+     * The request was refused
+     */
+    '4XX': ErrorResponse;
+};
+
+export type CreateShoppingListError = CreateShoppingListErrors[keyof CreateShoppingListErrors];
+
+export type CreateShoppingListResponses = {
+    /**
+     * Successful Response
+     */
+    201: Shopping;
+};
+
+export type CreateShoppingListResponse = CreateShoppingListResponses[keyof CreateShoppingListResponses];
+
+export type ShopForPlanData = {
+    body: PlanToBuy;
+    path?: never;
+    query?: never;
+    url: '/api/v1/me/shopping-lists/from-plan';
+};
+
+export type ShopForPlanErrors = {
+    /**
+     * The request was refused
+     */
+    '4XX': ErrorResponse;
+};
+
+export type ShopForPlanError = ShopForPlanErrors[keyof ShopForPlanErrors];
+
+export type ShopForPlanResponses = {
+    /**
+     * Successful Response
+     */
+    201: Shopping;
+};
+
+export type ShopForPlanResponse = ShopForPlanResponses[keyof ShopForPlanResponses];
+
+export type DeleteShoppingListData = {
+    body?: never;
+    path: {
+        /**
+         * List Id
+         */
+        list_id: string;
+    };
+    query?: never;
+    url: '/api/v1/me/shopping-lists/{list_id}';
+};
+
+export type DeleteShoppingListErrors = {
+    /**
+     * The request was refused
+     */
+    '4XX': ErrorResponse;
+};
+
+export type DeleteShoppingListError = DeleteShoppingListErrors[keyof DeleteShoppingListErrors];
+
+export type DeleteShoppingListResponses = {
+    /**
+     * Successful Response
+     */
+    204: void;
+};
+
+export type DeleteShoppingListResponse = DeleteShoppingListResponses[keyof DeleteShoppingListResponses];
+
+export type GetShoppingListData = {
+    body?: never;
+    path: {
+        /**
+         * List Id
+         */
+        list_id: string;
+    };
+    query?: never;
+    url: '/api/v1/me/shopping-lists/{list_id}';
+};
+
+export type GetShoppingListErrors = {
+    /**
+     * The request was refused
+     */
+    '4XX': ErrorResponse;
+};
+
+export type GetShoppingListError = GetShoppingListErrors[keyof GetShoppingListErrors];
+
+export type GetShoppingListResponses = {
+    /**
+     * Successful Response
+     */
+    200: Shopping;
+};
+
+export type GetShoppingListResponse = GetShoppingListResponses[keyof GetShoppingListResponses];
+
+export type RenameShoppingListData = {
+    body: NewList;
+    path: {
+        /**
+         * List Id
+         */
+        list_id: string;
+    };
+    query?: never;
+    url: '/api/v1/me/shopping-lists/{list_id}';
+};
+
+export type RenameShoppingListErrors = {
+    /**
+     * The request was refused
+     */
+    '4XX': ErrorResponse;
+};
+
+export type RenameShoppingListError = RenameShoppingListErrors[keyof RenameShoppingListErrors];
+
+export type RenameShoppingListResponses = {
+    /**
+     * Successful Response
+     */
+    204: void;
+};
+
+export type RenameShoppingListResponse = RenameShoppingListResponses[keyof RenameShoppingListResponses];
+
+export type PutAwayData = {
+    body?: never;
+    path: {
+        /**
+         * List Id
+         */
+        list_id: string;
+    };
+    query?: never;
+    url: '/api/v1/me/shopping-lists/{list_id}/put-away';
+};
+
+export type PutAwayErrors = {
+    /**
+     * The request was refused
+     */
+    '4XX': ErrorResponse;
+};
+
+export type PutAwayError = PutAwayErrors[keyof PutAwayErrors];
+
+export type PutAwayResponses = {
+    /**
+     * Successful Response
+     */
+    200: Shopping;
+};
+
+export type PutAwayResponse = PutAwayResponses[keyof PutAwayResponses];
+
+export type AddShoppingItemData = {
+    body: NewItem;
+    path: {
+        /**
+         * List Id
+         */
+        list_id: string;
+    };
+    query?: never;
+    url: '/api/v1/me/shopping-lists/{list_id}/items';
+};
+
+export type AddShoppingItemErrors = {
+    /**
+     * The request was refused
+     */
+    '4XX': ErrorResponse;
+};
+
+export type AddShoppingItemError = AddShoppingItemErrors[keyof AddShoppingItemErrors];
+
+export type AddShoppingItemResponses = {
+    /**
+     * Successful Response
+     */
+    201: Item;
+};
+
+export type AddShoppingItemResponse = AddShoppingItemResponses[keyof AddShoppingItemResponses];
+
+export type RemoveShoppingItemData = {
+    body?: never;
+    path: {
+        /**
+         * Item Id
+         */
+        item_id: string;
+        /**
+         * List Id
+         */
+        list_id: string;
+    };
+    query?: never;
+    url: '/api/v1/me/shopping-lists/{list_id}/items/{item_id}';
+};
+
+export type RemoveShoppingItemErrors = {
+    /**
+     * The request was refused
+     */
+    '4XX': ErrorResponse;
+};
+
+export type RemoveShoppingItemError = RemoveShoppingItemErrors[keyof RemoveShoppingItemErrors];
+
+export type RemoveShoppingItemResponses = {
+    /**
+     * Successful Response
+     */
+    204: void;
+};
+
+export type RemoveShoppingItemResponse = RemoveShoppingItemResponses[keyof RemoveShoppingItemResponses];
+
+export type ChangeShoppingItemData = {
+    body: ItemChange;
+    path: {
+        /**
+         * Item Id
+         */
+        item_id: string;
+        /**
+         * List Id
+         */
+        list_id: string;
+    };
+    query?: never;
+    url: '/api/v1/me/shopping-lists/{list_id}/items/{item_id}';
+};
+
+export type ChangeShoppingItemErrors = {
+    /**
+     * The request was refused
+     */
+    '4XX': ErrorResponse;
+};
+
+export type ChangeShoppingItemError = ChangeShoppingItemErrors[keyof ChangeShoppingItemErrors];
+
+export type ChangeShoppingItemResponses = {
+    /**
+     * Successful Response
+     */
+    200: Item;
+};
+
+export type ChangeShoppingItemResponse = ChangeShoppingItemResponses[keyof ChangeShoppingItemResponses];
+
+export type ListSuggestionsData = {
+    body?: never;
+    path?: never;
+    query?: never;
+    url: '/api/v1/me/suggestions';
+};
+
+export type ListSuggestionsErrors = {
+    /**
+     * The request was refused
+     */
+    '4XX': ErrorResponse;
+};
+
+export type ListSuggestionsError = ListSuggestionsErrors[keyof ListSuggestionsErrors];
+
+export type ListSuggestionsResponses = {
+    /**
+     * Successful Response
+     */
+    200: Suggestions;
+};
+
+export type ListSuggestionsResponse = ListSuggestionsResponses[keyof ListSuggestionsResponses];
 
 export type ListImportsData = {
     body?: never;

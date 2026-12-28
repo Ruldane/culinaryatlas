@@ -10,6 +10,10 @@ import styles from './KitchenPage.module.css';
 const ROOMS = [
   ['/assistant', t('kitchen.assistant'), t('kitchen.assistant.text')],
   ['/match', t('kitchen.match'), t('kitchen.match.text')],
+  ['/pantry', t('kitchen.pantry'), t('kitchen.pantry.text')],
+  ['/plan', t('kitchen.plan'), t('kitchen.plan.text')],
+  ['/shopping', t('kitchen.shopping'), t('kitchen.shopping.text')],
+  ['/discover', t('kitchen.discover'), t('kitchen.discover.text')],
   ['/saved', t('kitchen.saved'), t('kitchen.saved.text')],
   ['/feed', t('kitchen.feed'), t('kitchen.feed.text')],
   ['/messages', t('kitchen.messages'), t('kitchen.messages.text')],

@@ -1,0 +1,215 @@
+.page {
+  display: grid;
+  gap: var(--space-6);
+  padding: var(--space-5) var(--page-gutter) var(--space-7);
+}
+
+.page > * {
+  min-inline-size: 0;
+}
+
+.page h1 {
+  margin: 0;
+  font-size: var(--text-title);
+  overflow-wrap: anywhere;
+}
+
+.page section > h2 {
+  margin-block: 0 var(--space-3);
+  font-size: var(--text-lead);
+}
+
+.page p {
+  max-inline-size: 60ch;
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+
+/* Short fields side by side, as on the label of a jar. */
+.page section > form {
+  margin-block-start: var(--space-4);
+}
+
+.label form {
+  max-inline-size: 60rem;
+}
+
+.label .fields {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 9rem), 1fr));
+  gap: var(--space-3);
+}
+
+.label .fields > :first-child {
+  grid-column: 1 / -1;
+}
+
+.lines {
+  max-inline-size: 60rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.lines > li {
+  display: grid;
+  gap: var(--space-2) var(--space-4);
+  padding-block: var(--space-3);
+  border-block-end: 1px solid var(--color-border);
+}
+
+.line {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-2) var(--space-4);
+}
+
+.line > :first-child {
+  flex: 1 1 14rem;
+  min-inline-size: 0;
+  overflow-wrap: anywhere;
+}
+
+.line small,
+.muted {
+  color: var(--color-muted);
+}
+
+.line b {
+  font-weight: 650;
+}
+
+.line [data-date='over'],
+.line [data-date='soon'] {
+  padding: 0 var(--space-2);
+  border-radius: var(--radius-control);
+  color: var(--color-ink);
+}
+
+.line [data-date='soon'] {
+  background: var(--color-warm);
+}
+
+.line [data-date='over'] {
+  border: 2px solid var(--color-accent);
+}
+
+.buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-4);
+}
+
+/* Quieter than the words of the line. */
+.buttons button {
+  padding-inline: 0;
+  border: 0;
+  font-size: var(--text-small);
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+
+.notes {
+  display: grid;
+  gap: var(--space-2);
+}
+
+.week {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: var(--space-2) var(--space-5);
+}
+
+/* The week as a menu: the day on the left, its dishes on the right. */
+.days {
+  display: grid;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.days > li {
+  display: grid;
+  gap: var(--space-2) var(--space-5);
+  padding-block: var(--space-4);
+  border-block-end: 2px solid var(--color-ink);
+}
+
+.days h2 {
+  margin: 0;
+  font-size: var(--text-lead);
+}
+
+.days h2::first-letter {
+  text-transform: uppercase;
+}
+
+.days h2 small {
+  display: block;
+  color: var(--color-muted);
+  font-family: var(--font-body);
+  font-size: var(--text-small);
+}
+
+.days [data-today='true'] > h2 small {
+  color: var(--color-accent);
+  font-weight: 650;
+}
+
+.days a {
+  font-weight: 650;
+}
+
+.check {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  min-block-size: 2.75rem;
+  cursor: pointer;
+}
+
+.check input {
+  flex: none;
+  inline-size: 1.5rem;
+  block-size: 1.5rem;
+  margin: 0;
+  accent-color: var(--color-ink);
+}
+
+.consent {
+  max-inline-size: 44rem;
+  padding: var(--space-4);
+  border: 2px solid var(--color-ink);
+  border-radius: var(--radius-control);
+  background: var(--color-surface);
+}
+
+.manage {
+  max-inline-size: 30rem;
+}
+
+.manage summary {
+  padding-block: var(--space-3);
+  cursor: pointer;
+}
+
+.manage > div,
+.manage > button {
+  margin-block-start: var(--space-5);
+}
+
+@media (min-width: 52rem) {
+  .label .fields {
+    grid-template-columns: 2fr 1fr 1fr 1.2fr;
+  }
+
+  .label .fields > :first-child {
+    grid-column: auto;
+  }
+
+  .days > li {
+    grid-template-columns: 12rem 1fr;
+  }
+}

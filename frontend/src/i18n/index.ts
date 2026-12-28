@@ -7,6 +7,7 @@ import { cooking } from './en/cooking';
 import { household } from './en/household';
 import { imports } from './en/imports';
 import { library } from './en/library';
+import { planning } from './en/planning';
 import { recipes } from './en/recipes';
 import { studio } from './en/studio';
 
@@ -23,7 +24,11 @@ const en = {
   ...library,
   ...imports,
   ...household,
+  ...planning,
 } as const;
+
+/** The language of the interface. */
+export const language = 'en';
 
 export type MessageKey = keyof typeof en;
 
@@ -46,20 +51,20 @@ export function countRecipes(count: number): string {
   return count === 1 ? t('count.recipes.one') : t('count.recipes.many', { count });
 }
 
-const lists = new Intl.ListFormat('en', { type: 'conjunction' });
+const lists = new Intl.ListFormat(language, { type: 'conjunction' });
 
 /** Write names one after the other: "eggs, milk, and nuts". */
 export function joinNames(names: readonly string[]): string {
   return lists.format(names);
 }
 
-const dates = new Intl.DateTimeFormat('en', { dateStyle: 'medium' });
+const dates = new Intl.DateTimeFormat(language, { dateStyle: 'medium' });
 
 export function formatDate(value: string): string {
   return dates.format(new Date(value));
 }
 
-const moments = new Intl.DateTimeFormat('en', { dateStyle: 'medium', timeStyle: 'short' });
+const moments = new Intl.DateTimeFormat(language, { dateStyle: 'medium', timeStyle: 'short' });
 
 /** Write a date with its time, in the time zone of the reader. */
 export function formatMoment(value: string): string {

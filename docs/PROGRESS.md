@@ -32,14 +32,14 @@ For each feature, check only after implementation, required tests, docs and acce
 - [ ] F15 Comments/reactions, built: [API tests](../backend/tests/features/community/test_comments.py), [screen tests](../frontend/src/pages/community/community.test.tsx), [browser journey](../frontend/tests/e2e/community.spec.ts).
 - [ ] F16 Private messaging, built: [API tests](../backend/tests/features/community/test_messages.py), [screen tests](../frontend/src/pages/messages/messages.test.tsx), [browser journey](../frontend/tests/e2e/community.spec.ts).
 - [ ] F17 Moderation, built: [API tests](../backend/tests/features/community/test_moderation.py), [screen tests](../frontend/src/pages/admin/moderation.test.tsx), [browser journey](../frontend/tests/e2e/community.spec.ts).
-- [ ] F18 Pantry
-- [ ] F19 Meal planning and shopping
-- [ ] F20 Household preferences, first part built (what is left out, appliances, size): [API tests](../backend/tests/features/household/test_preferences.py).
+- [ ] F18 Pantry, built: [API tests](../backend/tests/features/planning/test_pantry.py), [screen tests](../frontend/src/pages/planning/planning.test.tsx), [browser journey](../frontend/tests/e2e/planning.spec.ts).
+- [ ] F19 Meal planning and shopping, built: [API tests](../backend/tests/features/planning/test_plan.py), [amounts](../backend/tests/unit/test_amounts.py), [screen tests](../frontend/src/pages/planning/planning.test.tsx), [browser journey](../frontend/tests/e2e/planning.spec.ts).
+- [ ] F20 Household preferences, built: [API tests](../backend/tests/features/household/test_preferences.py).
 - [ ] F21 Notifications, built: [API tests](../backend/tests/features/community/test_notifications.py), [screen tests](../frontend/src/pages/community/community.test.tsx), [browser journey](../frontend/tests/e2e/community.spec.ts).
 - [ ] F22 Pantry photo
 - [ ] F23 Localization
 - [ ] F24 Voice cooking
-- [ ] F25 Recommendations
+- [ ] F25 Recommendations, built: [API tests](../backend/tests/features/planning/test_suggestions.py), [screen tests](../frontend/src/pages/planning/planning.test.tsx), [browser journey](../frontend/tests/e2e/planning.spec.ts).
 - [ ] F26 Product MCP, built: [setup and tools](ai/MCP.md), [server tests](../mcp/tests), [token tests](../backend/tests/features/accounts/test_api_tokens.py), [browser journey](../frontend/tests/e2e/mcp.spec.ts).
 
 ## Latest evidence

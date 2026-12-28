@@ -2,17 +2,13 @@ import type { KeyboardEvent } from 'react';
 import { useFieldArray, useFormContext } from 'react-hook-form';
 
 import { Field } from '@/components/forms/Field';
+import { UNIT_CHOICES } from '@/features/recipes/units';
 import { t } from '@/i18n';
 
-import { type DraftValues, EMPTY_LINE, UNITS } from './draftForm';
+import { type DraftValues, EMPTY_LINE } from './draftForm';
 import { ListProblem } from './ListProblem';
 import styles from './rows.module.css';
 import { RowTools } from './RowTools';
-
-const UNIT_CHOICES = [
-  ['', t('unit.none')] as const,
-  ...UNITS.map((unit) => [unit, t(`unit.${unit}`)] as const),
-];
 
 /** The list of ingredients. Enter opens the next line. */
 export function IngredientFields() {

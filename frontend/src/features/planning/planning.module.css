@@ -1,0 +1,22 @@
+.plan {
+  max-inline-size: 26rem;
+}
+
+.plan summary {
+  min-block-size: 2.75rem;
+  padding-block: var(--space-2);
+  cursor: pointer;
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+
+.plan form {
+  padding: var(--space-4);
+  border: 2px solid var(--color-ink);
+  border-radius: var(--radius-control);
+  background: var(--color-surface);
+}
+
+.plan p {
+  margin-block: var(--space-2) 0;
+}

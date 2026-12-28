@@ -72,11 +72,12 @@ Do not retain raw third-party page text if rights do not permit it. Use versione
 
 | Table | Important fields / constraints |
 |---|---|
-| pantry_items | user_id, ingredient_id/name, quantity/unit, optional expiry, location |
-| meal_plans | user_id, date range, status |
-| meal_plan_entries | plan_id, date, meal slot, recipe/version, portions |
-| shopping_lists | user_id, name/status |
-| shopping_items | list_id, ingredient/name, quantity/unit, purchased, source references |
+| pantry_items | user_id, name, key (its words in the singular), quantity, unit, expires_on; unique user, key, unit and date, so the same thing grows |
+| meal_plan_entries | user_id, recipe_id, day, slot (breakfast, lunch, dinner, snack), servings; null when the recipe does not say how many it serves |
+| shopping_lists | user_id, name |
+| shopping_items | list_id, name, quantity, unit, sources (titles), at_home (pantry, staple: to check, not to buy), bought |
+
+`user_preferences.personal_suggestions` is the consent to suggestions made from favorites, collections, reactions and follows. It is false until the person agrees.
 
 ## Integrity and lifecycle
 

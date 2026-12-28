@@ -6,6 +6,7 @@ import { PageTitle } from '@/components/ui/PageTitle';
 import { Waiting } from '@/components/ui/Waiting';
 import { Comments } from '@/features/community/Comments';
 import { KeepRecipe } from '@/features/library/KeepRecipe';
+import { PlanRecipe } from '@/features/planning/PlanRecipe';
 import { RecipeArticle } from '@/features/recipes/RecipeArticle';
 import { useRecipe } from '@/features/recipes/useRecipe';
 import { RecipeTools } from '@/features/studio/RecipeTools';
@@ -32,6 +33,7 @@ export function RecipePage() {
               {t('cook.start')}
             </Link>
             <KeepRecipe slug={recipe.slug} />
+            <PlanRecipe recipe={recipe} />
             <Link to={`/assistant?recipe=${recipe.slug}`}>{t('assistant.adapt')}</Link>
           </>
         )}

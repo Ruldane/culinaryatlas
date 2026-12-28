@@ -1,5 +1,6 @@
 import type { ReactNode } from 'react';
 
+import { usePreferences } from '@/features/household/usePreferences';
 import { t } from '@/i18n';
 import type { RecipeDetail } from '@/lib/api';
 
@@ -22,6 +23,7 @@ interface RecipeArticleProps {
 /** A whole recipe: for readers, and for a cook or an administrator before publication. */
 export function RecipeArticle({ recipe, actions }: RecipeArticleProps) {
   const { servings, factor, search, setScale } = useScale(recipe.servings);
+  const { data: preferences } = usePreferences();
   return (
     <article className={styles.recipe}>
       <header className={styles.hero}>
@@ -44,6 +46,7 @@ export function RecipeArticle({ recipe, actions }: RecipeArticleProps) {
             written={recipe.servings}
             servings={servings}
             factor={factor}
+            household={preferences?.household_size}
             onChange={setScale}
           />
           <IngredientList items={recipe.ingredients} factor={factor} />

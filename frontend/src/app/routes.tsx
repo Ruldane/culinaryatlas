@@ -28,6 +28,11 @@ import { SavedPage } from '@/pages/library/SavedPage';
 import { ConversationPage } from '@/pages/messages/ConversationPage';
 import { MessagesPage } from '@/pages/messages/MessagesPage';
 import { NotFoundPage } from '@/pages/NotFoundPage';
+import { DiscoverPage } from '@/pages/planning/DiscoverPage';
+import { PantryPage } from '@/pages/planning/PantryPage';
+import { PlanPage } from '@/pages/planning/PlanPage';
+import { ShoppingListPage } from '@/pages/planning/ShoppingListPage';
+import { ShoppingPage } from '@/pages/planning/ShoppingPage';
 import { CookingPage } from '@/pages/recipes/CookingPage';
 import { RecipePage } from '@/pages/recipes/RecipePage';
 import { RecipesPage } from '@/pages/recipes/RecipesPage';
@@ -67,6 +72,11 @@ export const routes: RouteObject[] = [
       { path: '/assistant', element: <AssistantPage key="new" /> },
       { path: '/assistant/:id', element: <AssistantPage key="thread" /> },
       { path: '/match', element: <MatchPage /> },
+      { path: '/pantry', element: <PantryPage /> },
+      { path: '/plan', element: <PlanPage /> },
+      { path: '/shopping', element: <ShoppingPage /> },
+      { path: '/shopping/:id', element: <ShoppingListPage key="list" /> },
+      { path: '/discover', element: <DiscoverPage /> },
       { path: '/preferences', element: <PreferencesPage /> },
       { path: '/saved', element: <SavedPage /> },
       { path: '/saved/:id', element: <CollectionPage /> },

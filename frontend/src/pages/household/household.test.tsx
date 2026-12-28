@@ -13,6 +13,7 @@ const NOTHING: Preferences = {
   excluded_groups: [],
   excluded_foods: [],
   appliances: [],
+  personal_suggestions: false,
 };
 
 function answerWith(changes: Partial<MatchList> = {}) {

@@ -32,9 +32,9 @@ All endpoints are under /api/v1 except health/readiness and generated documentat
 | F15 (built) | GET/POST /recipes/{slug}/comments; PATCH/DELETE /comments/{id}; GET /recipes/{slug}/reactions; PUT/DELETE /recipes/{slug}/reactions/{loved or cooked} |
 | F16 (built) | GET /conversations, /conversations/{handle}; POST /conversations/{handle}/messages (201, with an `Idempotency-Key`), /conversations/{handle}/read; GET/PATCH /me/community says who may write and which news are refused |
 | F17 (built) | POST /reports; GET /me/blocks; PUT/DELETE /me/blocks/{handle}; GET /me/decisions; POST /me/decisions/{id}/appeal; GET /admin/moderation; PATCH /admin/reports/{id}, /admin/appeals/{id}; POST /admin/decisions/{id}/undo |
-| F18 | CRUD /me/pantry/items |
-| F19 | CRUD /me/meal-plans; POST /me/shopping-lists/from-plan; CRUD shopping items |
-| F20 (first part built) | GET/PATCH /me/preferences; the fields left out of a change stay as they are |
+| F18 (built) | GET/POST /me/pantry/items (1 to 50 at once, the answer is the whole pantry); PATCH/DELETE /me/pantry/items/{id}; GET /me/pantry/matches |
+| F19 (built) | GET /me/meal-plan?start&end (35 days at most); POST /me/meal-plan/entries; PATCH/DELETE /me/meal-plan/entries/{id}; GET/POST /me/shopping-lists; POST /me/shopping-lists/from-plan; GET/PATCH/DELETE /me/shopping-lists/{id}; POST /me/shopping-lists/{id}/put-away, /items; PATCH/DELETE /me/shopping-lists/{id}/items/{item_id} |
+| F20 (built) | GET/PATCH /me/preferences; the fields left out of a change stay as they are |
 | F21 (built) | GET /me/notifications, /me/notifications/unread; POST /me/notifications/read |
 | F22–24 | POST /assistant/ingredient-images; POST translation and voice job endpoints when implemented |
 | F26 (built) | GET/POST /me/tokens; DELETE /me/tokens/{id}. With `Authorization: Bearer`, a token opens the public catalog and /matches (`recipe:read`), POST /assistant/runs and GET /assistant/runs/{id} (`assistant:run`) |

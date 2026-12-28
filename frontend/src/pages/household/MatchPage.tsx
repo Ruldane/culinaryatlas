@@ -1,16 +1,18 @@
 import { useQuery } from '@tanstack/react-query';
-import { Link, useSearchParams } from 'react-router';
+import { useSearchParams } from 'react-router';
 
 import { Field } from '@/components/forms/Field';
 import { Form } from '@/components/forms/Form';
 import { describeProblem } from '@/components/forms/problems';
 import { PageTitle } from '@/components/ui/PageTitle';
 import { Waiting } from '@/components/ui/Waiting';
+import { LeftOutNote } from '@/features/household/LeftOutNote';
+import { MatchLines } from '@/features/household/MatchLines';
 import { readList } from '@/features/household/usePreferences';
 import { formatMinutes } from '@/features/recipes/quantity';
 import { RecipeRows } from '@/features/recipes/RecipeRows';
 import { joinNames, t } from '@/i18n';
-import { ApiFailure, dataOf, type Match, matchIngredients, type MatchList } from '@/lib/api';
+import { ApiFailure, dataOf, matchIngredients, type MatchList } from '@/lib/api';
 
 import styles from './household.module.css';
 
@@ -88,7 +90,7 @@ function Results({ have, maxTime }: { have: string[]; maxTime: number | undefine
         recipes={data.items.map(({ recipe }) => recipe)}
         action={({ slug }) => {
           const match = matches.get(slug);
-          return match && <Shopping match={match} />;
+          return match && <MatchLines match={match} />;
         }}
       />
     </section>
@@ -97,35 +99,12 @@ function Results({ have, maxTime }: { have: string[]; maxTime: number | undefine
 
 function Notes({ answer }: { answer: MatchList }) {
   const { items, unknown, left_out_foods, left_out_groups } = answer;
-  const leftOut = [...left_out_groups.map((group) => t(`group.${group}`)), ...left_out_foods];
+  const anyLeftOut = left_out_groups.length + left_out_foods.length > 0;
   return (
     <div className={styles.notes} role="status">
-      {leftOut.length > 0 && (
-        <p>
-          {t('match.leftOut', { names: joinNames(leftOut) })}{' '}
-          <Link to="/preferences">{t('match.leftOut.change')}</Link>
-        </p>
-      )}
+      <LeftOutNote groups={left_out_groups} foods={left_out_foods} />
       {unknown.length > 0 && <p>{t('match.unknown', { names: joinNames(unknown) })}</p>}
-      {items.length === 0 && <p>{leftOut.length > 0 ? t('match.none.left') : t('match.none')}</p>}
-    </div>
-  );
-}
-
-function Shopping({ match }: { match: Match }) {
-  const { have, missing, staples, unchecked } = match;
-  return (
-    <div className={styles.match}>
-      <p>{t('match.you', { names: joinNames(have) })}</p>
-      <p>
-        <strong>
-          {missing.length > 0
-            ? t('match.missing', { names: joinNames(missing) })
-            : t('match.complete')}
-        </strong>
-      </p>
-      {staples.length > 0 && <p>{t('match.staples', { names: joinNames(staples) })}</p>}
-      {unchecked.length > 0 && <p>{t('match.unchecked', { names: joinNames(unchecked) })}</p>}
+      {items.length === 0 && <p>{anyLeftOut ? t('match.none.left') : t('match.none')}</p>}
     </div>
   );
 }

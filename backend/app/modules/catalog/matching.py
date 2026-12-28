@@ -1,5 +1,6 @@
 """Find what can be cooked with what is in the kitchen. No AI: only the checked lists."""
 
+from collections.abc import Iterable
 from dataclasses import dataclass, field
 from typing import Any
 
@@ -9,7 +10,7 @@ from sqlalchemy.dialects.postgresql import ARRAY
 from sqlalchemy.orm import Session, selectinload
 
 from app.modules.catalog.foods import FoodGroup, is_staple, read_foods, same_food, words_of
-from app.modules.catalog.models import Recipe, RecipeIngredient, RecipeSearch, RecipeVersion
+from app.modules.catalog.models import Recipe, RecipeSearch, RecipeVersion
 from app.modules.catalog.reading import is_public, summarize
 from app.modules.catalog.schemas import RecipeSummary
 
@@ -62,15 +63,24 @@ def allows(left_out: LeftOut) -> ColumnElement[bool]:
     return and_(*rules)
 
 
-def match_line(have: list[tuple[str, ...]], line: RecipeIngredient) -> bool:
-    """Tell whether the kitchen has what this line asks for."""
-    offered = read_foods(line.text).foods
-    return any(same_food(food, offered) for food in have)
+class Kitchen:
+    """What is at hand, ready to be compared with many lines."""
+
+    def __init__(self, have: Iterable[str]) -> None:
+        self._items: dict[str, set[tuple[str, ...]]] = {}
+        for item in have:
+            foods = read_foods(item).foods
+            for food in foods:
+                self._items.setdefault(food, set()).add(foods)
+
+    def has(self, line: str) -> bool:
+        """Tell whether the kitchen has what this line asks for."""
+        wanted = read_foods(line).foods
+        return any(same_food(item, wanted) for food in wanted for item in self._items.get(food, ()))
 
 
-def compare(have: list[str], slug: str, version: RecipeVersion) -> Match:
+def compare(kitchen: Kitchen, slug: str, version: RecipeVersion) -> Match:
     """Sort the lines of a recipe: at hand, missing, or in every kitchen."""
-    kitchen = [read_foods(item).foods for item in have]
     match = Match(
         recipe=summarize(slug, version),
         have=[],
@@ -79,7 +89,7 @@ def compare(have: list[str], slug: str, version: RecipeVersion) -> Match:
         unchecked=unchecked(version),
     )
     for line in version.ingredients:
-        if match_line(kitchen, line):
+        if kitchen.has(line.text):
             match.have.append(line.name)
         elif is_staple(read_foods(line.text).foods):
             match.staples.append(line.name)
@@ -113,7 +123,8 @@ def find_matches(
     )
     if max_time:
         query = query.where(RecipeVersion.total_minutes <= max_time)
-    matches = [compare(have, slug, version) for slug, version in db.execute(query)]
+    kitchen = Kitchen(have)
+    matches = [compare(kitchen, slug, version) for slug, version in db.execute(query)]
     # Stable: between two equal matches, the newest recipe comes first.
     matches.sort(key=lambda match: (-_coverage(match), len(match.missing)))
     return [match for match in matches if match.have][:limit]

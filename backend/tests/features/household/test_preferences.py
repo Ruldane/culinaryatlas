@@ -5,7 +5,13 @@ import pytest
 from tests.features.browser import Browser
 from tests.features.people import Join
 
-NOTHING = {"household_size": None, "excluded_groups": [], "excluded_foods": [], "appliances": []}
+NOTHING = {
+    "household_size": None,
+    "excluded_groups": [],
+    "excluded_foods": [],
+    "appliances": [],
+    "personal_suggestions": False,
+}
 
 
 def test_preferences_are_empty_until_they_are_saved(join: Join) -> None:
@@ -24,6 +30,7 @@ def test_preferences_are_empty_until_they_are_saved(join: Join) -> None:
         "excluded_groups": ["nuts", "milk"],
         "excluded_foods": ["Coriander"],
         "appliances": ["oven"],
+        "personal_suggestions": False,
     }
     ada.patch("/me/preferences", {"excluded_groups": [], "household_size": None})
     assert ada.get("/me/preferences").json()["excluded_groups"] == []
