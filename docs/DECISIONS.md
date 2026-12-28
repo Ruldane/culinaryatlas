@@ -1,6 +1,6 @@
 # Architecture decision log
 
-The owner approved ADR 001 to 017 on 2026-12-28, with the amendments below. Keep completed ADRs in docs/architecture/adr/ as separate small files if needed; this index stays concise.
+The owner approved ADR 001 to 017 on 2026-12-28, with the amendments below, and confirmed 018 to 024 the same day at the Phase 0 gate. Keep completed ADRs in docs/architecture/adr/ as separate small files if needed; this index stays concise.
 
 | ADR | Decision | Reason / alternative | Status |
 |---|---|---|---|
@@ -21,7 +21,7 @@ The owner approved ADR 001 to 017 on 2026-12-28, with the amendments below. Keep
 | 015 | Full test matrix and owner phase gates | Reliable incremental implementation, transparent validation | Accepted |
 | 016 | No mandatory paid non-AI services for local MVP | Minimize operational cost; external provider or production hosting needs approval | Accepted |
 | 017 | Polling initially for messaging, real-time later | Simpler reliable MVP; evaluate UX need | Accepted |
-| 018 | CSS Modules with design tokens, no Tailwind | SYSTEM.md allowed an equivalent; the editorial layouts are bespoke and one less tool is needed | Proposed |
+| 018 | CSS Modules with design tokens, no Tailwind | SYSTEM.md allowed an equivalent; the editorial layouts are bespoke and one less tool is needed | Accepted |
 
 ## Amendments approved on 2026-12-28
 
@@ -33,14 +33,13 @@ The owner approved ADR 001 to 017 on 2026-12-28, with the amendments below. Keep
 - **012, 013:** administrator approval before publication and closed registration until F17 is delivered; saved exclusions move to Phase 2.
 - **Versions:** TypeScript 6.0 and ESLint 9, because typescript-eslint stops below TypeScript 6.1 and eslint-plugin-jsx-a11y stops at ESLint 9. Review when both support newer releases.
 
-## Implementation choices to confirm at the Phase 0 gate
+## Implementation choices confirmed at the Phase 0 gate
 
 - **018:** CSS Modules instead of Tailwind.
 - **019:** synchronous domain code (SQLAlchemy sessions, FastAPI thread pool), because Celery tasks are synchronous and both processes share the same services.
 - **020:** one browser origin: the web server forwards API paths, so session cookies need no cross-origin rules.
 - **021:** an email catcher runs locally from Phase 1, because F01 verifies addresses.
 - **022:** ESLint 9 no longer receives support. It stays only until eslint-plugin-jsx-a11y accepts ESLint 10.
-
 - **023:** Python tests, linters and type checks run in Docker, never in a local virtual environment. Windows application control blocks unsigned interpreters, and every computer gets the same result.
 - **024:** npm `overrides` force patched versions of three packages used by the client generator (cross-spawn, js-yaml, semver). Remove them once `@hey-api/openapi-ts` updates its own.
 
