@@ -3,8 +3,10 @@
 from dataclasses import dataclass
 from typing import Protocol
 
+from app.modules.outbox.service import TryLaterError
 
-class SourceUnavailableError(Exception):
+
+class SourceUnavailableError(TryLaterError):
     """The site does not answer. The work is tried again later."""
 
 

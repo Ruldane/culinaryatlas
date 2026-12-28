@@ -98,6 +98,24 @@ def test_other_problems_are_left_for_later(answer: bytes | Exception) -> None:
 
 
 @pytest.mark.parametrize(
+    ("answer", "seconds"),
+    [
+        (slow_down(429, "3600"), 3600),
+        (slow_down(503, "99999999"), 86_400),
+        (slow_down(429, "Mon, 28 Dec 2026 20:00:00 GMT"), 600),
+        (slow_down(429, None), 600),
+        (slow_down(500, None), 60),
+        (TimeoutError(), 60),
+    ],
+)
+def test_the_wait_that_the_site_asks_for_is_passed_on(answer: Exception, seconds: int) -> None:
+    with pytest.raises(SourceUnavailableError) as caught:
+        Site(answer).client().find_page("Cookbook:Soup")
+
+    assert caught.value.seconds == seconds
+
+
+@pytest.mark.parametrize(
     "url",
     [
         "http://upload.wikimedia.org/a.jpg",

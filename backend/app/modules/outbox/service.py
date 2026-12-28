@@ -3,9 +3,10 @@
 import logging
 from collections.abc import Callable, Mapping
 from datetime import timedelta
+from time import monotonic
 from typing import Any
 
-from sqlalchemy import func, select
+from sqlalchemy import func, select, update
 from sqlalchemy.orm import Session
 
 from app.infrastructure.orm import SessionFactory
@@ -17,11 +18,21 @@ Handler = Callable[[dict[str, Any]], None]
 
 MAX_ATTEMPTS = 8
 BATCH = 100
+# After this delay no new work starts, so that a job ends before the time limit of the worker.
+LONGEST_RUN_SECONDS = 60.0
 # Longer than any handler. If the worker dies, another one takes the work after this delay.
 LEASE = timedelta(minutes=5)
 FIRST_DELAY = timedelta(seconds=15)
 
 HAS_WORK = "outbox_has_work"
+
+
+class TryLaterError(Exception):
+    """Another service cannot answer now. All the work of this kind waits before it asks again."""
+
+    def __init__(self, message: str, *, seconds: int = 60) -> None:
+        super().__init__(message)
+        self.seconds = seconds
 
 
 def enqueue(db: Session, kind: str, payload: dict[str, Any]) -> None:
@@ -33,7 +44,8 @@ def enqueue(db: Session, kind: str, payload: dict[str, Any]) -> None:
 def process_outbox(factory: SessionFactory, handlers: Mapping[str, Handler]) -> int:
     """Do the waiting work and return how many items were tried."""
     tried = 0
-    while tried < BATCH and _process_next(factory, handlers):
+    end = monotonic() + LONGEST_RUN_SECONDS
+    while tried < BATCH and monotonic() < end and _process_next(factory, handlers):
         tried += 1
     return tried
 
@@ -72,4 +84,9 @@ def _process_next(factory: SessionFactory, handlers: Mapping[str, Handler]) -> b
             if attempts >= MAX_ATTEMPTS:
                 logger.error("Outbox work %s is set aside after %d attempts", kind, attempts)
                 event.failed_at = func.now()
+            if isinstance(error, TryLaterError):
+                db.flush()
+                earliest = func.now() + timedelta(seconds=error.seconds)
+                same = OutboxEvent.kind == kind, OutboxEvent.available_at < earliest
+                db.execute(update(OutboxEvent).where(*same).values(available_at=earliest))
     return True

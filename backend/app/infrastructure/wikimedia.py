@@ -21,6 +21,9 @@ USER_AGENT = "recipe-import/0.1"
 TIMEOUT_SECONDS = 20
 PAUSE_SECONDS = 1.5
 LONGEST_WAIT_SECONDS = 60
+# How long the import stops when the site says "slow down" without saying for how long.
+USUAL_PAUSE_SECONDS = 600
+LONGEST_PAUSE_SECONDS = 86_400
 MAX_PAGE_BYTES = 2 * 1024 * 1024
 MAX_PHOTO_BYTES = 10 * 1024 * 1024
 # One of the widths that the photo server prepares for everyone.
@@ -120,6 +123,9 @@ class Wikimedia:
             except urllib.error.HTTPError as error:
                 self._wait_as_asked(error)
                 content = self._read(request, limit)
+        except urllib.error.HTTPError as error:
+            pause = _read_pause(error)
+            raise SourceUnavailableError("the site refuses to answer", seconds=pause) from error
         except OSError as error:
             raise SourceUnavailableError("the site does not answer") from error
         if len(content) > limit:
@@ -140,3 +146,11 @@ class Wikimedia:
         if int(wait) > LONGEST_WAIT_SECONDS:
             raise error
         self._sleep(int(wait))
+
+
+def _read_pause(error: urllib.error.HTTPError) -> int:
+    if error.code not in (429, 503):
+        return 60
+    wait = error.headers.get("Retry-After", "")
+    seconds = int(wait) if re.fullmatch(r"\d+", wait) else USUAL_PAUSE_SECONDS
+    return min(seconds, LONGEST_PAUSE_SECONDS)

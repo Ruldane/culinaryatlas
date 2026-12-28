@@ -3,9 +3,11 @@
 import hashlib
 import logging
 from datetime import UTC, datetime
+from time import monotonic
 from typing import Any
 from uuid import UUID
 
+from celery.exceptions import SoftTimeLimitExceeded
 from sqlalchemy import func, select, text
 
 from app.core.errors import ApiError
@@ -30,8 +32,8 @@ from app.modules.studio.service import create_draft, submit
 
 logger = logging.getLogger(__name__)
 
-# A few pages at a time: the whole run must end before its lease in the outbox.
-BATCH = 15
+# One run must end well before the time limit of the worker. The next one goes on.
+LONGEST_RUN_SECONDS = 60.0
 # Any number, the same for every worker.
 _LOCK = 7_260_814
 _CHANGES = (
@@ -58,14 +60,17 @@ class ImportWork:
     def _run(self, _payload: dict[str, Any]) -> None:
         with self._factory() as guard:
             # Two workers would send two requests at the same time to the site.
-            guard.execute(text("SELECT pg_advisory_xact_lock(:key)"), {"key": _LOCK})
-            for _ in range(BATCH):
-                item = self._next()
-                if item is None:
-                    return
+            if not guard.scalar(text("SELECT pg_try_advisory_xact_lock(:key)"), {"key": _LOCK}):
+                return
+            end = monotonic() + LONGEST_RUN_SECONDS
+            while (item := self._next()) is not None:
                 self._import(item)
-        with self._factory.begin() as db:
-            enqueue(db, RUN, {})
+                if monotonic() >= end:
+                    break
+        # Looked at again without the lock: another worker may have just given up on a new page.
+        if self._next():
+            with self._factory.begin() as db:
+                enqueue(db, RUN, {})
 
     def _next(self) -> ImportItem | None:
         with self._factory() as db:
@@ -75,7 +80,7 @@ class ImportWork:
     def _import(self, item: ImportItem) -> None:
         try:
             self._stage(item)
-        except SourceUnavailableError:
+        except (SourceUnavailableError, SoftTimeLimitExceeded):
             # The page stays in the queue and the outbox tries again later.
             raise
         except PageRefusedError as refused:

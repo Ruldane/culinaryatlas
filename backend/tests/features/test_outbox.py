@@ -4,10 +4,17 @@ from collections.abc import Callable
 from concurrent.futures import ThreadPoolExecutor
 from typing import Any
 
+import pytest
 from sqlalchemy import text
 from sqlalchemy.orm import Session, sessionmaker
 
-from app.modules.outbox.service import MAX_ATTEMPTS, enqueue, process_outbox
+from app.modules.outbox import service
+from app.modules.outbox.service import (
+    MAX_ATTEMPTS,
+    TryLaterError,
+    enqueue,
+    process_outbox,
+)
 from tests.features.browser import Browser
 from tests.features.mailbox import Mailbox
 
@@ -70,3 +77,27 @@ def test_work_that_always_fails_is_set_aside(factory: Factory, scalar: Scalar, d
     assert len(calls) == MAX_ATTEMPTS
     assert scalar("SELECT failed_at IS NOT NULL FROM outbox")
     assert scalar("SELECT last_error FROM outbox") == "RuntimeError"
+
+
+def test_no_new_work_starts_when_the_time_is_over(
+    factory: Factory, monkeypatch: pytest.MonkeyPatch
+) -> None:
+    monkeypatch.setattr(service, "LONGEST_RUN_SECONDS", 0)
+    with factory.begin() as db:
+        enqueue(db, "test.count", {})
+
+    assert process_outbox(factory, {"test.count": lambda _: None}) == 0
+
+
+def test_all_the_work_of_a_kind_waits_as_long_as_asked(factory: Factory, scalar: Scalar) -> None:
+    add(factory, 3)
+    calls = []
+
+    def fail(payload: dict[str, Any]) -> None:
+        calls.append(payload)
+        raise TryLaterError("slow down", seconds=600)
+
+    process_outbox(factory, {"test.count": fail})
+
+    assert len(calls) == 1
+    assert scalar("SELECT min(available_at) > now() + interval '9 minutes' FROM outbox")

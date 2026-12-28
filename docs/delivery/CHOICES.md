@@ -44,4 +44,5 @@ On 2026-12-28 the owner approved F01 to F04, then lifted the phase gates: the re
 - A photo is taken only under CC0, CC BY, CC BY-SA or in the public domain, with its author. Otherwise the recipe comes without a photo.
 - An imported recipe has no owner. Administrators read, correct, approve, hide or delete it. A page whose recipe was deleted is never imported again.
 - One request at a time, with a pause, and the delay that the site asks for. The program names itself without naming its owner.
+- When the site says "slow down", the whole import stops for as long as it asks, or 10 minutes when it does not say.
 - The browser tests never call the real site. The whole path is tested through the API with the real worker code and a page prepared by the tests.

@@ -3,8 +3,11 @@
 from typing import Any
 
 import pytest
+from sqlalchemy import text
+from sqlalchemy.orm import Session
 
 from app.modules.accounts.models import Role
+from app.modules.imports import work
 from tests.features.browser import Browser, error_code
 from tests.features.imports.fake_library import SOUP
 from tests.features.mailbox import Mailbox
@@ -214,3 +217,34 @@ def test_only_administrators_import(join: Join, browser: Browser) -> None:
     assert ask(browser).status_code == 401
     assert ask(join("ada")).status_code == 403
     assert join("bob").get("/admin/imports").status_code == 403
+
+
+def test_a_second_worker_leaves_the_pages_to_the_first(
+    chief: Browser, mailbox: Mailbox, db: Session
+) -> None:
+    mailbox.library.pages[PAGE] = SOUP
+    ask(chief)
+
+    db.execute(text("SELECT pg_advisory_xact_lock(:key)"), {"key": work._LOCK})
+    mailbox.deliver()
+
+    assert first(chief)["status"] == "waiting"
+    db.rollback()
+    ask(chief)
+    mailbox.deliver()
+    assert first(chief)["status"] == "staged"
+
+
+def test_a_long_list_is_read_in_several_short_runs(
+    chief: Browser, mailbox: Mailbox, monkeypatch: pytest.MonkeyPatch
+) -> None:
+    monkeypatch.setattr(work, "LONGEST_RUN_SECONDS", 0)
+    pages = [f"Cookbook:Soup {number}" for number in range(3)]
+    for number, page in enumerate(pages):
+        mailbox.library.pages[page] = SOUP.replace("red lentils", f"red lentils {number}")
+    ask(chief, *pages)
+
+    mailbox.deliver()
+
+    items = chief.get("/admin/imports").json()["items"]
+    assert [item["status"] for item in items] == ["staged"] * 3
