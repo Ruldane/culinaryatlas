@@ -4,7 +4,9 @@ import json
 import logging
 import sys
 
-from app.core.logging import JsonFormatter
+import pytest
+
+from app.core.logging import JsonFormatter, configure_logging
 from app.core.request_id import request_id_var
 
 
@@ -44,3 +46,19 @@ def test_keeps_the_traceback_on_the_same_line() -> None:
 
     assert "\n" not in line
     assert "ValueError: boom" in json.loads(line)["exception"]
+
+
+def test_takes_over_the_plain_text_logs_of_the_web_server(
+    monkeypatch: pytest.MonkeyPatch, capsys: pytest.CaptureFixture[str]
+) -> None:
+    # Undo the global change after the test.
+    monkeypatch.setattr(logging.getLogger(), "handlers", [])
+    access = logging.getLogger("uvicorn.access")
+    monkeypatch.setattr(access, "handlers", [logging.StreamHandler()])
+    monkeypatch.setattr(access, "propagate", False)
+
+    configure_logging("INFO")
+    access.info("GET /ready")
+
+    lines = capsys.readouterr().err.splitlines()
+    assert [json.loads(line)["message"] for line in lines] == ["GET /ready"]
