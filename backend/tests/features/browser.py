@@ -25,6 +25,12 @@ class Browser:
     def patch(self, path: str, body: Any = None, **options: Any) -> Any:  # noqa: ANN401
         return self.request("PATCH", path, json=body, **options)
 
+    def put(self, path: str, body: Any = None, **options: Any) -> Any:  # noqa: ANN401
+        return self.request("PUT", path, json=body, **options)
+
+    def delete(self, path: str, **options: Any) -> Any:  # noqa: ANN401
+        return self.request("DELETE", path, **options)
+
     def sign_in(self, email: str, password: str) -> Any:  # noqa: ANN401
         """Sign in, and keep the CSRF token as the frontend does."""
         response = self.post("/auth/login", {"email": email, "password": password})

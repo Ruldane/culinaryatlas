@@ -17,6 +17,7 @@ from app.modules.catalog.reading import is_public
 from app.modules.media.images import SIZES, ImageRefusedError, check_image, render_copies
 from app.modules.media.models import MediaAsset, MediaStatus
 from app.modules.outbox.service import Handler, enqueue
+from app.modules.studio.models import RecipeDraft
 
 PROCESS = "media.process"
 DELETE = "media.delete"
@@ -97,6 +98,7 @@ def purge_unused(db: Session) -> None:
     unused = select(MediaAsset).where(
         MediaAsset.created_at < func.now() - UNUSED_AFTER,
         ~exists().where(RecipePhoto.media_id == MediaAsset.id),
+        ~exists().where(RecipeDraft.media_id == MediaAsset.id),
     )
     remove_assets(db, list(db.scalars(unused.with_for_update(skip_locked=True))))
 

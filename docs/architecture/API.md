@@ -22,7 +22,7 @@ All endpoints are under /api/v1 except health/readiness and generated documentat
 | F02 | GET /countries, /countries/{code}, /cuisines, /regions, /specialties |
 | F03 | GET /recipes?query=&country=&term=&ingredient=&max_time=&difficulty=&cursor=&limit=, GET /ingredients; `ingredient` can be repeated and all must be present; an unknown time never passes `max_time`; `approximate` says that only close spellings were found |
 | F04 | GET /recipes/{slug}; the browser scales the quantities, without AI |
-| F05 | POST /recipes; PATCH /recipes/{id}/draft; POST /recipes/{id}/publish; DELETE /recipes/{id} |
+| F05 | GET/POST /studio/recipes; GET/PATCH/DELETE /studio/recipes/{id}; GET /studio/recipes/{id}/preview; POST /studio/recipes/{id}/submit, /withdraw; GET /admin/reviews, /admin/reviews/{id}; POST /admin/reviews/{id}/approve, /return; GET /admin/recipes/hidden; POST /admin/recipes/{slug}/visibility. A save carries the `revision` it started from; a decision carries the `version_id` that was read |
 | F06 | POST /media; GET /media/{id}; GET /media/{id}/{small, medium or large} |
 | F07 | PUT/DELETE /me/favorites/{recipe_id}; CRUD /me/collections; collection item endpoints |
 | F08 | POST /admin/ingestion/jobs; GET /admin/ingestion/jobs/{id}; POST review/approve/retract endpoints |

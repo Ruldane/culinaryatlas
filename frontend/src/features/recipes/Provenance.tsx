@@ -1,3 +1,5 @@
+import { Link } from 'react-router';
+
 import { formatDate, t } from '@/i18n';
 import type { RecipeDetail } from '@/lib/api';
 
@@ -6,9 +8,16 @@ import styles from './Provenance.module.css';
 /** Where the recipe comes from, near its title. */
 export function OriginLabel({ recipe }: { recipe: RecipeDetail }) {
   const source = recipe.source?.title ?? '';
+  const { author } = recipe;
   return (
     <p className={styles.origin} data-origin={recipe.origin}>
-      {t(`recipe.origin.${recipe.origin}`, { source })}
+      {recipe.origin === 'user' && author ? (
+        <>
+          {t('recipe.origin.by')} <Link to={`/cooks/${author.handle}`}>{author.display_name}</Link>
+        </>
+      ) : (
+        t(`recipe.origin.${recipe.origin}`, { source })
+      )}
     </p>
   );
 }

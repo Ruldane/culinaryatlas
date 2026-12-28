@@ -3,9 +3,10 @@ import { atlas } from './en/atlas';
 import { common } from './en/common';
 import { cooking } from './en/cooking';
 import { recipes } from './en/recipes';
+import { studio } from './en/studio';
 
 /** Every text of the interface. A new language provides the same keys. */
-const en = { ...common, ...accounts, ...recipes, ...atlas, ...cooking } as const;
+const en = { ...common, ...accounts, ...recipes, ...atlas, ...cooking, ...studio } as const;
 
 export type MessageKey = keyof typeof en;
 

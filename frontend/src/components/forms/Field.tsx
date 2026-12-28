@@ -11,13 +11,16 @@ interface FieldProps extends Omit<ComponentProps<'input'>, 'name'> {
   hint?: string;
   /** Show a box of several lines instead of one. */
   lines?: number;
+  /** Show a list to choose from: values and their labels. */
+  choices?: readonly (readonly [value: string, label: string])[];
 }
 
 /** A labelled input. Its error comes from the form around it. */
-export function Field({ name, label, hint, lines, ...input }: FieldProps) {
+export function Field({ name, label, hint, lines, choices, ...input }: FieldProps) {
   const id = useId();
   const refused = useContext(RefusedFields).includes(name);
-  const errorKey = `field.${name}.invalid`;
+  // Every line of a list has the same texts, whatever its number.
+  const errorKey = `field.${name.replace(/\.\d+/g, '')}.invalid`;
   const error = refused && hasMessage(errorKey) ? t(errorKey) : undefined;
   const note = error ?? hint;
   const shared = {
@@ -29,15 +32,18 @@ export function Field({ name, label, hint, lines, ...input }: FieldProps) {
   return (
     <div className={styles.field}>
       <label htmlFor={id}>{label}</label>
-      {lines ? (
-        <textarea
-          {...shared}
-          rows={lines}
-          maxLength={input.maxLength}
-          defaultValue={input.defaultValue}
-        />
+      {choices ? (
+        <select {...(input as ComponentProps<'select'>)} {...shared}>
+          {choices.map(([value, text]) => (
+            <option key={value} value={value}>
+              {text}
+            </option>
+          ))}
+        </select>
+      ) : lines ? (
+        <textarea {...(input as ComponentProps<'textarea'>)} {...shared} rows={lines} />
       ) : (
-        <input {...shared} {...input} />
+        <input {...input} {...shared} />
       )}
       {note && (
         <p id={`${id}-note`} className={error ? styles.error : styles.hint}>

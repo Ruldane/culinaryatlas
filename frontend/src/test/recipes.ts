@@ -33,6 +33,7 @@ export const tagine: RecipeDetail = {
   servings: 4,
   origin: 'user',
   source: null,
+  author: null,
   countries: [{ code: 'MA', name: 'Morocco' }],
   photo: null,
   terms: [{ kind: 'specialty', slug: 'tagine', name: 'Tagine' }],

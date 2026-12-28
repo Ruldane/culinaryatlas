@@ -1,0 +1,107 @@
+.rows {
+  display: grid;
+  gap: var(--space-4);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.rows > li {
+  display: grid;
+  gap: var(--space-2) var(--space-3);
+  padding-block-end: var(--space-4);
+  border-block-end: 1px solid var(--color-border);
+}
+
+.line {
+  grid-template-columns: 5.5rem 7rem 1fr;
+}
+
+.line > :nth-child(3),
+.line > :nth-child(4),
+.line > :nth-child(5) {
+  grid-column: 1 / -1;
+}
+
+.line > .tools {
+  grid-column: 1 / -1;
+}
+
+.step {
+  grid-template-columns: 1fr;
+}
+
+.steps {
+  counter-reset: step;
+}
+
+.steps > li {
+  counter-increment: step;
+}
+
+.steps > li::before {
+  content: counter(step);
+  color: var(--color-accent);
+  font-family: var(--font-display);
+  font-size: 2.5rem;
+  line-height: 1;
+}
+
+.tools {
+  display: flex;
+  gap: var(--space-2);
+}
+
+.tools button {
+  inline-size: 2.75rem;
+  padding: 0;
+  border-color: var(--color-control-border);
+}
+
+.tools button[aria-disabled='true'] {
+  opacity: 0.45;
+  cursor: default;
+}
+
+.minutes {
+  max-inline-size: 12rem;
+}
+
+.add {
+  justify-self: start;
+  margin-block-start: var(--space-4);
+}
+
+.problem {
+  margin: 0;
+  color: var(--color-accent);
+  font-weight: 600;
+}
+
+@media (min-width: 40rem) {
+  .line {
+    grid-template-columns: 5.5rem 7rem 1fr 1fr;
+  }
+
+  .line > :nth-child(3) {
+    grid-column: 3 / -1;
+  }
+
+  .line > :nth-child(4) {
+    grid-column: 1 / 4;
+  }
+
+  .line > :nth-child(5) {
+    grid-column: 4;
+  }
+
+  .step {
+    grid-template-columns: 1fr auto;
+    align-items: end;
+  }
+
+  .step > :first-child,
+  .steps > li::before {
+    grid-column: 1 / -1;
+  }
+}

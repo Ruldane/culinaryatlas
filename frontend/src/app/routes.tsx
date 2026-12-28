@@ -7,6 +7,8 @@ import { EmailRequestPage } from '@/pages/accounts/EmailRequestPage';
 import { RegisterPage } from '@/pages/accounts/RegisterPage';
 import { SignInPage } from '@/pages/accounts/SignInPage';
 import { InvitationsPage } from '@/pages/admin/InvitationsPage';
+import { ReviewPage } from '@/pages/admin/ReviewPage';
+import { ReviewsPage } from '@/pages/admin/ReviewsPage';
 import { AtlasPage } from '@/pages/atlas/AtlasPage';
 import { CountryPage } from '@/pages/atlas/CountryPage';
 import { HomePage } from '@/pages/HomePage';
@@ -14,6 +16,9 @@ import { NotFoundPage } from '@/pages/NotFoundPage';
 import { CookingPage } from '@/pages/recipes/CookingPage';
 import { RecipePage } from '@/pages/recipes/RecipePage';
 import { RecipesPage } from '@/pages/recipes/RecipesPage';
+import { DraftPage } from '@/pages/studio/DraftPage';
+import { PreviewPage } from '@/pages/studio/PreviewPage';
+import { StudioPage } from '@/pages/studio/StudioPage';
 
 import { Layout } from './Layout';
 import { RouteError } from './RouteError';
@@ -36,7 +41,12 @@ export const routes: RouteObject[] = [
       { path: '/resend', element: <EmailRequestPage key="resend" kind="resend" /> },
       { path: '/account', element: <AccountPage /> },
       { path: '/cooks/:handle', element: <CookPage /> },
+      { path: '/studio', element: <StudioPage /> },
+      { path: '/studio/:id', element: <DraftPage /> },
+      { path: '/studio/:id/preview', element: <PreviewPage /> },
       { path: '/admin/invitations', element: <InvitationsPage /> },
+      { path: '/admin/reviews', element: <ReviewsPage /> },
+      { path: '/admin/reviews/:id', element: <ReviewPage /> },
       { path: '*', element: <NotFoundPage /> },
     ],
   },

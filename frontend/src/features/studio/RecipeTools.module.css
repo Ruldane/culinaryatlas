@@ -1,0 +1,19 @@
+.tools {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  gap: var(--space-4) var(--space-5);
+  padding: var(--space-5) var(--page-gutter);
+  border-block-start: 1px solid var(--color-border);
+}
+
+.tools details {
+  max-inline-size: 30rem;
+}
+
+.tools summary {
+  padding-block: var(--space-3);
+  cursor: pointer;
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}

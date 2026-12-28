@@ -1,0 +1,47 @@
+.photo {
+  display: grid;
+  justify-items: center;
+  align-content: start;
+  gap: var(--space-3);
+}
+
+.plate {
+  position: relative;
+  inline-size: min(70vw, 24rem);
+  border-radius: 50%;
+  transition: transform var(--duration-feedback);
+}
+
+.plate:hover {
+  transform: rotate(4deg);
+}
+
+/* The whole plate is the button. A file input also accepts a dropped file by itself. */
+.plate input {
+  position: absolute;
+  inset: 0;
+  inline-size: 100%;
+  block-size: 100%;
+  border-radius: 50%;
+  opacity: 0;
+  cursor: pointer;
+}
+
+.plate:focus-within {
+  outline: 3px solid var(--color-accent);
+  outline-offset: 6px;
+}
+
+.state {
+  max-inline-size: 30ch;
+  margin: 0;
+  color: var(--color-muted);
+  text-align: center;
+}
+
+.words {
+  display: grid;
+  gap: var(--space-3);
+  inline-size: 100%;
+  max-inline-size: 26rem;
+}

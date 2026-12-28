@@ -44,6 +44,8 @@ A conversation must enforce membership and block/recipient-policy checks on ever
 | recipe_equipment | version_id, appliance/equipment reference; comes with F12 |
 | media_assets | owner_id, folder (random), status, width, height |
 | recipe_photos | version_id, media_id, alt_text, rights, attribution, license, license_url, source_url |
+| recipe_drafts | recipe_id, content (JSON), revision, status, note, media_id, submitted_version_id; the only words that a cook can change |
+| recipe_reviews | recipe_id, title, reviewer_id, decision, note; kept when the recipe is deleted |
 | favorites | user_id, recipe_id unique pair |
 | collections | user_id, name, visibility |
 | collection_items | collection_id, recipe_id, position, unique pair |

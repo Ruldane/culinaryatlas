@@ -16,3 +16,14 @@ On 2026-12-28 the owner approved F01 to F04, then lifted the phase gates: the re
 - A photo is public only while a public recipe shows it. The browser asks again each time (`no-cache` with an ETag), so a withdrawn photo disappears at once.
 - A photo that no recipe uses is deleted after 7 days.
 - On the page, the photo is served in the well of the drawn plate. A recipe without a photo keeps the drawing.
+
+## Studio and approval (F05)
+
+- A draft is kept as the cook wrote it, even incomplete. It becomes a recipe version only when it is sent, and a version never changes afterwards.
+- Saving is a button, not automatic: two open windows could otherwise overwrite each other. The page warns before unsaved words are lost, and the server refuses a save that started from older words.
+- While a recipe waits for approval it cannot change. The cook can take it back. The administrator approves the exact version that was on the screen.
+- The address of a recipe follows its title until the first publication, then never changes.
+- Only the cook edits a recipe. Administrators edit only the recipes without a cook, such as imports. They can hide any recipe at once, with a reason, and show it again.
+- Deleting is immediate and for good, after a second question. The photo goes too. The record of the decisions stays.
+- "Fresh tomatoes, chopped" is searched as "tomato". Words that change the ingredient, such as smoked, ground or milk, are kept.
+- React Hook Form holds the lists of the editor. Zod was not added: the server already checks every rule and names the fields.

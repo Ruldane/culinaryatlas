@@ -28,10 +28,18 @@ function Account({ user }: { user: Me }) {
             <li>
               <Link to={`/cooks/${user.handle}`}>{t('account.public')}</Link>
             </li>
+            <li>
+              <Link to="/studio">{t('account.studio')}</Link>
+            </li>
             {user.role === 'administrator' && (
-              <li>
-                <Link to="/admin/invitations">{t('account.invitations')}</Link>
-              </li>
+              <>
+                <li>
+                  <Link to="/admin/reviews">{t('account.reviews')}</Link>
+                </li>
+                <li>
+                  <Link to="/admin/invitations">{t('account.invitations')}</Link>
+                </li>
+              </>
             )}
           </ul>
           <button

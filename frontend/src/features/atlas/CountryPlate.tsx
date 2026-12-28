@@ -9,7 +9,7 @@ interface CountryPlateProps {
   /** Any text. The same one always gives the same china and the same food. */
   seed: string;
   className?: string;
-  /** A real photo of the dish. It takes the place of the drawing. */
+  /** A real photo of the dish, in place of the drawing. Without words, it is decoration. */
   photo?: { src: string; alt: string };
 }
 
@@ -40,7 +40,7 @@ export function CountryPlate({ country, seed, className, photo }: CountryPlatePr
     <svg
       className={[styles.plate, styles[tone], className].filter(Boolean).join(' ')}
       viewBox="-1000 -1000 2000 2000"
-      {...(shown ? { role: 'img', 'aria-label': shown.alt } : { 'aria-hidden': true })}
+      {...(shown?.alt ? { role: 'img', 'aria-label': shown.alt } : { 'aria-hidden': true })}
       focusable="false"
     >
       {shown ? (

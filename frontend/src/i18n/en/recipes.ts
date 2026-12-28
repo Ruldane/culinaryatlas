@@ -11,6 +11,7 @@ export const recipes = {
   'recipe.difficulty.easy': 'Easy',
   'recipe.difficulty.medium': 'Medium',
   'recipe.difficulty.hard': 'Hard',
+  'recipe.origin.by': 'Written by',
   'recipe.origin.user': 'Written by a cook of the site',
   'recipe.origin.ai': 'Written by an AI. Nobody has tested it in a kitchen.',
   'recipe.origin.ai.short': 'Written by an AI',

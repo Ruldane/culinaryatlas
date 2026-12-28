@@ -1,0 +1,120 @@
+.editor {
+  display: grid;
+  gap: var(--space-6);
+  padding: var(--space-4) var(--page-gutter) 0;
+}
+
+.returned,
+.problem {
+  max-inline-size: 60ch;
+  margin: 0;
+  padding: var(--space-3) var(--space-4);
+  border: 2px solid var(--color-accent);
+  border-radius: var(--radius-control);
+  background: var(--color-surface);
+  white-space: pre-line;
+}
+
+.returned {
+  border-color: var(--color-warm);
+}
+
+.hero {
+  display: grid;
+  gap: var(--space-6);
+}
+
+.words {
+  display: grid;
+  align-content: start;
+  gap: var(--space-4);
+}
+
+/* The title is written at the size at which it is read. */
+.title input {
+  padding: 0;
+  border: 0;
+  border-block-end: 3px solid var(--color-ink);
+  border-radius: 0;
+  background: none;
+  font-family: var(--font-display);
+  font-size: var(--text-title);
+}
+
+.title input::placeholder {
+  color: var(--color-muted);
+  opacity: 0.7;
+}
+
+.facts {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(8.5rem, 1fr));
+  align-items: start;
+  gap: var(--space-4);
+}
+
+.body {
+  display: grid;
+  gap: var(--space-6);
+  margin-inline: calc(var(--page-gutter) * -1);
+  padding: var(--space-6) var(--page-gutter);
+  background: var(--color-surface);
+}
+
+.body h2,
+.send h2 {
+  margin-block: 0 var(--space-4);
+  font-size: var(--text-title);
+}
+
+.send {
+  max-inline-size: 60ch;
+}
+
+.send label {
+  display: flex;
+  align-items: baseline;
+  gap: var(--space-3);
+  margin-block: var(--space-4);
+  cursor: pointer;
+}
+
+.send input {
+  flex: none;
+  inline-size: 1.25rem;
+  block-size: 1.25rem;
+  accent-color: var(--color-ink);
+  transform: translateY(0.2rem);
+}
+
+/* Saving stays under the thumb, however long the recipe is. */
+.bar {
+  position: sticky;
+  inset-block-end: 0;
+  z-index: 1;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-3);
+  margin-inline: calc(var(--page-gutter) * -1);
+  padding: var(--space-3) var(--page-gutter);
+  border-block-start: 2px solid var(--color-ink);
+  background: var(--color-background);
+}
+
+.bar p {
+  flex: 1;
+  min-inline-size: 8rem;
+  margin: 0;
+}
+
+@media (min-width: 60rem) {
+  .hero {
+    grid-template-columns: 7fr 5fr;
+  }
+
+  .body {
+    grid-template-columns: 1fr 1fr;
+    gap: var(--space-7);
+  }
+}

@@ -11,6 +11,7 @@ from sqlalchemy.orm import Session
 
 from app.core.errors import ApiError
 from app.modules.catalog.content import RecipeContent, TermName
+from app.modules.catalog.ingredient_names import common_name, ingredient_key
 from app.modules.catalog.models import (
     Ingredient,
     Origin,
@@ -33,14 +34,18 @@ PARTS = {"countries", "terms", "ingredients", "steps", "source", "photo"}
 
 
 def create_recipe(db: Session, title: str, owner_id: UUID | None) -> Recipe:
-    """Create a recipe without content. Its address never changes afterwards."""
-    slug = slugify(title) or "recipe"
-    if db.scalar(select(Recipe.id).where(Recipe.slug == slug)):
-        slug = f"{slug}-{secrets.token_hex(3)}"
-    recipe = Recipe(slug=slug, owner_id=owner_id)
+    """Create a recipe without content."""
+    recipe = Recipe(slug=_free_address(db, title), owner_id=owner_id)
     db.add(recipe)
     db.flush()
     return recipe
+
+
+def _free_address(db: Session, title: str, recipe_id: UUID | None = None) -> str:
+    """Make an address from a title, longer when another recipe already has it."""
+    slug = slugify(title) or "recipe"
+    holder = db.scalar(select(Recipe.id).where(Recipe.slug == slug))
+    return slug if holder in (None, recipe_id) else f"{slug}-{secrets.token_hex(3)}"
 
 
 def add_version(
@@ -101,9 +106,13 @@ def _plain(part: BaseModel) -> dict[str, Any]:
 
 
 def _find_ingredient(db: Session, name: str) -> UUID:
-    slug = slugify(name)
-    db.execute(insert(Ingredient).values(slug=slug, name=name).on_conflict_do_nothing())
-    return db.scalars(select(Ingredient.id).where(Ingredient.slug == slug)).one()
+    slugs = (slugify(name), ingredient_key(name))
+    known = db.scalar(select(Ingredient.id).where(Ingredient.slug.in_(slugs)))
+    if known:
+        return known
+    values = {"slug": slugs[1], "name": common_name(name)}
+    db.execute(insert(Ingredient).values(values).on_conflict_do_nothing())
+    return db.scalars(select(Ingredient.id).where(Ingredient.slug == slugs[1])).one()
 
 
 def _find_term(db: Session, term: TermName) -> UUID:
@@ -122,6 +131,8 @@ def publish(db: Session, recipe: Recipe, version: RecipeVersion) -> None:
         raise ValueError("this version belongs to another recipe")
     recipe.published_version_id = version.id
     if recipe.published_at is None:
+        # The address follows the title until readers know it, and never changes afterwards.
+        recipe.slug = _free_address(db, version.title, recipe.id)
         recipe.published_at = func.now()
     db.flush()
     index_recipes(db, recipe.id)
@@ -130,4 +141,10 @@ def publish(db: Session, recipe: Recipe, version: RecipeVersion) -> None:
 def retract(db: Session, recipe: Recipe) -> None:
     """Hide a recipe from everyone, at once."""
     recipe.retracted_at = func.now()
+    db.flush()
+
+
+def restore(db: Session, recipe: Recipe) -> None:
+    """Show a hidden recipe again."""
+    recipe.retracted_at = None
     db.flush()

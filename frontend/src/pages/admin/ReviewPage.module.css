@@ -1,0 +1,26 @@
+.decision {
+  display: grid;
+  gap: var(--space-5) var(--space-7);
+  padding: var(--space-6) var(--page-gutter) var(--space-7);
+  border-block-start: 4px solid var(--color-warm);
+}
+
+.decision h2 {
+  margin: 0;
+  font-size: var(--text-title);
+}
+
+.decision p {
+  max-inline-size: 40ch;
+  margin-block-start: 0;
+}
+
+@media (min-width: 52rem) {
+  .decision {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .decision h2 {
+    grid-column: 1 / -1;
+  }
+}

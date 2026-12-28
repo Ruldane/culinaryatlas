@@ -1,0 +1,11 @@
+.question {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-3);
+}
+
+.question p {
+  margin: 0;
+  font-weight: 650;
+}

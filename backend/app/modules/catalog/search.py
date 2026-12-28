@@ -10,6 +10,7 @@ from sqlalchemy.orm import Session, selectinload
 
 from app.modules.catalog.content import Difficulty
 from app.modules.catalog.cursor import decode_cursor, encode_cursor
+from app.modules.catalog.ingredient_names import ingredient_key
 from app.modules.catalog.models import (
     Ingredient,
     Recipe,
@@ -127,7 +128,7 @@ def _apply_filters(matches: Select[Any], filters: RecipeFilters) -> Select[Any]:
             version_id.in_(
                 select(RecipeIngredient.version_id)
                 .join(Ingredient, Ingredient.id == RecipeIngredient.ingredient_id)
-                .where(Ingredient.slug == slugify(name))
+                .where(Ingredient.slug.in_([slugify(name), ingredient_key(name)]))
             )
         )
     if filters.max_time:

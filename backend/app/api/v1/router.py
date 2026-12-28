@@ -2,7 +2,7 @@
 
 from fastapi import APIRouter, Depends
 
-from app.api.v1 import admin, auth, media, profiles, recipes
+from app.api.v1 import admin, auth, media, profiles, recipes, reviews, studio
 from app.api.v1.dependencies import check_origin
 from app.core.errors import ErrorResponse
 
@@ -16,3 +16,5 @@ router.include_router(profiles.router)
 router.include_router(admin.router)
 router.include_router(recipes.router)
 router.include_router(media.router)
+router.include_router(studio.router)
+router.include_router(reviews.router)

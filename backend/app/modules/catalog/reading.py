@@ -1,11 +1,14 @@
 """Read the published catalog."""
 
+from uuid import UUID
+
 from sqlalchemy import ColumnElement, and_, select
 from sqlalchemy.orm import Session
 
 from app.core.errors import ApiError
+from app.modules.accounts.models import Profile, User
 from app.modules.catalog.models import Recipe, RecipeVersion
-from app.modules.catalog.schemas import RecipeDetail
+from app.modules.catalog.schemas import AuthorName, RecipeDetail
 
 
 def is_public() -> ColumnElement[bool]:
@@ -15,12 +18,35 @@ def is_public() -> ColumnElement[bool]:
 
 def get_recipe(db: Session, slug: str) -> RecipeDetail:
     """Return a published recipe. A hidden one looks as if it did not exist."""
-    version = db.scalar(
-        select(RecipeVersion)
+    row = db.execute(
+        select(Recipe, RecipeVersion)
         .join(Recipe, Recipe.published_version_id == RecipeVersion.id)
         .where(Recipe.slug == slug, is_public())
-    )
-    if version is None:
+    ).one_or_none()
+    if row is None:
         raise ApiError(404, "not_found", "This recipe does not exist.")
-    values = {name: getattr(version, name) for name in RecipeDetail.model_fields if name != "slug"}
-    return RecipeDetail.model_validate(values | {"slug": slug})
+    recipe, version = row
+    return describe_version(db, recipe, version)
+
+
+def describe_version(db: Session, recipe: Recipe, version: RecipeVersion) -> RecipeDetail:
+    """Return one version as its page shows it. The caller has checked who may see it."""
+    values = {
+        name: getattr(version, name)
+        for name in RecipeDetail.model_fields
+        if name not in ("slug", "author")
+    }
+    author = find_author(db, recipe.owner_id)
+    return RecipeDetail.model_validate(values | {"slug": recipe.slug, "author": author})
+
+
+def find_author(db: Session, owner_id: UUID | None) -> AuthorName | None:
+    """Return the public name of a cook. A closed account has none."""
+    if owner_id is None:
+        return None
+    profile = db.scalar(
+        select(Profile)
+        .join(User, User.id == Profile.user_id)
+        .where(User.id == owner_id, User.status == "active")
+    )
+    return AuthorName.model_validate(profile) if profile else None

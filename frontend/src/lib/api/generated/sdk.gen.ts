@@ -2,7 +2,7 @@
 
 import type { Client, ClientMeta, Options as Options2, RequestResult, TDataShape } from './client';
 import { client } from './client.gen';
-import type { CreateInvitationData, CreateInvitationErrors, CreateInvitationResponses, GetCountryData, GetCountryErrors, GetCountryResponses, GetHealthData, GetHealthResponses, GetMeData, GetMeErrors, GetMeResponses, GetPhotoData, GetPhotoErrors, GetPhotoFileData, GetPhotoFileErrors, GetPhotoFileResponses, GetPhotoResponses, GetProfileData, GetProfileErrors, GetProfileResponses, GetReadinessData, GetReadinessErrors, GetReadinessResponses, GetRecipeData, GetRecipeErrors, GetRecipeResponses, GetSessionData, GetSessionErrors, GetSessionResponses, ListCountriesData, ListCountriesErrors, ListCountriesResponses, ListCuisinesData, ListCuisinesErrors, ListCuisinesResponses, ListIngredientsData, ListIngredientsErrors, ListIngredientsResponses, ListInvitationsData, ListInvitationsErrors, ListInvitationsResponses, ListRecipesData, ListRecipesErrors, ListRecipesResponses, ListRegionsData, ListRegionsErrors, ListRegionsResponses, ListSpecialtiesData, ListSpecialtiesErrors, ListSpecialtiesResponses, RegisterData, RegisterErrors, RegisterResponses, RequestRecoveryData, RequestRecoveryErrors, RequestRecoveryResponses, RequestVerificationData, RequestVerificationErrors, RequestVerificationResponses, ResetPasswordData, ResetPasswordErrors, ResetPasswordResponses, SignInData, SignInErrors, SignInResponses, SignOutData, SignOutErrors, SignOutResponses, UpdateMeData, UpdateMeErrors, UpdateMeResponses, UploadPhotoData, UploadPhotoErrors, UploadPhotoResponses, VerifyEmailData, VerifyEmailErrors, VerifyEmailResponses } from './types.gen';
+import type { ApproveRecipeData, ApproveRecipeErrors, ApproveRecipeResponses, ChangeVisibilityData, ChangeVisibilityErrors, ChangeVisibilityResponses, CreateInvitationData, CreateInvitationErrors, CreateInvitationResponses, DeleteRecipeData, DeleteRecipeErrors, DeleteRecipeResponses, GetCountryData, GetCountryErrors, GetCountryResponses, GetDraftData, GetDraftErrors, GetDraftResponses, GetHealthData, GetHealthResponses, GetMeData, GetMeErrors, GetMeResponses, GetPhotoData, GetPhotoErrors, GetPhotoFileData, GetPhotoFileErrors, GetPhotoFileResponses, GetPhotoResponses, GetProfileData, GetProfileErrors, GetProfileResponses, GetReadinessData, GetReadinessErrors, GetReadinessResponses, GetRecipeData, GetRecipeErrors, GetRecipeResponses, GetReviewData, GetReviewErrors, GetReviewResponses, GetSessionData, GetSessionErrors, GetSessionResponses, ListCountriesData, ListCountriesErrors, ListCountriesResponses, ListCuisinesData, ListCuisinesErrors, ListCuisinesResponses, ListHiddenRecipesData, ListHiddenRecipesErrors, ListHiddenRecipesResponses, ListIngredientsData, ListIngredientsErrors, ListIngredientsResponses, ListInvitationsData, ListInvitationsErrors, ListInvitationsResponses, ListOwnRecipesData, ListOwnRecipesErrors, ListOwnRecipesResponses, ListRecipesData, ListRecipesErrors, ListRecipesResponses, ListRegionsData, ListRegionsErrors, ListRegionsResponses, ListReviewsData, ListReviewsErrors, ListReviewsResponses, ListSpecialtiesData, ListSpecialtiesErrors, ListSpecialtiesResponses, PreviewDraftData, PreviewDraftErrors, PreviewDraftResponses, RegisterData, RegisterErrors, RegisterResponses, RequestRecoveryData, RequestRecoveryErrors, RequestRecoveryResponses, RequestVerificationData, RequestVerificationErrors, RequestVerificationResponses, ResetPasswordData, ResetPasswordErrors, ResetPasswordResponses, ReturnRecipeData, ReturnRecipeErrors, ReturnRecipeResponses, SaveDraftData, SaveDraftErrors, SaveDraftResponses, SignInData, SignInErrors, SignInResponses, SignOutData, SignOutErrors, SignOutResponses, StartRecipeData, StartRecipeErrors, StartRecipeResponses, SubmitDraftData, SubmitDraftErrors, SubmitDraftResponses, UpdateMeData, UpdateMeErrors, UpdateMeResponses, UploadPhotoData, UploadPhotoErrors, UploadPhotoResponses, VerifyEmailData, VerifyEmailErrors, VerifyEmailResponses, WithdrawDraftData, WithdrawDraftErrors, WithdrawDraftResponses } from './types.gen';
 
 export type Options<TData extends TDataShape = TDataShape, ThrowOnError extends boolean = boolean, TResponse = unknown> = Options2<TData, ThrowOnError, TResponse> & {
     /**
@@ -256,3 +256,143 @@ export const getPhoto = <ThrowOnError extends boolean = false>(options: Options<
  * Return one copy of a photo.
  */
 export const getPhotoFile = <ThrowOnError extends boolean = false>(options: Options<GetPhotoFileData, ThrowOnError>): RequestResult<GetPhotoFileResponses, GetPhotoFileErrors, ThrowOnError> => (options.client ?? client).get<GetPhotoFileResponses, GetPhotoFileErrors, ThrowOnError>({ url: '/api/v1/media/{media_id}/{size}', ...options });
+
+/**
+ * List Own Recipes
+ *
+ * List the recipes of the signed-in cook.
+ */
+export const listOwnRecipes = <ThrowOnError extends boolean = false>(options?: Options<ListOwnRecipesData, ThrowOnError>): RequestResult<ListOwnRecipesResponses, ListOwnRecipesErrors, ThrowOnError> => (options?.client ?? client).get<ListOwnRecipesResponses, ListOwnRecipesErrors, ThrowOnError>({ url: '/api/v1/studio/recipes', ...options });
+
+/**
+ * Start Recipe
+ *
+ * Start an empty recipe, or open the draft of a published one.
+ */
+export const startRecipe = <ThrowOnError extends boolean = false>(options: Options<StartRecipeData, ThrowOnError>): RequestResult<StartRecipeResponses, StartRecipeErrors, ThrowOnError> => (options.client ?? client).post<StartRecipeResponses, StartRecipeErrors, ThrowOnError>({
+    url: '/api/v1/studio/recipes',
+    ...options,
+    headers: {
+        'Content-Type': 'application/json',
+        ...options.headers
+    }
+});
+
+/**
+ * Delete
+ *
+ * Delete the recipe for good, even when it is published.
+ */
+export const deleteRecipe = <ThrowOnError extends boolean = false>(options: Options<DeleteRecipeData, ThrowOnError>): RequestResult<DeleteRecipeResponses, DeleteRecipeErrors, ThrowOnError> => (options.client ?? client).delete<DeleteRecipeResponses, DeleteRecipeErrors, ThrowOnError>({ url: '/api/v1/studio/recipes/{recipe_id}', ...options });
+
+/**
+ * Get Draft
+ *
+ * Return the words being written.
+ */
+export const getDraft = <ThrowOnError extends boolean = false>(options: Options<GetDraftData, ThrowOnError>): RequestResult<GetDraftResponses, GetDraftErrors, ThrowOnError> => (options.client ?? client).get<GetDraftResponses, GetDraftErrors, ThrowOnError>({ url: '/api/v1/studio/recipes/{recipe_id}', ...options });
+
+/**
+ * Save Draft
+ *
+ * Replace the words being written. Readers see nothing of it.
+ */
+export const saveDraft = <ThrowOnError extends boolean = false>(options: Options<SaveDraftData, ThrowOnError>): RequestResult<SaveDraftResponses, SaveDraftErrors, ThrowOnError> => (options.client ?? client).patch<SaveDraftResponses, SaveDraftErrors, ThrowOnError>({
+    url: '/api/v1/studio/recipes/{recipe_id}',
+    ...options,
+    headers: {
+        'Content-Type': 'application/json',
+        ...options.headers
+    }
+});
+
+/**
+ * Preview
+ *
+ * Return the draft as a page would show it, even incomplete.
+ */
+export const previewDraft = <ThrowOnError extends boolean = false>(options: Options<PreviewDraftData, ThrowOnError>): RequestResult<PreviewDraftResponses, PreviewDraftErrors, ThrowOnError> => (options.client ?? client).get<PreviewDraftResponses, PreviewDraftErrors, ThrowOnError>({ url: '/api/v1/studio/recipes/{recipe_id}/preview', ...options });
+
+/**
+ * Submit
+ *
+ * Send the recipe for approval. `fields` names what is missing.
+ */
+export const submitDraft = <ThrowOnError extends boolean = false>(options: Options<SubmitDraftData, ThrowOnError>): RequestResult<SubmitDraftResponses, SubmitDraftErrors, ThrowOnError> => (options.client ?? client).post<SubmitDraftResponses, SubmitDraftErrors, ThrowOnError>({
+    url: '/api/v1/studio/recipes/{recipe_id}/submit',
+    ...options,
+    headers: {
+        'Content-Type': 'application/json',
+        ...options.headers
+    }
+});
+
+/**
+ * Withdraw
+ *
+ * Take the recipe back from the queue.
+ */
+export const withdrawDraft = <ThrowOnError extends boolean = false>(options: Options<WithdrawDraftData, ThrowOnError>): RequestResult<WithdrawDraftResponses, WithdrawDraftErrors, ThrowOnError> => (options.client ?? client).post<WithdrawDraftResponses, WithdrawDraftErrors, ThrowOnError>({ url: '/api/v1/studio/recipes/{recipe_id}/withdraw', ...options });
+
+/**
+ * List Reviews
+ *
+ * List the recipes that wait for a decision.
+ */
+export const listReviews = <ThrowOnError extends boolean = false>(options?: Options<ListReviewsData, ThrowOnError>): RequestResult<ListReviewsResponses, ListReviewsErrors, ThrowOnError> => (options?.client ?? client).get<ListReviewsResponses, ListReviewsErrors, ThrowOnError>({ url: '/api/v1/admin/reviews', ...options });
+
+/**
+ * Get Review
+ *
+ * Return a waiting recipe as readers would see it.
+ */
+export const getReview = <ThrowOnError extends boolean = false>(options: Options<GetReviewData, ThrowOnError>): RequestResult<GetReviewResponses, GetReviewErrors, ThrowOnError> => (options.client ?? client).get<GetReviewResponses, GetReviewErrors, ThrowOnError>({ url: '/api/v1/admin/reviews/{recipe_id}', ...options });
+
+/**
+ * Approve
+ *
+ * Publish the waiting version.
+ */
+export const approveRecipe = <ThrowOnError extends boolean = false>(options: Options<ApproveRecipeData, ThrowOnError>): RequestResult<ApproveRecipeResponses, ApproveRecipeErrors, ThrowOnError> => (options.client ?? client).post<ApproveRecipeResponses, ApproveRecipeErrors, ThrowOnError>({
+    url: '/api/v1/admin/reviews/{recipe_id}/approve',
+    ...options,
+    headers: {
+        'Content-Type': 'application/json',
+        ...options.headers
+    }
+});
+
+/**
+ * Send Back
+ *
+ * Send the recipe back to its cook, with the reason.
+ */
+export const returnRecipe = <ThrowOnError extends boolean = false>(options: Options<ReturnRecipeData, ThrowOnError>): RequestResult<ReturnRecipeResponses, ReturnRecipeErrors, ThrowOnError> => (options.client ?? client).post<ReturnRecipeResponses, ReturnRecipeErrors, ThrowOnError>({
+    url: '/api/v1/admin/reviews/{recipe_id}/return',
+    ...options,
+    headers: {
+        'Content-Type': 'application/json',
+        ...options.headers
+    }
+});
+
+/**
+ * List Hidden
+ *
+ * List the recipes that an administrator has hidden.
+ */
+export const listHiddenRecipes = <ThrowOnError extends boolean = false>(options?: Options<ListHiddenRecipesData, ThrowOnError>): RequestResult<ListHiddenRecipesResponses, ListHiddenRecipesErrors, ThrowOnError> => (options?.client ?? client).get<ListHiddenRecipesResponses, ListHiddenRecipesErrors, ThrowOnError>({ url: '/api/v1/admin/recipes/hidden', ...options });
+
+/**
+ * Change Visibility
+ *
+ * Hide a published recipe from everyone at once, or show it again.
+ */
+export const changeVisibility = <ThrowOnError extends boolean = false>(options: Options<ChangeVisibilityData, ThrowOnError>): RequestResult<ChangeVisibilityResponses, ChangeVisibilityErrors, ThrowOnError> => (options.client ?? client).post<ChangeVisibilityResponses, ChangeVisibilityErrors, ThrowOnError>({
+    url: '/api/v1/admin/recipes/{slug}/visibility',
+    ...options,
+    headers: {
+        'Content-Type': 'application/json',
+        ...options.headers
+    }
+});

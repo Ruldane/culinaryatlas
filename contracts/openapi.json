@@ -1073,10 +1073,637 @@
           }
         }
       }
+    },
+    "/api/v1/studio/recipes": {
+      "get": {
+        "tags": [
+          "studio"
+        ],
+        "summary": "List Own Recipes",
+        "description": "List the recipes of the signed-in cook.",
+        "operationId": "listOwnRecipes",
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/OwnRecipeList"
+                }
+              }
+            }
+          },
+          "4XX": {
+            "description": "The request was refused",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "tags": [
+          "studio"
+        ],
+        "summary": "Start Recipe",
+        "description": "Start an empty recipe, or open the draft of a published one.",
+        "operationId": "startRecipe",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/NewDraft"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "201": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Draft"
+                }
+              }
+            }
+          },
+          "4XX": {
+            "description": "The request was refused",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/studio/recipes/{recipe_id}": {
+      "get": {
+        "tags": [
+          "studio"
+        ],
+        "summary": "Get Draft",
+        "description": "Return the words being written.",
+        "operationId": "getDraft",
+        "parameters": [
+          {
+            "name": "recipe_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "uuid",
+              "title": "Recipe Id"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Draft"
+                }
+              }
+            }
+          },
+          "4XX": {
+            "description": "The request was refused",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      },
+      "patch": {
+        "tags": [
+          "studio"
+        ],
+        "summary": "Save Draft",
+        "description": "Replace the words being written. Readers see nothing of it.",
+        "operationId": "saveDraft",
+        "parameters": [
+          {
+            "name": "recipe_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "uuid",
+              "title": "Recipe Id"
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/DraftSave"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Draft"
+                }
+              }
+            }
+          },
+          "4XX": {
+            "description": "The request was refused",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      },
+      "delete": {
+        "tags": [
+          "studio"
+        ],
+        "summary": "Delete",
+        "description": "Delete the recipe for good, even when it is published.",
+        "operationId": "deleteRecipe",
+        "parameters": [
+          {
+            "name": "recipe_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "uuid",
+              "title": "Recipe Id"
+            }
+          }
+        ],
+        "responses": {
+          "204": {
+            "description": "Successful Response"
+          },
+          "4XX": {
+            "description": "The request was refused",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/studio/recipes/{recipe_id}/preview": {
+      "get": {
+        "tags": [
+          "studio"
+        ],
+        "summary": "Preview",
+        "description": "Return the draft as a page would show it, even incomplete.",
+        "operationId": "previewDraft",
+        "parameters": [
+          {
+            "name": "recipe_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "uuid",
+              "title": "Recipe Id"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/RecipeDetail"
+                }
+              }
+            }
+          },
+          "4XX": {
+            "description": "The request was refused",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/studio/recipes/{recipe_id}/submit": {
+      "post": {
+        "tags": [
+          "studio"
+        ],
+        "summary": "Submit",
+        "description": "Send the recipe for approval. `fields` names what is missing.",
+        "operationId": "submitDraft",
+        "parameters": [
+          {
+            "name": "recipe_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "uuid",
+              "title": "Recipe Id"
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/Submission"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Draft"
+                }
+              }
+            }
+          },
+          "4XX": {
+            "description": "The request was refused",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/studio/recipes/{recipe_id}/withdraw": {
+      "post": {
+        "tags": [
+          "studio"
+        ],
+        "summary": "Withdraw",
+        "description": "Take the recipe back from the queue.",
+        "operationId": "withdrawDraft",
+        "parameters": [
+          {
+            "name": "recipe_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "uuid",
+              "title": "Recipe Id"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Draft"
+                }
+              }
+            }
+          },
+          "4XX": {
+            "description": "The request was refused",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/admin/reviews": {
+      "get": {
+        "tags": [
+          "admin"
+        ],
+        "summary": "List Reviews",
+        "description": "List the recipes that wait for a decision.",
+        "operationId": "listReviews",
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/WaitingList"
+                }
+              }
+            }
+          },
+          "4XX": {
+            "description": "The request was refused",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/admin/reviews/{recipe_id}": {
+      "get": {
+        "tags": [
+          "admin"
+        ],
+        "summary": "Get Review",
+        "description": "Return a waiting recipe as readers would see it.",
+        "operationId": "getReview",
+        "parameters": [
+          {
+            "name": "recipe_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "uuid",
+              "title": "Recipe Id"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ReviewPage"
+                }
+              }
+            }
+          },
+          "4XX": {
+            "description": "The request was refused",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/admin/reviews/{recipe_id}/approve": {
+      "post": {
+        "tags": [
+          "admin"
+        ],
+        "summary": "Approve",
+        "description": "Publish the waiting version.",
+        "operationId": "approveRecipe",
+        "parameters": [
+          {
+            "name": "recipe_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "uuid",
+              "title": "Recipe Id"
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/Approval"
+              }
+            }
+          }
+        },
+        "responses": {
+          "204": {
+            "description": "Successful Response"
+          },
+          "4XX": {
+            "description": "The request was refused",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/admin/reviews/{recipe_id}/return": {
+      "post": {
+        "tags": [
+          "admin"
+        ],
+        "summary": "Send Back",
+        "description": "Send the recipe back to its cook, with the reason.",
+        "operationId": "returnRecipe",
+        "parameters": [
+          {
+            "name": "recipe_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "uuid",
+              "title": "Recipe Id"
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/Return"
+              }
+            }
+          }
+        },
+        "responses": {
+          "204": {
+            "description": "Successful Response"
+          },
+          "4XX": {
+            "description": "The request was refused",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/admin/recipes/hidden": {
+      "get": {
+        "tags": [
+          "admin"
+        ],
+        "summary": "List Hidden",
+        "description": "List the recipes that an administrator has hidden.",
+        "operationId": "listHiddenRecipes",
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HiddenList"
+                }
+              }
+            }
+          },
+          "4XX": {
+            "description": "The request was refused",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/admin/recipes/{slug}/visibility": {
+      "post": {
+        "tags": [
+          "admin"
+        ],
+        "summary": "Change Visibility",
+        "description": "Hide a published recipe from everyone at once, or show it again.",
+        "operationId": "changeVisibility",
+        "parameters": [
+          {
+            "name": "slug",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "title": "Slug"
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/Visibility"
+              }
+            }
+          }
+        },
+        "responses": {
+          "204": {
+            "description": "Successful Response"
+          },
+          "4XX": {
+            "description": "The request was refused",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      }
     }
   },
   "components": {
     "schemas": {
+      "Approval": {
+        "properties": {
+          "version_id": {
+            "type": "string",
+            "format": "uuid",
+            "title": "Version Id"
+          }
+        },
+        "type": "object",
+        "required": [
+          "version_id"
+        ],
+        "title": "Approval",
+        "description": "The version that the administrator has read."
+      },
+      "AuthorName": {
+        "properties": {
+          "handle": {
+            "type": "string",
+            "title": "Handle"
+          },
+          "display_name": {
+            "type": "string",
+            "title": "Display Name"
+          }
+        },
+        "type": "object",
+        "required": [
+          "handle",
+          "display_name"
+        ],
+        "title": "AuthorName",
+        "description": "The cook who wrote a recipe on this site."
+      },
       "CountryDetail": {
         "properties": {
           "code": {
@@ -1202,6 +1829,430 @@
         "title": "Credentials",
         "description": "Sign-in form. The limits of a new password do not apply to an existing one."
       },
+      "Draft": {
+        "properties": {
+          "id": {
+            "type": "string",
+            "format": "uuid",
+            "title": "Id"
+          },
+          "title": {
+            "type": "string",
+            "title": "Title"
+          },
+          "status": {
+            "type": "string",
+            "enum": [
+              "editing",
+              "submitted",
+              "returned",
+              "published"
+            ],
+            "title": "Status"
+          },
+          "slug": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Slug"
+          },
+          "withdrawn": {
+            "type": "boolean",
+            "title": "Withdrawn",
+            "description": "An administrator has hidden it from the readers."
+          },
+          "updated_at": {
+            "type": "string",
+            "format": "date-time",
+            "title": "Updated At"
+          },
+          "revision": {
+            "type": "integer",
+            "title": "Revision"
+          },
+          "note": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Note",
+            "description": "Why the administrator sent it back."
+          },
+          "origin": {
+            "type": "string",
+            "enum": [
+              "user",
+              "imported",
+              "ai"
+            ],
+            "title": "Origin"
+          },
+          "content": {
+            "$ref": "#/components/schemas/DraftContent"
+          }
+        },
+        "type": "object",
+        "required": [
+          "id",
+          "title",
+          "status",
+          "slug",
+          "withdrawn",
+          "updated_at",
+          "revision",
+          "note",
+          "origin",
+          "content"
+        ],
+        "title": "Draft",
+        "description": "Everything the editor needs. Send `revision` back with the next save."
+      },
+      "DraftContent": {
+        "properties": {
+          "title": {
+            "type": "string",
+            "maxLength": 120,
+            "pattern": "^[^\\x00]*$",
+            "title": "Title",
+            "default": ""
+          },
+          "description": {
+            "type": "string",
+            "maxLength": 600,
+            "pattern": "^[^\\x00]*$",
+            "title": "Description",
+            "default": ""
+          },
+          "servings": {
+            "anyOf": [
+              {
+                "type": "integer",
+                "maximum": 100.0,
+                "minimum": 0.0
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Servings"
+          },
+          "prep_minutes": {
+            "anyOf": [
+              {
+                "type": "integer",
+                "maximum": 20160.0,
+                "minimum": 0.0
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Prep Minutes"
+          },
+          "cook_minutes": {
+            "anyOf": [
+              {
+                "type": "integer",
+                "maximum": 20160.0,
+                "minimum": 0.0
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Cook Minutes"
+          },
+          "total_minutes": {
+            "anyOf": [
+              {
+                "type": "integer",
+                "maximum": 20160.0,
+                "minimum": 0.0
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Total Minutes"
+          },
+          "difficulty": {
+            "anyOf": [
+              {
+                "type": "string",
+                "enum": [
+                  "easy",
+                  "medium",
+                  "hard"
+                ]
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Difficulty"
+          },
+          "countries": {
+            "items": {
+              "type": "string",
+              "pattern": "^[A-Z]{2}$"
+            },
+            "type": "array",
+            "maxItems": 10,
+            "title": "Countries",
+            "default": []
+          },
+          "terms": {
+            "items": {
+              "$ref": "#/components/schemas/DraftTerm"
+            },
+            "type": "array",
+            "maxItems": 10,
+            "title": "Terms",
+            "default": []
+          },
+          "ingredients": {
+            "items": {
+              "$ref": "#/components/schemas/DraftIngredient"
+            },
+            "type": "array",
+            "maxItems": 80,
+            "title": "Ingredients",
+            "default": []
+          },
+          "steps": {
+            "items": {
+              "$ref": "#/components/schemas/DraftStep"
+            },
+            "type": "array",
+            "maxItems": 60,
+            "title": "Steps",
+            "default": []
+          },
+          "photo": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/DraftPhoto"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "title": "DraftContent",
+        "description": "Everything the editor holds."
+      },
+      "DraftIngredient": {
+        "properties": {
+          "quantity": {
+            "type": "string",
+            "maxLength": 40,
+            "pattern": "^[^\\x00]*$",
+            "title": "Quantity",
+            "default": ""
+          },
+          "unit": {
+            "anyOf": [
+              {
+                "type": "string",
+                "enum": [
+                  "g",
+                  "kg",
+                  "ml",
+                  "l",
+                  "tsp",
+                  "tbsp",
+                  "cup",
+                  "oz",
+                  "lb",
+                  "clove",
+                  "slice",
+                  "sprig",
+                  "bunch",
+                  "can"
+                ]
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Unit"
+          },
+          "name": {
+            "type": "string",
+            "maxLength": 200,
+            "pattern": "^[^\\x00]*$",
+            "title": "Name",
+            "default": ""
+          },
+          "note": {
+            "type": "string",
+            "maxLength": 200,
+            "pattern": "^[^\\x00]*$",
+            "title": "Note",
+            "default": ""
+          },
+          "section": {
+            "type": "string",
+            "maxLength": 200,
+            "pattern": "^[^\\x00]*$",
+            "title": "Section",
+            "default": ""
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "title": "DraftIngredient",
+        "description": "One line of the list. The quantity is text, as the cook writes it: \"1 1/2\"."
+      },
+      "DraftPhoto": {
+        "properties": {
+          "media_id": {
+            "type": "string",
+            "format": "uuid",
+            "title": "Media Id"
+          },
+          "alt_text": {
+            "type": "string",
+            "maxLength": 200,
+            "pattern": "^[^\\x00]*$",
+            "title": "Alt Text",
+            "default": ""
+          },
+          "rights": {
+            "type": "string",
+            "enum": [
+              "own",
+              "licensed"
+            ],
+            "title": "Rights",
+            "default": "own"
+          },
+          "attribution": {
+            "type": "string",
+            "maxLength": 200,
+            "pattern": "^[^\\x00]*$",
+            "title": "Attribution",
+            "default": ""
+          },
+          "license": {
+            "type": "string",
+            "maxLength": 200,
+            "pattern": "^[^\\x00]*$",
+            "title": "License",
+            "default": ""
+          },
+          "license_url": {
+            "type": "string",
+            "maxLength": 500,
+            "pattern": "^[^\\x00]*$",
+            "title": "License Url",
+            "default": ""
+          },
+          "source_url": {
+            "type": "string",
+            "maxLength": 500,
+            "pattern": "^[^\\x00]*$",
+            "title": "Source Url",
+            "default": ""
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "media_id"
+        ],
+        "title": "DraftPhoto",
+        "description": "The photo of the dish."
+      },
+      "DraftSave": {
+        "properties": {
+          "revision": {
+            "type": "integer",
+            "title": "Revision"
+          },
+          "content": {
+            "$ref": "#/components/schemas/DraftContent"
+          }
+        },
+        "type": "object",
+        "required": [
+          "revision",
+          "content"
+        ],
+        "title": "DraftSave",
+        "description": "New words of a draft."
+      },
+      "DraftStep": {
+        "properties": {
+          "instruction": {
+            "type": "string",
+            "maxLength": 2000,
+            "pattern": "^[^\\x00]*$",
+            "title": "Instruction",
+            "default": ""
+          },
+          "duration_seconds": {
+            "anyOf": [
+              {
+                "type": "integer",
+                "maximum": 86400.0,
+                "minimum": 0.0
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Duration Seconds"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "title": "DraftStep",
+        "description": "One step of the method."
+      },
+      "DraftTerm": {
+        "properties": {
+          "kind": {
+            "$ref": "#/components/schemas/TermKind",
+            "default": "specialty"
+          },
+          "name": {
+            "type": "string",
+            "maxLength": 80,
+            "pattern": "^[^\\x00]*$",
+            "title": "Name",
+            "default": ""
+          },
+          "country": {
+            "anyOf": [
+              {
+                "type": "string",
+                "pattern": "^[A-Z]{2}$"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Country"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "title": "DraftTerm",
+        "description": "A cuisine, a region or a specialty."
+      },
       "EmailRequest": {
         "properties": {
           "email": {
@@ -1289,6 +2340,48 @@
         "type": "object",
         "title": "Health",
         "description": "The process is alive."
+      },
+      "HiddenList": {
+        "properties": {
+          "items": {
+            "items": {
+              "$ref": "#/components/schemas/HiddenRecipe"
+            },
+            "type": "array",
+            "title": "Items"
+          }
+        },
+        "type": "object",
+        "required": [
+          "items"
+        ],
+        "title": "HiddenList",
+        "description": "Recipes that can be shown again."
+      },
+      "HiddenRecipe": {
+        "properties": {
+          "slug": {
+            "type": "string",
+            "title": "Slug"
+          },
+          "title": {
+            "type": "string",
+            "title": "Title"
+          },
+          "hidden_at": {
+            "type": "string",
+            "format": "date-time",
+            "title": "Hidden At"
+          }
+        },
+        "type": "object",
+        "required": [
+          "slug",
+          "title",
+          "hidden_at"
+        ],
+        "title": "HiddenRecipe",
+        "description": "A published recipe that readers no longer see."
       },
       "IngredientItem": {
         "properties": {
@@ -1541,6 +2634,24 @@
         "title": "MediaState",
         "description": "A photo and how far its preparation is."
       },
+      "NewDraft": {
+        "properties": {
+          "slug": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Slug"
+          }
+        },
+        "type": "object",
+        "title": "NewDraft",
+        "description": "Start an empty recipe, or change the published one that has this address."
+      },
       "NewInvitation": {
         "properties": {
           "link": {
@@ -1554,6 +2665,78 @@
         ],
         "title": "NewInvitation",
         "description": "The link, shown once."
+      },
+      "OwnRecipe": {
+        "properties": {
+          "id": {
+            "type": "string",
+            "format": "uuid",
+            "title": "Id"
+          },
+          "title": {
+            "type": "string",
+            "title": "Title"
+          },
+          "status": {
+            "type": "string",
+            "enum": [
+              "editing",
+              "submitted",
+              "returned",
+              "published"
+            ],
+            "title": "Status"
+          },
+          "slug": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Slug"
+          },
+          "withdrawn": {
+            "type": "boolean",
+            "title": "Withdrawn",
+            "description": "An administrator has hidden it from the readers."
+          },
+          "updated_at": {
+            "type": "string",
+            "format": "date-time",
+            "title": "Updated At"
+          }
+        },
+        "type": "object",
+        "required": [
+          "id",
+          "title",
+          "status",
+          "slug",
+          "withdrawn",
+          "updated_at"
+        ],
+        "title": "OwnRecipe",
+        "description": "A recipe in the list of its cook."
+      },
+      "OwnRecipeList": {
+        "properties": {
+          "items": {
+            "items": {
+              "$ref": "#/components/schemas/OwnRecipe"
+            },
+            "type": "array",
+            "title": "Items"
+          }
+        },
+        "type": "object",
+        "required": [
+          "items"
+        ],
+        "title": "OwnRecipeList",
+        "description": "Recipes of the signed-in cook."
       },
       "PasswordReset": {
         "properties": {
@@ -1877,6 +3060,16 @@
                 "type": "null"
               }
             ]
+          },
+          "author": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/AuthorName"
+              },
+              {
+                "type": "null"
+              }
+            ]
           }
         },
         "type": "object",
@@ -1895,7 +3088,8 @@
           "terms",
           "ingredients",
           "steps",
-          "source"
+          "source",
+          "author"
         ],
         "title": "RecipeDetail",
         "description": "A whole recipe. What is unknown is null."
@@ -2066,6 +3260,91 @@
         "title": "Registration",
         "description": "Registration form."
       },
+      "Return": {
+        "properties": {
+          "version_id": {
+            "type": "string",
+            "format": "uuid",
+            "title": "Version Id"
+          },
+          "note": {
+            "type": "string",
+            "maxLength": 1000,
+            "minLength": 1,
+            "title": "Note"
+          }
+        },
+        "type": "object",
+        "required": [
+          "version_id",
+          "note"
+        ],
+        "title": "Return",
+        "description": "The version that the administrator has read, and what to change."
+      },
+      "ReviewPage": {
+        "properties": {
+          "id": {
+            "type": "string",
+            "format": "uuid",
+            "title": "Id"
+          },
+          "version_id": {
+            "type": "string",
+            "format": "uuid",
+            "title": "Version Id"
+          },
+          "title": {
+            "type": "string",
+            "title": "Title"
+          },
+          "origin": {
+            "type": "string",
+            "enum": [
+              "user",
+              "imported",
+              "ai"
+            ],
+            "title": "Origin"
+          },
+          "author": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/AuthorName"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "first_time": {
+            "type": "boolean",
+            "title": "First Time",
+            "description": "Readers have never seen this recipe."
+          },
+          "submitted_at": {
+            "type": "string",
+            "format": "date-time",
+            "title": "Submitted At"
+          },
+          "recipe": {
+            "$ref": "#/components/schemas/RecipeDetail"
+          }
+        },
+        "type": "object",
+        "required": [
+          "id",
+          "version_id",
+          "title",
+          "origin",
+          "author",
+          "first_time",
+          "submitted_at",
+          "recipe"
+        ],
+        "title": "ReviewPage",
+        "description": "A waiting recipe as readers would see it."
+      },
       "SessionState": {
         "properties": {
           "user": {
@@ -2188,6 +3467,21 @@
         "title": "StepItem",
         "description": "One step of the method."
       },
+      "Submission": {
+        "properties": {
+          "rights_confirmed": {
+            "type": "boolean",
+            "const": true,
+            "title": "Rights Confirmed"
+          }
+        },
+        "type": "object",
+        "required": [
+          "rights_confirmed"
+        ],
+        "title": "Submission",
+        "description": "The cook declares that they may publish the text."
+      },
       "TermCount": {
         "properties": {
           "kind": {
@@ -2221,6 +3515,16 @@
         ],
         "title": "TermCount",
         "description": "A term with the number of its recipes."
+      },
+      "TermKind": {
+        "type": "string",
+        "enum": [
+          "cuisine",
+          "region",
+          "specialty"
+        ],
+        "title": "TermKind",
+        "description": "Ways to group recipes, beside the countries."
       },
       "TermLink": {
         "properties": {
@@ -2267,6 +3571,103 @@
         ],
         "title": "TermList",
         "description": "Terms in use."
+      },
+      "Visibility": {
+        "properties": {
+          "visible": {
+            "type": "boolean",
+            "title": "Visible"
+          },
+          "note": {
+            "type": "string",
+            "maxLength": 1000,
+            "minLength": 1,
+            "title": "Note"
+          }
+        },
+        "type": "object",
+        "required": [
+          "visible",
+          "note"
+        ],
+        "title": "Visibility",
+        "description": "Hide a published recipe, or show it again."
+      },
+      "WaitingList": {
+        "properties": {
+          "items": {
+            "items": {
+              "$ref": "#/components/schemas/WaitingRecipe"
+            },
+            "type": "array",
+            "title": "Items"
+          }
+        },
+        "type": "object",
+        "required": [
+          "items"
+        ],
+        "title": "WaitingList",
+        "description": "Recipes that wait for a decision, the oldest first."
+      },
+      "WaitingRecipe": {
+        "properties": {
+          "id": {
+            "type": "string",
+            "format": "uuid",
+            "title": "Id"
+          },
+          "version_id": {
+            "type": "string",
+            "format": "uuid",
+            "title": "Version Id"
+          },
+          "title": {
+            "type": "string",
+            "title": "Title"
+          },
+          "origin": {
+            "type": "string",
+            "enum": [
+              "user",
+              "imported",
+              "ai"
+            ],
+            "title": "Origin"
+          },
+          "author": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/AuthorName"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "first_time": {
+            "type": "boolean",
+            "title": "First Time",
+            "description": "Readers have never seen this recipe."
+          },
+          "submitted_at": {
+            "type": "string",
+            "format": "date-time",
+            "title": "Submitted At"
+          }
+        },
+        "type": "object",
+        "required": [
+          "id",
+          "version_id",
+          "title",
+          "origin",
+          "author",
+          "first_time",
+          "submitted_at"
+        ],
+        "title": "WaitingRecipe",
+        "description": "A recipe in the queue of the administrators."
       }
     }
   }

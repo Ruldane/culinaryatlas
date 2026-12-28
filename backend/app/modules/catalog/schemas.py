@@ -94,6 +94,13 @@ class RecipeSummary(_Output):
     photo: PhotoLink | None
 
 
+class AuthorName(_Output):
+    """The cook who wrote a recipe on this site."""
+
+    handle: str
+    display_name: str
+
+
 class RecipeDetail(RecipeSummary):
     """A whole recipe. What is unknown is null."""
 
@@ -105,6 +112,7 @@ class RecipeDetail(RecipeSummary):
     steps: list[StepItem]
     source: SourceCredit | None
     photo: PhotoCredit | None
+    author: AuthorName | None
 
 
 class RecipeList(BaseModel):

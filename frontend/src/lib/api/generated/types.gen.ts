@@ -5,6 +5,34 @@ export type ClientOptions = {
 };
 
 /**
+ * Approval
+ *
+ * The version that the administrator has read.
+ */
+export type Approval = {
+    /**
+     * Version Id
+     */
+    version_id: string;
+};
+
+/**
+ * AuthorName
+ *
+ * The cook who wrote a recipe on this site.
+ */
+export type AuthorName = {
+    /**
+     * Handle
+     */
+    handle: string;
+    /**
+     * Display Name
+     */
+    display_name: string;
+};
+
+/**
  * CountryDetail
  *
  * A country and what its recipes are about.
@@ -101,6 +129,218 @@ export type Credentials = {
 };
 
 /**
+ * Draft
+ *
+ * Everything the editor needs. Send `revision` back with the next save.
+ */
+export type Draft = {
+    /**
+     * Id
+     */
+    id: string;
+    /**
+     * Title
+     */
+    title: string;
+    /**
+     * Status
+     */
+    status: 'editing' | 'submitted' | 'returned' | 'published';
+    /**
+     * Slug
+     */
+    slug: string | null;
+    /**
+     * Withdrawn
+     *
+     * An administrator has hidden it from the readers.
+     */
+    withdrawn: boolean;
+    /**
+     * Updated At
+     */
+    updated_at: string;
+    /**
+     * Revision
+     */
+    revision: number;
+    /**
+     * Note
+     *
+     * Why the administrator sent it back.
+     */
+    note: string | null;
+    /**
+     * Origin
+     */
+    origin: 'user' | 'imported' | 'ai';
+    content: DraftContent;
+};
+
+/**
+ * DraftContent
+ *
+ * Everything the editor holds.
+ */
+export type DraftContent = {
+    /**
+     * Title
+     */
+    title?: string;
+    /**
+     * Description
+     */
+    description?: string;
+    /**
+     * Servings
+     */
+    servings?: number | null;
+    /**
+     * Prep Minutes
+     */
+    prep_minutes?: number | null;
+    /**
+     * Cook Minutes
+     */
+    cook_minutes?: number | null;
+    /**
+     * Total Minutes
+     */
+    total_minutes?: number | null;
+    /**
+     * Difficulty
+     */
+    difficulty?: 'easy' | 'medium' | 'hard' | null;
+    /**
+     * Countries
+     */
+    countries?: Array<string>;
+    /**
+     * Terms
+     */
+    terms?: Array<DraftTerm>;
+    /**
+     * Ingredients
+     */
+    ingredients?: Array<DraftIngredient>;
+    /**
+     * Steps
+     */
+    steps?: Array<DraftStep>;
+    photo?: DraftPhoto | null;
+};
+
+/**
+ * DraftIngredient
+ *
+ * One line of the list. The quantity is text, as the cook writes it: "1 1/2".
+ */
+export type DraftIngredient = {
+    /**
+     * Quantity
+     */
+    quantity?: string;
+    /**
+     * Unit
+     */
+    unit?: 'g' | 'kg' | 'ml' | 'l' | 'tsp' | 'tbsp' | 'cup' | 'oz' | 'lb' | 'clove' | 'slice' | 'sprig' | 'bunch' | 'can' | null;
+    /**
+     * Name
+     */
+    name?: string;
+    /**
+     * Note
+     */
+    note?: string;
+    /**
+     * Section
+     */
+    section?: string;
+};
+
+/**
+ * DraftPhoto
+ *
+ * The photo of the dish.
+ */
+export type DraftPhoto = {
+    /**
+     * Media Id
+     */
+    media_id: string;
+    /**
+     * Alt Text
+     */
+    alt_text?: string;
+    /**
+     * Rights
+     */
+    rights?: 'own' | 'licensed';
+    /**
+     * Attribution
+     */
+    attribution?: string;
+    /**
+     * License
+     */
+    license?: string;
+    /**
+     * License Url
+     */
+    license_url?: string;
+    /**
+     * Source Url
+     */
+    source_url?: string;
+};
+
+/**
+ * DraftSave
+ *
+ * New words of a draft.
+ */
+export type DraftSave = {
+    /**
+     * Revision
+     */
+    revision: number;
+    content: DraftContent;
+};
+
+/**
+ * DraftStep
+ *
+ * One step of the method.
+ */
+export type DraftStep = {
+    /**
+     * Instruction
+     */
+    instruction?: string;
+    /**
+     * Duration Seconds
+     */
+    duration_seconds?: number | null;
+};
+
+/**
+ * DraftTerm
+ *
+ * A cuisine, a region or a specialty.
+ */
+export type DraftTerm = {
+    kind?: TermKind;
+    /**
+     * Name
+     */
+    name?: string;
+    /**
+     * Country
+     */
+    country?: string | null;
+};
+
+/**
  * EmailRequest
  *
  * Ask for an email.
@@ -155,6 +395,38 @@ export type Health = {
      * Status
      */
     status?: 'ok';
+};
+
+/**
+ * HiddenList
+ *
+ * Recipes that can be shown again.
+ */
+export type HiddenList = {
+    /**
+     * Items
+     */
+    items: Array<HiddenRecipe>;
+};
+
+/**
+ * HiddenRecipe
+ *
+ * A published recipe that readers no longer see.
+ */
+export type HiddenRecipe = {
+    /**
+     * Slug
+     */
+    slug: string;
+    /**
+     * Title
+     */
+    title: string;
+    /**
+     * Hidden At
+     */
+    hidden_at: string;
 };
 
 /**
@@ -314,6 +586,18 @@ export type MediaState = {
 };
 
 /**
+ * NewDraft
+ *
+ * Start an empty recipe, or change the published one that has this address.
+ */
+export type NewDraft = {
+    /**
+     * Slug
+     */
+    slug?: string | null;
+};
+
+/**
  * NewInvitation
  *
  * The link, shown once.
@@ -323,6 +607,52 @@ export type NewInvitation = {
      * Link
      */
     link: string;
+};
+
+/**
+ * OwnRecipe
+ *
+ * A recipe in the list of its cook.
+ */
+export type OwnRecipe = {
+    /**
+     * Id
+     */
+    id: string;
+    /**
+     * Title
+     */
+    title: string;
+    /**
+     * Status
+     */
+    status: 'editing' | 'submitted' | 'returned' | 'published';
+    /**
+     * Slug
+     */
+    slug: string | null;
+    /**
+     * Withdrawn
+     *
+     * An administrator has hidden it from the readers.
+     */
+    withdrawn: boolean;
+    /**
+     * Updated At
+     */
+    updated_at: string;
+};
+
+/**
+ * OwnRecipeList
+ *
+ * Recipes of the signed-in cook.
+ */
+export type OwnRecipeList = {
+    /**
+     * Items
+     */
+    items: Array<OwnRecipe>;
 };
 
 /**
@@ -507,6 +837,7 @@ export type RecipeDetail = {
      */
     steps: Array<StepItem>;
     source: SourceCredit | null;
+    author: AuthorName | null;
 };
 
 /**
@@ -601,6 +932,58 @@ export type Registration = {
 };
 
 /**
+ * Return
+ *
+ * The version that the administrator has read, and what to change.
+ */
+export type Return = {
+    /**
+     * Version Id
+     */
+    version_id: string;
+    /**
+     * Note
+     */
+    note: string;
+};
+
+/**
+ * ReviewPage
+ *
+ * A waiting recipe as readers would see it.
+ */
+export type ReviewPage = {
+    /**
+     * Id
+     */
+    id: string;
+    /**
+     * Version Id
+     */
+    version_id: string;
+    /**
+     * Title
+     */
+    title: string;
+    /**
+     * Origin
+     */
+    origin: 'user' | 'imported' | 'ai';
+    author: AuthorName | null;
+    /**
+     * First Time
+     *
+     * Readers have never seen this recipe.
+     */
+    first_time: boolean;
+    /**
+     * Submitted At
+     */
+    submitted_at: string;
+    recipe: RecipeDetail;
+};
+
+/**
  * SessionState
  *
  * Who is signed in, and the token that every change must carry.
@@ -670,6 +1053,18 @@ export type StepItem = {
 };
 
 /**
+ * Submission
+ *
+ * The cook declares that they may publish the text.
+ */
+export type Submission = {
+    /**
+     * Rights Confirmed
+     */
+    rights_confirmed: true;
+};
+
+/**
  * TermCount
  *
  * A term with the number of its recipes.
@@ -692,6 +1087,13 @@ export type TermCount = {
      */
     recipe_count: number;
 };
+
+/**
+ * TermKind
+ *
+ * Ways to group recipes, beside the countries.
+ */
+export type TermKind = 'cuisine' | 'region' | 'specialty';
 
 /**
  * TermLink
@@ -723,6 +1125,69 @@ export type TermList = {
      * Items
      */
     items: Array<TermCount>;
+};
+
+/**
+ * Visibility
+ *
+ * Hide a published recipe, or show it again.
+ */
+export type Visibility = {
+    /**
+     * Visible
+     */
+    visible: boolean;
+    /**
+     * Note
+     */
+    note: string;
+};
+
+/**
+ * WaitingList
+ *
+ * Recipes that wait for a decision, the oldest first.
+ */
+export type WaitingList = {
+    /**
+     * Items
+     */
+    items: Array<WaitingRecipe>;
+};
+
+/**
+ * WaitingRecipe
+ *
+ * A recipe in the queue of the administrators.
+ */
+export type WaitingRecipe = {
+    /**
+     * Id
+     */
+    id: string;
+    /**
+     * Version Id
+     */
+    version_id: string;
+    /**
+     * Title
+     */
+    title: string;
+    /**
+     * Origin
+     */
+    origin: 'user' | 'imported' | 'ai';
+    author: AuthorName | null;
+    /**
+     * First Time
+     *
+     * Readers have never seen this recipe.
+     */
+    first_time: boolean;
+    /**
+     * Submitted At
+     */
+    submitted_at: string;
 };
 
 export type GetHealthData = {
@@ -1419,3 +1884,403 @@ export type GetPhotoFileResponses = {
      */
     200: unknown;
 };
+
+export type ListOwnRecipesData = {
+    body?: never;
+    path?: never;
+    query?: never;
+    url: '/api/v1/studio/recipes';
+};
+
+export type ListOwnRecipesErrors = {
+    /**
+     * The request was refused
+     */
+    '4XX': ErrorResponse;
+};
+
+export type ListOwnRecipesError = ListOwnRecipesErrors[keyof ListOwnRecipesErrors];
+
+export type ListOwnRecipesResponses = {
+    /**
+     * Successful Response
+     */
+    200: OwnRecipeList;
+};
+
+export type ListOwnRecipesResponse = ListOwnRecipesResponses[keyof ListOwnRecipesResponses];
+
+export type StartRecipeData = {
+    body: NewDraft;
+    path?: never;
+    query?: never;
+    url: '/api/v1/studio/recipes';
+};
+
+export type StartRecipeErrors = {
+    /**
+     * The request was refused
+     */
+    '4XX': ErrorResponse;
+};
+
+export type StartRecipeError = StartRecipeErrors[keyof StartRecipeErrors];
+
+export type StartRecipeResponses = {
+    /**
+     * Successful Response
+     */
+    201: Draft;
+};
+
+export type StartRecipeResponse = StartRecipeResponses[keyof StartRecipeResponses];
+
+export type DeleteRecipeData = {
+    body?: never;
+    path: {
+        /**
+         * Recipe Id
+         */
+        recipe_id: string;
+    };
+    query?: never;
+    url: '/api/v1/studio/recipes/{recipe_id}';
+};
+
+export type DeleteRecipeErrors = {
+    /**
+     * The request was refused
+     */
+    '4XX': ErrorResponse;
+};
+
+export type DeleteRecipeError = DeleteRecipeErrors[keyof DeleteRecipeErrors];
+
+export type DeleteRecipeResponses = {
+    /**
+     * Successful Response
+     */
+    204: void;
+};
+
+export type DeleteRecipeResponse = DeleteRecipeResponses[keyof DeleteRecipeResponses];
+
+export type GetDraftData = {
+    body?: never;
+    path: {
+        /**
+         * Recipe Id
+         */
+        recipe_id: string;
+    };
+    query?: never;
+    url: '/api/v1/studio/recipes/{recipe_id}';
+};
+
+export type GetDraftErrors = {
+    /**
+     * The request was refused
+     */
+    '4XX': ErrorResponse;
+};
+
+export type GetDraftError = GetDraftErrors[keyof GetDraftErrors];
+
+export type GetDraftResponses = {
+    /**
+     * Successful Response
+     */
+    200: Draft;
+};
+
+export type GetDraftResponse = GetDraftResponses[keyof GetDraftResponses];
+
+export type SaveDraftData = {
+    body: DraftSave;
+    path: {
+        /**
+         * Recipe Id
+         */
+        recipe_id: string;
+    };
+    query?: never;
+    url: '/api/v1/studio/recipes/{recipe_id}';
+};
+
+export type SaveDraftErrors = {
+    /**
+     * The request was refused
+     */
+    '4XX': ErrorResponse;
+};
+
+export type SaveDraftError = SaveDraftErrors[keyof SaveDraftErrors];
+
+export type SaveDraftResponses = {
+    /**
+     * Successful Response
+     */
+    200: Draft;
+};
+
+export type SaveDraftResponse = SaveDraftResponses[keyof SaveDraftResponses];
+
+export type PreviewDraftData = {
+    body?: never;
+    path: {
+        /**
+         * Recipe Id
+         */
+        recipe_id: string;
+    };
+    query?: never;
+    url: '/api/v1/studio/recipes/{recipe_id}/preview';
+};
+
+export type PreviewDraftErrors = {
+    /**
+     * The request was refused
+     */
+    '4XX': ErrorResponse;
+};
+
+export type PreviewDraftError = PreviewDraftErrors[keyof PreviewDraftErrors];
+
+export type PreviewDraftResponses = {
+    /**
+     * Successful Response
+     */
+    200: RecipeDetail;
+};
+
+export type PreviewDraftResponse = PreviewDraftResponses[keyof PreviewDraftResponses];
+
+export type SubmitDraftData = {
+    body: Submission;
+    path: {
+        /**
+         * Recipe Id
+         */
+        recipe_id: string;
+    };
+    query?: never;
+    url: '/api/v1/studio/recipes/{recipe_id}/submit';
+};
+
+export type SubmitDraftErrors = {
+    /**
+     * The request was refused
+     */
+    '4XX': ErrorResponse;
+};
+
+export type SubmitDraftError = SubmitDraftErrors[keyof SubmitDraftErrors];
+
+export type SubmitDraftResponses = {
+    /**
+     * Successful Response
+     */
+    200: Draft;
+};
+
+export type SubmitDraftResponse = SubmitDraftResponses[keyof SubmitDraftResponses];
+
+export type WithdrawDraftData = {
+    body?: never;
+    path: {
+        /**
+         * Recipe Id
+         */
+        recipe_id: string;
+    };
+    query?: never;
+    url: '/api/v1/studio/recipes/{recipe_id}/withdraw';
+};
+
+export type WithdrawDraftErrors = {
+    /**
+     * The request was refused
+     */
+    '4XX': ErrorResponse;
+};
+
+export type WithdrawDraftError = WithdrawDraftErrors[keyof WithdrawDraftErrors];
+
+export type WithdrawDraftResponses = {
+    /**
+     * Successful Response
+     */
+    200: Draft;
+};
+
+export type WithdrawDraftResponse = WithdrawDraftResponses[keyof WithdrawDraftResponses];
+
+export type ListReviewsData = {
+    body?: never;
+    path?: never;
+    query?: never;
+    url: '/api/v1/admin/reviews';
+};
+
+export type ListReviewsErrors = {
+    /**
+     * The request was refused
+     */
+    '4XX': ErrorResponse;
+};
+
+export type ListReviewsError = ListReviewsErrors[keyof ListReviewsErrors];
+
+export type ListReviewsResponses = {
+    /**
+     * Successful Response
+     */
+    200: WaitingList;
+};
+
+export type ListReviewsResponse = ListReviewsResponses[keyof ListReviewsResponses];
+
+export type GetReviewData = {
+    body?: never;
+    path: {
+        /**
+         * Recipe Id
+         */
+        recipe_id: string;
+    };
+    query?: never;
+    url: '/api/v1/admin/reviews/{recipe_id}';
+};
+
+export type GetReviewErrors = {
+    /**
+     * The request was refused
+     */
+    '4XX': ErrorResponse;
+};
+
+export type GetReviewError = GetReviewErrors[keyof GetReviewErrors];
+
+export type GetReviewResponses = {
+    /**
+     * Successful Response
+     */
+    200: ReviewPage;
+};
+
+export type GetReviewResponse = GetReviewResponses[keyof GetReviewResponses];
+
+export type ApproveRecipeData = {
+    body: Approval;
+    path: {
+        /**
+         * Recipe Id
+         */
+        recipe_id: string;
+    };
+    query?: never;
+    url: '/api/v1/admin/reviews/{recipe_id}/approve';
+};
+
+export type ApproveRecipeErrors = {
+    /**
+     * The request was refused
+     */
+    '4XX': ErrorResponse;
+};
+
+export type ApproveRecipeError = ApproveRecipeErrors[keyof ApproveRecipeErrors];
+
+export type ApproveRecipeResponses = {
+    /**
+     * Successful Response
+     */
+    204: void;
+};
+
+export type ApproveRecipeResponse = ApproveRecipeResponses[keyof ApproveRecipeResponses];
+
+export type ReturnRecipeData = {
+    body: Return;
+    path: {
+        /**
+         * Recipe Id
+         */
+        recipe_id: string;
+    };
+    query?: never;
+    url: '/api/v1/admin/reviews/{recipe_id}/return';
+};
+
+export type ReturnRecipeErrors = {
+    /**
+     * The request was refused
+     */
+    '4XX': ErrorResponse;
+};
+
+export type ReturnRecipeError = ReturnRecipeErrors[keyof ReturnRecipeErrors];
+
+export type ReturnRecipeResponses = {
+    /**
+     * Successful Response
+     */
+    204: void;
+};
+
+export type ReturnRecipeResponse = ReturnRecipeResponses[keyof ReturnRecipeResponses];
+
+export type ListHiddenRecipesData = {
+    body?: never;
+    path?: never;
+    query?: never;
+    url: '/api/v1/admin/recipes/hidden';
+};
+
+export type ListHiddenRecipesErrors = {
+    /**
+     * The request was refused
+     */
+    '4XX': ErrorResponse;
+};
+
+export type ListHiddenRecipesError = ListHiddenRecipesErrors[keyof ListHiddenRecipesErrors];
+
+export type ListHiddenRecipesResponses = {
+    /**
+     * Successful Response
+     */
+    200: HiddenList;
+};
+
+export type ListHiddenRecipesResponse = ListHiddenRecipesResponses[keyof ListHiddenRecipesResponses];
+
+export type ChangeVisibilityData = {
+    body: Visibility;
+    path: {
+        /**
+         * Slug
+         */
+        slug: string;
+    };
+    query?: never;
+    url: '/api/v1/admin/recipes/{slug}/visibility';
+};
+
+export type ChangeVisibilityErrors = {
+    /**
+     * The request was refused
+     */
+    '4XX': ErrorResponse;
+};
+
+export type ChangeVisibilityError = ChangeVisibilityErrors[keyof ChangeVisibilityErrors];
+
+export type ChangeVisibilityResponses = {
+    /**
+     * Successful Response
+     */
+    204: void;
+};
+
+export type ChangeVisibilityResponse = ChangeVisibilityResponses[keyof ChangeVisibilityResponses];

@@ -19,8 +19,8 @@ For each feature, check only after implementation, required tests, docs and acce
 - [x] F02 Worldwide cuisine atlas: [API tests](../backend/tests/features/catalog/test_search.py), [screen tests](../frontend/src/pages/atlas/atlas.test.tsx), [browser journey](../frontend/tests/e2e/atlas.spec.ts).
 - [x] F03 Recipe discovery: [API tests](../backend/tests/features/catalog/test_search.py), [screen tests](../frontend/src/pages/recipes/search.test.tsx), [browser journey](../frontend/tests/e2e/atlas.spec.ts).
 - [x] F04 Recipe detail/cooking mode: [quantity rules](../frontend/src/features/recipes/quantity.test.ts), [recipe screen](../frontend/src/pages/recipes/recipe.test.tsx), [cooking mode](../frontend/src/pages/recipes/cooking.test.tsx), [browser journey](../frontend/tests/e2e/cooking.spec.ts).
-- [ ] F05 Recipe creation/publishing
-- [ ] F06 Media, built: [upload](../backend/tests/features/media/test_upload.py), [visibility](../backend/tests/features/media/test_visibility.py), [photo on the plate](../frontend/src/pages/recipes/recipe.test.tsx).
+- [ ] F05 Recipe creation/publishing, built: [drafts](../backend/tests/features/studio/test_drafts.py), [approval](../backend/tests/features/studio/test_reviews.py), [editor](../frontend/src/pages/studio/editor.test.tsx), [approval screens](../frontend/src/pages/admin/reviews.test.tsx), [browser journey](../frontend/tests/e2e/studio.spec.ts).
+- [ ] F06 Media, built: [upload](../backend/tests/features/media/test_upload.py), [visibility](../backend/tests/features/media/test_visibility.py), [photo on the plate](../frontend/src/pages/recipes/recipe.test.tsx), [upload journey](../frontend/tests/e2e/studio.spec.ts).
 - [ ] F07 Favorites and collections
 - [ ] F08 Authorized ingestion
 - [ ] F09 Conversational RAG

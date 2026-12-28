@@ -35,13 +35,19 @@ class ApiError(Exception):
     """A refusal that the client can explain to the person."""
 
     def __init__(
-        self, status: int, code: str, message: str, headers: dict[str, str] | None = None
+        self,
+        status: int,
+        code: str,
+        message: str,
+        headers: dict[str, str] | None = None,
+        fields: list[str] | None = None,
     ) -> None:
         super().__init__(code)
         self.status = status
         self.code = code
         self.message = message
         self.headers = headers or {}
+        self.fields = fields
 
 
 def _respond(status: int, code: str, message: str, fields: list[str] | None = None) -> JSONResponse:
@@ -52,7 +58,7 @@ def _respond(status: int, code: str, message: str, fields: list[str] | None = No
 
 async def _handle_api_error(_: Request, error: Exception) -> Response:
     assert isinstance(error, ApiError)  # noqa: S101 - registered for this type only
-    response = _respond(error.status, error.code, error.message)
+    response = _respond(error.status, error.code, error.message, error.fields)
     response.headers.update(error.headers)
     return response
 
