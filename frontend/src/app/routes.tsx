@@ -5,6 +5,7 @@ import { CookPage } from '@/pages/accounts/CookPage';
 import { EmailLinkPage } from '@/pages/accounts/EmailLinkPage';
 import { EmailRequestPage } from '@/pages/accounts/EmailRequestPage';
 import { RegisterPage } from '@/pages/accounts/RegisterPage';
+import { TokensPage } from '@/pages/accounts/TokensPage';
 import { SignInPage } from '@/pages/accounts/SignInPage';
 import { ImportsPage } from '@/pages/admin/ImportsPage';
 import { InvitationsPage } from '@/pages/admin/InvitationsPage';
@@ -47,6 +48,7 @@ export const routes: RouteObject[] = [
       { path: '/recover', element: <EmailRequestPage key="recover" kind="recover" /> },
       { path: '/resend', element: <EmailRequestPage key="resend" kind="resend" /> },
       { path: '/account', element: <AccountPage /> },
+      { path: '/account/tokens', element: <TokensPage /> },
       { path: '/cooks/:handle', element: <CookPage /> },
       { path: '/kitchen', element: <KitchenPage /> },
       { path: '/assistant', element: <AssistantPage key="new" /> },

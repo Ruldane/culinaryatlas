@@ -1,53 +1,80 @@
-"""The server, driven by a real MCP client. Only the HTTP answers of the API are fake."""
+"""What the server offers, and what it says when something is refused or broken."""
+
+import json
+import logging
+from collections.abc import Callable
+from pathlib import Path
+from typing import Any, get_args
 
 import httpx2 as httpx
 import pytest
 from mcp import Client
 
-from culinary_mcp.server import create_server
-from culinary_mcp.settings import Settings
+from culinary_mcp.tools import assistant, discovery
+from tests.conftest import TOKEN, FakeApi
 
-SETTINGS = Settings(culinary_api_url="http://api.test")
+CONTRACT = Path(__file__).parents[2] / "contracts" / "openapi.json"
 READY = {"ready": True, "checks": {"database": "ok", "queue": "ok"}}
+TOOLS = {
+    "get_service_status",
+    "search_recipes",
+    "list_cuisines",
+    "match_ingredients",
+    "get_recipe",
+    "request_adaptation",
+    "get_assistant_run",
+}
+
+Connect = Callable[..., Client]
 
 
-@pytest.fixture
-def anyio_backend() -> str:
-    return "asyncio"
-
-
-def client_for(answer: httpx.Response | Exception) -> Client:
-    def handle(request: httpx.Request) -> httpx.Response:
-        assert request.url == "http://api.test/ready"
-        if isinstance(answer, Exception):
-            raise answer
-        return answer
-
-    return Client(create_server(SETTINGS, httpx.MockTransport(handle)))
+def refusal(status: int, code: str) -> httpx.Response:
+    error = {"code": code, "message": "words of the API, hunter2", "request_id": "r-1"}
+    return httpx.Response(status, json={"error": error})
 
 
 @pytest.mark.anyio
-async def test_exposes_only_the_agreed_tools() -> None:
-    async with client_for(httpx.Response(200, json=READY)) as client:
-        tools = (await client.list_tools()).tools
+async def test_exposes_only_the_agreed_tools(connect: Connect) -> None:
+    async with connect() as client:
+        tools = {tool.name: tool for tool in (await client.list_tools()).tools}
 
-    assert [tool.name for tool in tools] == ["get_service_status"]
-    assert tools[0].annotations is not None
-    assert tools[0].annotations.read_only_hint is True
+    # Nothing publishes, administers, reads private messages, or runs a command or a query.
+    assert set(tools) == TOOLS
+    changing = {name for name, tool in tools.items() if not (tool.annotations or 1).read_only_hint}
+    assert changing == {"request_adaptation"}
+    assert all(tool.description and tool.output_schema for tool in tools.values())
+    for tool in tools.values():
+        properties = tool.input_schema.get("properties", {})
+        assert not {"user_id", "token", "url", "sql"} & set(properties)
+
+
+def test_the_choices_are_those_of_the_api() -> None:
+    contract = json.loads(CONTRACT.read_text(encoding="utf-8"))
+    schemas = contract["components"]["schemas"]
+
+    assert list(get_args(discovery.Group)) == schemas["FoodGroup"]["enum"]
+    assert set(get_args(assistant.Appliance)) < set(schemas["Appliance"]["enum"])
+    for path in ("recipes", "recipes/{slug}", "cuisines", "matches", "assistant/runs/{run_id}"):
+        assert "get" in contract["paths"][f"/api/v1/{path}"]
 
 
 @pytest.mark.anyio
 @pytest.mark.parametrize("status", [200, 503])
-async def test_reports_the_state_given_by_the_api(status: int) -> None:
+async def test_reports_the_state_given_by_the_api(
+    status: int, connect: Connect, api: FakeApi
+) -> None:
     report = READY | {"ready": status == 200}
-    async with client_for(httpx.Response(status, json=report)) as client:
+    api.answer = httpx.Response(status, json=report)
+    async with connect(token="") as client:
         result = await client.call_tool("get_service_status", {})
 
     assert not result.is_error
     assert result.structured_content == report
+    assert "Authorization" not in api.requests[0].headers
 
 
 @pytest.mark.anyio
+@pytest.mark.parametrize("tool", ["get_service_status", "list_cuisines"])
 @pytest.mark.parametrize(
     "answer",
     [
@@ -59,12 +86,88 @@ async def test_reports_the_state_given_by_the_api(status: int) -> None:
     ],
 )
 async def test_a_failure_is_a_clear_error_without_its_cause(
+    tool: str,
     answer: httpx.Response | Exception,
+    connect: Connect,
+    api: FakeApi,
+    caplog: pytest.LogCaptureFixture,
 ) -> None:
-    async with client_for(answer) as client:
-        result = await client.call_tool("get_service_status", {})
+    api.answer = answer
+    with caplog.at_level(logging.DEBUG, logger="culinary_mcp"):
+        async with connect() as client:
+            result = await client.call_tool(tool, {})
 
     assert result.is_error
     text = str(result.content)
     assert "did not give a usable answer" in text
-    assert "hunter2" not in text
+    assert "hunter2" not in text + caplog.text
+    assert TOKEN not in text + caplog.text
+
+
+@pytest.mark.anyio
+@pytest.mark.parametrize(
+    ("answer", "words"),
+    [
+        (refusal(401, "token_invalid"), "wrong, expired or revoked"),
+        (refusal(403, "scope_missing"), "does not allow this"),
+        (refusal(404, "not_found"), "Nothing public has this name"),
+        (refusal(409, "assistant_busy"), "already being written"),
+        (refusal(422, "invalid_request"), "refused these values"),
+        (refusal(429, "rate_limited"), "Wait a minute"),
+        (refusal(500, "internal_error"), "Request r-1"),
+    ],
+)
+async def test_a_refusal_is_explained_in_our_own_words(
+    answer: httpx.Response, words: str, connect: Connect, api: FakeApi
+) -> None:
+    api.answer = answer
+    async with connect() as client:
+        result = await client.call_tool("get_recipe", {"slug": "lentil-soup"})
+
+    assert result.is_error
+    assert words in str(result.content)
+    assert "hunter2" not in str(result.content)
+
+
+@pytest.mark.anyio
+async def test_without_a_token_nothing_is_sent(connect: Connect, api: FakeApi) -> None:
+    async with connect(token="") as client:
+        result = await client.call_tool("search_recipes", {"query": "soup"})
+
+    assert result.is_error
+    assert "CULINARY_API_TOKEN" in str(result.content)
+    assert api.requests == []
+
+
+@pytest.mark.anyio
+@pytest.mark.parametrize(
+    ("tool", "arguments"),
+    [
+        ("get_recipe", {"slug": "../admin/invitations"}),
+        ("get_recipe", {"slug": "soup?x=1"}),
+        ("search_recipes", {"limit": 5000}),
+        ("search_recipes", {"country": "Morocco"}),
+        ("match_ingredients", {"have": []}),
+        ("match_ingredients", {"have": ["egg"], "without_groups": ["cats"]}),
+        ("request_adaptation", {"slug": "soup", "change": ""}),
+        ("get_assistant_run", {"run_id": "../threads"}),
+    ],
+)
+async def test_invalid_arguments_never_reach_the_api(
+    tool: str, arguments: dict[str, Any], connect: Connect, api: FakeApi
+) -> None:
+    async with connect() as client:
+        result = await client.call_tool(tool, arguments)
+
+    assert result.is_error
+    assert api.requests == []
+
+
+@pytest.mark.anyio
+async def test_an_answer_without_end_is_cut(connect: Connect, api: FakeApi) -> None:
+    api.answer = httpx.Response(200, content=b"[" * 5000)
+    async with connect(max_answer_bytes=1000) as client:
+        result = await client.call_tool("list_cuisines", {})
+
+    assert result.is_error
+    assert "too long" in str(result.content)

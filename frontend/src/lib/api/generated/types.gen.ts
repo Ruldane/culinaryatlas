@@ -869,6 +869,19 @@ export type NewInvitation = {
 };
 
 /**
+ * NewToken
+ *
+ * The only answer that ever holds the token.
+ */
+export type NewToken = {
+    /**
+     * Token
+     */
+    token: string;
+    item: TokenItem;
+};
+
+/**
  * Note
  *
  * Warnings of the site. They come from fixed rules, never from the model.
@@ -1473,6 +1486,13 @@ export type SavedRecipe = {
 };
 
 /**
+ * Scope
+ *
+ * What a token opens.
+ */
+export type Scope = 'recipe:read' | 'assistant:run';
+
+/**
  * SessionState
  *
  * Who is signed in, and the token that every change must carry.
@@ -1689,6 +1709,72 @@ export type ThreadList = {
      * False: no model answers, the assistant only searches.
      */
     writes: boolean;
+};
+
+/**
+ * TokenItem
+ *
+ * A token, without its secret.
+ */
+export type TokenItem = {
+    /**
+     * Id
+     */
+    id: string;
+    /**
+     * Name
+     */
+    name: string;
+    /**
+     * Scopes
+     */
+    scopes: Array<Scope>;
+    /**
+     * Created At
+     */
+    created_at: string;
+    /**
+     * Expires At
+     */
+    expires_at: string;
+    /**
+     * Last Used At
+     *
+     * Exact to one hour.
+     */
+    last_used_at: string | null;
+};
+
+/**
+ * TokenList
+ *
+ * The tokens that still exist.
+ */
+export type TokenList = {
+    /**
+     * Items
+     */
+    items: Array<TokenItem>;
+};
+
+/**
+ * TokenRequest
+ *
+ * What the token is for, what it opens, and for how long.
+ */
+export type TokenRequest = {
+    /**
+     * Name
+     */
+    name: string;
+    /**
+     * Scopes
+     */
+    scopes: Array<Scope>;
+    /**
+     * Days
+     */
+    days: 7 | 30 | 90;
 };
 
 /**
@@ -2301,6 +2387,86 @@ export type GetProfileResponses = {
 };
 
 export type GetProfileResponse = GetProfileResponses[keyof GetProfileResponses];
+
+export type ListTokensData = {
+    body?: never;
+    path?: never;
+    query?: never;
+    url: '/api/v1/me/tokens';
+};
+
+export type ListTokensErrors = {
+    /**
+     * The request was refused
+     */
+    '4XX': ErrorResponse;
+};
+
+export type ListTokensError = ListTokensErrors[keyof ListTokensErrors];
+
+export type ListTokensResponses = {
+    /**
+     * Successful Response
+     */
+    200: TokenList;
+};
+
+export type ListTokensResponse = ListTokensResponses[keyof ListTokensResponses];
+
+export type CreateTokenData = {
+    body: TokenRequest;
+    path?: never;
+    query?: never;
+    url: '/api/v1/me/tokens';
+};
+
+export type CreateTokenErrors = {
+    /**
+     * The request was refused
+     */
+    '4XX': ErrorResponse;
+};
+
+export type CreateTokenError = CreateTokenErrors[keyof CreateTokenErrors];
+
+export type CreateTokenResponses = {
+    /**
+     * Successful Response
+     */
+    201: NewToken;
+};
+
+export type CreateTokenResponse = CreateTokenResponses[keyof CreateTokenResponses];
+
+export type RevokeTokenData = {
+    body?: never;
+    path: {
+        /**
+         * Token Id
+         */
+        token_id: string;
+    };
+    query?: never;
+    url: '/api/v1/me/tokens/{token_id}';
+};
+
+export type RevokeTokenErrors = {
+    /**
+     * The request was refused
+     */
+    '4XX': ErrorResponse;
+};
+
+export type RevokeTokenError = RevokeTokenErrors[keyof RevokeTokenErrors];
+
+export type RevokeTokenResponses = {
+    /**
+     * Successful Response
+     */
+    204: void;
+};
+
+export type RevokeTokenResponse = RevokeTokenResponses[keyof RevokeTokenResponses];
 
 export type ListInvitationsData = {
     body?: never;

@@ -40,10 +40,11 @@ For each feature, check only after implementation, required tests, docs and acce
 - [ ] F23 Localization
 - [ ] F24 Voice cooking
 - [ ] F25 Recommendations
-- [ ] F26 Product MCP
+- [ ] F26 Product MCP, built: [setup and tools](ai/MCP.md), [server tests](../mcp/tests), [token tests](../backend/tests/features/accounts/test_api_tokens.py), [browser journey](../frontend/tests/e2e/mcp.spec.ts).
 
 ## Latest evidence
 
+- [Phase 2 report](delivery/reports/2026-12-28-phase-2.md): F09 to F12 and F26, gate evidence, and what waits for the key.
 - [Phase 1 report](delivery/reports/2026-12-28-phase-1.md): F01 to F08, gate evidence, the real import and its limits.
 - [Phase 0 report](delivery/reports/2026-12-28-phase-0.md): scope, commands, results and limits.
 

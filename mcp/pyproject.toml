@@ -25,6 +25,7 @@ build-backend = "hatchling.build"
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
+pythonpath = ["."]
 addopts = "-ra --strict-markers -p no:cacheprovider"
 
 [tool.ruff]

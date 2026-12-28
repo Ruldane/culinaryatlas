@@ -1,18 +1,37 @@
 """HTTP client of the culinary API, the only system this server talks to."""
 
-import httpx2 as httpx
-from pydantic import ValidationError
+import logging
+from typing import Any
+from uuid import uuid4
 
+import httpx2 as httpx
+from mcp.server.mcpserver.exceptions import ToolError
+from pydantic import BaseModel, ValidationError
+
+from culinary_mcp.auth import PersonalToken
 from culinary_mcp.schemas import ServiceStatus
 from culinary_mcp.settings import Settings
 
+logger = logging.getLogger(__name__)
 
-class ApiUnavailableError(Exception):
-    """The API could not be reached, or its answer cannot be used."""
+HOW_TO_CONNECT = (
+    "This tool needs an access token. Create one on the site, under Your account, "
+    "Access for other programs, and set it as CULINARY_API_TOKEN."
+)
+# Our own words for each refusal: the text of the API never reaches the model.
+_REFUSALS = {
+    "token_invalid": "The access token is wrong, expired or revoked. Create a new one on the site.",
+    "scope_missing": "The access token does not allow this. Create one with the scope it needs.",
+    "not_found": "Nothing public has this name. Use a slug that search_recipes returned.",
+    "assistant_busy": "An answer is already being written. Read it with get_assistant_run first.",
+    "assistant_off": "The part that writes recipes is not open to this person yet.",
+    "too_many_threads": "Too many conversations. The person must delete one on the site.",
+    "invalid_request": "The API refused these values.",
+}
 
 
 class CulinaryApi:
-    """Calls the API and validates its answers."""
+    """Calls the API, validates its answers and explains its refusals."""
 
     def __init__(self, settings: Settings, transport: httpx.AsyncBaseTransport | None) -> None:
         self._settings = settings
@@ -20,15 +39,107 @@ class CulinaryApi:
 
     async def get_status(self) -> ServiceStatus:
         """Read /ready. Its 503 is an answer: the API runs without one of its services."""
-        async with httpx.AsyncClient(
-            base_url=self._settings.culinary_api_url,
-            timeout=self._settings.timeout_seconds,
-            transport=self._transport,
-        ) as client:
-            try:
-                response = await client.get("/ready")
-                if response.status_code not in (200, 503):
-                    raise ApiUnavailableError
-                return ServiceStatus.model_validate_json(response.content)
-            except (httpx.HTTPError, ValidationError) as error:
-                raise ApiUnavailableError from error
+        status, content = await self._send("GET", "/ready", {}, None, None)
+        return self._read(ServiceStatus, content if status in (200, 503) else b"", "/ready")
+
+    async def get[Answer: BaseModel](
+        self, answer: type[Answer], path: str, params: dict[str, Any] | None = None
+    ) -> Answer:
+        """Read something for the person behind the token."""
+        return await self._call(answer, "GET", path, params or {}, None)
+
+    async def post[Answer: BaseModel](
+        self, answer: type[Answer], path: str, body: dict[str, Any]
+    ) -> Answer:
+        """Ask for something to be done for the person behind the token."""
+        return await self._call(answer, "POST", path, {}, body)
+
+    async def _call[Answer: BaseModel](
+        self,
+        answer: type[Answer],
+        method: str,
+        path: str,
+        params: dict[str, Any],
+        body: dict[str, Any] | None,
+    ) -> Answer:
+        token = self._settings.culinary_api_token
+        if not token.get_secret_value():
+            raise ToolError(HOW_TO_CONNECT)
+        path = f"/api/v1{path}"
+        known = {name: value for name, value in params.items() if value not in (None, [])}
+        status, content = await self._send(method, path, known, body, PersonalToken(token))
+        if status >= httpx.codes.BAD_REQUEST:
+            raise ToolError(_explain(status, content))
+        return self._read(answer, content, path)
+
+    async def _send(
+        self,
+        method: str,
+        path: str,
+        params: dict[str, Any],
+        body: dict[str, Any] | None,
+        auth: PersonalToken | None,
+    ) -> tuple[int, bytes]:
+        request_id = uuid4().hex
+        headers = {"X-Request-ID": request_id, "Idempotency-Key": str(uuid4())}
+        try:
+            async with (
+                httpx.AsyncClient(
+                    base_url=self._settings.culinary_api_url,
+                    timeout=self._settings.timeout_seconds,
+                    transport=self._transport,
+                ) as client,
+                client.stream(
+                    method, path, params=params, json=body, headers=headers, auth=auth
+                ) as response,
+            ):
+                content = b""
+                async for chunk in response.aiter_bytes():
+                    content += chunk
+                    if len(content) > self._settings.max_answer_bytes:
+                        logger.warning("Answer too long, request %s", request_id)
+                        raise ToolError("The answer is too long. Ask for less.")
+                return response.status_code, content
+        except httpx.HTTPError as error:
+            # The cause can hold an address or a secret, so only its type is kept.
+            logger.warning("No answer (%s), request %s", type(error).__name__, request_id)
+            raise _unavailable() from None
+
+    def _read[Answer: BaseModel](self, answer: type[Answer], content: bytes, path: str) -> Answer:
+        try:
+            return answer.model_validate_json(
+                content, context={"site": self._settings.culinary_site_url.rstrip("/")}
+            )
+        except ValidationError:
+            logger.warning("Unusable answer from %s", path)
+            raise _unavailable() from None
+
+
+class _Refusal(BaseModel):
+    code: str
+    request_id: str | None = None
+
+
+class _RefusalEnvelope(BaseModel):
+    error: _Refusal
+
+
+def _unavailable() -> ToolError:
+    return ToolError("The culinary API did not give a usable answer. Try again later.")
+
+
+def _explain(status: int, content: bytes) -> str:
+    if status == httpx.codes.TOO_MANY_REQUESTS:
+        return "Too many requests. Wait a minute before the next one."
+    try:
+        refusal = _RefusalEnvelope.model_validate_json(content).error
+    except ValidationError:
+        return str(_unavailable())
+    text = _REFUSALS.get(refusal.code)
+    if text:
+        return text
+    return (
+        f"{_unavailable()} Request {refusal.request_id}."
+        if refusal.request_id
+        else str(_unavailable())
+    )

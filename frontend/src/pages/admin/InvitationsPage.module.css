@@ -9,21 +9,3 @@
   border-block-end: 1px solid var(--color-border);
   text-align: start;
 }
-
-.link {
-  display: grid;
-  justify-items: start;
-  gap: var(--space-3);
-  margin-block-end: var(--space-5);
-  padding: var(--space-4);
-  border-radius: var(--radius-control);
-  background: var(--color-warm);
-}
-
-.link p {
-  margin: 0;
-}
-
-.link code {
-  overflow-wrap: anywhere;
-}

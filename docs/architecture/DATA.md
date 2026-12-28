@@ -12,7 +12,7 @@ Use UUID primary keys for domain objects, UTC timestamps, foreign keys, transact
 | email_tokens | token_hash, user_id, purpose (verify, recover), expiry; deleted when used or replaced |
 | invitations | token_hash, role, created_by, expiry, used_at, used_by; one link opens one account |
 | outbox | kind, payload, attempts, available_at, failed_at, last_error; written with the change it follows |
-| api_tokens | token_hash, user_id, name, scopes, expiry, revoked_at; used by MCP clients |
+| api_tokens | token_hash, user_id, name, scopes, expiry, last_used_at; revoking deletes the row |
 | user_preferences | user_id, household_size, excluded_groups, excluded_foods, appliances; locale and messaging_policy come later |
 | follows | follower_id, followed_id, unique pair, no self-follow |
 | blocks | blocker_id, blocked_id, unique pair |
@@ -34,7 +34,7 @@ A conversation must enforce membership and block/recipient-policy checks on ever
 | countries | ISO code, name, continent; filled by the migrations |
 | terms | kind (cuisine, region, specialty), slug, name, country_code; one table, because the three are searched and linked in the same way |
 | recipes | id, owner_id nullable for licensed source, unique slug that never changes, published_version_id, published_at, retracted_at |
-| recipe_versions | recipe_id, revision, title, description, language, origin; servings, prep/cook/total minutes and difficulty are null when unknown; parent_version_id comes with F12 |
+| recipe_versions | recipe_id, revision, title, description, language, origin; servings, prep/cook/total minutes and difficulty are null when unknown; parent_version_id is the version that this one adapts |
 | recipe_sources | version_id, title, url, attribution, license, license_url, revision, retrieved_at, changes; required for an import, refused otherwise |
 | ingredients | slug, common name; allergens are read from `app/modules/catalog/foods.txt` |
 | recipe_ingredients | version_id, position, section, ingredient_id, quantity and quantity_max (decimals), unit, name, note, text; without a quantity only the text is shown |

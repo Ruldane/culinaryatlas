@@ -1,8 +1,8 @@
 import { useMutation, useQuery, useQueryClient } from '@tanstack/react-query';
-import { useState } from 'react';
 
 import { FormPage } from '@/components/forms/FormPage';
 import { describeProblem } from '@/components/forms/problems';
+import { ShownOnce } from '@/components/ui/ShownOnce';
 import { RequireUser } from '@/features/accounts/RequireUser';
 import { formatDate, t } from '@/i18n';
 import { createInvitation, dataOf, type InvitationSummary, listInvitations } from '@/lib/api';
@@ -47,7 +47,9 @@ function Invitations() {
       }
     >
       {problem && <p role="alert">{describeProblem(problem)}</p>}
-      {create.data && <NewLink key={create.data.link} link={create.data.link} />}
+      {create.data && (
+        <ShownOnce key={create.data.link} text={t('invitations.link')} secret={create.data.link} />
+      )}
       {items?.length === 0 && <p>{t('invitations.empty')}</p>}
       {items && items.length > 0 && (
         <table className={styles.table}>
@@ -68,26 +70,5 @@ function Invitations() {
         </table>
       )}
     </FormPage>
-  );
-}
-
-function NewLink({ link }: { link: string }) {
-  const [copied, setCopied] = useState(false);
-  return (
-    <div className={styles.link} role="status">
-      <p>{t('invitations.link')}</p>
-      <code>{link}</code>
-      <button
-        type="button"
-        className="quiet"
-        onClick={() => {
-          void navigator.clipboard.writeText(link).then(() => {
-            setCopied(true);
-          });
-        }}
-      >
-        {t(copied ? 'invitations.copied' : 'invitations.copy')}
-      </button>
-    </div>
   );
 }

@@ -166,6 +166,9 @@ services:
     image: culinary-mcp:local
     environment:
       CULINARY_API_URL: http://api:8000
+      CULINARY_SITE_URL: http://localhost:${WEB_PORT:-5180}
+      # From the environment of whoever starts it, never from a file of the project.
+      CULINARY_API_TOKEN: ${CULINARY_API_TOKEN:-}
     security_opt: ["no-new-privileges:true"]
     cap_drop: [ALL]
 

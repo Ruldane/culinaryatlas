@@ -17,7 +17,7 @@ import {
 import { t } from '@/i18n';
 import type { Appliance, FoodGroup, Preferences } from '@/lib/api';
 
-import { Choices } from './Choices';
+import { Choices } from '@/components/forms/Choices';
 import styles from './household.module.css';
 
 const APPLIANCES = [

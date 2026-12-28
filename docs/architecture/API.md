@@ -37,7 +37,7 @@ All endpoints are under /api/v1 except health/readiness and generated documentat
 | F20 (first part built) | GET/PATCH /me/preferences; the fields left out of a change stay as they are |
 | F21 | GET /me/notifications; PATCH read-state/preferences |
 | F22–24 | POST /assistant/ingredient-images; POST translation and voice job endpoints when implemented |
-| F26 | Scoped MCP tools call existing authorized APIs or approved internal interfaces |
+| F26 (built) | GET/POST /me/tokens; DELETE /me/tokens/{id}. With `Authorization: Bearer`, a token opens the public catalog and /matches (`recipe:read`), POST /assistant/runs and GET /assistant/runs/{id} (`assistant:run`) |
 
 Exact naming is provisional. Record final API contract in an ADR before publishing externally.
 

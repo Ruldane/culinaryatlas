@@ -11,6 +11,7 @@ from app.ai.orchestration import service
 from app.ai.orchestration.models import AiRun, AssistantThread
 from app.ai.orchestration.reading import RunAnswer, read_answer
 from app.api.v1.dependencies import AppSettings, CurrentUser, Db, Limiter
+from app.api.v1.token_access import AssistantUser
 from app.core.config import Settings
 from app.modules.accounts.models import Role, User
 from app.modules.household.models import Appliance
@@ -94,7 +95,7 @@ def _describe(db: Db, user: User, run: AiRun) -> Run:
 def start_run(
     body: RunRequest,
     idempotency_key: Annotated[UUID, Header()],
-    user: CurrentUser,
+    user: AssistantUser,
     db: Db,
     limiter: Limiter,
     settings: AppSettings,
@@ -116,7 +117,7 @@ def start_run(
 
 
 @router.get("/runs/{run_id}", operation_id="getRun")
-def get_run(run_id: UUID, user: CurrentUser, db: Db, response: Response) -> Run:
+def get_run(run_id: UUID, user: AssistantUser, db: Db, response: Response) -> Run:
     """Return a request and its answer."""
     response.headers["Cache-Control"] = "no-store"
     return _describe(db, user, service.find_run(db, user, run_id))

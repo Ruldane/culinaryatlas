@@ -14,6 +14,7 @@ from app.api.v1 import (
     recipes,
     reviews,
     studio,
+    tokens,
 )
 from app.api.v1.dependencies import check_origin
 from app.core.errors import ErrorResponse
@@ -25,6 +26,7 @@ router = APIRouter(
 )
 router.include_router(auth.router)
 router.include_router(profiles.router)
+router.include_router(tokens.router)
 router.include_router(admin.router)
 router.include_router(recipes.router)
 router.include_router(assistant.router)

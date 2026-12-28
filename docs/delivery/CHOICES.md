@@ -72,3 +72,10 @@ How it works, its safety rules and its settings are in [ASSISTANT](../ai/ASSISTA
 - 2 dollars a day at most for the whole site, 30 requests an hour and one at a time for each person. All are guesses to adjust.
 - An adaptation of an imported recipe keeps its license and credits. The rule that only imports have a source was relaxed for this.
 - Another machine is named in the steps. There is no separate table of equipment, because nothing would read it yet.
+
+## MCP and access tokens (F26)
+
+- Each person creates tokens for the programs they trust, and chooses what they open and for how long, 90 days at most.
+- The tools run on the computer of the person, over stdio. A server reachable from the network was left out: it needs its own security study.
+- A token never opens the account, the studio, the conversations as a list, or the administration.
+- What a person saved as left out also applies to a program that uses the token.

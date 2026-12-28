@@ -2,9 +2,10 @@
 
 from typing import Annotated
 
-from fastapi import APIRouter, Query
+from fastapi import APIRouter, Depends, Query
 
 from app.api.v1.dependencies import Db
+from app.api.v1.token_access import read_recipes
 from app.modules.catalog import atlas, reading
 from app.modules.catalog.models import TermKind
 from app.modules.catalog.schemas import (
@@ -17,7 +18,8 @@ from app.modules.catalog.schemas import (
 )
 from app.modules.catalog.search import RecipeFilters, search_recipes
 
-router = APIRouter(tags=["catalog"])
+# Open to everyone. A program that shows a token must still show a valid one.
+router = APIRouter(tags=["catalog"], dependencies=[Depends(read_recipes)])
 
 
 @router.get("/recipes", operation_id="listRecipes")

@@ -21,5 +21,5 @@ async def test_starts_and_answers_over_stdio() -> None:
         env=os.environ | {"CULINARY_API_URL": "http://127.0.0.1:1"},
     )
     async with Client(stdio_client(parameters)) as client:
-        assert [tool.name for tool in (await client.list_tools()).tools] == ["get_service_status"]
+        assert len((await client.list_tools()).tools) == 7
         assert (await client.call_tool("get_service_status", {})).is_error

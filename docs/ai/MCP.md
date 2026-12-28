@@ -4,58 +4,52 @@ There are two distinct requirements: a product MCP server exposing controlled cu
 
 ## Product MCP server (F26)
 
-Build a small Python package in mcp/ with its own dependency manifest, tests, Dockerfile and entry point. Use a compatible official MCP SDK; verify transport/auth requirements against current official docs during Phase 0.
+The server calls the API with the access token of one person. It holds no business rule and never reads the database. It runs over stdio only: an HTTP transport needs a threat model and the owner's approval first.
 
-### Proposed structure
-
-```text
-mcp/
-├── pyproject.toml
-├── Dockerfile
-├── src/culinary_mcp/
-│   ├── server.py
-│   ├── settings.py
-│   ├── api_client.py
-│   ├── auth.py
-│   ├── tools/
-│   │   ├── discovery.py
-│   │   ├── recipes.py
-│   │   └── assistant.py
-│   ├── resources/
-│   │   └── catalog.py
-│   └── schemas.py
-└── tests/
-```
-
-Start with local stdio for development and authenticated HTTP transport for approved remote clients only after threat modeling. The server calls the authoritative FastAPI application with scoped credentials; it does not duplicate business logic or query the database directly.
-
-### Initial tools
+### Tools
 
 | Tool | Purpose | Scope |
 |---|---|---|
-| search_recipes | Query, ingredients, cuisine, constraints, pagination | recipe:read |
-| get_recipe | Read a published recipe/version and provenance | recipe:read |
-| list_cuisines | Browse supported country/cuisine taxonomy | recipe:read |
-| match_ingredients | Rank recipes based on explicit ingredients | recipe:read |
-| request_adaptation | Return an authorized recipe adaptation draft, not publish | assistant:run |
-| get_assistant_run | Return the requester's validated output/status | assistant:run |
+| get_service_status | Whether the platform runs | none |
+| search_recipes | Words, ingredients, country, cuisine, time, pages | recipe:read |
+| get_recipe | A public recipe with its origin and credits | recipe:read |
+| list_cuisines | The cuisines that have recipes | recipe:read |
+| match_ingredients | Recipes ranked by what is at hand | recipe:read |
+| request_adaptation | Ask for a private new version; nothing is published | assistant:run |
+| get_assistant_run | The checked answer of one's own request | assistant:run |
 
-Optional resource templates: public recipe by ID, cuisine taxonomy. Keep output bounded and structured, preserve origin/source fields. A future pantry tool requires separate consent, identity scoping and an ADR. Do not expose private messages, admin ingestion, arbitrary source fetch, shell, SQL or publication tools in the initial MCP.
+Resources: `culinary://recipes/{slug}` and `culinary://cuisines`, with the scope recipe:read.
 
-### Delivered in Phase 0
+A future pantry tool requires separate consent, identity scoping and an ADR. Private messages, administration, fetching of an address, shell, SQL and publication are never exposed.
 
-The server runs over stdio with one read-only tool, `get_service_status`. It proves the path from an MCP client to the API; the tools above arrive in Phase 2. With the development stack running, a client starts it with:
+### Set it up
 
-```bash
-docker compose run --rm -T mcp
+1. Start the site: `docker compose up -d --wait`.
+2. On the site, open Your account, then Access for other programs. Create a token with what the program needs. Copy it at once: it is shown one time.
+3. Build the server: `docker compose --profile mcp build mcp`.
+4. Add it to the client, with your own token in place of the example. Most clients read this format:
+
+```json
+{
+  "mcpServers": {
+    "culinary": {
+      "command": "docker",
+      "args": ["run", "--rm", "-i", "--network", "culinary_default",
+               "-e", "CULINARY_API_URL=http://api:8000",
+               "-e", "CULINARY_API_TOKEN", "culinary-mcp:local"],
+      "env": { "CULINARY_API_TOKEN": "culinary_REPLACE_WITH_YOUR_TOKEN" }
+    }
+  }
+}
 ```
 
-The SDK checks no token over stdio: whoever starts the process is trusted. A scoped credential in its environment is therefore required before the first tool that reads private data.
+Never commit a file that holds a real token. To stop a program, revoke its token on the same page: its next call is refused. A new password revokes them all.
 
 ## Identity and authorization
 
 - MCP server authenticates and validates user/token scopes; actor context is passed to the backend without trusting model-supplied user IDs.
 - The backend rechecks permissions on every call.
+- As built: a token of 256 random bits, stored as a hash, valid 7, 30 or 90 days, 60 calls a minute. It opens the routes of [token_access.py](../../backend/app/api/v1/token_access.py) and nothing else.
 - Local stdio uses explicitly configured scoped development credentials; do not accidentally reuse production credentials.
 - No anonymous remote write tools. Bind development transport locally by default.
 - Rate-limit expensive tool calls, validate schemas, cap output and timeouts.
@@ -68,13 +62,9 @@ The project-local .mcp.json starts the version of `@playwright/mcp` pinned in fr
 
 Use the actual versioned Playwright E2E suite under frontend/tests/e2e for reproducible assertions. MCP manual exploration alone is insufficient.
 
-## Acceptance and tests (F26)
+## Tests (F26)
 
-- Start MCP locally and discover expected tool schemas.
-- Invoke search and recipe read against the seeded API; validate result shape and cited IDs.
-- Exercise adaptation with fake AI provider and check no automatic publication.
-- Check expired/missing token, insufficient scope, denied resource, private recipe and invalid args.
-- Verify timeout, backend unavailable, output cap, rate limiting, and error redaction.
-- Test explicitly that no shell/SQL/private-message/admin mutation tools are exposed.
-- Provide setup guide with credential placeholders, Docker command and client configuration.
-- Run MCP unit and integration tests in CI; optional client compatibility smoke test after SDK upgrades.
+- [test_server.py](../../mcp/tests/test_server.py): the exact list of tools, missing or refused token, missing scope, unknown recipe, invalid arguments, busy, too many calls, API down or slow, answer too long, no secret in errors or logs, and the choices compared with the contract of the API.
+- [test_tools.py](../../mcp/tests/test_tools.py): what each tool sends and returns, links, credits, safety notes and resources.
+- [test_api_tokens.py](../../backend/tests/features/accounts/test_api_tokens.py): scopes, expiry, revocation, limits, and the routes that a token does not open.
+- [mcp.spec.ts](../../frontend/tests/e2e/mcp.spec.ts): a token created in the browser, a real client over stdio, an adaptation with the fake model, nothing published, then the token revoked.

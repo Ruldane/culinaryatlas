@@ -10,7 +10,14 @@ from app.core.errors import ApiError
 from app.modules.accounts.email_tokens import use_email_token
 from app.modules.accounts.emails import RECOVER, VERIFY
 from app.modules.accounts.invitations import claim_invitation
-from app.modules.accounts.models import EmailToken, Profile, TokenPurpose, User, UserSession
+from app.modules.accounts.models import (
+    ApiToken,
+    EmailToken,
+    Profile,
+    TokenPurpose,
+    User,
+    UserSession,
+)
 from app.modules.accounts.schemas import ProfileUpdate, Registration
 from app.modules.accounts.secrets import (
     hash_password,
@@ -104,12 +111,13 @@ def request_recovery(db: Session, email: str) -> None:
 
 
 def reset_password(db: Session, token: str, password: str) -> None:
-    """Set a new password and sign out everywhere: the old one may have been stolen."""
+    """Set a new password and close every access: the old one may have been stolen."""
     user = use_email_token(db, token, TokenPurpose.RECOVER)
     user.password_hash = hash_password(password)
     # The person has just proved that the address is theirs.
     user.email_verified_at = user.email_verified_at or func.now()
     db.execute(delete(UserSession).where(UserSession.user_id == user.id))
+    db.execute(delete(ApiToken).where(ApiToken.user_id == user.id))
 
 
 def update_profile(user: User, change: ProfileUpdate) -> None:
@@ -138,3 +146,4 @@ def purge_expired(db: Session) -> None:
     """Forget the sessions and the links that no longer work."""
     db.execute(delete(UserSession).where(UserSession.expires_at <= func.now()))
     db.execute(delete(EmailToken).where(EmailToken.expires_at <= func.now()))
+    db.execute(delete(ApiToken).where(ApiToken.expires_at <= func.now()))
