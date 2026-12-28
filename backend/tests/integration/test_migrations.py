@@ -3,7 +3,12 @@
 import subprocess
 from collections.abc import Callable
 
+from alembic.autogenerate import compare_metadata
+from alembic.migration import MigrationContext
 from sqlalchemy import Engine, text
+
+import app.modules.registry  # noqa: F401
+from app.infrastructure.orm import Base
 
 StartAlembic = Callable[..., subprocess.Popen[str]]
 
@@ -48,3 +53,13 @@ def test_two_migration_jobs_at_once_both_succeed(
         finish(job)
     with empty_database.connect() as connection:
         assert connection.scalar(text("SELECT count(*) FROM alembic_version")) == 1
+
+
+def test_models_and_migrations_describe_the_same_database(
+    empty_database: Engine, start_alembic: StartAlembic
+) -> None:
+    finish(start_alembic("upgrade", "head"))
+
+    with empty_database.connect() as connection:
+        context = MigrationContext.configure(connection, opts={"compare_server_default": True})
+        assert compare_metadata(context, Base.metadata) == []

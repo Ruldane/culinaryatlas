@@ -12,6 +12,8 @@ from app.main import create_app
 UNREACHABLE = {
     "database_url": "postgresql+psycopg://nobody:nothing@127.0.0.1:1/none",
     "redis_jobs_url": "redis://127.0.0.1:1/0",
+    "app_base_url": "http://testserver",
+    "smtp_host": "127.0.0.1",
 }
 
 

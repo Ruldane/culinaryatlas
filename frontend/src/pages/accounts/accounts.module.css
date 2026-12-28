@@ -1,0 +1,29 @@
+.links {
+  display: grid;
+  gap: var(--space-2);
+  margin-block: var(--space-4);
+  padding: 0;
+  list-style: none;
+}
+
+.cook {
+  padding: var(--space-5) var(--page-gutter) var(--space-7);
+}
+
+.cook h1 {
+  margin: 0;
+  font-size: var(--text-title);
+  overflow-wrap: anywhere;
+}
+
+.handle {
+  margin-block: var(--space-2) var(--space-5);
+  color: var(--color-muted);
+}
+
+.biography {
+  max-inline-size: 60ch;
+  font-size: var(--text-lead);
+  overflow-wrap: anywhere;
+  white-space: pre-line;
+}

@@ -7,6 +7,8 @@ x-backend: &backend
   image: culinary-backend:local
   environment: &backend-environment
     APP_ENV: development
+    APP_BASE_URL: http://localhost:${WEB_PORT:-5180}
+    SMTP_HOST: mail
     LOG_LEVEL: ${LOG_LEVEL:-INFO}
     DATABASE_URL: postgresql+psycopg://culinary:${POSTGRES_PASSWORD:?copy .env.example to .env}@postgres:5432/culinary
     REDIS_JOBS_URL: redis://redis:6379/0
@@ -40,6 +42,13 @@ services:
       retries: 30
     restart: unless-stopped
 
+  # Catches every email of the application. Read them on http://localhost:8025
+  mail:
+    image: axllent/mailpit:v1.35.1
+    environment: { MP_DISABLE_VERSION_CHECK: "true", MP_MAX_MESSAGES: "200" }
+    ports: ["127.0.0.1:${MAIL_PORT:-8025}:8025"]
+    restart: unless-stopped
+
   # Runs once at each start. The API and the worker wait until it has succeeded.
   migrate:
     <<: *backend
@@ -49,6 +58,10 @@ services:
 
   api:
     <<: *backend
+    environment:
+      <<: *backend-environment
+      # The web server in front replaces X-Forwarded-For, so its value can be trusted.
+      FORWARDED_ALLOW_IPS: "*"
     command: [uvicorn, app.main:create_app, --factory, --host, 0.0.0.0, --port, "8000", --reload]
     ports: ["127.0.0.1:${API_PORT:-8010}:8000"]
     depends_on: &backend-dependencies
@@ -67,7 +80,7 @@ services:
 
   worker:
     <<: *backend
-    command: [celery, -A, app.worker.main, worker, --concurrency, "2"]
+    command: [celery, -A, app.worker.main, worker, --concurrency, "2", --beat, --schedule, /tmp/beat]
     depends_on: *backend-dependencies
     healthcheck:
       test: [CMD-SHELL, "celery -A app.worker.main inspect ping --destination celery@$$HOSTNAME --timeout 5"]

@@ -1,8 +1,11 @@
-/** Every text of the interface. A new language is a file with the same keys. */
-export const en = {
+/** Texts of the shell, the home page and the shared messages. */
+export const common = {
   'app.name': 'Culinary Atlas',
   'app.skipToContent': 'Skip to content',
   'app.workingTitle': 'Culinary Atlas is a working title.',
+  'app.loading': 'Loading…',
+  'nav.label': 'Main',
+  'nav.signIn': 'Sign in',
 
   'home.title': 'A cookbook laid out like an atlas.',
   'home.intro':
@@ -31,4 +34,10 @@ export const en = {
   'status.ready': 'Service online',
   'status.degraded': 'Service partly unavailable',
   'status.unreachable': 'Service unreachable',
+
+  'problem.unreachable': 'The service cannot be reached. Check your connection and try again.',
+  'problem.unexpected': 'Something went wrong on our side. Please try again.',
+  'problem.invalid_request': 'Check the marked fields.',
+  'problem.rate_limited': 'Too many attempts. Try again in {minutes} min.',
+  'problem.csrf_invalid': 'This page is out of date. Reload it and try again.',
 } as const;

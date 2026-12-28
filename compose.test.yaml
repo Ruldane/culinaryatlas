@@ -6,8 +6,12 @@ x-backend: &backend
   profiles: [e2e]
   build: { context: backend, target: production }
   image: culinary-backend:e2e
-  environment:
+  environment: &backend-environment
     APP_ENV: development
+    APP_BASE_URL: http://localhost:${E2E_PORT:-5181}
+    SMTP_HOST: mail
+    # Every browser of the tests has the same address. The real limits have their own tests.
+    RATE_LIMIT_MULTIPLIER: "100"
     DATABASE_URL: postgresql+psycopg://culinary:test-only@postgres:5432/culinary_e2e
     REDIS_JOBS_URL: redis://redis:6379/1
 
@@ -78,8 +82,32 @@ services:
     depends_on:
       create-database: { condition: service_completed_successfully }
 
+  mail:
+    profiles: [e2e]
+    image: axllent/mailpit:v1.35.1
+    environment: { MP_DISABLE_VERSION_CHECK: "true" }
+    ports: ["127.0.0.1:${E2E_MAIL_PORT:-5182}:8025"]
+
+  worker:
+    <<: *backend
+    command: [celery, -A, app.worker.main, worker, --concurrency, "2", --beat, --schedule, /tmp/beat]
+    depends_on:
+      migrate: { condition: service_completed_successfully }
+      redis: { condition: service_healthy }
+      mail: { condition: service_healthy }
+    healthcheck:
+      test: [CMD-SHELL, "celery -A app.worker.main inspect ping --destination celery@$$HOSTNAME --timeout 5"]
+      interval: 5s
+      timeout: 12s
+      retries: 10
+      start_interval: 2s
+      start_period: 20s
+
   api:
     <<: *backend
+    environment:
+      <<: *backend-environment
+      FORWARDED_ALLOW_IPS: "*"
     depends_on:
       migrate: { condition: service_completed_successfully }
       redis: { condition: service_healthy }
@@ -96,6 +124,7 @@ services:
     ports: ["127.0.0.1:${E2E_PORT:-5181}:8080"]
     depends_on:
       api: { condition: service_healthy }
+      worker: { condition: service_healthy }
     healthcheck:
       test: [CMD, wget, -qO-, "http://127.0.0.1:8080/health"]
       interval: 1s

@@ -5,6 +5,7 @@ directly. Use `--no-e2e` to leave out the browser tests and the images they need
 """
 
 import argparse
+import io
 import os
 import shutil
 import subprocess
@@ -91,6 +92,9 @@ def prepare(e2e: bool) -> list[Result]:
 
 def main() -> int:
     """Run the checks, print a report and return the process exit code."""
+    # The tools print symbols that the default encoding of Windows cannot write.
+    if isinstance(sys.stdout, io.TextIOWrapper):
+        sys.stdout.reconfigure(encoding="utf-8")
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--no-e2e", action="store_true", help="leave out the browser tests")
     e2e = not parser.parse_args().no_e2e
@@ -104,6 +108,9 @@ def main() -> int:
                     "backend unit",
                     "backend-tools",
                     "pytest -q tests/unit tests/api ../scripts/tests",
+                ),
+                pool.submit(
+                    in_container, "backend features", "backend-tools", "pytest -q tests/features"
                 ),
                 pool.submit(
                     in_container,

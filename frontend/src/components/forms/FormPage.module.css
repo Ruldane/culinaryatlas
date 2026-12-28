@@ -1,0 +1,27 @@
+.page {
+  display: grid;
+  gap: var(--space-5) var(--space-7);
+  padding: var(--space-5) var(--page-gutter) var(--space-7);
+}
+
+.words h1 {
+  max-inline-size: 12ch;
+  margin: 0;
+  font-size: var(--text-title);
+}
+
+.words p {
+  max-inline-size: 38ch;
+}
+
+.content {
+  min-inline-size: 0;
+  max-inline-size: 34rem;
+}
+
+@media (min-width: 52rem) {
+  .page {
+    grid-template-columns: 5fr 7fr;
+    padding-block-start: var(--space-7);
+  }
+}

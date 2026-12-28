@@ -6,6 +6,7 @@ This is an engineering checklist, not legal or food-safety certification. Review
 
 - Password hashing using an approved modern algorithm (e.g. Argon2id), strong session tokens stored as hashes, expiration and revocation.
 - HttpOnly, SameSite cookies and Secure in production; CSRF protection for state changes and explicit CORS origins.
+- As built (F01): Argon2id, at most four hashes at once; sessions of 30 days, revoked by a password reset; CSRF token derived from the session token, plus an origin check. Session, link and invitation tokens hold 256 random bits and only their hash is stored. Link tokens stand after the `#` of the address, so they never reach a server log.
 - Rate-limit sign-in, recovery, creation and expensive AI routes; prevent enumeration via generic errors.
 - Verify emails and use time-limited, single-use recovery/verification tokens.
 - Explicit RBAC and ownership checks on every backend use case, including signed media and AI run retrieval.

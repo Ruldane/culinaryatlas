@@ -9,6 +9,8 @@ VALID = {
     "app_env": "test",
     "database_url": "postgresql+psycopg://user:pass@db/culinary",
     "redis_jobs_url": "redis://redis:6379/0",
+    "app_base_url": "http://localhost:5180",
+    "smtp_host": "mail",
 }
 
 
@@ -36,6 +38,26 @@ def test_refuses_to_start_without_a_required_service(
 def test_refuses_a_database_driver_the_project_does_not_use() -> None:
     with pytest.raises(ValidationError, match="database_url"):
         Settings(**VALID | {"database_url": "sqlite:///local.db"})
+
+
+@pytest.mark.parametrize("address", ["localhost:5180", "http://site.example/", "http://a b"])
+def test_refuses_an_address_that_no_browser_would_send(address: str) -> None:
+    with pytest.raises(ValidationError, match="app_base_url"):
+        Settings(**VALID | {"app_base_url": address})
+
+
+@pytest.mark.parametrize(
+    ("change", "reason"),
+    [
+        ({}, "https"),
+        ({"app_base_url": "https://site.example", "rate_limit_multiplier": 50}, "multiplier"),
+    ],
+)
+def test_production_requires_https_and_real_rate_limits(
+    change: dict[str, object], reason: str
+) -> None:
+    with pytest.raises(ValidationError, match=reason):
+        Settings(**VALID | {"app_env": "production"} | change)
 
 
 def test_never_prints_credentials() -> None:

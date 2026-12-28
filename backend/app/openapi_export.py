@@ -26,6 +26,8 @@ def main() -> None:
             "app_env": "test",
             "database_url": "postgresql+psycopg://unused",
             "redis_jobs_url": "redis://unused",
+            "app_base_url": "http://unused",
+            "smtp_host": "unused",
         }
     )
     CONTRACT_PATH.write_text(render_contract(create_app(settings)), encoding="utf-8", newline="\n")

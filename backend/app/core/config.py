@@ -1,8 +1,9 @@
 """Application settings, read from the environment and validated at startup."""
 
-from typing import Literal
+import re
+from typing import Literal, Self
 
-from pydantic import Field, SecretStr, field_validator
+from pydantic import Field, SecretStr, field_validator, model_validator
 from pydantic_settings import BaseSettings, SettingsConfigDict
 
 
@@ -19,6 +20,18 @@ class Settings(BaseSettings):
     database_url: SecretStr
     redis_jobs_url: SecretStr
     dependency_timeout_seconds: int = Field(default=3, ge=1, le=30)
+    # The address people see. Links in emails and the origin check rely on it.
+    app_base_url: str
+    smtp_host: str
+    smtp_port: int = 1025
+    mail_from: str = "Culinary Atlas <hello@culinary-atlas.example>"
+    # Above 1 in the browser test stack only, where every visitor shares one address.
+    rate_limit_multiplier: int = Field(default=1, ge=1)
+
+    @property
+    def uses_https(self) -> bool:
+        """Whether the session cookie can be limited to encrypted connections."""
+        return self.app_base_url.startswith("https://")
 
     @field_validator("database_url")
     @classmethod
@@ -27,3 +40,20 @@ class Settings(BaseSettings):
         if not value.get_secret_value().startswith("postgresql+psycopg://"):
             raise ValueError("must start with postgresql+psycopg://")
         return value
+
+    @field_validator("app_base_url")
+    @classmethod
+    def require_plain_origin(cls, value: str) -> str:
+        """Accept a scheme and a host only, because browsers send exactly that."""
+        if not re.fullmatch(r"https?://[a-z0-9.-]+(:\d+)?", value):
+            raise ValueError("must look like https://example.com, without a path")
+        return value
+
+    @model_validator(mode="after")
+    def protect_production(self) -> Self:
+        """Refuse to serve real people without encryption or without rate limits."""
+        if self.app_env == "production" and not self.uses_https:
+            raise ValueError("app_base_url must use https in production")
+        if self.app_env == "production" and self.rate_limit_multiplier != 1:
+            raise ValueError("rate_limit_multiplier must stay 1 in production")
+        return self

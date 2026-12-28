@@ -1,6 +1,6 @@
 # Culinary Atlas
 
-An AI-first cookbook laid out like an atlas. "Culinary Atlas" is a working title. Phase 0, the technical foundation, is built; no recipe feature exists yet. See [docs/PROGRESS.md](docs/PROGRESS.md).
+An AI-first cookbook laid out like an atlas. "Culinary Atlas" is a working title. Phase 1, the recipe catalog, is in progress. See [docs/PROGRESS.md](docs/PROGRESS.md).
 
 ## Start
 
@@ -13,12 +13,15 @@ docker compose up --build --wait
 
 - Site: http://localhost:5180
 - API: http://localhost:8010/docs
+- Emails sent by the site: http://localhost:8025
 
 Migrations run by themselves before the API starts. Change the ports in `.env` if they are taken.
 
 | Need | Command |
 |---|---|
 | Update containers as files change | `docker compose watch` |
+| Invite yourself as administrator | `docker compose exec api python -m app.manage invite --administrator` |
+| Invite a member | the same without `--administrator`, or the Invitations page |
 | Read the logs | `docker compose logs -f api worker` |
 | Stop, and keep the data | `docker compose down` |
 

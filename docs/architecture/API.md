@@ -9,6 +9,8 @@ All endpoints are under /api/v1 except health/readiness and generated documentat
 - Return 401 unauthenticated, 403 forbidden (or 404 to avoid resource disclosure), 409 conflict, 422 invalid payload, 429 rate limited.
 - Enforce authenticated identity server-side; never trust a submitted user_id as the current actor.
 - Cookie-based session authentication for browser, CSRF protection for state-changing requests, explicit scoped token mechanism for MCP.
+- Every state-changing request must come from the site's own origin. Once signed in, it also carries the `X-CSRF-Token` header given by GET /auth/session and by POST /auth/login.
+- Error codes are stable and listed in the texts of the interface as `problem.<code>`. The interface never shows the message of the server.
 - For asynchronous processing, return 202 plus job ID and status URL.
 - Use versioned schemas with backward-compatible evolution; regenerate typed client via OpenAPI.
 
@@ -16,7 +18,7 @@ All endpoints are under /api/v1 except health/readiness and generated documentat
 
 | Feature | Endpoints |
 |---|---|
-| F01 | POST /auth/register, /auth/login, /auth/logout, /auth/verify, /auth/recover; GET/PATCH /me; GET /profiles/{handle} |
+| F01 (built) | POST /auth/register, /auth/login, /auth/logout, /auth/verify, /auth/verification, /auth/recover, /auth/reset; GET /auth/session; GET/PATCH /me; GET /profiles/{handle}; GET/POST /admin/invitations |
 | F02 | GET /countries, /countries/{code}, /cuisines, /regions, /specialties |
 | F03 | GET /recipes?query=&country=&ingredient=&max_time=&cursor= |
 | F04 | GET /recipes/{id}; portions/units handled deterministically |

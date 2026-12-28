@@ -5,7 +5,9 @@ description = "FastAPI application and Celery worker of the culinary platform"
 requires-python = ">=3.13,<3.14"
 dependencies = [
   "alembic>=1.20.1,<2",
+  "argon2-cffi>=25.1,<26",
   "celery[redis]>=5.7,<6",
+  "email-validator>=2.2,<3",
   "fastapi>=0.169,<0.170",
   "psycopg[binary]>=3.2,<4",
   "pydantic-settings>=2.10,<3",

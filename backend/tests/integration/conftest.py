@@ -26,7 +26,11 @@ def service_settings() -> Settings:
     # These tests drop the schema, so they refuse any database that is not a test one.
     assert (make_url(database_url).database or "").endswith("_test")
     return Settings(
-        app_env="test", database_url=database_url, redis_jobs_url=os.environ["TEST_REDIS_URL"]
+        app_env="test",
+        app_base_url="http://testserver",
+        database_url=database_url,
+        redis_jobs_url=os.environ["TEST_REDIS_URL"],
+        smtp_host="127.0.0.1",
     )
 
 
@@ -35,6 +39,8 @@ def service_environment(service_settings: Settings) -> dict[str, str]:
     """Environment of a child process that uses the test services."""
     return os.environ | {
         "APP_ENV": "test",
+        "APP_BASE_URL": service_settings.app_base_url,
+        "SMTP_HOST": service_settings.smtp_host,
         "DATABASE_URL": service_settings.database_url.get_secret_value(),
         "REDIS_JOBS_URL": service_settings.redis_jobs_url.get_secret_value(),
     }

@@ -40,6 +40,11 @@ button {
   transition: opacity var(--duration-feedback);
 }
 
+button.quiet {
+  background: transparent;
+  color: var(--color-ink);
+}
+
 button:hover {
   opacity: 0.88;
 }

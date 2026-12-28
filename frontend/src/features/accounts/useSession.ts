@@ -1,0 +1,41 @@
+import { queryOptions, useMutation, useQuery, useQueryClient } from '@tanstack/react-query';
+
+import { dataOf, getSession, type SessionState, setCsrfToken, signIn, signOut } from '@/lib/api';
+
+function remember(state: SessionState): SessionState {
+  setCsrfToken(state.csrf_token);
+  return state;
+}
+
+export const sessionQuery = queryOptions({
+  queryKey: ['session'],
+  queryFn: async ({ signal }) => remember(await dataOf(getSession({ signal }))),
+  staleTime: 5 * 60_000,
+});
+
+/** Who is signed in: `undefined` while unknown, `null` for a visitor. */
+export function useCurrentUser() {
+  return useQuery(sessionQuery).data?.user;
+}
+
+export function useSignIn() {
+  const queries = useQueryClient();
+  return async (email: string, password: string) => {
+    const state = remember(await dataOf(signIn({ body: { email, password } })));
+    queries.setQueryData(sessionQuery.queryKey, state);
+  };
+}
+
+export function useSignOut() {
+  const queries = useQueryClient();
+  return useMutation({
+    mutationFn: () => dataOf(signOut()),
+    // Even when the session had already ended, nothing private may stay on the screen.
+    onSettled: () => {
+      setCsrfToken(null);
+      // Replaced, not removed: the screens that are open must see the change.
+      queries.setQueryData(sessionQuery.queryKey, { user: null, csrf_token: null });
+      queries.removeQueries({ predicate: ({ queryKey }) => queryKey[0] !== 'session' });
+    },
+  });
+}

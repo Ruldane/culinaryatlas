@@ -6,10 +6,12 @@ Use UUID primary keys for domain objects, UTC timestamps, foreign keys, transact
 
 | Table | Important fields / constraints |
 |---|---|
-| users | id, normalized unique email, password_hash, status, role, created_at |
-| profiles | user_id unique, handle unique, display_name, biography, country_code, avatar_media_id |
-| sessions | token_hash, user_id, expiry, revoked_at |
-| email_tokens | token_hash, user_id, purpose (verify, recover), expiry, used_at |
+| users | id, normalized unique email, password_hash, status, role, email_verified_at, created_at |
+| profiles | user_id unique, handle unique, display_name, biography; later avatar_media_id |
+| sessions | token_hash, user_id, expiry; signing out deletes the row |
+| email_tokens | token_hash, user_id, purpose (verify, recover), expiry; deleted when used or replaced |
+| invitations | token_hash, role, created_by, expiry, used_at, used_by; one link opens one account |
+| outbox | kind, payload, attempts, available_at, failed_at, last_error; written with the change it follows |
 | api_tokens | token_hash, user_id, name, scopes, expiry, revoked_at; used by MCP clients |
 | user_preferences | user_id, household_size, locale, dietary exclusions, appliances, messaging_policy |
 | follows | follower_id, followed_id, unique pair, no self-follow |

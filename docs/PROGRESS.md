@@ -1,6 +1,6 @@
 # Implementation progress
 
-Status: Phase 0 was approved by the owner on 2026-12-28 and merged into main. The [Phase 1 plan](delivery/PHASE-1-PLAN.md) was approved the same day; slices 1 to 4 are in progress. No product feature (F01 to F26) exists yet.
+Status: Phase 0 was approved by the owner on 2026-12-28 and merged into main. The [Phase 1 plan](delivery/PHASE-1-PLAN.md) was approved the same day; slices 1 to 4 are in progress.
 
 ## Phases
 
@@ -15,7 +15,7 @@ Status: Phase 0 was approved by the owner on 2026-12-28 and merged into main. Th
 
 For each feature, check only after implementation, required tests, docs and acceptance review are complete. Add links to test files/reports as work progresses.
 
-- [ ] F01 Account and profile
+- [ ] F01 Account and profile (built): [API tests](../backend/tests/features/accounts), [screen tests](../frontend/src/pages/accounts/accounts.test.tsx), [browser journey](../frontend/tests/e2e/accounts.spec.ts). Awaits the owner's review.
 - [ ] F02 Worldwide cuisine atlas
 - [ ] F03 Recipe discovery
 - [ ] F04 Recipe detail/cooking mode

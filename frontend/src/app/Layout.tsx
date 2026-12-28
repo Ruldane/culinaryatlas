@@ -1,5 +1,7 @@
-import { Link, Outlet } from 'react-router';
+import { useEffect, useRef } from 'react';
+import { Link, Outlet, ScrollRestoration, useLocation } from 'react-router';
 
+import { AccountLink } from '@/features/accounts/AccountLink';
 import { ServiceStatus } from '@/features/status/ServiceStatus';
 import { t } from '@/i18n';
 
@@ -7,8 +9,10 @@ import styles from './Layout.module.css';
 
 /** Header, content and footer shared by every page. */
 export function Layout() {
+  const main = useFocusOnNavigation();
   return (
     <div className={styles.shell}>
+      <ScrollRestoration />
       <a className={styles.skip} href="#content">
         {t('app.skipToContent')}
       </a>
@@ -16,8 +20,11 @@ export function Layout() {
         <Link className={styles.brand} to="/">
           {t('app.name')}
         </Link>
+        <nav aria-label={t('nav.label')} className={styles.nav}>
+          <AccountLink />
+        </nav>
       </header>
-      <main id="content" tabIndex={-1} className={styles.main}>
+      <main ref={main} id="content" tabIndex={-1} className={styles.main}>
         <Outlet />
       </main>
       <footer className={styles.footer}>
@@ -26,4 +33,17 @@ export function Layout() {
       </footer>
     </div>
   );
+}
+
+/** Without a page load, a screen reader would not notice that the page has changed. */
+function useFocusOnNavigation() {
+  const main = useRef<HTMLElement>(null);
+  const { pathname } = useLocation();
+  const shown = useRef(pathname);
+  useEffect(() => {
+    if (shown.current === pathname) return;
+    shown.current = pathname;
+    main.current?.focus({ preventScroll: true });
+  }, [pathname]);
+  return main;
 }

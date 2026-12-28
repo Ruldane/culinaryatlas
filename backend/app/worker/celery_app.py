@@ -1,9 +1,11 @@
 """Celery configuration, shared by the worker and by the code that sends jobs."""
 
+from collections.abc import Callable
+
 from celery import Celery
 
 from app.core.config import Settings
-from app.worker.tasks import register_tasks
+from app.worker.tasks import DISPATCH_OUTBOX, PURGE_ACCOUNTS, register_tasks
 
 SOFT_LIMIT_SECONDS = 270
 HARD_LIMIT_SECONDS = 300
@@ -29,6 +31,21 @@ def create_celery(settings: Settings) -> Celery:
         broker_transport_options={"visibility_timeout": HARD_LIMIT_SECONDS * 2},
         broker_connection_retry_on_startup=True,
         worker_hijack_root_logger=False,
+        # `expires` keeps a stopped worker from finding a long queue of the same job.
+        beat_schedule={
+            "outbox": {"task": DISPATCH_OUTBOX, "schedule": 10, "options": {"expires": 10}},
+            "accounts": {"task": PURGE_ACCOUNTS, "schedule": 3600, "options": {"expires": 3600}},
+        },
     )
     register_tasks(celery, settings)
     return celery
+
+
+def create_waker(celery: Celery) -> Callable[[], None]:
+    """Return a function that asks the worker to look at the outbox now."""
+
+    def wake() -> None:
+        # Tried once: a person is waiting for the answer of the API.
+        celery.send_task(DISPATCH_OUTBOX, retry=False, expires=10)
+
+    return wake

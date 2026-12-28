@@ -6,15 +6,37 @@ from celery import Celery
 
 from app.core.config import Settings
 from app.core.readiness import check_readiness
-from app.infrastructure.dependencies import open_dependency_checks
+from app.infrastructure.dependencies import open_services
+from app.infrastructure.mail import create_mailer
+from app.infrastructure.orm import open_sessions
+from app.modules.accounts.emails import AccountEmails
+from app.modules.accounts.service import purge_expired
+from app.modules.outbox.service import process_outbox
+
+CHECK_DEPENDENCIES = "system.check_dependencies"
+DISPATCH_OUTBOX = "outbox.dispatch"
+PURGE_ACCOUNTS = "accounts.purge_expired"
 
 
 def register_tasks(celery: Celery, settings: Settings) -> None:
     """Attach the jobs to a Celery application."""
 
     # Not shared: Celery would otherwise copy the job, with these settings, to every other app.
-    @celery.task(name="system.check_dependencies", shared=False)
+    @celery.task(name=CHECK_DEPENDENCIES, shared=False)
     def check_dependencies() -> dict[str, Any]:
         """Report what the worker itself can reach, which may differ from the API."""
-        with open_dependency_checks(settings) as checks:
-            return check_readiness(checks).model_dump()
+        with open_services(settings) as services:
+            return check_readiness(services.checks).model_dump()
+
+    @celery.task(name=DISPATCH_OUTBOX, shared=False, ignore_result=True)
+    def dispatch_outbox() -> None:
+        """Do the work that waits in the outbox."""
+        with open_sessions(settings) as factory:
+            emails = AccountEmails(settings.app_base_url, factory, create_mailer(settings))
+            process_outbox(factory, emails.handlers())
+
+    @celery.task(name=PURGE_ACCOUNTS, shared=False, ignore_result=True)
+    def purge_accounts() -> None:
+        """Forget expired sessions and links."""
+        with open_sessions(settings) as factory, factory.begin() as db:
+            purge_expired(db)

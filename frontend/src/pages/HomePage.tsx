@@ -1,4 +1,5 @@
 import { AtlasPlate } from '@/components/ui/AtlasPlate';
+import { PageTitle } from '@/components/ui/PageTitle';
 import { t } from '@/i18n';
 
 import styles from './HomePage.module.css';
@@ -8,6 +9,7 @@ const PLAN = ['atlas', 'recipes', 'assistant'] as const;
 export function HomePage() {
   return (
     <>
+      <PageTitle />
       <section className={styles.hero}>
         <AtlasPlate className={styles.plate} />
         <div className={styles.words}>

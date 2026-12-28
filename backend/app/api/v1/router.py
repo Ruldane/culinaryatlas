@@ -1,0 +1,16 @@
+"""All routes under /api/v1."""
+
+from fastapi import APIRouter, Depends
+
+from app.api.v1 import admin, auth, profiles
+from app.api.v1.dependencies import check_origin
+from app.core.errors import ErrorResponse
+
+router = APIRouter(
+    prefix="/api/v1",
+    dependencies=[Depends(check_origin)],
+    responses={"4XX": {"model": ErrorResponse, "description": "The request was refused"}},
+)
+router.include_router(auth.router)
+router.include_router(profiles.router)
+router.include_router(admin.router)

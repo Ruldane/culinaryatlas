@@ -1,6 +1,33 @@
 import { http, HttpResponse } from 'msw';
 import { setupServer } from 'msw/node';
 
+import type { Me, SessionState } from '@/lib/api';
+
 export const readyReport = { ready: true, checks: { database: 'ok', queue: 'ok' } };
 
-export const server = setupServer(http.get('*/ready', () => HttpResponse.json(readyReport)));
+export const visitor: SessionState = { user: null, csrf_token: null };
+
+export const ada: Me = {
+  email: 'ada@example.com',
+  handle: 'ada',
+  display_name: 'Ada',
+  biography: '',
+  role: 'member',
+};
+
+/** Answer as the API does when it refuses. */
+export function refusal(status: number, code: string, fields?: string[], headers = {}) {
+  const error = { code, message: 'text of the server', request_id: 'test', fields };
+  return HttpResponse.json({ error }, { status, headers });
+}
+
+export const server = setupServer(
+  http.get('*/ready', () => HttpResponse.json(readyReport)),
+  http.get('*/api/v1/auth/session', () => HttpResponse.json(visitor)),
+);
+
+export function signedInAs(user: Me) {
+  server.use(
+    http.get('*/api/v1/auth/session', () => HttpResponse.json({ user, csrf_token: 'csrf-1' })),
+  );
+}

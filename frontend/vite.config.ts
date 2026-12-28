@@ -5,7 +5,9 @@ import { defineConfig } from 'vitest/config';
 
 // The browser only ever talks to this origin. nginx does the same forwarding in production.
 const target = process.env.API_PROXY_TARGET ?? 'http://localhost:8010';
-const proxy = Object.fromEntries(['/api', '/health', '/ready'].map((path) => [path, { target }]));
+const proxy = Object.fromEntries(
+  ['/api', '/health', '/ready'].map((path) => [path, { target, xfwd: true }]),
+);
 
 export default defineConfig({
   plugins: [react()],

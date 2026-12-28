@@ -31,10 +31,30 @@ class ErrorResponse(BaseModel):
     error: ErrorDetail
 
 
+class ApiError(Exception):
+    """A refusal that the client can explain to the person."""
+
+    def __init__(
+        self, status: int, code: str, message: str, headers: dict[str, str] | None = None
+    ) -> None:
+        super().__init__(code)
+        self.status = status
+        self.code = code
+        self.message = message
+        self.headers = headers or {}
+
+
 def _respond(status: int, code: str, message: str, fields: list[str] | None = None) -> JSONResponse:
     detail = ErrorDetail(code=code, message=message, request_id=request_id_var.get(), fields=fields)
     body = ErrorResponse(error=detail).model_dump(exclude_none=True)
     return JSONResponse(body, status_code=status)
+
+
+async def _handle_api_error(_: Request, error: Exception) -> Response:
+    assert isinstance(error, ApiError)  # noqa: S101 - registered for this type only
+    response = _respond(error.status, error.code, error.message)
+    response.headers.update(error.headers)
+    return response
 
 
 async def _handle_http_error(_: Request, error: Exception) -> Response:
@@ -64,6 +84,7 @@ async def _hide_unexpected_errors(request: Request, call_next: RequestResponseEn
 
 def install_error_handlers(app: FastAPI) -> None:
     """Register the handlers on the application."""
+    app.add_exception_handler(ApiError, _handle_api_error)
     app.add_exception_handler(HTTPException, _handle_http_error)
     app.add_exception_handler(RequestValidationError, _handle_invalid_request)
     app.middleware("http")(_hide_unexpected_errors)
