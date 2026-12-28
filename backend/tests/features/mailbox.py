@@ -8,8 +8,10 @@ from sqlalchemy.orm import Session, sessionmaker
 from app.core.config import Settings
 from app.infrastructure.storage import FileStore
 from app.modules.accounts.emails import AccountEmails
+from app.modules.imports.work import ImportWork
 from app.modules.media.service import MediaWork
 from app.modules.outbox.service import process_outbox
+from tests.features.imports.fake_library import FakeLibrary
 
 
 class Mailbox:
@@ -20,8 +22,11 @@ class Mailbox:
         self.messages: list[EmailMessage] = []
         self.broken = False
         emails = AccountEmails(settings.app_base_url, factory, self._send)
-        media = MediaWork(factory, FileStore(settings))
-        self._handlers = emails.handlers() | media.handlers()
+        store = FileStore(settings)
+        media = MediaWork(factory, store)
+        self.library = FakeLibrary()
+        imports = ImportWork(factory, store, self.library, media)
+        self._handlers = emails.handlers() | media.handlers() | imports.handlers()
 
     def _send(self, message: EmailMessage) -> None:
         if self.broken:

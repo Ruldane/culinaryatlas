@@ -2,6 +2,7 @@ import { accounts } from './en/accounts';
 import { atlas } from './en/atlas';
 import { common } from './en/common';
 import { cooking } from './en/cooking';
+import { imports } from './en/imports';
 import { library } from './en/library';
 import { recipes } from './en/recipes';
 import { studio } from './en/studio';
@@ -15,6 +16,7 @@ const en = {
   ...cooking,
   ...studio,
   ...library,
+  ...imports,
 } as const;
 
 export type MessageKey = keyof typeof en;

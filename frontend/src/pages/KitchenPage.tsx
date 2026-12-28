@@ -14,6 +14,7 @@ const ROOMS = [
 
 const OFFICE = [
   ['/admin/reviews', t('kitchen.reviews'), t('kitchen.reviews.text')],
+  ['/admin/imports', t('kitchen.imports'), t('kitchen.imports.text')],
   ['/admin/invitations', t('kitchen.invitations'), t('kitchen.invitations.text')],
 ] as const;
 

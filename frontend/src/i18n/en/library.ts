@@ -9,6 +9,8 @@ export const library = {
   'kitchen.office': 'Administration',
   'kitchen.reviews': 'Recipes to approve',
   'kitchen.reviews.text': 'Nothing is published without you.',
+  'kitchen.imports': 'Import recipes',
+  'kitchen.imports.text': 'Bring recipes from the Wikibooks cookbook, to read before anyone else.',
   'kitchen.invitations': 'Invitations',
   'kitchen.invitations.text': 'Let someone open an account.',
 

@@ -34,3 +34,14 @@ On 2026-12-28 the owner approved F01 to F04, then lifted the phase gates: the re
 - The last recipe added comes first. There is no manual order.
 - A recipe that an administrator hides leaves the lists, and comes back if it is shown again.
 - "My kitchen" gathers every personal page, so that the header stays short.
+
+## Import of recipes (F08)
+
+- The only source is the Cookbook of Wikibooks, under CC BY-SA 4.0. The license that the site declares is checked at every import, and the revision that was read is kept.
+- A page becomes a whole recipe or it is refused with a reason. On 269 pages read on 2026-12-28, 204 could be imported. Most of the others have no opening words.
+- What is not clear stays unknown: a range of servings, a range of times, or a quantity such as "1 cup or 240 ml".
+- Repeated measures, such as "1 cup (240 ml)", are left out because they would become wrong when a cook changes the servings. The credits say so.
+- A photo is taken only under CC0, CC BY, CC BY-SA or in the public domain, with its author. Otherwise the recipe comes without a photo.
+- An imported recipe has no owner. Administrators read, correct, approve, hide or delete it. A page whose recipe was deleted is never imported again.
+- One request at a time, with a pause, and the delay that the site asks for. The program names itself without naming its owner.
+- The browser tests never call the real site. The whole path is tested through the API with the real worker code and a page prepared by the tests.

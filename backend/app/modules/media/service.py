@@ -78,6 +78,11 @@ def _is_published(db: Session, media_id: UUID) -> bool:
     return bool(db.scalar(select(shown.exists())))
 
 
+def is_ready(db: Session, media_id: UUID) -> bool:
+    """Tell whether the copies can be shown."""
+    return db.get_one(MediaAsset, media_id).status == MediaStatus.READY
+
+
 def read_copy(store: FileStore, asset: MediaAsset, size: str) -> bytes:
     """Return one of the prepared copies."""
     content = store.get(_copy(asset.folder, size)) if asset.status == MediaStatus.READY else None
@@ -115,7 +120,10 @@ class MediaWork:
         return {PROCESS: self._process, DELETE: self._delete}
 
     def _process(self, payload: dict[str, Any]) -> None:
-        media_id = UUID(payload["media_id"])
+        self.prepare(UUID(payload["media_id"]))
+
+    def prepare(self, media_id: UUID) -> None:
+        """Make the copies of a photo. Nothing happens when they are already there."""
         with self._factory() as db:
             asset = db.get(MediaAsset, media_id)
         if asset is None or asset.status != MediaStatus.PROCESSING:

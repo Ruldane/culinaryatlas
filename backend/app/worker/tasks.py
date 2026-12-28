@@ -10,8 +10,10 @@ from app.infrastructure.dependencies import open_services
 from app.infrastructure.mail import create_mailer
 from app.infrastructure.orm import open_sessions
 from app.infrastructure.storage import FileStore
+from app.infrastructure.wikimedia import Wikimedia
 from app.modules.accounts.emails import AccountEmails
 from app.modules.accounts.service import purge_expired
+from app.modules.imports.work import ImportWork
 from app.modules.media.service import MediaWork, purge_unused
 from app.modules.outbox.service import process_outbox
 
@@ -36,8 +38,10 @@ def register_tasks(celery: Celery, settings: Settings) -> None:
         """Do the work that waits in the outbox."""
         with open_sessions(settings) as factory:
             emails = AccountEmails(settings.app_base_url, factory, create_mailer(settings))
-            media = MediaWork(factory, FileStore(settings))
-            process_outbox(factory, emails.handlers() | media.handlers())
+            store = FileStore(settings)
+            media = MediaWork(factory, store)
+            imports = ImportWork(factory, store, Wikimedia(), media)
+            process_outbox(factory, emails.handlers() | media.handlers() | imports.handlers())
 
     @celery.task(name=PURGE_ACCOUNTS, shared=False, ignore_result=True)
     def purge_accounts() -> None:

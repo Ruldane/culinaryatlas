@@ -9,6 +9,7 @@ from app.modules.accounts.invitations import create_invitation
 from app.modules.accounts.models import Role
 from app.modules.catalog.samples import load_samples
 from app.modules.catalog.search_index import index_recipes
+from app.modules.imports.service import request_imports
 
 
 def invite(settings: Settings, role: Role) -> str:
@@ -29,6 +30,9 @@ def main() -> None:
     commands.add_parser("prepare-storage", help="create the place where photos are kept")
     commands.add_parser("load-samples", help="add the sample recipes, never in production")
     commands.add_parser("reindex", help="rebuild the search index of the recipes")
+    command = commands.add_parser("import-recipes", help="ask for pages of the approved cookbook")
+    command.add_argument("--country", required=True, help="two letters, such as FR")
+    command.add_argument("pages", nargs="+", help="titles or addresses")
     options = parser.parse_args()
     settings = Settings()
     if options.command == "load-samples":
@@ -41,6 +45,11 @@ def main() -> None:
     if options.command == "reindex":
         with open_sessions(settings) as factory, factory.begin() as db:
             index_recipes(db)
+        return
+    if options.command == "import-recipes":
+        with open_sessions(settings) as factory, factory.begin() as db:
+            request_imports(db, options.pages, options.country, admin_id=None)
+        print("The worker reads them now. The recipes wait for an administrator.")
         return
     role = Role.ADMINISTRATOR if options.administrator else Role.MEMBER
     print(invite(settings, role))

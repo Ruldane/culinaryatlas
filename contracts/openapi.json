@@ -933,6 +933,78 @@
         }
       }
     },
+    "/api/v1/admin/imports": {
+      "get": {
+        "tags": [
+          "admin"
+        ],
+        "summary": "List Imports",
+        "description": "List the imported pages, the latest first.",
+        "operationId": "listImports",
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ImportList"
+                }
+              }
+            }
+          },
+          "4XX": {
+            "description": "The request was refused",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "tags": [
+          "admin"
+        ],
+        "summary": "Request Imports",
+        "description": "Ask for pages. Their recipes then wait for approval.",
+        "operationId": "requestImports",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/ImportRequest"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "202": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ImportList"
+                }
+              }
+            }
+          },
+          "4XX": {
+            "description": "The request was refused",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
     "/api/v1/me/kept/{slug}": {
       "get": {
         "tags": [
@@ -2972,6 +3044,124 @@
         ],
         "title": "HiddenRecipe",
         "description": "A published recipe that readers no longer see."
+      },
+      "ImportList": {
+        "properties": {
+          "items": {
+            "items": {
+              "$ref": "#/components/schemas/ImportedPage"
+            },
+            "type": "array",
+            "title": "Items"
+          }
+        },
+        "type": "object",
+        "required": [
+          "items"
+        ],
+        "title": "ImportList",
+        "description": "The latest pages first."
+      },
+      "ImportRequest": {
+        "properties": {
+          "pages": {
+            "items": {
+              "type": "string",
+              "maxLength": 300,
+              "minLength": 1
+            },
+            "type": "array",
+            "maxItems": 50,
+            "minItems": 1,
+            "title": "Pages"
+          },
+          "country": {
+            "type": "string",
+            "pattern": "^[A-Z]{2}$",
+            "title": "Country"
+          }
+        },
+        "type": "object",
+        "required": [
+          "pages",
+          "country"
+        ],
+        "title": "ImportRequest",
+        "description": "Pages to import, by title or by address, and the country that they belong to."
+      },
+      "ImportedPage": {
+        "properties": {
+          "id": {
+            "type": "string",
+            "format": "uuid",
+            "title": "Id"
+          },
+          "page": {
+            "type": "string",
+            "title": "Page"
+          },
+          "country_code": {
+            "type": "string",
+            "title": "Country Code"
+          },
+          "status": {
+            "type": "string",
+            "enum": [
+              "waiting",
+              "staged",
+              "refused",
+              "removed"
+            ],
+            "title": "Status"
+          },
+          "reason": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Reason",
+            "description": "Why the page was refused, as a stable code."
+          },
+          "recipe_id": {
+            "anyOf": [
+              {
+                "type": "string",
+                "format": "uuid"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Recipe Id"
+          },
+          "in_review": {
+            "type": "boolean",
+            "title": "In Review",
+            "description": "The recipe waits for a decision."
+          },
+          "updated_at": {
+            "type": "string",
+            "format": "date-time",
+            "title": "Updated At"
+          }
+        },
+        "type": "object",
+        "required": [
+          "id",
+          "page",
+          "country_code",
+          "status",
+          "reason",
+          "recipe_id",
+          "in_review",
+          "updated_at"
+        ],
+        "title": "ImportedPage",
+        "description": "Where a page is."
       },
       "IngredientItem": {
         "properties": {

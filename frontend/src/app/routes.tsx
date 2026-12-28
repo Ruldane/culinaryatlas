@@ -6,6 +6,7 @@ import { EmailLinkPage } from '@/pages/accounts/EmailLinkPage';
 import { EmailRequestPage } from '@/pages/accounts/EmailRequestPage';
 import { RegisterPage } from '@/pages/accounts/RegisterPage';
 import { SignInPage } from '@/pages/accounts/SignInPage';
+import { ImportsPage } from '@/pages/admin/ImportsPage';
 import { InvitationsPage } from '@/pages/admin/InvitationsPage';
 import { ReviewPage } from '@/pages/admin/ReviewPage';
 import { ReviewsPage } from '@/pages/admin/ReviewsPage';
@@ -50,6 +51,7 @@ export const routes: RouteObject[] = [
       { path: '/studio', element: <StudioPage /> },
       { path: '/studio/:id', element: <DraftPage /> },
       { path: '/studio/:id/preview', element: <PreviewPage /> },
+      { path: '/admin/imports', element: <ImportsPage /> },
       { path: '/admin/invitations', element: <InvitationsPage /> },
       { path: '/admin/reviews', element: <ReviewsPage /> },
       { path: '/admin/reviews/:id', element: <ReviewPage /> },

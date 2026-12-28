@@ -56,10 +56,7 @@ Draft changes must not silently overwrite a published version. Publishing is tra
 
 | Table | Important fields / constraints |
 |---|---|
-| sources | domain/provider, rights policy, approved scopes, review status |
-| source_documents | source_id, canonical_url, content hash, permitted excerpt/text reference, author, license, attribution, fetched_at, status |
-| ingest_jobs | source reference, idempotency key, stage/status, errors, attempt count |
-| source_recipe_links | document_id, recipe_version_id, provenance type |
+| import_items | page unique, country_code, status (waiting, staged, refused), reason, content_hash unique, recipe_id, requested_by; the retries belong to the outbox |
 | retrieval_chunks | chunk_id, recipe_version/document_id, text, chunk kind, locale, content_hash, embedding_version; no copy of visibility |
 | embeddings | chunk_id, model/version, vector of configured dimension |
 | assistant_threads | user_id, title, current constraints, timestamps; distinct from private-message conversations |

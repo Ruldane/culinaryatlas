@@ -25,7 +25,7 @@ All endpoints are under /api/v1 except health/readiness and generated documentat
 | F05 | GET/POST /studio/recipes; GET/PATCH/DELETE /studio/recipes/{id}; GET /studio/recipes/{id}/preview; POST /studio/recipes/{id}/submit, /withdraw; GET /admin/reviews, /admin/reviews/{id}; POST /admin/reviews/{id}/approve, /return; GET /admin/recipes/hidden; POST /admin/recipes/{slug}/visibility. A save carries the `revision` it started from; a decision carries the `version_id` that was read |
 | F06 | POST /media; GET /media/{id}; GET /media/{id}/{small, medium or large} |
 | F07 | GET /me/favorites; PUT/DELETE /me/favorites/{slug}; GET/POST /me/collections; GET/PATCH/DELETE /me/collections/{id}; PUT/DELETE /me/collections/{id}/recipes/{slug}; GET /me/kept/{slug} says where one recipe is kept |
-| F08 | POST /admin/ingestion/jobs; GET /admin/ingestion/jobs/{id}; POST review/approve/retract endpoints |
+| F08 | GET/POST /admin/imports; the recipes then use the review, visibility and deletion endpoints of F05 |
 | F09–12 | POST /assistant/runs; GET /assistant/runs/{id}; GET /assistant/runs/{id}/events; POST /assistant/runs/{id}/cancel |
 | F13–14 | PUT/DELETE /profiles/{handle}/follow; GET /me/feed |
 | F15 | GET/POST /recipes/{id}/comments; PATCH/DELETE /comments/{id}; PUT/DELETE reactions |

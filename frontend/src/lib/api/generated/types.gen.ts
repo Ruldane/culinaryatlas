@@ -518,6 +518,78 @@ export type HiddenRecipe = {
 };
 
 /**
+ * ImportList
+ *
+ * The latest pages first.
+ */
+export type ImportList = {
+    /**
+     * Items
+     */
+    items: Array<ImportedPage>;
+};
+
+/**
+ * ImportRequest
+ *
+ * Pages to import, by title or by address, and the country that they belong to.
+ */
+export type ImportRequest = {
+    /**
+     * Pages
+     */
+    pages: Array<string>;
+    /**
+     * Country
+     */
+    country: string;
+};
+
+/**
+ * ImportedPage
+ *
+ * Where a page is.
+ */
+export type ImportedPage = {
+    /**
+     * Id
+     */
+    id: string;
+    /**
+     * Page
+     */
+    page: string;
+    /**
+     * Country Code
+     */
+    country_code: string;
+    /**
+     * Status
+     */
+    status: 'waiting' | 'staged' | 'refused' | 'removed';
+    /**
+     * Reason
+     *
+     * Why the page was refused, as a stable code.
+     */
+    reason: string | null;
+    /**
+     * Recipe Id
+     */
+    recipe_id: string | null;
+    /**
+     * In Review
+     *
+     * The recipe waits for a decision.
+     */
+    in_review: boolean;
+    /**
+     * Updated At
+     */
+    updated_at: string;
+};
+
+/**
  * IngredientItem
  *
  * One line of the list. Without a quantity, show `text` and never scale it.
@@ -1917,6 +1989,56 @@ export type ListIngredientsResponses = {
 };
 
 export type ListIngredientsResponse = ListIngredientsResponses[keyof ListIngredientsResponses];
+
+export type ListImportsData = {
+    body?: never;
+    path?: never;
+    query?: never;
+    url: '/api/v1/admin/imports';
+};
+
+export type ListImportsErrors = {
+    /**
+     * The request was refused
+     */
+    '4XX': ErrorResponse;
+};
+
+export type ListImportsError = ListImportsErrors[keyof ListImportsErrors];
+
+export type ListImportsResponses = {
+    /**
+     * Successful Response
+     */
+    200: ImportList;
+};
+
+export type ListImportsResponse = ListImportsResponses[keyof ListImportsResponses];
+
+export type RequestImportsData = {
+    body: ImportRequest;
+    path?: never;
+    query?: never;
+    url: '/api/v1/admin/imports';
+};
+
+export type RequestImportsErrors = {
+    /**
+     * The request was refused
+     */
+    '4XX': ErrorResponse;
+};
+
+export type RequestImportsError = RequestImportsErrors[keyof RequestImportsErrors];
+
+export type RequestImportsResponses = {
+    /**
+     * Successful Response
+     */
+    202: ImportList;
+};
+
+export type RequestImportsResponse = RequestImportsResponses[keyof RequestImportsResponses];
 
 export type GetKeptData = {
     body?: never;

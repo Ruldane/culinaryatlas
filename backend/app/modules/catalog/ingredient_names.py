@@ -33,8 +33,12 @@ def _singular(word: str) -> str:
 
 
 def ingredient_key(name: str) -> str:
-    """Return the same key for "Fresh tomatoes, chopped" and for "tomato"."""
-    words = [_singular(word) for word in slugify(name.split(",")[0].split("(")[0]).split("-")]
+    """Return the same key for "Fresh tomatoes, chopped" and for "tomato".
+
+    Of "butter or oil", the first one counts.
+    """
+    first = re.split(r",|\(|\s(?:and/)?or\s", name)[0]
+    words = [_singular(word) for word in slugify(first).split("-")]
     if tuple(words[-2:]) in _LEAVES:
         return "-".join(words[-2:])
     kept = [word for word in words if word not in _HARMLESS]

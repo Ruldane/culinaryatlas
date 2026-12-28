@@ -5,7 +5,7 @@
 | Area | Technology |
 |---|---|
 | Frontend | React, TypeScript, Vite, React Router |
-| Server state/forms | TanStack Query, React Hook Form, Zod |
+| Server state/forms | TanStack Query, React Hook Form (the server validates, ADR 018) |
 | UI/motion | CSS design tokens and CSS Modules (ADR 018), accessible primitives, Motion when a feature needs it |
 | Backend | FastAPI, Python, Pydantic, SQLAlchemy 2, Alembic |
 | Database | PostgreSQL, pgvector, full-text search, trigram indexes |
