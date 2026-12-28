@@ -4,10 +4,14 @@ from app.ai.orchestration import models as assistant
 from app.ai.retrieval import models as retrieval
 from app.modules.accounts import models as accounts
 from app.modules.catalog import models as catalog
+from app.modules.community import models as community
 from app.modules.household import models as household
 from app.modules.imports import models as imports
 from app.modules.library import models as library
 from app.modules.media import models as media
+from app.modules.messaging import models as messaging
+from app.modules.moderation import models as moderation
+from app.modules.notifications import models as notifications
 from app.modules.outbox import models as outbox
 from app.modules.studio import models as studio
 
@@ -15,10 +19,14 @@ __all__ = [
     "accounts",
     "assistant",
     "catalog",
+    "community",
     "household",
     "imports",
     "library",
     "media",
+    "messaging",
+    "moderation",
+    "notifications",
     "outbox",
     "retrieval",
     "studio",

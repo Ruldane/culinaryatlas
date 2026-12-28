@@ -1,0 +1,85 @@
+.people {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.people li {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: var(--space-1) var(--space-4);
+  padding-block: var(--space-4);
+  border-block-end: 1px solid var(--color-border);
+}
+
+.people a {
+  flex-basis: 100%;
+  font-family: var(--font-display);
+  font-size: var(--text-lead);
+  overflow-wrap: anywhere;
+}
+
+.people strong {
+  padding-inline: var(--space-2);
+  border-radius: var(--radius-control);
+  background: var(--color-warm);
+  font-size: var(--text-small);
+}
+
+.people small,
+.messages small {
+  color: var(--color-muted);
+}
+
+.conversation {
+  display: grid;
+  gap: var(--space-4);
+  max-inline-size: 52rem;
+  padding: var(--space-5) var(--page-gutter) var(--space-7);
+}
+
+.conversation > * {
+  min-inline-size: 0;
+  margin: 0;
+}
+
+.conversation > button {
+  justify-self: start;
+}
+
+.conversation h1 {
+  font-size: var(--text-title);
+  overflow-wrap: anywhere;
+}
+
+.messages {
+  display: grid;
+  gap: var(--space-4);
+  padding: 0;
+  list-style: none;
+}
+
+/* Notes on kitchen paper: those of the other person on the left, mine on the right. */
+.messages li {
+  justify-self: start;
+  min-inline-size: 0;
+  max-inline-size: min(100%, 34rem);
+  padding: var(--space-3) var(--space-4);
+  border: 1px solid var(--color-border);
+  border-inline-start: 0.4rem solid var(--color-accent);
+  border-radius: var(--radius-control);
+  background: var(--color-surface);
+}
+
+.messages li[data-mine='true'] {
+  justify-self: end;
+  border-inline: 1px solid var(--color-border);
+  border-inline-end: 0.4rem solid var(--color-ink);
+}
+
+.messages p {
+  margin: 0;
+  overflow-wrap: anywhere;
+  white-space: pre-line;
+}

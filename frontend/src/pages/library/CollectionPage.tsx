@@ -21,7 +21,7 @@ import {
 } from '@/lib/api';
 
 import styles from './library.module.css';
-import { MoreButton } from './MoreButton';
+import { MoreButton } from '@/components/ui/MoreButton';
 
 export function CollectionPage() {
   return <RequireUser>{() => <Collection />}</RequireUser>;

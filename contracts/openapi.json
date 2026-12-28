@@ -445,7 +445,7 @@
             "content": {
               "application/json": {
                 "schema": {
-                  "$ref": "#/components/schemas/PublicProfile"
+                  "$ref": "#/components/schemas/Cook"
                 }
               }
             }
@@ -740,6 +740,23 @@
                 }
               ],
               "title": "Difficulty"
+            }
+          },
+          {
+            "name": "cook",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "maxLength": 100
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "Cook"
             }
           },
           {
@@ -1322,6 +1339,1291 @@
             }
           }
         ],
+        "responses": {
+          "204": {
+            "description": "Successful Response"
+          },
+          "4XX": {
+            "description": "The request was refused",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/profiles/{handle}/relation": {
+      "get": {
+        "tags": [
+          "community"
+        ],
+        "summary": "Get Relation",
+        "description": "Tell what the person decided about someone.",
+        "operationId": "getRelation",
+        "parameters": [
+          {
+            "name": "handle",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "title": "Handle"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Relation"
+                }
+              }
+            }
+          },
+          "4XX": {
+            "description": "The request was refused",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/profiles/{handle}/follow": {
+      "put": {
+        "tags": [
+          "community"
+        ],
+        "summary": "Follow",
+        "description": "See the new recipes of a cook.",
+        "operationId": "follow",
+        "parameters": [
+          {
+            "name": "handle",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "title": "Handle"
+            }
+          }
+        ],
+        "responses": {
+          "204": {
+            "description": "Successful Response"
+          },
+          "4XX": {
+            "description": "The request was refused",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      },
+      "delete": {
+        "tags": [
+          "community"
+        ],
+        "summary": "Unfollow",
+        "description": "Stop following.",
+        "operationId": "unfollow",
+        "parameters": [
+          {
+            "name": "handle",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "title": "Handle"
+            }
+          }
+        ],
+        "responses": {
+          "204": {
+            "description": "Successful Response"
+          },
+          "4XX": {
+            "description": "The request was refused",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/me/following": {
+      "get": {
+        "tags": [
+          "community"
+        ],
+        "summary": "List Following",
+        "description": "List the cooks that the person follows.",
+        "operationId": "listFollowing",
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/CookList"
+                }
+              }
+            }
+          },
+          "4XX": {
+            "description": "The request was refused",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/me/feed": {
+      "get": {
+        "tags": [
+          "community"
+        ],
+        "summary": "Get Feed",
+        "description": "List the new recipes of the cooks that the person follows.",
+        "operationId": "getFeed",
+        "parameters": [
+          {
+            "name": "cursor",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "maxLength": 300
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "Cursor"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Feed"
+                }
+              }
+            }
+          },
+          "4XX": {
+            "description": "The request was refused",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/me/blocks": {
+      "get": {
+        "tags": [
+          "community"
+        ],
+        "summary": "List Blocks",
+        "description": "List the people that the person keeps away.",
+        "operationId": "listBlocks",
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/CookList"
+                }
+              }
+            }
+          },
+          "4XX": {
+            "description": "The request was refused",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/me/blocks/{handle}": {
+      "put": {
+        "tags": [
+          "community"
+        ],
+        "summary": "Block",
+        "description": "Keep someone away.",
+        "operationId": "block",
+        "parameters": [
+          {
+            "name": "handle",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "title": "Handle"
+            }
+          }
+        ],
+        "responses": {
+          "204": {
+            "description": "Successful Response"
+          },
+          "4XX": {
+            "description": "The request was refused",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      },
+      "delete": {
+        "tags": [
+          "community"
+        ],
+        "summary": "Unblock",
+        "description": "Allow someone again.",
+        "operationId": "unblock",
+        "parameters": [
+          {
+            "name": "handle",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "title": "Handle"
+            }
+          }
+        ],
+        "responses": {
+          "204": {
+            "description": "Successful Response"
+          },
+          "4XX": {
+            "description": "The request was refused",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/me/community": {
+      "get": {
+        "tags": [
+          "community"
+        ],
+        "summary": "Get Choices",
+        "description": "Return who may write to the person, and what they do not want to hear about.",
+        "operationId": "getCommunityChoices",
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/CommunityChoices"
+                }
+              }
+            }
+          },
+          "4XX": {
+            "description": "The request was refused",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      },
+      "patch": {
+        "tags": [
+          "community"
+        ],
+        "summary": "Change Choices",
+        "description": "Change the choices that are sent.",
+        "operationId": "changeCommunityChoices",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/CommunityChange"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/CommunityChoices"
+                }
+              }
+            }
+          },
+          "4XX": {
+            "description": "The request was refused",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/recipes/{slug}/comments": {
+      "get": {
+        "tags": [
+          "community"
+        ],
+        "summary": "List Comments",
+        "description": "List the comments under a recipe.",
+        "operationId": "listComments",
+        "parameters": [
+          {
+            "name": "slug",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "title": "Slug"
+            }
+          },
+          {
+            "name": "cursor",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "maxLength": 300
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "Cursor"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/CommentPage"
+                }
+              }
+            }
+          },
+          "4XX": {
+            "description": "The request was refused",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "tags": [
+          "community"
+        ],
+        "summary": "Add Comment",
+        "description": "Say something under a recipe.",
+        "operationId": "addComment",
+        "parameters": [
+          {
+            "name": "slug",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "title": "Slug"
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/CommentText"
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/CommentItem"
+                }
+              }
+            }
+          },
+          "4XX": {
+            "description": "The request was refused",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/comments/{comment_id}": {
+      "patch": {
+        "tags": [
+          "community"
+        ],
+        "summary": "Edit Comment",
+        "description": "Change the own words.",
+        "operationId": "editComment",
+        "parameters": [
+          {
+            "name": "comment_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "uuid",
+              "title": "Comment Id"
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/CommentText"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/CommentItem"
+                }
+              }
+            }
+          },
+          "4XX": {
+            "description": "The request was refused",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      },
+      "delete": {
+        "tags": [
+          "community"
+        ],
+        "summary": "Delete Comment",
+        "description": "Take the own words back.",
+        "operationId": "deleteComment",
+        "parameters": [
+          {
+            "name": "comment_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "uuid",
+              "title": "Comment Id"
+            }
+          }
+        ],
+        "responses": {
+          "204": {
+            "description": "Successful Response"
+          },
+          "4XX": {
+            "description": "The request was refused",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/recipes/{slug}/reactions": {
+      "get": {
+        "tags": [
+          "community"
+        ],
+        "summary": "Get Reactions",
+        "description": "Count the reactions to a recipe.",
+        "operationId": "getReactions",
+        "parameters": [
+          {
+            "name": "slug",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "title": "Slug"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Reactions"
+                }
+              }
+            }
+          },
+          "4XX": {
+            "description": "The request was refused",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/recipes/{slug}/reactions/{kind}": {
+      "put": {
+        "tags": [
+          "community"
+        ],
+        "summary": "React",
+        "description": "Add a reaction.",
+        "operationId": "react",
+        "parameters": [
+          {
+            "name": "slug",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "title": "Slug"
+            }
+          },
+          {
+            "name": "kind",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "$ref": "#/components/schemas/ReactionKind"
+            }
+          }
+        ],
+        "responses": {
+          "204": {
+            "description": "Successful Response"
+          },
+          "4XX": {
+            "description": "The request was refused",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      },
+      "delete": {
+        "tags": [
+          "community"
+        ],
+        "summary": "Take Reaction Back",
+        "description": "Remove a reaction.",
+        "operationId": "takeReactionBack",
+        "parameters": [
+          {
+            "name": "slug",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "title": "Slug"
+            }
+          },
+          {
+            "name": "kind",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "$ref": "#/components/schemas/ReactionKind"
+            }
+          }
+        ],
+        "responses": {
+          "204": {
+            "description": "Successful Response"
+          },
+          "4XX": {
+            "description": "The request was refused",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/conversations": {
+      "get": {
+        "tags": [
+          "messages"
+        ],
+        "summary": "List Conversations",
+        "description": "List the conversations of the person.",
+        "operationId": "listConversations",
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ConversationList"
+                }
+              }
+            }
+          },
+          "4XX": {
+            "description": "The request was refused",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/conversations/{handle}": {
+      "get": {
+        "tags": [
+          "messages"
+        ],
+        "summary": "Get Conversation",
+        "description": "Return the messages with one person.",
+        "operationId": "getConversation",
+        "parameters": [
+          {
+            "name": "handle",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "title": "Handle"
+            }
+          },
+          {
+            "name": "cursor",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "maxLength": 300
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "Cursor"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ConversationPage"
+                }
+              }
+            }
+          },
+          "4XX": {
+            "description": "The request was refused",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/conversations/{handle}/messages": {
+      "post": {
+        "tags": [
+          "messages"
+        ],
+        "summary": "Send Message",
+        "description": "Send some words. The same key again returns the message that was already sent.",
+        "operationId": "sendMessage",
+        "parameters": [
+          {
+            "name": "handle",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "title": "Handle"
+            }
+          },
+          {
+            "name": "Idempotency-Key",
+            "in": "header",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "uuid",
+              "title": "Idempotency-Key"
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/MessageText"
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/MessageItem"
+                }
+              }
+            }
+          },
+          "4XX": {
+            "description": "The request was refused",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/conversations/{handle}/read": {
+      "post": {
+        "tags": [
+          "messages"
+        ],
+        "summary": "Read Conversation",
+        "description": "Remember that everything was read.",
+        "operationId": "readConversation",
+        "parameters": [
+          {
+            "name": "handle",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "title": "Handle"
+            }
+          }
+        ],
+        "responses": {
+          "204": {
+            "description": "Successful Response"
+          },
+          "4XX": {
+            "description": "The request was refused",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/me/notifications": {
+      "get": {
+        "tags": [
+          "messages"
+        ],
+        "summary": "List Notifications",
+        "description": "List what happened.",
+        "operationId": "listNotifications",
+        "parameters": [
+          {
+            "name": "cursor",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "maxLength": 300
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "Cursor"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/NotificationPage"
+                }
+              }
+            }
+          },
+          "4XX": {
+            "description": "The request was refused",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/me/notifications/unread": {
+      "get": {
+        "tags": [
+          "messages"
+        ],
+        "summary": "Count Unread",
+        "description": "Count what the person has not read.",
+        "operationId": "countUnread",
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Unread"
+                }
+              }
+            }
+          },
+          "4XX": {
+            "description": "The request was refused",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/me/notifications/read": {
+      "post": {
+        "tags": [
+          "messages"
+        ],
+        "summary": "Read Notifications",
+        "description": "Mark everything as read.",
+        "operationId": "readNotifications",
+        "responses": {
+          "204": {
+            "description": "Successful Response"
+          },
+          "4XX": {
+            "description": "The request was refused",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/reports": {
+      "post": {
+        "tags": [
+          "moderation"
+        ],
+        "summary": "Report",
+        "description": "Ask an administrator to look at something.",
+        "operationId": "report",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/NewReport"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "204": {
+            "description": "Successful Response"
+          },
+          "4XX": {
+            "description": "The request was refused",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/me/decisions": {
+      "get": {
+        "tags": [
+          "moderation"
+        ],
+        "summary": "List Own Decisions",
+        "description": "List the decisions about what the person wrote.",
+        "operationId": "listOwnDecisions",
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/OwnDecisions"
+                }
+              }
+            }
+          },
+          "4XX": {
+            "description": "The request was refused",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/me/decisions/{action_id}/appeal": {
+      "post": {
+        "tags": [
+          "moderation"
+        ],
+        "summary": "Appeal",
+        "description": "Answer a decision, once.",
+        "operationId": "appeal",
+        "parameters": [
+          {
+            "name": "action_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "uuid",
+              "title": "Action Id"
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/AppealText"
+              }
+            }
+          }
+        },
+        "responses": {
+          "204": {
+            "description": "Successful Response"
+          },
+          "4XX": {
+            "description": "The request was refused",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/admin/moderation": {
+      "get": {
+        "tags": [
+          "admin"
+        ],
+        "summary": "Open Desk",
+        "description": "Return the reports and appeals that wait, and the latest decisions.",
+        "operationId": "openModerationDesk",
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ModerationDesk"
+                }
+              }
+            }
+          },
+          "4XX": {
+            "description": "The request was refused",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/admin/reports/{report_id}": {
+      "patch": {
+        "tags": [
+          "admin"
+        ],
+        "summary": "Decide",
+        "description": "Decide about a report.",
+        "operationId": "decideReport",
+        "parameters": [
+          {
+            "name": "report_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "uuid",
+              "title": "Report Id"
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/Decision"
+              }
+            }
+          }
+        },
+        "responses": {
+          "204": {
+            "description": "Successful Response"
+          },
+          "4XX": {
+            "description": "The request was refused",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/admin/decisions/{action_id}/undo": {
+      "post": {
+        "tags": [
+          "admin"
+        ],
+        "summary": "Undo",
+        "description": "Show something again, or open an account again.",
+        "operationId": "undoDecision",
+        "parameters": [
+          {
+            "name": "action_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "uuid",
+              "title": "Action Id"
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/Note-Input"
+              }
+            }
+          }
+        },
+        "responses": {
+          "204": {
+            "description": "Successful Response"
+          },
+          "4XX": {
+            "description": "The request was refused",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/admin/appeals/{action_id}": {
+      "patch": {
+        "tags": [
+          "admin"
+        ],
+        "summary": "Answer Appeal",
+        "description": "Accept or refuse an appeal.",
+        "operationId": "answerAppeal",
+        "parameters": [
+          {
+            "name": "action_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "uuid",
+              "title": "Action Id"
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/AppealAnswer"
+              }
+            }
+          }
+        },
         "responses": {
           "204": {
             "description": "Successful Response"
@@ -2799,6 +4101,149 @@
   },
   "components": {
     "schemas": {
+      "Action": {
+        "type": "string",
+        "enum": [
+          "dismissed",
+          "hidden",
+          "suspended",
+          "undone",
+          "upheld"
+        ],
+        "title": "Action",
+        "description": "What an administrator did."
+      },
+      "ActionItem": {
+        "properties": {
+          "id": {
+            "type": "string",
+            "format": "uuid",
+            "title": "Id"
+          },
+          "action": {
+            "$ref": "#/components/schemas/Action"
+          },
+          "target": {
+            "$ref": "#/components/schemas/Target"
+          },
+          "excerpt": {
+            "type": "string",
+            "title": "Excerpt"
+          },
+          "note": {
+            "type": "string",
+            "title": "Note"
+          },
+          "person": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/AuthorName"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "moderator": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/AuthorName"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "created_at": {
+            "type": "string",
+            "format": "date-time",
+            "title": "Created At"
+          },
+          "in_force": {
+            "type": "boolean",
+            "title": "In Force"
+          }
+        },
+        "type": "object",
+        "required": [
+          "id",
+          "action",
+          "target",
+          "excerpt",
+          "note",
+          "person",
+          "moderator",
+          "created_at",
+          "in_force"
+        ],
+        "title": "ActionItem",
+        "description": "A line of the record of decisions."
+      },
+      "AppealAnswer": {
+        "properties": {
+          "note": {
+            "type": "string",
+            "maxLength": 1000,
+            "minLength": 1,
+            "pattern": "^[^\\x00]*$",
+            "title": "Note"
+          },
+          "accepted": {
+            "type": "boolean",
+            "title": "Accepted"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "note",
+          "accepted"
+        ],
+        "title": "AppealAnswer",
+        "description": "Whether the author was right."
+      },
+      "AppealItem": {
+        "properties": {
+          "decision": {
+            "$ref": "#/components/schemas/ActionItem"
+          },
+          "body": {
+            "type": "string",
+            "title": "Body"
+          },
+          "created_at": {
+            "type": "string",
+            "format": "date-time",
+            "title": "Created At"
+          }
+        },
+        "type": "object",
+        "required": [
+          "decision",
+          "body",
+          "created_at"
+        ],
+        "title": "AppealItem",
+        "description": "An appeal that waits, with the decision in question."
+      },
+      "AppealText": {
+        "properties": {
+          "body": {
+            "type": "string",
+            "maxLength": 2000,
+            "minLength": 1,
+            "pattern": "^[^\\x00]*$",
+            "title": "Body"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "body"
+        ],
+        "title": "AppealText",
+        "description": "What the author answers."
+      },
       "Appliance": {
         "type": "string",
         "enum": [
@@ -2974,6 +4419,295 @@
         "title": "CollectionSummary",
         "description": "A collection in the list of its owner."
       },
+      "CommentItem": {
+        "properties": {
+          "id": {
+            "type": "string",
+            "format": "uuid",
+            "title": "Id"
+          },
+          "author": {
+            "$ref": "#/components/schemas/AuthorName"
+          },
+          "body": {
+            "type": "string",
+            "title": "Body"
+          },
+          "created_at": {
+            "type": "string",
+            "format": "date-time",
+            "title": "Created At"
+          },
+          "edited_at": {
+            "anyOf": [
+              {
+                "type": "string",
+                "format": "date-time"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Edited At"
+          },
+          "mine": {
+            "type": "boolean",
+            "title": "Mine"
+          }
+        },
+        "type": "object",
+        "required": [
+          "id",
+          "author",
+          "body",
+          "created_at",
+          "edited_at",
+          "mine"
+        ],
+        "title": "CommentItem",
+        "description": "A comment."
+      },
+      "CommentPage": {
+        "properties": {
+          "items": {
+            "items": {
+              "$ref": "#/components/schemas/CommentItem"
+            },
+            "type": "array",
+            "title": "Items"
+          },
+          "next_cursor": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Next Cursor"
+          }
+        },
+        "type": "object",
+        "required": [
+          "items",
+          "next_cursor"
+        ],
+        "title": "CommentPage",
+        "description": "One page of comments, the latest first."
+      },
+      "CommentText": {
+        "properties": {
+          "body": {
+            "type": "string",
+            "maxLength": 2000,
+            "minLength": 1,
+            "pattern": "^[^\\x00]*$",
+            "title": "Body"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "body"
+        ],
+        "title": "CommentText",
+        "description": "What a person wants to say."
+      },
+      "CommunityChange": {
+        "properties": {
+          "messages_from": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/MessagesFrom"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "muted": {
+            "anyOf": [
+              {
+                "items": {
+                  "type": "string",
+                  "enum": [
+                    "follow",
+                    "comment",
+                    "message"
+                  ]
+                },
+                "type": "array",
+                "uniqueItems": true
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Muted"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "title": "CommunityChange",
+        "description": "The choices to change. Those left out stay as they are."
+      },
+      "CommunityChoices": {
+        "properties": {
+          "messages_from": {
+            "$ref": "#/components/schemas/MessagesFrom"
+          },
+          "muted": {
+            "items": {
+              "type": "string",
+              "enum": [
+                "follow",
+                "comment",
+                "message"
+              ]
+            },
+            "type": "array",
+            "title": "Muted"
+          }
+        },
+        "type": "object",
+        "required": [
+          "messages_from",
+          "muted"
+        ],
+        "title": "CommunityChoices",
+        "description": "Who may write to the person, and what they do not want to hear about."
+      },
+      "ConversationItem": {
+        "properties": {
+          "person": {
+            "$ref": "#/components/schemas/AuthorName"
+          },
+          "updated_at": {
+            "type": "string",
+            "format": "date-time",
+            "title": "Updated At"
+          },
+          "unread": {
+            "type": "integer",
+            "title": "Unread"
+          }
+        },
+        "type": "object",
+        "required": [
+          "person",
+          "updated_at",
+          "unread"
+        ],
+        "title": "ConversationItem",
+        "description": "A conversation in the list."
+      },
+      "ConversationList": {
+        "properties": {
+          "items": {
+            "items": {
+              "$ref": "#/components/schemas/ConversationItem"
+            },
+            "type": "array",
+            "title": "Items"
+          }
+        },
+        "type": "object",
+        "required": [
+          "items"
+        ],
+        "title": "ConversationList",
+        "description": "The conversations of the person, the latest first."
+      },
+      "ConversationPage": {
+        "properties": {
+          "person": {
+            "$ref": "#/components/schemas/AuthorName"
+          },
+          "may_write": {
+            "type": "boolean",
+            "title": "May Write"
+          },
+          "messages": {
+            "items": {
+              "$ref": "#/components/schemas/MessageItem"
+            },
+            "type": "array",
+            "title": "Messages"
+          },
+          "next_cursor": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Next Cursor"
+          }
+        },
+        "type": "object",
+        "required": [
+          "person",
+          "may_write",
+          "messages",
+          "next_cursor"
+        ],
+        "title": "ConversationPage",
+        "description": "One page of a conversation, the latest message first."
+      },
+      "Cook": {
+        "properties": {
+          "handle": {
+            "type": "string",
+            "title": "Handle"
+          },
+          "display_name": {
+            "type": "string",
+            "title": "Display Name"
+          },
+          "biography": {
+            "type": "string",
+            "title": "Biography"
+          },
+          "follower_count": {
+            "type": "integer",
+            "title": "Follower Count"
+          },
+          "recipe_count": {
+            "type": "integer",
+            "title": "Recipe Count"
+          }
+        },
+        "type": "object",
+        "required": [
+          "handle",
+          "display_name",
+          "biography",
+          "follower_count",
+          "recipe_count"
+        ],
+        "title": "Cook",
+        "description": "The public page of a person."
+      },
+      "CookList": {
+        "properties": {
+          "items": {
+            "items": {
+              "$ref": "#/components/schemas/AuthorName"
+            },
+            "type": "array",
+            "title": "Items"
+          }
+        },
+        "type": "object",
+        "required": [
+          "items"
+        ],
+        "title": "CookList",
+        "description": "Some people."
+      },
       "CountryDetail": {
         "properties": {
           "code": {
@@ -3098,6 +4832,34 @@
         ],
         "title": "Credentials",
         "description": "Sign-in form. The limits of a new password do not apply to an existing one."
+      },
+      "Decision": {
+        "properties": {
+          "action": {
+            "type": "string",
+            "enum": [
+              "dismissed",
+              "hidden",
+              "suspended"
+            ],
+            "title": "Action"
+          },
+          "note": {
+            "type": "string",
+            "maxLength": 1000,
+            "minLength": 1,
+            "pattern": "^[^\\x00]*$",
+            "title": "Note"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "action",
+          "note"
+        ],
+        "title": "Decision",
+        "description": "What to do about a report. The author reads the note, unless nothing changes."
       },
       "Draft": {
         "properties": {
@@ -3598,6 +5360,52 @@
         "title": "ErrorResponse",
         "description": "Envelope of every error."
       },
+      "Feed": {
+        "properties": {
+          "items": {
+            "items": {
+              "$ref": "#/components/schemas/FeedItem"
+            },
+            "type": "array",
+            "title": "Items"
+          },
+          "next_cursor": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Next Cursor"
+          }
+        },
+        "type": "object",
+        "required": [
+          "items",
+          "next_cursor"
+        ],
+        "title": "Feed",
+        "description": "One page of new recipes, the latest first."
+      },
+      "FeedItem": {
+        "properties": {
+          "recipe": {
+            "$ref": "#/components/schemas/RecipeSummary"
+          },
+          "author": {
+            "$ref": "#/components/schemas/AuthorName"
+          }
+        },
+        "type": "object",
+        "required": [
+          "recipe",
+          "author"
+        ],
+        "title": "FeedItem",
+        "description": "A new recipe of a cook."
+      },
       "FoodGroup": {
         "type": "string",
         "enum": [
@@ -4018,6 +5826,19 @@
         "title": "KeptState",
         "description": "Where the signed-in person keeps one recipe."
       },
+      "Kind": {
+        "type": "string",
+        "enum": [
+          "follow",
+          "comment",
+          "message",
+          "approved",
+          "returned",
+          "moderation"
+        ],
+        "title": "Kind",
+        "description": "What happened."
+      },
       "LinkToken": {
         "properties": {
           "token": {
@@ -4186,6 +6007,104 @@
         "title": "MediaState",
         "description": "A photo and how far its preparation is."
       },
+      "MessageItem": {
+        "properties": {
+          "id": {
+            "type": "string",
+            "format": "uuid",
+            "title": "Id"
+          },
+          "mine": {
+            "type": "boolean",
+            "title": "Mine"
+          },
+          "body": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Body"
+          },
+          "created_at": {
+            "type": "string",
+            "format": "date-time",
+            "title": "Created At"
+          }
+        },
+        "type": "object",
+        "required": [
+          "id",
+          "mine",
+          "body",
+          "created_at"
+        ],
+        "title": "MessageItem",
+        "description": "A message. Without a body, an administrator removed it."
+      },
+      "MessageText": {
+        "properties": {
+          "body": {
+            "type": "string",
+            "maxLength": 2000,
+            "minLength": 1,
+            "pattern": "^[^\\x00]*$",
+            "title": "Body"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "body"
+        ],
+        "title": "MessageText",
+        "description": "What to send. Text only: no file, and links are not opened by the site."
+      },
+      "MessagesFrom": {
+        "type": "string",
+        "enum": [
+          "nobody",
+          "followers"
+        ],
+        "title": "MessagesFrom",
+        "description": "Who may write to a person. Nobody, until the person says otherwise."
+      },
+      "ModerationDesk": {
+        "properties": {
+          "reports": {
+            "items": {
+              "$ref": "#/components/schemas/ReportItem"
+            },
+            "type": "array",
+            "title": "Reports"
+          },
+          "appeals": {
+            "items": {
+              "$ref": "#/components/schemas/AppealItem"
+            },
+            "type": "array",
+            "title": "Appeals"
+          },
+          "actions": {
+            "items": {
+              "$ref": "#/components/schemas/ActionItem"
+            },
+            "type": "array",
+            "title": "Actions"
+          }
+        },
+        "type": "object",
+        "required": [
+          "reports",
+          "appeals",
+          "actions"
+        ],
+        "title": "ModerationDesk",
+        "description": "What waits for an administrator, the oldest first, and the latest decisions."
+      },
       "NewDraft": {
         "properties": {
           "slug": {
@@ -4218,6 +6137,39 @@
         "title": "NewInvitation",
         "description": "The link, shown once."
       },
+      "NewReport": {
+        "properties": {
+          "target": {
+            "$ref": "#/components/schemas/Target"
+          },
+          "name": {
+            "type": "string",
+            "maxLength": 200,
+            "minLength": 1,
+            "pattern": "^[^\\x00]*$",
+            "title": "Name"
+          },
+          "reason": {
+            "$ref": "#/components/schemas/Reason"
+          },
+          "note": {
+            "type": "string",
+            "maxLength": 1000,
+            "pattern": "^[^\\x00]*$",
+            "title": "Note",
+            "default": ""
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "target",
+          "name",
+          "reason"
+        ],
+        "title": "NewReport",
+        "description": "What to look at. The name is an address: a recipe or a person; else an identifier."
+      },
       "NewToken": {
         "properties": {
           "token": {
@@ -4236,7 +6188,25 @@
         "title": "NewToken",
         "description": "The only answer that ever holds the token."
       },
-      "Note": {
+      "Note-Input": {
+        "properties": {
+          "note": {
+            "type": "string",
+            "maxLength": 1000,
+            "minLength": 1,
+            "pattern": "^[^\\x00]*$",
+            "title": "Note"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "note"
+        ],
+        "title": "Note",
+        "description": "Why a decision is undone."
+      },
+      "Note-Output": {
         "type": "string",
         "enum": [
           "poultry",
@@ -4251,6 +6221,199 @@
         ],
         "title": "Note",
         "description": "Warnings of the site. They come from fixed rules, never from the model."
+      },
+      "NotedRecipe": {
+        "properties": {
+          "id": {
+            "type": "string",
+            "format": "uuid",
+            "title": "Id"
+          },
+          "slug": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Slug"
+          },
+          "title": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Title"
+          }
+        },
+        "type": "object",
+        "required": [
+          "id",
+          "slug",
+          "title"
+        ],
+        "title": "NotedRecipe",
+        "description": "The recipe in question. Without a slug, it is not public now. A draft has no title."
+      },
+      "NotificationItem": {
+        "properties": {
+          "id": {
+            "type": "string",
+            "format": "uuid",
+            "title": "Id"
+          },
+          "kind": {
+            "$ref": "#/components/schemas/Kind"
+          },
+          "actor": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/AuthorName"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "recipe": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/NotedRecipe"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "created_at": {
+            "type": "string",
+            "format": "date-time",
+            "title": "Created At"
+          },
+          "read": {
+            "type": "boolean",
+            "title": "Read"
+          }
+        },
+        "type": "object",
+        "required": [
+          "id",
+          "kind",
+          "actor",
+          "recipe",
+          "created_at",
+          "read"
+        ],
+        "title": "NotificationItem",
+        "description": "Something that happened."
+      },
+      "NotificationPage": {
+        "properties": {
+          "items": {
+            "items": {
+              "$ref": "#/components/schemas/NotificationItem"
+            },
+            "type": "array",
+            "title": "Items"
+          },
+          "next_cursor": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Next Cursor"
+          }
+        },
+        "type": "object",
+        "required": [
+          "items",
+          "next_cursor"
+        ],
+        "title": "NotificationPage",
+        "description": "One page, the latest first."
+      },
+      "OwnDecision": {
+        "properties": {
+          "id": {
+            "type": "string",
+            "format": "uuid",
+            "title": "Id"
+          },
+          "action": {
+            "$ref": "#/components/schemas/Action"
+          },
+          "target": {
+            "$ref": "#/components/schemas/Target"
+          },
+          "excerpt": {
+            "type": "string",
+            "title": "Excerpt"
+          },
+          "note": {
+            "type": "string",
+            "title": "Note"
+          },
+          "created_at": {
+            "type": "string",
+            "format": "date-time",
+            "title": "Created At"
+          },
+          "appeal": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Appeal"
+          },
+          "may_appeal": {
+            "type": "boolean",
+            "title": "May Appeal"
+          }
+        },
+        "type": "object",
+        "required": [
+          "id",
+          "action",
+          "target",
+          "excerpt",
+          "note",
+          "created_at",
+          "appeal",
+          "may_appeal"
+        ],
+        "title": "OwnDecision",
+        "description": "A decision, as the author sees it. Who decided is not said."
+      },
+      "OwnDecisions": {
+        "properties": {
+          "items": {
+            "items": {
+              "$ref": "#/components/schemas/OwnDecision"
+            },
+            "type": "array",
+            "title": "Items"
+          }
+        },
+        "type": "object",
+        "required": [
+          "items"
+        ],
+        "title": "OwnDecisions",
+        "description": "The decisions about what the person wrote, the latest first."
       },
       "OwnRecipe": {
         "properties": {
@@ -4581,29 +6744,41 @@
         "title": "ProfileUpdate",
         "description": "Fields of the own profile. Those left out do not change."
       },
-      "PublicProfile": {
+      "ReactionKind": {
+        "type": "string",
+        "enum": [
+          "loved",
+          "cooked"
+        ],
+        "title": "ReactionKind",
+        "description": "What a reader can say of a recipe without words."
+      },
+      "Reactions": {
         "properties": {
-          "handle": {
-            "type": "string",
-            "title": "Handle"
+          "loved": {
+            "type": "integer",
+            "title": "Loved"
           },
-          "display_name": {
-            "type": "string",
-            "title": "Display Name"
+          "cooked": {
+            "type": "integer",
+            "title": "Cooked"
           },
-          "biography": {
-            "type": "string",
-            "title": "Biography"
+          "mine": {
+            "items": {
+              "$ref": "#/components/schemas/ReactionKind"
+            },
+            "type": "array",
+            "title": "Mine"
           }
         },
         "type": "object",
         "required": [
-          "handle",
-          "display_name",
-          "biography"
+          "loved",
+          "cooked",
+          "mine"
         ],
-        "title": "PublicProfile",
-        "description": "What everyone can see."
+        "title": "Reactions",
+        "description": "What readers say of a recipe without words."
       },
       "ReadinessReport": {
         "properties": {
@@ -4630,6 +6805,18 @@
         ],
         "title": "ReadinessReport",
         "description": "State of each dependency, without the reason of a failure."
+      },
+      "Reason": {
+        "type": "string",
+        "enum": [
+          "unsafe",
+          "harassment",
+          "spam",
+          "rights",
+          "other"
+        ],
+        "title": "Reason",
+        "description": "Why."
       },
       "RecipeDetail": {
         "properties": {
@@ -4992,6 +7179,108 @@
         "title": "Registration",
         "description": "Registration form."
       },
+      "Relation": {
+        "properties": {
+          "myself": {
+            "type": "boolean",
+            "title": "Myself"
+          },
+          "following": {
+            "type": "boolean",
+            "title": "Following"
+          },
+          "blocked": {
+            "type": "boolean",
+            "title": "Blocked"
+          },
+          "may_write": {
+            "type": "boolean",
+            "title": "May Write"
+          }
+        },
+        "type": "object",
+        "required": [
+          "myself",
+          "following",
+          "blocked",
+          "may_write"
+        ],
+        "title": "Relation",
+        "description": "What the signed-in person decided about someone. The other one never sees it."
+      },
+      "ReportItem": {
+        "properties": {
+          "id": {
+            "type": "string",
+            "format": "uuid",
+            "title": "Id"
+          },
+          "target": {
+            "$ref": "#/components/schemas/Target"
+          },
+          "excerpt": {
+            "type": "string",
+            "title": "Excerpt"
+          },
+          "recipe_slug": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Recipe Slug"
+          },
+          "person": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/AuthorName"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "reporter": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/AuthorName"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "reason": {
+            "$ref": "#/components/schemas/Reason"
+          },
+          "note": {
+            "type": "string",
+            "title": "Note"
+          },
+          "created_at": {
+            "type": "string",
+            "format": "date-time",
+            "title": "Created At"
+          }
+        },
+        "type": "object",
+        "required": [
+          "id",
+          "target",
+          "excerpt",
+          "recipe_slug",
+          "person",
+          "reporter",
+          "reason",
+          "note",
+          "created_at"
+        ],
+        "title": "ReportItem",
+        "description": "A report that waits."
+      },
       "Return": {
         "properties": {
           "version_id": {
@@ -5247,7 +7536,7 @@
           },
           "notes": {
             "items": {
-              "$ref": "#/components/schemas/Note"
+              "$ref": "#/components/schemas/Note-Output"
             },
             "type": "array",
             "title": "Notes"
@@ -5548,6 +7837,17 @@
         "title": "SuggestedRecipe",
         "description": "A recipe of the atlas. `why` is empty when no model wrote it."
       },
+      "Target": {
+        "type": "string",
+        "enum": [
+          "recipe",
+          "comment",
+          "message",
+          "person"
+        ],
+        "title": "Target",
+        "description": "What a person can report."
+      },
       "TermCount": {
         "properties": {
           "kind": {
@@ -5829,6 +8129,20 @@
         ],
         "title": "TokenRequest",
         "description": "What the token is for, what it opens, and for how long."
+      },
+      "Unread": {
+        "properties": {
+          "count": {
+            "type": "integer",
+            "title": "Count"
+          }
+        },
+        "type": "object",
+        "required": [
+          "count"
+        ],
+        "title": "Unread",
+        "description": "How many notifications wait."
       },
       "Visibility": {
         "properties": {

@@ -7,6 +7,9 @@ from fastapi import APIRouter, Depends
 from app.api.v1.dependencies import Administrator, Db, require_administrator
 from app.modules.catalog.models import RecipeVersion
 from app.modules.catalog.reading import describe_version, find_author
+from app.modules.moderation.models import Action, Target
+from app.modules.moderation.service import record
+from app.modules.moderation.targets import Found
 from app.modules.studio import reviews
 from app.modules.studio.models import RecipeDraft
 from app.modules.studio.schemas import (
@@ -75,4 +78,9 @@ def list_hidden(db: Db) -> HiddenList:
 @router.post("/recipes/{slug}/visibility", operation_id="changeVisibility", status_code=204)
 def change_visibility(slug: str, body: Visibility, admin: Administrator, db: Db) -> None:
     """Hide a published recipe from everyone at once, or show it again."""
-    reviews.change_visibility(db, admin, slug, body.visible, body.note)
+    recipe = reviews.change_visibility(db, admin, slug, body.visible, body.note)
+    if recipe:
+        title = db.get_one(RecipeVersion, recipe.published_version_id).title
+        action = Action.UNDONE if body.visible else Action.HIDDEN
+        found = Found(recipe.id, recipe.owner_id, title)
+        record(db, admin, action, Target.RECIPE, found, body.note)

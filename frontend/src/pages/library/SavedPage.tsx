@@ -8,7 +8,7 @@ import { RecipeRows } from '@/features/recipes/RecipeRows';
 import { countRecipes, t } from '@/i18n';
 
 import styles from './library.module.css';
-import { MoreButton } from './MoreButton';
+import { MoreButton } from '@/components/ui/MoreButton';
 
 export function SavedPage() {
   return <RequireUser>{() => <Saved />}</RequireUser>;

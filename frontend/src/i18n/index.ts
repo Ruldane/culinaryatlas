@@ -2,6 +2,7 @@ import { accounts } from './en/accounts';
 import { assistant } from './en/assistant';
 import { atlas } from './en/atlas';
 import { common } from './en/common';
+import { community } from './en/community';
 import { cooking } from './en/cooking';
 import { household } from './en/household';
 import { imports } from './en/imports';
@@ -16,6 +17,7 @@ const en = {
   ...recipes,
   ...atlas,
   ...assistant,
+  ...community,
   ...cooking,
   ...studio,
   ...library,
@@ -55,4 +57,11 @@ const dates = new Intl.DateTimeFormat('en', { dateStyle: 'medium' });
 
 export function formatDate(value: string): string {
   return dates.format(new Date(value));
+}
+
+const moments = new Intl.DateTimeFormat('en', { dateStyle: 'medium', timeStyle: 'short' });
+
+/** Write a date with its time, in the time zone of the reader. */
+export function formatMoment(value: string): string {
+  return moments.format(new Date(value));
 }

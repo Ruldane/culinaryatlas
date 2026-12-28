@@ -9,6 +9,8 @@ from app.core.errors import ApiError
 from app.modules.accounts.models import User
 from app.modules.catalog.models import Recipe, RecipeVersion
 from app.modules.catalog.publication import publish, restore, retract
+from app.modules.notifications.models import Kind
+from app.modules.notifications.service import notify
 from app.modules.studio.models import Decision, DraftStatus, RecipeDraft, RecipeReview
 from app.modules.studio.service import release
 
@@ -64,12 +66,18 @@ def _record(
     db.flush()
 
 
+def _tell(db: Session, recipe: Recipe, kind: Kind) -> None:
+    if recipe.owner_id:
+        notify(db, recipe.owner_id, kind, recipe_id=recipe.id)
+
+
 def approve(db: Session, admin: User, recipe_id: UUID, version_id: UUID) -> Recipe:
     """Show the waiting version to the readers."""
     draft, version = find_waiting(db, recipe_id, version_id)
     publish(db, draft.recipe, version)
     release(db, draft, DraftStatus.PUBLISHED)
     _record(db, admin, recipe_id, version.title, Decision.APPROVED, None)
+    _tell(db, draft.recipe, Kind.APPROVED)
     return draft.recipe
 
 
@@ -80,15 +88,18 @@ def send_back(db: Session, admin: User, recipe_id: UUID, version_id: UUID, note:
     release(db, draft, DraftStatus.RETURNED)
     draft.note = note
     db.flush()
+    _tell(db, draft.recipe, Kind.RETURNED)
 
 
-def change_visibility(db: Session, admin: User, slug: str, visible: bool, note: str) -> None:
-    """Hide a published recipe from everyone at once, or show it again."""
+def change_visibility(
+    db: Session, admin: User, slug: str, visible: bool, note: str
+) -> Recipe | None:
+    """Hide a published recipe at once, or show it again. Return it if something changed."""
     recipe = db.scalar(select(Recipe).where(Recipe.slug == slug).with_for_update())
     if recipe is None or recipe.published_version_id is None:
         raise ApiError(404, "not_found", "This recipe does not exist.")
     if visible == (recipe.retracted_at is None):
-        return
+        return None
     if visible:
         restore(db, recipe)
     else:
@@ -96,3 +107,4 @@ def change_visibility(db: Session, admin: User, slug: str, visible: bool, note: 
     title = db.get_one(RecipeVersion, recipe.published_version_id).title
     decision = Decision.RESTORED if visible else Decision.RETRACTED
     _record(db, admin, recipe.id, title, decision, note)
+    return recipe

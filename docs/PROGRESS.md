@@ -27,15 +27,15 @@ For each feature, check only after implementation, required tests, docs and acce
 - [ ] F10 Ingredient matching, built: [food list](../backend/tests/unit/test_foods.py), [API tests](../backend/tests/features/household/test_matching.py), [screen tests](../frontend/src/pages/household/household.test.tsx), [browser journey](../frontend/tests/e2e/household.spec.ts).
 - [ ] F11 Original recipe generation, built with a fake model: [API tests](../backend/tests/features/ai/test_written_recipes.py), [safety rules](../backend/tests/unit/test_safety.py).
 - [ ] F12 Adaptation and substitutions, built with a fake model: [API tests](../backend/tests/features/ai/test_written_recipes.py), [browser journey](../frontend/tests/e2e/assistant.spec.ts).
-- [ ] F13 Creator following
-- [ ] F14 Feed
-- [ ] F15 Comments/reactions
-- [ ] F16 Private messaging
-- [ ] F17 Moderation
+- [ ] F13 Creator following, built: [API tests](../backend/tests/features/community/test_people.py), [screen tests](../frontend/src/pages/community/community.test.tsx), [browser journey](../frontend/tests/e2e/community.spec.ts).
+- [ ] F14 Feed, built: [API tests](../backend/tests/features/community/test_people.py), [screen tests](../frontend/src/pages/community/community.test.tsx), [browser journey](../frontend/tests/e2e/community.spec.ts).
+- [ ] F15 Comments/reactions, built: [API tests](../backend/tests/features/community/test_comments.py), [screen tests](../frontend/src/pages/community/community.test.tsx), [browser journey](../frontend/tests/e2e/community.spec.ts).
+- [ ] F16 Private messaging, built: [API tests](../backend/tests/features/community/test_messages.py), [screen tests](../frontend/src/pages/messages/messages.test.tsx), [browser journey](../frontend/tests/e2e/community.spec.ts).
+- [ ] F17 Moderation, built: [API tests](../backend/tests/features/community/test_moderation.py), [screen tests](../frontend/src/pages/admin/moderation.test.tsx), [browser journey](../frontend/tests/e2e/community.spec.ts).
 - [ ] F18 Pantry
 - [ ] F19 Meal planning and shopping
 - [ ] F20 Household preferences, first part built (what is left out, appliances, size): [API tests](../backend/tests/features/household/test_preferences.py).
-- [ ] F21 Notifications
+- [ ] F21 Notifications, built: [API tests](../backend/tests/features/community/test_notifications.py), [screen tests](../frontend/src/pages/community/community.test.tsx), [browser journey](../frontend/tests/e2e/community.spec.ts).
 - [ ] F22 Pantry photo
 - [ ] F23 Localization
 - [ ] F24 Voice cooking
@@ -44,6 +44,7 @@ For each feature, check only after implementation, required tests, docs and acce
 
 ## Latest evidence
 
+- [Phase 3 report](delivery/reports/2026-12-28-phase-3.md): F13 to F17 and F21, gate evidence and limits.
 - [Phase 2 report](delivery/reports/2026-12-28-phase-2.md): F09 to F12 and F26, gate evidence, and what waits for the key.
 - [Phase 1 report](delivery/reports/2026-12-28-phase-1.md): F01 to F08, gate evidence, the real import and its limits.
 - [Phase 0 report](delivery/reports/2026-12-28-phase-0.md): scope, commands, results and limits.

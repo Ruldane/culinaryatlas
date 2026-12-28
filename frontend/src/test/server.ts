@@ -28,6 +28,13 @@ export const server = setupServer(
   http.get('*/api/v1/auth/session', () => HttpResponse.json(visitor)),
   http.get('*/api/v1/countries', () => HttpResponse.json({ items: countries })),
   http.get('*/api/v1/recipes', () => HttpResponse.json(page([tagineSummary]))),
+  http.get('*/api/v1/recipes/:slug/comments', () =>
+    HttpResponse.json({ items: [], next_cursor: null }),
+  ),
+  http.get('*/api/v1/recipes/:slug/reactions', () =>
+    HttpResponse.json({ loved: 0, cooked: 0, mine: [] }),
+  ),
+  http.get('*/api/v1/me/notifications/unread', () => HttpResponse.json({ count: 0 })),
   http.get('*/api/v1/ingredients', () =>
     HttpResponse.json({ items: [{ slug: 'lemon', name: 'Lemon' }] }),
   ),

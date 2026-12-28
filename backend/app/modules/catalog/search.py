@@ -5,9 +5,10 @@ from decimal import Decimal
 from typing import Annotated, Any
 
 from pydantic import BaseModel, Field, StringConstraints
-from sqlalchemy import Numeric, Select, cast, func, literal, select, tuple_
+from sqlalchemy import ColumnElement, Numeric, Select, cast, func, literal, select, tuple_
 from sqlalchemy.orm import Session, selectinload
 
+from app.modules.accounts.models import Profile, User
 from app.modules.catalog.content import Difficulty
 from app.modules.catalog.cursor import decode_cursor, encode_cursor
 from app.modules.catalog.ingredient_names import ingredient_key
@@ -41,18 +42,21 @@ class RecipeFilters(BaseModel):
     ingredient: Annotated[list[ShortText], Field(max_length=5)] = []
     max_time: Annotated[int, Field(gt=0, le=100_000)] | None = None
     difficulty: Difficulty | None = None
+    cook: ShortText | None = None
     cursor: Annotated[str, Field(max_length=300)] | None = None
     limit: Annotated[int, Field(ge=1, le=50)] = 12
 
 
-def search_recipes(db: Session, filters: RecipeFilters) -> RecipeList:
+def search_recipes(
+    db: Session, filters: RecipeFilters, *conditions: ColumnElement[bool]
+) -> RecipeList:
     """Return one page: the best matches of the words, or else the newest recipes."""
     # A null character is valid in a request but not in PostgreSQL.
     words = filters.query.replace("\0", "")
     matches = _apply_filters(
         select(Recipe.id)
         .join(RecipeVersion, Recipe.published_version_id == RecipeVersion.id)
-        .where(is_public()),
+        .where(is_public(), *conditions),
         filters,
     )
     order: Any = Recipe.published_at
@@ -126,6 +130,10 @@ def _apply_filters(matches: Select[Any], filters: RecipeFilters) -> Select[Any]:
                 .where(Ingredient.slug.in_([slugify(name), ingredient_key(name)]))
             )
         )
+    if filters.cook:
+        cook = select(Profile.user_id).join(User, User.id == Profile.user_id)
+        cook = cook.where(Profile.handle == filters.cook.lower(), User.status == "active")
+        matches = matches.where(Recipe.owner_id.in_(cook))
     if filters.max_time:
         # An unknown time is null, and null never passes this comparison.
         matches = matches.where(RecipeVersion.total_minutes <= filters.max_time)

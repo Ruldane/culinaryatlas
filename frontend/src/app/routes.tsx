@@ -9,17 +9,24 @@ import { TokensPage } from '@/pages/accounts/TokensPage';
 import { SignInPage } from '@/pages/accounts/SignInPage';
 import { ImportsPage } from '@/pages/admin/ImportsPage';
 import { InvitationsPage } from '@/pages/admin/InvitationsPage';
+import { ModerationPage } from '@/pages/admin/ModerationPage';
 import { ReviewPage } from '@/pages/admin/ReviewPage';
 import { ReviewsPage } from '@/pages/admin/ReviewsPage';
 import { AssistantPage } from '@/pages/assistant/AssistantPage';
 import { AtlasPage } from '@/pages/atlas/AtlasPage';
 import { CountryPage } from '@/pages/atlas/CountryPage';
+import { CommunityPage } from '@/pages/community/CommunityPage';
+import { DecisionsPage } from '@/pages/community/DecisionsPage';
+import { FeedPage } from '@/pages/community/FeedPage';
+import { NewsPage } from '@/pages/community/NewsPage';
 import { HomePage } from '@/pages/HomePage';
 import { MatchPage } from '@/pages/household/MatchPage';
 import { PreferencesPage } from '@/pages/household/PreferencesPage';
 import { KitchenPage } from '@/pages/KitchenPage';
 import { CollectionPage } from '@/pages/library/CollectionPage';
 import { SavedPage } from '@/pages/library/SavedPage';
+import { ConversationPage } from '@/pages/messages/ConversationPage';
+import { MessagesPage } from '@/pages/messages/MessagesPage';
 import { NotFoundPage } from '@/pages/NotFoundPage';
 import { CookingPage } from '@/pages/recipes/CookingPage';
 import { RecipePage } from '@/pages/recipes/RecipePage';
@@ -49,6 +56,12 @@ export const routes: RouteObject[] = [
       { path: '/resend', element: <EmailRequestPage key="resend" kind="resend" /> },
       { path: '/account', element: <AccountPage /> },
       { path: '/account/tokens', element: <TokensPage /> },
+      { path: '/account/community', element: <CommunityPage /> },
+      { path: '/account/decisions', element: <DecisionsPage /> },
+      { path: '/feed', element: <FeedPage /> },
+      { path: '/news', element: <NewsPage /> },
+      { path: '/messages', element: <MessagesPage /> },
+      { path: '/messages/:handle', element: <ConversationPage /> },
       { path: '/cooks/:handle', element: <CookPage /> },
       { path: '/kitchen', element: <KitchenPage /> },
       { path: '/assistant', element: <AssistantPage key="new" /> },
@@ -62,6 +75,7 @@ export const routes: RouteObject[] = [
       { path: '/studio/:id/preview', element: <PreviewPage /> },
       { path: '/admin/imports', element: <ImportsPage /> },
       { path: '/admin/invitations', element: <InvitationsPage /> },
+      { path: '/admin/moderation', element: <ModerationPage /> },
       { path: '/admin/reviews', element: <ReviewsPage /> },
       { path: '/admin/reviews/:id', element: <ReviewPage /> },
       { path: '*', element: <NotFoundPage /> },

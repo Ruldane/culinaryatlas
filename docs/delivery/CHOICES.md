@@ -79,3 +79,17 @@ How it works, its safety rules and its settings are in [ASSISTANT](../ai/ASSISTA
 - The tools run on the computer of the person, over stdio. A server reachable from the network was left out: it needs its own security study.
 - A token never opens the account, the studio, the conversations as a list, or the administration.
 - What a person saved as left out also applies to a program that uses the token.
+
+## Community (F13 to F17, F21)
+
+- Nobody receives messages before accepting them. The choice is "nobody" or "the people who follow me". The person who was written to can answer.
+- The end of a follow, a refusal or a block closes the conversation for both. What was said stays readable, except for the person who blocks, who no longer sees it in the list.
+- Messages are kept until one of the two accounts is deleted. They cannot be changed or taken back.
+- A block is silent, and acts in both directions: no follow, comment, reaction or message between the two, and neither reads the comments of the other. The public recipes stay public.
+- A comment appears at once, without approval. Comments are text only, with no answers to answers.
+- 20 comments, 60 messages and 10 messages with a link each hour, 20 reports a day. All are guesses to adjust.
+- The page asks for new messages every 8 seconds and for news every minute. Nothing is sent by email.
+- An administrator reads a private message only when one of the two reports it, and then only that message.
+- An administrator can change nothing, hide, or close the account. The author reads the reason, but not who decided or who reported. The author can answer once, and an administrator can undo any decision.
+- A closed account cannot sign in, so its owner cannot answer on the site. The recipes of a closed account stay until an administrator hides them.
+- Nobody can close the account of an administrator from the site.

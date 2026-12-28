@@ -20,6 +20,8 @@ def test_a_member_edits_only_the_own_profile(join: Join) -> None:
         "handle": "ada",
         "display_name": "Ada L.",
         "biography": "Soups <b>first</b>",
+        "follower_count": 0,
+        "recipe_count": 0,
     }
 
 

@@ -27,3 +27,7 @@
   overflow-wrap: anywhere;
   white-space: pre-line;
 }
+
+.recipes {
+  margin-block-start: var(--space-6);
+}

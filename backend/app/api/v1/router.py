@@ -6,10 +6,13 @@ from app.api.v1 import (
     admin,
     assistant,
     auth,
+    community,
     household,
     imports,
     library,
     media,
+    messages,
+    moderation,
     profiles,
     recipes,
     reviews,
@@ -30,6 +33,10 @@ router.include_router(tokens.router)
 router.include_router(admin.router)
 router.include_router(recipes.router)
 router.include_router(assistant.router)
+router.include_router(community.router)
+router.include_router(messages.router)
+router.include_router(moderation.router)
+router.include_router(moderation.admin_router)
 router.include_router(household.router)
 router.include_router(imports.router)
 router.include_router(library.router)

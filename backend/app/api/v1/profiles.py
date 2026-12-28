@@ -5,7 +5,9 @@ from fastapi import APIRouter
 from app.api.v1.auth import describe
 from app.api.v1.dependencies import CurrentUser, Db
 from app.modules.accounts import service
-from app.modules.accounts.schemas import Me, ProfileUpdate, PublicProfile
+from app.modules.accounts.schemas import Me, ProfileUpdate
+from app.modules.community.people import describe_cook
+from app.modules.community.schemas import Cook
 
 router = APIRouter(tags=["accounts"])
 
@@ -24,6 +26,6 @@ def update_me(change: ProfileUpdate, user: CurrentUser) -> Me:
 
 
 @router.get("/profiles/{handle}", operation_id="getProfile")
-def get_profile(handle: str, db: Db) -> PublicProfile:
+def get_profile(handle: str, db: Db) -> Cook:
     """Return what everyone can see of a person."""
-    return PublicProfile.model_validate(service.find_profile(db, handle))
+    return describe_cook(db, handle)

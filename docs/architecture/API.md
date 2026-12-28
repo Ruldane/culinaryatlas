@@ -28,14 +28,14 @@ All endpoints are under /api/v1 except health/readiness and generated documentat
 | F08 | GET/POST /admin/imports; the recipes then use the review, visibility and deletion endpoints of F05 |
 | F10 (built) | GET /matches?have=&without_group=&without=&max_time=&limit=; `have`, `without_group` and `without` can be repeated. What a signed-in person saved as left out always applies. Each match lists what is there, missing, a staple, or not checked |
 | F09, F11, F12 (built) | POST /assistant/runs (202, with an `Idempotency-Key`); GET /assistant/runs/{id}; POST /assistant/runs/{id}/cancel, /save; GET /assistant/threads; GET/DELETE /assistant/threads/{id}. With `recipe`, a run adapts that recipe. Read the run until its status is final |
-| F13–14 | PUT/DELETE /profiles/{handle}/follow; GET /me/feed |
-| F15 | GET/POST /recipes/{id}/comments; PATCH/DELETE /comments/{id}; PUT/DELETE reactions |
-| F16 | POST /conversations; GET /conversations; GET/POST /conversations/{id}/messages; POST read-state |
-| F17 | POST /reports; PUT/DELETE /me/blocks/{id}; GET/PATCH /admin/reports/{id} |
+| F13, F14 (built) | GET /profiles/{handle} with counts, /profiles/{handle}/relation; PUT/DELETE /profiles/{handle}/follow; GET /me/following, /me/feed; GET /recipes?cook={handle} |
+| F15 (built) | GET/POST /recipes/{slug}/comments; PATCH/DELETE /comments/{id}; GET /recipes/{slug}/reactions; PUT/DELETE /recipes/{slug}/reactions/{loved or cooked} |
+| F16 (built) | GET /conversations, /conversations/{handle}; POST /conversations/{handle}/messages (201, with an `Idempotency-Key`), /conversations/{handle}/read; GET/PATCH /me/community says who may write and which news are refused |
+| F17 (built) | POST /reports; GET /me/blocks; PUT/DELETE /me/blocks/{handle}; GET /me/decisions; POST /me/decisions/{id}/appeal; GET /admin/moderation; PATCH /admin/reports/{id}, /admin/appeals/{id}; POST /admin/decisions/{id}/undo |
 | F18 | CRUD /me/pantry/items |
 | F19 | CRUD /me/meal-plans; POST /me/shopping-lists/from-plan; CRUD shopping items |
 | F20 (first part built) | GET/PATCH /me/preferences; the fields left out of a change stay as they are |
-| F21 | GET /me/notifications; PATCH read-state/preferences |
+| F21 (built) | GET /me/notifications, /me/notifications/unread; POST /me/notifications/read |
 | F22–24 | POST /assistant/ingredient-images; POST translation and voice job endpoints when implemented |
 | F26 (built) | GET/POST /me/tokens; DELETE /me/tokens/{id}. With `Authorization: Bearer`, a token opens the public catalog and /matches (`recipe:read`), POST /assistant/runs and GET /assistant/runs/{id} (`assistant:run`) |
 
@@ -53,7 +53,8 @@ A run is `queued`, `running`, `succeeded`, `failed` or `canceled`. Only the chec
 | Draft | Owner/editor with explicitly granted permission |
 | Collection/pantry/preferences | Owner by default |
 | AI run | Requesting user, plus narrowly scoped admin troubleshooting policy |
-| Conversation | Members only; send requires active follow/recipient policy and no block |
+| Conversation | Its two members only; every send checks the follow, the choice of the recipient, the accounts and the blocks |
+| Report | Its administrators; a reported message is copied into the report, and the rest of the conversation stays closed |
 | Admin ingestion/moderation | Explicit administrator/moderator roles |
 | Media | Visibility inherited from asset/resource; signed private access where needed |
 

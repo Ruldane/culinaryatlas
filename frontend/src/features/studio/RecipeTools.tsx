@@ -5,13 +5,14 @@ import { Field } from '@/components/forms/Field';
 import { Form } from '@/components/forms/Form';
 import { describeProblem } from '@/components/forms/problems';
 import { useCurrentUser } from '@/features/accounts/useSession';
+import { ReportForm } from '@/features/community/ReportForm';
 import { t } from '@/i18n';
 import { changeVisibility, dataOf, type RecipeDetail } from '@/lib/api';
 
 import styles from './RecipeTools.module.css';
 import { useStartRecipe } from './useStudio';
 
-/** Under a public recipe: what its cook, or an administrator, can do with it. */
+/** Under a public recipe: what its cook, an administrator or a reader can do with it. */
 export function RecipeTools({ recipe }: { recipe: RecipeDetail }) {
   const user = useCurrentUser();
   const edit = useStartRecipe();
@@ -28,7 +29,6 @@ export function RecipeTools({ recipe }: { recipe: RecipeDetail }) {
   if (!user) return null;
   const administrator = user.role === 'administrator';
   const mayEdit = recipe.author ? recipe.author.handle === user.handle : administrator;
-  if (!mayEdit && !administrator) return null;
   return (
     <aside className={styles.tools} aria-label={t('tools.label')}>
       {mayEdit && (
@@ -42,6 +42,7 @@ export function RecipeTools({ recipe }: { recipe: RecipeDetail }) {
           {t('tools.edit')}
         </button>
       )}
+      {!mayEdit && <ReportForm target="recipe" name={recipe.slug} />}
       {edit.error && <p role="alert">{describeProblem(edit.error)}</p>}
       {administrator && (
         <details>

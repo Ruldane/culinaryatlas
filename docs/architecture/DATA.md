@@ -13,19 +13,22 @@ Use UUID primary keys for domain objects, UTC timestamps, foreign keys, transact
 | invitations | token_hash, role, created_by, expiry, used_at, used_by; one link opens one account |
 | outbox | kind, payload, attempts, available_at, failed_at, last_error; written with the change it follows |
 | api_tokens | token_hash, user_id, name, scopes, expiry, last_used_at; revoking deletes the row |
-| user_preferences | user_id, household_size, excluded_groups, excluded_foods, appliances; locale and messaging_policy come later |
-| follows | follower_id, followed_id, unique pair, no self-follow |
-| blocks | blocker_id, blocked_id, unique pair |
-| comments | recipe_id, author_id, body, parent_id optional, moderation_status |
-| reactions | recipe_id, user_id, type, unique relevant tuple |
-| conversations | participant pair or membership model, status, timestamps |
-| conversation_members | conversation_id, user_id, last_read cursor, unique pair |
-| messages | conversation_id, sender_id, body, status, idempotency_key scoped to sender |
-| notifications | user_id, type, resource reference, read_at |
-| reports | reporter_id, target type/id, reason, status |
-| moderation_actions | actor_id, target, action, reason, timestamps |
+| user_preferences | user_id, household_size, excluded_groups, excluded_foods, appliances; the language comes later |
+| follows | follower_id, followed_id unique pair, never oneself |
+| blocks | blocker_id, blocked_id unique pair; acts in both directions |
+| community_settings | user_id, messages_from (nobody, followers); no row means nobody |
+| comments | recipe_id, author_id, body, edited_at, hidden_at; no answer to an answer |
+| reactions | recipe_id, user_id, kind (loved, cooked), unique together |
+| conversations | first_id, second_id, unique pair in order, updated_at |
+| conversation_reads | conversation_id, user_id, read_at |
+| messages | conversation_id, sender_id, request_key unique for its sender, body, hidden_at; never changed |
+| notifications | user_id, kind, actor_id, recipe_id, read_at, and no text; one unread line for the same event |
+| muted_notifications | user_id, kinds |
+| reports | reporter_id, target, target_id, person_id, excerpt (the words at that time), reason, note, closed_at; one open report for the same person and thing |
+| moderation_actions | moderator_id, action, target, target_id, person_id, excerpt, note; rows are only added |
+| appeals | action_id, body, closed_at; one for each decision |
 
-A conversation must enforce membership and block/recipient-policy checks on every send. Define whether unfollowing freezes future messages; recommended default is no new sends if required follow relationship no longer exists, with authorized history retained per policy.
+Every send checks again that the follower still follows, that the recipient still accepts and that nobody blocks. When one of these ends, both can read the conversation and neither can write.
 
 ## Recipe catalog
 

@@ -5,6 +5,90 @@ export type ClientOptions = {
 };
 
 /**
+ * Action
+ *
+ * What an administrator did.
+ */
+export type Action = 'dismissed' | 'hidden' | 'suspended' | 'undone' | 'upheld';
+
+/**
+ * ActionItem
+ *
+ * A line of the record of decisions.
+ */
+export type ActionItem = {
+    /**
+     * Id
+     */
+    id: string;
+    action: Action;
+    target: Target;
+    /**
+     * Excerpt
+     */
+    excerpt: string;
+    /**
+     * Note
+     */
+    note: string;
+    person: AuthorName | null;
+    moderator: AuthorName | null;
+    /**
+     * Created At
+     */
+    created_at: string;
+    /**
+     * In Force
+     */
+    in_force: boolean;
+};
+
+/**
+ * AppealAnswer
+ *
+ * Whether the author was right.
+ */
+export type AppealAnswer = {
+    /**
+     * Note
+     */
+    note: string;
+    /**
+     * Accepted
+     */
+    accepted: boolean;
+};
+
+/**
+ * AppealItem
+ *
+ * An appeal that waits, with the decision in question.
+ */
+export type AppealItem = {
+    decision: ActionItem;
+    /**
+     * Body
+     */
+    body: string;
+    /**
+     * Created At
+     */
+    created_at: string;
+};
+
+/**
+ * AppealText
+ *
+ * What the author answers.
+ */
+export type AppealText = {
+    /**
+     * Body
+     */
+    body: string;
+};
+
+/**
  * Appliance
  *
  * What a kitchen can have.
@@ -128,6 +212,179 @@ export type CollectionSummary = {
 };
 
 /**
+ * CommentItem
+ *
+ * A comment.
+ */
+export type CommentItem = {
+    /**
+     * Id
+     */
+    id: string;
+    author: AuthorName;
+    /**
+     * Body
+     */
+    body: string;
+    /**
+     * Created At
+     */
+    created_at: string;
+    /**
+     * Edited At
+     */
+    edited_at: string | null;
+    /**
+     * Mine
+     */
+    mine: boolean;
+};
+
+/**
+ * CommentPage
+ *
+ * One page of comments, the latest first.
+ */
+export type CommentPage = {
+    /**
+     * Items
+     */
+    items: Array<CommentItem>;
+    /**
+     * Next Cursor
+     */
+    next_cursor: string | null;
+};
+
+/**
+ * CommentText
+ *
+ * What a person wants to say.
+ */
+export type CommentText = {
+    /**
+     * Body
+     */
+    body: string;
+};
+
+/**
+ * CommunityChange
+ *
+ * The choices to change. Those left out stay as they are.
+ */
+export type CommunityChange = {
+    messages_from?: MessagesFrom | null;
+    /**
+     * Muted
+     */
+    muted?: Array<'follow' | 'comment' | 'message'> | null;
+};
+
+/**
+ * CommunityChoices
+ *
+ * Who may write to the person, and what they do not want to hear about.
+ */
+export type CommunityChoices = {
+    messages_from: MessagesFrom;
+    /**
+     * Muted
+     */
+    muted: Array<'follow' | 'comment' | 'message'>;
+};
+
+/**
+ * ConversationItem
+ *
+ * A conversation in the list.
+ */
+export type ConversationItem = {
+    person: AuthorName;
+    /**
+     * Updated At
+     */
+    updated_at: string;
+    /**
+     * Unread
+     */
+    unread: number;
+};
+
+/**
+ * ConversationList
+ *
+ * The conversations of the person, the latest first.
+ */
+export type ConversationList = {
+    /**
+     * Items
+     */
+    items: Array<ConversationItem>;
+};
+
+/**
+ * ConversationPage
+ *
+ * One page of a conversation, the latest message first.
+ */
+export type ConversationPage = {
+    person: AuthorName;
+    /**
+     * May Write
+     */
+    may_write: boolean;
+    /**
+     * Messages
+     */
+    messages: Array<MessageItem>;
+    /**
+     * Next Cursor
+     */
+    next_cursor: string | null;
+};
+
+/**
+ * Cook
+ *
+ * The public page of a person.
+ */
+export type Cook = {
+    /**
+     * Handle
+     */
+    handle: string;
+    /**
+     * Display Name
+     */
+    display_name: string;
+    /**
+     * Biography
+     */
+    biography: string;
+    /**
+     * Follower Count
+     */
+    follower_count: number;
+    /**
+     * Recipe Count
+     */
+    recipe_count: number;
+};
+
+/**
+ * CookList
+ *
+ * Some people.
+ */
+export type CookList = {
+    /**
+     * Items
+     */
+    items: Array<AuthorName>;
+};
+
+/**
  * CountryDetail
  *
  * A country and what its recipes are about.
@@ -221,6 +478,22 @@ export type Credentials = {
      * Password
      */
     password: string;
+};
+
+/**
+ * Decision
+ *
+ * What to do about a report. The author reads the note, unless nothing changes.
+ */
+export type Decision = {
+    /**
+     * Action
+     */
+    action: 'dismissed' | 'hidden' | 'suspended';
+    /**
+     * Note
+     */
+    note: string;
 };
 
 /**
@@ -481,6 +754,32 @@ export type ErrorResponse = {
 };
 
 /**
+ * Feed
+ *
+ * One page of new recipes, the latest first.
+ */
+export type Feed = {
+    /**
+     * Items
+     */
+    items: Array<FeedItem>;
+    /**
+     * Next Cursor
+     */
+    next_cursor: string | null;
+};
+
+/**
+ * FeedItem
+ *
+ * A new recipe of a cook.
+ */
+export type FeedItem = {
+    recipe: RecipeSummary;
+    author: AuthorName;
+};
+
+/**
  * FoodGroup
  *
  * The 14 allergens that the European Union asks to declare, then other groups.
@@ -736,6 +1035,13 @@ export type KeptState = {
 };
 
 /**
+ * Kind
+ *
+ * What happened.
+ */
+export type Kind = 'follow' | 'comment' | 'message' | 'approved' | 'returned' | 'moderation';
+
+/**
  * LinkToken
  *
  * The token of a verification link.
@@ -845,6 +1151,69 @@ export type MediaState = {
 };
 
 /**
+ * MessageItem
+ *
+ * A message. Without a body, an administrator removed it.
+ */
+export type MessageItem = {
+    /**
+     * Id
+     */
+    id: string;
+    /**
+     * Mine
+     */
+    mine: boolean;
+    /**
+     * Body
+     */
+    body: string | null;
+    /**
+     * Created At
+     */
+    created_at: string;
+};
+
+/**
+ * MessageText
+ *
+ * What to send. Text only: no file, and links are not opened by the site.
+ */
+export type MessageText = {
+    /**
+     * Body
+     */
+    body: string;
+};
+
+/**
+ * MessagesFrom
+ *
+ * Who may write to a person. Nobody, until the person says otherwise.
+ */
+export type MessagesFrom = 'nobody' | 'followers';
+
+/**
+ * ModerationDesk
+ *
+ * What waits for an administrator, the oldest first, and the latest decisions.
+ */
+export type ModerationDesk = {
+    /**
+     * Reports
+     */
+    reports: Array<ReportItem>;
+    /**
+     * Appeals
+     */
+    appeals: Array<AppealItem>;
+    /**
+     * Actions
+     */
+    actions: Array<ActionItem>;
+};
+
+/**
  * NewDraft
  *
  * Start an empty recipe, or change the published one that has this address.
@@ -869,6 +1238,24 @@ export type NewInvitation = {
 };
 
 /**
+ * NewReport
+ *
+ * What to look at. The name is an address: a recipe or a person; else an identifier.
+ */
+export type NewReport = {
+    target: Target;
+    /**
+     * Name
+     */
+    name: string;
+    reason: Reason;
+    /**
+     * Note
+     */
+    note?: string;
+};
+
+/**
  * NewToken
  *
  * The only answer that ever holds the token.
@@ -884,9 +1271,126 @@ export type NewToken = {
 /**
  * Note
  *
+ * Why a decision is undone.
+ */
+export type NoteInput = {
+    /**
+     * Note
+     */
+    note: string;
+};
+
+/**
+ * Note
+ *
  * Warnings of the site. They come from fixed rules, never from the model.
  */
-export type Note = 'poultry' | 'ground_meat' | 'whole_meat' | 'fish' | 'eggs' | 'appliance' | 'allergens' | 'vulnerable' | 'health';
+export type NoteOutput = 'poultry' | 'ground_meat' | 'whole_meat' | 'fish' | 'eggs' | 'appliance' | 'allergens' | 'vulnerable' | 'health';
+
+/**
+ * NotedRecipe
+ *
+ * The recipe in question. Without a slug, it is not public now. A draft has no title.
+ */
+export type NotedRecipe = {
+    /**
+     * Id
+     */
+    id: string;
+    /**
+     * Slug
+     */
+    slug: string | null;
+    /**
+     * Title
+     */
+    title: string | null;
+};
+
+/**
+ * NotificationItem
+ *
+ * Something that happened.
+ */
+export type NotificationItem = {
+    /**
+     * Id
+     */
+    id: string;
+    kind: Kind;
+    actor: AuthorName | null;
+    recipe: NotedRecipe | null;
+    /**
+     * Created At
+     */
+    created_at: string;
+    /**
+     * Read
+     */
+    read: boolean;
+};
+
+/**
+ * NotificationPage
+ *
+ * One page, the latest first.
+ */
+export type NotificationPage = {
+    /**
+     * Items
+     */
+    items: Array<NotificationItem>;
+    /**
+     * Next Cursor
+     */
+    next_cursor: string | null;
+};
+
+/**
+ * OwnDecision
+ *
+ * A decision, as the author sees it. Who decided is not said.
+ */
+export type OwnDecision = {
+    /**
+     * Id
+     */
+    id: string;
+    action: Action;
+    target: Target;
+    /**
+     * Excerpt
+     */
+    excerpt: string;
+    /**
+     * Note
+     */
+    note: string;
+    /**
+     * Created At
+     */
+    created_at: string;
+    /**
+     * Appeal
+     */
+    appeal: string | null;
+    /**
+     * May Appeal
+     */
+    may_appeal: boolean;
+};
+
+/**
+ * OwnDecisions
+ *
+ * The decisions about what the person wrote, the latest first.
+ */
+export type OwnDecisions = {
+    /**
+     * Items
+     */
+    items: Array<OwnDecision>;
+};
 
 /**
  * OwnRecipe
@@ -1083,23 +1587,30 @@ export type ProfileUpdate = {
 };
 
 /**
- * PublicProfile
+ * ReactionKind
  *
- * What everyone can see.
+ * What a reader can say of a recipe without words.
  */
-export type PublicProfile = {
+export type ReactionKind = 'loved' | 'cooked';
+
+/**
+ * Reactions
+ *
+ * What readers say of a recipe without words.
+ */
+export type Reactions = {
     /**
-     * Handle
+     * Loved
      */
-    handle: string;
+    loved: number;
     /**
-     * Display Name
+     * Cooked
      */
-    display_name: string;
+    cooked: number;
     /**
-     * Biography
+     * Mine
      */
-    biography: string;
+    mine: Array<ReactionKind>;
 };
 
 /**
@@ -1119,6 +1630,13 @@ export type ReadinessReport = {
         [key: string]: 'ok' | 'unavailable';
     };
 };
+
+/**
+ * Reason
+ *
+ * Why.
+ */
+export type Reason = 'unsafe' | 'harassment' | 'spam' | 'rights' | 'other';
 
 /**
  * RecipeDetail
@@ -1288,6 +1806,62 @@ export type Registration = {
 };
 
 /**
+ * Relation
+ *
+ * What the signed-in person decided about someone. The other one never sees it.
+ */
+export type Relation = {
+    /**
+     * Myself
+     */
+    myself: boolean;
+    /**
+     * Following
+     */
+    following: boolean;
+    /**
+     * Blocked
+     */
+    blocked: boolean;
+    /**
+     * May Write
+     */
+    may_write: boolean;
+};
+
+/**
+ * ReportItem
+ *
+ * A report that waits.
+ */
+export type ReportItem = {
+    /**
+     * Id
+     */
+    id: string;
+    target: Target;
+    /**
+     * Excerpt
+     */
+    excerpt: string;
+    /**
+     * Recipe Slug
+     */
+    recipe_slug: string | null;
+    person: AuthorName | null;
+    reporter: AuthorName | null;
+    reason: Reason;
+    /**
+     * Note
+     */
+    note: string;
+    /**
+     * Created At
+     */
+    created_at: string;
+};
+
+/**
  * Return
  *
  * The version that the administrator has read, and what to change.
@@ -1429,7 +2003,7 @@ export type RunAnswer = {
     /**
      * Notes
      */
-    notes: Array<Note>;
+    notes: Array<NoteOutput>;
     /**
      * Ingredients
      */
@@ -1585,6 +2159,13 @@ export type SuggestedRecipe = {
      */
     why: string;
 };
+
+/**
+ * Target
+ *
+ * What a person can report.
+ */
+export type Target = 'recipe' | 'comment' | 'message' | 'person';
 
 /**
  * TermCount
@@ -1775,6 +2356,18 @@ export type TokenRequest = {
      * Days
      */
     days: 7 | 30 | 90;
+};
+
+/**
+ * Unread
+ *
+ * How many notifications wait.
+ */
+export type Unread = {
+    /**
+     * Count
+     */
+    count: number;
 };
 
 /**
@@ -2030,7 +2623,7 @@ export type RunAnswerWritable = {
     /**
      * Notes
      */
-    notes: Array<Note>;
+    notes: Array<NoteOutput>;
     /**
      * Ingredients
      */
@@ -2383,7 +2976,7 @@ export type GetProfileResponses = {
     /**
      * Successful Response
      */
-    200: PublicProfile;
+    200: Cook;
 };
 
 export type GetProfileResponse = GetProfileResponses[keyof GetProfileResponses];
@@ -2546,6 +3139,10 @@ export type ListRecipesData = {
          * Difficulty
          */
         difficulty?: 'easy' | 'medium' | 'hard' | null;
+        /**
+         * Cook
+         */
+        cook?: string | null;
         /**
          * Cursor
          */
@@ -2966,6 +3563,904 @@ export type GetThreadResponses = {
 };
 
 export type GetThreadResponse = GetThreadResponses[keyof GetThreadResponses];
+
+export type GetRelationData = {
+    body?: never;
+    path: {
+        /**
+         * Handle
+         */
+        handle: string;
+    };
+    query?: never;
+    url: '/api/v1/profiles/{handle}/relation';
+};
+
+export type GetRelationErrors = {
+    /**
+     * The request was refused
+     */
+    '4XX': ErrorResponse;
+};
+
+export type GetRelationError = GetRelationErrors[keyof GetRelationErrors];
+
+export type GetRelationResponses = {
+    /**
+     * Successful Response
+     */
+    200: Relation;
+};
+
+export type GetRelationResponse = GetRelationResponses[keyof GetRelationResponses];
+
+export type UnfollowData = {
+    body?: never;
+    path: {
+        /**
+         * Handle
+         */
+        handle: string;
+    };
+    query?: never;
+    url: '/api/v1/profiles/{handle}/follow';
+};
+
+export type UnfollowErrors = {
+    /**
+     * The request was refused
+     */
+    '4XX': ErrorResponse;
+};
+
+export type UnfollowError = UnfollowErrors[keyof UnfollowErrors];
+
+export type UnfollowResponses = {
+    /**
+     * Successful Response
+     */
+    204: void;
+};
+
+export type UnfollowResponse = UnfollowResponses[keyof UnfollowResponses];
+
+export type FollowData = {
+    body?: never;
+    path: {
+        /**
+         * Handle
+         */
+        handle: string;
+    };
+    query?: never;
+    url: '/api/v1/profiles/{handle}/follow';
+};
+
+export type FollowErrors = {
+    /**
+     * The request was refused
+     */
+    '4XX': ErrorResponse;
+};
+
+export type FollowError = FollowErrors[keyof FollowErrors];
+
+export type FollowResponses = {
+    /**
+     * Successful Response
+     */
+    204: void;
+};
+
+export type FollowResponse = FollowResponses[keyof FollowResponses];
+
+export type ListFollowingData = {
+    body?: never;
+    path?: never;
+    query?: never;
+    url: '/api/v1/me/following';
+};
+
+export type ListFollowingErrors = {
+    /**
+     * The request was refused
+     */
+    '4XX': ErrorResponse;
+};
+
+export type ListFollowingError = ListFollowingErrors[keyof ListFollowingErrors];
+
+export type ListFollowingResponses = {
+    /**
+     * Successful Response
+     */
+    200: CookList;
+};
+
+export type ListFollowingResponse = ListFollowingResponses[keyof ListFollowingResponses];
+
+export type GetFeedData = {
+    body?: never;
+    path?: never;
+    query?: {
+        /**
+         * Cursor
+         */
+        cursor?: string | null;
+    };
+    url: '/api/v1/me/feed';
+};
+
+export type GetFeedErrors = {
+    /**
+     * The request was refused
+     */
+    '4XX': ErrorResponse;
+};
+
+export type GetFeedError = GetFeedErrors[keyof GetFeedErrors];
+
+export type GetFeedResponses = {
+    /**
+     * Successful Response
+     */
+    200: Feed;
+};
+
+export type GetFeedResponse = GetFeedResponses[keyof GetFeedResponses];
+
+export type ListBlocksData = {
+    body?: never;
+    path?: never;
+    query?: never;
+    url: '/api/v1/me/blocks';
+};
+
+export type ListBlocksErrors = {
+    /**
+     * The request was refused
+     */
+    '4XX': ErrorResponse;
+};
+
+export type ListBlocksError = ListBlocksErrors[keyof ListBlocksErrors];
+
+export type ListBlocksResponses = {
+    /**
+     * Successful Response
+     */
+    200: CookList;
+};
+
+export type ListBlocksResponse = ListBlocksResponses[keyof ListBlocksResponses];
+
+export type UnblockData = {
+    body?: never;
+    path: {
+        /**
+         * Handle
+         */
+        handle: string;
+    };
+    query?: never;
+    url: '/api/v1/me/blocks/{handle}';
+};
+
+export type UnblockErrors = {
+    /**
+     * The request was refused
+     */
+    '4XX': ErrorResponse;
+};
+
+export type UnblockError = UnblockErrors[keyof UnblockErrors];
+
+export type UnblockResponses = {
+    /**
+     * Successful Response
+     */
+    204: void;
+};
+
+export type UnblockResponse = UnblockResponses[keyof UnblockResponses];
+
+export type BlockData = {
+    body?: never;
+    path: {
+        /**
+         * Handle
+         */
+        handle: string;
+    };
+    query?: never;
+    url: '/api/v1/me/blocks/{handle}';
+};
+
+export type BlockErrors = {
+    /**
+     * The request was refused
+     */
+    '4XX': ErrorResponse;
+};
+
+export type BlockError = BlockErrors[keyof BlockErrors];
+
+export type BlockResponses = {
+    /**
+     * Successful Response
+     */
+    204: void;
+};
+
+export type BlockResponse = BlockResponses[keyof BlockResponses];
+
+export type GetCommunityChoicesData = {
+    body?: never;
+    path?: never;
+    query?: never;
+    url: '/api/v1/me/community';
+};
+
+export type GetCommunityChoicesErrors = {
+    /**
+     * The request was refused
+     */
+    '4XX': ErrorResponse;
+};
+
+export type GetCommunityChoicesError = GetCommunityChoicesErrors[keyof GetCommunityChoicesErrors];
+
+export type GetCommunityChoicesResponses = {
+    /**
+     * Successful Response
+     */
+    200: CommunityChoices;
+};
+
+export type GetCommunityChoicesResponse = GetCommunityChoicesResponses[keyof GetCommunityChoicesResponses];
+
+export type ChangeCommunityChoicesData = {
+    body: CommunityChange;
+    path?: never;
+    query?: never;
+    url: '/api/v1/me/community';
+};
+
+export type ChangeCommunityChoicesErrors = {
+    /**
+     * The request was refused
+     */
+    '4XX': ErrorResponse;
+};
+
+export type ChangeCommunityChoicesError = ChangeCommunityChoicesErrors[keyof ChangeCommunityChoicesErrors];
+
+export type ChangeCommunityChoicesResponses = {
+    /**
+     * Successful Response
+     */
+    200: CommunityChoices;
+};
+
+export type ChangeCommunityChoicesResponse = ChangeCommunityChoicesResponses[keyof ChangeCommunityChoicesResponses];
+
+export type ListCommentsData = {
+    body?: never;
+    path: {
+        /**
+         * Slug
+         */
+        slug: string;
+    };
+    query?: {
+        /**
+         * Cursor
+         */
+        cursor?: string | null;
+    };
+    url: '/api/v1/recipes/{slug}/comments';
+};
+
+export type ListCommentsErrors = {
+    /**
+     * The request was refused
+     */
+    '4XX': ErrorResponse;
+};
+
+export type ListCommentsError = ListCommentsErrors[keyof ListCommentsErrors];
+
+export type ListCommentsResponses = {
+    /**
+     * Successful Response
+     */
+    200: CommentPage;
+};
+
+export type ListCommentsResponse = ListCommentsResponses[keyof ListCommentsResponses];
+
+export type AddCommentData = {
+    body: CommentText;
+    path: {
+        /**
+         * Slug
+         */
+        slug: string;
+    };
+    query?: never;
+    url: '/api/v1/recipes/{slug}/comments';
+};
+
+export type AddCommentErrors = {
+    /**
+     * The request was refused
+     */
+    '4XX': ErrorResponse;
+};
+
+export type AddCommentError = AddCommentErrors[keyof AddCommentErrors];
+
+export type AddCommentResponses = {
+    /**
+     * Successful Response
+     */
+    201: CommentItem;
+};
+
+export type AddCommentResponse = AddCommentResponses[keyof AddCommentResponses];
+
+export type DeleteCommentData = {
+    body?: never;
+    path: {
+        /**
+         * Comment Id
+         */
+        comment_id: string;
+    };
+    query?: never;
+    url: '/api/v1/comments/{comment_id}';
+};
+
+export type DeleteCommentErrors = {
+    /**
+     * The request was refused
+     */
+    '4XX': ErrorResponse;
+};
+
+export type DeleteCommentError = DeleteCommentErrors[keyof DeleteCommentErrors];
+
+export type DeleteCommentResponses = {
+    /**
+     * Successful Response
+     */
+    204: void;
+};
+
+export type DeleteCommentResponse = DeleteCommentResponses[keyof DeleteCommentResponses];
+
+export type EditCommentData = {
+    body: CommentText;
+    path: {
+        /**
+         * Comment Id
+         */
+        comment_id: string;
+    };
+    query?: never;
+    url: '/api/v1/comments/{comment_id}';
+};
+
+export type EditCommentErrors = {
+    /**
+     * The request was refused
+     */
+    '4XX': ErrorResponse;
+};
+
+export type EditCommentError = EditCommentErrors[keyof EditCommentErrors];
+
+export type EditCommentResponses = {
+    /**
+     * Successful Response
+     */
+    200: CommentItem;
+};
+
+export type EditCommentResponse = EditCommentResponses[keyof EditCommentResponses];
+
+export type GetReactionsData = {
+    body?: never;
+    path: {
+        /**
+         * Slug
+         */
+        slug: string;
+    };
+    query?: never;
+    url: '/api/v1/recipes/{slug}/reactions';
+};
+
+export type GetReactionsErrors = {
+    /**
+     * The request was refused
+     */
+    '4XX': ErrorResponse;
+};
+
+export type GetReactionsError = GetReactionsErrors[keyof GetReactionsErrors];
+
+export type GetReactionsResponses = {
+    /**
+     * Successful Response
+     */
+    200: Reactions;
+};
+
+export type GetReactionsResponse = GetReactionsResponses[keyof GetReactionsResponses];
+
+export type TakeReactionBackData = {
+    body?: never;
+    path: {
+        /**
+         * Slug
+         */
+        slug: string;
+        kind: ReactionKind;
+    };
+    query?: never;
+    url: '/api/v1/recipes/{slug}/reactions/{kind}';
+};
+
+export type TakeReactionBackErrors = {
+    /**
+     * The request was refused
+     */
+    '4XX': ErrorResponse;
+};
+
+export type TakeReactionBackError = TakeReactionBackErrors[keyof TakeReactionBackErrors];
+
+export type TakeReactionBackResponses = {
+    /**
+     * Successful Response
+     */
+    204: void;
+};
+
+export type TakeReactionBackResponse = TakeReactionBackResponses[keyof TakeReactionBackResponses];
+
+export type ReactData = {
+    body?: never;
+    path: {
+        /**
+         * Slug
+         */
+        slug: string;
+        kind: ReactionKind;
+    };
+    query?: never;
+    url: '/api/v1/recipes/{slug}/reactions/{kind}';
+};
+
+export type ReactErrors = {
+    /**
+     * The request was refused
+     */
+    '4XX': ErrorResponse;
+};
+
+export type ReactError = ReactErrors[keyof ReactErrors];
+
+export type ReactResponses = {
+    /**
+     * Successful Response
+     */
+    204: void;
+};
+
+export type ReactResponse = ReactResponses[keyof ReactResponses];
+
+export type ListConversationsData = {
+    body?: never;
+    path?: never;
+    query?: never;
+    url: '/api/v1/conversations';
+};
+
+export type ListConversationsErrors = {
+    /**
+     * The request was refused
+     */
+    '4XX': ErrorResponse;
+};
+
+export type ListConversationsError = ListConversationsErrors[keyof ListConversationsErrors];
+
+export type ListConversationsResponses = {
+    /**
+     * Successful Response
+     */
+    200: ConversationList;
+};
+
+export type ListConversationsResponse = ListConversationsResponses[keyof ListConversationsResponses];
+
+export type GetConversationData = {
+    body?: never;
+    path: {
+        /**
+         * Handle
+         */
+        handle: string;
+    };
+    query?: {
+        /**
+         * Cursor
+         */
+        cursor?: string | null;
+    };
+    url: '/api/v1/conversations/{handle}';
+};
+
+export type GetConversationErrors = {
+    /**
+     * The request was refused
+     */
+    '4XX': ErrorResponse;
+};
+
+export type GetConversationError = GetConversationErrors[keyof GetConversationErrors];
+
+export type GetConversationResponses = {
+    /**
+     * Successful Response
+     */
+    200: ConversationPage;
+};
+
+export type GetConversationResponse = GetConversationResponses[keyof GetConversationResponses];
+
+export type SendMessageData = {
+    body: MessageText;
+    headers: {
+        /**
+         * Idempotency-Key
+         */
+        'Idempotency-Key': string;
+    };
+    path: {
+        /**
+         * Handle
+         */
+        handle: string;
+    };
+    query?: never;
+    url: '/api/v1/conversations/{handle}/messages';
+};
+
+export type SendMessageErrors = {
+    /**
+     * The request was refused
+     */
+    '4XX': ErrorResponse;
+};
+
+export type SendMessageError = SendMessageErrors[keyof SendMessageErrors];
+
+export type SendMessageResponses = {
+    /**
+     * Successful Response
+     */
+    201: MessageItem;
+};
+
+export type SendMessageResponse = SendMessageResponses[keyof SendMessageResponses];
+
+export type ReadConversationData = {
+    body?: never;
+    path: {
+        /**
+         * Handle
+         */
+        handle: string;
+    };
+    query?: never;
+    url: '/api/v1/conversations/{handle}/read';
+};
+
+export type ReadConversationErrors = {
+    /**
+     * The request was refused
+     */
+    '4XX': ErrorResponse;
+};
+
+export type ReadConversationError = ReadConversationErrors[keyof ReadConversationErrors];
+
+export type ReadConversationResponses = {
+    /**
+     * Successful Response
+     */
+    204: void;
+};
+
+export type ReadConversationResponse = ReadConversationResponses[keyof ReadConversationResponses];
+
+export type ListNotificationsData = {
+    body?: never;
+    path?: never;
+    query?: {
+        /**
+         * Cursor
+         */
+        cursor?: string | null;
+    };
+    url: '/api/v1/me/notifications';
+};
+
+export type ListNotificationsErrors = {
+    /**
+     * The request was refused
+     */
+    '4XX': ErrorResponse;
+};
+
+export type ListNotificationsError = ListNotificationsErrors[keyof ListNotificationsErrors];
+
+export type ListNotificationsResponses = {
+    /**
+     * Successful Response
+     */
+    200: NotificationPage;
+};
+
+export type ListNotificationsResponse = ListNotificationsResponses[keyof ListNotificationsResponses];
+
+export type CountUnreadData = {
+    body?: never;
+    path?: never;
+    query?: never;
+    url: '/api/v1/me/notifications/unread';
+};
+
+export type CountUnreadErrors = {
+    /**
+     * The request was refused
+     */
+    '4XX': ErrorResponse;
+};
+
+export type CountUnreadError = CountUnreadErrors[keyof CountUnreadErrors];
+
+export type CountUnreadResponses = {
+    /**
+     * Successful Response
+     */
+    200: Unread;
+};
+
+export type CountUnreadResponse = CountUnreadResponses[keyof CountUnreadResponses];
+
+export type ReadNotificationsData = {
+    body?: never;
+    path?: never;
+    query?: never;
+    url: '/api/v1/me/notifications/read';
+};
+
+export type ReadNotificationsErrors = {
+    /**
+     * The request was refused
+     */
+    '4XX': ErrorResponse;
+};
+
+export type ReadNotificationsError = ReadNotificationsErrors[keyof ReadNotificationsErrors];
+
+export type ReadNotificationsResponses = {
+    /**
+     * Successful Response
+     */
+    204: void;
+};
+
+export type ReadNotificationsResponse = ReadNotificationsResponses[keyof ReadNotificationsResponses];
+
+export type ReportData = {
+    body: NewReport;
+    path?: never;
+    query?: never;
+    url: '/api/v1/reports';
+};
+
+export type ReportErrors = {
+    /**
+     * The request was refused
+     */
+    '4XX': ErrorResponse;
+};
+
+export type ReportError = ReportErrors[keyof ReportErrors];
+
+export type ReportResponses = {
+    /**
+     * Successful Response
+     */
+    204: void;
+};
+
+export type ReportResponse = ReportResponses[keyof ReportResponses];
+
+export type ListOwnDecisionsData = {
+    body?: never;
+    path?: never;
+    query?: never;
+    url: '/api/v1/me/decisions';
+};
+
+export type ListOwnDecisionsErrors = {
+    /**
+     * The request was refused
+     */
+    '4XX': ErrorResponse;
+};
+
+export type ListOwnDecisionsError = ListOwnDecisionsErrors[keyof ListOwnDecisionsErrors];
+
+export type ListOwnDecisionsResponses = {
+    /**
+     * Successful Response
+     */
+    200: OwnDecisions;
+};
+
+export type ListOwnDecisionsResponse = ListOwnDecisionsResponses[keyof ListOwnDecisionsResponses];
+
+export type AppealData = {
+    body: AppealText;
+    path: {
+        /**
+         * Action Id
+         */
+        action_id: string;
+    };
+    query?: never;
+    url: '/api/v1/me/decisions/{action_id}/appeal';
+};
+
+export type AppealErrors = {
+    /**
+     * The request was refused
+     */
+    '4XX': ErrorResponse;
+};
+
+export type AppealError = AppealErrors[keyof AppealErrors];
+
+export type AppealResponses = {
+    /**
+     * Successful Response
+     */
+    204: void;
+};
+
+export type AppealResponse = AppealResponses[keyof AppealResponses];
+
+export type OpenModerationDeskData = {
+    body?: never;
+    path?: never;
+    query?: never;
+    url: '/api/v1/admin/moderation';
+};
+
+export type OpenModerationDeskErrors = {
+    /**
+     * The request was refused
+     */
+    '4XX': ErrorResponse;
+};
+
+export type OpenModerationDeskError = OpenModerationDeskErrors[keyof OpenModerationDeskErrors];
+
+export type OpenModerationDeskResponses = {
+    /**
+     * Successful Response
+     */
+    200: ModerationDesk;
+};
+
+export type OpenModerationDeskResponse = OpenModerationDeskResponses[keyof OpenModerationDeskResponses];
+
+export type DecideReportData = {
+    body: Decision;
+    path: {
+        /**
+         * Report Id
+         */
+        report_id: string;
+    };
+    query?: never;
+    url: '/api/v1/admin/reports/{report_id}';
+};
+
+export type DecideReportErrors = {
+    /**
+     * The request was refused
+     */
+    '4XX': ErrorResponse;
+};
+
+export type DecideReportError = DecideReportErrors[keyof DecideReportErrors];
+
+export type DecideReportResponses = {
+    /**
+     * Successful Response
+     */
+    204: void;
+};
+
+export type DecideReportResponse = DecideReportResponses[keyof DecideReportResponses];
+
+export type UndoDecisionData = {
+    body: NoteInput;
+    path: {
+        /**
+         * Action Id
+         */
+        action_id: string;
+    };
+    query?: never;
+    url: '/api/v1/admin/decisions/{action_id}/undo';
+};
+
+export type UndoDecisionErrors = {
+    /**
+     * The request was refused
+     */
+    '4XX': ErrorResponse;
+};
+
+export type UndoDecisionError = UndoDecisionErrors[keyof UndoDecisionErrors];
+
+export type UndoDecisionResponses = {
+    /**
+     * Successful Response
+     */
+    204: void;
+};
+
+export type UndoDecisionResponse = UndoDecisionResponses[keyof UndoDecisionResponses];
+
+export type AnswerAppealData = {
+    body: AppealAnswer;
+    path: {
+        /**
+         * Action Id
+         */
+        action_id: string;
+    };
+    query?: never;
+    url: '/api/v1/admin/appeals/{action_id}';
+};
+
+export type AnswerAppealErrors = {
+    /**
+     * The request was refused
+     */
+    '4XX': ErrorResponse;
+};
+
+export type AnswerAppealError = AnswerAppealErrors[keyof AnswerAppealErrors];
+
+export type AnswerAppealResponses = {
+    /**
+     * Successful Response
+     */
+    204: void;
+};
+
+export type AnswerAppealResponse = AnswerAppealResponses[keyof AnswerAppealResponses];
 
 export type GetPreferencesData = {
     body?: never;

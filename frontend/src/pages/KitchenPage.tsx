@@ -11,12 +11,15 @@ const ROOMS = [
   ['/assistant', t('kitchen.assistant'), t('kitchen.assistant.text')],
   ['/match', t('kitchen.match'), t('kitchen.match.text')],
   ['/saved', t('kitchen.saved'), t('kitchen.saved.text')],
+  ['/feed', t('kitchen.feed'), t('kitchen.feed.text')],
+  ['/messages', t('kitchen.messages'), t('kitchen.messages.text')],
   ['/studio', t('kitchen.studio'), t('kitchen.studio.text')],
   ['/preferences', t('kitchen.preferences'), t('kitchen.preferences.text')],
 ] as const;
 
 const OFFICE = [
   ['/admin/reviews', t('kitchen.reviews'), t('kitchen.reviews.text')],
+  ['/admin/moderation', t('kitchen.moderation'), t('kitchen.moderation.text')],
   ['/admin/imports', t('kitchen.imports'), t('kitchen.imports.text')],
   ['/admin/invitations', t('kitchen.invitations'), t('kitchen.invitations.text')],
 ] as const;

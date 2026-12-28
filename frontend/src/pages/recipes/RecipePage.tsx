@@ -4,6 +4,7 @@ import { describeProblem } from '@/components/forms/problems';
 import { Notice } from '@/components/ui/Notice';
 import { PageTitle } from '@/components/ui/PageTitle';
 import { Waiting } from '@/components/ui/Waiting';
+import { Comments } from '@/features/community/Comments';
 import { KeepRecipe } from '@/features/library/KeepRecipe';
 import { RecipeArticle } from '@/features/recipes/RecipeArticle';
 import { useRecipe } from '@/features/recipes/useRecipe';
@@ -35,6 +36,7 @@ export function RecipePage() {
           </>
         )}
       />
+      <Comments slug={recipe.slug} />
       <RecipeTools recipe={recipe} />
     </>
   );

@@ -32,6 +32,12 @@ function Account({ user }: { user: Me }) {
               <Link to="/kitchen">{t('nav.kitchen')}</Link>
             </li>
             <li>
+              <Link to="/account/community">{t('account.community')}</Link>
+            </li>
+            <li>
+              <Link to="/account/decisions">{t('account.decisions')}</Link>
+            </li>
+            <li>
               <Link to="/account/tokens">{t('account.tokens')}</Link>
             </li>
           </ul>

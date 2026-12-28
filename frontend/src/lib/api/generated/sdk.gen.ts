@@ -2,7 +2,7 @@
 
 import type { Client, ClientMeta, Options as Options2, RequestResult, TDataShape } from './client';
 import { client } from './client.gen';
-import type { AddFavoriteData, AddFavoriteErrors, AddFavoriteResponses, AddToCollectionData, AddToCollectionErrors, AddToCollectionResponses, ApproveRecipeData, ApproveRecipeErrors, ApproveRecipeResponses, CancelRunData, CancelRunErrors, CancelRunResponses, ChangePreferencesData, ChangePreferencesErrors, ChangePreferencesResponses, ChangeVisibilityData, ChangeVisibilityErrors, ChangeVisibilityResponses, CreateCollectionData, CreateCollectionErrors, CreateCollectionResponses, CreateInvitationData, CreateInvitationErrors, CreateInvitationResponses, CreateTokenData, CreateTokenErrors, CreateTokenResponses, DeleteCollectionData, DeleteCollectionErrors, DeleteCollectionResponses, DeleteRecipeData, DeleteRecipeErrors, DeleteRecipeResponses, DeleteThreadData, DeleteThreadErrors, DeleteThreadResponses, GetCollectionData, GetCollectionErrors, GetCollectionResponses, GetCountryData, GetCountryErrors, GetCountryResponses, GetDraftData, GetDraftErrors, GetDraftResponses, GetHealthData, GetHealthResponses, GetKeptData, GetKeptErrors, GetKeptResponses, GetMeData, GetMeErrors, GetMeResponses, GetPhotoData, GetPhotoErrors, GetPhotoFileData, GetPhotoFileErrors, GetPhotoFileResponses, GetPhotoResponses, GetPreferencesData, GetPreferencesErrors, GetPreferencesResponses, GetProfileData, GetProfileErrors, GetProfileResponses, GetReadinessData, GetReadinessErrors, GetReadinessResponses, GetRecipeData, GetRecipeErrors, GetRecipeResponses, GetReviewData, GetReviewErrors, GetReviewResponses, GetRunData, GetRunErrors, GetRunResponses, GetSessionData, GetSessionErrors, GetSessionResponses, GetThreadData, GetThreadErrors, GetThreadResponses, ListCollectionsData, ListCollectionsErrors, ListCollectionsResponses, ListCountriesData, ListCountriesErrors, ListCountriesResponses, ListCuisinesData, ListCuisinesErrors, ListCuisinesResponses, ListFavoritesData, ListFavoritesErrors, ListFavoritesResponses, ListHiddenRecipesData, ListHiddenRecipesErrors, ListHiddenRecipesResponses, ListImportsData, ListImportsErrors, ListImportsResponses, ListIngredientsData, ListIngredientsErrors, ListIngredientsResponses, ListInvitationsData, ListInvitationsErrors, ListInvitationsResponses, ListOwnRecipesData, ListOwnRecipesErrors, ListOwnRecipesResponses, ListRecipesData, ListRecipesErrors, ListRecipesResponses, ListRegionsData, ListRegionsErrors, ListRegionsResponses, ListReviewsData, ListReviewsErrors, ListReviewsResponses, ListSpecialtiesData, ListSpecialtiesErrors, ListSpecialtiesResponses, ListThreadsData, ListThreadsErrors, ListThreadsResponses, ListTokensData, ListTokensErrors, ListTokensResponses, MatchIngredientsData, MatchIngredientsErrors, MatchIngredientsResponses, PreviewDraftData, PreviewDraftErrors, PreviewDraftResponses, RegisterData, RegisterErrors, RegisterResponses, RemoveFavoriteData, RemoveFavoriteErrors, RemoveFavoriteResponses, RemoveFromCollectionData, RemoveFromCollectionErrors, RemoveFromCollectionResponses, RenameCollectionData, RenameCollectionErrors, RenameCollectionResponses, RequestImportsData, RequestImportsErrors, RequestImportsResponses, RequestRecoveryData, RequestRecoveryErrors, RequestRecoveryResponses, RequestVerificationData, RequestVerificationErrors, RequestVerificationResponses, ResetPasswordData, ResetPasswordErrors, ResetPasswordResponses, ReturnRecipeData, ReturnRecipeErrors, ReturnRecipeResponses, RevokeTokenData, RevokeTokenErrors, RevokeTokenResponses, SaveDraftData, SaveDraftErrors, SaveDraftResponses, SaveRunRecipeData, SaveRunRecipeErrors, SaveRunRecipeResponses, SignInData, SignInErrors, SignInResponses, SignOutData, SignOutErrors, SignOutResponses, StartRecipeData, StartRecipeErrors, StartRecipeResponses, StartRunData, StartRunErrors, StartRunResponses, SubmitDraftData, SubmitDraftErrors, SubmitDraftResponses, UpdateMeData, UpdateMeErrors, UpdateMeResponses, UploadPhotoData, UploadPhotoErrors, UploadPhotoResponses, VerifyEmailData, VerifyEmailErrors, VerifyEmailResponses, WithdrawDraftData, WithdrawDraftErrors, WithdrawDraftResponses } from './types.gen';
+import type { AddCommentData, AddCommentErrors, AddCommentResponses, AddFavoriteData, AddFavoriteErrors, AddFavoriteResponses, AddToCollectionData, AddToCollectionErrors, AddToCollectionResponses, AnswerAppealData, AnswerAppealErrors, AnswerAppealResponses, AppealData, AppealErrors, AppealResponses, ApproveRecipeData, ApproveRecipeErrors, ApproveRecipeResponses, BlockData, BlockErrors, BlockResponses, CancelRunData, CancelRunErrors, CancelRunResponses, ChangeCommunityChoicesData, ChangeCommunityChoicesErrors, ChangeCommunityChoicesResponses, ChangePreferencesData, ChangePreferencesErrors, ChangePreferencesResponses, ChangeVisibilityData, ChangeVisibilityErrors, ChangeVisibilityResponses, CountUnreadData, CountUnreadErrors, CountUnreadResponses, CreateCollectionData, CreateCollectionErrors, CreateCollectionResponses, CreateInvitationData, CreateInvitationErrors, CreateInvitationResponses, CreateTokenData, CreateTokenErrors, CreateTokenResponses, DecideReportData, DecideReportErrors, DecideReportResponses, DeleteCollectionData, DeleteCollectionErrors, DeleteCollectionResponses, DeleteCommentData, DeleteCommentErrors, DeleteCommentResponses, DeleteRecipeData, DeleteRecipeErrors, DeleteRecipeResponses, DeleteThreadData, DeleteThreadErrors, DeleteThreadResponses, EditCommentData, EditCommentErrors, EditCommentResponses, FollowData, FollowErrors, FollowResponses, GetCollectionData, GetCollectionErrors, GetCollectionResponses, GetCommunityChoicesData, GetCommunityChoicesErrors, GetCommunityChoicesResponses, GetConversationData, GetConversationErrors, GetConversationResponses, GetCountryData, GetCountryErrors, GetCountryResponses, GetDraftData, GetDraftErrors, GetDraftResponses, GetFeedData, GetFeedErrors, GetFeedResponses, GetHealthData, GetHealthResponses, GetKeptData, GetKeptErrors, GetKeptResponses, GetMeData, GetMeErrors, GetMeResponses, GetPhotoData, GetPhotoErrors, GetPhotoFileData, GetPhotoFileErrors, GetPhotoFileResponses, GetPhotoResponses, GetPreferencesData, GetPreferencesErrors, GetPreferencesResponses, GetProfileData, GetProfileErrors, GetProfileResponses, GetReactionsData, GetReactionsErrors, GetReactionsResponses, GetReadinessData, GetReadinessErrors, GetReadinessResponses, GetRecipeData, GetRecipeErrors, GetRecipeResponses, GetRelationData, GetRelationErrors, GetRelationResponses, GetReviewData, GetReviewErrors, GetReviewResponses, GetRunData, GetRunErrors, GetRunResponses, GetSessionData, GetSessionErrors, GetSessionResponses, GetThreadData, GetThreadErrors, GetThreadResponses, ListBlocksData, ListBlocksErrors, ListBlocksResponses, ListCollectionsData, ListCollectionsErrors, ListCollectionsResponses, ListCommentsData, ListCommentsErrors, ListCommentsResponses, ListConversationsData, ListConversationsErrors, ListConversationsResponses, ListCountriesData, ListCountriesErrors, ListCountriesResponses, ListCuisinesData, ListCuisinesErrors, ListCuisinesResponses, ListFavoritesData, ListFavoritesErrors, ListFavoritesResponses, ListFollowingData, ListFollowingErrors, ListFollowingResponses, ListHiddenRecipesData, ListHiddenRecipesErrors, ListHiddenRecipesResponses, ListImportsData, ListImportsErrors, ListImportsResponses, ListIngredientsData, ListIngredientsErrors, ListIngredientsResponses, ListInvitationsData, ListInvitationsErrors, ListInvitationsResponses, ListNotificationsData, ListNotificationsErrors, ListNotificationsResponses, ListOwnDecisionsData, ListOwnDecisionsErrors, ListOwnDecisionsResponses, ListOwnRecipesData, ListOwnRecipesErrors, ListOwnRecipesResponses, ListRecipesData, ListRecipesErrors, ListRecipesResponses, ListRegionsData, ListRegionsErrors, ListRegionsResponses, ListReviewsData, ListReviewsErrors, ListReviewsResponses, ListSpecialtiesData, ListSpecialtiesErrors, ListSpecialtiesResponses, ListThreadsData, ListThreadsErrors, ListThreadsResponses, ListTokensData, ListTokensErrors, ListTokensResponses, MatchIngredientsData, MatchIngredientsErrors, MatchIngredientsResponses, OpenModerationDeskData, OpenModerationDeskErrors, OpenModerationDeskResponses, PreviewDraftData, PreviewDraftErrors, PreviewDraftResponses, ReactData, ReactErrors, ReactResponses, ReadConversationData, ReadConversationErrors, ReadConversationResponses, ReadNotificationsData, ReadNotificationsErrors, ReadNotificationsResponses, RegisterData, RegisterErrors, RegisterResponses, RemoveFavoriteData, RemoveFavoriteErrors, RemoveFavoriteResponses, RemoveFromCollectionData, RemoveFromCollectionErrors, RemoveFromCollectionResponses, RenameCollectionData, RenameCollectionErrors, RenameCollectionResponses, ReportData, ReportErrors, ReportResponses, RequestImportsData, RequestImportsErrors, RequestImportsResponses, RequestRecoveryData, RequestRecoveryErrors, RequestRecoveryResponses, RequestVerificationData, RequestVerificationErrors, RequestVerificationResponses, ResetPasswordData, ResetPasswordErrors, ResetPasswordResponses, ReturnRecipeData, ReturnRecipeErrors, ReturnRecipeResponses, RevokeTokenData, RevokeTokenErrors, RevokeTokenResponses, SaveDraftData, SaveDraftErrors, SaveDraftResponses, SaveRunRecipeData, SaveRunRecipeErrors, SaveRunRecipeResponses, SendMessageData, SendMessageErrors, SendMessageResponses, SignInData, SignInErrors, SignInResponses, SignOutData, SignOutErrors, SignOutResponses, StartRecipeData, StartRecipeErrors, StartRecipeResponses, StartRunData, StartRunErrors, StartRunResponses, SubmitDraftData, SubmitDraftErrors, SubmitDraftResponses, TakeReactionBackData, TakeReactionBackErrors, TakeReactionBackResponses, UnblockData, UnblockErrors, UnblockResponses, UndoDecisionData, UndoDecisionErrors, UndoDecisionResponses, UnfollowData, UnfollowErrors, UnfollowResponses, UpdateMeData, UpdateMeErrors, UpdateMeResponses, UploadPhotoData, UploadPhotoErrors, UploadPhotoResponses, VerifyEmailData, VerifyEmailErrors, VerifyEmailResponses, WithdrawDraftData, WithdrawDraftErrors, WithdrawDraftResponses } from './types.gen';
 
 export type Options<TData extends TDataShape = TDataShape, ThrowOnError extends boolean = boolean, TResponse = unknown> = Options2<TData, ThrowOnError, TResponse> & {
     /**
@@ -311,6 +311,286 @@ export const deleteThread = <ThrowOnError extends boolean = false>(options: Opti
  * Return a conversation and all its answers.
  */
 export const getThread = <ThrowOnError extends boolean = false>(options: Options<GetThreadData, ThrowOnError>): RequestResult<GetThreadResponses, GetThreadErrors, ThrowOnError> => (options.client ?? client).get<GetThreadResponses, GetThreadErrors, ThrowOnError>({ url: '/api/v1/assistant/threads/{thread_id}', ...options });
+
+/**
+ * Get Relation
+ *
+ * Tell what the person decided about someone.
+ */
+export const getRelation = <ThrowOnError extends boolean = false>(options: Options<GetRelationData, ThrowOnError>): RequestResult<GetRelationResponses, GetRelationErrors, ThrowOnError> => (options.client ?? client).get<GetRelationResponses, GetRelationErrors, ThrowOnError>({ url: '/api/v1/profiles/{handle}/relation', ...options });
+
+/**
+ * Unfollow
+ *
+ * Stop following.
+ */
+export const unfollow = <ThrowOnError extends boolean = false>(options: Options<UnfollowData, ThrowOnError>): RequestResult<UnfollowResponses, UnfollowErrors, ThrowOnError> => (options.client ?? client).delete<UnfollowResponses, UnfollowErrors, ThrowOnError>({ url: '/api/v1/profiles/{handle}/follow', ...options });
+
+/**
+ * Follow
+ *
+ * See the new recipes of a cook.
+ */
+export const follow = <ThrowOnError extends boolean = false>(options: Options<FollowData, ThrowOnError>): RequestResult<FollowResponses, FollowErrors, ThrowOnError> => (options.client ?? client).put<FollowResponses, FollowErrors, ThrowOnError>({ url: '/api/v1/profiles/{handle}/follow', ...options });
+
+/**
+ * List Following
+ *
+ * List the cooks that the person follows.
+ */
+export const listFollowing = <ThrowOnError extends boolean = false>(options?: Options<ListFollowingData, ThrowOnError>): RequestResult<ListFollowingResponses, ListFollowingErrors, ThrowOnError> => (options?.client ?? client).get<ListFollowingResponses, ListFollowingErrors, ThrowOnError>({ url: '/api/v1/me/following', ...options });
+
+/**
+ * Get Feed
+ *
+ * List the new recipes of the cooks that the person follows.
+ */
+export const getFeed = <ThrowOnError extends boolean = false>(options?: Options<GetFeedData, ThrowOnError>): RequestResult<GetFeedResponses, GetFeedErrors, ThrowOnError> => (options?.client ?? client).get<GetFeedResponses, GetFeedErrors, ThrowOnError>({ url: '/api/v1/me/feed', ...options });
+
+/**
+ * List Blocks
+ *
+ * List the people that the person keeps away.
+ */
+export const listBlocks = <ThrowOnError extends boolean = false>(options?: Options<ListBlocksData, ThrowOnError>): RequestResult<ListBlocksResponses, ListBlocksErrors, ThrowOnError> => (options?.client ?? client).get<ListBlocksResponses, ListBlocksErrors, ThrowOnError>({ url: '/api/v1/me/blocks', ...options });
+
+/**
+ * Unblock
+ *
+ * Allow someone again.
+ */
+export const unblock = <ThrowOnError extends boolean = false>(options: Options<UnblockData, ThrowOnError>): RequestResult<UnblockResponses, UnblockErrors, ThrowOnError> => (options.client ?? client).delete<UnblockResponses, UnblockErrors, ThrowOnError>({ url: '/api/v1/me/blocks/{handle}', ...options });
+
+/**
+ * Block
+ *
+ * Keep someone away.
+ */
+export const block = <ThrowOnError extends boolean = false>(options: Options<BlockData, ThrowOnError>): RequestResult<BlockResponses, BlockErrors, ThrowOnError> => (options.client ?? client).put<BlockResponses, BlockErrors, ThrowOnError>({ url: '/api/v1/me/blocks/{handle}', ...options });
+
+/**
+ * Get Choices
+ *
+ * Return who may write to the person, and what they do not want to hear about.
+ */
+export const getCommunityChoices = <ThrowOnError extends boolean = false>(options?: Options<GetCommunityChoicesData, ThrowOnError>): RequestResult<GetCommunityChoicesResponses, GetCommunityChoicesErrors, ThrowOnError> => (options?.client ?? client).get<GetCommunityChoicesResponses, GetCommunityChoicesErrors, ThrowOnError>({ url: '/api/v1/me/community', ...options });
+
+/**
+ * Change Choices
+ *
+ * Change the choices that are sent.
+ */
+export const changeCommunityChoices = <ThrowOnError extends boolean = false>(options: Options<ChangeCommunityChoicesData, ThrowOnError>): RequestResult<ChangeCommunityChoicesResponses, ChangeCommunityChoicesErrors, ThrowOnError> => (options.client ?? client).patch<ChangeCommunityChoicesResponses, ChangeCommunityChoicesErrors, ThrowOnError>({
+    url: '/api/v1/me/community',
+    ...options,
+    headers: {
+        'Content-Type': 'application/json',
+        ...options.headers
+    }
+});
+
+/**
+ * List Comments
+ *
+ * List the comments under a recipe.
+ */
+export const listComments = <ThrowOnError extends boolean = false>(options: Options<ListCommentsData, ThrowOnError>): RequestResult<ListCommentsResponses, ListCommentsErrors, ThrowOnError> => (options.client ?? client).get<ListCommentsResponses, ListCommentsErrors, ThrowOnError>({ url: '/api/v1/recipes/{slug}/comments', ...options });
+
+/**
+ * Add Comment
+ *
+ * Say something under a recipe.
+ */
+export const addComment = <ThrowOnError extends boolean = false>(options: Options<AddCommentData, ThrowOnError>): RequestResult<AddCommentResponses, AddCommentErrors, ThrowOnError> => (options.client ?? client).post<AddCommentResponses, AddCommentErrors, ThrowOnError>({
+    url: '/api/v1/recipes/{slug}/comments',
+    ...options,
+    headers: {
+        'Content-Type': 'application/json',
+        ...options.headers
+    }
+});
+
+/**
+ * Delete Comment
+ *
+ * Take the own words back.
+ */
+export const deleteComment = <ThrowOnError extends boolean = false>(options: Options<DeleteCommentData, ThrowOnError>): RequestResult<DeleteCommentResponses, DeleteCommentErrors, ThrowOnError> => (options.client ?? client).delete<DeleteCommentResponses, DeleteCommentErrors, ThrowOnError>({ url: '/api/v1/comments/{comment_id}', ...options });
+
+/**
+ * Edit Comment
+ *
+ * Change the own words.
+ */
+export const editComment = <ThrowOnError extends boolean = false>(options: Options<EditCommentData, ThrowOnError>): RequestResult<EditCommentResponses, EditCommentErrors, ThrowOnError> => (options.client ?? client).patch<EditCommentResponses, EditCommentErrors, ThrowOnError>({
+    url: '/api/v1/comments/{comment_id}',
+    ...options,
+    headers: {
+        'Content-Type': 'application/json',
+        ...options.headers
+    }
+});
+
+/**
+ * Get Reactions
+ *
+ * Count the reactions to a recipe.
+ */
+export const getReactions = <ThrowOnError extends boolean = false>(options: Options<GetReactionsData, ThrowOnError>): RequestResult<GetReactionsResponses, GetReactionsErrors, ThrowOnError> => (options.client ?? client).get<GetReactionsResponses, GetReactionsErrors, ThrowOnError>({ url: '/api/v1/recipes/{slug}/reactions', ...options });
+
+/**
+ * Take Reaction Back
+ *
+ * Remove a reaction.
+ */
+export const takeReactionBack = <ThrowOnError extends boolean = false>(options: Options<TakeReactionBackData, ThrowOnError>): RequestResult<TakeReactionBackResponses, TakeReactionBackErrors, ThrowOnError> => (options.client ?? client).delete<TakeReactionBackResponses, TakeReactionBackErrors, ThrowOnError>({ url: '/api/v1/recipes/{slug}/reactions/{kind}', ...options });
+
+/**
+ * React
+ *
+ * Add a reaction.
+ */
+export const react = <ThrowOnError extends boolean = false>(options: Options<ReactData, ThrowOnError>): RequestResult<ReactResponses, ReactErrors, ThrowOnError> => (options.client ?? client).put<ReactResponses, ReactErrors, ThrowOnError>({ url: '/api/v1/recipes/{slug}/reactions/{kind}', ...options });
+
+/**
+ * List Conversations
+ *
+ * List the conversations of the person.
+ */
+export const listConversations = <ThrowOnError extends boolean = false>(options?: Options<ListConversationsData, ThrowOnError>): RequestResult<ListConversationsResponses, ListConversationsErrors, ThrowOnError> => (options?.client ?? client).get<ListConversationsResponses, ListConversationsErrors, ThrowOnError>({ url: '/api/v1/conversations', ...options });
+
+/**
+ * Get Conversation
+ *
+ * Return the messages with one person.
+ */
+export const getConversation = <ThrowOnError extends boolean = false>(options: Options<GetConversationData, ThrowOnError>): RequestResult<GetConversationResponses, GetConversationErrors, ThrowOnError> => (options.client ?? client).get<GetConversationResponses, GetConversationErrors, ThrowOnError>({ url: '/api/v1/conversations/{handle}', ...options });
+
+/**
+ * Send Message
+ *
+ * Send some words. The same key again returns the message that was already sent.
+ */
+export const sendMessage = <ThrowOnError extends boolean = false>(options: Options<SendMessageData, ThrowOnError>): RequestResult<SendMessageResponses, SendMessageErrors, ThrowOnError> => (options.client ?? client).post<SendMessageResponses, SendMessageErrors, ThrowOnError>({
+    url: '/api/v1/conversations/{handle}/messages',
+    ...options,
+    headers: {
+        'Content-Type': 'application/json',
+        ...options.headers
+    }
+});
+
+/**
+ * Read Conversation
+ *
+ * Remember that everything was read.
+ */
+export const readConversation = <ThrowOnError extends boolean = false>(options: Options<ReadConversationData, ThrowOnError>): RequestResult<ReadConversationResponses, ReadConversationErrors, ThrowOnError> => (options.client ?? client).post<ReadConversationResponses, ReadConversationErrors, ThrowOnError>({ url: '/api/v1/conversations/{handle}/read', ...options });
+
+/**
+ * List Notifications
+ *
+ * List what happened.
+ */
+export const listNotifications = <ThrowOnError extends boolean = false>(options?: Options<ListNotificationsData, ThrowOnError>): RequestResult<ListNotificationsResponses, ListNotificationsErrors, ThrowOnError> => (options?.client ?? client).get<ListNotificationsResponses, ListNotificationsErrors, ThrowOnError>({ url: '/api/v1/me/notifications', ...options });
+
+/**
+ * Count Unread
+ *
+ * Count what the person has not read.
+ */
+export const countUnread = <ThrowOnError extends boolean = false>(options?: Options<CountUnreadData, ThrowOnError>): RequestResult<CountUnreadResponses, CountUnreadErrors, ThrowOnError> => (options?.client ?? client).get<CountUnreadResponses, CountUnreadErrors, ThrowOnError>({ url: '/api/v1/me/notifications/unread', ...options });
+
+/**
+ * Read Notifications
+ *
+ * Mark everything as read.
+ */
+export const readNotifications = <ThrowOnError extends boolean = false>(options?: Options<ReadNotificationsData, ThrowOnError>): RequestResult<ReadNotificationsResponses, ReadNotificationsErrors, ThrowOnError> => (options?.client ?? client).post<ReadNotificationsResponses, ReadNotificationsErrors, ThrowOnError>({ url: '/api/v1/me/notifications/read', ...options });
+
+/**
+ * Report
+ *
+ * Ask an administrator to look at something.
+ */
+export const report = <ThrowOnError extends boolean = false>(options: Options<ReportData, ThrowOnError>): RequestResult<ReportResponses, ReportErrors, ThrowOnError> => (options.client ?? client).post<ReportResponses, ReportErrors, ThrowOnError>({
+    url: '/api/v1/reports',
+    ...options,
+    headers: {
+        'Content-Type': 'application/json',
+        ...options.headers
+    }
+});
+
+/**
+ * List Own Decisions
+ *
+ * List the decisions about what the person wrote.
+ */
+export const listOwnDecisions = <ThrowOnError extends boolean = false>(options?: Options<ListOwnDecisionsData, ThrowOnError>): RequestResult<ListOwnDecisionsResponses, ListOwnDecisionsErrors, ThrowOnError> => (options?.client ?? client).get<ListOwnDecisionsResponses, ListOwnDecisionsErrors, ThrowOnError>({ url: '/api/v1/me/decisions', ...options });
+
+/**
+ * Appeal
+ *
+ * Answer a decision, once.
+ */
+export const appeal = <ThrowOnError extends boolean = false>(options: Options<AppealData, ThrowOnError>): RequestResult<AppealResponses, AppealErrors, ThrowOnError> => (options.client ?? client).post<AppealResponses, AppealErrors, ThrowOnError>({
+    url: '/api/v1/me/decisions/{action_id}/appeal',
+    ...options,
+    headers: {
+        'Content-Type': 'application/json',
+        ...options.headers
+    }
+});
+
+/**
+ * Open Desk
+ *
+ * Return the reports and appeals that wait, and the latest decisions.
+ */
+export const openModerationDesk = <ThrowOnError extends boolean = false>(options?: Options<OpenModerationDeskData, ThrowOnError>): RequestResult<OpenModerationDeskResponses, OpenModerationDeskErrors, ThrowOnError> => (options?.client ?? client).get<OpenModerationDeskResponses, OpenModerationDeskErrors, ThrowOnError>({ url: '/api/v1/admin/moderation', ...options });
+
+/**
+ * Decide
+ *
+ * Decide about a report.
+ */
+export const decideReport = <ThrowOnError extends boolean = false>(options: Options<DecideReportData, ThrowOnError>): RequestResult<DecideReportResponses, DecideReportErrors, ThrowOnError> => (options.client ?? client).patch<DecideReportResponses, DecideReportErrors, ThrowOnError>({
+    url: '/api/v1/admin/reports/{report_id}',
+    ...options,
+    headers: {
+        'Content-Type': 'application/json',
+        ...options.headers
+    }
+});
+
+/**
+ * Undo
+ *
+ * Show something again, or open an account again.
+ */
+export const undoDecision = <ThrowOnError extends boolean = false>(options: Options<UndoDecisionData, ThrowOnError>): RequestResult<UndoDecisionResponses, UndoDecisionErrors, ThrowOnError> => (options.client ?? client).post<UndoDecisionResponses, UndoDecisionErrors, ThrowOnError>({
+    url: '/api/v1/admin/decisions/{action_id}/undo',
+    ...options,
+    headers: {
+        'Content-Type': 'application/json',
+        ...options.headers
+    }
+});
+
+/**
+ * Answer Appeal
+ *
+ * Accept or refuse an appeal.
+ */
+export const answerAppeal = <ThrowOnError extends boolean = false>(options: Options<AnswerAppealData, ThrowOnError>): RequestResult<AnswerAppealResponses, AnswerAppealErrors, ThrowOnError> => (options.client ?? client).patch<AnswerAppealResponses, AnswerAppealErrors, ThrowOnError>({
+    url: '/api/v1/admin/appeals/{action_id}',
+    ...options,
+    headers: {
+        'Content-Type': 'application/json',
+        ...options.headers
+    }
+});
 
 /**
  * Get Preferences
