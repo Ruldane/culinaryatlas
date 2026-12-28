@@ -1,6 +1,6 @@
 # Phase 1, checkpoint A, 2026-12-28
 
-Scope: slices 1 to 4 of the [Phase 1 plan](../PHASE-1-PLAN.md), features F01 to F04. Status: built, waiting for the owner's design review. Slices 5 to 9 have not started.
+Scope: slices 1 to 4 of the [Phase 1 plan](../PHASE-1-PLAN.md), features F01 to F04. Status: design and features F01 to F04 approved by the owner on 2026-12-28, who then asked for slices 5 to 8.
 
 ## What to review
 

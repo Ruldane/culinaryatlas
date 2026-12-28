@@ -1,6 +1,6 @@
 # Implementation progress
 
-Status: Phase 0 was approved by the owner on 2026-12-28 and merged into main. The [Phase 1 plan](delivery/PHASE-1-PLAN.md) was approved the same day; slices 1 to 4 are built and wait for the owner's design review (checkpoint A, [report](delivery/reports/2026-12-28-phase-1-checkpoint-a.md)).
+Status: Phase 0 was approved by the owner on 2026-12-28 and merged into main. The [Phase 1 plan](delivery/PHASE-1-PLAN.md) was approved the same day; the owner approved the design of slices 1 to 4 at checkpoint A ([report](delivery/reports/2026-12-28-phase-1-checkpoint-a.md)). Slices 5 to 8 are in progress.
 
 ## Phases
 
@@ -15,10 +15,10 @@ Status: Phase 0 was approved by the owner on 2026-12-28 and merged into main. Th
 
 For each feature, check only after implementation, required tests, docs and acceptance review are complete. Add links to test files/reports as work progresses.
 
-- [ ] F01 Account and profile (built): [API tests](../backend/tests/features/accounts), [screen tests](../frontend/src/pages/accounts/accounts.test.tsx), [browser journey](../frontend/tests/e2e/accounts.spec.ts). Awaits the owner's review.
-- [ ] F02 Worldwide cuisine atlas (built): [API tests](../backend/tests/features/catalog/test_search.py), [screen tests](../frontend/src/pages/atlas/atlas.test.tsx), [browser journey](../frontend/tests/e2e/atlas.spec.ts). Awaits the owner's review.
-- [ ] F03 Recipe discovery (built): [API tests](../backend/tests/features/catalog/test_search.py), [screen tests](../frontend/src/pages/recipes/search.test.tsx), [browser journey](../frontend/tests/e2e/atlas.spec.ts). Awaits the owner's review.
-- [ ] F04 Recipe detail/cooking mode (built): [quantity rules](../frontend/src/features/recipes/quantity.test.ts), [recipe screen](../frontend/src/pages/recipes/recipe.test.tsx), [cooking mode](../frontend/src/pages/recipes/cooking.test.tsx), [browser journey](../frontend/tests/e2e/cooking.spec.ts). Awaits the owner's review.
+- [x] F01 Account and profile: [API tests](../backend/tests/features/accounts), [screen tests](../frontend/src/pages/accounts/accounts.test.tsx), [browser journey](../frontend/tests/e2e/accounts.spec.ts).
+- [x] F02 Worldwide cuisine atlas: [API tests](../backend/tests/features/catalog/test_search.py), [screen tests](../frontend/src/pages/atlas/atlas.test.tsx), [browser journey](../frontend/tests/e2e/atlas.spec.ts).
+- [x] F03 Recipe discovery: [API tests](../backend/tests/features/catalog/test_search.py), [screen tests](../frontend/src/pages/recipes/search.test.tsx), [browser journey](../frontend/tests/e2e/atlas.spec.ts).
+- [x] F04 Recipe detail/cooking mode: [quantity rules](../frontend/src/features/recipes/quantity.test.ts), [recipe screen](../frontend/src/pages/recipes/recipe.test.tsx), [cooking mode](../frontend/src/pages/recipes/cooking.test.tsx), [browser journey](../frontend/tests/e2e/cooking.spec.ts).
 - [ ] F05 Recipe creation/publishing
 - [ ] F06 Media
 - [ ] F07 Favorites and collections
