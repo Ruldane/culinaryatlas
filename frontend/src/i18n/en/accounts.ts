@@ -88,7 +88,6 @@ export const accounts = {
   'tokens.revoke': 'Revoke {name}',
   'tokens.revoke.question': 'Stop {name} for good? The program that uses it will be refused.',
   'tokens.revoke.confirm': 'Revoke it',
-  'field.name.invalid': 'Enter a name of 1 to 60 characters.',
   'field.scopes.invalid': 'Choose at least one thing it can do.',
   'problem.too_many_tokens': 'You have 10 tokens. Revoke one first.',
 

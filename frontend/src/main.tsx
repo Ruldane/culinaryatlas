@@ -7,11 +7,14 @@ import { StrictMode } from 'react';
 import { createRoot } from 'react-dom/client';
 import { createBrowserRouter } from 'react-router';
 
-import { App } from '@/app/App';
-import { routes } from '@/app/routes';
+import { loadTexts } from '@/i18n';
 
 const root = document.getElementById('root');
 if (!root) throw new Error('index.html must contain an element with the id "root"');
+
+// The pages read some texts while they load, so the language comes first.
+await loadTexts();
+const [{ App }, { routes }] = await Promise.all([import('@/app/App'), import('@/app/routes')]);
 
 createRoot(root).render(
   <StrictMode>

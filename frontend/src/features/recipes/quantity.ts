@@ -1,4 +1,4 @@
-import { hasMessage, t } from '@/i18n';
+import { formatNumber, hasMessage, t } from '@/i18n';
 import type { IngredientItem } from '@/lib/api';
 
 type Amount = Pick<IngredientItem, 'quantity' | 'quantity_max' | 'unit'>;
@@ -22,7 +22,7 @@ const METRIC = [
 ] as const;
 
 function toPrecision(value: number, digits: number): string {
-  return String(Number(value.toPrecision(digits)));
+  return formatNumber(Number(value.toPrecision(digits)));
 }
 
 /** Weighed or poured: no fraction, and no more precision than a kitchen scale. */
@@ -55,7 +55,7 @@ function convertMetric(values: number[], unit: string): { values: string[]; unit
   const pair = METRIC.find((units) => units.some((name) => name === unit));
   if (!pair) return null;
   const small = values.map((value) => roundMetric(unit === pair[1] ? value * 1000 : value));
-  if (Math.min(...small) < 1000) return { values: small.map(String), unit: pair[0] };
+  if (Math.min(...small) < 1000) return { values: small.map(formatNumber), unit: pair[0] };
   return { values: small.map((value) => toPrecision(value / 1000, 3)), unit: pair[1] };
 }
 
@@ -68,7 +68,7 @@ export function formatQuantity({ quantity, quantity_max, unit }: Amount, factor 
   const metric = unit ? convertMetric(values, unit) : null;
   let texts: string[];
   let shownUnit = unit;
-  if (metric && factor === 1) texts = values.map(String);
+  if (metric && factor === 1) texts = values.map(formatNumber);
   else if (metric) ({ values: texts, unit: shownUnit } = metric);
   else texts = values.map(formatCount);
   const [from = '', to] = texts;

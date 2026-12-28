@@ -20,6 +20,7 @@ test('an unknown address leads back home, from the keyboard', async ({ page }) =
 
 test('the first Tab reaches the link that skips to the content', async ({ page }) => {
   await page.goto('/');
+  await expect(page.getByRole('heading', { level: 1 })).toBeVisible();
   await page.keyboard.press('Tab');
 
   const skip = page.getByRole('link', { name: 'Skip to content' });

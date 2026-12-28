@@ -143,7 +143,6 @@ export const community = {
   'moderation.done.suspended': 'Account closed',
   'moderation.done.undone': 'Decision undone',
   'moderation.done.upheld': 'Decision kept',
-  'field.note.invalid': 'Write between 1 and 1,000 characters.',
 
   'problem.same_person': 'This is your own name.',
   'problem.not_possible': 'This is not possible with this person.',

@@ -104,3 +104,15 @@ How it works, its safety rules and its settings are in [ASSISTANT](../ai/ASSISTA
 - Salt, pepper, oil and sugar, and what the pantry seems to have, go under "Check at home first". Water is never on the list.
 - A plan never changes the pantry. What was bought goes there when the person asks.
 - Suggestions are not personal until the person agrees. They compare countries, ingredients and followed cooks, with a reason for each recipe. No model takes part.
+
+## Photo, languages, measures and voice (F22, F23, F24)
+
+- The photo of a pantry is reduced to its pixels, sent to the model, then deleted. The list of foods goes after one day. Nothing enters the pantry before the person confirms it.
+- A food that the site does not know, or that the model doubts, is not ticked. The site never reads a date or a freshness in a photo.
+- Photos used to measure the model stay out of the repository: they show real kitchens.
+- The interface exists in English and French. English stays the default, whatever the language of the browser. The choice is kept in the browser.
+- One translation for each version and language, shared by all readers. Someone allowed to use the model asks for it.
+- The code refuses a translation with another number of lines or steps, other numbers in the text, or a new link. The original is then shown. Quantities, units and times always come from the original.
+- Emails, the search and the list of known foods stay in English. The French page asks for foods in English.
+- Cups, ounces and pounds become ml and g, and Celsius is added after Fahrenheit. Cups become volumes, never weights, because no density is invented. Spoons stay.
+- Reading aloud and listening are done by the browser. Listening starts after a consent, because some browsers send the sound to their maker. Only a phrase that is exactly a command counts.

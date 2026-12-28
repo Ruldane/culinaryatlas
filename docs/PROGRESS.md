@@ -36,14 +36,15 @@ For each feature, check only after implementation, required tests, docs and acce
 - [ ] F19 Meal planning and shopping, built: [API tests](../backend/tests/features/planning/test_plan.py), [amounts](../backend/tests/unit/test_amounts.py), [screen tests](../frontend/src/pages/planning/planning.test.tsx), [browser journey](../frontend/tests/e2e/planning.spec.ts).
 - [ ] F20 Household preferences, built: [API tests](../backend/tests/features/household/test_preferences.py).
 - [ ] F21 Notifications, built: [API tests](../backend/tests/features/community/test_notifications.py), [screen tests](../frontend/src/pages/community/community.test.tsx), [browser journey](../frontend/tests/e2e/community.spec.ts).
-- [ ] F22 Pantry photo
-- [ ] F23 Localization
-- [ ] F24 Voice cooking
+- [ ] F22 Pantry photo, built with a fake model: [API tests](../backend/tests/features/ai/test_photos.py), [screen tests](../frontend/src/pages/planning/photo.test.tsx), [browser journey](../frontend/tests/e2e/reading.spec.ts).
+- [ ] F23 Localization, built with a fake model: [translation tests](../backend/tests/features/ai/test_translations.py), [languages](../frontend/src/i18n/i18n.test.ts), [measures](../frontend/src/features/recipes/measures.test.ts), [screen tests](../frontend/src/features/reading/reading.test.tsx), [browser journey](../frontend/tests/e2e/reading.spec.ts).
+- [ ] F24 Voice cooking, built with a fake voice: [screen tests](../frontend/src/features/voice/voice.test.tsx), [browser journey](../frontend/tests/e2e/reading.spec.ts).
 - [ ] F25 Recommendations, built: [API tests](../backend/tests/features/planning/test_suggestions.py), [screen tests](../frontend/src/pages/planning/planning.test.tsx), [browser journey](../frontend/tests/e2e/planning.spec.ts).
 - [ ] F26 Product MCP, built: [setup and tools](ai/MCP.md), [server tests](../mcp/tests), [token tests](../backend/tests/features/accounts/test_api_tokens.py), [browser journey](../frontend/tests/e2e/mcp.spec.ts).
 
 ## Latest evidence
 
+- [Phase 4 report](delivery/reports/2026-12-28-phase-4.md): F18 to F20 and F22 to F25, gate evidence and limits.
 - [Phase 3 report](delivery/reports/2026-12-28-phase-3.md): F13 to F17 and F21, gate evidence and limits.
 - [Phase 2 report](delivery/reports/2026-12-28-phase-2.md): F09 to F12 and F26, gate evidence, and what waits for the key.
 - [Phase 1 report](delivery/reports/2026-12-28-phase-1.md): F01 to F08, gate evidence, the real import and its limits.

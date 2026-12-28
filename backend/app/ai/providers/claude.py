@@ -1,12 +1,13 @@
 """Claude, through the official library of Anthropic."""
 
+import base64
 import json
 import logging
 from typing import Any
 
 import anthropic
 import httpx2
-from anthropic.types.beta import BetaMessage
+from anthropic.types.beta import BetaContentBlockParam, BetaMessage
 from pydantic import BaseModel, ValidationError
 
 from app.ai.prompts import read_prompt
@@ -18,6 +19,20 @@ logger = logging.getLogger(__name__)
 FALLBACK = "server-side-fallback-2026-07-01"
 
 
+def _write(data: dict[str, Any], image: bytes | None) -> str | list[BetaContentBlockParam]:
+    text = json.dumps(data, ensure_ascii=False)
+    if image is None:
+        return text
+    encoded = base64.b64encode(image).decode()
+    return [
+        {
+            "type": "image",
+            "source": {"type": "base64", "media_type": "image/webp", "data": encoded},
+        },
+        {"type": "text", "text": text},
+    ]
+
+
 class Claude:
     """Sends the data of one task, and nothing that names the person."""
 
@@ -26,7 +41,7 @@ class Claude:
         self._client = anthropic.Anthropic(api_key=key, http_client=http_client)
 
     def answer[Output: BaseModel](
-        self, task: Task[Output], data: dict[str, Any], seconds: float
+        self, task: Task[Output], data: dict[str, Any], seconds: float, image: bytes | None = None
     ) -> Reply[Output]:
         """Ask once, and once more if the network or the service fails."""
         client = self._client.with_options(timeout=seconds / 2, max_retries=1)
@@ -43,7 +58,7 @@ class Claude:
                         "cache_control": {"type": "ephemeral"},
                     }
                 ],
-                messages=[{"role": "user", "content": json.dumps(data, ensure_ascii=False)}],
+                messages=[{"role": "user", "content": _write(data, image)}],
                 output_config={
                     "effort": task.effort,
                     "format": {"type": "json_schema", "schema": schema},

@@ -51,6 +51,9 @@ class LanguageModel(Protocol):
     name: str
 
     def answer[Output: BaseModel](
-        self, task: Task[Output], data: dict[str, Any], seconds: float
+        self, task: Task[Output], data: dict[str, Any], seconds: float, image: bytes | None = None
     ) -> Reply[Output]:
-        """Return the answer, or raise ModelError before the time is over."""
+        """Read the data, and a WebP image if there is one.
+
+        Return the answer, or raise ModelError before the time is over.
+        """

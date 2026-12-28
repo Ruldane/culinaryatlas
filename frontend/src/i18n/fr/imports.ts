@@ -1,0 +1,35 @@
+import type { imports as en } from '../en/imports';
+
+export const imports: Record<keyof typeof en, string> = {
+  'imports.title': 'Importer des recettes',
+  'imports.text':
+    'Les recettes viennent du Cookbook de Wikibooks, dont la licence permet de les montrer avec leurs crédits. Chacune attend votre validation.',
+  'imports.pages': 'Pages, une par ligne',
+  'imports.pages.hint': 'Un titre comme « Cookbook:Ratatouille », ou son adresse. 50 au maximum.',
+  'imports.country': 'Pays de ces recettes',
+  'imports.submit': 'Importer ces pages',
+  'imports.success': 'Les pages sont en cours de lecture.',
+  'imports.list': 'Pages importées',
+  'imports.empty': 'Pas encore de page.',
+  'imports.read': 'Lire et décider',
+  'imports.status.waiting': 'En lecture',
+  'imports.status.staged': 'Importée',
+  'imports.status.refused': 'Non importée',
+  'imports.status.removed': 'Supprimée et bloquée',
+  'imports.reason.not_found': 'Cette page n’existe pas.',
+  'imports.reason.license': 'La licence du site a changé.',
+  'imports.reason.duplicate': 'La même recette est déjà là sous un autre titre.',
+  'imports.reason.no_ingredients': 'La page n’a pas de liste d’ingrédients.',
+  'imports.reason.no_method': 'La page n’a pas d’étapes.',
+  'imports.reason.no_description': 'La page n’a pas de premiers mots pour présenter le plat.',
+  'imports.reason.incomplete': 'Il manque une chose dont une recette a besoin.',
+  'imports.reason.table': 'La page utilise un tableau, qui ne peut pas être lu sans risque.',
+  'imports.reason.template': 'La page utilise un balisage qui n’est pas compris.',
+  'imports.reason.free_text': 'Des mots entre les ingrédients pourraient en changer le sens.',
+  'imports.reason.too_long': 'La page est trop longue.',
+  'imports.reason.broken': 'La page n’a pas pu être lue.',
+
+  'field.pages.invalid': 'Donnez jusqu’à 50 pages du Cookbook de Wikibooks, une par ligne.',
+  'field.country.invalid': 'Choisissez un pays dans la liste.',
+  'problem.source_not_allowed': 'Seules les pages du Cookbook de Wikibooks peuvent être importées.',
+};

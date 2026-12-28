@@ -83,7 +83,7 @@ A third model, granite-embedding-107m-multilingual, does not run in this server.
 - (Before launch) Product/brand name and final visual identity.
 - (Phase 2) Anthropic budget and key.
 - (Before launch) Opening of registration, production region and hosting.
-- (Phase 3) Exact messaging opt-in policy and retention.
+- (Final review) The messaging policy and the other details in [CHOICES](delivery/CHOICES.md), which were decided alone.
 
 ## ADR template
 

@@ -19,13 +19,15 @@ class Scripted:
     def __init__(self, *answers: dict[str, Any] | ModelError) -> None:
         self._answers = list(answers)
         self.asked: list[tuple[str, dict[str, Any]]] = []
+        self.images: list[bytes | None] = []
 
     def answer[Output: BaseModel](
-        self, task: Task[Output], data: dict[str, Any], seconds: float
+        self, task: Task[Output], data: dict[str, Any], seconds: float, image: bytes | None = None
     ) -> Reply[Output]:
         """Check the shape as the real provider does."""
         assert 0 < seconds <= 120
         self.asked.append((task.name, data))
+        self.images.append(image)
         answer = self._answers.pop(0)
         if isinstance(answer, ModelError):
             raise answer

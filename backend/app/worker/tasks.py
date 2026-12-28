@@ -4,9 +4,12 @@ from typing import Any
 
 from celery import Celery
 
+from app.ai.orchestration.meter import Meter
 from app.ai.orchestration.work import AssistantWork
+from app.ai.photos.service import PhotoWork, purge_photos
 from app.ai.providers import create_model
 from app.ai.retrieval.indexing import EmbeddingWork
+from app.ai.translation.service import TranslationWork
 from app.core.config import Settings
 from app.core.readiness import check_readiness
 from app.infrastructure.dependencies import open_services
@@ -49,7 +52,10 @@ def register_tasks(celery: Celery, settings: Settings) -> None:
             vectors = EmbeddingWork(factory, embedder)
             model, budget = create_model(settings), settings.ai_daily_budget
             assistant = AssistantWork(factory, embedder, model, budget)
-            workers = (emails, media, imports, vectors, assistant)
+            meter = Meter(factory, model, budget)
+            photos = PhotoWork(factory, store, meter)
+            translations = TranslationWork(factory, meter)
+            workers = (emails, media, imports, vectors, assistant, photos, translations)
             process_outbox(factory, {k: do for w in workers for k, do in w.handlers().items()})
 
     @celery.task(name=PURGE_ACCOUNTS, shared=False, ignore_result=True)
@@ -60,6 +66,7 @@ def register_tasks(celery: Celery, settings: Settings) -> None:
 
     @celery.task(name=PURGE_MEDIA, shared=False, ignore_result=True)
     def purge_media() -> None:
-        """Forget the photos that no recipe uses."""
+        """Forget the photos that no recipe uses, and those of the pantries."""
         with open_sessions(settings) as factory, factory.begin() as db:
             purge_unused(db)
+            purge_photos(db, FileStore(settings))

@@ -13,7 +13,7 @@ Use UUID primary keys for domain objects, UTC timestamps, foreign keys, transact
 | invitations | token_hash, role, created_by, expiry, used_at, used_by; one link opens one account |
 | outbox | kind, payload, attempts, available_at, failed_at, last_error; written with the change it follows |
 | api_tokens | token_hash, user_id, name, scopes, expiry, last_used_at; revoking deletes the row |
-| user_preferences | user_id, household_size, excluded_groups, excluded_foods, appliances; the language comes later |
+| user_preferences | user_id, household_size, excluded_groups, excluded_foods, appliances; the language and the measures are kept by the browser |
 | follows | follower_id, followed_id unique pair, never oneself |
 | blocks | blocker_id, blocked_id unique pair; acts in both directions |
 | community_settings | user_id, messages_from (nobody, followers); no row means nobody |
@@ -64,6 +64,8 @@ Draft changes must not silently overwrite a published version. Publishing is tra
 | assistant_threads | user_id, title, timestamps; distinct from private-message conversations |
 | ai_runs | thread_id, user_id, request_key, kind, question, options, parent_version_id, status, stage, checked result, error, saved_recipe_id |
 | ai_calls | run_id, task, model, prompt version, outcome, tokens, cost, latency; no text, and kept without its run when the conversation is deleted, for the budget |
+| pantry_photos | user_id, status, foods (JSON), error; the file goes once it is read, the row after one day |
+| recipe_translations | version_id and language, unique together; status, content (JSON), error; a new version of a recipe starts without translation |
 | outbox | event type, resource IDs, payload, status, attempts; covers indexing, notifications and deletion cleanup |
 
 Do not retain raw third-party page text if rights do not permit it. Use versioned embeddings or separate index generations when model dimensions change; never mix incompatible models in one similarity calculation.

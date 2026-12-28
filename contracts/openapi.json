@@ -1059,6 +1059,116 @@
         }
       }
     },
+    "/api/v1/recipes/{slug}/translations/{language}": {
+      "get": {
+        "tags": [
+          "catalog"
+        ],
+        "summary": "Get Translation",
+        "description": "Return the translation of the recipe as it is today.",
+        "operationId": "getTranslation",
+        "parameters": [
+          {
+            "name": "language",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "enum": [
+                "en",
+                "fr"
+              ],
+              "type": "string",
+              "title": "Language"
+            }
+          },
+          {
+            "name": "slug",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "title": "Slug"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Translation"
+                }
+              }
+            }
+          },
+          "4XX": {
+            "description": "The request was refused",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "tags": [
+          "catalog"
+        ],
+        "summary": "Request Translation",
+        "description": "Ask for a translation. It is made once, for everyone.",
+        "operationId": "requestTranslation",
+        "parameters": [
+          {
+            "name": "language",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "enum": [
+                "en",
+                "fr"
+              ],
+              "type": "string",
+              "title": "Language"
+            }
+          },
+          {
+            "name": "slug",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "title": "Slug"
+            }
+          }
+        ],
+        "responses": {
+          "202": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Translation"
+                }
+              }
+            }
+          },
+          "4XX": {
+            "description": "The request was refused",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
     "/api/v1/assistant/runs": {
       "post": {
         "tags": [
@@ -1342,6 +1452,93 @@
         "responses": {
           "204": {
             "description": "Successful Response"
+          },
+          "4XX": {
+            "description": "The request was refused",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/assistant/ingredient-images": {
+      "post": {
+        "tags": [
+          "assistant"
+        ],
+        "summary": "Read Food Photo",
+        "description": "Receive a photo as the body of the request. It is deleted once it has been read.",
+        "operationId": "readFoodPhoto",
+        "requestBody": {
+          "content": {
+            "application/octet-stream": {
+              "schema": {
+                "type": "string",
+                "format": "binary"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "202": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/FoodPhoto"
+                }
+              }
+            }
+          },
+          "4XX": {
+            "description": "The request was refused",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/assistant/ingredient-images/{photo_id}": {
+      "get": {
+        "tags": [
+          "assistant"
+        ],
+        "summary": "Get Food Photo",
+        "description": "Return what was seen, for the person to correct.",
+        "operationId": "getFoodPhoto",
+        "parameters": [
+          {
+            "name": "photo_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "uuid",
+              "title": "Photo Id"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/FoodPhoto"
+                }
+              }
+            }
           },
           "4XX": {
             "description": "The request was refused",
@@ -6327,6 +6524,96 @@
         "title": "FoodGroup",
         "description": "The 14 allergens that the European Union asks to declare, then other groups."
       },
+      "FoodPhoto": {
+        "properties": {
+          "id": {
+            "type": "string",
+            "format": "uuid",
+            "title": "Id"
+          },
+          "status": {
+            "type": "string",
+            "enum": [
+              "queued",
+              "running",
+              "succeeded",
+              "failed"
+            ],
+            "title": "Status"
+          },
+          "foods": {
+            "items": {
+              "$ref": "#/components/schemas/FoundFood"
+            },
+            "type": "array",
+            "title": "Foods"
+          },
+          "error": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Error"
+          }
+        },
+        "type": "object",
+        "required": [
+          "id",
+          "status",
+          "foods",
+          "error"
+        ],
+        "title": "FoodPhoto",
+        "description": "A photo being read. Ask again until `status` is final."
+      },
+      "FoundFood": {
+        "properties": {
+          "name": {
+            "type": "string",
+            "title": "Name"
+          },
+          "quantity": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Quantity"
+          },
+          "unit": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Unit"
+          },
+          "sure": {
+            "type": "boolean",
+            "title": "Sure",
+            "description": "False: ask the person before anything else."
+          }
+        },
+        "type": "object",
+        "required": [
+          "name",
+          "quantity",
+          "unit",
+          "sure"
+        ],
+        "title": "FoundFood",
+        "description": "What a model believes it saw."
+      },
       "Health": {
         "properties": {
           "status": {
@@ -7884,11 +8171,17 @@
             },
             "type": "array",
             "title": "Items"
+          },
+          "reads_photos": {
+            "type": "boolean",
+            "title": "Reads Photos",
+            "description": "True: a model may read a photo for this person."
           }
         },
         "type": "object",
         "required": [
-          "items"
+          "items",
+          "reads_photos"
         ],
         "title": "Pantry",
         "description": "What is at home, what must be used first at the top."
@@ -9848,6 +10141,115 @@
         ],
         "title": "TokenRequest",
         "description": "What the token is for, what it opens, and for how long."
+      },
+      "TranslatedLine": {
+        "properties": {
+          "name": {
+            "type": "string",
+            "title": "Name"
+          },
+          "note": {
+            "type": "string",
+            "title": "Note"
+          },
+          "section": {
+            "type": "string",
+            "title": "Section"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "name",
+          "note",
+          "section"
+        ],
+        "title": "TranslatedLine",
+        "description": "One line of the list. Its quantity is not here: it does not change."
+      },
+      "TranslatedRecipe": {
+        "properties": {
+          "title": {
+            "type": "string",
+            "title": "Title"
+          },
+          "description": {
+            "type": "string",
+            "title": "Description"
+          },
+          "ingredients": {
+            "items": {
+              "$ref": "#/components/schemas/TranslatedLine"
+            },
+            "type": "array",
+            "title": "Ingredients"
+          },
+          "steps": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Steps"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "title",
+          "description",
+          "ingredients",
+          "steps"
+        ],
+        "title": "TranslatedRecipe",
+        "description": "The texts of a recipe in another language."
+      },
+      "Translation": {
+        "properties": {
+          "status": {
+            "type": "string",
+            "enum": [
+              "none",
+              "queued",
+              "running",
+              "succeeded",
+              "failed"
+            ],
+            "title": "Status"
+          },
+          "error": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Error"
+          },
+          "content": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/TranslatedRecipe"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "may_ask": {
+            "type": "boolean",
+            "title": "May Ask",
+            "description": "True: this person can ask for the translation."
+          }
+        },
+        "type": "object",
+        "required": [
+          "status",
+          "may_ask"
+        ],
+        "title": "Translation",
+        "description": "What a model wrote. The original always stays the reference."
       },
       "Unread": {
         "properties": {

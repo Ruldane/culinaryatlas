@@ -26,6 +26,13 @@ Without a key, above the budget, or when the model fails or declines, the person
 - No country and no claim of tradition for a new recipe. An adaptation keeps the places, the credits and the license of the original, and links to it.
 - The fields, the exclusions in the list and in the steps, the time and the servings are checked by code.
 
+## Two other uses of the model
+
+They have their own page, one call each, and the same budget, key and `AI_OPEN_TO`.
+
+- **Photo of a pantry:** names foods, for a person who checks each line. `python -m app.manage evaluate-photos <folder>` measures it on your own photos.
+- **Translation of a recipe:** the code compares it with the original before anyone reads it.
+
 ## Safety rules
 
 [safety.py](../../backend/app/ai/safety.py) holds them. They read words, and no model can remove them.

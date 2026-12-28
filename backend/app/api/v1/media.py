@@ -23,7 +23,7 @@ class MediaState(BaseModel):
     status: Literal["processing", "ready", "refused"]
 
 
-async def _read_file(user: CurrentUser, request: Request, limiter: Limiter) -> bytes:
+async def read_file(user: CurrentUser, request: Request, limiter: Limiter) -> bytes:
     """Read the file of a signed-in person, and stop as soon as it is too long."""
     limiter.hit("upload", str(user.id), limit=40, seconds=3600)
     content = bytearray()
@@ -42,7 +42,7 @@ FILE = {
 
 @router.post("", operation_id="uploadPhoto", status_code=202, openapi_extra={"requestBody": FILE})
 def upload_photo(
-    user: CurrentUser, content: Annotated[bytes, Depends(_read_file)], db: Db, store: Store
+    user: CurrentUser, content: Annotated[bytes, Depends(read_file)], db: Db, store: Store
 ) -> MediaState:
     """Receive a photo as the body of the request. Its copies are prepared afterwards."""
     return MediaState.model_validate(service.receive(db, store, content, user.id))

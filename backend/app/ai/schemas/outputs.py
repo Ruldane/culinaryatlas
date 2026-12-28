@@ -72,3 +72,35 @@ class WrittenRecipe(_Output):
     leaves_out_groups: list[FoodGroup]
     leaves_out_foods: Annotated[list[str], Field(max_length=30)]
     changes: Annotated[list[Annotated[str, Field(max_length=400)]], Field(max_length=30)]
+
+
+class SeenFood(_Output):
+    """A food in a photo."""
+
+    name: Annotated[str, Field(min_length=1, max_length=60)]
+    quantity: Annotated[float, Field(gt=0, le=100_000)] | None
+    unit: Unit | None
+    sure: bool
+
+
+class SeenFoods(_Output):
+    """The foods of a photo."""
+
+    foods: Annotated[list[SeenFood], Field(max_length=50)]
+
+
+class TranslatedLine(_Output):
+    """One line of the list. Its quantity is not here: it does not change."""
+
+    name: str
+    note: str
+    section: str
+
+
+class TranslatedRecipe(_Output):
+    """The texts of a recipe in another language."""
+
+    title: str
+    description: str
+    ingredients: list[TranslatedLine]
+    steps: list[str]

@@ -11,9 +11,9 @@ from app.ai.orchestration import service
 from app.ai.orchestration.models import AiRun, AssistantThread
 from app.ai.orchestration.reading import RunAnswer, read_answer
 from app.api.v1.dependencies import AppSettings, CurrentUser, Db, Limiter
+from app.api.v1.model_access import may_use_model
 from app.api.v1.token_access import AssistantUser
-from app.core.config import Settings
-from app.modules.accounts.models import Role, User
+from app.modules.accounts.models import User
 from app.modules.household.models import Appliance
 
 router = APIRouter(prefix="/assistant", tags=["assistant"])
@@ -80,12 +80,6 @@ class SavedRecipe(BaseModel):
     recipe_id: UUID
 
 
-def _may_write(settings: Settings, user: User) -> bool:
-    if not settings.anthropic_api_key.get_secret_value():
-        return False
-    return settings.ai_open_to == "everyone" or user.role == Role.ADMINISTRATOR
-
-
 def _describe(db: Db, user: User, run: AiRun) -> Run:
     values = {name: getattr(run, name) for name in Run.model_fields if name != "answer"}
     return Run.model_validate(values | {"answer": read_answer(db, user, run)})
@@ -108,7 +102,7 @@ def start_run(
         user,
         key=idempotency_key,
         question=body.question,
-        may_write=_may_write(settings, user),
+        may_write=may_use_model(settings, user),
         thread_id=body.thread_id,
         slug=body.recipe,
         options=options,
@@ -144,7 +138,7 @@ def save_recipe(run_id: UUID, user: CurrentUser, db: Db) -> SavedRecipe:
 def list_threads(user: CurrentUser, db: Db, settings: AppSettings) -> ThreadList:
     """List the conversations, the latest first."""
     threads = [Thread.model_validate(thread) for thread in service.list_threads(db, user)]
-    return ThreadList(items=threads, writes=_may_write(settings, user))
+    return ThreadList(items=threads, writes=may_use_model(settings, user))
 
 
 @router.get("/threads/{thread_id}", operation_id="getThread")

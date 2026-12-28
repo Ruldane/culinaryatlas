@@ -80,18 +80,18 @@
   font-weight: 650;
 }
 
-.line [data-date='over'],
-.line [data-date='soon'] {
+.lines [data-date='over'],
+.lines [data-date='soon'] {
   padding: 0 var(--space-2);
   border-radius: var(--radius-control);
   color: var(--color-ink);
 }
 
-.line [data-date='soon'] {
+.lines [data-date='soon'] {
   background: var(--color-warm);
 }
 
-.line [data-date='over'] {
+.lines [data-date='over'] {
   border: 2px solid var(--color-accent);
 }
 
@@ -212,4 +212,21 @@
   .days > li {
     grid-template-columns: 12rem 1fr;
   }
+}
+
+.file {
+  max-inline-size: 100%;
+  font: inherit;
+}
+
+.file::file-selector-button {
+  min-block-size: 2.75rem;
+  margin-inline-end: var(--space-3);
+  padding: var(--space-2) var(--space-5);
+  border: 0;
+  border-radius: var(--radius-control);
+  background: var(--color-ink);
+  color: var(--color-background);
+  font: inherit;
+  cursor: pointer;
 }

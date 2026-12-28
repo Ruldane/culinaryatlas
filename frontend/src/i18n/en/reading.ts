@@ -1,0 +1,61 @@
+/** Texts about reading a recipe in another way: language, measures, voice, photo of a pantry. */
+export const reading = {
+  'language.label': 'Language',
+
+  'translate.ask': 'Translate this recipe',
+  'translate.waiting': 'An AI is translating. This can take a minute.',
+  'translate.done': 'Translated by an AI. Quantities and times come from the original.',
+  'translate.original': 'Show the original',
+  'translate.translated': 'Show the translation',
+  'translate.failed': 'The translation did not pass our checks, or the AI did not answer.',
+  'translate.again': 'Try again',
+  'translate.none': 'This recipe has no translation yet. Here is the original.',
+
+  'measures.metric': 'Convert to grams, millilitres and °C',
+
+  'voice.read': 'Read the steps aloud',
+  'voice.read.none': 'This browser cannot read aloud.',
+  'voice.listen': 'Listen to my voice',
+  'voice.listen.question':
+    'Your browser may send what it hears to the company that makes it, to turn it into words. This site receives no sound and keeps none. Say “next”, “back”, “repeat” or “stop”. Listening ends when you leave this page.',
+  'voice.listen.confirm': 'Start listening',
+  'voice.listen.stop': 'Stop listening',
+  'voice.listen.none': 'This browser cannot listen. The buttons do the same.',
+  'voice.listening': 'Listening. Say “next”, “back”, “repeat” or “stop”.',
+  'voice.heard': 'Heard: {words}',
+  'voice.error.not_allowed': 'The microphone is not allowed. The buttons do the same.',
+  'voice.error.failed': 'Listening stopped working. The buttons do the same.',
+  'voice.commands.next': 'next, next step, continue, forward',
+  'voice.commands.back': 'back, go back, previous, previous step',
+  'voice.commands.repeat': 'repeat, repeat that, again, say it again',
+  'voice.commands.stop': 'stop, stop listening, quiet',
+
+  'shelf.link': 'Add from a photo',
+  'shelf.title': 'Add from a photo',
+  'shelf.text':
+    'Take a photo of your shelves or of your shopping. An AI names the foods that it recognizes, and you check every line. Nothing is added before you say so.',
+  'shelf.privacy':
+    'The photo is sent to the service that runs the AI, without its place and date, then deleted from this site. Leave out faces, letters and medicines.',
+  'shelf.choose': 'Choose or take a photo',
+  'shelf.reading': 'Reading the photo. This can take a minute.',
+  'shelf.found': 'Is this right?',
+  'shelf.found.text':
+    'The AI can be wrong, and it cannot see whether food is still good. Correct the names, and untick what should not be added.',
+  'shelf.sure': 'Add {name}',
+  'shelf.name': 'Name',
+  'shelf.unsure': 'Not sure',
+  'shelf.nothing': 'The AI recognized no food in this photo.',
+  'shelf.submit': 'Add what is ticked',
+  'shelf.again': 'Use another photo',
+  'shelf.failed': 'This photo could not be read',
+  'shelf.manual': 'Add by hand instead',
+  'shelf.tick': 'Tick at least one line.',
+  'shelf.off': 'Photos are not open to you yet. You can add everything by hand.',
+  'problem.model_off': 'The AI is not open to you yet.',
+  'problem.model_unavailable': 'The AI does not answer now. Try again in a few minutes.',
+  'problem.model_refused': 'The AI declined this photo.',
+  'problem.model_invalid': 'The AI gave an answer that we could not use. Try again.',
+  'problem.budget_spent': 'The AI has done all it can for today. Come back tomorrow.',
+  'problem.interrupted': 'Something stopped this request. Try again.',
+  'problem.image_broken': 'This photo is damaged. Choose another one.',
+} as const;

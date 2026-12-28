@@ -22,7 +22,7 @@ def _add(person: Browser, *items: dict[str, Any]) -> list[dict[str, Any]]:
 
 def test_items_are_added_changed_and_removed(join: Join) -> None:
     ada = join()
-    assert ada.get(ITEMS).json() == {"items": []}
+    assert ada.get(ITEMS).json()["items"] == []
 
     late = str(TODAY + timedelta(days=30))
     soon = str(TODAY + timedelta(days=2))
@@ -87,7 +87,7 @@ def test_a_pantry_is_private(join: Join, browser: Browser) -> None:
     [milk] = _add(join("ada"), {"name": "Milk"})
     bob = join("bob")
 
-    assert bob.get(ITEMS).json() == {"items": []}
+    assert bob.get(ITEMS).json()["items"] == []
     assert bob.patch(f"{ITEMS}/{milk['id']}", {"name": "Water"}).status_code == 404
     assert bob.delete(f"{ITEMS}/{milk['id']}").status_code == 404
     assert browser.get(ITEMS).status_code == 401

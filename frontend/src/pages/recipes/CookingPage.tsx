@@ -9,11 +9,13 @@ import { StepTimer } from '@/features/cooking/StepTimer';
 import { TimerBar } from '@/features/cooking/TimerBar';
 import { useTimers } from '@/features/cooking/useTimers';
 import { useWakeLock } from '@/features/cooking/useWakeLock';
+import { useReading } from '@/features/reading/useReading';
 import { IngredientList } from '@/features/recipes/IngredientList';
 import { useScale } from '@/features/recipes/scaling';
 import { useRecipe } from '@/features/recipes/useRecipe';
 import { RecipePlate } from '@/features/recipes/RecipePlate';
-import { t } from '@/i18n';
+import { VoiceControls } from '@/features/voice/VoiceControls';
+import { language, t } from '@/i18n';
 import type { RecipeDetail } from '@/lib/api';
 
 import styles from './CookingPage.module.css';
@@ -44,7 +46,8 @@ export function CookingPage() {
   );
 }
 
-function Cooking({ recipe }: { recipe: RecipeDetail }) {
+function Cooking({ recipe: original }: { recipe: RecipeDetail }) {
+  const { recipe, textLanguage } = useReading(original);
   const count = recipe.steps.length;
   const { step, move, open } = useStep(count);
   const { factor, search } = useScale(recipe.servings);
@@ -56,12 +59,12 @@ function Cooking({ recipe }: { recipe: RecipeDetail }) {
       <PageTitle>{recipe.title}</PageTitle>
       <header className={styles.header}>
         <Link to={{ pathname: `/recipes/${recipe.slug}`, search }}>{t('cook.leave')}</Link>
-        <h1>{recipe.title}</h1>
+        <h1 lang={textLanguage}>{recipe.title}</h1>
       </header>
       <TimerBar {...timers} current={step} onOpen={open} />
       <details className={styles.ingredients}>
         <summary>{t('cook.ingredients')}</summary>
-        <IngredientList items={recipe.ingredients} factor={factor} />
+        <IngredientList lang={textLanguage} items={recipe.ingredients} factor={factor} />
       </details>
       <section className={styles.stage}>
         <div aria-live="polite" className={styles.step}>
@@ -71,7 +74,7 @@ function Cooking({ recipe }: { recipe: RecipeDetail }) {
                 <span aria-hidden="true">{step}</span>
                 <span className="visually-hidden">{t('cook.step', { step, count })}</span>
               </h2>
-              <p>{current.instruction}</p>
+              <p lang={textLanguage}>{current.instruction}</p>
             </>
           ) : (
             <>
@@ -113,6 +116,11 @@ function Cooking({ recipe }: { recipe: RecipeDetail }) {
           </Link>
         )}
       </nav>
+      <VoiceControls
+        text={current?.instruction ?? t('cook.done.text')}
+        lang={current ? textLanguage : language}
+        onMove={move}
+      />
       <p className={styles.help}>
         {t('cook.keys')} {awake && t('cook.awake')}
       </p>

@@ -14,6 +14,7 @@ from app.api.v1 import (
     messages,
     moderation,
     pantry,
+    photos,
     planning,
     profiles,
     recipes,
@@ -21,6 +22,7 @@ from app.api.v1 import (
     studio,
     suggestions,
     tokens,
+    translations,
 )
 from app.api.v1.dependencies import check_origin
 from app.core.errors import ErrorResponse
@@ -35,7 +37,9 @@ router.include_router(profiles.router)
 router.include_router(tokens.router)
 router.include_router(admin.router)
 router.include_router(recipes.router)
+router.include_router(translations.router)
 router.include_router(assistant.router)
+router.include_router(photos.router)
 router.include_router(community.router)
 router.include_router(messages.router)
 router.include_router(moderation.router)

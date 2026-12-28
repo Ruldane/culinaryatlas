@@ -794,6 +794,56 @@ export type FeedItem = {
 export type FoodGroup = 'gluten' | 'crustaceans' | 'eggs' | 'fish' | 'peanuts' | 'soy' | 'milk' | 'nuts' | 'celery' | 'mustard' | 'sesame' | 'sulphites' | 'lupin' | 'molluscs' | 'meat' | 'pork' | 'alcohol' | 'honey';
 
 /**
+ * FoodPhoto
+ *
+ * A photo being read. Ask again until `status` is final.
+ */
+export type FoodPhoto = {
+    /**
+     * Id
+     */
+    id: string;
+    /**
+     * Status
+     */
+    status: 'queued' | 'running' | 'succeeded' | 'failed';
+    /**
+     * Foods
+     */
+    foods: Array<FoundFood>;
+    /**
+     * Error
+     */
+    error: string | null;
+};
+
+/**
+ * FoundFood
+ *
+ * What a model believes it saw.
+ */
+export type FoundFood = {
+    /**
+     * Name
+     */
+    name: string;
+    /**
+     * Quantity
+     */
+    quantity: string | null;
+    /**
+     * Unit
+     */
+    unit: string | null;
+    /**
+     * Sure
+     *
+     * False: ask the person before anything else.
+     */
+    sure: boolean;
+};
+
+/**
  * Health
  *
  * The process is alive.
@@ -1703,6 +1753,12 @@ export type Pantry = {
      * Items
      */
     items: Array<PantryEntry>;
+    /**
+     * Reads Photos
+     *
+     * True: a model may read a photo for this person.
+     */
+    reads_photos: boolean;
 };
 
 /**
@@ -2792,6 +2848,73 @@ export type TokenRequest = {
 };
 
 /**
+ * TranslatedLine
+ *
+ * One line of the list. Its quantity is not here: it does not change.
+ */
+export type TranslatedLine = {
+    /**
+     * Name
+     */
+    name: string;
+    /**
+     * Note
+     */
+    note: string;
+    /**
+     * Section
+     */
+    section: string;
+};
+
+/**
+ * TranslatedRecipe
+ *
+ * The texts of a recipe in another language.
+ */
+export type TranslatedRecipe = {
+    /**
+     * Title
+     */
+    title: string;
+    /**
+     * Description
+     */
+    description: string;
+    /**
+     * Ingredients
+     */
+    ingredients: Array<TranslatedLine>;
+    /**
+     * Steps
+     */
+    steps: Array<string>;
+};
+
+/**
+ * Translation
+ *
+ * What a model wrote. The original always stays the reference.
+ */
+export type Translation = {
+    /**
+     * Status
+     */
+    status: 'none' | 'queued' | 'running' | 'succeeded' | 'failed';
+    /**
+     * Error
+     */
+    error?: string | null;
+    content?: TranslatedRecipe | null;
+    /**
+     * May Ask
+     *
+     * True: this person can ask for the translation.
+     */
+    may_ask: boolean;
+};
+
+/**
  * Unread
  *
  * How many notifications wait.
@@ -3814,6 +3937,74 @@ export type ListIngredientsResponses = {
 
 export type ListIngredientsResponse = ListIngredientsResponses[keyof ListIngredientsResponses];
 
+export type GetTranslationData = {
+    body?: never;
+    path: {
+        /**
+         * Language
+         */
+        language: 'en' | 'fr';
+        /**
+         * Slug
+         */
+        slug: string;
+    };
+    query?: never;
+    url: '/api/v1/recipes/{slug}/translations/{language}';
+};
+
+export type GetTranslationErrors = {
+    /**
+     * The request was refused
+     */
+    '4XX': ErrorResponse;
+};
+
+export type GetTranslationError = GetTranslationErrors[keyof GetTranslationErrors];
+
+export type GetTranslationResponses = {
+    /**
+     * Successful Response
+     */
+    200: Translation;
+};
+
+export type GetTranslationResponse = GetTranslationResponses[keyof GetTranslationResponses];
+
+export type RequestTranslationData = {
+    body?: never;
+    path: {
+        /**
+         * Language
+         */
+        language: 'en' | 'fr';
+        /**
+         * Slug
+         */
+        slug: string;
+    };
+    query?: never;
+    url: '/api/v1/recipes/{slug}/translations/{language}';
+};
+
+export type RequestTranslationErrors = {
+    /**
+     * The request was refused
+     */
+    '4XX': ErrorResponse;
+};
+
+export type RequestTranslationError = RequestTranslationErrors[keyof RequestTranslationErrors];
+
+export type RequestTranslationResponses = {
+    /**
+     * Successful Response
+     */
+    202: Translation;
+};
+
+export type RequestTranslationResponse = RequestTranslationResponses[keyof RequestTranslationResponses];
+
 export type StartRunData = {
     body: RunRequest;
     headers: {
@@ -4019,6 +4210,61 @@ export type GetThreadResponses = {
 };
 
 export type GetThreadResponse = GetThreadResponses[keyof GetThreadResponses];
+
+export type ReadFoodPhotoData = {
+    body: Blob | File;
+    path?: never;
+    query?: never;
+    url: '/api/v1/assistant/ingredient-images';
+};
+
+export type ReadFoodPhotoErrors = {
+    /**
+     * The request was refused
+     */
+    '4XX': ErrorResponse;
+};
+
+export type ReadFoodPhotoError = ReadFoodPhotoErrors[keyof ReadFoodPhotoErrors];
+
+export type ReadFoodPhotoResponses = {
+    /**
+     * Successful Response
+     */
+    202: FoodPhoto;
+};
+
+export type ReadFoodPhotoResponse = ReadFoodPhotoResponses[keyof ReadFoodPhotoResponses];
+
+export type GetFoodPhotoData = {
+    body?: never;
+    path: {
+        /**
+         * Photo Id
+         */
+        photo_id: string;
+    };
+    query?: never;
+    url: '/api/v1/assistant/ingredient-images/{photo_id}';
+};
+
+export type GetFoodPhotoErrors = {
+    /**
+     * The request was refused
+     */
+    '4XX': ErrorResponse;
+};
+
+export type GetFoodPhotoError = GetFoodPhotoErrors[keyof GetFoodPhotoErrors];
+
+export type GetFoodPhotoResponses = {
+    /**
+     * Successful Response
+     */
+    200: FoodPhoto;
+};
+
+export type GetFoodPhotoResponse = GetFoodPhotoResponses[keyof GetFoodPhotoResponses];
 
 export type GetRelationData = {
     body?: never;

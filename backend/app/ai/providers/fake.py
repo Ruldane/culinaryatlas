@@ -14,10 +14,10 @@ class FakeModel:
     name = "fake"
 
     def answer[Output: BaseModel](
-        self, task: Task[Output], data: dict[str, Any], seconds: float
+        self, task: Task[Output], data: dict[str, Any], seconds: float, image: bytes | None = None
     ) -> Reply[Output]:
         """Build an answer that depends only on the data."""
-        del seconds
+        del seconds, image
         values = getattr(self, f"_{task.name}")(data)
         usage = Usage(self.name, input_tokens=100, output_tokens=50)
         return Reply(task.output.model_validate(values), usage)
@@ -58,6 +58,28 @@ class FakeModel:
             f"{data['recipe']['title']}, adapted", ["rice", "carrot"], data["servings"] or 2
         )
         return written | {"changes": ["Rice replaces the main ingredient, for the same bite."]}
+
+    def _see(self, _: dict[str, Any]) -> dict[str, Any]:
+        return {
+            "foods": [
+                {"name": "egg", "quantity": 6, "unit": None, "sure": True},
+                {"name": "potato", "quantity": None, "unit": None, "sure": True},
+                {"name": "cream", "quantity": None, "unit": None, "sure": False},
+            ]
+        }
+
+    def _translate(self, data: dict[str, Any]) -> dict[str, Any]:
+        def mark(text: str) -> str:
+            return f"{data['language']}: {text}" if text else ""
+
+        return {
+            "title": mark(data["title"]),
+            "description": mark(data["description"]),
+            "ingredients": [
+                {name: mark(text) for name, text in line.items()} for line in data["ingredients"]
+            ],
+            "steps": [mark(step) for step in data["steps"]],
+        }
 
     def _recipe(self, title: str, foods: list[str], servings: int) -> dict[str, Any]:
         return {

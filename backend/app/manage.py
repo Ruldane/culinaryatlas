@@ -1,9 +1,12 @@
 """Commands for the operator: `python -m app.manage --help`."""
 
 import argparse
+from pathlib import Path
 
 from app.ai.evaluation.assistant_quality import evaluate_assistant
+from app.ai.evaluation.photo_quality import evaluate_photos
 from app.ai.evaluation.search_quality import evaluate_search
+from app.ai.orchestration.meter import Meter
 from app.ai.providers import create_model
 from app.core.config import Settings
 from app.infrastructure.embeddings import create_embedder
@@ -35,6 +38,8 @@ def main() -> None:
     commands.add_parser("load-samples", help="add the sample recipes, never in production")
     commands.add_parser("reindex", help="rebuild the search index of the recipes")
     commands.add_parser("evaluate-assistant", help="try the assistant, for about one dollar")
+    command = commands.add_parser("evaluate-photos", help="read photos whose foods are known")
+    command.add_argument("folder", type=Path, help="photo.jpg next to photo.txt, one food a line")
     commands.add_parser("evaluate-search", help="measure the search on known questions")
     command = commands.add_parser("import-recipes", help="ask for pages of the approved cookbook")
     command.add_argument("--country", required=True, help="two letters, such as FR")
@@ -59,6 +64,13 @@ def main() -> None:
             raise SystemExit("Set ANTHROPIC_API_KEY first.")
         with open_sessions(settings) as factory:
             print(evaluate_assistant(factory, create_embedder(settings), model))
+        return
+    if options.command == "evaluate-photos":
+        model = create_model(settings)
+        if model is None:
+            raise SystemExit("Set ANTHROPIC_API_KEY first.")
+        with open_sessions(settings) as factory:
+            print(evaluate_photos(Meter(factory, model, settings.ai_daily_budget), options.folder))
         return
     if options.command == "evaluate-search":
         with open_sessions(settings) as factory:

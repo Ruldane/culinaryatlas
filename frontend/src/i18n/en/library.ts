@@ -19,7 +19,6 @@ export const library = {
   'keep.collections': 'Collections',
   'keep.name': 'Name of the collection',
   'keep.create': 'Create and add',
-  'field.name.invalid': 'Choose a name of 1 to 80 characters that you do not use yet.',
 
   'saved.title': 'Saved recipes',
   'saved.collections': 'Collections',

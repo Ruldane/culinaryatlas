@@ -1,5 +1,6 @@
 import { useMutation, useQuery } from '@tanstack/react-query';
 import { useState } from 'react';
+import { Link } from 'react-router';
 
 import { Field } from '@/components/forms/Field';
 import { Form } from '@/components/forms/Form';
@@ -34,14 +35,18 @@ export function PantryPage() {
 }
 
 function Pantry() {
-  const { data: items, error } = usePantry();
+  const { data: pantry, error } = usePantry();
+  const items = pantry?.items;
   const refresh = useRefreshPlanning();
   // A new form after each item, with the first field ready for the next one.
   const [added, setAdded] = useState(0);
   return (
     <div className={styles.page}>
       <PageTitle>{t('pantry.title')}</PageTitle>
-      <h1>{t('pantry.title')}</h1>
+      <header>
+        <h1>{t('pantry.title')}</h1>
+        {pantry?.reads_photos && <Link to="/pantry/photo">{t('shelf.link')}</Link>}
+      </header>
       <div className={styles.label}>
         <Form
           key={added}

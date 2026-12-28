@@ -39,12 +39,17 @@ def _copy(folder: str, size: str) -> str:
     return f"photos/{folder}/{size}.webp"
 
 
-def receive(db: Session, store: FileStore, content: bytes, owner_id: UUID | None) -> MediaAsset:
-    """Keep a file that looks like a photo, and ask the worker to prepare it."""
+def check_photo(content: bytes) -> None:
+    """Refuse a file that is not a photo, before it is kept."""
     try:
         check_image(content)
     except ImageRefusedError as refused:
         raise ApiError(422, str(refused), _REFUSALS[str(refused)]) from refused
+
+
+def receive(db: Session, store: FileStore, content: bytes, owner_id: UUID | None) -> MediaAsset:
+    """Keep a file that looks like a photo, and ask the worker to prepare it."""
+    check_photo(content)
     asset = MediaAsset(
         owner_id=owner_id, folder=secrets.token_hex(16), status=MediaStatus.PROCESSING
     )

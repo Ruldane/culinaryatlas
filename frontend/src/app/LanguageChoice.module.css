@@ -1,0 +1,21 @@
+.choice {
+  display: flex;
+  gap: var(--space-4);
+}
+
+.choice button {
+  min-block-size: 0;
+  padding: var(--space-1) 0;
+  border: 0;
+  background: none;
+  color: inherit;
+  font-weight: inherit;
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+
+.choice button[aria-pressed='true'] {
+  color: var(--color-ink);
+  font-weight: 650;
+  text-decoration: none;
+}

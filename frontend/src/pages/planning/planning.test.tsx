@@ -42,7 +42,7 @@ test('the pantry shows what to use first, and takes a new item', async () => {
     { id: 'c', name: 'Rice', quantity: null, unit: null, expires_on: null },
   ];
   server.use(
-    http.get('*/api/v1/me/pantry/items', () => HttpResponse.json({ items })),
+    http.get('*/api/v1/me/pantry/items', () => HttpResponse.json({ items, reads_photos: false })),
     http.get('*/api/v1/me/pantry/matches', () =>
       HttpResponse.json({
         items: [
@@ -60,7 +60,9 @@ test('the pantry shows what to use first, and takes a new item', async () => {
       }),
     ),
   );
-  const sent = listen('post', '/me/pantry/items', () => HttpResponse.json({ items }));
+  const sent = listen('post', '/me/pantry/items', () =>
+    HttpResponse.json({ items, reads_photos: false }),
+  );
   renderApp('/pantry');
 
   expect(await screen.findByText(/The date was/)).toBeInTheDocument();
@@ -84,7 +86,9 @@ test('an item is corrected, and a refusal is explained', async () => {
   signedInAs(ada);
   const rice = { id: 'c', name: 'Rice', quantity: '1', unit: 'kg', expires_on: null };
   server.use(
-    http.get('*/api/v1/me/pantry/items', () => HttpResponse.json({ items: [rice] })),
+    http.get('*/api/v1/me/pantry/items', () =>
+      HttpResponse.json({ items: [rice], reads_photos: false }),
+    ),
     http.get('*/api/v1/me/pantry/matches', () =>
       HttpResponse.json({ items: [], past_date: [], left_out_groups: [], left_out_foods: [] }),
     ),

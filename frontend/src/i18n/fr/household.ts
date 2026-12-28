@@ -1,0 +1,88 @@
+import type { household as en } from '../en/household';
+
+export const household: Record<keyof typeof en, string> = {
+  'kitchen.match': 'Que puis-je cuisiner ?',
+  'kitchen.match.text':
+    'Dites ce que vous avez. Voyez les recettes qui demandent le moins de courses.',
+  'kitchen.preferences': 'Goûts et allergies',
+  'kitchen.preferences.text': 'Ce que vous ne voulez jamais trouver dans une recette proposée.',
+
+  'match.title': 'Que puis-je cuisiner ?',
+  'match.have': 'Qu’avez-vous ?',
+  'match.have.hint':
+    'Un ingrédient par ligne, ou séparés par des virgules. En anglais pour le moment.',
+  'match.submit': 'Trouver des recettes',
+  'match.results': 'Recettes avec ce que vous avez',
+  'match.none': 'Aucune recette de l’atlas n’utilise ces ingrédients.',
+  'match.none.left':
+    'Aucune recette de l’atlas n’utilise ces ingrédients sans ce que vous écartez.',
+  'match.unknown':
+    'Mots inconnus : {names}. Vérifiez l’orthographe, ou essayez un nom plus simple en anglais.',
+  'match.leftOut': 'Écarté : {names}.',
+  'match.leftOut.change': 'Changer',
+  'match.you': 'Vous avez : {names}.',
+  'match.missing': 'Il manque : {names}.',
+  'match.complete': 'Vous avez tout.',
+  'match.staples': 'Il faut aussi : {names}.',
+  'match.unchecked': 'Lisez l’étiquette de : {names}.',
+  'field.have.invalid': 'Écrivez 1 à 30 ingrédients, chacun de moins de 60 caractères.',
+
+  'preferences.title': 'Goûts et allergies',
+  'preferences.intro':
+    'Les recettes qui contiennent ce que vous cochez sont écartées des propositions. Personne d’autre ne voit cette page.',
+  'preferences.safety':
+    'Le site lit le nom des ingrédients. Il ne voit ni les traces, ni les marques, ni les étiquettes. En cas d’allergie, vérifiez toujours les emballages.',
+  'preferences.allergens': 'Allergènes',
+  'preferences.others': 'Autres aliments',
+  'preferences.diets': 'Cocher pour moi',
+  'preferences.diet.vegetarian': 'Végétarien',
+  'preferences.diet.vegan': 'Végétalien',
+  'preferences.foods': 'Autre chose que vous écartez',
+  'preferences.foods.hint':
+    'Par exemple coriander. Un par ligne, ou séparés par des virgules. En anglais pour le moment.',
+  'preferences.size': 'Personnes à table',
+  'preferences.appliances': 'Ce que votre cuisine possède',
+  'preferences.appliances.hint': 'Laissez tout vide si vous préférez ne rien dire.',
+  'preferences.save': 'Enregistrer',
+  'preferences.saved': 'Enregistré.',
+  'field.excluded_foods.invalid': 'Écrivez au plus 30 aliments, chacun de moins de 60 caractères.',
+  'field.household_size.invalid': 'Choisissez un nombre de 1 à 20.',
+
+  'group.gluten': 'gluten',
+  'group.crustaceans': 'crustacés',
+  'group.eggs': 'œufs',
+  'group.fish': 'poisson',
+  'group.peanuts': 'arachides',
+  'group.soy': 'soja',
+  'group.milk': 'lait',
+  'group.nuts': 'fruits à coque',
+  'group.celery': 'céleri',
+  'group.mustard': 'moutarde',
+  'group.sesame': 'sésame',
+  'group.sulphites': 'sulfites',
+  'group.lupin': 'lupin',
+  'group.molluscs': 'mollusques',
+  'group.meat': 'viande',
+  'group.pork': 'porc',
+  'group.alcohol': 'alcool',
+  'group.honey': 'miel',
+
+  'appliance.oven': 'Four',
+  'appliance.stovetop': 'Plaques de cuisson',
+  'appliance.microwave': 'Micro-ondes',
+  'appliance.air_fryer': 'Friteuse à air',
+  'appliance.slow_cooker': 'Mijoteuse',
+  'appliance.pressure_cooker': 'Autocuiseur',
+  'appliance.rice_cooker': 'Cuiseur à riz',
+  'appliance.steamer': 'Cuit-vapeur',
+  'appliance.grill': 'Gril',
+  'appliance.blender': 'Mixeur',
+  'appliance.stand_mixer': 'Robot pâtissier',
+
+  'contains.title': 'Ce qu’elle contient',
+  'contains.yes': 'Contient : {names}.',
+  'contains.none': 'Aucun allergène dans le nom des ingrédients.',
+  'contains.unchecked': 'Non vérifié : {names}. Lisez l’étiquette.',
+  'contains.yours': 'Vous écartez ceci, et cette recette en a : {names}.',
+  'contains.note': 'Lu dans le nom des ingrédients. Ce n’est pas une garantie.',
+};

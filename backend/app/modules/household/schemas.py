@@ -127,3 +127,4 @@ class Pantry(BaseModel):
     """What is at home, what must be used first at the top."""
 
     items: list[PantryEntry]
+    reads_photos: bool = Field(description="True: a model may read a photo for this person.")

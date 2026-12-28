@@ -1,7 +1,7 @@
 import type { ReactNode } from 'react';
 import { Link } from 'react-router';
 
-import { t } from '@/i18n';
+import { nameCountry, t } from '@/i18n';
 import type { RecipeSummary } from '@/lib/api';
 
 import { formatMinutes } from './quantity';
@@ -31,7 +31,7 @@ export function RecipeRows({ recipes, heading: Heading = 'h3', action }: RecipeR
             {action?.(recipe)}
           </div>
           <p className={styles.facts}>
-            <span>{recipe.countries.map(({ name }) => name).join(', ')}</span>
+            <span>{recipe.countries.map(nameCountry).join(', ')}</span>
             {recipe.total_minutes !== null && <span>{formatMinutes(recipe.total_minutes)}</span>}
             {recipe.origin === 'ai' && <span>{t('recipe.origin.ai.short')}</span>}
           </p>

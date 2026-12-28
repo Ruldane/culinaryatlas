@@ -31,6 +31,7 @@ import { NotFoundPage } from '@/pages/NotFoundPage';
 import { DiscoverPage } from '@/pages/planning/DiscoverPage';
 import { PantryPage } from '@/pages/planning/PantryPage';
 import { PlanPage } from '@/pages/planning/PlanPage';
+import { ShelfPhotoPage } from '@/pages/planning/ShelfPhotoPage';
 import { ShoppingListPage } from '@/pages/planning/ShoppingListPage';
 import { ShoppingPage } from '@/pages/planning/ShoppingPage';
 import { CookingPage } from '@/pages/recipes/CookingPage';
@@ -73,6 +74,7 @@ export const routes: RouteObject[] = [
       { path: '/assistant/:id', element: <AssistantPage key="thread" /> },
       { path: '/match', element: <MatchPage /> },
       { path: '/pantry', element: <PantryPage /> },
+      { path: '/pantry/photo', element: <ShelfPhotoPage /> },
       { path: '/plan', element: <PlanPage /> },
       { path: '/shopping', element: <ShoppingPage /> },
       { path: '/shopping/:id', element: <ShoppingListPage key="list" /> },

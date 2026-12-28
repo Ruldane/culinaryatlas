@@ -3,16 +3,18 @@ import { UNIT_CHOICES } from '@/features/recipes/units';
 import { t } from '@/i18n';
 
 interface MeasureFieldsProps {
+  /** For a form with several lines. */
+  prefix?: string;
   quantity?: string | null;
   unit?: string | null;
 }
 
 /** How much, and in which unit. Both can stay empty. */
-export function MeasureFields({ quantity, unit }: MeasureFieldsProps) {
+export function MeasureFields({ prefix = '', quantity, unit }: MeasureFieldsProps) {
   return (
     <>
       <Field
-        name="quantity"
+        name={`${prefix}quantity`}
         label={t('pantry.quantity')}
         inputMode="decimal"
         maxLength={12}
@@ -20,7 +22,7 @@ export function MeasureFields({ quantity, unit }: MeasureFieldsProps) {
         defaultValue={quantity ?? ''}
       />
       <Field
-        name="unit"
+        name={`${prefix}unit`}
         label={t('pantry.unit')}
         choices={UNIT_CHOICES}
         defaultValue={unit ?? ''}

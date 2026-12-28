@@ -9,16 +9,17 @@ import { formatQuantity } from './quantity';
 interface IngredientListProps {
   items: IngredientItem[];
   factor?: number;
+  lang?: string;
 }
 
 /** Lines to tick off. Their state stays in the page: it helps once, at the counter. */
-export function IngredientList({ items, factor = 1 }: IngredientListProps) {
+export function IngredientList({ items, factor = 1, lang }: IngredientListProps) {
   const id = useId();
   const sections = Map.groupBy(items, (item) => item.section ?? '');
   return (
     <>
       {[...sections].map(([section, lines]) => (
-        <div key={section}>
+        <div key={section} lang={lang}>
           {section && <h3 className={styles.section}>{section}</h3>}
           <ul className={styles.list}>
             {lines.map((item, index) => {

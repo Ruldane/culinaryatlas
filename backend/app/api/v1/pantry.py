@@ -6,7 +6,10 @@ from uuid import UUID
 from fastapi import APIRouter, Depends, Query
 from pydantic import BaseModel, Field
 
-from app.api.v1.dependencies import CurrentUser, Db
+from app.api.v1.dependencies import AppSettings, CurrentUser, Db
+from app.api.v1.model_access import may_use_model
+from app.core.config import Settings
+from app.modules.accounts.models import User
 from app.modules.catalog.foods import FoodGroup
 from app.modules.catalog.matching import LeftOut, Match, find_matches
 from app.modules.household import pantry
@@ -33,22 +36,25 @@ def _own_item(item_id: UUID, user: CurrentUser, db: Db) -> PantryItem:
 OwnItem = Annotated[PantryItem, Depends(_own_item)]
 
 
-def _read(user: CurrentUser, db: Db) -> Pantry:
+def _read(user: User, db: Db, settings: Settings) -> Pantry:
     items = pantry.list_items(db, user.id)
-    return Pantry(items=[PantryEntry.model_validate(item) for item in items])
+    return Pantry(
+        items=[PantryEntry.model_validate(item) for item in items],
+        reads_photos=may_use_model(settings, user),
+    )
 
 
 @router.get("/items", operation_id="listPantry")
-def list_pantry(user: CurrentUser, db: Db) -> Pantry:
+def list_pantry(user: CurrentUser, db: Db, settings: AppSettings) -> Pantry:
     """List what is at home."""
-    return _read(user, db)
+    return _read(user, db, settings)
 
 
 @router.post("/items", operation_id="addToPantry", status_code=201)
-def add_to_pantry(body: NewPantryItems, user: CurrentUser, db: Db) -> Pantry:
+def add_to_pantry(body: NewPantryItems, user: CurrentUser, db: Db, settings: AppSettings) -> Pantry:
     """Add things, and return the whole pantry."""
     pantry.add_items(db, user.id, body.items)
-    return _read(user, db)
+    return _read(user, db, settings)
 
 
 @router.patch("/items/{item_id}", operation_id="changePantryItem")

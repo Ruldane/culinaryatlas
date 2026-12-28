@@ -5,6 +5,7 @@ import { AccountLink } from '@/features/accounts/AccountLink';
 import { ServiceStatus } from '@/features/status/ServiceStatus';
 import { t } from '@/i18n';
 
+import { LanguageChoice } from './LanguageChoice';
 import styles from './Layout.module.css';
 
 /** Header, content and footer shared by every page. */
@@ -32,6 +33,7 @@ export function Layout() {
       </main>
       <footer className={styles.footer}>
         <p>{t('app.workingTitle')}</p>
+        <LanguageChoice />
         <ServiceStatus />
       </footer>
     </div>

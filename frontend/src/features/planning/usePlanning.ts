@@ -22,7 +22,7 @@ export function useRefreshPlanning() {
 export function usePantry() {
   return useQuery({
     queryKey: [...PLANNING, 'pantry'],
-    queryFn: async ({ signal }) => (await dataOf(listPantry({ signal }))).items,
+    queryFn: ({ signal }) => dataOf(listPantry({ signal })),
   });
 }
 

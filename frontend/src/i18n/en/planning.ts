@@ -66,7 +66,6 @@ export const planning = {
   'plan.shop.name': 'Meals of {start} to {end}',
   'problem.nothing_planned': 'Plan a meal first.',
   'problem.day_full': 'This day already has 20 meals.',
-  'field.servings.invalid': 'Choose a number from 1 to 100.',
   'field.day.invalid': 'Choose a day.',
 
   'shopping.title': 'Shopping lists',

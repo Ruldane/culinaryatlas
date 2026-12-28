@@ -36,7 +36,9 @@ All endpoints are under /api/v1 except health/readiness and generated documentat
 | F19 (built) | GET /me/meal-plan?start&end (35 days at most); POST /me/meal-plan/entries; PATCH/DELETE /me/meal-plan/entries/{id}; GET/POST /me/shopping-lists; POST /me/shopping-lists/from-plan; GET/PATCH/DELETE /me/shopping-lists/{id}; POST /me/shopping-lists/{id}/put-away, /items; PATCH/DELETE /me/shopping-lists/{id}/items/{item_id} |
 | F20 (built) | GET/PATCH /me/preferences; the fields left out of a change stay as they are |
 | F21 (built) | GET /me/notifications, /me/notifications/unread; POST /me/notifications/read |
-| F22–24 | POST /assistant/ingredient-images; POST translation and voice job endpoints when implemented |
+| F22 (built) | POST /assistant/ingredient-images (the photo is the body, 202); GET /assistant/ingredient-images/{id} until its status is final |
+| F23 (built) | GET /recipes/{slug}/translations/{language}, public; POST the same address to ask for one (202) |
+| F24 (built) | No route: the voice stays between the person and their browser |
 | F26 (built) | GET/POST /me/tokens; DELETE /me/tokens/{id}. With `Authorization: Bearer`, a token opens the public catalog and /matches (`recipe:read`), POST /assistant/runs and GET /assistant/runs/{id} (`assistant:run`) |
 
 Exact naming is provisional. Record final API contract in an ADR before publishing externally.

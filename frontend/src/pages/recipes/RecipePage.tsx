@@ -7,11 +7,14 @@ import { Waiting } from '@/components/ui/Waiting';
 import { Comments } from '@/features/community/Comments';
 import { KeepRecipe } from '@/features/library/KeepRecipe';
 import { PlanRecipe } from '@/features/planning/PlanRecipe';
+import { MeasureChoice } from '@/features/reading/MeasureChoice';
+import { TranslationNote } from '@/features/reading/TranslationNote';
+import { useReading } from '@/features/reading/useReading';
 import { RecipeArticle } from '@/features/recipes/RecipeArticle';
 import { useRecipe } from '@/features/recipes/useRecipe';
 import { RecipeTools } from '@/features/studio/RecipeTools';
 import { t } from '@/i18n';
-import { ApiFailure } from '@/lib/api';
+import { ApiFailure, type RecipeDetail } from '@/lib/api';
 
 export function RecipePage() {
   const { slug = '' } = useParams();
@@ -21,14 +24,22 @@ export function RecipePage() {
   }
   if (error) return <Notice title={t('error.title')} text={describeProblem(error)} />;
   if (!recipe) return <Waiting />;
+  return <Reader key={recipe.slug} recipe={recipe} />;
+}
+
+function Reader({ recipe: original }: { recipe: RecipeDetail }) {
+  const reading = useReading(original);
+  const { recipe, textLanguage, measures } = reading;
   return (
     <>
       <PageTitle>{recipe.title}</PageTitle>
       <RecipeArticle
-        key={recipe.slug}
         recipe={recipe}
+        lang={textLanguage}
+        measures={<MeasureChoice measures={measures} />}
         actions={(search) => (
           <>
+            <TranslationNote reading={reading} />
             <Link className="button" to={{ pathname: `/recipes/${recipe.slug}/cook`, search }}>
               {t('cook.start')}
             </Link>
@@ -39,7 +50,7 @@ export function RecipePage() {
         )}
       />
       <Comments slug={recipe.slug} />
-      <RecipeTools recipe={recipe} />
+      <RecipeTools recipe={original} />
     </>
   );
 }

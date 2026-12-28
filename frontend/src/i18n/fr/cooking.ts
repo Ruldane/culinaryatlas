@@ -1,0 +1,38 @@
+import type { cooking as en } from '../en/cooking';
+
+export const cooking: Record<keyof typeof en, string> = {
+  'cook.start': 'Commencer à cuisiner',
+  'cook.leave': 'Retour à la recette',
+  'cook.step': 'Étape {step} sur {count}',
+  'cook.previous': 'Avant',
+  'cook.next': 'Étape suivante',
+  'cook.finish': 'Terminer',
+  'cook.done.title': 'À table !',
+  'cook.done.text': 'Éteignez tout, et bon appétit.',
+  'cook.again': 'Retour à la dernière étape',
+  'cook.ingredients': 'Ingrédients',
+  'cook.awake': 'L’écran reste allumé pendant que vous cuisinez.',
+  'cook.keys': 'Les flèches gauche et droite du clavier changent d’étape.',
+
+  'timer.set': 'Minuteur de {time}',
+  'timer.label': 'Minuteur de l’étape {step}',
+  'timer.all': 'Minuteurs',
+  'timer.start': 'Démarrer',
+  'timer.pause': 'Pause',
+  'timer.resume': 'Reprendre',
+  'timer.reset': 'Remettre à zéro',
+  'timer.stop': 'Arrêter',
+  'timer.over': 'Étape {step} : c’est l’heure',
+  'timer.goTo': 'Étape {step}',
+
+  'scale.label': 'Parts',
+  'scale.less': 'Moins de parts',
+  'scale.more': 'Plus de parts',
+  'scale.reset': 'Comme écrit, pour {servings}',
+  'scale.factor': 'Quantités',
+  'scale.factor.half': 'Moitié',
+  'scale.factor.one': 'Comme écrit',
+  'scale.factor.double': 'Double',
+  'scale.factor.triple': 'Triple',
+  'scale.times': 'Les temps de cuisson ne suivent pas les quantités. Regardez le plat.',
+};
