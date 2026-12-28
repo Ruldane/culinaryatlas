@@ -46,7 +46,7 @@ The owner approved ADR 001 to 017 on 2026-12-28, with the amendments below, and 
 ## Owner decisions still needed
 
 - (Before launch) Product/brand name and final visual identity.
-- (Phase 1) Initial corpus countries, recipe counts, available licensed datasets and partner permissions.
+- (Phase 1) Countries, recipe source and technical choices 025 to 030, proposed in the [Phase 1 plan](delivery/PHASE-1-PLAN.md).
 - (Phase 2) Anthropic budget, exact open-source embedding model and evaluation benchmarks.
 - (Before launch) Opening of registration, production region and hosting.
 - (Phase 3) Exact messaging opt-in policy and retention.

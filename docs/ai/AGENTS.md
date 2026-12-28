@@ -62,7 +62,7 @@ Example tools: search_recipes, get_recipe_version, match_ingredients, validate_r
 - No hidden unlimited loops; track run state and finish/error reasons.
 - Model timeout or rate limit → return clear retryable error or valid catalog matches, not fake successful output.
 - Streaming UI only renders validated final object as actionable structured recipe.
-- Provider adapters support configured OpenAI or Anthropic where appropriate; choose exact models through configuration, not hard-coded UI.
+- Provider adapters support Anthropic for generation and a self-hosted open-source embedding model; choose exact models through configuration, not hard-coded UI.
 - Mock model provider supports repeatable test cases without paid calls.
 
 ## Safety and quality

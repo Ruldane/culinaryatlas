@@ -1,6 +1,6 @@
 # Implementation progress
 
-Status: Phase 0 was approved by the owner on 2026-12-28 and merged into main. The Phase 1 plan is being prepared. No product feature (F01 to F26) exists yet.
+Status: Phase 0 was approved by the owner on 2026-12-28 and merged into main. The [Phase 1 plan](delivery/PHASE-1-PLAN.md) is waiting for the owner's approval. No product feature (F01 to F26) exists yet.
 
 ## Phases
 
