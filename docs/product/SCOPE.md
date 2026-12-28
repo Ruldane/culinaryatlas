@@ -1,0 +1,66 @@
+# Product scope and acceptance requirements
+
+## Personas
+
+- Home cook: find realistic meals, adapt ingredients, appliances and portions.
+- Curious explorer: discover authentic cuisines and regional specialties.
+- Recipe creator: publish recipes, build an audience, interact with followers.
+- Moderator/admin: manage disputed content, provenance, reports and ingestion.
+
+## Feature catalog
+
+Priority: P0 = core launch foundation; P1 = community and household expansion; P2 = advanced capabilities. Delivery phase can differ from priority when dependencies require it.
+
+| ID | Priority | Feature | Acceptance summary |
+|---|---|---|---|
+| F01 | P0 | Account and profile | Register, verify, sign in/out, recover account, edit profile; private data is not exposed. |
+| F02 | P0 | World cuisine atlas | Browse supported countries, regions and specialties; filters work and empty countries are gracefully labeled. |
+| F03 | P0 | Recipe discovery | Search ingredients, names, categories and filters; pagination and ranking are stable. |
+| F04 | P0 | Recipe detail and cooking mode | Structured ingredients, steps, portions, timers, source/AI labels; servings update correctly. |
+| F05 | P0 | Recipe creation/publishing | Structured drafts, edit, preview, publish; only owner can edit; validation and provenance required. |
+| F06 | P0 | Media | Upload permitted images, optimized sizes, alt text, rights metadata; invalid files rejected. |
+| F07 | P0 | Favorites and collections | Save/unsave recipes, manage personal collections; private by default. |
+| F08 | P0 | Authorized ingestion | Import permitted content into staging, deduplicate, review, approve, index and retract sources. |
+| F09 | P0 | Conversational RAG | Retrieve relevant catalog recipes, return valid citations and admit weak/no matches. |
+| F10 | P0 | Cook with my ingredients | Match pantry/requested ingredients, distinguish missing ingredients, enforce exclusions. |
+| F11 | P0 | Recipe generation | Produce validated original recipe with generated label; no fabricated origin or source. |
+| F12 | P0 | Adaptation and substitutions | Preserve original, produce a derivative with portions/appliance substitutions and cautions. |
+| F13 | P1 | Creator following | Follow/unfollow; creator pages list public recipes and authorized counts. |
+| F14 | P1 | Feed | Show relevant followed creators' published recipes; stable cursor and privacy filters. |
+| F15 | P1 | Comments and reactions | Add permitted comments/reactions; edit/delete rules and reporting. |
+| F16 | P1 | Private messages | A follower can message a creator if recipient policy permits; block/report and revoke access correctly. |
+| F17 | P1 | Moderation | Report content/users/messages; review queue, audit and role restrictions. |
+| F18 | P1 | Pantry | Maintain household ingredients, quantities and optional expiry dates; private per account. |
+| F19 | P1 | Meal planning and shopping | Plan meals, consolidate compatible units, manually correct output. |
+| F20 | P1 | Household preferences | Save household size, dietary preferences and available appliances; optional personalization. |
+| F21 | P1 | In-app notifications | Notify relevant users of follows, comments and messages; read/unread and preferences. |
+| F22 | P2 | Pantry photo | Extract candidate ingredients for human confirmation; no safety/expiry inference from photo alone. |
+| F23 | P2 | Localization | Translate recipe fields and UI; preserve original, unit conversions and provenance. |
+| F24 | P2 | Voice cooking | Read steps, provide hands-free navigation with explicit consent and fallback controls. |
+| F25 | P2 | Advanced recommendations | Personalized discovery with user controls and explainable preferences. |
+| F26 | P0 | Product MCP | Authorized clients can search/read recipe resources and request supported AI operations through controlled tools. |
+
+## Core flows
+
+1. Discover: home → country/specialty → filtered results → recipe → cook/save.
+2. Ask: assistant → available ingredients and constraints → grounded matches or clearly labeled original recipe → inspect/edit/save.
+3. Publish: creator studio → draft → validate → preview → publish → followers' feed.
+4. Connect: creator profile → follow → allowed private message or explanation of restriction.
+5. Plan: pantry → suggested recipes → meal plan → shopping list → user confirms.
+
+## Worldwide coverage
+
+Represent countries with stable ISO codes where applicable and separate regions/cultural tags. Allow dishes to belong to multiple cuisines with recorded evidence rather than claiming exclusive or disputed national origins. Seed representative data gradually across continents. Do not promise complete, authoritative coverage of all countries at launch; the taxonomy must support expansion.
+
+## Content rules
+
+- Store structured quantities, original units, steps, attribution, language, review status and rights metadata.
+- Accept user-authored material, compatible licensed data, authorized partnerships and original AI-generated recipes.
+- For third-party pages without compatible rights, store only permissible metadata/links and do not republish protected text or images.
+- Propagate corrections and takedowns through search, embeddings, media and caches.
+- Moderation policy covers spam, harassment, unsafe advice, impersonation, privacy and infringements.
+- Prominently distinguish user-authored, verified/curated, imported and AI-generated recipes.
+
+## Explicit non-goals for first release
+
+No payments, advertising marketplace, grocery delivery integration, unrestricted web scraping, full social-media clone, native mobile app or nutrition/medical diagnosis engine. Do not implement all P2 items before validating core adoption.

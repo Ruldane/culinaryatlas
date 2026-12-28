@@ -1,0 +1,130 @@
+# System architecture
+
+## Proposed baseline
+
+| Area | Technology |
+|---|---|
+| Frontend | React, TypeScript, Vite, React Router |
+| Server state/forms | TanStack Query, React Hook Form, Zod |
+| UI/motion | CSS design tokens, Tailwind CSS or equivalent, accessible primitives, Motion |
+| Backend | FastAPI, Python, Pydantic, SQLAlchemy 2, Alembic |
+| Database | PostgreSQL, pgvector, full-text search, trigram indexes |
+| Background jobs | Celery + Redis (queue and cache namespaces separated) |
+| Media | S3-compatible storage, local MinIO or approved equivalent |
+| AI | Typed provider interfaces, OpenAI/Anthropic option, configurable embedding adapter |
+| MCP | Python MCP SDK, separate entry point and transport |
+| Test | pytest, HTTPX, React Testing Library, Vitest, MSW, Playwright, axe |
+| Quality | Ruff, mypy or Pyright, ESLint, TypeScript checks, Prettier, line-size check |
+| Runtime | Docker Compose, optional local object storage/email service profiles |
+| CI | Git-hosted CI; build, checks, integration and E2E jobs |
+
+Pin compatible versions and commit lockfiles after verifying the chosen libraries. Avoid requiring a paid search/automation/vector/database service. AI provider credentials are optional for offline development; real-provider evaluation requires configured credentials.
+
+## Architecture approach
+
+Modular monolith first: one backend application with cohesive feature modules, independently running API and worker processes sharing the same application code. Extract services later only when evidence warrants it. Frontend and MCP have independent builds/entry points.
+
+Use dependency inversion at meaningful boundaries (repository, model provider, storage, clock, queue), not a framework for every function.
+
+## Proposed repository tree
+
+```text
+/
+├── MASTER_PLAN.md
+├── AGENTS.md
+├── CLAUDE.md
+├── README.md
+├── .env.example
+├── .gitignore
+├── compose.yaml
+├── .mcp.json                   # local developer MCP only, no secrets
+├── frontend/
+│   ├── package.json
+│   ├── package-lock.json       # or one approved alternative lockfile
+│   ├── Dockerfile
+│   ├── src/
+│   │   ├── app/               # router, root providers, composition
+│   │   ├── pages/             # route-level composition
+│   │   ├── features/
+│   │   │   ├── auth/
+│   │   │   ├── recipes/
+│   │   │   ├── discovery/
+│   │   │   ├── assistant/
+│   │   │   ├── creator/
+│   │   │   ├── community/
+│   │   │   ├── messaging/
+│   │   │   ├── pantry/
+│   │   │   └── meal-planning/
+│   │   ├── components/ui/    # shared visual primitives
+│   │   ├── lib/api/           # shared typed transport
+│   │   ├── styles/
+│   │   ├── i18n/
+│   │   └── test/
+│   ├── tests/e2e/
+│   └── playwright.config.ts
+├── backend/
+│   ├── pyproject.toml
+│   ├── uv.lock                # if uv selected
+│   ├── Dockerfile
+│   ├── alembic/
+│   ├── app/
+│   │   ├── main.py
+│   │   ├── api/v1/            # router aggregation and shared dependencies
+│   │   ├── core/              # config, errors, logging, auth dependencies
+│   │   ├── modules/
+│   │   │   ├── accounts/
+│   │   │   ├── recipes/
+│   │   │   ├── catalog/
+│   │   │   ├── media/
+│   │   │   ├── ingestion/
+│   │   │   ├── social/
+│   │   │   ├── messaging/
+│   │   │   ├── moderation/
+│   │   │   ├── pantry/
+│   │   │   └── meal_planning/
+│   │   ├── ai/
+│   │   │   ├── orchestration/
+│   │   │   ├── agents/
+│   │   │   ├── retrieval/
+│   │   │   ├── providers/
+│   │   │   ├── prompts/
+│   │   │   ├── schemas/
+│   │   │   └── evaluation/
+│   │   ├── infrastructure/    # shared adapters, DB, cache, storage
+│   │   └── worker/            # Celery entry, tasks and job wiring
+│   └── tests/
+│       ├── unit/
+│       ├── integration/
+│       ├── api/
+│       └── ai_evals/
+├── mcp/
+│   ├── pyproject.toml
+│   ├── Dockerfile
+│   ├── src/culinary_mcp/
+│   └── tests/
+├── infra/                     # reverse proxy, compose overrides, CI helpers
+├── scripts/                   # setup, seed, lint, test, file size
+└── docs/
+```
+
+Create modules only when their phase needs them; avoid empty speculative boilerplate. Each feature can own components/hooks/api/types/tests in frontend and routes/schemas/service/repository/models in backend as appropriate. Split larger modules by use case.
+
+## Example request flow
+
+Browser submits “I have bacon and eggs” → typed HTTP endpoint → authenticate/validate/rate-limit → normalized request → intent router → deterministic filters + RAG retrieval → recipe candidates → optional LLM response → schema and citation validation → streamed progress / final typed result.
+
+For source ingestion, media processing and embedding generation: request → persisted job record → queue/outbox dispatch → worker stages → commit revision/index → result status. Never hold a long database transaction across model/network calls.
+
+## Boundaries and contracts
+
+- Frontend must not connect directly to PostgreSQL, Redis, media admin API or AI provider.
+- Backend features expose application services; cross-module writes go through the owning module.
+- Use DB constraints plus service-level validation for ownership and business invariants.
+- Use OpenAPI-generated frontend types in a documented generated path; regenerate and check contract drift in CI.
+- Use provider-neutral domain schemas, with vendor-specific credentials/options kept in adapters.
+- API processes are stateless except durable session data; workers retry idempotent jobs.
+- Integration calls use bounded timeouts, retries with backoff and correlation IDs.
+
+## Scaling path
+
+Start with one database + one vector index strategy and a modest Redis-backed queue. Measure query latency, worker backlog, image bandwidth and provider cost. Add replicas, index partitioning, background worker pools or CDN only when justified. Privacy and data scoping must remain intact when caching/scaling.

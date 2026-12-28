@@ -1,0 +1,79 @@
+# Per-feature automated testing strategy
+
+## Required layers
+
+| Layer | Tooling | Responsibility |
+|---|---|---|
+| Backend unit | pytest | Domain rules, validation, permissions, algorithms, adapters |
+| Backend integration/API | pytest + HTTPX + real isolated PostgreSQL/pgvector/Redis | API contract, DB constraints, transactions, jobs, authorization |
+| Frontend unit/component | Vitest + React Testing Library + MSW | Rendering, events, forms, state, API error/loading/empty states |
+| E2E | Playwright | Critical full-stack user journeys in Dockerized test environment |
+| Accessibility | axe with component/Playwright checks + manual review | Keyboard, names, focus, contrast and motion |
+| AI quality | pytest evaluation harness + approved real provider runs | Retrieval, citations, constraints, regression and safety |
+| MCP | pytest / SDK-compatible test client | Tool schema, authorization, behavior and errors |
+
+Every feature must map to a test checklist. Do not demand redundant browser tests for internal-only behavior, but all user-facing features require component coverage and relevant end-to-end coverage. Add tests for each new branch and reported defect.
+
+## Feature acceptance test matrix
+
+U = unit; I = integration/API; C = frontend component; E = Playwright end-to-end; Q = AI evaluation. Include explicit negative tests for every applicable feature.
+
+| ID | Coverage | Minimum cases |
+|---|---|---|
+| F01 | U/I/C/E | Register/verify/login/logout/recover; expired session; duplicate email; forbidden profile edit; invalid form |
+| F02 | U/I/C/E | Country → region/cuisine browse; multiple geography tags; empty country; keyboard map/list |
+| F03 | U/I/C/E | Keyword, ingredients, multi-filters, stable pagination; no results; malformed filter; hidden content absent |
+| F04 | U/I/C/E | Recipe details, portion/unit math, timer start/pause/reset, steps and origin badge; invalid servings |
+| F05 | U/I/C/E | Draft/edit/publish, published revision preserved; required fields; unauthorized edit; duplicate submission |
+| F06 | U/I/C/E | Valid upload/preview, file size/type, broken upload, signed URL policy, alt text and metadata |
+| F07 | U/I/C/E | Save/unsave, collection CRUD, concurrent duplicate save, private collection isolation |
+| F08 | U/I/C/E | Approved ingestion, duplicate rejection, failed/retried job, review publish, source retraction, unauthorized fetch |
+| F09 | U/I/C/E/Q | Grounded answer, citation IDs, hidden record excluded, injection attempt, no-match, streaming/reconnect, provider failure |
+| F10 | U/I/C/E/Q | Ingredient aliases, available/missing list, portions/time/exclusion filters, partial match and ambiguity |
+| F11 | U/I/C/E/Q | Valid original draft, explicit generated badge, invalid model schema, repair/fallback, no automatic publication |
+| F12 | U/I/C/E/Q | Appliance/ingredient adaptation, parent provenance, original unchanged, exclusion uncertainty and invalid changes |
+| F13 | U/I/C/E | Follow/unfollow, duplicate/self-follow, block interaction and follower state across reload |
+| F14 | U/I/C/E | Feed from followed creator, order/pagination, hidden/deleted content, empty feed |
+| F15 | U/I/C/E | Comment/reaction CRUD, unauthorized modification, duplicate reaction, safe rendering/report |
+| F16 | U/I/C/E | Two-user allowed messaging, recipient opt-out, not-following, blocking/unfollow, non-member access, duplicate send |
+| F17 | U/I/C/E | Report → admin queue → decision, role checks, audit event, immediate hiding, appeal/review state |
+| F18 | U/I/C/E | Pantry CRUD, quantity/expiry validation, household ownership, duplicate items and empty state |
+| F19 | U/I/C/E/Q | Plan entries, scaled quantities, shopping aggregation, incompatible unit kept separate, manual corrections |
+| F20 | U/I/C/E | Save appliance/household/exclusions, privacy, invalid inputs, assistant respects confirmed preferences |
+| F21 | U/I/C/E | Notification creation/read, duplicate prevention, permission, opted-out notifications |
+| F22 | U/I/C/E/Q | Image upload/extraction, confirmation, low-confidence label, invalid image; no expiry/safety assertion |
+| F23 | U/I/C/E/Q | Locale switch, translated revision, units, original preserved, provider fallback |
+| F24 | U/I/C/E/Q | Start/stop voice, consent, next step, unsupported browser and manual fallback; mock speech APIs in CI |
+| F25 | U/I/C/E/Q | Ranking, preference changes, opt-out, private scope, cold start and explainability |
+| F26 | U/I | MCP discovery/tool call, scoped auth, no source hallucination, denied tool, bad schema, timeout |
+
+## Playwright implementation
+
+- Tests grouped by domain: auth, atlas, recipes, assistant, studio, community, messaging, household, administration.
+- Seed deterministic users: ordinary cook, creator, follower, stranger, moderator. Create original fixtures and independent run namespaces.
+- Real API, DB, Redis and object storage in isolated Compose test stack; fake AI provider for deterministic responses.
+- Use test data factories, fixtures, role-specific storage state (or isolated browser contexts) and accessible locators.
+- Avoid arbitrary sleeps; assert visible state and network/DOM conditions. Use trace, screenshot and video on failure.
+- Run Chromium PR smoke/full critical suite; Firefox and WebKit scheduled or release checks. Mobile project with representative viewport.
+- Cover two browser contexts for messaging/following and authorization, negative cases including direct URL/API checks.
+- Verify network errors, retry, loading, empty results, keyboard navigation and no layout overflow.
+- Use axe on representative core screens; separately inspect motion and screenshot regressions.
+- Never point E2E at production or use real personal credentials.
+
+## Backend integration details
+
+- Temporary real DB with pgvector and migration-to-head; rollback/clean fixtures per test strategy.
+- Test permissions across users, invalid payloads, constraints, pagination, duplicate requests and concurrent writes.
+- Test task retry and outbox/idempotency with Redis and workers; include media upload and ingestion workflow.
+- Distinguish mocked unit tests from real database/API tests. Test auth and CSRF paths.
+- Include migration smoke tests on empty DB and approved upgrade fixture.
+
+## Frontend component details
+
+Use Testing Library to test what users see/do, not internal implementation details. Use MSW for API responses (including timeout, 401/403/429/500), accessible input validation, optimistic rollback and render states. Test reduced motion behavior where relevant.
+
+## CI gates
+
+Suggested baseline: backend domain/application rules ≥85% line coverage, frontend feature logic ≥80%, overall coverage tracked without gaming. Coverage is supplementary; critical behaviors must have explicit assertions. Set agreed thresholds after baseline. All PRs run formatting, lint, type checks, unit/component and integration tests, contract drift, file-size check, build, and critical E2E. Release runs full E2E, multi-browser, accessibility, security and AI evaluation with approved provider budget.
+
+Scripts must produce reproducible local commands (e.g. test:unit, test:integration, test:e2e) and actual reports. No silent retries masking flaky failures; quarantine requires owner-visible issue, reason and deadline.
