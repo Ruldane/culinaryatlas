@@ -113,4 +113,10 @@ export const help = {
     'Move the year, then choose a country on the map or in the list. Each food that was not there yet comes with its date and its source.',
   'help.time.gives':
     'A map that fills with color as tomatoes, chilies and wheat travel. Nothing is stored.',
+
+  'help.memories.does': 'It looks for a dish that you ate once and never found again.',
+  'help.memories.asks':
+    'Tell the memory, then answer up to three questions a round, four rounds at most.',
+  'help.memories.gives':
+    'Leads with a word of confidence, tied to a recipe of the atlas when there is one. An AI does the guessing, and says so. The case is forgotten after 7 days.',
 } as const;

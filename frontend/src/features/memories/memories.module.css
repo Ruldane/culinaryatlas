@@ -1,0 +1,76 @@
+.guesses {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr));
+  gap: var(--space-5);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+/* Each lead hangs by a pin, a little crooked. */
+.guesses li {
+  position: relative;
+  display: grid;
+  align-content: start;
+  gap: var(--space-2);
+  padding: var(--space-4);
+  background: var(--color-surface);
+  box-shadow: 0 0.4rem 1.2rem rgb(32 54 43 / 16%);
+  transform-origin: 50% 0;
+  animation: hang 900ms var(--ease-serve) both;
+}
+
+.guesses li:nth-child(odd) {
+  rotate: -1.2deg;
+}
+
+.guesses li:nth-child(even) {
+  rotate: 1deg;
+}
+
+.guesses li::before {
+  position: absolute;
+  inset-block-start: -0.5rem;
+  inset-inline-start: calc(50% - 0.6rem);
+  inline-size: 1.2rem;
+  block-size: 1.2rem;
+  border-radius: 50%;
+  background: var(--color-accent);
+  box-shadow: 0 0.2rem 0 var(--color-ink);
+  content: '';
+}
+
+@keyframes hang {
+  from {
+    transform: rotate(14deg);
+  }
+
+  45% {
+    transform: rotate(-6deg);
+  }
+}
+
+.guesses :is(h3, p) {
+  margin: 0;
+}
+
+.plate {
+  inline-size: min(12rem, 70%);
+  justify-self: center;
+}
+
+.sure {
+  justify-self: start;
+  padding: 0.1rem 0.6rem;
+  background: var(--color-warm);
+  font-size: var(--text-small);
+  font-weight: 650;
+}
+
+.guesses [data-confidence='faint'] .sure {
+  background: var(--color-border);
+}
+
+.place {
+  color: var(--color-muted);
+}

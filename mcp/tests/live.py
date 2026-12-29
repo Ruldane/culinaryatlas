@@ -28,7 +28,13 @@ async def _wonders(client: Client, slug: str) -> dict[str, Any]:
     dinner = await _use(client, "plan_shared_dinner", slug=slug, serve_at=serve_at)
     card = await _use(client, "write_postcard", slug=slug, to="Rose", words="Think of us.")
     past = await _use(client, "travel_in_time", country="ES", year=1400)
+    case = await _use(client, "find_lost_dish", memory="My aunt cut thick wedges of potato.")
+    deadline = time.monotonic() + 30
+    while case["status"] in ("queued", "running") and time.monotonic() < deadline:
+        await anyio.sleep(1)
+        case = await _use(client, "get_lost_dish", round_id=case["id"])
     return {
+        "lost_dish": case["answer"]["guesses"][0]["name"],
         "dinner": dinner["link"],
         "card": card["link"],
         "past": [food["name"] for food in past["missing"]],

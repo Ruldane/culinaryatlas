@@ -13,6 +13,7 @@ import { imports } from './imports';
 import { journal } from './journal';
 import { legal } from './legal';
 import { library } from './library';
+import { memories } from './memories';
 import { operations } from './operations';
 import { planning } from './planning';
 import { postcards } from './postcards';
@@ -47,6 +48,7 @@ export const subjects = [
   dinners,
   postcards,
   time,
+  memories,
 ];
 
 /** Every text of the interface. */
@@ -74,4 +76,5 @@ export const texts = {
   ...dinners,
   ...postcards,
   ...time,
+  ...memories,
 };

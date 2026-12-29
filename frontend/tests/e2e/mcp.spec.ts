@@ -44,6 +44,7 @@ test('a program with a token searches and adapts, and publishes nothing', async 
   });
   expect(seen.matches).toBeGreaterThan(0);
   expect(seen.wonders).toMatchObject({
+    lost_dish: 'Potato tortilla',
     dinner: expect.stringContaining('/together#token='),
     card: expect.stringContaining('/card#token='),
     past: expect.arrayContaining(['Potato']),

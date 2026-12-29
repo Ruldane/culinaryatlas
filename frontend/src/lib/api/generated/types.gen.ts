@@ -51,6 +51,18 @@ export type ActionItem = {
 export type Aisle = 'produce' | 'bakery' | 'meat' | 'fish' | 'dairy' | 'pantry' | 'spices' | 'drinks' | 'other';
 
 /**
+ * Answers
+ *
+ * One answer for each question, in the same order. Empty when nothing comes back.
+ */
+export type Answers = {
+    /**
+     * Answers
+     */
+    answers: Array<string>;
+};
+
+/**
  * AppealAnswer
  *
  * Whether the author was right.
@@ -262,6 +274,22 @@ export type BasketRecipe = {
      * Servings
      */
     servings?: number | null;
+};
+
+/**
+ * Clue
+ *
+ * A question that was answered.
+ */
+export type Clue = {
+    /**
+     * Question
+     */
+    question: string;
+    /**
+     * Answer
+     */
+    answer: string;
 };
 
 /**
@@ -1259,6 +1287,31 @@ export type FoundFood = {
 };
 
 /**
+ * Guess
+ *
+ * A dish that it may be. An AI proposes it: nothing proves it.
+ */
+export type Guess = {
+    /**
+     * Name
+     */
+    name: string;
+    /**
+     * Country
+     */
+    country: string | null;
+    /**
+     * Why
+     */
+    why: string;
+    /**
+     * Confidence
+     */
+    confidence: 'strong' | 'possible' | 'faint';
+    recipe: RecipeSummary | null;
+};
+
+/**
  * Guest
  *
  * What one guest does not eat. No name: the page keeps it.
@@ -1955,6 +2008,71 @@ export type MediaState = {
      * Status
      */
     status: 'processing' | 'ready' | 'refused';
+};
+
+/**
+ * Memory
+ *
+ * What the person remembers.
+ */
+export type Memory = {
+    /**
+     * Memory
+     */
+    memory: string;
+};
+
+/**
+ * MemoryAnswer
+ *
+ * What the detective says after this round.
+ */
+export type MemoryAnswer = {
+    /**
+     * Message
+     */
+    message: string;
+    /**
+     * Questions
+     */
+    questions: Array<string>;
+    /**
+     * Guesses
+     */
+    guesses: Array<Guess>;
+};
+
+/**
+ * MemoryRound
+ *
+ * One round of the search. Ask again until `status` is final.
+ */
+export type MemoryRound = {
+    /**
+     * Id
+     */
+    id: string;
+    /**
+     * Status
+     */
+    status: 'queued' | 'running' | 'succeeded' | 'failed';
+    /**
+     * Error
+     */
+    error: string | null;
+    /**
+     * Round
+     */
+    round: number;
+    /**
+     * Memory
+     */
+    memory: string;
+    /**
+     * Clues
+     */
+    clues: Array<Clue>;
+    answer: MemoryAnswer | null;
 };
 
 /**
@@ -7467,6 +7585,91 @@ export type NoteGuestProgressResponses = {
 };
 
 export type NoteGuestProgressResponse = NoteGuestProgressResponses[keyof NoteGuestProgressResponses];
+
+export type TellMemoryData = {
+    body: Memory;
+    path?: never;
+    query?: never;
+    url: '/api/v1/assistant/memories';
+};
+
+export type TellMemoryErrors = {
+    /**
+     * The request was refused
+     */
+    '4XX': ErrorResponse;
+};
+
+export type TellMemoryError = TellMemoryErrors[keyof TellMemoryErrors];
+
+export type TellMemoryResponses = {
+    /**
+     * Successful Response
+     */
+    202: MemoryRound;
+};
+
+export type TellMemoryResponse = TellMemoryResponses[keyof TellMemoryResponses];
+
+export type AnswerMemoryData = {
+    body: Answers;
+    path: {
+        /**
+         * Round Id
+         */
+        round_id: string;
+    };
+    query?: never;
+    url: '/api/v1/assistant/memories/{round_id}/answers';
+};
+
+export type AnswerMemoryErrors = {
+    /**
+     * The request was refused
+     */
+    '4XX': ErrorResponse;
+};
+
+export type AnswerMemoryError = AnswerMemoryErrors[keyof AnswerMemoryErrors];
+
+export type AnswerMemoryResponses = {
+    /**
+     * Successful Response
+     */
+    202: MemoryRound;
+};
+
+export type AnswerMemoryResponse = AnswerMemoryResponses[keyof AnswerMemoryResponses];
+
+export type GetMemoryData = {
+    body?: never;
+    path: {
+        /**
+         * Round Id
+         */
+        round_id: string;
+    };
+    query?: never;
+    url: '/api/v1/assistant/memories/{round_id}';
+};
+
+export type GetMemoryErrors = {
+    /**
+     * The request was refused
+     */
+    '4XX': ErrorResponse;
+};
+
+export type GetMemoryError = GetMemoryErrors[keyof GetMemoryErrors];
+
+export type GetMemoryResponses = {
+    /**
+     * Successful Response
+     */
+    200: MemoryRound;
+};
+
+export type GetMemoryResponse = GetMemoryResponses[keyof GetMemoryResponses];
 
 export type GetWorldPastData = {
     body?: never;

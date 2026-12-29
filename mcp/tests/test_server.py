@@ -31,9 +31,14 @@ TOOLS = {
     "write_postcard",
     "travel_in_time",
     "get_recipe_history",
+    "get_lost_dish",
+    "find_lost_dish",
+    "answer_lost_dish",
 }
 # None of them can publish, send, or delete.
 CHANGING = {
+    "answer_lost_dish",
+    "find_lost_dish",
     "write_postcard",
     "request_adaptation",
     "plan_shared_dinner",
@@ -42,6 +47,7 @@ CHANGING = {
 # The routes behind the tools, as the contract writes them.
 ROUTES = {
     "get": [
+        "assistant/memories/{round_id}",
         "countries/{code}/time",
         "recipes/{slug}/time",
         "me/postcards",
@@ -53,7 +59,14 @@ ROUTES = {
         "me/dinners",
         "me/dinners/{dinner_id}",
     ],
-    "post": ["me/postcards", "assistant/runs", "me/dinners", "me/dinners/{dinner_id}/move"],
+    "post": [
+        "assistant/memories",
+        "assistant/memories/{round_id}/answers",
+        "me/postcards",
+        "assistant/runs",
+        "me/dinners",
+        "me/dinners/{dinner_id}/move",
+    ],
 }
 
 Connect = Callable[..., Client]

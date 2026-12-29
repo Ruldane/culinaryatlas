@@ -4200,6 +4200,146 @@
         }
       }
     },
+    "/api/v1/assistant/memories": {
+      "post": {
+        "tags": [
+          "assistant"
+        ],
+        "summary": "Tell Memory",
+        "description": "Receive a memory. It is forgotten after a week.",
+        "operationId": "tellMemory",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/Memory"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "202": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/MemoryRound"
+                }
+              }
+            }
+          },
+          "4XX": {
+            "description": "The request was refused",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/assistant/memories/{round_id}/answers": {
+      "post": {
+        "tags": [
+          "assistant"
+        ],
+        "summary": "Answer Memory",
+        "description": "Receive the answers. They start the next round.",
+        "operationId": "answerMemory",
+        "parameters": [
+          {
+            "name": "round_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "uuid",
+              "title": "Round Id"
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/Answers"
+              }
+            }
+          }
+        },
+        "responses": {
+          "202": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/MemoryRound"
+                }
+              }
+            }
+          },
+          "4XX": {
+            "description": "The request was refused",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/assistant/memories/{round_id}": {
+      "get": {
+        "tags": [
+          "assistant"
+        ],
+        "summary": "Get Memory",
+        "description": "Return a round and its answer.",
+        "operationId": "getMemory",
+        "parameters": [
+          {
+            "name": "round_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "uuid",
+              "title": "Round Id"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/MemoryRound"
+                }
+              }
+            }
+          },
+          "4XX": {
+            "description": "The request was refused",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
     "/api/v1/time": {
       "get": {
         "tags": [
@@ -7221,6 +7361,29 @@
         "title": "Aisle",
         "description": "The parts of a shop, in the order of a usual walk."
       },
+      "Answers": {
+        "properties": {
+          "answers": {
+            "items": {
+              "type": "string",
+              "maxLength": 500,
+              "minLength": 0,
+              "pattern": "^[^\\x00]*$"
+            },
+            "type": "array",
+            "maxItems": 3,
+            "minItems": 1,
+            "title": "Answers"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "answers"
+        ],
+        "title": "Answers",
+        "description": "One answer for each question, in the same order. Empty when nothing comes back."
+      },
       "AppealAnswer": {
         "properties": {
           "note": {
@@ -7562,6 +7725,25 @@
         ],
         "title": "BasketRecipe",
         "description": "A recipe, and for how many people."
+      },
+      "Clue": {
+        "properties": {
+          "question": {
+            "type": "string",
+            "title": "Question"
+          },
+          "answer": {
+            "type": "string",
+            "title": "Answer"
+          }
+        },
+        "type": "object",
+        "required": [
+          "question",
+          "answer"
+        ],
+        "title": "Clue",
+        "description": "A question that was answered."
       },
       "CollectionChoice": {
         "properties": {
@@ -9195,6 +9377,58 @@
         "title": "FoundFood",
         "description": "What a model believes it saw."
       },
+      "Guess": {
+        "properties": {
+          "name": {
+            "type": "string",
+            "title": "Name"
+          },
+          "country": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Country"
+          },
+          "why": {
+            "type": "string",
+            "title": "Why"
+          },
+          "confidence": {
+            "type": "string",
+            "enum": [
+              "strong",
+              "possible",
+              "faint"
+            ],
+            "title": "Confidence"
+          },
+          "recipe": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/RecipeSummary"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          }
+        },
+        "type": "object",
+        "required": [
+          "name",
+          "country",
+          "why",
+          "confidence",
+          "recipe"
+        ],
+        "title": "Guess",
+        "description": "A dish that it may be. An AI proposes it: nothing proves it."
+      },
       "Guest": {
         "properties": {
           "groups": {
@@ -10389,6 +10623,121 @@
         ],
         "title": "MediaState",
         "description": "A photo and how far its preparation is."
+      },
+      "Memory": {
+        "properties": {
+          "memory": {
+            "type": "string",
+            "maxLength": 3000,
+            "minLength": 20,
+            "pattern": "^[^\\x00]*$",
+            "title": "Memory"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "memory"
+        ],
+        "title": "Memory",
+        "description": "What the person remembers."
+      },
+      "MemoryAnswer": {
+        "properties": {
+          "message": {
+            "type": "string",
+            "title": "Message"
+          },
+          "questions": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Questions"
+          },
+          "guesses": {
+            "items": {
+              "$ref": "#/components/schemas/Guess"
+            },
+            "type": "array",
+            "title": "Guesses"
+          }
+        },
+        "type": "object",
+        "required": [
+          "message",
+          "questions",
+          "guesses"
+        ],
+        "title": "MemoryAnswer",
+        "description": "What the detective says after this round."
+      },
+      "MemoryRound": {
+        "properties": {
+          "id": {
+            "type": "string",
+            "format": "uuid",
+            "title": "Id"
+          },
+          "status": {
+            "type": "string",
+            "enum": [
+              "queued",
+              "running",
+              "succeeded",
+              "failed"
+            ],
+            "title": "Status"
+          },
+          "error": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Error"
+          },
+          "round": {
+            "type": "integer",
+            "title": "Round"
+          },
+          "memory": {
+            "type": "string",
+            "title": "Memory"
+          },
+          "clues": {
+            "items": {
+              "$ref": "#/components/schemas/Clue"
+            },
+            "type": "array",
+            "title": "Clues"
+          },
+          "answer": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/MemoryAnswer"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          }
+        },
+        "type": "object",
+        "required": [
+          "id",
+          "status",
+          "error",
+          "round",
+          "memory",
+          "clues",
+          "answer"
+        ],
+        "title": "MemoryRound",
+        "description": "One round of the search. Ask again until `status` is final."
       },
       "MessageItem": {
         "properties": {

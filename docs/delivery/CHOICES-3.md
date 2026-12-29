@@ -32,3 +32,10 @@ The owner asked for these ten ideas on 2026-12-29, in this order, each one on th
 - Left out: ten dates whose source was Wikipedia, named no place, or doubted itself.
 - Silence means "no source here", never "always there". Where a food was before the year 1000 rests partly on general knowledge.
 - A recipe that offers a choice, "butter or oil", counts with both.
+
+## The dish of your life (F40)
+
+- A round is one paid request to the model, and four rounds are the most.
+- Three questions at most in a round. An empty answer is allowed: forgetting is part of the game.
+- A guess says "strong", "possible" or "faint", and why. It links to a recipe only when the atlas has this very dish.
+- The words of the memory go to the AI provider, as those of the assistant do. The site forgets them after 7 days.

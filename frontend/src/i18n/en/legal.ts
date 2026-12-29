@@ -28,7 +28,7 @@ export const legal = {
   'privacy.time.account': 'Your account and what you wrote: until you delete them.',
   'privacy.time.shelf': 'Photos of your shelf: until they are read, one day at most.',
   'privacy.time.kitchen':
-    'Recipes that you told or photographed, and calls for help while cooking: 7 days. The photo of a card goes as soon as it is read.',
+    'Recipes that you told or photographed, memories of a lost dish, and calls for help while cooking: 7 days. The photo of a card goes as soon as it is read.',
   'privacy.time.links':
     'Shared dinners, with the first name that a guest gave: 30 days after the dinner. Postcards: 90 days. The person who receives one can delete it.',
   'privacy.time.assistant': 'Conversations with the assistant: 180 days after the last question.',

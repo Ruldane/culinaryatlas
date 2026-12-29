@@ -49,6 +49,7 @@ For each feature, check only after implementation, required tests, docs and acce
 - [ ] F37 Dinner together, built: [API tests](../backend/tests/features/dinners), [screen tests](../frontend/src/pages/dinners/dinners.test.tsx), [MCP tests](../mcp/tests/test_dinners.py), [browser journey](../frontend/tests/e2e/wonders.spec.ts).
 - [ ] F38 Edible postcards, built: [API tests](../backend/tests/features/postcards), [screen tests](../frontend/src/pages/postcards/postcards.test.tsx), [MCP tests](../mcp/tests/test_postcards.py), [browser journey](../frontend/tests/e2e/wonders.spec.ts).
 - [ ] F39 The time machine, built: [dates and sources](../backend/app/modules/timetravel/arrivals.json), [API tests](../backend/tests/features/timetravel), [screen tests](../frontend/src/pages/time/time.test.tsx), [MCP tests](../mcp/tests/test_timetravel.py), [browser journey](../frontend/tests/e2e/wonders.spec.ts).
+- [ ] F40 The dish of your life, built: [API tests](../backend/tests/features/ai/test_memories.py), [screen tests](../frontend/src/pages/memories/memories.test.tsx), [MCP tests](../mcp/tests/test_memories.py), [browser journey](../frontend/tests/e2e/wonders.spec.ts).
 - [ ] Basket and PDF, classics of the world, living site, built: [screen tests](../frontend/src/pages/basket/basket.test.tsx), [classics tests](../backend/tests/unit/test_classics.py), [browser journey](../frontend/tests/e2e/living.spec.ts).
 
 ## Latest evidence

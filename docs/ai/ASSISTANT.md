@@ -35,6 +35,7 @@ They have their own page, one call each, and the same budget, key and `AI_OPEN_T
 - **Family card and told recipe (F29, F30):** the model writes a draft from a photo or a story. What the cook did not say comes back as a question, and the original words stay beside the draft.
 - **Missing facts:** when a recipe is sent for approval without its servings, time, difficulty or kind of dish, the model estimates them. The page writes "Estimated by an AI" under each one. What the recipe says never changes. `python -m app.manage estimate` asks again for all that is still missing. Without a key, the page leaves the line out.
 - **Rescue (F31):** the model sees the recipe, the step and the problem. The fixed safety rules read its advice, and "throw it away" comes before anything else.
+- **Dish of a memory (F40):** the site first searches the atlas with the words of the memory, by words and by meaning, and gives the model at most 12 recipes. The model answers with questions and guesses. A recipe or a country that does not exist here is dropped, a link refuses the whole answer, and the fourth round must give a guess. The page says that an AI guesses. The rules are in [memory.py](../../backend/app/ai/kitchen/memory.py).
 
 ## Safety rules
 

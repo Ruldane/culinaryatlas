@@ -31,6 +31,9 @@ _REFUSALS = {
     "too_many_threads": "Too many conversations. The person must delete one on the site.",
     "too_many_dinners": "Too many dinners are planned. The person must delete one on the site.",
     "too_many_postcards": "Too many postcards. The person must delete one on the site.",
+    "case_closed": "This round waits for no answer. Read it, or start again with find_lost_dish.",
+    "wrong_answers": "Give one answer for each question, in order. It can be an empty text.",
+    "model_off": "The part that uses a model is not open to this person yet.",
     "invalid_request": "The API refused these values.",
 }
 

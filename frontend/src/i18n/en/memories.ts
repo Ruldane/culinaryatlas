@@ -1,0 +1,32 @@
+/** Texts about the search for the dish of a memory. */
+export const memories = {
+  'kitchen.memories': 'The dish of your life',
+  'kitchen.memories.text': 'Tell a memory. A detective looks for the dish.',
+  'memory.title': 'The dish of your life',
+  'memory.text':
+    'A soup at a neighbor’s, a cake that nobody could name, a street stall one summer. Tell what comes back, and the detective will ask about the rest.',
+  'memory.label': 'What do you remember?',
+  'memory.hint': 'The smell, the color, the people, the place, the weather. Any language.',
+  'memory.submit': 'Open the case',
+  'memory.privacy':
+    'An AI reads your words. No need to give names. The site forgets the whole case after 7 days.',
+  'memory.file': 'The case, round {round}',
+  'memory.working': 'The detective is looking through the atlas…',
+  'memory.failed': 'The detective found no lead.',
+  'memory.leads': 'The leads',
+  'memory.honest': 'These are guesses of an AI. You alone can recognize the taste.',
+  'memory.confidence.strong': 'A strong lead',
+  'memory.confidence.possible': 'A possible lead',
+  'memory.confidence.faint': 'A faint lead',
+  'memory.recipe': 'Open its recipe',
+  'memory.search': 'Look for it in the atlas',
+  'memory.questions': 'A few questions',
+  'memory.questions.text': 'Answer what you can. Leave empty what does not come back.',
+  'memory.answer': 'Give the answers',
+  'memory.again': 'Tell another memory',
+  'problem.no_lead': 'Tell a little more, or tell it another way.',
+  'problem.case_closed': 'This round is over. Open a new case.',
+  'problem.wrong_answers': 'Give one answer for each question.',
+  'field.memory.invalid': 'Write between 20 and 3000 characters.',
+  'field.answers.invalid': 'Answer at least one question.',
+} as const;

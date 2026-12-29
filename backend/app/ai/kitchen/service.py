@@ -9,12 +9,14 @@ from uuid import UUID
 from sqlalchemy import func, select, update
 from sqlalchemy.orm import Session
 
+from app.ai.kitchen.memory import solve
 from app.ai.kitchen.models import HelpKind, KitchenRequest
 from app.ai.kitchen.tasks import listen, read_card, rescue
 from app.ai.orchestration.meter import Meter
 from app.ai.orchestration.models import RunStatus
 from app.ai.providers.base import ModelError
 from app.core.errors import ApiError
+from app.infrastructure.embeddings import Embedder
 from app.infrastructure.orm import SessionFactory
 from app.infrastructure.storage import FileStore
 from app.modules.catalog.matching import LeftOut
@@ -37,7 +39,10 @@ def _key(request_id: UUID) -> str:
     return f"cards/{request_id}"
 
 
-def _start(db: Session, user_id: UUID, kind: HelpKind, question: dict[str, Any]) -> KitchenRequest:
+def start_request(
+    db: Session, user_id: UUID, kind: HelpKind, question: dict[str, Any]
+) -> KitchenRequest:
+    """Keep a request until the worker answers it."""
     request = KitchenRequest(user_id=user_id, kind=kind, question=question)
     db.add(request)
     db.flush()
@@ -48,14 +53,14 @@ def _start(db: Session, user_id: UUID, kind: HelpKind, question: dict[str, Any])
 def receive_card(db: Session, store: FileStore, content: bytes, user_id: UUID) -> KitchenRequest:
     """Keep the photo of a card until the worker has read it."""
     check_photo(content)
-    request = _start(db, user_id, HelpKind.PHOTO, {})
+    request = start_request(db, user_id, HelpKind.PHOTO, {})
     store.put(_key(request.id), content, "application/octet-stream")
     return request
 
 
 def receive_story(db: Session, story: str, user_id: UUID) -> KitchenRequest:
     """Keep a recipe as it was told."""
-    return _start(db, user_id, HelpKind.STORY, {"story": story})
+    return start_request(db, user_id, HelpKind.STORY, {"story": story})
 
 
 def ask_rescue(db: Session, user_id: UUID, slug: str, step: int, problem: str) -> KitchenRequest:
@@ -69,7 +74,7 @@ def ask_rescue(db: Session, user_id: UUID, slug: str, step: int, problem: str) -
         raise ApiError(404, "not_found", "This recipe has no such step.")
     recipe = from_version(version).model_copy(update={"photo": None})
     question = {"recipe": recipe.model_dump(mode="json"), "step": step, "problem": problem}
-    return _start(db, user_id, HelpKind.RESCUE, question)
+    return start_request(db, user_id, HelpKind.RESCUE, question)
 
 
 def find_request(
@@ -78,6 +83,16 @@ def find_request(
     """Return a request of this person. That of someone else does not exist."""
     request = db.get(KitchenRequest, request_id, with_for_update=lock)
     if request is None or request.user_id != user_id:
+        raise ApiError(404, "not_found", "This request is not here.")
+    return request
+
+
+def find_help(
+    db: Session, user_id: UUID, request_id: UUID, *, lock: bool = False
+) -> KitchenRequest:
+    """Return a request that is not the search of a memory, which has its own page."""
+    request = find_request(db, user_id, request_id, lock=lock)
+    if request.kind == HelpKind.MEMORY:
         raise ApiError(404, "not_found", "This request is not here.")
     return request
 
@@ -105,8 +120,15 @@ def purge_requests(db: Session, store: FileStore) -> None:
 class KitchenWork:
     """Never raises after the model was asked: a second attempt would be paid a second time."""
 
-    def __init__(self, factory: SessionFactory, store: FileStore, meter: Meter) -> None:
+    def __init__(
+        self,
+        factory: SessionFactory,
+        store: FileStore,
+        meter: Meter,
+        embedder: Embedder | None = None,
+    ) -> None:
         self._factory = factory
+        self._embedder = embedder
         self._store = store
         self._meter = meter
 
@@ -137,6 +159,8 @@ class KitchenWork:
             question = request.question
             if request.kind == HelpKind.STORY:
                 return lambda: listen(self._meter, question["story"])
+            if request.kind == HelpKind.MEMORY:
+                return lambda: solve(self._factory, self._embedder, self._meter, question)
             if request.kind == HelpKind.RESCUE:
                 saved = read_preferences(db, request.user_id)
                 left_out = LeftOut(

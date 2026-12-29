@@ -109,6 +109,24 @@ class RescuePlan(_Output):
     next_time: Annotated[str, Field(max_length=500)]
 
 
+class MemoryGuess(_Output):
+    """A dish that the memory may be about."""
+
+    name: Annotated[str, Field(min_length=1, max_length=120)]
+    country: Annotated[str, Field(max_length=2)] | None
+    why: Annotated[str, Field(min_length=1, max_length=500)]
+    confidence: Literal["strong", "possible", "faint"]
+    recipe: str | None
+
+
+class MemoryCase(_Output):
+    """What the detective of lost dishes says after one round."""
+
+    message: Annotated[str, Field(min_length=1, max_length=600)]
+    questions: Annotated[list[Annotated[str, Field(max_length=300)]], Field(max_length=3)]
+    guesses: Annotated[list[MemoryGuess], Field(max_length=3)]
+
+
 class SeenFood(_Output):
     """A food in a photo."""
 

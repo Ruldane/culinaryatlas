@@ -101,6 +101,23 @@ class FakeModel:
             "course": "main",
         }
 
+    def _remember(self, data: dict[str, Any]) -> dict[str, Any]:
+        first = data["recipes"][0] if data["recipes"] else None
+        sure = bool(data["clues"])
+        return {
+            "message": "I think I know this dish." if sure else "I have a first lead.",
+            "questions": [] if sure or data["last_round"] else ["Was it eaten hot or cold?"],
+            "guesses": [
+                {
+                    "name": first["title"] if first else "Stew of the house",
+                    "country": None,
+                    "why": "It has what you remember.",
+                    "confidence": "strong" if sure else "possible",
+                    "recipe": first["id"] if first else None,
+                }
+            ],
+        }
+
     def _rescue(self, data: dict[str, Any]) -> dict[str, Any]:
         return {
             "throw_away": False,

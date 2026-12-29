@@ -31,7 +31,7 @@ export const legal: Record<keyof typeof en, string> = {
     'Votre compte et ce que vous avez écrit : jusqu’à ce que vous les supprimiez.',
   'privacy.time.shelf': 'Les photos de votre étagère : le temps de les lire, un jour au plus.',
   'privacy.time.kitchen':
-    'Les recettes racontées ou photographiées, et les appels à l’aide en cuisine : 7 jours. La photo d’une fiche part dès qu’elle est lue.',
+    'Les recettes racontées ou photographiées, les souvenirs d’un plat perdu, et les appels à l’aide en cuisine : 7 jours. La photo d’une fiche part dès qu’elle est lue.',
   'privacy.time.links':
     'Dîners partagés, avec le prénom donné par un invité : 30 jours après le dîner. Cartes postales : 90 jours. La personne qui en reçoit une peut la supprimer.',
   'privacy.time.assistant':

@@ -17,6 +17,7 @@ from culinary_mcp.tools.annotations import READS
 from culinary_mcp.tools.assistant import add_assistant
 from culinary_mcp.tools.dinners import add_dinners
 from culinary_mcp.tools.discovery import add_discovery
+from culinary_mcp.tools.memories import add_memories
 from culinary_mcp.tools.postcards import add_postcards
 from culinary_mcp.tools.recipes import add_recipes
 from culinary_mcp.tools.timetravel import add_timetravel
@@ -48,6 +49,7 @@ def create_server(
     add_dinners(server, api)
     add_postcards(server, api)
     add_timetravel(server, api)
+    add_memories(server, api)
     add_catalog(server, api)
     return server
 

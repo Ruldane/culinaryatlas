@@ -1,0 +1,99 @@
+.page {
+  display: grid;
+  gap: var(--space-5);
+  padding: var(--space-5) var(--page-gutter) var(--space-7);
+}
+
+.page > * {
+  min-inline-size: 0;
+}
+
+.page h1 {
+  margin: 0;
+  font-size: var(--text-title);
+}
+
+.page header p {
+  max-inline-size: 60ch;
+}
+
+.paper {
+  max-inline-size: 46rem;
+}
+
+.quiet {
+  color: var(--color-muted);
+}
+
+/* The file of the case: ruled paper with a warm edge. */
+.file {
+  max-inline-size: 52rem;
+  padding: var(--space-4) var(--space-5);
+  border-inline-start: 0.75rem solid var(--color-warm);
+  background: repeating-linear-gradient(
+      transparent 0 1.75rem,
+      var(--color-border) 1.75rem calc(1.75rem + 1px)
+    )
+    var(--color-surface);
+}
+
+.file > * {
+  margin: 0 0 var(--space-3);
+}
+
+.file h2 {
+  font-size: var(--text-lead);
+}
+
+.file blockquote {
+  overflow-wrap: anywhere;
+  white-space: pre-line;
+}
+
+.file dt {
+  font-weight: 650;
+}
+
+.file dd {
+  margin: 0 0 var(--space-2);
+  overflow-wrap: anywhere;
+}
+
+.working {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  margin: 0;
+  font-weight: 650;
+}
+
+.lens {
+  inline-size: 3.5rem;
+  fill: rgb(226 169 51 / 25%);
+  stroke: var(--color-ink);
+  stroke-linecap: round;
+  stroke-width: 5;
+  animation: look 2.6s var(--ease-glide) infinite;
+}
+
+@keyframes look {
+  0%,
+  100% {
+    transform: translate(0, 0);
+  }
+
+  35% {
+    transform: translate(1.2rem, -0.5rem) rotate(12deg);
+  }
+
+  70% {
+    transform: translate(2.2rem, 0.4rem) rotate(-8deg);
+  }
+}
+
+.message {
+  max-inline-size: 40ch;
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: var(--text-lead);
+}

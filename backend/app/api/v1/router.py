@@ -16,6 +16,7 @@ from app.api.v1 import (
     kitchen,
     library,
     media,
+    memories,
     messages,
     moderation,
     operations,
@@ -61,6 +62,7 @@ router.include_router(moderation.admin_router)
 router.include_router(household.router)
 router.include_router(ideas.router)
 router.include_router(dinners.router)
+router.include_router(memories.router)
 router.include_router(timetravel.router)
 router.include_router(postcards.router)
 router.include_router(pantry.router)

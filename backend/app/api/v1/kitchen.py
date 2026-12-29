@@ -131,11 +131,11 @@ def get_kitchen_help(
 ) -> KitchenHelp:
     """Return a request and its answer."""
     response.headers["Cache-Control"] = "no-store"
-    return _describe(service.find_request(db, user.id, request_id))
+    return _describe(service.find_help(db, user.id, request_id))
 
 
 @router.post("/kitchen-help/{request_id}/save", operation_id="saveKeptRecipe")
 def save_kept_recipe(request_id: UUID, user: CurrentUser, db: Db) -> SavedRecipe:
     """Copy the recipe to the studio, as a private draft."""
-    request = service.find_request(db, user.id, request_id, lock=True)
+    request = service.find_help(db, user.id, request_id, lock=True)
     return SavedRecipe(recipe_id=service.save_recipe(db, request))

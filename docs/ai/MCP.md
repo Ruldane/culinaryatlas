@@ -23,6 +23,8 @@ The server calls the API with the access token of one person. It holds no busine
 | write_postcard | Write one and get its link | kitchen:write |
 | travel_in_time | What a country could cook in a year, with sources (F39) | recipe:read |
 | get_recipe_history | Which foods of a dish came from elsewhere, and when | recipe:read |
+| find_lost_dish, answer_lost_dish | Look for the dish of a memory, round after round (F40) | assistant:run |
+| get_lost_dish | The questions and the guesses of a round | assistant:run |
 
 Resources: `culinary://recipes/{slug}` and `culinary://cuisines`, with the scope recipe:read.
 

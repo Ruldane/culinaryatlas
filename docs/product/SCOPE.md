@@ -52,6 +52,7 @@ Priority: P0 = core launch foundation; P1 = community and household expansion; P
 | F37 | P2 | Dinner together, far apart | Two distant kitchens follow the same steps on one clock and sit down together; the guest needs no account. |
 | F38 | P2 | Edible postcards | A dish with a few words and a stamp, opened from a private link. |
 | F39 | P2 | The time machine | A map of what each country could cook in any year from 1000 to 2000, with a source for each date. |
+| F40 | P2 | The dish of your life | Tell a memory; the site asks a few questions and proposes the dish, with its doubts. |
 
 The owner asked for F27 to F36 on 2026-12-29, together with three things that belong to no single feature: a basket that turns recipes into a shopping list on paper (PDF), classics of nearly every country, and a site that feels alive. F37 to F46, the ten little wonders, were asked the same day, each one also in the MCP server.
 

@@ -62,7 +62,7 @@ class Mailbox:
         assistant = AssistantWork(self._factory, FakeEmbedder(), self.model, self.budget)
         meter = Meter(self._factory, self.model, self.budget)
         photos = PhotoWork(self._factory, self._store, meter)
-        kitchen = KitchenWork(self._factory, self._store, meter)
+        kitchen = KitchenWork(self._factory, self._store, meter, FakeEmbedder())
         translations = TranslationWork(self._factory, meter)
         process_outbox(
             self._factory,

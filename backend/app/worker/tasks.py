@@ -62,7 +62,7 @@ def register_tasks(celery: Celery, settings: Settings) -> None:
             assistant = AssistantWork(factory, embedder, model, budget)
             meter = Meter(factory, model, budget)
             photos = PhotoWork(factory, store, meter)
-            kitchen = KitchenWork(factory, store, meter)
+            kitchen = KitchenWork(factory, store, meter, embedder)
             translations = TranslationWork(factory, meter)
             estimates = EstimateWork(factory, meter)
             models = (assistant, photos, kitchen, translations, estimates)

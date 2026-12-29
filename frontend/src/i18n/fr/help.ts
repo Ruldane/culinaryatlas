@@ -119,4 +119,10 @@ export const help: Record<keyof typeof en, string> = {
     'Changez l’année, puis choisissez un pays sur la carte ou dans la liste. Chaque aliment qui n’était pas encore là vient avec sa date et sa source.',
   'help.time.gives':
     'Une carte qui se colore à mesure que voyagent les tomates, les piments et le blé. Rien n’est enregistré.',
+
+  'help.memories.does': 'Il cherche un plat que vous avez mangé un jour et jamais retrouvé.',
+  'help.memories.asks':
+    'Racontez le souvenir, puis répondez à trois questions au plus par tour, en quatre tours au plus.',
+  'help.memories.gives':
+    'Des pistes avec leur degré de confiance, liées à une recette de l’atlas quand elle existe. C’est une IA qui suppose, et elle le dit. L’enquête est oubliée après 7 jours.',
 };

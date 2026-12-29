@@ -46,6 +46,7 @@ All endpoints are under /api/v1 except health/readiness and generated documentat
 | F37 (built) | GET/POST /me/dinners; GET/DELETE /me/dinners/{id}; POST /me/dinners/{id}/link, /move, /progress. With the header `X-Link-Secret`: GET /dinners/guest, POST /dinners/guest/progress |
 | F38 (built) | GET/POST /me/postcards; DELETE /me/postcards/{id}. With the header `X-Link-Secret`: POST /postcards/open, /postcards/throw-away |
 | F39 (built) | GET /time, /countries/{code}/time?year=, /recipes/{slug}/time; public |
+| F40 (built) | POST /assistant/memories, /assistant/memories/{id}/answers (202); GET /assistant/memories/{id} until its status is final |
 | Basket (built) | POST /basket answers the lines by aisle, POST /basket/pdf?today&language the same on paper; public, and nothing is stored. POST /me/shopping-lists/from-basket keeps it as a list |
 | Review queue (built) | GET /admin/reviews?country= with a card and the count of each country; POST /admin/reviews/approve takes up to 200 recipes, each with the version that was shown, and answers those that changed meanwhile |
 | Accounts, Phase 5 (built) | `code` in /auth/login: 401 `code_required` only after a right password. POST /me/second-factor (password, answers a secret), /me/second-factor/confirm (first code, answers 10 recovery codes), /me/second-factor/remove (password and code). GET /me/export; POST /me/delete (password, and a code when it is on) |

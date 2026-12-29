@@ -91,3 +91,28 @@ test('the time machine takes the tomatoes out of France', async ({ page }) => {
   await page.goto('/recipes/ratatouille');
   await expect(page.getByRole('heading', { name: 'The journey of its foods' })).toBeVisible();
 });
+
+test('a memory leads to a dish, by questions', async ({ page }) => {
+  test.setTimeout(60_000);
+  await join(page, invite(), newHandle('dreamer'));
+  await page.goto('/lost-dish');
+  await expectAccessible(page);
+  await page
+    .getByLabel('What do you remember?')
+    .fill('My aunt in Nice cooked aubergines, courgettes and tomatoes for hours.');
+  await page.getByRole('button', { name: 'Open the case' }).click();
+  await page
+    .getByLabel('Was it eaten hot or cold?')
+    .fill('Cold, the next day', { timeout: 20_000 });
+  await expectAccessible(page);
+  await page.getByRole('button', { name: 'Give the answers' }).click();
+  await expect(page.getByText('A strong lead')).toBeVisible({ timeout: 20_000 });
+  await expectAccessible(page);
+  await page.waitForTimeout(1000);
+  await page.screenshot({
+    path: `test-results/memory-${test.info().project.name}.png`,
+    fullPage: true,
+  });
+  await page.getByRole('link', { name: 'Open its recipe' }).click();
+  await expect(page.getByRole('heading', { level: 1 })).toBeVisible();
+});
