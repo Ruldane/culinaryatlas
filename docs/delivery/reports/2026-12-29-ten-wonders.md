@@ -13,6 +13,7 @@ Date: 2026-12-29. It follows the [report on My kitchen](2026-12-29-kitchen.md). 
 - A backup now holds the voices of the capsules. It only held the photos.
 - Two pages used a color that did not exist and showed black. A test now checks every color name.
 - On the weather page and the time machine, a choice could jump back for an instant on a busy computer. It now stays where it was put.
+- Nine of the ten wonders stood at the bottom of My kitchen, among people and tastes, and no menu led to them. The owner could not find them. They now stand together, first in My kitchen, on the home page and under Wonders in the menu.
 
 ## Limits
 

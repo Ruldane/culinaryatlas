@@ -38,3 +38,36 @@ test('a short list replaces the pictures, and the next visit remembers it', asyn
     'true',
   );
 });
+
+const TEN = [
+  ['Dinner together, far apart', '/dinners'],
+  ['Edible postcards', '/postcards'],
+  ['The time machine', '/time'],
+  ['The dish of your life', '/lost-dish'],
+  ['Around the world in 80 dinners', '/journey'],
+  ['The duel of the grandmothers', '/duels'],
+  ['The weather on the plate', '/weather'],
+  ['A restaurant for one evening', '/restaurant'],
+  ['The ghost recipe', '/ghost'],
+  ['The capsule', '/capsules'],
+];
+
+test.each(['/kitchen', '/', '/wonders'])('the ten wonders stand together on %s', async (page) => {
+  signedInAs(ada);
+  renderApp(page);
+
+  const wonders = await screen.findByRole('region', { name: 'Little wonders' });
+
+  const links = within(wonders).getAllByRole('link');
+  expect(links.map((link) => [link.textContent, link.getAttribute('href')])).toEqual(TEN);
+});
+
+test('the wonders come first in the kitchen, and the menu leads to them', async () => {
+  signedInAs(ada);
+  renderApp('/kitchen');
+  await screen.findByRole('region', { name: 'Little wonders' });
+
+  expect(screen.getAllByRole('region')[0]).toHaveAccessibleName('Little wonders');
+  const menu = screen.getByRole('navigation', { name: 'Main' });
+  expect(within(menu).getByRole('link', { name: 'Wonders' })).toHaveAttribute('href', '/wonders');
+});

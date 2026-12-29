@@ -61,6 +61,7 @@ import { TimePage } from '@/pages/time/TimePage';
 import { LostDishPage } from '@/pages/memories/LostDishPage';
 import { JourneyPage } from '@/pages/journeys/JourneyPage';
 import { DuelsPage } from '@/pages/duels/DuelsPage';
+import { WondersPage } from '@/pages/wonders/WondersPage';
 import { WeatherPage } from '@/pages/weather/WeatherPage';
 import { MenuPage } from '@/pages/suppers/MenuPage';
 import { RestaurantPage } from '@/pages/suppers/RestaurantPage';
@@ -99,6 +100,7 @@ export const routes: RouteObject[] = [
       { path: '/messages', element: <MessagesPage /> },
       { path: '/messages/:handle', element: <ConversationPage /> },
       { path: '/cooks/:handle', element: <CookPage /> },
+      { path: '/wonders', element: <WondersPage /> },
       { path: '/kitchen', element: <KitchenPage /> },
       { path: '/assistant', element: <AssistantPage key="new" /> },
       { path: '/assistant/:id', element: <AssistantPage key="thread" /> },

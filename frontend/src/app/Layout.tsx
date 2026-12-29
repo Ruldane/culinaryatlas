@@ -28,6 +28,7 @@ export function Layout() {
         <nav aria-label={t('nav.label')} className={styles.nav}>
           <Link to="/atlas">{t('nav.atlas')}</Link>
           <Link to="/recipes">{t('nav.recipes')}</Link>
+          <Link to="/wonders">{t('nav.wonders')}</Link>
           <Link to="/assistant">{t('nav.assistant')}</Link>
           <BasketLink />
           <AccountLink />

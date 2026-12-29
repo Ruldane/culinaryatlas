@@ -1,6 +1,7 @@
 import type { dinners as en } from '../en/dinners';
 
 export const dinners: Record<keyof typeof en, string> = {
+  'nav.wonders': 'Merveilles',
   'kitchen.group.wonders': 'Petites merveilles',
   'kitchen.dinners': 'Dîner ensemble, de loin',
   'kitchen.dinners.text': 'Deux cuisines, un plat, une seule horloge.',

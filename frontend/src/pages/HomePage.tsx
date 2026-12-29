@@ -4,6 +4,8 @@ import { Field } from '@/components/forms/Field';
 import { AtlasPlate } from '@/components/ui/AtlasPlate';
 import { PageTitle } from '@/components/ui/PageTitle';
 import { useCountries } from '@/features/atlas/useAtlas';
+import { Rooms } from '@/features/kitchen/Rooms';
+import { WONDERS } from '@/features/kitchen/wonders';
 import { readFilters, writeFilters } from '@/features/recipes/filters';
 import { Orbit } from '@/features/pictures/Orbit';
 import { RecipeRows } from '@/features/recipes/RecipeRows';
@@ -33,6 +35,9 @@ export function HomePage() {
           </p>
         </div>
       </section>
+      <div className={styles.wonders}>
+        <Rooms title={t('kitchen.group.wonders')} rooms={WONDERS} />
+      </div>
       <Countries />
       <Recent />
     </>

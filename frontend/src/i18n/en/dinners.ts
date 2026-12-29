@@ -1,5 +1,6 @@
 /** Texts about the dinner that two distant kitchens cook together, and about private links. */
 export const dinners = {
+  'nav.wonders': 'Wonders',
   'kitchen.group.wonders': 'Little wonders',
   'kitchen.dinners': 'Dinner together, far apart',
   'kitchen.dinners.text': 'Two kitchens, one dish, one clock.',

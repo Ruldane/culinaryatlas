@@ -1,0 +1,3 @@
+.page {
+  padding: var(--space-4) var(--page-gutter) var(--space-7);
+}
