@@ -29,6 +29,8 @@ TOOLS = {
     "move_shared_dinner",
     "list_postcards",
     "write_postcard",
+    "travel_in_time",
+    "get_recipe_history",
 }
 # None of them can publish, send, or delete.
 CHANGING = {
@@ -40,6 +42,8 @@ CHANGING = {
 # The routes behind the tools, as the contract writes them.
 ROUTES = {
     "get": [
+        "countries/{code}/time",
+        "recipes/{slug}/time",
         "me/postcards",
         "recipes",
         "recipes/{slug}",

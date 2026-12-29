@@ -1,0 +1,5242 @@
+{
+ "regions": {
+  "southern_europe": {
+   "name": "Southern Europe",
+   "countries": [
+    "IT",
+    "ES",
+    "PT",
+    "GR",
+    "MT",
+    "SM",
+    "VA",
+    "AD",
+    "GI",
+    "CY"
+   ]
+  },
+  "western_europe": {
+   "name": "Western Europe",
+   "countries": [
+    "FR",
+    "BE",
+    "NL",
+    "LU",
+    "DE",
+    "AT",
+    "CH",
+    "LI",
+    "MC"
+   ]
+  },
+  "northern_europe": {
+   "name": "Northern Europe",
+   "countries": [
+    "GB",
+    "IE",
+    "IM",
+    "JE",
+    "GG",
+    "DK",
+    "NO",
+    "SE",
+    "FI",
+    "IS",
+    "FO",
+    "AX",
+    "SJ",
+    "EE",
+    "LV",
+    "LT",
+    "GL"
+   ]
+  },
+  "eastern_europe": {
+   "name": "Eastern Europe and the Balkans",
+   "countries": [
+    "PL",
+    "CZ",
+    "SK",
+    "HU",
+    "RO",
+    "BG",
+    "MD",
+    "UA",
+    "BY",
+    "RU",
+    "SI",
+    "HR",
+    "BA",
+    "RS",
+    "ME",
+    "XK",
+    "MK",
+    "AL"
+   ]
+  },
+  "middle_east_north_africa": {
+   "name": "Middle East and North Africa",
+   "countries": [
+    "TR",
+    "SY",
+    "LB",
+    "IL",
+    "PS",
+    "JO",
+    "IQ",
+    "IR",
+    "KW",
+    "SA",
+    "BH",
+    "QA",
+    "AE",
+    "OM",
+    "YE",
+    "EG",
+    "LY",
+    "TN",
+    "DZ",
+    "MA",
+    "EH"
+   ]
+  },
+  "west_central_africa": {
+   "name": "West and Central Africa",
+   "countries": [
+    "MR",
+    "ML",
+    "NE",
+    "TD",
+    "SN",
+    "GM",
+    "GW",
+    "GN",
+    "SL",
+    "LR",
+    "CI",
+    "GH",
+    "TG",
+    "BJ",
+    "BF",
+    "NG",
+    "CM",
+    "CV",
+    "SH",
+    "GA",
+    "CG",
+    "CD",
+    "CF",
+    "GQ",
+    "ST",
+    "AO"
+   ]
+  },
+  "east_southern_africa": {
+   "name": "East and Southern Africa",
+   "countries": [
+    "SD",
+    "SS",
+    "ER",
+    "ET",
+    "DJ",
+    "SO",
+    "KE",
+    "UG",
+    "RW",
+    "BI",
+    "TZ",
+    "MW",
+    "MZ",
+    "ZM",
+    "ZW",
+    "BW",
+    "NA",
+    "ZA",
+    "LS",
+    "SZ",
+    "MG",
+    "KM",
+    "YT",
+    "SC",
+    "MU",
+    "RE",
+    "TF",
+    "BV"
+   ]
+  },
+  "central_asia": {
+   "name": "Central Asia and the Caucasus",
+   "countries": [
+    "GE",
+    "AM",
+    "AZ",
+    "KZ",
+    "KG",
+    "TJ",
+    "TM",
+    "UZ",
+    "AF",
+    "MN"
+   ]
+  },
+  "south_asia": {
+   "name": "South Asia",
+   "countries": [
+    "IN",
+    "PK",
+    "BD",
+    "LK",
+    "NP",
+    "BT",
+    "MV",
+    "IO"
+   ]
+  },
+  "southeast_asia": {
+   "name": "Southeast Asia",
+   "countries": [
+    "MM",
+    "TH",
+    "LA",
+    "KH",
+    "VN",
+    "MY",
+    "SG",
+    "BN",
+    "ID",
+    "PH",
+    "TL",
+    "CX",
+    "CC"
+   ]
+  },
+  "east_asia": {
+   "name": "East Asia",
+   "countries": [
+    "CN",
+    "JP",
+    "KR",
+    "KP",
+    "TW",
+    "HK",
+    "MO"
+   ]
+  },
+  "australasia": {
+   "name": "Australia and New Zealand",
+   "countries": [
+    "AU",
+    "NZ",
+    "NF",
+    "HM",
+    "AQ"
+   ]
+  },
+  "pacific_islands": {
+   "name": "Pacific Islands",
+   "countries": [
+    "PG",
+    "SB",
+    "VU",
+    "NC",
+    "FJ",
+    "FM",
+    "GU",
+    "KI",
+    "MH",
+    "MP",
+    "NR",
+    "NU",
+    "PF",
+    "PN",
+    "PW",
+    "CK",
+    "AS",
+    "TK",
+    "TO",
+    "TV",
+    "WF",
+    "WS",
+    "UM"
+   ]
+  },
+  "north_america": {
+   "name": "North America",
+   "countries": [
+    "US",
+    "CA",
+    "PM",
+    "BM"
+   ]
+  },
+  "mesoamerica": {
+   "name": "Mexico and Central America",
+   "countries": [
+    "MX",
+    "GT",
+    "BZ",
+    "SV",
+    "HN",
+    "NI",
+    "CR",
+    "PA"
+   ]
+  },
+  "caribbean": {
+   "name": "Caribbean",
+   "countries": [
+    "CU",
+    "JM",
+    "HT",
+    "DO",
+    "PR",
+    "BS",
+    "BB",
+    "TT",
+    "TC",
+    "KY",
+    "VG",
+    "VI",
+    "AI",
+    "AG",
+    "KN",
+    "MS",
+    "GP",
+    "DM",
+    "MQ",
+    "LC",
+    "VC",
+    "GD",
+    "AW",
+    "CW",
+    "BQ",
+    "SX",
+    "MF",
+    "BL"
+   ]
+  },
+  "andes": {
+   "name": "Andes and northern South America",
+   "countries": [
+    "CO",
+    "VE",
+    "EC",
+    "PE",
+    "BO",
+    "CL"
+   ]
+  },
+  "eastern_south_america": {
+   "name": "Eastern South America",
+   "countries": [
+    "BR",
+    "GY",
+    "SR",
+    "GF",
+    "PY",
+    "UY",
+    "AR",
+    "FK",
+    "GS"
+   ]
+  }
+ },
+ "sources": {
+  "peerj-tomato": {
+   "title": "Sixteenth-century tomatoes in Europe: who saw them, what they looked like, and where they came from",
+   "publisher": "PeerJ",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8772448"
+  },
+  "nunn-qian": {
+   "title": "The Columbian Exchange: A History of Disease, Food, and Ideas",
+   "publisher": "Journal of Economic Perspectives",
+   "url": "https://www.kellogg.northwestern.edu/faculty/qian/resources/NunnQianJEP.pdf"
+  },
+  "ency-tomato": {
+   "title": "Tomato",
+   "publisher": "Encyclopedia.com (Gale, Oxford)",
+   "url": "https://www.encyclopedia.com/plants-and-animals/plants/plants/tomato"
+  },
+  "gaul-tomato": {
+   "title": "Revolutionary Landscapes and Kitchens of Refusal: Tomato Sauce and Sovereignty in Egypt",
+   "publisher": "Gender and History, University of Maryland repository",
+   "url": "https://api.drum.lib.umd.edu/server/api/core/bitstreams/66fcc12a-4b10-4512-bf2b-9ec438eb3ff8/content"
+  },
+  "prosea-tomato": {
+   "title": "Lycopersicon esculentum, in Plant Resources of South East Asia",
+   "publisher": "PROSEA Foundation",
+   "url": "https://uses.plantnet-project.org/en/Lycopersicon_esculentum_(PROSEA)"
+  },
+  "fao-potato": {
+   "title": "International Year of the Potato 2008: New light on a hidden treasure (diffusion)",
+   "publisher": "FAO",
+   "url": "https://www.fao.org/4/i0500e/i0500e02b.pdf"
+  },
+  "fao-potato-africa": {
+   "title": "New light on a hidden treasure: Africa",
+   "publisher": "FAO",
+   "url": "https://www.fao.org/4/i0500e/i0500e03c.pdf"
+  },
+  "fao-potato-asia": {
+   "title": "New light on a hidden treasure: Asia and Oceania",
+   "publisher": "FAO",
+   "url": "https://www.fao.org/4/i0500e/i0500e03d.pdf"
+  },
+  "fao-potato-latin": {
+   "title": "New light on a hidden treasure: Latin America",
+   "publisher": "FAO",
+   "url": "https://www.fao.org/4/i0500e/i0500e03f.pdf"
+  },
+  "ency-potato": {
+   "title": "Potato",
+   "publisher": "Encyclopedia.com (Gale, Oxford)",
+   "url": "https://www.encyclopedia.com/plants-and-animals/plants/plants/potato"
+  },
+  "earle-potato": {
+   "title": "Feeding the People: The Politics of the Potato, chapter 1",
+   "publisher": "Cambridge University Press",
+   "url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/46D247BCC4281E145ADD0FF361C234D2/9781108484060c1_23-51.pdf/immigrant_potatoes.pdf"
+  },
+  "polish-potato": {
+   "title": "How potatoes conquered Poland",
+   "publisher": "Polish History",
+   "url": "https://polishhistory.pl/how-potatoes-conquered-poland/"
+  },
+  "cook-voyage": {
+   "title": "A Voyage Towards the South Pole and Round the World, volume 1 (James Cook)",
+   "publisher": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/cache/epub/15777/pg15777.txt"
+  },
+  "pnas-sweet-potato": {
+   "title": "Ancient and historic dispersals of sweet potato in Oceania",
+   "publisher": "Proceedings of the National Academy of Sciences",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3568348"
+  },
+  "prosea-sweet-potato": {
+   "title": "Ipomoea batatas, in Plant Resources of South East Asia",
+   "publisher": "PROSEA Foundation",
+   "url": "https://uses.plantnet-project.org/en/Ipomoea_batatas_(PROSEA)"
+  },
+  "usda-maize": {
+   "title": "Zea Mays Journeys",
+   "publisher": "USDA Agricultural Research Service, AgEcon Search",
+   "url": "https://ageconsearch.umn.edu/record/335406/files/ZeaMaysJourneys.pdf"
+  },
+  "prosea-maize": {
+   "title": "Zea mays, in Plant Resources of South East Asia",
+   "publisher": "PROSEA Foundation",
+   "url": "https://uses.plantnet-project.org/en/Zea_mays_(PROSEA)"
+  },
+  "prota-maize": {
+   "title": "Zea mays, in Plant Resources of Tropical Africa",
+   "publisher": "PROTA Foundation",
+   "url": "https://uses.plantnet-project.org/en/Zea_mays_(PROTA)"
+  },
+  "natgeo-chili": {
+   "title": "The surprising story of how chili crisp took over the world",
+   "publisher": "National Geographic",
+   "url": "https://www.nationalgeographic.com/history/article/chili-crisp-condiment-pepper-china"
+  },
+  "icco": {
+   "title": "Growing Cocoa",
+   "publisher": "International Cocoa Organization",
+   "url": "https://icco.org/growing-cocoa/"
+  },
+  "cocobod": {
+   "title": "Cocoa story",
+   "publisher": "Ghana Cocoa Board",
+   "url": "https://cocobod.gh/cocoa-story"
+  },
+  "prosea-vanilla": {
+   "title": "Vanilla planifolia, in Plant Resources of South East Asia",
+   "publisher": "PROSEA Foundation",
+   "url": "https://uses.plantnet-project.org/en/Vanilla_planifolia_(PROSEA)"
+  },
+  "prosea-peanut": {
+   "title": "Arachis hypogaea, in Plant Resources of South East Asia",
+   "publisher": "PROSEA Foundation",
+   "url": "https://uses.plantnet-project.org/en/Arachis_hypogaea_(PROSEA)"
+  },
+  "prota-peanut": {
+   "title": "Arachis hypogaea, in Plant Resources of Tropical Africa",
+   "publisher": "PROTA Foundation",
+   "url": "https://uses.plantnet-project.org/en/Arachis_hypogaea_(PROTA)"
+  },
+  "fao-cassava-africa": {
+   "title": "The cassava transformation in Africa",
+   "publisher": "FAO",
+   "url": "https://www.fao.org/4/A0154e/A0154E02.htm"
+  },
+  "ency-cassava": {
+   "title": "Cassava",
+   "publisher": "Encyclopedia of Food and Culture, Encyclopedia.com",
+   "url": "https://www.encyclopedia.com/food/encyclopedias-almanacs-transcripts-and-maps/cassava"
+  },
+  "morton-pineapple": {
+   "title": "Pineapple, in Fruits of Warm Climates (Julia Morton)",
+   "publisher": "Purdue University",
+   "url": "https://hort.purdue.edu/newcrop/morton/pineapple.html"
+  },
+  "janick": {
+   "title": "Development of New World Crops by Indigenous Americans",
+   "publisher": "HortScience, Purdue University",
+   "url": "https://www.hort.purdue.edu/NEWCROP/pdfs/janick-hortsci-48-2013.pdf"
+  },
+  "morton-papaya": {
+   "title": "Papaya, in Fruits of Warm Climates (Julia Morton)",
+   "publisher": "Purdue University",
+   "url": "https://hort.purdue.edu/newcrop/morton/papaya_ars.html"
+  },
+  "morton-avocado": {
+   "title": "Avocado, in Fruits of Warm Climates (Julia Morton)",
+   "publisher": "Purdue University",
+   "url": "https://hort.purdue.edu/newcrop/morton/avocado_ars.html"
+  },
+  "paris-cucurbita": {
+   "title": "First Known Image of Cucurbita in Europe, 1503–1508",
+   "publisher": "Annals of Botany",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2803533"
+  },
+  "plosone-bean": {
+   "title": "Evidence for Introduction Bottleneck and Extensive Inter-Gene Pool Hybridization in the European Common Bean",
+   "publisher": "PLoS ONE",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3788063"
+  },
+  "frontiers-bean": {
+   "title": "Iconography of Beans and Related Legumes Following the Columbian Exchange",
+   "publisher": "Frontiers in Plant Science",
+   "url": "https://www.frontiersin.org/articles/10.3389/fpls.2022.851029/full"
+  },
+  "reitz-turkey": {
+   "title": "A sixteenth century turkey (Meleagris gallopavo) from Puerto Real, Hispaniola",
+   "publisher": "Journal of Archaeological Science: Reports, White Rose repository",
+   "url": "https://eprints.whiterose.ac.uk/110712/1/Reitz_et_al_JASR_2016.pdf"
+  },
+  "archaeology-turkey": {
+   "title": "16th-Century Turkey Bones Identified in Southwestern England",
+   "publisher": "Archaeology Magazine, Archaeological Institute of America",
+   "url": "https://archaeology.org/news/2017/12/20/171220-england-exeter-turkey/"
+  },
+  "phillip-voyage": {
+   "title": "The Voyage of Governor Phillip to Botany Bay",
+   "publisher": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/cache/epub/15100/pg15100.txt"
+  },
+  "prota-sunflower": {
+   "title": "Helianthus annuus, in Plant Resources of Tropical Africa",
+   "publisher": "PROTA Foundation",
+   "url": "https://uses.plantnet-project.org/en/Helianthus_annuus_(PROTA)"
+  },
+  "morton-cashew": {
+   "title": "Cashew Apple, in Fruits of Warm Climates (Julia Morton)",
+   "publisher": "Purdue University",
+   "url": "https://hort.purdue.edu/newcrop/morton/cashew_apple.html"
+  },
+  "prosea-cashew": {
+   "title": "Anacardium occidentale, in Plant Resources of South East Asia",
+   "publisher": "PROSEA Foundation",
+   "url": "https://uses.plantnet-project.org/en/Anacardium_occidentale_(PROSEA)"
+  },
+  "nzgeo-kiwi": {
+   "title": "Made in China",
+   "publisher": "New Zealand Geographic",
+   "url": "https://www.nzgeo.com/stories/made-in-china/"
+  },
+  "hilo-macadamia": {
+   "title": "Crop of the Month: Macadamia Nut",
+   "publisher": "University of Hawaii at Hilo",
+   "url": "https://hilo.hawaii.edu/nihopeku/2016/10/25/macadamia-nut/"
+  },
+  "isabela": {
+   "title": "La alimentación en La Isabela, ciudad fundada por Cristóbal Colón (1494-1498)",
+   "publisher": "Historia. Instituciones. Documentos, Universidad de Sevilla",
+   "url": "https://revistascientificas.us.es/index.php/HID/article/download/27219/23624/134475"
+  },
+  "unam-cocinas": {
+   "title": "El encuentro de dos cocinas: México en el siglo XVI",
+   "publisher": "Universidad Nacional Autónoma de México",
+   "url": "https://historicas.unam.mx/publicaciones/publicadigital/libros/323/323_06_12_encuentrococinas.pdf"
+  },
+  "fao-cattle": {
+   "title": "Criollo Cattle of Latin America, in Animal Genetic Resources",
+   "publisher": "FAO",
+   "url": "https://www.fao.org/4/ah806e/AH806E06.htm"
+  },
+  "criollo-cattle": {
+   "title": "El ganado bovino ibérico en las Américas: 500 años después",
+   "publisher": "Archivos de Zootecnia, Sitio Argentino de Producción Animal",
+   "url": "https://produccion-animal.com.ar/informacion_tecnica/raza_criolla/54-criollo.pdf"
+  },
+  "nps-desoto": {
+   "title": "Hernando de Soto",
+   "publisher": "National Park Service",
+   "url": "https://www.nps.gov/ocmu/learn/historyculture/hernando-de-soto.htm"
+  },
+  "florida-museum": {
+   "title": "The First Spanish Period",
+   "publisher": "Museum of Florida History",
+   "url": "https://www.museumoffloridahistory.com/explore/exhibits/permanent-exhibits/la-florida/forever-changed-phase-2/the-first-spanish-period/"
+  },
+  "nps-garrido": {
+   "title": "Juan Garrido",
+   "publisher": "National Park Service",
+   "url": "https://www.nps.gov/people/juargarrido.htm"
+  },
+  "prosea-wheat": {
+   "title": "Triticum, in Plant Resources of South East Asia",
+   "publisher": "PROSEA Foundation",
+   "url": "https://uses.plantnet-project.org/en/Triticum_(PROSEA)"
+  },
+  "carney-rice": {
+   "title": "El origen africano del cultivo del arroz en las Américas",
+   "publisher": "Asclepio, CSIC",
+   "url": "https://asclepio.revistas.csic.es/index.php/asclepio/article/download/631/824/1072"
+  },
+  "ency-rice-latin": {
+   "title": "Rice Industry",
+   "publisher": "Encyclopedia of Latin American History and Culture, Encyclopedia.com",
+   "url": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/rice-industry"
+  },
+  "ency-sugar-latin": {
+   "title": "Sugar Industry",
+   "publisher": "Encyclopedia of Latin American History and Culture, Encyclopedia.com",
+   "url": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/sugar-industry"
+  },
+  "sweetshop": {
+   "title": "How England became the ‘sweetshop of Europe’",
+   "publisher": "The Conversation",
+   "url": "https://theconversation.com/how-england-became-the-sweetshop-of-europe-137010"
+  },
+  "morton-orange": {
+   "title": "Orange, in Fruits of Warm Climates (Julia Morton)",
+   "publisher": "Purdue University",
+   "url": "https://hort.purdue.edu/newcrop/morton/orange.html"
+  },
+  "morton-lime": {
+   "title": "Mexican Lime, in Fruits of Warm Climates (Julia Morton)",
+   "publisher": "Purdue University",
+   "url": "https://hort.purdue.edu/newcrop/morton/mexican_lime.html"
+  },
+  "toronto-banana": {
+   "title": "Smallholders, Visualizing the Americas",
+   "publisher": "University of Toronto",
+   "url": "https://visualizingtheamericas.utm.utoronto.ca/smallholders-1"
+  },
+  "morton-banana": {
+   "title": "Banana, in Fruits of Warm Climates (Julia Morton)",
+   "publisher": "Purdue University",
+   "url": "https://hort.purdue.edu/newcrop/morton/banana.html"
+  },
+  "iranica-coffee": {
+   "title": "Coffee",
+   "publisher": "Encyclopaedia Iranica",
+   "url": "https://www.iranicaonline.org/articles/coffee"
+  },
+  "iranica-tea": {
+   "title": "Tea (cay)",
+   "publisher": "Encyclopaedia Iranica",
+   "url": "https://www.iranicaonline.org/articles/cay-tea"
+  },
+  "archaeology-coffee": {
+   "title": "Ancient DNA Revolution: Coffee's Epic Journey",
+   "publisher": "Archaeology Magazine, Archaeological Institute of America",
+   "url": "https://archaeology.org/issues/september-october-2024/collection/coffees-epic-journey/ancient-dna-revolution/"
+  },
+  "ency-coffee": {
+   "title": "Coffee",
+   "publisher": "Encyclopedia.com (Gale, Oxford)",
+   "url": "https://www.encyclopedia.com/plants-and-animals/plants/plants/coffee"
+  },
+  "vienna-coffee": {
+   "title": "History of Viennese coffee house culture",
+   "publisher": "City of Vienna",
+   "url": "https://www.wien.gv.at/en/leisure/viennese-coffee-culture"
+  },
+  "ency-tea": {
+   "title": "Tea",
+   "publisher": "Encyclopedia.com (Gale, Oxford)",
+   "url": "https://www.encyclopedia.com/plants-and-animals/plants/plants/tea"
+  },
+  "morton-mango": {
+   "title": "Mango, in Fruits of Warm Climates (Julia Morton)",
+   "publisher": "Purdue University",
+   "url": "https://hort.purdue.edu/newcrop/morton/mango_ars.html"
+  },
+  "hawaii-agriculture": {
+   "title": "History of Agriculture in Hawaii",
+   "publisher": "Hawaii Department of Agriculture and Biosecurity",
+   "url": "https://dab.hawaii.gov/?p=1085"
+  },
+  "gunn-coconut": {
+   "title": "Independent Origins of Cultivated Coconut (Cocos nucifera L.) in the Old World Tropics",
+   "publisher": "PLoS ONE",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3120816"
+  },
+  "plosone-coconut-brazil": {
+   "title": "Genetic Relationships among Tall Coconut Palm (Cocos nucifera L.) Accessions",
+   "publisher": "PLoS ONE",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4790901"
+  },
+  "prota-coconut": {
+   "title": "Cocos nucifera, in Plant Resources of Tropical Africa",
+   "publisher": "PROTA Foundation",
+   "url": "https://uses.plantnet-project.org/en/Cocos_nucifera_(PROTA)"
+  },
+  "urp-olive": {
+   "title": "Olivos y olivas en la historia del Perú",
+   "publisher": "Universidad Ricardo Palma",
+   "url": "https://www.urp.edu.pe/pdf/id/33142/n/olivos-y-olivas-en-la-historia-del-peru.pdf"
+  },
+  "ency-wine-latin": {
+   "title": "Wine Industry",
+   "publisher": "Encyclopedia of Latin American History and Culture, Encyclopedia.com",
+   "url": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/wine-industry"
+  },
+  "prota-soybean": {
+   "title": "Glycine max, in Plant Resources of Tropical Africa",
+   "publisher": "PROTA Foundation",
+   "url": "https://uses.plantnet-project.org/en/Glycine_max_(PROTA)"
+  },
+  "prosea-watermelon": {
+   "title": "Citrullus lanatus, in Plant Resources of South East Asia",
+   "publisher": "PROSEA Foundation",
+   "url": "https://uses.plantnet-project.org/en/Citrullus_lanatus_(PROSEA)"
+  },
+  "prosea-ginger": {
+   "title": "Zingiber officinale, in Plant Resources of South East Asia",
+   "publisher": "PROSEA Foundation",
+   "url": "https://uses.plantnet-project.org/en/Zingiber_officinale_(PROSEA)"
+  },
+  "prosea-nutmeg": {
+   "title": "Myristica fragrans, in Plant Resources of South East Asia",
+   "publisher": "PROSEA Foundation",
+   "url": "https://uses.plantnet-project.org/en/Myristica_fragrans_(PROSEA)"
+  },
+  "prosea-cardamom": {
+   "title": "Elettaria cardamomum, in Plant Resources of South East Asia",
+   "publisher": "PROSEA Foundation",
+   "url": "https://uses.plantnet-project.org/en/Elettaria_cardamomum_(PROSEA)"
+  },
+  "prosea-oil-palm": {
+   "title": "Elaeis guineensis, in Plant Resources of South East Asia",
+   "publisher": "PROSEA Foundation",
+   "url": "https://uses.plantnet-project.org/en/Elaeis_guineensis_(PROSEA)"
+  },
+  "prota-eggplant": {
+   "title": "Solanum melongena, in Plant Resources of Tropical Africa",
+   "publisher": "PROTA Foundation",
+   "url": "https://uses.plantnet-project.org/en/Solanum_melongena_(PROTA)"
+  },
+  "prosea-cabbage": {
+   "title": "Brassica oleracea, in Plant Resources of South East Asia",
+   "publisher": "PROSEA Foundation",
+   "url": "https://uses.plantnet-project.org/en/Brassica_oleracea_(PROSEA)"
+  },
+  "morton-pomegranate": {
+   "title": "Pomegranate, in Fruits of Warm Climates (Julia Morton)",
+   "publisher": "Purdue University",
+   "url": "https://hort.purdue.edu/newcrop/morton/pomegranate.html"
+  },
+  "morton-passion-fruit": {
+   "title": "Passionfruit, in Fruits of Warm Climates (Julia Morton)",
+   "publisher": "Purdue University",
+   "url": "https://hort.purdue.edu/newcrop/morton/passionfruit.html"
+  }
+ },
+ "foods": [
+  {
+   "food": "tomato",
+   "name": "Tomato",
+   "home": [
+    "mesoamerica",
+    "andes"
+   ],
+   "arrivals": [
+    {
+     "region": "southern_europe",
+     "year": 1544,
+     "precision": "year",
+     "note": "Matthioli described it in Italy in 1544, the first mention in Europe.",
+     "source": "peerj-tomato"
+    },
+    {
+     "region": "western_europe",
+     "year": 1550,
+     "precision": "decade",
+     "note": "The oldest drawings of the plant were made in Germany and Switzerland in the early 1550s.",
+     "source": "peerj-tomato"
+    },
+    {
+     "region": "southeast_asia",
+     "year": 1564,
+     "precision": "decade",
+     "note": "Spaniards who came to the Philippines in 1564 brought it to Asia.",
+     "source": "nunn-qian"
+    },
+    {
+     "region": "northern_europe",
+     "year": 1597,
+     "precision": "year",
+     "note": "It was grown in England by 1597, first as a curiosity.",
+     "source": "ency-tomato"
+    },
+    {
+     "region": "south_asia",
+     "year": 1650,
+     "precision": "century",
+     "note": "It was taken to South Asia in the 17th century; 1650 is the middle of it.",
+     "source": "prosea-tomato"
+    },
+    {
+     "region": "east_asia",
+     "year": 1650,
+     "precision": "century",
+     "note": "It was taken to China in the 17th century, and to Japan in the 18th.",
+     "source": "prosea-tomato"
+    },
+    {
+     "region": "north_america",
+     "year": 1650,
+     "precision": "century",
+     "note": "Spanish colonists took it to Florida and the Southwest from the 17th century.",
+     "source": "ency-tomato"
+    },
+    {
+     "region": "middle_east_north_africa",
+     "year": 1694,
+     "precision": "year",
+     "note": "Lists of the palace in Istanbul name it from 1694.",
+     "source": "gaul-tomato"
+    }
+   ]
+  },
+  {
+   "food": "passata",
+   "name": "Passata",
+   "home": [
+    "mesoamerica",
+    "andes"
+   ],
+   "arrivals": [
+    {
+     "region": "southern_europe",
+     "year": 1544,
+     "precision": "year",
+     "note": "Made from tomatoes. Matthioli described it in Italy in 1544, the first mention in Europe.",
+     "source": "peerj-tomato"
+    },
+    {
+     "region": "western_europe",
+     "year": 1550,
+     "precision": "decade",
+     "note": "Made from tomatoes. The oldest drawings of the plant were made in Germany and Switzerland in the early 1550s.",
+     "source": "peerj-tomato"
+    },
+    {
+     "region": "southeast_asia",
+     "year": 1564,
+     "precision": "decade",
+     "note": "Made from tomatoes. Spaniards who came to the Philippines in 1564 brought it to Asia.",
+     "source": "nunn-qian"
+    },
+    {
+     "region": "northern_europe",
+     "year": 1597,
+     "precision": "year",
+     "note": "Made from tomatoes. It was grown in England by 1597, first as a curiosity.",
+     "source": "ency-tomato"
+    },
+    {
+     "region": "south_asia",
+     "year": 1650,
+     "precision": "century",
+     "note": "Made from tomatoes. It was taken to South Asia in the 17th century; 1650 is the middle of it.",
+     "source": "prosea-tomato"
+    },
+    {
+     "region": "east_asia",
+     "year": 1650,
+     "precision": "century",
+     "note": "Made from tomatoes. It was taken to China in the 17th century, and to Japan in the 18th.",
+     "source": "prosea-tomato"
+    },
+    {
+     "region": "north_america",
+     "year": 1650,
+     "precision": "century",
+     "note": "Made from tomatoes. Spanish colonists took it to Florida and the Southwest from the 17th century.",
+     "source": "ency-tomato"
+    },
+    {
+     "region": "middle_east_north_africa",
+     "year": 1694,
+     "precision": "year",
+     "note": "Made from tomatoes. Lists of the palace in Istanbul name it from 1694.",
+     "source": "gaul-tomato"
+    }
+   ]
+  },
+  {
+   "food": "tomato paste",
+   "name": "Tomato paste",
+   "home": [
+    "mesoamerica",
+    "andes"
+   ],
+   "arrivals": [
+    {
+     "region": "southern_europe",
+     "year": 1544,
+     "precision": "year",
+     "note": "Made from tomatoes. Matthioli described it in Italy in 1544, the first mention in Europe.",
+     "source": "peerj-tomato"
+    },
+    {
+     "region": "western_europe",
+     "year": 1550,
+     "precision": "decade",
+     "note": "Made from tomatoes. The oldest drawings of the plant were made in Germany and Switzerland in the early 1550s.",
+     "source": "peerj-tomato"
+    },
+    {
+     "region": "southeast_asia",
+     "year": 1564,
+     "precision": "decade",
+     "note": "Made from tomatoes. Spaniards who came to the Philippines in 1564 brought it to Asia.",
+     "source": "nunn-qian"
+    },
+    {
+     "region": "northern_europe",
+     "year": 1597,
+     "precision": "year",
+     "note": "Made from tomatoes. It was grown in England by 1597, first as a curiosity.",
+     "source": "ency-tomato"
+    },
+    {
+     "region": "south_asia",
+     "year": 1650,
+     "precision": "century",
+     "note": "Made from tomatoes. It was taken to South Asia in the 17th century; 1650 is the middle of it.",
+     "source": "prosea-tomato"
+    },
+    {
+     "region": "east_asia",
+     "year": 1650,
+     "precision": "century",
+     "note": "Made from tomatoes. It was taken to China in the 17th century, and to Japan in the 18th.",
+     "source": "prosea-tomato"
+    },
+    {
+     "region": "north_america",
+     "year": 1650,
+     "precision": "century",
+     "note": "Made from tomatoes. Spanish colonists took it to Florida and the Southwest from the 17th century.",
+     "source": "ency-tomato"
+    },
+    {
+     "region": "middle_east_north_africa",
+     "year": 1694,
+     "precision": "year",
+     "note": "Made from tomatoes. Lists of the palace in Istanbul name it from 1694.",
+     "source": "gaul-tomato"
+    }
+   ]
+  },
+  {
+   "food": "tomato sauce",
+   "name": "Tomato sauce",
+   "home": [
+    "mesoamerica",
+    "andes"
+   ],
+   "arrivals": [
+    {
+     "region": "southern_europe",
+     "year": 1544,
+     "precision": "year",
+     "note": "Made from tomatoes. Matthioli described it in Italy in 1544, the first mention in Europe.",
+     "source": "peerj-tomato"
+    },
+    {
+     "region": "western_europe",
+     "year": 1550,
+     "precision": "decade",
+     "note": "Made from tomatoes. The oldest drawings of the plant were made in Germany and Switzerland in the early 1550s.",
+     "source": "peerj-tomato"
+    },
+    {
+     "region": "southeast_asia",
+     "year": 1564,
+     "precision": "decade",
+     "note": "Made from tomatoes. Spaniards who came to the Philippines in 1564 brought it to Asia.",
+     "source": "nunn-qian"
+    },
+    {
+     "region": "northern_europe",
+     "year": 1597,
+     "precision": "year",
+     "note": "Made from tomatoes. It was grown in England by 1597, first as a curiosity.",
+     "source": "ency-tomato"
+    },
+    {
+     "region": "south_asia",
+     "year": 1650,
+     "precision": "century",
+     "note": "Made from tomatoes. It was taken to South Asia in the 17th century; 1650 is the middle of it.",
+     "source": "prosea-tomato"
+    },
+    {
+     "region": "east_asia",
+     "year": 1650,
+     "precision": "century",
+     "note": "Made from tomatoes. It was taken to China in the 17th century, and to Japan in the 18th.",
+     "source": "prosea-tomato"
+    },
+    {
+     "region": "north_america",
+     "year": 1650,
+     "precision": "century",
+     "note": "Made from tomatoes. Spanish colonists took it to Florida and the Southwest from the 17th century.",
+     "source": "ency-tomato"
+    },
+    {
+     "region": "middle_east_north_africa",
+     "year": 1694,
+     "precision": "year",
+     "note": "Made from tomatoes. Lists of the palace in Istanbul name it from 1694.",
+     "source": "gaul-tomato"
+    }
+   ]
+  },
+  {
+   "food": "potato",
+   "name": "Potato",
+   "home": [
+    "andes"
+   ],
+   "arrivals": [
+    {
+     "region": "mesoamerica",
+     "year": 1550,
+     "precision": "century",
+     "note": "Spaniards took it from the Andes to Mexico in the 16th century.",
+     "source": "fao-potato-latin"
+    },
+    {
+     "region": "southern_europe",
+     "year": 1565,
+     "precision": "year",
+     "note": "The first sign of it in Europe is in the Canary Islands of Spain in 1565.",
+     "source": "fao-potato"
+    },
+    {
+     "region": "western_europe",
+     "year": 1587,
+     "precision": "year",
+     "note": "The botanist Carolus Clusius received plants in 1587.",
+     "source": "earle-potato"
+    },
+    {
+     "region": "northern_europe",
+     "year": 1593,
+     "precision": "year",
+     "note": "It was grown in England by 1593.",
+     "source": "earle-potato"
+    },
+    {
+     "region": "east_asia",
+     "year": 1600,
+     "precision": "century",
+     "note": "It reached Japan early in the 17th century and remote parts of China by 1643.",
+     "source": "fao-potato-asia"
+    },
+    {
+     "region": "north_america",
+     "year": 1613,
+     "precision": "year",
+     "note": "A ship carried it from England to Bermuda in 1613, and it reached Virginia in 1621.",
+     "source": "ency-potato"
+    },
+    {
+     "region": "south_asia",
+     "year": 1615,
+     "precision": "decade",
+     "note": "It reached India possibly as early as 1615.",
+     "source": "ency-potato"
+    },
+    {
+     "region": "east_southern_africa",
+     "year": 1650,
+     "precision": "century",
+     "note": "The Dutch probably took it to South Africa in the 17th century; 1650 is the middle of it.",
+     "source": "fao-potato-africa"
+    },
+    {
+     "region": "eastern_europe",
+     "year": 1750,
+     "precision": "century",
+     "note": "The first firm records in Poland are from the 18th century; 1750 is the middle of it.",
+     "source": "polish-potato"
+    },
+    {
+     "region": "australasia",
+     "year": 1773,
+     "precision": "year",
+     "note": "Men of Cook's second voyage planted it in New Zealand in 1773.",
+     "source": "cook-voyage"
+    },
+    {
+     "region": "southeast_asia",
+     "year": 1795,
+     "precision": "decade",
+     "note": "It was planted on Java in about 1795.",
+     "source": "fao-potato-asia"
+    },
+    {
+     "region": "caribbean",
+     "year": 1798,
+     "precision": "year",
+     "note": "The first mention of it in Cuba is from 1798.",
+     "source": "fao-potato-latin"
+    },
+    {
+     "region": "middle_east_north_africa",
+     "year": 1800,
+     "precision": "century",
+     "note": "Turkey and Iran have had it since the early 19th century.",
+     "source": "fao-potato-asia"
+    },
+    {
+     "region": "central_asia",
+     "year": 1850,
+     "precision": "century",
+     "note": "Kyrgyzstan has had it since the 19th century; 1850 is the middle of it.",
+     "source": "fao-potato-asia"
+    }
+   ]
+  },
+  {
+   "food": "sweet potato",
+   "name": "Sweet potato",
+   "home": [
+    "mesoamerica",
+    "andes",
+    "caribbean"
+   ],
+   "arrivals": [
+    {
+     "region": "pacific_islands",
+     "year": 1250,
+     "precision": "century",
+     "note": "Polynesian sailors had it in central Polynesia by about 1200 to 1300, long before Columbus.",
+     "source": "pnas-sweet-potato"
+    },
+    {
+     "region": "southern_europe",
+     "year": 1493,
+     "precision": "decade",
+     "note": "It came to Europe with the first voyages of Columbus.",
+     "source": "prosea-sweet-potato"
+    },
+    {
+     "region": "southeast_asia",
+     "year": 1550,
+     "precision": "century",
+     "note": "It crossed from Mexico to the Philippines in the 16th century; 1550 is the middle of it.",
+     "source": "prosea-sweet-potato"
+    },
+    {
+     "region": "northern_europe",
+     "year": 1593,
+     "precision": "year",
+     "note": "It was grown in England by 1593.",
+     "source": "earle-potato"
+    }
+   ]
+  },
+  {
+   "food": "corn",
+   "name": "Corn",
+   "home": [
+    "mesoamerica",
+    "andes",
+    "caribbean",
+    "eastern_south_america",
+    "north_america"
+   ],
+   "arrivals": [
+    {
+     "region": "southern_europe",
+     "year": 1495,
+     "precision": "year",
+     "note": "It was grown in Spain by 1495.",
+     "source": "usda-maize"
+    },
+    {
+     "region": "west_central_africa",
+     "year": 1498,
+     "precision": "decade",
+     "note": "The first report from West Africa is from 1498; clearer ones follow by 1550.",
+     "source": "prota-maize"
+    },
+    {
+     "region": "western_europe",
+     "year": 1539,
+     "precision": "year",
+     "note": "Jerome Bock described it in Germany in 1539.",
+     "source": "usda-maize"
+    },
+    {
+     "region": "east_southern_africa",
+     "year": 1550,
+     "precision": "century",
+     "note": "It came to East Africa in the middle of the 16th century.",
+     "source": "prota-maize"
+    },
+    {
+     "region": "southeast_asia",
+     "year": 1550,
+     "precision": "century",
+     "note": "The Portuguese brought it in the 16th century; 1550 is the middle of it.",
+     "source": "prosea-maize"
+    },
+    {
+     "region": "east_asia",
+     "year": 1555,
+     "precision": "year",
+     "note": "The earliest report from China is in a book of 1555.",
+     "source": "usda-maize"
+    },
+    {
+     "region": "south_asia",
+     "year": 1581,
+     "precision": "decade",
+     "note": "A Jesuit traveller saw it in northwest India in 1581.",
+     "source": "usda-maize"
+    },
+    {
+     "region": "australasia",
+     "year": 1788,
+     "precision": "year",
+     "note": "British settlers brought it with their first fleet in 1788.",
+     "source": "usda-maize"
+    }
+   ]
+  },
+  {
+   "food": "cornmeal",
+   "name": "Cornmeal",
+   "home": [
+    "mesoamerica",
+    "andes",
+    "caribbean",
+    "eastern_south_america",
+    "north_america"
+   ],
+   "arrivals": [
+    {
+     "region": "southern_europe",
+     "year": 1495,
+     "precision": "year",
+     "note": "Made from maize. It was grown in Spain by 1495.",
+     "source": "usda-maize"
+    },
+    {
+     "region": "west_central_africa",
+     "year": 1498,
+     "precision": "decade",
+     "note": "Made from maize. The first report from West Africa is from 1498; clearer ones follow by 1550.",
+     "source": "prota-maize"
+    },
+    {
+     "region": "western_europe",
+     "year": 1539,
+     "precision": "year",
+     "note": "Made from maize. Jerome Bock described it in Germany in 1539.",
+     "source": "usda-maize"
+    },
+    {
+     "region": "east_southern_africa",
+     "year": 1550,
+     "precision": "century",
+     "note": "Made from maize. It came to East Africa in the middle of the 16th century.",
+     "source": "prota-maize"
+    },
+    {
+     "region": "southeast_asia",
+     "year": 1550,
+     "precision": "century",
+     "note": "Made from maize. The Portuguese brought it in the 16th century; 1550 is the middle of it.",
+     "source": "prosea-maize"
+    },
+    {
+     "region": "east_asia",
+     "year": 1555,
+     "precision": "year",
+     "note": "Made from maize. The earliest report from China is in a book of 1555.",
+     "source": "usda-maize"
+    },
+    {
+     "region": "south_asia",
+     "year": 1581,
+     "precision": "decade",
+     "note": "Made from maize. A Jesuit traveller saw it in northwest India in 1581.",
+     "source": "usda-maize"
+    },
+    {
+     "region": "australasia",
+     "year": 1788,
+     "precision": "year",
+     "note": "Made from maize. British settlers brought it with their first fleet in 1788.",
+     "source": "usda-maize"
+    }
+   ]
+  },
+  {
+   "food": "corn flour",
+   "name": "Corn flour",
+   "home": [
+    "mesoamerica",
+    "andes",
+    "caribbean",
+    "eastern_south_america",
+    "north_america"
+   ],
+   "arrivals": [
+    {
+     "region": "southern_europe",
+     "year": 1495,
+     "precision": "year",
+     "note": "Made from maize. It was grown in Spain by 1495.",
+     "source": "usda-maize"
+    },
+    {
+     "region": "west_central_africa",
+     "year": 1498,
+     "precision": "decade",
+     "note": "Made from maize. The first report from West Africa is from 1498; clearer ones follow by 1550.",
+     "source": "prota-maize"
+    },
+    {
+     "region": "western_europe",
+     "year": 1539,
+     "precision": "year",
+     "note": "Made from maize. Jerome Bock described it in Germany in 1539.",
+     "source": "usda-maize"
+    },
+    {
+     "region": "east_southern_africa",
+     "year": 1550,
+     "precision": "century",
+     "note": "Made from maize. It came to East Africa in the middle of the 16th century.",
+     "source": "prota-maize"
+    },
+    {
+     "region": "southeast_asia",
+     "year": 1550,
+     "precision": "century",
+     "note": "Made from maize. The Portuguese brought it in the 16th century; 1550 is the middle of it.",
+     "source": "prosea-maize"
+    },
+    {
+     "region": "east_asia",
+     "year": 1555,
+     "precision": "year",
+     "note": "Made from maize. The earliest report from China is in a book of 1555.",
+     "source": "usda-maize"
+    },
+    {
+     "region": "south_asia",
+     "year": 1581,
+     "precision": "decade",
+     "note": "Made from maize. A Jesuit traveller saw it in northwest India in 1581.",
+     "source": "usda-maize"
+    },
+    {
+     "region": "australasia",
+     "year": 1788,
+     "precision": "year",
+     "note": "Made from maize. British settlers brought it with their first fleet in 1788.",
+     "source": "usda-maize"
+    }
+   ]
+  },
+  {
+   "food": "masa",
+   "name": "Masa",
+   "home": [
+    "mesoamerica",
+    "andes",
+    "caribbean",
+    "eastern_south_america",
+    "north_america"
+   ],
+   "arrivals": [
+    {
+     "region": "southern_europe",
+     "year": 1495,
+     "precision": "year",
+     "note": "Made from maize. It was grown in Spain by 1495.",
+     "source": "usda-maize"
+    },
+    {
+     "region": "west_central_africa",
+     "year": 1498,
+     "precision": "decade",
+     "note": "Made from maize. The first report from West Africa is from 1498; clearer ones follow by 1550.",
+     "source": "prota-maize"
+    },
+    {
+     "region": "western_europe",
+     "year": 1539,
+     "precision": "year",
+     "note": "Made from maize. Jerome Bock described it in Germany in 1539.",
+     "source": "usda-maize"
+    },
+    {
+     "region": "east_southern_africa",
+     "year": 1550,
+     "precision": "century",
+     "note": "Made from maize. It came to East Africa in the middle of the 16th century.",
+     "source": "prota-maize"
+    },
+    {
+     "region": "southeast_asia",
+     "year": 1550,
+     "precision": "century",
+     "note": "Made from maize. The Portuguese brought it in the 16th century; 1550 is the middle of it.",
+     "source": "prosea-maize"
+    },
+    {
+     "region": "east_asia",
+     "year": 1555,
+     "precision": "year",
+     "note": "Made from maize. The earliest report from China is in a book of 1555.",
+     "source": "usda-maize"
+    },
+    {
+     "region": "south_asia",
+     "year": 1581,
+     "precision": "decade",
+     "note": "Made from maize. A Jesuit traveller saw it in northwest India in 1581.",
+     "source": "usda-maize"
+    },
+    {
+     "region": "australasia",
+     "year": 1788,
+     "precision": "year",
+     "note": "Made from maize. British settlers brought it with their first fleet in 1788.",
+     "source": "usda-maize"
+    }
+   ]
+  },
+  {
+   "food": "corn tortilla",
+   "name": "Corn tortilla",
+   "home": [
+    "mesoamerica",
+    "andes",
+    "caribbean",
+    "eastern_south_america",
+    "north_america"
+   ],
+   "arrivals": [
+    {
+     "region": "southern_europe",
+     "year": 1495,
+     "precision": "year",
+     "note": "Made from maize. It was grown in Spain by 1495.",
+     "source": "usda-maize"
+    },
+    {
+     "region": "west_central_africa",
+     "year": 1498,
+     "precision": "decade",
+     "note": "Made from maize. The first report from West Africa is from 1498; clearer ones follow by 1550.",
+     "source": "prota-maize"
+    },
+    {
+     "region": "western_europe",
+     "year": 1539,
+     "precision": "year",
+     "note": "Made from maize. Jerome Bock described it in Germany in 1539.",
+     "source": "usda-maize"
+    },
+    {
+     "region": "east_southern_africa",
+     "year": 1550,
+     "precision": "century",
+     "note": "Made from maize. It came to East Africa in the middle of the 16th century.",
+     "source": "prota-maize"
+    },
+    {
+     "region": "southeast_asia",
+     "year": 1550,
+     "precision": "century",
+     "note": "Made from maize. The Portuguese brought it in the 16th century; 1550 is the middle of it.",
+     "source": "prosea-maize"
+    },
+    {
+     "region": "east_asia",
+     "year": 1555,
+     "precision": "year",
+     "note": "Made from maize. The earliest report from China is in a book of 1555.",
+     "source": "usda-maize"
+    },
+    {
+     "region": "south_asia",
+     "year": 1581,
+     "precision": "decade",
+     "note": "Made from maize. A Jesuit traveller saw it in northwest India in 1581.",
+     "source": "usda-maize"
+    },
+    {
+     "region": "australasia",
+     "year": 1788,
+     "precision": "year",
+     "note": "Made from maize. British settlers brought it with their first fleet in 1788.",
+     "source": "usda-maize"
+    }
+   ]
+  },
+  {
+   "food": "chili",
+   "name": "Chili",
+   "home": [
+    "mesoamerica",
+    "andes",
+    "caribbean",
+    "eastern_south_america"
+   ],
+   "arrivals": [
+    {
+     "region": "southern_europe",
+     "year": 1493,
+     "precision": "year",
+     "note": "Peppers had reached Spain by 1493.",
+     "source": "nunn-qian"
+    },
+    {
+     "region": "southeast_asia",
+     "year": 1540,
+     "precision": "decade",
+     "note": "Peppers had reached the East Indies by 1540.",
+     "source": "nunn-qian"
+    },
+    {
+     "region": "south_asia",
+     "year": 1542,
+     "precision": "decade",
+     "note": "Peppers had reached India by 1542.",
+     "source": "nunn-qian"
+    },
+    {
+     "region": "east_asia",
+     "year": 1550,
+     "precision": "century",
+     "note": "It came to China in the 16th century, and the first written record is from 1591.",
+     "source": "natgeo-chili"
+    },
+    {
+     "region": "eastern_europe",
+     "year": 1569,
+     "precision": "year",
+     "note": "Paprika is first mentioned in Hungary in 1569.",
+     "source": "nunn-qian"
+    }
+   ]
+  },
+  {
+   "food": "chili powder",
+   "name": "Chili powder",
+   "home": [
+    "mesoamerica",
+    "andes",
+    "caribbean",
+    "eastern_south_america"
+   ],
+   "arrivals": [
+    {
+     "region": "southern_europe",
+     "year": 1493,
+     "precision": "year",
+     "note": "A dried and ground pepper. Peppers had reached Spain by 1493.",
+     "source": "nunn-qian"
+    },
+    {
+     "region": "southeast_asia",
+     "year": 1540,
+     "precision": "decade",
+     "note": "A dried and ground pepper. Peppers had reached the East Indies by 1540.",
+     "source": "nunn-qian"
+    },
+    {
+     "region": "south_asia",
+     "year": 1542,
+     "precision": "decade",
+     "note": "A dried and ground pepper. Peppers had reached India by 1542.",
+     "source": "nunn-qian"
+    },
+    {
+     "region": "east_asia",
+     "year": 1550,
+     "precision": "century",
+     "note": "A dried and ground pepper. It came to China in the 16th century, and the first written record is from 1591.",
+     "source": "natgeo-chili"
+    },
+    {
+     "region": "eastern_europe",
+     "year": 1569,
+     "precision": "year",
+     "note": "A dried and ground pepper. Paprika is first mentioned in Hungary in 1569.",
+     "source": "nunn-qian"
+    }
+   ]
+  },
+  {
+   "food": "paprika",
+   "name": "Paprika",
+   "home": [
+    "mesoamerica",
+    "andes",
+    "caribbean",
+    "eastern_south_america"
+   ],
+   "arrivals": [
+    {
+     "region": "southern_europe",
+     "year": 1493,
+     "precision": "year",
+     "note": "A dried and ground pepper. Peppers had reached Spain by 1493.",
+     "source": "nunn-qian"
+    },
+    {
+     "region": "southeast_asia",
+     "year": 1540,
+     "precision": "decade",
+     "note": "A dried and ground pepper. Peppers had reached the East Indies by 1540.",
+     "source": "nunn-qian"
+    },
+    {
+     "region": "south_asia",
+     "year": 1542,
+     "precision": "decade",
+     "note": "A dried and ground pepper. Peppers had reached India by 1542.",
+     "source": "nunn-qian"
+    },
+    {
+     "region": "east_asia",
+     "year": 1550,
+     "precision": "century",
+     "note": "A dried and ground pepper. It came to China in the 16th century, and the first written record is from 1591.",
+     "source": "natgeo-chili"
+    },
+    {
+     "region": "eastern_europe",
+     "year": 1569,
+     "precision": "year",
+     "note": "A dried and ground pepper. Paprika is first mentioned in Hungary in 1569.",
+     "source": "nunn-qian"
+    }
+   ]
+  },
+  {
+   "food": "pepper",
+   "name": "Sweet pepper",
+   "home": [
+    "mesoamerica",
+    "andes",
+    "caribbean",
+    "eastern_south_america"
+   ],
+   "arrivals": [
+    {
+     "region": "southern_europe",
+     "year": 1493,
+     "precision": "year",
+     "note": "The same plant as the chili. Peppers had reached Spain by 1493.",
+     "source": "nunn-qian"
+    },
+    {
+     "region": "southeast_asia",
+     "year": 1540,
+     "precision": "decade",
+     "note": "The same plant as the chili. Peppers had reached the East Indies by 1540.",
+     "source": "nunn-qian"
+    },
+    {
+     "region": "south_asia",
+     "year": 1542,
+     "precision": "decade",
+     "note": "The same plant as the chili. Peppers had reached India by 1542.",
+     "source": "nunn-qian"
+    },
+    {
+     "region": "east_asia",
+     "year": 1550,
+     "precision": "century",
+     "note": "The same plant as the chili. It came to China in the 16th century, and the first written record is from 1591.",
+     "source": "natgeo-chili"
+    },
+    {
+     "region": "eastern_europe",
+     "year": 1569,
+     "precision": "year",
+     "note": "The same plant as the chili. Paprika is first mentioned in Hungary in 1569.",
+     "source": "nunn-qian"
+    }
+   ]
+  },
+  {
+   "food": "cocoa",
+   "name": "Cocoa",
+   "home": [
+    "mesoamerica",
+    "andes",
+    "eastern_south_america"
+   ],
+   "arrivals": [
+    {
+     "region": "southern_europe",
+     "year": 1528,
+     "precision": "year",
+     "note": "Cortés came back to Spain in 1528 with the cocoa drink of the Aztecs.",
+     "source": "icco"
+    },
+    {
+     "region": "southeast_asia",
+     "year": 1550,
+     "precision": "century",
+     "note": "The Spanish planted the first trees in Indonesia in the 16th century.",
+     "source": "icco"
+    },
+    {
+     "region": "western_europe",
+     "year": 1615,
+     "precision": "year",
+     "note": "The chocolate drink reached France in 1615.",
+     "source": "cocobod"
+    },
+    {
+     "region": "northern_europe",
+     "year": 1657,
+     "precision": "year",
+     "note": "The chocolate drink reached Great Britain in 1657.",
+     "source": "cocobod"
+    },
+    {
+     "region": "west_central_africa",
+     "year": 1815,
+     "precision": "decade",
+     "note": "Dutch missionaries planted it on the coast of today's Ghana as early as 1815.",
+     "source": "cocobod"
+    }
+   ]
+  },
+  {
+   "food": "chocolate",
+   "name": "Chocolate",
+   "home": [
+    "mesoamerica",
+    "andes",
+    "eastern_south_america"
+   ],
+   "arrivals": [
+    {
+     "region": "southern_europe",
+     "year": 1528,
+     "precision": "year",
+     "note": "Cortés came back to Spain in 1528 with the cocoa drink of the Aztecs.",
+     "source": "icco"
+    },
+    {
+     "region": "southeast_asia",
+     "year": 1550,
+     "precision": "century",
+     "note": "Made from cocoa. The Spanish planted the first trees in Indonesia in the 16th century.",
+     "source": "icco"
+    },
+    {
+     "region": "western_europe",
+     "year": 1615,
+     "precision": "year",
+     "note": "Made from cocoa. The chocolate drink reached France in 1615.",
+     "source": "cocobod"
+    },
+    {
+     "region": "northern_europe",
+     "year": 1657,
+     "precision": "year",
+     "note": "Made from cocoa. The chocolate drink reached Great Britain in 1657.",
+     "source": "cocobod"
+    },
+    {
+     "region": "west_central_africa",
+     "year": 1815,
+     "precision": "decade",
+     "note": "Made from cocoa. Dutch missionaries planted it on the coast of today's Ghana as early as 1815.",
+     "source": "cocobod"
+    }
+   ]
+  },
+  {
+   "food": "milk chocolate",
+   "name": "Milk chocolate",
+   "home": [
+    "mesoamerica",
+    "andes",
+    "eastern_south_america"
+   ],
+   "arrivals": [
+    {
+     "region": "southern_europe",
+     "year": 1528,
+     "precision": "year",
+     "note": "Cortés came back to Spain in 1528 with the cocoa drink of the Aztecs.",
+     "source": "icco"
+    },
+    {
+     "region": "southeast_asia",
+     "year": 1550,
+     "precision": "century",
+     "note": "Made from cocoa. The Spanish planted the first trees in Indonesia in the 16th century.",
+     "source": "icco"
+    },
+    {
+     "region": "western_europe",
+     "year": 1615,
+     "precision": "year",
+     "note": "Made from cocoa. The chocolate drink reached France in 1615.",
+     "source": "cocobod"
+    },
+    {
+     "region": "northern_europe",
+     "year": 1657,
+     "precision": "year",
+     "note": "Made from cocoa. The chocolate drink reached Great Britain in 1657.",
+     "source": "cocobod"
+    },
+    {
+     "region": "west_central_africa",
+     "year": 1815,
+     "precision": "decade",
+     "note": "Made from cocoa. Dutch missionaries planted it on the coast of today's Ghana as early as 1815.",
+     "source": "cocobod"
+    }
+   ]
+  },
+  {
+   "food": "white chocolate",
+   "name": "White chocolate",
+   "home": [
+    "mesoamerica",
+    "andes",
+    "eastern_south_america"
+   ],
+   "arrivals": [
+    {
+     "region": "southern_europe",
+     "year": 1528,
+     "precision": "year",
+     "note": "Cortés came back to Spain in 1528 with the cocoa drink of the Aztecs.",
+     "source": "icco"
+    },
+    {
+     "region": "southeast_asia",
+     "year": 1550,
+     "precision": "century",
+     "note": "Made from cocoa. The Spanish planted the first trees in Indonesia in the 16th century.",
+     "source": "icco"
+    },
+    {
+     "region": "western_europe",
+     "year": 1615,
+     "precision": "year",
+     "note": "Made from cocoa. The chocolate drink reached France in 1615.",
+     "source": "cocobod"
+    },
+    {
+     "region": "northern_europe",
+     "year": 1657,
+     "precision": "year",
+     "note": "Made from cocoa. The chocolate drink reached Great Britain in 1657.",
+     "source": "cocobod"
+    },
+    {
+     "region": "west_central_africa",
+     "year": 1815,
+     "precision": "decade",
+     "note": "Made from cocoa. Dutch missionaries planted it on the coast of today's Ghana as early as 1815.",
+     "source": "cocobod"
+    }
+   ]
+  },
+  {
+   "food": "vanilla",
+   "name": "Vanilla",
+   "home": [
+    "mesoamerica",
+    "caribbean"
+   ],
+   "arrivals": [
+    {
+     "region": "southern_europe",
+     "year": 1550,
+     "precision": "century",
+     "note": "It became known in Europe in the 16th century; 1550 is the middle of it.",
+     "source": "prosea-vanilla"
+    },
+    {
+     "region": "east_southern_africa",
+     "year": 1836,
+     "precision": "decade",
+     "note": "It bore fruit on the island of Reunion only after hand pollination was found in 1836.",
+     "source": "nunn-qian"
+    }
+   ]
+  },
+  {
+   "food": "peanut",
+   "name": "Peanut",
+   "home": [
+    "andes",
+    "eastern_south_america",
+    "mesoamerica"
+   ],
+   "arrivals": [
+    {
+     "region": "west_central_africa",
+     "year": 1550,
+     "precision": "century",
+     "note": "The Portuguese took it from Brazil to West Africa in the 16th century.",
+     "source": "prosea-peanut"
+    },
+    {
+     "region": "south_asia",
+     "year": 1550,
+     "precision": "century",
+     "note": "The Portuguese took it on to southwest India in the 16th century.",
+     "source": "prosea-peanut"
+    },
+    {
+     "region": "southeast_asia",
+     "year": 1550,
+     "precision": "century",
+     "note": "The Spanish took it across the Pacific in the 16th century, and it spread to Indonesia.",
+     "source": "prosea-peanut"
+    },
+    {
+     "region": "east_asia",
+     "year": 1550,
+     "precision": "century",
+     "note": "It spread to China from the western Pacific, where the Spanish took it in the 16th century.",
+     "source": "prosea-peanut"
+    },
+    {
+     "region": "southern_europe",
+     "year": 1750,
+     "precision": "century",
+     "note": "Spanish types came to Europe from Brazil late in the 18th century.",
+     "source": "prota-peanut"
+    }
+   ]
+  },
+  {
+   "food": "peanut butter",
+   "name": "Peanut butter",
+   "home": [
+    "andes",
+    "eastern_south_america",
+    "mesoamerica"
+   ],
+   "arrivals": [
+    {
+     "region": "west_central_africa",
+     "year": 1550,
+     "precision": "century",
+     "note": "Made from peanuts. The Portuguese took it from Brazil to West Africa in the 16th century.",
+     "source": "prosea-peanut"
+    },
+    {
+     "region": "south_asia",
+     "year": 1550,
+     "precision": "century",
+     "note": "Made from peanuts. The Portuguese took it on to southwest India in the 16th century.",
+     "source": "prosea-peanut"
+    },
+    {
+     "region": "southeast_asia",
+     "year": 1550,
+     "precision": "century",
+     "note": "Made from peanuts. The Spanish took it across the Pacific in the 16th century, and it spread to Indonesia.",
+     "source": "prosea-peanut"
+    },
+    {
+     "region": "east_asia",
+     "year": 1550,
+     "precision": "century",
+     "note": "Made from peanuts. It spread to China from the western Pacific, where the Spanish took it in the 16th century.",
+     "source": "prosea-peanut"
+    },
+    {
+     "region": "southern_europe",
+     "year": 1750,
+     "precision": "century",
+     "note": "Made from peanuts. Spanish types came to Europe from Brazil late in the 18th century.",
+     "source": "prota-peanut"
+    }
+   ]
+  },
+  {
+   "food": "peanut oil",
+   "name": "Peanut oil",
+   "home": [
+    "andes",
+    "eastern_south_america",
+    "mesoamerica"
+   ],
+   "arrivals": [
+    {
+     "region": "west_central_africa",
+     "year": 1550,
+     "precision": "century",
+     "note": "Made from peanuts. The Portuguese took it from Brazil to West Africa in the 16th century.",
+     "source": "prosea-peanut"
+    },
+    {
+     "region": "south_asia",
+     "year": 1550,
+     "precision": "century",
+     "note": "Made from peanuts. The Portuguese took it on to southwest India in the 16th century.",
+     "source": "prosea-peanut"
+    },
+    {
+     "region": "southeast_asia",
+     "year": 1550,
+     "precision": "century",
+     "note": "Made from peanuts. The Spanish took it across the Pacific in the 16th century, and it spread to Indonesia.",
+     "source": "prosea-peanut"
+    },
+    {
+     "region": "east_asia",
+     "year": 1550,
+     "precision": "century",
+     "note": "Made from peanuts. It spread to China from the western Pacific, where the Spanish took it in the 16th century.",
+     "source": "prosea-peanut"
+    },
+    {
+     "region": "southern_europe",
+     "year": 1750,
+     "precision": "century",
+     "note": "Made from peanuts. Spanish types came to Europe from Brazil late in the 18th century.",
+     "source": "prota-peanut"
+    }
+   ]
+  },
+  {
+   "food": "cassava",
+   "name": "Cassava",
+   "home": [
+    "eastern_south_america",
+    "mesoamerica",
+    "caribbean",
+    "andes"
+   ],
+   "arrivals": [
+    {
+     "region": "west_central_africa",
+     "year": 1550,
+     "precision": "century",
+     "note": "Portuguese traders took it from Brazil to the Congo in the 16th century.",
+     "source": "fao-cassava-africa"
+    },
+    {
+     "region": "east_southern_africa",
+     "year": 1700,
+     "precision": "century",
+     "note": "The Portuguese had taken it to East Africa and Madagascar by the 18th century.",
+     "source": "ency-cassava"
+    },
+    {
+     "region": "south_asia",
+     "year": 1700,
+     "precision": "century",
+     "note": "The Portuguese had taken it to India and Sri Lanka by the 18th century.",
+     "source": "ency-cassava"
+    },
+    {
+     "region": "southeast_asia",
+     "year": 1700,
+     "precision": "century",
+     "note": "The Portuguese had taken it to Malaya and Indonesia by the 18th century.",
+     "source": "ency-cassava"
+    }
+   ]
+  },
+  {
+   "food": "cassava flour",
+   "name": "Cassava flour",
+   "home": [
+    "eastern_south_america",
+    "mesoamerica",
+    "caribbean",
+    "andes"
+   ],
+   "arrivals": [
+    {
+     "region": "west_central_africa",
+     "year": 1550,
+     "precision": "century",
+     "note": "Made from cassava. Portuguese traders took it from Brazil to the Congo in the 16th century.",
+     "source": "fao-cassava-africa"
+    },
+    {
+     "region": "east_southern_africa",
+     "year": 1700,
+     "precision": "century",
+     "note": "Made from cassava. The Portuguese had taken it to East Africa and Madagascar by the 18th century.",
+     "source": "ency-cassava"
+    },
+    {
+     "region": "south_asia",
+     "year": 1700,
+     "precision": "century",
+     "note": "Made from cassava. The Portuguese had taken it to India and Sri Lanka by the 18th century.",
+     "source": "ency-cassava"
+    },
+    {
+     "region": "southeast_asia",
+     "year": 1700,
+     "precision": "century",
+     "note": "Made from cassava. The Portuguese had taken it to Malaya and Indonesia by the 18th century.",
+     "source": "ency-cassava"
+    }
+   ]
+  },
+  {
+   "food": "farofa",
+   "name": "Farofa",
+   "home": [
+    "eastern_south_america",
+    "mesoamerica",
+    "caribbean",
+    "andes"
+   ],
+   "arrivals": [
+    {
+     "region": "west_central_africa",
+     "year": 1550,
+     "precision": "century",
+     "note": "Made from cassava. Portuguese traders took it from Brazil to the Congo in the 16th century.",
+     "source": "fao-cassava-africa"
+    },
+    {
+     "region": "east_southern_africa",
+     "year": 1700,
+     "precision": "century",
+     "note": "Made from cassava. The Portuguese had taken it to East Africa and Madagascar by the 18th century.",
+     "source": "ency-cassava"
+    },
+    {
+     "region": "south_asia",
+     "year": 1700,
+     "precision": "century",
+     "note": "Made from cassava. The Portuguese had taken it to India and Sri Lanka by the 18th century.",
+     "source": "ency-cassava"
+    },
+    {
+     "region": "southeast_asia",
+     "year": 1700,
+     "precision": "century",
+     "note": "Made from cassava. The Portuguese had taken it to Malaya and Indonesia by the 18th century.",
+     "source": "ency-cassava"
+    }
+   ]
+  },
+  {
+   "food": "pineapple",
+   "name": "Pineapple",
+   "home": [
+    "eastern_south_america",
+    "caribbean",
+    "mesoamerica",
+    "andes"
+   ],
+   "arrivals": [
+    {
+     "region": "south_asia",
+     "year": 1548,
+     "precision": "decade",
+     "note": "Portuguese traders are said to have taken it to India in 1548.",
+     "source": "morton-pineapple"
+    },
+    {
+     "region": "west_central_africa",
+     "year": 1550,
+     "precision": "decade",
+     "note": "It had been taken to Africa by about 1550.",
+     "source": "janick"
+    },
+    {
+     "region": "southeast_asia",
+     "year": 1550,
+     "precision": "century",
+     "note": "The Spanish took it to the Philippines in the 16th century.",
+     "source": "morton-pineapple"
+    },
+    {
+     "region": "east_asia",
+     "year": 1594,
+     "precision": "year",
+     "note": "It was growing in China in 1594.",
+     "source": "morton-pineapple"
+    },
+    {
+     "region": "western_europe",
+     "year": 1650,
+     "precision": "decade",
+     "note": "It reached Europe in 1650, and Holland grew fruit in 1686.",
+     "source": "morton-pineapple"
+    },
+    {
+     "region": "east_southern_africa",
+     "year": 1655,
+     "precision": "decade",
+     "note": "It was growing in South Africa in about 1655.",
+     "source": "morton-pineapple"
+    },
+    {
+     "region": "northern_europe",
+     "year": 1712,
+     "precision": "year",
+     "note": "England first grew it with success in 1712.",
+     "source": "morton-pineapple"
+    },
+    {
+     "region": "pacific_islands",
+     "year": 1777,
+     "precision": "year",
+     "note": "Cook planted it on the Society Islands and in Tonga in 1777.",
+     "source": "morton-pineapple"
+    },
+    {
+     "region": "australasia",
+     "year": 1838,
+     "precision": "year",
+     "note": "Missionaries brought plants from India to Brisbane in 1838.",
+     "source": "morton-pineapple"
+    }
+   ]
+  },
+  {
+   "food": "papaya",
+   "name": "Papaya",
+   "home": [
+    "mesoamerica"
+   ],
+   "arrivals": [
+    {
+     "region": "caribbean",
+     "year": 1525,
+     "precision": "decade",
+     "note": "Seeds had reached the Dominican Republic before 1525.",
+     "source": "morton-papaya"
+    },
+    {
+     "region": "southeast_asia",
+     "year": 1550,
+     "precision": "decade",
+     "note": "The Spanish carried seeds to the Philippines in about 1550.",
+     "source": "morton-papaya"
+    },
+    {
+     "region": "north_america",
+     "year": 1616,
+     "precision": "year",
+     "note": "It reached Bermuda in 1616.",
+     "source": "morton-papaya"
+    },
+    {
+     "region": "southern_europe",
+     "year": 1626,
+     "precision": "year",
+     "note": "Seeds were sent from India to Naples in 1626.",
+     "source": "morton-papaya"
+    }
+   ]
+  },
+  {
+   "food": "avocado",
+   "name": "Avocado",
+   "home": [
+    "mesoamerica",
+    "andes"
+   ],
+   "arrivals": [
+    {
+     "region": "southeast_asia",
+     "year": 1600,
+     "precision": "century",
+     "note": "It was taken to the Philippines near the end of the 16th century.",
+     "source": "morton-avocado"
+    },
+    {
+     "region": "caribbean",
+     "year": 1696,
+     "precision": "year",
+     "note": "It was first reported in Jamaica in 1696.",
+     "source": "morton-avocado"
+    },
+    {
+     "region": "east_southern_africa",
+     "year": 1780,
+     "precision": "year",
+     "note": "It reached Mauritius in 1780.",
+     "source": "morton-avocado"
+    },
+    {
+     "region": "north_america",
+     "year": 1825,
+     "precision": "year",
+     "note": "It was planted in Hawaii in 1825 and in Florida in 1833.",
+     "source": "morton-avocado"
+    },
+    {
+     "region": "south_asia",
+     "year": 1892,
+     "precision": "year",
+     "note": "It reached India in 1892.",
+     "source": "morton-avocado"
+    }
+   ]
+  },
+  {
+   "food": "squash",
+   "name": "Squash",
+   "home": [
+    "mesoamerica",
+    "andes",
+    "north_america"
+   ],
+   "arrivals": [
+    {
+     "region": "western_europe",
+     "year": 1503,
+     "precision": "decade",
+     "note": "A French prayer book painted between 1503 and 1508 has the first known picture in Europe.",
+     "source": "paris-cucurbita"
+    },
+    {
+     "region": "southern_europe",
+     "year": 1515,
+     "precision": "decade",
+     "note": "Fruits were painted in the Villa Farnesina in Rome between 1515 and 1518.",
+     "source": "paris-cucurbita"
+    }
+   ]
+  },
+  {
+   "food": "pumpkin",
+   "name": "Pumpkin",
+   "home": [
+    "mesoamerica",
+    "andes",
+    "north_america"
+   ],
+   "arrivals": [
+    {
+     "region": "western_europe",
+     "year": 1503,
+     "precision": "decade",
+     "note": "A kind of squash. A French prayer book painted between 1503 and 1508 has the first known picture in Europe.",
+     "source": "paris-cucurbita"
+    },
+    {
+     "region": "southern_europe",
+     "year": 1515,
+     "precision": "decade",
+     "note": "A kind of squash. Fruits were painted in the Villa Farnesina in Rome between 1515 and 1518.",
+     "source": "paris-cucurbita"
+    }
+   ]
+  },
+  {
+   "food": "zucchini",
+   "name": "Zucchini",
+   "home": [
+    "mesoamerica",
+    "andes",
+    "north_america"
+   ],
+   "arrivals": [
+    {
+     "region": "western_europe",
+     "year": 1503,
+     "precision": "decade",
+     "note": "A kind of squash. A French prayer book painted between 1503 and 1508 has the first known picture in Europe.",
+     "source": "paris-cucurbita"
+    },
+    {
+     "region": "southern_europe",
+     "year": 1515,
+     "precision": "decade",
+     "note": "A kind of squash. Fruits were painted in the Villa Farnesina in Rome between 1515 and 1518.",
+     "source": "paris-cucurbita"
+    }
+   ]
+  },
+  {
+   "food": "pumpkin seed",
+   "name": "Pumpkin seed",
+   "home": [
+    "mesoamerica",
+    "andes",
+    "north_america"
+   ],
+   "arrivals": [
+    {
+     "region": "western_europe",
+     "year": 1503,
+     "precision": "decade",
+     "note": "A kind of squash. A French prayer book painted between 1503 and 1508 has the first known picture in Europe.",
+     "source": "paris-cucurbita"
+    },
+    {
+     "region": "southern_europe",
+     "year": 1515,
+     "precision": "decade",
+     "note": "A kind of squash. Fruits were painted in the Villa Farnesina in Rome between 1515 and 1518.",
+     "source": "paris-cucurbita"
+    }
+   ]
+  },
+  {
+   "food": "kidney bean",
+   "name": "Kidney bean",
+   "home": [
+    "mesoamerica",
+    "andes"
+   ],
+   "arrivals": [
+    {
+     "region": "southern_europe",
+     "year": 1506,
+     "precision": "decade",
+     "note": "It probably came through Spain and Portugal in about 1506.",
+     "source": "plosone-bean"
+    },
+    {
+     "region": "western_europe",
+     "year": 1542,
+     "precision": "year",
+     "note": "The first sure picture in Europe is in a German book of plants from 1542.",
+     "source": "frontiers-bean"
+    }
+   ]
+  },
+  {
+   "food": "black bean",
+   "name": "Black bean",
+   "home": [
+    "mesoamerica",
+    "andes"
+   ],
+   "arrivals": [
+    {
+     "region": "southern_europe",
+     "year": 1506,
+     "precision": "decade",
+     "note": "The same species as the kidney bean. It probably came through Spain and Portugal in about 1506.",
+     "source": "plosone-bean"
+    },
+    {
+     "region": "western_europe",
+     "year": 1542,
+     "precision": "year",
+     "note": "The same species as the kidney bean. The first sure picture in Europe is in a German book of plants from 1542.",
+     "source": "frontiers-bean"
+    }
+   ]
+  },
+  {
+   "food": "pinto bean",
+   "name": "Pinto bean",
+   "home": [
+    "mesoamerica",
+    "andes"
+   ],
+   "arrivals": [
+    {
+     "region": "southern_europe",
+     "year": 1506,
+     "precision": "decade",
+     "note": "The same species as the kidney bean. It probably came through Spain and Portugal in about 1506.",
+     "source": "plosone-bean"
+    },
+    {
+     "region": "western_europe",
+     "year": 1542,
+     "precision": "year",
+     "note": "The same species as the kidney bean. The first sure picture in Europe is in a German book of plants from 1542.",
+     "source": "frontiers-bean"
+    }
+   ]
+  },
+  {
+   "food": "white bean",
+   "name": "White bean",
+   "home": [
+    "mesoamerica",
+    "andes"
+   ],
+   "arrivals": [
+    {
+     "region": "southern_europe",
+     "year": 1506,
+     "precision": "decade",
+     "note": "The same species as the kidney bean. It probably came through Spain and Portugal in about 1506.",
+     "source": "plosone-bean"
+    },
+    {
+     "region": "western_europe",
+     "year": 1542,
+     "precision": "year",
+     "note": "The same species as the kidney bean. The first sure picture in Europe is in a German book of plants from 1542.",
+     "source": "frontiers-bean"
+    }
+   ]
+  },
+  {
+   "food": "green bean",
+   "name": "Green bean",
+   "home": [
+    "mesoamerica",
+    "andes"
+   ],
+   "arrivals": [
+    {
+     "region": "southern_europe",
+     "year": 1506,
+     "precision": "decade",
+     "note": "The same species as the kidney bean. It probably came through Spain and Portugal in about 1506.",
+     "source": "plosone-bean"
+    },
+    {
+     "region": "western_europe",
+     "year": 1542,
+     "precision": "year",
+     "note": "The same species as the kidney bean. The first sure picture in Europe is in a German book of plants from 1542.",
+     "source": "frontiers-bean"
+    }
+   ]
+  },
+  {
+   "food": "turkey",
+   "name": "Turkey",
+   "home": [
+    "mesoamerica",
+    "north_america"
+   ],
+   "arrivals": [
+    {
+     "region": "caribbean",
+     "year": 1518,
+     "precision": "decade",
+     "note": "It is not native to Hispaniola, but birds were sent from there in 1518.",
+     "source": "reitz-turkey"
+    },
+    {
+     "region": "southern_europe",
+     "year": 1518,
+     "precision": "decade",
+     "note": "Birds from Hispaniola were received in Seville in about 1518.",
+     "source": "reitz-turkey"
+    },
+    {
+     "region": "northern_europe",
+     "year": 1524,
+     "precision": "decade",
+     "note": "William Strickland is said to have brought six birds to England in 1524 or 1526.",
+     "source": "archaeology-turkey"
+    },
+    {
+     "region": "australasia",
+     "year": 1788,
+     "precision": "year",
+     "note": "The list of live stock at Sydney in May 1788 counts 18 turkeys.",
+     "source": "phillip-voyage"
+    }
+   ]
+  },
+  {
+   "food": "sunflower seed",
+   "name": "Sunflower seed",
+   "home": [
+    "north_america"
+   ],
+   "arrivals": [
+    {
+     "region": "southern_europe",
+     "year": 1510,
+     "precision": "decade",
+     "note": "The plant came to the botanic garden of Madrid in about 1510.",
+     "source": "prota-sunflower"
+    },
+    {
+     "region": "western_europe",
+     "year": 1568,
+     "precision": "year",
+     "note": "The first picture in Europe is in a book by Rembert Dodoens from 1568.",
+     "source": "janick"
+    },
+    {
+     "region": "eastern_europe",
+     "year": 1750,
+     "precision": "century",
+     "note": "Russia found its value as an oil crop in the 18th century; 1750 is the middle of it.",
+     "source": "prota-sunflower"
+    }
+   ]
+  },
+  {
+   "food": "cashew",
+   "name": "Cashew",
+   "home": [
+    "eastern_south_america"
+   ],
+   "arrivals": [
+    {
+     "region": "east_southern_africa",
+     "year": 1550,
+     "precision": "century",
+     "note": "Portuguese traders took it to Mozambique in the 16th century.",
+     "source": "morton-cashew"
+    },
+    {
+     "region": "south_asia",
+     "year": 1550,
+     "precision": "century",
+     "note": "Portuguese traders took it to the coast of India in the 16th century.",
+     "source": "morton-cashew"
+    },
+    {
+     "region": "southeast_asia",
+     "year": 1650,
+     "precision": "century",
+     "note": "The Spanish took it to the Philippines in the 17th century.",
+     "source": "prosea-cashew"
+    }
+   ]
+  },
+  {
+   "food": "kiwi",
+   "name": "Kiwi",
+   "home": [
+    "east_asia"
+   ],
+   "arrivals": [
+    {
+     "region": "australasia",
+     "year": 1904,
+     "precision": "year",
+     "note": "Isabel Fraser brought seeds from China to New Zealand in 1904.",
+     "source": "nzgeo-kiwi"
+    }
+   ]
+  },
+  {
+   "food": "macadamia",
+   "name": "Macadamia",
+   "home": [
+    "australasia"
+   ],
+   "arrivals": [
+    {
+     "region": "north_america",
+     "year": 1882,
+     "precision": "year",
+     "note": "William Purvis planted the first nuts in Hawaii in 1882.",
+     "source": "hilo-macadamia"
+    }
+   ]
+  },
+  {
+   "food": "passion fruit",
+   "name": "Passion fruit",
+   "home": [
+    "eastern_south_america"
+   ],
+   "arrivals": [
+    {
+     "region": "north_america",
+     "year": 1880,
+     "precision": "year",
+     "note": "Seeds from Australia were first planted in Hawaii in 1880.",
+     "source": "morton-passion-fruit"
+    },
+    {
+     "region": "australasia",
+     "year": 1900,
+     "precision": "century",
+     "note": "It grew half wild in Queensland before 1900.",
+     "source": "morton-passion-fruit"
+    }
+   ]
+  },
+  {
+   "food": "beef",
+   "name": "Beef",
+   "home": [
+    "southern_europe",
+    "western_europe",
+    "northern_europe",
+    "eastern_europe",
+    "middle_east_north_africa",
+    "central_asia",
+    "south_asia",
+    "east_asia",
+    "southeast_asia",
+    "west_central_africa",
+    "east_southern_africa"
+   ],
+   "arrivals": [
+    {
+     "region": "caribbean",
+     "year": 1493,
+     "precision": "year",
+     "note": "Cattle came with the second voyage of Columbus in 1493.",
+     "source": "isabela"
+    },
+    {
+     "region": "mesoamerica",
+     "year": 1521,
+     "precision": "year",
+     "note": "Cattle were landed near Tampico in 1521.",
+     "source": "fao-cattle"
+    },
+    {
+     "region": "eastern_south_america",
+     "year": 1534,
+     "precision": "year",
+     "note": "The first cattle came to São Vicente in Brazil in 1534.",
+     "source": "criollo-cattle"
+    },
+    {
+     "region": "north_america",
+     "year": 1540,
+     "precision": "year",
+     "note": "The first cattle in today's United States came with Coronado in 1540.",
+     "source": "fao-cattle"
+    },
+    {
+     "region": "australasia",
+     "year": 1788,
+     "precision": "year",
+     "note": "The list of live stock at Sydney in May 1788 counts seven cattle.",
+     "source": "phillip-voyage"
+    }
+   ]
+  },
+  {
+   "food": "veal",
+   "name": "Veal",
+   "home": [
+    "southern_europe",
+    "western_europe",
+    "northern_europe",
+    "eastern_europe",
+    "middle_east_north_africa",
+    "central_asia",
+    "south_asia",
+    "east_asia",
+    "southeast_asia",
+    "west_central_africa",
+    "east_southern_africa"
+   ],
+   "arrivals": [
+    {
+     "region": "caribbean",
+     "year": 1493,
+     "precision": "year",
+     "note": "Comes from cattle. Cattle came with the second voyage of Columbus in 1493.",
+     "source": "isabela"
+    },
+    {
+     "region": "mesoamerica",
+     "year": 1521,
+     "precision": "year",
+     "note": "Comes from cattle. Cattle were landed near Tampico in 1521.",
+     "source": "fao-cattle"
+    },
+    {
+     "region": "eastern_south_america",
+     "year": 1534,
+     "precision": "year",
+     "note": "Comes from cattle. The first cattle came to São Vicente in Brazil in 1534.",
+     "source": "criollo-cattle"
+    },
+    {
+     "region": "north_america",
+     "year": 1540,
+     "precision": "year",
+     "note": "Comes from cattle. The first cattle in today's United States came with Coronado in 1540.",
+     "source": "fao-cattle"
+    },
+    {
+     "region": "australasia",
+     "year": 1788,
+     "precision": "year",
+     "note": "Comes from cattle. The list of live stock at Sydney in May 1788 counts seven cattle.",
+     "source": "phillip-voyage"
+    }
+   ]
+  },
+  {
+   "food": "beef stock",
+   "name": "Beef stock",
+   "home": [
+    "southern_europe",
+    "western_europe",
+    "northern_europe",
+    "eastern_europe",
+    "middle_east_north_africa",
+    "central_asia",
+    "south_asia",
+    "east_asia",
+    "southeast_asia",
+    "west_central_africa",
+    "east_southern_africa"
+   ],
+   "arrivals": [
+    {
+     "region": "caribbean",
+     "year": 1493,
+     "precision": "year",
+     "note": "Comes from cattle. Cattle came with the second voyage of Columbus in 1493.",
+     "source": "isabela"
+    },
+    {
+     "region": "mesoamerica",
+     "year": 1521,
+     "precision": "year",
+     "note": "Comes from cattle. Cattle were landed near Tampico in 1521.",
+     "source": "fao-cattle"
+    },
+    {
+     "region": "eastern_south_america",
+     "year": 1534,
+     "precision": "year",
+     "note": "Comes from cattle. The first cattle came to São Vicente in Brazil in 1534.",
+     "source": "criollo-cattle"
+    },
+    {
+     "region": "north_america",
+     "year": 1540,
+     "precision": "year",
+     "note": "Comes from cattle. The first cattle in today's United States came with Coronado in 1540.",
+     "source": "fao-cattle"
+    },
+    {
+     "region": "australasia",
+     "year": 1788,
+     "precision": "year",
+     "note": "Comes from cattle. The list of live stock at Sydney in May 1788 counts seven cattle.",
+     "source": "phillip-voyage"
+    }
+   ]
+  },
+  {
+   "food": "milk",
+   "name": "Milk",
+   "home": [
+    "southern_europe",
+    "western_europe",
+    "northern_europe",
+    "eastern_europe",
+    "middle_east_north_africa",
+    "central_asia",
+    "south_asia",
+    "east_southern_africa"
+   ],
+   "arrivals": [
+    {
+     "region": "caribbean",
+     "year": 1493,
+     "precision": "year",
+     "note": "Cattle came with the second voyage of Columbus in 1493.",
+     "source": "isabela"
+    },
+    {
+     "region": "mesoamerica",
+     "year": 1521,
+     "precision": "year",
+     "note": "Cattle were landed near Tampico in 1521.",
+     "source": "fao-cattle"
+    },
+    {
+     "region": "eastern_south_america",
+     "year": 1534,
+     "precision": "year",
+     "note": "The first cattle came to São Vicente in Brazil in 1534.",
+     "source": "criollo-cattle"
+    },
+    {
+     "region": "north_america",
+     "year": 1540,
+     "precision": "year",
+     "note": "The first cattle in today's United States came with Coronado in 1540.",
+     "source": "fao-cattle"
+    },
+    {
+     "region": "australasia",
+     "year": 1788,
+     "precision": "year",
+     "note": "The list of live stock at Sydney in May 1788 counts seven cattle.",
+     "source": "phillip-voyage"
+    }
+   ]
+  },
+  {
+   "food": "butter",
+   "name": "Butter",
+   "home": [
+    "southern_europe",
+    "western_europe",
+    "northern_europe",
+    "eastern_europe",
+    "middle_east_north_africa",
+    "central_asia",
+    "south_asia"
+   ],
+   "arrivals": [
+    {
+     "region": "caribbean",
+     "year": 1493,
+     "precision": "year",
+     "note": "Made from milk. Cattle came with the second voyage of Columbus in 1493.",
+     "source": "isabela"
+    },
+    {
+     "region": "mesoamerica",
+     "year": 1521,
+     "precision": "year",
+     "note": "Made from milk. Cattle were landed near Tampico in 1521.",
+     "source": "fao-cattle"
+    },
+    {
+     "region": "eastern_south_america",
+     "year": 1534,
+     "precision": "year",
+     "note": "Made from milk. The first cattle came to São Vicente in Brazil in 1534.",
+     "source": "criollo-cattle"
+    },
+    {
+     "region": "north_america",
+     "year": 1540,
+     "precision": "year",
+     "note": "Made from milk. The first cattle in today's United States came with Coronado in 1540.",
+     "source": "fao-cattle"
+    },
+    {
+     "region": "australasia",
+     "year": 1788,
+     "precision": "year",
+     "note": "Made from milk. The list of live stock at Sydney in May 1788 counts seven cattle.",
+     "source": "phillip-voyage"
+    }
+   ]
+  },
+  {
+   "food": "cream",
+   "name": "Cream",
+   "home": [
+    "southern_europe",
+    "western_europe",
+    "northern_europe",
+    "eastern_europe",
+    "middle_east_north_africa",
+    "central_asia",
+    "south_asia"
+   ],
+   "arrivals": [
+    {
+     "region": "caribbean",
+     "year": 1493,
+     "precision": "year",
+     "note": "Made from milk. Cattle came with the second voyage of Columbus in 1493.",
+     "source": "isabela"
+    },
+    {
+     "region": "mesoamerica",
+     "year": 1521,
+     "precision": "year",
+     "note": "Made from milk. Cattle were landed near Tampico in 1521.",
+     "source": "fao-cattle"
+    },
+    {
+     "region": "eastern_south_america",
+     "year": 1534,
+     "precision": "year",
+     "note": "Made from milk. The first cattle came to São Vicente in Brazil in 1534.",
+     "source": "criollo-cattle"
+    },
+    {
+     "region": "north_america",
+     "year": 1540,
+     "precision": "year",
+     "note": "Made from milk. The first cattle in today's United States came with Coronado in 1540.",
+     "source": "fao-cattle"
+    },
+    {
+     "region": "australasia",
+     "year": 1788,
+     "precision": "year",
+     "note": "Made from milk. The list of live stock at Sydney in May 1788 counts seven cattle.",
+     "source": "phillip-voyage"
+    }
+   ]
+  },
+  {
+   "food": "cheese",
+   "name": "Cheese",
+   "home": [
+    "southern_europe",
+    "western_europe",
+    "northern_europe",
+    "eastern_europe",
+    "middle_east_north_africa",
+    "central_asia",
+    "south_asia"
+   ],
+   "arrivals": [
+    {
+     "region": "caribbean",
+     "year": 1493,
+     "precision": "year",
+     "note": "Made from milk. Cattle came with the second voyage of Columbus in 1493.",
+     "source": "isabela"
+    },
+    {
+     "region": "mesoamerica",
+     "year": 1521,
+     "precision": "year",
+     "note": "Made from milk. Cattle were landed near Tampico in 1521.",
+     "source": "fao-cattle"
+    },
+    {
+     "region": "eastern_south_america",
+     "year": 1534,
+     "precision": "year",
+     "note": "Made from milk. The first cattle came to São Vicente in Brazil in 1534.",
+     "source": "criollo-cattle"
+    },
+    {
+     "region": "north_america",
+     "year": 1540,
+     "precision": "year",
+     "note": "Made from milk. The first cattle in today's United States came with Coronado in 1540.",
+     "source": "fao-cattle"
+    },
+    {
+     "region": "australasia",
+     "year": 1788,
+     "precision": "year",
+     "note": "Made from milk. The list of live stock at Sydney in May 1788 counts seven cattle.",
+     "source": "phillip-voyage"
+    }
+   ]
+  },
+  {
+   "food": "yogurt",
+   "name": "Yogurt",
+   "home": [
+    "southern_europe",
+    "western_europe",
+    "northern_europe",
+    "eastern_europe",
+    "middle_east_north_africa",
+    "central_asia",
+    "south_asia"
+   ],
+   "arrivals": [
+    {
+     "region": "caribbean",
+     "year": 1493,
+     "precision": "year",
+     "note": "Made from milk. Cattle came with the second voyage of Columbus in 1493.",
+     "source": "isabela"
+    },
+    {
+     "region": "mesoamerica",
+     "year": 1521,
+     "precision": "year",
+     "note": "Made from milk. Cattle were landed near Tampico in 1521.",
+     "source": "fao-cattle"
+    },
+    {
+     "region": "eastern_south_america",
+     "year": 1534,
+     "precision": "year",
+     "note": "Made from milk. The first cattle came to São Vicente in Brazil in 1534.",
+     "source": "criollo-cattle"
+    },
+    {
+     "region": "north_america",
+     "year": 1540,
+     "precision": "year",
+     "note": "Made from milk. The first cattle in today's United States came with Coronado in 1540.",
+     "source": "fao-cattle"
+    },
+    {
+     "region": "australasia",
+     "year": 1788,
+     "precision": "year",
+     "note": "Made from milk. The list of live stock at Sydney in May 1788 counts seven cattle.",
+     "source": "phillip-voyage"
+    }
+   ]
+  },
+  {
+   "food": "pork",
+   "name": "Pork",
+   "home": [
+    "southern_europe",
+    "western_europe",
+    "northern_europe",
+    "eastern_europe",
+    "east_asia",
+    "southeast_asia",
+    "pacific_islands"
+   ],
+   "arrivals": [
+    {
+     "region": "caribbean",
+     "year": 1493,
+     "precision": "year",
+     "note": "Eight sows bought in the Canary Islands sailed with Columbus in 1493.",
+     "source": "isabela"
+    },
+    {
+     "region": "mesoamerica",
+     "year": 1521,
+     "precision": "year",
+     "note": "Pigs from Cuba were eaten at the feast of Cortés in 1521.",
+     "source": "unam-cocinas"
+    },
+    {
+     "region": "north_america",
+     "year": 1539,
+     "precision": "year",
+     "note": "Hernando de Soto landed in Florida with a herd of pigs in 1539.",
+     "source": "nps-desoto"
+    },
+    {
+     "region": "australasia",
+     "year": 1773,
+     "precision": "year",
+     "note": "A boar and two sows were put ashore in New Zealand in 1773.",
+     "source": "cook-voyage"
+    }
+   ]
+  },
+  {
+   "food": "bacon",
+   "name": "Bacon",
+   "home": [
+    "southern_europe",
+    "western_europe",
+    "northern_europe",
+    "eastern_europe",
+    "east_asia",
+    "southeast_asia",
+    "pacific_islands"
+   ],
+   "arrivals": [
+    {
+     "region": "caribbean",
+     "year": 1493,
+     "precision": "year",
+     "note": "Made from pork. Eight sows bought in the Canary Islands sailed with Columbus in 1493.",
+     "source": "isabela"
+    },
+    {
+     "region": "mesoamerica",
+     "year": 1521,
+     "precision": "year",
+     "note": "Made from pork. Pigs from Cuba were eaten at the feast of Cortés in 1521.",
+     "source": "unam-cocinas"
+    },
+    {
+     "region": "north_america",
+     "year": 1539,
+     "precision": "year",
+     "note": "Made from pork. Hernando de Soto landed in Florida with a herd of pigs in 1539.",
+     "source": "nps-desoto"
+    },
+    {
+     "region": "australasia",
+     "year": 1773,
+     "precision": "year",
+     "note": "Made from pork. A boar and two sows were put ashore in New Zealand in 1773.",
+     "source": "cook-voyage"
+    }
+   ]
+  },
+  {
+   "food": "ham",
+   "name": "Ham",
+   "home": [
+    "southern_europe",
+    "western_europe",
+    "northern_europe",
+    "eastern_europe",
+    "east_asia",
+    "southeast_asia",
+    "pacific_islands"
+   ],
+   "arrivals": [
+    {
+     "region": "caribbean",
+     "year": 1493,
+     "precision": "year",
+     "note": "Made from pork. Eight sows bought in the Canary Islands sailed with Columbus in 1493.",
+     "source": "isabela"
+    },
+    {
+     "region": "mesoamerica",
+     "year": 1521,
+     "precision": "year",
+     "note": "Made from pork. Pigs from Cuba were eaten at the feast of Cortés in 1521.",
+     "source": "unam-cocinas"
+    },
+    {
+     "region": "north_america",
+     "year": 1539,
+     "precision": "year",
+     "note": "Made from pork. Hernando de Soto landed in Florida with a herd of pigs in 1539.",
+     "source": "nps-desoto"
+    },
+    {
+     "region": "australasia",
+     "year": 1773,
+     "precision": "year",
+     "note": "Made from pork. A boar and two sows were put ashore in New Zealand in 1773.",
+     "source": "cook-voyage"
+    }
+   ]
+  },
+  {
+   "food": "lard",
+   "name": "Lard",
+   "home": [
+    "southern_europe",
+    "western_europe",
+    "northern_europe",
+    "eastern_europe",
+    "east_asia",
+    "southeast_asia",
+    "pacific_islands"
+   ],
+   "arrivals": [
+    {
+     "region": "caribbean",
+     "year": 1493,
+     "precision": "year",
+     "note": "Made from pork. Eight sows bought in the Canary Islands sailed with Columbus in 1493.",
+     "source": "isabela"
+    },
+    {
+     "region": "mesoamerica",
+     "year": 1521,
+     "precision": "year",
+     "note": "Made from pork. Pigs from Cuba were eaten at the feast of Cortés in 1521.",
+     "source": "unam-cocinas"
+    },
+    {
+     "region": "north_america",
+     "year": 1539,
+     "precision": "year",
+     "note": "Made from pork. Hernando de Soto landed in Florida with a herd of pigs in 1539.",
+     "source": "nps-desoto"
+    },
+    {
+     "region": "australasia",
+     "year": 1773,
+     "precision": "year",
+     "note": "Made from pork. A boar and two sows were put ashore in New Zealand in 1773.",
+     "source": "cook-voyage"
+    }
+   ]
+  },
+  {
+   "food": "chorizo",
+   "name": "Chorizo",
+   "home": [
+    "southern_europe",
+    "western_europe",
+    "northern_europe",
+    "eastern_europe",
+    "east_asia",
+    "southeast_asia",
+    "pacific_islands"
+   ],
+   "arrivals": [
+    {
+     "region": "caribbean",
+     "year": 1493,
+     "precision": "year",
+     "note": "Made from pork. Eight sows bought in the Canary Islands sailed with Columbus in 1493.",
+     "source": "isabela"
+    },
+    {
+     "region": "mesoamerica",
+     "year": 1521,
+     "precision": "year",
+     "note": "Made from pork. Pigs from Cuba were eaten at the feast of Cortés in 1521.",
+     "source": "unam-cocinas"
+    },
+    {
+     "region": "north_america",
+     "year": 1539,
+     "precision": "year",
+     "note": "Made from pork. Hernando de Soto landed in Florida with a herd of pigs in 1539.",
+     "source": "nps-desoto"
+    },
+    {
+     "region": "australasia",
+     "year": 1773,
+     "precision": "year",
+     "note": "Made from pork. A boar and two sows were put ashore in New Zealand in 1773.",
+     "source": "cook-voyage"
+    }
+   ]
+  },
+  {
+   "food": "lamb",
+   "name": "Lamb",
+   "home": [
+    "southern_europe",
+    "western_europe",
+    "northern_europe",
+    "eastern_europe",
+    "middle_east_north_africa",
+    "central_asia",
+    "south_asia",
+    "east_asia"
+   ],
+   "arrivals": [
+    {
+     "region": "caribbean",
+     "year": 1493,
+     "precision": "year",
+     "note": "Sheep came with the second voyage of Columbus in 1493.",
+     "source": "isabela"
+    },
+    {
+     "region": "australasia",
+     "year": 1788,
+     "precision": "year",
+     "note": "The list of live stock at Sydney in May 1788 counts 29 sheep.",
+     "source": "phillip-voyage"
+    }
+   ]
+  },
+  {
+   "food": "goat",
+   "name": "Goat",
+   "home": [
+    "southern_europe",
+    "western_europe",
+    "northern_europe",
+    "eastern_europe",
+    "middle_east_north_africa",
+    "central_asia",
+    "south_asia",
+    "east_asia",
+    "west_central_africa",
+    "east_southern_africa"
+   ],
+   "arrivals": [
+    {
+     "region": "caribbean",
+     "year": 1493,
+     "precision": "year",
+     "note": "Goats came with the second voyage of Columbus in 1493.",
+     "source": "isabela"
+    },
+    {
+     "region": "australasia",
+     "year": 1773,
+     "precision": "year",
+     "note": "Cook left a pair of goats in New Zealand in 1773.",
+     "source": "cook-voyage"
+    }
+   ]
+  },
+  {
+   "food": "chicken",
+   "name": "Chicken",
+   "home": [
+    "southern_europe",
+    "western_europe",
+    "northern_europe",
+    "eastern_europe",
+    "middle_east_north_africa",
+    "central_asia",
+    "south_asia",
+    "southeast_asia",
+    "east_asia",
+    "west_central_africa",
+    "east_southern_africa",
+    "pacific_islands"
+   ],
+   "arrivals": [
+    {
+     "region": "caribbean",
+     "year": 1493,
+     "precision": "year",
+     "note": "Hens came with the second voyage of Columbus in 1493.",
+     "source": "isabela"
+    },
+    {
+     "region": "mesoamerica",
+     "year": 1550,
+     "precision": "century",
+     "note": "Mexican homes soon kept hens after the conquest, in the 16th century.",
+     "source": "unam-cocinas"
+    },
+    {
+     "region": "australasia",
+     "year": 1773,
+     "precision": "year",
+     "note": "Cook left two cocks and two hens in New Zealand in 1773.",
+     "source": "cook-voyage"
+    }
+   ]
+  },
+  {
+   "food": "chicken stock",
+   "name": "Chicken stock",
+   "home": [
+    "southern_europe",
+    "western_europe",
+    "northern_europe",
+    "eastern_europe",
+    "middle_east_north_africa",
+    "central_asia",
+    "south_asia",
+    "southeast_asia",
+    "east_asia",
+    "west_central_africa",
+    "east_southern_africa",
+    "pacific_islands"
+   ],
+   "arrivals": [
+    {
+     "region": "caribbean",
+     "year": 1493,
+     "precision": "year",
+     "note": "Made from chicken. Hens came with the second voyage of Columbus in 1493.",
+     "source": "isabela"
+    },
+    {
+     "region": "mesoamerica",
+     "year": 1550,
+     "precision": "century",
+     "note": "Made from chicken. Mexican homes soon kept hens after the conquest, in the 16th century.",
+     "source": "unam-cocinas"
+    },
+    {
+     "region": "australasia",
+     "year": 1773,
+     "precision": "year",
+     "note": "Made from chicken. Cook left two cocks and two hens in New Zealand in 1773.",
+     "source": "cook-voyage"
+    }
+   ]
+  },
+  {
+   "food": "flour",
+   "name": "Wheat flour",
+   "home": [
+    "southern_europe",
+    "western_europe",
+    "northern_europe",
+    "eastern_europe",
+    "middle_east_north_africa",
+    "central_asia",
+    "south_asia",
+    "east_asia"
+   ],
+   "arrivals": [
+    {
+     "region": "caribbean",
+     "year": 1493,
+     "precision": "year",
+     "note": "Wheat seed came with the second voyage of Columbus in 1493.",
+     "source": "isabela"
+    },
+    {
+     "region": "mesoamerica",
+     "year": 1522,
+     "precision": "decade",
+     "note": "Juan Garrido, among the first to harvest it in Mexico, was given his land in 1522.",
+     "source": "nps-garrido"
+    },
+    {
+     "region": "north_america",
+     "year": 1565,
+     "precision": "century",
+     "note": "Spanish settlers brought it to Florida, where Saint Augustine was founded in 1565.",
+     "source": "florida-museum"
+    },
+    {
+     "region": "southeast_asia",
+     "year": 1664,
+     "precision": "decade",
+     "note": "It reached the Philippines in 1664.",
+     "source": "prosea-wheat"
+    },
+    {
+     "region": "australasia",
+     "year": 1788,
+     "precision": "year",
+     "note": "British settlers sowed it at Sydney in 1788.",
+     "source": "phillip-voyage"
+    }
+   ]
+  },
+  {
+   "food": "whole wheat flour",
+   "name": "Whole wheat flour",
+   "home": [
+    "southern_europe",
+    "western_europe",
+    "northern_europe",
+    "eastern_europe",
+    "middle_east_north_africa",
+    "central_asia",
+    "south_asia",
+    "east_asia"
+   ],
+   "arrivals": [
+    {
+     "region": "caribbean",
+     "year": 1493,
+     "precision": "year",
+     "note": "Made from wheat. Wheat seed came with the second voyage of Columbus in 1493.",
+     "source": "isabela"
+    },
+    {
+     "region": "mesoamerica",
+     "year": 1522,
+     "precision": "decade",
+     "note": "Made from wheat. Juan Garrido, among the first to harvest it in Mexico, was given his land in 1522.",
+     "source": "nps-garrido"
+    },
+    {
+     "region": "north_america",
+     "year": 1565,
+     "precision": "century",
+     "note": "Made from wheat. Spanish settlers brought it to Florida, where Saint Augustine was founded in 1565.",
+     "source": "florida-museum"
+    },
+    {
+     "region": "southeast_asia",
+     "year": 1664,
+     "precision": "decade",
+     "note": "Made from wheat. It reached the Philippines in 1664.",
+     "source": "prosea-wheat"
+    },
+    {
+     "region": "australasia",
+     "year": 1788,
+     "precision": "year",
+     "note": "Made from wheat. British settlers sowed it at Sydney in 1788.",
+     "source": "phillip-voyage"
+    }
+   ]
+  },
+  {
+   "food": "semolina",
+   "name": "Semolina",
+   "home": [
+    "southern_europe",
+    "western_europe",
+    "northern_europe",
+    "eastern_europe",
+    "middle_east_north_africa",
+    "central_asia",
+    "south_asia",
+    "east_asia"
+   ],
+   "arrivals": [
+    {
+     "region": "caribbean",
+     "year": 1493,
+     "precision": "year",
+     "note": "Made from wheat. Wheat seed came with the second voyage of Columbus in 1493.",
+     "source": "isabela"
+    },
+    {
+     "region": "mesoamerica",
+     "year": 1522,
+     "precision": "decade",
+     "note": "Made from wheat. Juan Garrido, among the first to harvest it in Mexico, was given his land in 1522.",
+     "source": "nps-garrido"
+    },
+    {
+     "region": "north_america",
+     "year": 1565,
+     "precision": "century",
+     "note": "Made from wheat. Spanish settlers brought it to Florida, where Saint Augustine was founded in 1565.",
+     "source": "florida-museum"
+    },
+    {
+     "region": "southeast_asia",
+     "year": 1664,
+     "precision": "decade",
+     "note": "Made from wheat. It reached the Philippines in 1664.",
+     "source": "prosea-wheat"
+    },
+    {
+     "region": "australasia",
+     "year": 1788,
+     "precision": "year",
+     "note": "Made from wheat. British settlers sowed it at Sydney in 1788.",
+     "source": "phillip-voyage"
+    }
+   ]
+  },
+  {
+   "food": "pasta",
+   "name": "Pasta",
+   "home": [
+    "southern_europe",
+    "western_europe",
+    "northern_europe",
+    "eastern_europe",
+    "middle_east_north_africa",
+    "central_asia",
+    "south_asia",
+    "east_asia"
+   ],
+   "arrivals": [
+    {
+     "region": "caribbean",
+     "year": 1493,
+     "precision": "year",
+     "note": "Made from wheat. Wheat seed came with the second voyage of Columbus in 1493.",
+     "source": "isabela"
+    },
+    {
+     "region": "mesoamerica",
+     "year": 1522,
+     "precision": "decade",
+     "note": "Made from wheat. Juan Garrido, among the first to harvest it in Mexico, was given his land in 1522.",
+     "source": "nps-garrido"
+    },
+    {
+     "region": "north_america",
+     "year": 1565,
+     "precision": "century",
+     "note": "Made from wheat. Spanish settlers brought it to Florida, where Saint Augustine was founded in 1565.",
+     "source": "florida-museum"
+    },
+    {
+     "region": "southeast_asia",
+     "year": 1664,
+     "precision": "decade",
+     "note": "Made from wheat. It reached the Philippines in 1664.",
+     "source": "prosea-wheat"
+    },
+    {
+     "region": "australasia",
+     "year": 1788,
+     "precision": "year",
+     "note": "Made from wheat. British settlers sowed it at Sydney in 1788.",
+     "source": "phillip-voyage"
+    }
+   ]
+  },
+  {
+   "food": "breadcrumb",
+   "name": "Breadcrumbs",
+   "home": [
+    "southern_europe",
+    "western_europe",
+    "northern_europe",
+    "eastern_europe",
+    "middle_east_north_africa",
+    "central_asia",
+    "south_asia",
+    "east_asia"
+   ],
+   "arrivals": [
+    {
+     "region": "caribbean",
+     "year": 1493,
+     "precision": "year",
+     "note": "Made from wheat. Wheat seed came with the second voyage of Columbus in 1493.",
+     "source": "isabela"
+    },
+    {
+     "region": "mesoamerica",
+     "year": 1522,
+     "precision": "decade",
+     "note": "Made from wheat. Juan Garrido, among the first to harvest it in Mexico, was given his land in 1522.",
+     "source": "nps-garrido"
+    },
+    {
+     "region": "north_america",
+     "year": 1565,
+     "precision": "century",
+     "note": "Made from wheat. Spanish settlers brought it to Florida, where Saint Augustine was founded in 1565.",
+     "source": "florida-museum"
+    },
+    {
+     "region": "southeast_asia",
+     "year": 1664,
+     "precision": "decade",
+     "note": "Made from wheat. It reached the Philippines in 1664.",
+     "source": "prosea-wheat"
+    },
+    {
+     "region": "australasia",
+     "year": 1788,
+     "precision": "year",
+     "note": "Made from wheat. British settlers sowed it at Sydney in 1788.",
+     "source": "phillip-voyage"
+    }
+   ]
+  },
+  {
+   "food": "barley",
+   "name": "Barley",
+   "home": [
+    "southern_europe",
+    "western_europe",
+    "northern_europe",
+    "eastern_europe",
+    "middle_east_north_africa",
+    "central_asia",
+    "south_asia",
+    "east_asia"
+   ],
+   "arrivals": [
+    {
+     "region": "caribbean",
+     "year": 1493,
+     "precision": "year",
+     "note": "Barley came with the second voyage of Columbus in 1493.",
+     "source": "isabela"
+    },
+    {
+     "region": "australasia",
+     "year": 1788,
+     "precision": "year",
+     "note": "British settlers sowed it at Sydney in 1788.",
+     "source": "phillip-voyage"
+    }
+   ]
+  },
+  {
+   "food": "rice",
+   "name": "Rice",
+   "home": [
+    "south_asia",
+    "southeast_asia",
+    "east_asia",
+    "west_central_africa",
+    "middle_east_north_africa",
+    "southern_europe"
+   ],
+   "arrivals": [
+    {
+     "region": "caribbean",
+     "year": 1494,
+     "precision": "year",
+     "note": "It was sown in the gardens of La Isabela, on Hispaniola, in 1494.",
+     "source": "isabela"
+    },
+    {
+     "region": "eastern_south_america",
+     "year": 1550,
+     "precision": "decade",
+     "note": "Portuguese settlers in Bahia received plants from Cape Verde in the 1550s.",
+     "source": "ency-rice-latin"
+    },
+    {
+     "region": "mesoamerica",
+     "year": 1579,
+     "precision": "decade",
+     "note": "A Spanish writer described rice fields in Tabasco in 1579.",
+     "source": "carney-rice"
+    }
+   ]
+  },
+  {
+   "food": "rice flour",
+   "name": "Rice flour",
+   "home": [
+    "south_asia",
+    "southeast_asia",
+    "east_asia",
+    "west_central_africa",
+    "middle_east_north_africa",
+    "southern_europe"
+   ],
+   "arrivals": [
+    {
+     "region": "caribbean",
+     "year": 1494,
+     "precision": "year",
+     "note": "Made from rice. It was sown in the gardens of La Isabela, on Hispaniola, in 1494.",
+     "source": "isabela"
+    },
+    {
+     "region": "eastern_south_america",
+     "year": 1550,
+     "precision": "decade",
+     "note": "Made from rice. Portuguese settlers in Bahia received plants from Cape Verde in the 1550s.",
+     "source": "ency-rice-latin"
+    },
+    {
+     "region": "mesoamerica",
+     "year": 1579,
+     "precision": "decade",
+     "note": "Made from rice. A Spanish writer described rice fields in Tabasco in 1579.",
+     "source": "carney-rice"
+    }
+   ]
+  },
+  {
+   "food": "sugar",
+   "name": "Sugar",
+   "home": [
+    "south_asia",
+    "southeast_asia",
+    "east_asia",
+    "middle_east_north_africa",
+    "southern_europe"
+   ],
+   "arrivals": [
+    {
+     "region": "northern_europe",
+     "year": 1050,
+     "precision": "century",
+     "note": "Sugar first came to England in the 11th century; 1050 is the middle of it.",
+     "source": "sweetshop"
+    },
+    {
+     "region": "caribbean",
+     "year": 1493,
+     "precision": "year",
+     "note": "Columbus carried sugar cane from the Canary Islands in 1493.",
+     "source": "isabela"
+    },
+    {
+     "region": "eastern_south_america",
+     "year": 1526,
+     "precision": "year",
+     "note": "Brazil was shipping sugar to Lisbon by 1526.",
+     "source": "ency-sugar-latin"
+    },
+    {
+     "region": "mesoamerica",
+     "year": 1550,
+     "precision": "century",
+     "note": "Sugar cane took root in Mexico in the 16th century; 1550 is the middle of it.",
+     "source": "unam-cocinas"
+    }
+   ]
+  },
+  {
+   "food": "molasses",
+   "name": "Molasses",
+   "home": [
+    "south_asia",
+    "southeast_asia",
+    "east_asia",
+    "middle_east_north_africa",
+    "southern_europe"
+   ],
+   "arrivals": [
+    {
+     "region": "northern_europe",
+     "year": 1050,
+     "precision": "century",
+     "note": "Made from sugar cane. Sugar first came to England in the 11th century; 1050 is the middle of it.",
+     "source": "sweetshop"
+    },
+    {
+     "region": "caribbean",
+     "year": 1493,
+     "precision": "year",
+     "note": "Made from sugar cane. Columbus carried sugar cane from the Canary Islands in 1493.",
+     "source": "isabela"
+    },
+    {
+     "region": "eastern_south_america",
+     "year": 1526,
+     "precision": "year",
+     "note": "Made from sugar cane. Brazil was shipping sugar to Lisbon by 1526.",
+     "source": "ency-sugar-latin"
+    },
+    {
+     "region": "mesoamerica",
+     "year": 1550,
+     "precision": "century",
+     "note": "Made from sugar cane. Sugar cane took root in Mexico in the 16th century; 1550 is the middle of it.",
+     "source": "unam-cocinas"
+    }
+   ]
+  },
+  {
+   "food": "onion",
+   "name": "Onion",
+   "home": [
+    "southern_europe",
+    "western_europe",
+    "northern_europe",
+    "eastern_europe",
+    "middle_east_north_africa",
+    "central_asia",
+    "south_asia",
+    "east_asia"
+   ],
+   "arrivals": [
+    {
+     "region": "caribbean",
+     "year": 1494,
+     "precision": "year",
+     "note": "It was growing in the gardens of La Isabela, on Hispaniola, in 1494.",
+     "source": "isabela"
+    },
+    {
+     "region": "mesoamerica",
+     "year": 1550,
+     "precision": "century",
+     "note": "The Spanish brought it to Mexico in the 16th century; 1550 is the middle of it.",
+     "source": "unam-cocinas"
+    },
+    {
+     "region": "north_america",
+     "year": 1565,
+     "precision": "century",
+     "note": "Spanish settlers grew it in Florida, where Saint Augustine was founded in 1565.",
+     "source": "florida-museum"
+    }
+   ]
+  },
+  {
+   "food": "garlic",
+   "name": "Garlic",
+   "home": [
+    "southern_europe",
+    "western_europe",
+    "northern_europe",
+    "eastern_europe",
+    "middle_east_north_africa",
+    "central_asia",
+    "south_asia",
+    "east_asia"
+   ],
+   "arrivals": [
+    {
+     "region": "caribbean",
+     "year": 1493,
+     "precision": "year",
+     "note": "It was part of the ship food on the second voyage of Columbus in 1493.",
+     "source": "isabela"
+    },
+    {
+     "region": "mesoamerica",
+     "year": 1550,
+     "precision": "century",
+     "note": "The Spanish brought it to Mexico in the 16th century; 1550 is the middle of it.",
+     "source": "unam-cocinas"
+    },
+    {
+     "region": "north_america",
+     "year": 1565,
+     "precision": "century",
+     "note": "Spanish settlers grew it in Florida, where Saint Augustine was founded in 1565.",
+     "source": "florida-museum"
+    }
+   ]
+  },
+  {
+   "food": "radish",
+   "name": "Radish",
+   "home": [
+    "southern_europe",
+    "western_europe",
+    "northern_europe",
+    "eastern_europe",
+    "middle_east_north_africa",
+    "east_asia"
+   ],
+   "arrivals": [
+    {
+     "region": "caribbean",
+     "year": 1494,
+     "precision": "year",
+     "note": "It was growing in the gardens of La Isabela, on Hispaniola, in 1494.",
+     "source": "isabela"
+    },
+    {
+     "region": "mesoamerica",
+     "year": 1550,
+     "precision": "century",
+     "note": "The Spanish brought it to Mexico in the 16th century; 1550 is the middle of it.",
+     "source": "unam-cocinas"
+    },
+    {
+     "region": "north_america",
+     "year": 1565,
+     "precision": "century",
+     "note": "Spanish settlers grew it in Florida, where Saint Augustine was founded in 1565.",
+     "source": "florida-museum"
+    }
+   ]
+  },
+  {
+   "food": "parsley",
+   "name": "Parsley",
+   "home": [
+    "southern_europe",
+    "western_europe",
+    "middle_east_north_africa"
+   ],
+   "arrivals": [
+    {
+     "region": "caribbean",
+     "year": 1494,
+     "precision": "year",
+     "note": "It was growing in the gardens of La Isabela, on Hispaniola, in 1494.",
+     "source": "isabela"
+    },
+    {
+     "region": "mesoamerica",
+     "year": 1550,
+     "precision": "century",
+     "note": "The Spanish brought it to Mexico in the 16th century; 1550 is the middle of it.",
+     "source": "unam-cocinas"
+    }
+   ]
+  },
+  {
+   "food": "lettuce",
+   "name": "Lettuce",
+   "home": [
+    "southern_europe",
+    "western_europe",
+    "middle_east_north_africa"
+   ],
+   "arrivals": [
+    {
+     "region": "caribbean",
+     "year": 1493,
+     "precision": "year",
+     "note": "It was sown at La Isabela, on Hispaniola, after the voyage of 1493, but did poorly.",
+     "source": "isabela"
+    },
+    {
+     "region": "mesoamerica",
+     "year": 1550,
+     "precision": "century",
+     "note": "The Spanish brought it to Mexico in the 16th century; 1550 is the middle of it.",
+     "source": "unam-cocinas"
+    }
+   ]
+  },
+  {
+   "food": "leek",
+   "name": "Leek",
+   "home": [
+    "southern_europe",
+    "western_europe",
+    "northern_europe",
+    "middle_east_north_africa"
+   ],
+   "arrivals": [
+    {
+     "region": "caribbean",
+     "year": 1493,
+     "precision": "year",
+     "note": "It was sown at La Isabela, on Hispaniola, after the voyage of 1493, but did poorly.",
+     "source": "isabela"
+    }
+   ]
+  },
+  {
+   "food": "broad bean",
+   "name": "Broad bean",
+   "home": [
+    "southern_europe",
+    "western_europe",
+    "northern_europe",
+    "middle_east_north_africa"
+   ],
+   "arrivals": [
+    {
+     "region": "caribbean",
+     "year": 1494,
+     "precision": "year",
+     "note": "It was growing in the gardens of La Isabela, on Hispaniola, in 1494.",
+     "source": "isabela"
+    },
+    {
+     "region": "mesoamerica",
+     "year": 1550,
+     "precision": "century",
+     "note": "The Spanish brought it to Mexico in the 16th century; 1550 is the middle of it.",
+     "source": "unam-cocinas"
+    }
+   ]
+  },
+  {
+   "food": "chickpea",
+   "name": "Chickpea",
+   "home": [
+    "southern_europe",
+    "middle_east_north_africa",
+    "south_asia"
+   ],
+   "arrivals": [
+    {
+     "region": "caribbean",
+     "year": 1494,
+     "precision": "year",
+     "note": "It was growing in the gardens of La Isabela, on Hispaniola, in 1494.",
+     "source": "isabela"
+    }
+   ]
+  },
+  {
+   "food": "lentil",
+   "name": "Lentil",
+   "home": [
+    "southern_europe",
+    "middle_east_north_africa",
+    "south_asia"
+   ],
+   "arrivals": [
+    {
+     "region": "caribbean",
+     "year": 1493,
+     "precision": "year",
+     "note": "It was part of the ship food on the second voyage of Columbus in 1493.",
+     "source": "isabela"
+    },
+    {
+     "region": "mesoamerica",
+     "year": 1550,
+     "precision": "century",
+     "note": "The Spanish brought it to Mexico in the 16th century; 1550 is the middle of it.",
+     "source": "unam-cocinas"
+    }
+   ]
+  },
+  {
+   "food": "melon",
+   "name": "Melon",
+   "home": [
+    "middle_east_north_africa",
+    "south_asia"
+   ],
+   "arrivals": [
+    {
+     "region": "caribbean",
+     "year": 1494,
+     "precision": "year",
+     "note": "It was growing in the gardens of La Isabela, on Hispaniola, in 1494.",
+     "source": "isabela"
+    }
+   ]
+  },
+  {
+   "food": "cucumber",
+   "name": "Cucumber",
+   "home": [
+    "south_asia",
+    "middle_east_north_africa",
+    "southern_europe"
+   ],
+   "arrivals": [
+    {
+     "region": "caribbean",
+     "year": 1494,
+     "precision": "year",
+     "note": "It was growing in the gardens of La Isabela, on Hispaniola, in 1494.",
+     "source": "isabela"
+    }
+   ]
+  },
+  {
+   "food": "turnip",
+   "name": "Turnip",
+   "home": [
+    "southern_europe",
+    "western_europe",
+    "northern_europe",
+    "eastern_europe",
+    "middle_east_north_africa",
+    "east_asia"
+   ],
+   "arrivals": [
+    {
+     "region": "mesoamerica",
+     "year": 1550,
+     "precision": "century",
+     "note": "The Spanish brought it to Mexico in the 16th century; 1550 is the middle of it.",
+     "source": "unam-cocinas"
+    },
+    {
+     "region": "australasia",
+     "year": 1773,
+     "precision": "year",
+     "note": "It grew in the gardens of Cook's men in New Zealand in 1773.",
+     "source": "cook-voyage"
+    }
+   ]
+  },
+  {
+   "food": "carrot",
+   "name": "Carrot",
+   "home": [
+    "central_asia",
+    "middle_east_north_africa"
+   ],
+   "arrivals": [
+    {
+     "region": "mesoamerica",
+     "year": 1550,
+     "precision": "century",
+     "note": "The Spanish brought it to Mexico in the 16th century; 1550 is the middle of it.",
+     "source": "unam-cocinas"
+    },
+    {
+     "region": "australasia",
+     "year": 1773,
+     "precision": "year",
+     "note": "It grew in the gardens of Cook's men in New Zealand in 1773.",
+     "source": "cook-voyage"
+    }
+   ]
+  },
+  {
+   "food": "parsnip",
+   "name": "Parsnip",
+   "home": [
+    "southern_europe",
+    "western_europe",
+    "northern_europe"
+   ],
+   "arrivals": [
+    {
+     "region": "australasia",
+     "year": 1773,
+     "precision": "year",
+     "note": "It grew in the gardens of Cook's men in New Zealand in 1773.",
+     "source": "cook-voyage"
+    }
+   ]
+  },
+  {
+   "food": "eggplant",
+   "name": "Eggplant",
+   "home": [
+    "south_asia",
+    "southeast_asia",
+    "east_asia",
+    "middle_east_north_africa",
+    "southern_europe"
+   ],
+   "arrivals": [
+    {
+     "region": "east_southern_africa",
+     "year": 1350,
+     "precision": "century",
+     "note": "It was described in Ethiopia in the 14th century; 1350 is the middle of it.",
+     "source": "prota-eggplant"
+    },
+    {
+     "region": "mesoamerica",
+     "year": 1550,
+     "precision": "century",
+     "note": "The Spanish brought it to Mexico in the 16th century; 1550 is the middle of it.",
+     "source": "unam-cocinas"
+    }
+   ]
+  },
+  {
+   "food": "apple",
+   "name": "Apple",
+   "home": [
+    "southern_europe",
+    "western_europe",
+    "northern_europe",
+    "eastern_europe",
+    "middle_east_north_africa",
+    "central_asia"
+   ],
+   "arrivals": [
+    {
+     "region": "mesoamerica",
+     "year": 1550,
+     "precision": "century",
+     "note": "The Spanish brought it to Mexico in the 16th century; 1550 is the middle of it.",
+     "source": "unam-cocinas"
+    }
+   ]
+  },
+  {
+   "food": "pear",
+   "name": "Pear",
+   "home": [
+    "southern_europe",
+    "western_europe",
+    "northern_europe",
+    "eastern_europe",
+    "middle_east_north_africa",
+    "central_asia",
+    "east_asia"
+   ],
+   "arrivals": [
+    {
+     "region": "mesoamerica",
+     "year": 1550,
+     "precision": "century",
+     "note": "The Spanish brought it to Mexico in the 16th century; 1550 is the middle of it.",
+     "source": "unam-cocinas"
+    }
+   ]
+  },
+  {
+   "food": "peach",
+   "name": "Peach",
+   "home": [
+    "east_asia",
+    "middle_east_north_africa",
+    "southern_europe",
+    "western_europe"
+   ],
+   "arrivals": [
+    {
+     "region": "mesoamerica",
+     "year": 1550,
+     "precision": "century",
+     "note": "The Spanish brought it to Mexico in the 16th century; 1550 is the middle of it.",
+     "source": "unam-cocinas"
+    },
+    {
+     "region": "north_america",
+     "year": 1565,
+     "precision": "century",
+     "note": "Spanish settlers brought it to Florida, where Saint Augustine was founded in 1565.",
+     "source": "florida-museum"
+    }
+   ]
+  },
+  {
+   "food": "fig",
+   "name": "Fig",
+   "home": [
+    "southern_europe",
+    "middle_east_north_africa"
+   ],
+   "arrivals": [
+    {
+     "region": "mesoamerica",
+     "year": 1550,
+     "precision": "century",
+     "note": "The Spanish brought it to Mexico in the 16th century; 1550 is the middle of it.",
+     "source": "unam-cocinas"
+    },
+    {
+     "region": "north_america",
+     "year": 1565,
+     "precision": "century",
+     "note": "Spanish settlers brought it to Florida, where Saint Augustine was founded in 1565.",
+     "source": "florida-museum"
+    },
+    {
+     "region": "australasia",
+     "year": 1788,
+     "precision": "decade",
+     "note": "Fig trees grew in the governor's garden at Sydney soon after 1788.",
+     "source": "phillip-voyage"
+    }
+   ]
+  },
+  {
+   "food": "watermelon",
+   "name": "Watermelon",
+   "home": [
+    "west_central_africa",
+    "east_southern_africa",
+    "middle_east_north_africa",
+    "southern_europe",
+    "south_asia",
+    "east_asia"
+   ],
+   "arrivals": [
+    {
+     "region": "southeast_asia",
+     "year": 1450,
+     "precision": "century",
+     "note": "It spread from India and China in the 15th century; 1450 is the middle of it.",
+     "source": "prosea-watermelon"
+    },
+    {
+     "region": "caribbean",
+     "year": 1494,
+     "precision": "year",
+     "note": "It was growing in the gardens of La Isabela, on Hispaniola, in 1494.",
+     "source": "isabela"
+    }
+   ]
+  },
+  {
+   "food": "orange",
+   "name": "Orange",
+   "home": [
+    "east_asia",
+    "south_asia",
+    "southeast_asia"
+   ],
+   "arrivals": [
+    {
+     "region": "southern_europe",
+     "year": 1450,
+     "precision": "century",
+     "note": "The sweet orange came to the Mediterranean after 1450 or in about 1500.",
+     "source": "morton-orange"
+    },
+    {
+     "region": "caribbean",
+     "year": 1493,
+     "precision": "year",
+     "note": "Columbus carried orange seeds to Hispaniola in 1493.",
+     "source": "isabela"
+    },
+    {
+     "region": "mesoamerica",
+     "year": 1518,
+     "precision": "year",
+     "note": "Bernal Diaz says he sowed orange seeds in Tabasco in about 1518.",
+     "source": "unam-cocinas"
+    },
+    {
+     "region": "eastern_south_america",
+     "year": 1550,
+     "precision": "century",
+     "note": "The Spanish took it to South America in the middle of the 16th century.",
+     "source": "morton-orange"
+    },
+    {
+     "region": "north_america",
+     "year": 1565,
+     "precision": "century",
+     "note": "Spanish settlers brought it to Florida, where Saint Augustine was founded in 1565.",
+     "source": "florida-museum"
+    },
+    {
+     "region": "australasia",
+     "year": 1788,
+     "precision": "decade",
+     "note": "Orange trees grew in the governor's garden at Sydney soon after 1788.",
+     "source": "phillip-voyage"
+    }
+   ]
+  },
+  {
+   "food": "lemon",
+   "name": "Lemon",
+   "home": [
+    "south_asia",
+    "middle_east_north_africa",
+    "southern_europe"
+   ],
+   "arrivals": [
+    {
+     "region": "caribbean",
+     "year": 1493,
+     "precision": "year",
+     "note": "Columbus carried lemon seeds to Hispaniola in 1493.",
+     "source": "isabela"
+    },
+    {
+     "region": "mesoamerica",
+     "year": 1580,
+     "precision": "decade",
+     "note": "Veracruz was said to be rich in lemons by 1580.",
+     "source": "unam-cocinas"
+    }
+   ]
+  },
+  {
+   "food": "lime",
+   "name": "Lime",
+   "home": [
+    "south_asia",
+    "southeast_asia"
+   ],
+   "arrivals": [
+    {
+     "region": "southern_europe",
+     "year": 1250,
+     "precision": "century",
+     "note": "It was known in Italy in the middle of the 13th century.",
+     "source": "morton-lime"
+    },
+    {
+     "region": "caribbean",
+     "year": 1520,
+     "precision": "decade",
+     "note": "It was common in Haiti in 1520.",
+     "source": "morton-lime"
+    },
+    {
+     "region": "mesoamerica",
+     "year": 1580,
+     "precision": "decade",
+     "note": "Veracruz was said to be rich in limes by 1580.",
+     "source": "unam-cocinas"
+    }
+   ]
+  },
+  {
+   "food": "banana",
+   "name": "Banana",
+   "home": [
+    "southeast_asia",
+    "south_asia",
+    "pacific_islands",
+    "east_asia",
+    "west_central_africa",
+    "east_southern_africa",
+    "middle_east_north_africa"
+   ],
+   "arrivals": [
+    {
+     "region": "eastern_south_america",
+     "year": 1500,
+     "precision": "century",
+     "note": "The Portuguese took it from West Africa to South America early in the 16th century.",
+     "source": "morton-banana"
+    },
+    {
+     "region": "caribbean",
+     "year": 1516,
+     "precision": "year",
+     "note": "The friar Tomas de Berlanga planted it on Hispaniola in 1516.",
+     "source": "toronto-banana"
+    }
+   ]
+  },
+  {
+   "food": "plantain",
+   "name": "Plantain",
+   "home": [
+    "southeast_asia",
+    "south_asia",
+    "pacific_islands",
+    "east_asia",
+    "west_central_africa",
+    "east_southern_africa",
+    "middle_east_north_africa"
+   ],
+   "arrivals": [
+    {
+     "region": "eastern_south_america",
+     "year": 1500,
+     "precision": "century",
+     "note": "A kind of banana. The Portuguese took it from West Africa to South America early in the 16th century.",
+     "source": "morton-banana"
+    },
+    {
+     "region": "caribbean",
+     "year": 1516,
+     "precision": "year",
+     "note": "A kind of banana. The friar Tomas de Berlanga planted it on Hispaniola in 1516.",
+     "source": "toronto-banana"
+    }
+   ]
+  },
+  {
+   "food": "coffee",
+   "name": "Coffee",
+   "home": [
+    "east_southern_africa"
+   ],
+   "arrivals": [
+    {
+     "region": "middle_east_north_africa",
+     "year": 1400,
+     "precision": "century",
+     "note": "The drink came to Yemen from Ethiopia in the 14th or 15th century.",
+     "source": "iranica-coffee"
+    },
+    {
+     "region": "southern_europe",
+     "year": 1600,
+     "precision": "decade",
+     "note": "Venetians had met coffee by 1600.",
+     "source": "ency-coffee"
+    },
+    {
+     "region": "south_asia",
+     "year": 1600,
+     "precision": "century",
+     "note": "Tradition says Baba Budan smuggled seeds to India around the start of the 17th century.",
+     "source": "archaeology-coffee"
+    },
+    {
+     "region": "northern_europe",
+     "year": 1650,
+     "precision": "year",
+     "note": "The first coffee house in England opened in 1650.",
+     "source": "vienna-coffee"
+    },
+    {
+     "region": "western_europe",
+     "year": 1650,
+     "precision": "century",
+     "note": "The first coffee houses in Paris opened later in the 17th century.",
+     "source": "ency-coffee"
+    },
+    {
+     "region": "southeast_asia",
+     "year": 1699,
+     "precision": "year",
+     "note": "Dutch traders planted it on Java in 1699.",
+     "source": "ency-coffee"
+    },
+    {
+     "region": "caribbean",
+     "year": 1720,
+     "precision": "decade",
+     "note": "The French planted it on Martinique in about 1720.",
+     "source": "ency-coffee"
+    },
+    {
+     "region": "eastern_south_america",
+     "year": 1720,
+     "precision": "decade",
+     "note": "It was first planted in Brazil in 1727, a little later than in Suriname.",
+     "source": "ency-coffee"
+    }
+   ]
+  },
+  {
+   "food": "tea",
+   "name": "Tea",
+   "home": [
+    "east_asia"
+   ],
+   "arrivals": [
+    {
+     "region": "middle_east_north_africa",
+     "year": 1250,
+     "precision": "century",
+     "note": "Tea drinking did not reach western Asia before the 13th century.",
+     "source": "iranica-tea"
+    },
+    {
+     "region": "eastern_europe",
+     "year": 1600,
+     "precision": "century",
+     "note": "Chinese envoys gave tea to the tsar in Moscow early in the 17th century.",
+     "source": "ency-tea"
+    },
+    {
+     "region": "western_europe",
+     "year": 1610,
+     "precision": "decade",
+     "note": "Dutch traders brought it to Amsterdam in about 1610.",
+     "source": "ency-tea"
+    },
+    {
+     "region": "northern_europe",
+     "year": 1650,
+     "precision": "century",
+     "note": "It could be bought in England in the 17th century; 1650 is the middle of it.",
+     "source": "ency-tea"
+    },
+    {
+     "region": "north_america",
+     "year": 1650,
+     "precision": "decade",
+     "note": "It came to the American colonies in about 1650.",
+     "source": "ency-tea"
+    }
+   ]
+  },
+  {
+   "food": "mango",
+   "name": "Mango",
+   "home": [
+    "south_asia",
+    "southeast_asia",
+    "east_southern_africa"
+   ],
+   "arrivals": [
+    {
+     "region": "west_central_africa",
+     "year": 1500,
+     "precision": "century",
+     "note": "The Portuguese took it to West Africa early in the 16th century.",
+     "source": "morton-mango"
+    },
+    {
+     "region": "eastern_south_america",
+     "year": 1550,
+     "precision": "century",
+     "note": "The Portuguese took it on to Brazil, after West Africa in the 16th century.",
+     "source": "morton-mango"
+    },
+    {
+     "region": "caribbean",
+     "year": 1742,
+     "precision": "decade",
+     "note": "It was first planted on Barbados in about 1742.",
+     "source": "morton-mango"
+    },
+    {
+     "region": "mesoamerica",
+     "year": 1800,
+     "precision": "century",
+     "note": "It reached Mexico early in the 19th century.",
+     "source": "morton-mango"
+    },
+    {
+     "region": "north_america",
+     "year": 1824,
+     "precision": "year",
+     "note": "It was brought to Hawaii in 1824, and to Florida in 1833.",
+     "source": "hawaii-agriculture"
+    }
+   ]
+  },
+  {
+   "food": "coconut",
+   "name": "Coconut",
+   "home": [
+    "southeast_asia",
+    "south_asia",
+    "pacific_islands",
+    "east_southern_africa"
+   ],
+   "arrivals": [
+    {
+     "region": "west_central_africa",
+     "year": 1498,
+     "precision": "decade",
+     "note": "The Portuguese planted it in West Africa after the voyage of Vasco da Gama in 1498.",
+     "source": "gunn-coconut"
+    },
+    {
+     "region": "caribbean",
+     "year": 1550,
+     "precision": "century",
+     "note": "European explorers took it to the Caribbean in the 16th century.",
+     "source": "prota-coconut"
+    },
+    {
+     "region": "eastern_south_america",
+     "year": 1553,
+     "precision": "year",
+     "note": "It was first planted on the coast of Bahia in 1553.",
+     "source": "plosone-coconut-brazil"
+    }
+   ]
+  },
+  {
+   "food": "coconut milk",
+   "name": "Coconut milk",
+   "home": [
+    "southeast_asia",
+    "south_asia",
+    "pacific_islands",
+    "east_southern_africa"
+   ],
+   "arrivals": [
+    {
+     "region": "west_central_africa",
+     "year": 1498,
+     "precision": "decade",
+     "note": "Made from coconut. The Portuguese planted it in West Africa after the voyage of Vasco da Gama in 1498.",
+     "source": "gunn-coconut"
+    },
+    {
+     "region": "caribbean",
+     "year": 1550,
+     "precision": "century",
+     "note": "Made from coconut. European explorers took it to the Caribbean in the 16th century.",
+     "source": "prota-coconut"
+    },
+    {
+     "region": "eastern_south_america",
+     "year": 1553,
+     "precision": "year",
+     "note": "Made from coconut. It was first planted on the coast of Bahia in 1553.",
+     "source": "plosone-coconut-brazil"
+    }
+   ]
+  },
+  {
+   "food": "coconut water",
+   "name": "Coconut water",
+   "home": [
+    "southeast_asia",
+    "south_asia",
+    "pacific_islands",
+    "east_southern_africa"
+   ],
+   "arrivals": [
+    {
+     "region": "west_central_africa",
+     "year": 1498,
+     "precision": "decade",
+     "note": "Made from coconut. The Portuguese planted it in West Africa after the voyage of Vasco da Gama in 1498.",
+     "source": "gunn-coconut"
+    },
+    {
+     "region": "caribbean",
+     "year": 1550,
+     "precision": "century",
+     "note": "Made from coconut. European explorers took it to the Caribbean in the 16th century.",
+     "source": "prota-coconut"
+    },
+    {
+     "region": "eastern_south_america",
+     "year": 1553,
+     "precision": "year",
+     "note": "Made from coconut. It was first planted on the coast of Bahia in 1553.",
+     "source": "plosone-coconut-brazil"
+    }
+   ]
+  },
+  {
+   "food": "coconut oil",
+   "name": "Coconut oil",
+   "home": [
+    "southeast_asia",
+    "south_asia",
+    "pacific_islands",
+    "east_southern_africa"
+   ],
+   "arrivals": [
+    {
+     "region": "west_central_africa",
+     "year": 1498,
+     "precision": "decade",
+     "note": "Made from coconut. The Portuguese planted it in West Africa after the voyage of Vasco da Gama in 1498.",
+     "source": "gunn-coconut"
+    },
+    {
+     "region": "caribbean",
+     "year": 1550,
+     "precision": "century",
+     "note": "Made from coconut. European explorers took it to the Caribbean in the 16th century.",
+     "source": "prota-coconut"
+    },
+    {
+     "region": "eastern_south_america",
+     "year": 1553,
+     "precision": "year",
+     "note": "Made from coconut. It was first planted on the coast of Bahia in 1553.",
+     "source": "plosone-coconut-brazil"
+    }
+   ]
+  },
+  {
+   "food": "olive",
+   "name": "Olive",
+   "home": [
+    "southern_europe",
+    "middle_east_north_africa"
+   ],
+   "arrivals": [
+    {
+     "region": "mesoamerica",
+     "year": 1531,
+     "precision": "decade",
+     "note": "A friar is said to have planted the first olive trees near Mexico City in 1531.",
+     "source": "urp-olive"
+    },
+    {
+     "region": "andes",
+     "year": 1560,
+     "precision": "year",
+     "note": "Antonio de Ribera brought the first trees from Spain to Lima in 1560.",
+     "source": "urp-olive"
+    }
+   ]
+  },
+  {
+   "food": "grape",
+   "name": "Grape",
+   "home": [
+    "southern_europe",
+    "western_europe",
+    "eastern_europe",
+    "middle_east_north_africa",
+    "central_asia"
+   ],
+   "arrivals": [
+    {
+     "region": "caribbean",
+     "year": 1493,
+     "precision": "year",
+     "note": "Vines came with the second voyage of Columbus in 1493.",
+     "source": "isabela"
+    },
+    {
+     "region": "mesoamerica",
+     "year": 1521,
+     "precision": "decade",
+     "note": "Cortés ordered vines to be planted after the fall of the Aztecs in 1521.",
+     "source": "ency-wine-latin"
+    },
+    {
+     "region": "andes",
+     "year": 1540,
+     "precision": "decade",
+     "note": "Spanish settlers had vines in the heart of the Inca lands by the 1540s.",
+     "source": "ency-wine-latin"
+    },
+    {
+     "region": "eastern_south_america",
+     "year": 1557,
+     "precision": "decade",
+     "note": "Vines were taken to Santiago del Estero in Argentina in 1557.",
+     "source": "ency-wine-latin"
+    }
+   ]
+  },
+  {
+   "food": "wine",
+   "name": "Wine",
+   "home": [
+    "southern_europe",
+    "western_europe",
+    "eastern_europe",
+    "middle_east_north_africa",
+    "central_asia"
+   ],
+   "arrivals": [
+    {
+     "region": "caribbean",
+     "year": 1493,
+     "precision": "year",
+     "note": "Made from grapes. Vines came with the second voyage of Columbus in 1493.",
+     "source": "isabela"
+    },
+    {
+     "region": "mesoamerica",
+     "year": 1521,
+     "precision": "decade",
+     "note": "Made from grapes. Cortés ordered vines to be planted after the fall of the Aztecs in 1521.",
+     "source": "ency-wine-latin"
+    },
+    {
+     "region": "andes",
+     "year": 1540,
+     "precision": "decade",
+     "note": "Made from grapes. Spanish settlers had vines in the heart of the Inca lands by the 1540s.",
+     "source": "ency-wine-latin"
+    },
+    {
+     "region": "eastern_south_america",
+     "year": 1557,
+     "precision": "decade",
+     "note": "Made from grapes. Vines were taken to Santiago del Estero in Argentina in 1557.",
+     "source": "ency-wine-latin"
+    }
+   ]
+  },
+  {
+   "food": "red wine",
+   "name": "Red wine",
+   "home": [
+    "southern_europe",
+    "western_europe",
+    "eastern_europe",
+    "middle_east_north_africa",
+    "central_asia"
+   ],
+   "arrivals": [
+    {
+     "region": "caribbean",
+     "year": 1493,
+     "precision": "year",
+     "note": "Made from grapes. Vines came with the second voyage of Columbus in 1493.",
+     "source": "isabela"
+    },
+    {
+     "region": "mesoamerica",
+     "year": 1521,
+     "precision": "decade",
+     "note": "Made from grapes. Cortés ordered vines to be planted after the fall of the Aztecs in 1521.",
+     "source": "ency-wine-latin"
+    },
+    {
+     "region": "andes",
+     "year": 1540,
+     "precision": "decade",
+     "note": "Made from grapes. Spanish settlers had vines in the heart of the Inca lands by the 1540s.",
+     "source": "ency-wine-latin"
+    },
+    {
+     "region": "eastern_south_america",
+     "year": 1557,
+     "precision": "decade",
+     "note": "Made from grapes. Vines were taken to Santiago del Estero in Argentina in 1557.",
+     "source": "ency-wine-latin"
+    }
+   ]
+  },
+  {
+   "food": "raisin",
+   "name": "Raisin",
+   "home": [
+    "southern_europe",
+    "western_europe",
+    "eastern_europe",
+    "middle_east_north_africa",
+    "central_asia"
+   ],
+   "arrivals": [
+    {
+     "region": "caribbean",
+     "year": 1493,
+     "precision": "year",
+     "note": "Made from grapes. Vines came with the second voyage of Columbus in 1493.",
+     "source": "isabela"
+    },
+    {
+     "region": "mesoamerica",
+     "year": 1521,
+     "precision": "decade",
+     "note": "Made from grapes. Cortés ordered vines to be planted after the fall of the Aztecs in 1521.",
+     "source": "ency-wine-latin"
+    },
+    {
+     "region": "andes",
+     "year": 1540,
+     "precision": "decade",
+     "note": "Made from grapes. Spanish settlers had vines in the heart of the Inca lands by the 1540s.",
+     "source": "ency-wine-latin"
+    },
+    {
+     "region": "eastern_south_america",
+     "year": 1557,
+     "precision": "decade",
+     "note": "Made from grapes. Vines were taken to Santiago del Estero in Argentina in 1557.",
+     "source": "ency-wine-latin"
+    }
+   ]
+  },
+  {
+   "food": "wine vinegar",
+   "name": "Wine vinegar",
+   "home": [
+    "southern_europe",
+    "western_europe",
+    "eastern_europe",
+    "middle_east_north_africa",
+    "central_asia"
+   ],
+   "arrivals": [
+    {
+     "region": "caribbean",
+     "year": 1493,
+     "precision": "year",
+     "note": "Made from grapes. Vines came with the second voyage of Columbus in 1493.",
+     "source": "isabela"
+    },
+    {
+     "region": "mesoamerica",
+     "year": 1521,
+     "precision": "decade",
+     "note": "Made from grapes. Cortés ordered vines to be planted after the fall of the Aztecs in 1521.",
+     "source": "ency-wine-latin"
+    },
+    {
+     "region": "andes",
+     "year": 1540,
+     "precision": "decade",
+     "note": "Made from grapes. Spanish settlers had vines in the heart of the Inca lands by the 1540s.",
+     "source": "ency-wine-latin"
+    },
+    {
+     "region": "eastern_south_america",
+     "year": 1557,
+     "precision": "decade",
+     "note": "Made from grapes. Vines were taken to Santiago del Estero in Argentina in 1557.",
+     "source": "ency-wine-latin"
+    }
+   ]
+  },
+  {
+   "food": "soybean",
+   "name": "Soybean",
+   "home": [
+    "east_asia"
+   ],
+   "arrivals": [
+    {
+     "region": "western_europe",
+     "year": 1737,
+     "precision": "century",
+     "note": "It had reached Europe before 1737.",
+     "source": "prota-soybean"
+    },
+    {
+     "region": "north_america",
+     "year": 1765,
+     "precision": "year",
+     "note": "It was brought to the United States in 1765.",
+     "source": "prota-soybean"
+    },
+    {
+     "region": "eastern_south_america",
+     "year": 1882,
+     "precision": "year",
+     "note": "It was brought to Brazil in 1882.",
+     "source": "prota-soybean"
+    },
+    {
+     "region": "east_southern_africa",
+     "year": 1907,
+     "precision": "decade",
+     "note": "It was reported in Tanzania in 1907, but may have come in the 19th century.",
+     "source": "prota-soybean"
+    }
+   ]
+  },
+  {
+   "food": "ginger",
+   "name": "Ginger",
+   "home": [
+    "south_asia",
+    "southeast_asia",
+    "east_asia"
+   ],
+   "arrivals": [
+    {
+     "region": "west_central_africa",
+     "year": 1550,
+     "precision": "century",
+     "note": "The Portuguese took it to West Africa in the 16th century.",
+     "source": "prosea-ginger"
+    },
+    {
+     "region": "caribbean",
+     "year": 1550,
+     "precision": "century",
+     "note": "The Spanish took it to Jamaica in the 16th century.",
+     "source": "prosea-ginger"
+    }
+   ]
+  },
+  {
+   "food": "nutmeg",
+   "name": "Nutmeg",
+   "home": [
+    "southeast_asia"
+   ],
+   "arrivals": [
+    {
+     "region": "western_europe",
+     "year": 1200,
+     "precision": "century",
+     "note": "It was well known in Europe by the end of the 12th century.",
+     "source": "prosea-nutmeg"
+    },
+    {
+     "region": "caribbean",
+     "year": 1843,
+     "precision": "year",
+     "note": "Plants were brought to Grenada in 1843.",
+     "source": "prosea-nutmeg"
+    }
+   ]
+  },
+  {
+   "food": "cardamom",
+   "name": "Cardamom",
+   "home": [
+    "south_asia"
+   ],
+   "arrivals": [
+    {
+     "region": "mesoamerica",
+     "year": 1920,
+     "precision": "decade",
+     "note": "It was planted in Guatemala in the 1920s.",
+     "source": "prosea-cardamom"
+    }
+   ]
+  },
+  {
+   "food": "palm oil",
+   "name": "Palm oil",
+   "home": [
+    "west_central_africa"
+   ],
+   "arrivals": [
+    {
+     "region": "eastern_south_america",
+     "year": 1650,
+     "precision": "century",
+     "note": "The oil palm came to Brazil with the slave trade in the 17th century.",
+     "source": "prosea-oil-palm"
+    },
+    {
+     "region": "southeast_asia",
+     "year": 1848,
+     "precision": "year",
+     "note": "Four seedlings were planted in the garden of Bogor in Indonesia in 1848.",
+     "source": "prosea-oil-palm"
+    }
+   ]
+  },
+  {
+   "food": "brussels sprout",
+   "name": "Brussels sprout",
+   "home": [],
+   "arrivals": [
+    {
+     "region": "western_europe",
+     "year": 1750,
+     "precision": "century",
+     "note": "It was first grown in Belgium in the 18th century; 1750 is the middle of it.",
+     "source": "prosea-cabbage"
+    }
+   ]
+  },
+  {
+   "food": "pomegranate",
+   "name": "Pomegranate",
+   "home": [
+    "middle_east_north_africa",
+    "south_asia",
+    "southern_europe"
+   ],
+   "arrivals": [
+    {
+     "region": "southeast_asia",
+     "year": 1416,
+     "precision": "year",
+     "note": "It was reported growing in Indonesia in 1416.",
+     "source": "morton-pomegranate"
+    }
+   ]
+  }
+ ]
+}

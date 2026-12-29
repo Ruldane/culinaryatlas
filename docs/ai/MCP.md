@@ -21,6 +21,8 @@ The server calls the API with the access token of one person. It holds no busine
 | plan_shared_dinner, move_shared_dinner | Plan one and get the link for the guest, or change its hour | kitchen:write |
 | list_postcards | Postcards, and which ones were opened (F38) | kitchen:read |
 | write_postcard | Write one and get its link | kitchen:write |
+| travel_in_time | What a country could cook in a year, with sources (F39) | recipe:read |
+| get_recipe_history | Which foods of a dish came from elsewhere, and when | recipe:read |
 
 Resources: `culinary://recipes/{slug}` and `culinary://cuisines`, with the scope recipe:read.
 

@@ -23,3 +23,12 @@ The owner asked for these ten ideas on 2026-12-29, in this order, each one on th
 - No link inside a card, because it opens without an account and must not carry anyone elsewhere.
 - Whoever receives a card can delete it. The sender learns that it was opened, and the page says so before.
 - 90 days, 100 cards at most, 30 a day.
+
+## The time machine (F39)
+
+- 116 foods, 437 dates and 80 sources, in one file that people can correct. About 70 foods are independent; the others, such as passata, follow the food that they are made of.
+- A date is the first record found in one of 18 parts of the world, not in each country. The page says so.
+- An AI agent read the sources. Eight of the most visible claims were read a second time: six hold, the note about cocoa was corrected, and the source of the first maize in Spain refused that second reading.
+- Left out: ten dates whose source was Wikipedia, named no place, or doubted itself.
+- Silence means "no source here", never "always there". Where a food was before the year 1000 rests partly on general knowledge.
+- A recipe that offers a choice, "butter or oil", counts with both.

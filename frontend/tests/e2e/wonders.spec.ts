@@ -70,3 +70,24 @@ test('a dish travels as a postcard and opens without an account', async ({ page,
   await page.goto('/news');
   await expect(page.getByText('Your postcard was opened: Ratatouille.')).toBeVisible();
 });
+
+test('the time machine takes the tomatoes out of France', async ({ page }) => {
+  await page.goto('/time?country=FR&year=1900');
+  await expect(page.getByRole('heading', { name: 'France in 1900' })).toBeVisible();
+  await expectAccessible(page);
+
+  const year = page.getByRole('slider', { name: 'Year' });
+  await year.focus();
+  await page.keyboard.press('Home');
+  await expect(page.getByRole('heading', { name: 'France in 1000' })).toBeVisible();
+  await expect(page.getByText('Tomato', { exact: true })).toBeVisible();
+  await expectAccessible(page);
+  await page.waitForTimeout(400);
+  await page.screenshot({
+    path: `test-results/time-${test.info().project.name}.png`,
+    fullPage: true,
+  });
+
+  await page.goto('/recipes/ratatouille');
+  await expect(page.getByRole('heading', { name: 'The journey of its foods' })).toBeVisible();
+});

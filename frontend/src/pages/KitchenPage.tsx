@@ -54,6 +54,7 @@ const GROUPS = [
       ['/messages', t('kitchen.messages'), t('kitchen.messages.text'), 'shell'],
       ['/preferences', t('kitchen.preferences'), t('kitchen.preferences.text'), 'salt'],
       ['/postcards', t('kitchen.postcards'), t('kitchen.postcards.text'), 'fruit'],
+      ['/time', t('kitchen.time'), t('kitchen.time.text'), 'bread'],
     ],
   },
 ] as const satisfies readonly { name: string; rooms: readonly Room[] }[];

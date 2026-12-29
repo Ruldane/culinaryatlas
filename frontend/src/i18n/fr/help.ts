@@ -113,4 +113,10 @@ export const help: Record<keyof typeof en, string> = {
     'Choisissez le plat, écrivez un prénom et quelques mots, puis envoyez le lien par le moyen que vous aimez.',
   'help.postcards.gives':
     'Une carte qui s’ouvre sans compte pendant 90 jours. Vous apprenez quand elle est ouverte, et la personne qui la reçoit peut la jeter.',
+
+  'help.time.does': 'Il montre les plats que chaque pays pouvait cuisiner à une année du passé.',
+  'help.time.asks':
+    'Changez l’année, puis choisissez un pays sur la carte ou dans la liste. Chaque aliment qui n’était pas encore là vient avec sa date et sa source.',
+  'help.time.gives':
+    'Une carte qui se colore à mesure que voyagent les tomates, les piments et le blé. Rien n’est enregistré.',
 };

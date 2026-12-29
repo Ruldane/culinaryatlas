@@ -20,6 +20,7 @@ import { reading } from './reading';
 import { recipes } from './recipes';
 import { security } from './security';
 import { studio } from './studio';
+import { time } from './time';
 
 /** The texts by subject. No key stands in two of them. */
 export const subjects = [
@@ -69,4 +70,5 @@ export const texts = {
   ...journal,
   ...dinners,
   ...postcards,
+  ...time,
 };

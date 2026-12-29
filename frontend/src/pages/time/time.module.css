@@ -1,0 +1,111 @@
+.page {
+  display: grid;
+  gap: var(--space-5);
+  padding: var(--space-5) var(--page-gutter) var(--space-7);
+}
+
+.page > * {
+  min-inline-size: 0;
+}
+
+.page h1 {
+  margin: 0;
+  font-size: var(--text-title);
+}
+
+.page header p {
+  max-inline-size: 60ch;
+}
+
+.machine {
+  position: relative;
+  margin-inline: calc(-1 * var(--page-gutter));
+  padding: var(--space-5) var(--page-gutter);
+  background: var(--color-warm);
+}
+
+.dial {
+  display: grid;
+  gap: var(--space-2);
+  max-inline-size: 60rem;
+}
+
+.dial label {
+  font-weight: 650;
+}
+
+/* The year is the page: it turns as large as the map allows. */
+.dial output {
+  font-family: var(--font-display);
+  font-size: clamp(4rem, 14vw, 10rem);
+  font-variant-numeric: tabular-nums;
+  line-height: 0.85;
+}
+
+.dial input {
+  inline-size: 100%;
+  min-block-size: 2.75rem;
+  accent-color: var(--color-ink);
+}
+
+.jumps {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+}
+
+.jumps [aria-pressed='true'] {
+  background: var(--color-ink);
+  color: var(--color-surface);
+}
+
+.legend {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  margin: var(--space-4) 0 0;
+}
+
+.legend span {
+  flex: none;
+  inline-size: 6rem;
+  block-size: 1rem;
+  border: 1px solid var(--color-ink);
+  background: linear-gradient(to right, var(--color-surface), var(--color-accent));
+}
+
+.choose {
+  display: grid;
+  gap: var(--space-1);
+  max-inline-size: 24rem;
+  margin: 0;
+}
+
+.choose label {
+  font-weight: 650;
+}
+
+.kitchen {
+  display: grid;
+  gap: var(--space-4);
+}
+
+.kitchen > * {
+  min-inline-size: 0;
+  margin: 0;
+}
+
+.honest {
+  max-inline-size: 65ch;
+  color: var(--color-muted);
+}
+
+.choose select {
+  min-block-size: 2.75rem;
+  padding-inline: var(--space-3);
+  border: 1px solid var(--color-control-border);
+  border-radius: var(--radius-control);
+  background: var(--color-surface);
+  color: inherit;
+  font: inherit;
+}

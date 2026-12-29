@@ -16,6 +16,7 @@ import { useReading } from '@/features/reading/useReading';
 import { RecipeArticle } from '@/features/recipes/RecipeArticle';
 import { useRecipe } from '@/features/recipes/useRecipe';
 import { RecipeTools } from '@/features/studio/RecipeTools';
+import { RecipePast } from '@/features/time/RecipePast';
 import { WondersOf } from '@/features/wonders/WondersOf';
 import { t } from '@/i18n';
 import { ApiFailure, type RecipeDetail } from '@/lib/api';
@@ -59,6 +60,7 @@ function Reader({ recipe: original }: { recipe: RecipeDetail }) {
         )}
       />
       <WondersOf slug={recipe.slug} />
+      <RecipePast slug={recipe.slug} />
       <Cousins slug={recipe.slug} />
       <Comments slug={recipe.slug} />
       <RecipeTools recipe={original} />

@@ -26,6 +26,8 @@ test('a program with a token searches and adapts, and publishes nothing', async 
   await page.getByRole('link', { name: 'Access for other programs' }).click();
   await page.getByLabel('What is it for?').fill('My helper');
   await page.getByLabel('Ask the assistant for me, and read its answers').check();
+  await page.getByLabel(/^Read my little wonders/).check();
+  await page.getByLabel(/^Add to them for me/).check();
   await page.getByRole('button', { name: 'Create a token' }).click();
   const token = (await page.locator('code').textContent()) ?? '';
   expect(token).toMatch(/^culinary_/);
@@ -41,6 +43,11 @@ test('a program with a token searches and adapts, and publishes nothing', async 
     origin: 'ai',
   });
   expect(seen.matches).toBeGreaterThan(0);
+  expect(seen.wonders).toMatchObject({
+    dinner: expect.stringContaining('/together#token='),
+    card: expect.stringContaining('/card#token='),
+    past: expect.arrayContaining(['Potato']),
+  });
 
   // The answer waits in the conversations of the person, and nowhere public.
   await page.goto('/assistant');

@@ -48,10 +48,12 @@ For each feature, check only after implementation, required tests, docs and acce
 - [ ] F35 Everything hot at once, built: [rules](../backend/tests/unit/test_timeline.py), [API tests](../backend/tests/features/ideas/test_timeline_page.py), [browser journey](../frontend/tests/e2e/living.spec.ts).
 - [ ] F37 Dinner together, built: [API tests](../backend/tests/features/dinners), [screen tests](../frontend/src/pages/dinners/dinners.test.tsx), [MCP tests](../mcp/tests/test_dinners.py), [browser journey](../frontend/tests/e2e/wonders.spec.ts).
 - [ ] F38 Edible postcards, built: [API tests](../backend/tests/features/postcards), [screen tests](../frontend/src/pages/postcards/postcards.test.tsx), [MCP tests](../mcp/tests/test_postcards.py), [browser journey](../frontend/tests/e2e/wonders.spec.ts).
+- [ ] F39 The time machine, built: [dates and sources](../backend/app/modules/timetravel/arrivals.json), [API tests](../backend/tests/features/timetravel), [screen tests](../frontend/src/pages/time/time.test.tsx), [MCP tests](../mcp/tests/test_timetravel.py), [browser journey](../frontend/tests/e2e/wonders.spec.ts).
 - [ ] Basket and PDF, classics of the world, living site, built: [screen tests](../frontend/src/pages/basket/basket.test.tsx), [classics tests](../backend/tests/unit/test_classics.py), [browser journey](../frontend/tests/e2e/living.spec.ts).
 
 ## Latest evidence
 
+- F39: dates read twice for the most visible ones, tests and browser journeys passed. Choices and limits: [CHOICES-3](delivery/CHOICES-3.md).
 - F37 and F38: every check of `scripts/check.py` and `scripts/check_security.py` passed on 2026-12-29, browser journeys on desktop and phone included. Choices: [CHOICES-3](delivery/CHOICES-3.md).
 - [My kitchen](delivery/reports/2026-12-29-kitchen.md): two views, and a help in each of the 17 tools.
 - [More recipes and filters](delivery/reports/2026-12-29-more-recipes.md): 525 more dishes, estimates and the new recipe search.

@@ -7,6 +7,7 @@ import json
 import os
 import sys
 import time
+from datetime import UTC, datetime, timedelta
 from typing import Any
 
 import anyio
@@ -21,6 +22,19 @@ async def _use(client: Client, tool: str, **arguments: Any) -> Any:  # noqa: ANN
     return result.structured_content
 
 
+async def _wonders(client: Client, slug: str) -> dict[str, Any]:
+    """Use each of the little wonders once, as a person would ask for it."""
+    serve_at = (datetime.now(UTC) + timedelta(hours=5)).isoformat()
+    dinner = await _use(client, "plan_shared_dinner", slug=slug, serve_at=serve_at)
+    card = await _use(client, "write_postcard", slug=slug, to="Rose", words="Think of us.")
+    past = await _use(client, "travel_in_time", country="ES", year=1400)
+    return {
+        "dinner": dinner["link"],
+        "card": card["link"],
+        "past": [food["name"] for food in past["missing"]],
+    }
+
+
 async def main() -> None:
     """Search, read a recipe, and have it adapted."""
     parameters = StdioServerParameters(
@@ -32,6 +46,7 @@ async def main() -> None:
         recipe = await _use(client, "get_recipe", slug=slug)
         matches = await _use(client, "match_ingredients", have=["eggs", "potatoes"])
         run = await _use(client, "request_adaptation", slug=slug, change="without eggs")
+        wonders = await _wonders(client, slug)
         deadline = time.monotonic() + 30
         while run["status"] in ("queued", "running") and time.monotonic() < deadline:
             await anyio.sleep(1)
@@ -46,6 +61,7 @@ async def main() -> None:
                 "status": run["status"],
                 "adapted": adapted["title"],
                 "origin": adapted["origin"],
+                "wonders": wonders,
             }
         )
     )

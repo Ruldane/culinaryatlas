@@ -4200,6 +4200,135 @@
         }
       }
     },
+    "/api/v1/time": {
+      "get": {
+        "tags": [
+          "time"
+        ],
+        "summary": "Get World",
+        "description": "Return what the map needs to show any year.",
+        "operationId": "getWorldPast",
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/WorldPast"
+                }
+              }
+            }
+          },
+          "4XX": {
+            "description": "The request was refused",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/countries/{code}/time": {
+      "get": {
+        "tags": [
+          "time"
+        ],
+        "summary": "Get Country",
+        "description": "Return what a country of today could cook in a year, as far as the sources say.",
+        "operationId": "getCountryPast",
+        "parameters": [
+          {
+            "name": "code",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "title": "Code"
+            }
+          },
+          {
+            "name": "year",
+            "in": "query",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "maximum": 2000,
+              "minimum": 1000,
+              "title": "Year"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/CountryThen"
+                }
+              }
+            }
+          },
+          "4XX": {
+            "description": "The request was refused",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/recipes/{slug}/time": {
+      "get": {
+        "tags": [
+          "time"
+        ],
+        "summary": "Get Recipe",
+        "description": "Return which foods of a dish came from elsewhere, and when.",
+        "operationId": "getRecipeHistory",
+        "parameters": [
+          {
+            "name": "slug",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "title": "Slug"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/RecipeHistory"
+                }
+              }
+            }
+          },
+          "4XX": {
+            "description": "The request was refused",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
     "/api/v1/me/postcards": {
       "get": {
         "tags": [
@@ -8052,6 +8181,94 @@
         "title": "CountryName",
         "description": "A country."
       },
+      "CountryPast": {
+        "properties": {
+          "code": {
+            "type": "string",
+            "title": "Code"
+          },
+          "recipe_count": {
+            "type": "integer",
+            "title": "Recipe Count"
+          },
+          "waits_until": {
+            "items": {
+              "type": "integer"
+            },
+            "type": "array",
+            "title": "Waits Until",
+            "description": "For each recipe that asks for a later food: the year of the last one."
+          }
+        },
+        "type": "object",
+        "required": [
+          "code",
+          "recipe_count",
+          "waits_until"
+        ],
+        "title": "CountryPast",
+        "description": "The recipes of a country, for the map."
+      },
+      "CountryThen": {
+        "properties": {
+          "country": {
+            "$ref": "#/components/schemas/CountryName"
+          },
+          "region": {
+            "type": "string",
+            "title": "Region"
+          },
+          "year": {
+            "type": "integer",
+            "title": "Year"
+          },
+          "recipe_count": {
+            "type": "integer",
+            "title": "Recipe Count"
+          },
+          "possible_count": {
+            "type": "integer",
+            "title": "Possible Count",
+            "description": "Recipes where no source says that a food is missing."
+          },
+          "missing": {
+            "items": {
+              "$ref": "#/components/schemas/MissingFood"
+            },
+            "type": "array",
+            "title": "Missing"
+          },
+          "possible": {
+            "items": {
+              "$ref": "#/components/schemas/RecipeSummary"
+            },
+            "type": "array",
+            "title": "Possible",
+            "description": "Some of them."
+          },
+          "impossible": {
+            "items": {
+              "$ref": "#/components/schemas/RecipeSummary"
+            },
+            "type": "array",
+            "title": "Impossible",
+            "description": "Some of them."
+          }
+        },
+        "type": "object",
+        "required": [
+          "country",
+          "region",
+          "year",
+          "recipe_count",
+          "possible_count",
+          "missing",
+          "possible",
+          "impossible"
+        ],
+        "title": "CountryThen",
+        "description": "What a country of today could cook in a given year, as far as the sources say."
+      },
       "Cousin": {
         "properties": {
           "recipe": {
@@ -8808,6 +9025,60 @@
         ],
         "title": "FeedItem",
         "description": "A new recipe of a cook."
+      },
+      "FoodArrival": {
+        "properties": {
+          "food": {
+            "type": "string",
+            "title": "Food"
+          },
+          "name": {
+            "type": "string",
+            "title": "Name"
+          },
+          "year": {
+            "type": "integer",
+            "title": "Year"
+          },
+          "precision": {
+            "type": "string",
+            "enum": [
+              "year",
+              "decade",
+              "century"
+            ],
+            "title": "Precision"
+          },
+          "note": {
+            "type": "string",
+            "title": "Note"
+          },
+          "source_title": {
+            "type": "string",
+            "title": "Source Title"
+          },
+          "source_publisher": {
+            "type": "string",
+            "title": "Source Publisher"
+          },
+          "source_url": {
+            "type": "string",
+            "title": "Source Url"
+          }
+        },
+        "type": "object",
+        "required": [
+          "food",
+          "name",
+          "year",
+          "precision",
+          "note",
+          "source_title",
+          "source_publisher",
+          "source_url"
+        ],
+        "title": "FoodArrival",
+        "description": "A food that was not always there. Show the source with the date."
       },
       "FoodGroup": {
         "type": "string",
@@ -10183,6 +10454,66 @@
         ],
         "title": "MessagesFrom",
         "description": "Who may write to a person. Nobody, until the person says otherwise."
+      },
+      "MissingFood": {
+        "properties": {
+          "food": {
+            "type": "string",
+            "title": "Food"
+          },
+          "name": {
+            "type": "string",
+            "title": "Name"
+          },
+          "year": {
+            "type": "integer",
+            "title": "Year"
+          },
+          "precision": {
+            "type": "string",
+            "enum": [
+              "year",
+              "decade",
+              "century"
+            ],
+            "title": "Precision"
+          },
+          "note": {
+            "type": "string",
+            "title": "Note"
+          },
+          "source_title": {
+            "type": "string",
+            "title": "Source Title"
+          },
+          "source_publisher": {
+            "type": "string",
+            "title": "Source Publisher"
+          },
+          "source_url": {
+            "type": "string",
+            "title": "Source Url"
+          },
+          "recipe_count": {
+            "type": "integer",
+            "title": "Recipe Count",
+            "description": "Recipes of this country that ask for it."
+          }
+        },
+        "type": "object",
+        "required": [
+          "food",
+          "name",
+          "year",
+          "precision",
+          "note",
+          "source_title",
+          "source_publisher",
+          "source_url",
+          "recipe_count"
+        ],
+        "title": "MissingFood",
+        "description": "A food that a country did not have yet."
       },
       "ModerationDesk": {
         "properties": {
@@ -12087,6 +12418,32 @@
         "title": "RecipeDetail",
         "description": "A whole recipe. What is unknown is null."
       },
+      "RecipeHistory": {
+        "properties": {
+          "countries": {
+            "items": {
+              "$ref": "#/components/schemas/RecipePast"
+            },
+            "type": "array",
+            "title": "Countries"
+          },
+          "not_known": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Not Known",
+            "description": "Foods about which the site has no source here."
+          }
+        },
+        "type": "object",
+        "required": [
+          "countries",
+          "not_known"
+        ],
+        "title": "RecipeHistory",
+        "description": "One answer for each country of the dish."
+      },
       "RecipeList": {
         "properties": {
           "items": {
@@ -12126,6 +12483,46 @@
         ],
         "title": "RecipeList",
         "description": "One page of recipes. `next_cursor` leads to the next one."
+      },
+      "RecipePast": {
+        "properties": {
+          "country": {
+            "$ref": "#/components/schemas/CountryName"
+          },
+          "region": {
+            "type": "string",
+            "title": "Region",
+            "description": "The dates are the first records of this part of the world."
+          },
+          "possible_since": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Possible Since",
+            "description": "Null when no source names a later food."
+          },
+          "arrivals": {
+            "items": {
+              "$ref": "#/components/schemas/FoodArrival"
+            },
+            "type": "array",
+            "title": "Arrivals"
+          }
+        },
+        "type": "object",
+        "required": [
+          "country",
+          "region",
+          "possible_since",
+          "arrivals"
+        ],
+        "title": "RecipePast",
+        "description": "A dish of a country, before the foods that came from elsewhere."
       },
       "RecipeSummary": {
         "properties": {
@@ -14231,6 +14628,33 @@
         ],
         "title": "WastePlan",
         "description": "Meals for the free evenings, and what no recipe could use in time."
+      },
+      "WorldPast": {
+        "properties": {
+          "first_year": {
+            "type": "integer",
+            "title": "First Year"
+          },
+          "last_year": {
+            "type": "integer",
+            "title": "Last Year"
+          },
+          "countries": {
+            "items": {
+              "$ref": "#/components/schemas/CountryPast"
+            },
+            "type": "array",
+            "title": "Countries"
+          }
+        },
+        "type": "object",
+        "required": [
+          "first_year",
+          "last_year",
+          "countries"
+        ],
+        "title": "WorldPast",
+        "description": "Everything the map needs for every year."
       },
       "app__ai__orchestration__reading__SuggestedRecipe": {
         "properties": {

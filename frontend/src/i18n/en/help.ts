@@ -107,4 +107,10 @@ export const help = {
     'Choose the dish, write a first name and a few words, then send the link by the way you like.',
   'help.postcards.gives':
     'A card that opens without an account for 90 days. You learn when it is opened, and whoever receives it can throw it away.',
+
+  'help.time.does': 'It shows which dishes each country could cook in a year of the past.',
+  'help.time.asks':
+    'Move the year, then choose a country on the map or in the list. Each food that was not there yet comes with its date and its source.',
+  'help.time.gives':
+    'A map that fills with color as tomatoes, chilies and wheat travel. Nothing is stored.',
 } as const;

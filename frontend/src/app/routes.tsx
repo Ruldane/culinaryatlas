@@ -57,6 +57,7 @@ import { DinnerPage } from '@/pages/dinners/DinnerPage';
 import { TogetherPage } from '@/pages/dinners/TogetherPage';
 import { PostcardsPage } from '@/pages/postcards/PostcardsPage';
 import { CardPage } from '@/pages/postcards/CardPage';
+import { TimePage } from '@/pages/time/TimePage';
 
 import { Layout } from './Layout';
 import { RouteError } from './RouteError';
@@ -112,6 +113,7 @@ export const routes: RouteObject[] = [
       { path: '/together', element: <TogetherPage /> },
       { path: '/postcards', element: <PostcardsPage /> },
       { path: '/card', element: <CardPage /> },
+      { path: '/time', element: <TimePage /> },
       { path: '/preferences', element: <PreferencesPage /> },
       { path: '/saved', element: <SavedPage /> },
       { path: '/saved/:id', element: <CollectionPage /> },

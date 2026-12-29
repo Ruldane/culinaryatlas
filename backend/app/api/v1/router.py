@@ -30,6 +30,7 @@ from app.api.v1 import (
     second_factor,
     studio,
     suggestions,
+    timetravel,
     tokens,
     translations,
 )
@@ -60,6 +61,7 @@ router.include_router(moderation.admin_router)
 router.include_router(household.router)
 router.include_router(ideas.router)
 router.include_router(dinners.router)
+router.include_router(timetravel.router)
 router.include_router(postcards.router)
 router.include_router(pantry.router)
 router.include_router(basket.router)

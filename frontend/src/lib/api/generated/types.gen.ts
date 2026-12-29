@@ -680,6 +680,71 @@ export type CountryName = {
 };
 
 /**
+ * CountryPast
+ *
+ * The recipes of a country, for the map.
+ */
+export type CountryPast = {
+    /**
+     * Code
+     */
+    code: string;
+    /**
+     * Recipe Count
+     */
+    recipe_count: number;
+    /**
+     * Waits Until
+     *
+     * For each recipe that asks for a later food: the year of the last one.
+     */
+    waits_until: Array<number>;
+};
+
+/**
+ * CountryThen
+ *
+ * What a country of today could cook in a given year, as far as the sources say.
+ */
+export type CountryThen = {
+    country: CountryName;
+    /**
+     * Region
+     */
+    region: string;
+    /**
+     * Year
+     */
+    year: number;
+    /**
+     * Recipe Count
+     */
+    recipe_count: number;
+    /**
+     * Possible Count
+     *
+     * Recipes where no source says that a food is missing.
+     */
+    possible_count: number;
+    /**
+     * Missing
+     */
+    missing: Array<MissingFood>;
+    /**
+     * Possible
+     *
+     * Some of them.
+     */
+    possible: Array<RecipeSummary>;
+    /**
+     * Impossible
+     *
+     * Some of them.
+     */
+    impossible: Array<RecipeSummary>;
+};
+
+/**
  * Cousin
  *
  * A close dish from elsewhere, and what the two share.
@@ -1094,6 +1159,46 @@ export type Feed = {
 export type FeedItem = {
     recipe: RecipeSummary;
     author: AuthorName;
+};
+
+/**
+ * FoodArrival
+ *
+ * A food that was not always there. Show the source with the date.
+ */
+export type FoodArrival = {
+    /**
+     * Food
+     */
+    food: string;
+    /**
+     * Name
+     */
+    name: string;
+    /**
+     * Year
+     */
+    year: number;
+    /**
+     * Precision
+     */
+    precision: 'year' | 'decade' | 'century';
+    /**
+     * Note
+     */
+    note: string;
+    /**
+     * Source Title
+     */
+    source_title: string;
+    /**
+     * Source Publisher
+     */
+    source_publisher: string;
+    /**
+     * Source Url
+     */
+    source_url: string;
 };
 
 /**
@@ -1894,6 +1999,52 @@ export type MessageText = {
  * Who may write to a person. Nobody, until the person says otherwise.
  */
 export type MessagesFrom = 'nobody' | 'followers';
+
+/**
+ * MissingFood
+ *
+ * A food that a country did not have yet.
+ */
+export type MissingFood = {
+    /**
+     * Food
+     */
+    food: string;
+    /**
+     * Name
+     */
+    name: string;
+    /**
+     * Year
+     */
+    year: number;
+    /**
+     * Precision
+     */
+    precision: 'year' | 'decade' | 'century';
+    /**
+     * Note
+     */
+    note: string;
+    /**
+     * Source Title
+     */
+    source_title: string;
+    /**
+     * Source Publisher
+     */
+    source_publisher: string;
+    /**
+     * Source Url
+     */
+    source_url: string;
+    /**
+     * Recipe Count
+     *
+     * Recipes of this country that ask for it.
+     */
+    recipe_count: number;
+};
 
 /**
  * ModerationDesk
@@ -2930,6 +3081,24 @@ export type RecipeDetail = {
 };
 
 /**
+ * RecipeHistory
+ *
+ * One answer for each country of the dish.
+ */
+export type RecipeHistory = {
+    /**
+     * Countries
+     */
+    countries: Array<RecipePast>;
+    /**
+     * Not Known
+     *
+     * Foods about which the site has no source here.
+     */
+    not_known: Array<string>;
+};
+
+/**
  * RecipeList
  *
  * One page of recipes. `next_cursor` leads to the next one.
@@ -2953,6 +3122,31 @@ export type RecipeList = {
      * Next Cursor
      */
     next_cursor: string | null;
+};
+
+/**
+ * RecipePast
+ *
+ * A dish of a country, before the foods that came from elsewhere.
+ */
+export type RecipePast = {
+    country: CountryName;
+    /**
+     * Region
+     *
+     * The dates are the first records of this part of the world.
+     */
+    region: string;
+    /**
+     * Possible Since
+     *
+     * Null when no source names a later food.
+     */
+    possible_since: number | null;
+    /**
+     * Arrivals
+     */
+    arrivals: Array<FoodArrival>;
 };
 
 /**
@@ -4248,6 +4442,26 @@ export type WastePlan = {
      * Left
      */
     left: Array<ExpiringFood>;
+};
+
+/**
+ * WorldPast
+ *
+ * Everything the map needs for every year.
+ */
+export type WorldPast = {
+    /**
+     * First Year
+     */
+    first_year: number;
+    /**
+     * Last Year
+     */
+    last_year: number;
+    /**
+     * Countries
+     */
+    countries: Array<CountryPast>;
 };
 
 /**
@@ -7253,6 +7467,96 @@ export type NoteGuestProgressResponses = {
 };
 
 export type NoteGuestProgressResponse = NoteGuestProgressResponses[keyof NoteGuestProgressResponses];
+
+export type GetWorldPastData = {
+    body?: never;
+    path?: never;
+    query?: never;
+    url: '/api/v1/time';
+};
+
+export type GetWorldPastErrors = {
+    /**
+     * The request was refused
+     */
+    '4XX': ErrorResponse;
+};
+
+export type GetWorldPastError = GetWorldPastErrors[keyof GetWorldPastErrors];
+
+export type GetWorldPastResponses = {
+    /**
+     * Successful Response
+     */
+    200: WorldPast;
+};
+
+export type GetWorldPastResponse = GetWorldPastResponses[keyof GetWorldPastResponses];
+
+export type GetCountryPastData = {
+    body?: never;
+    path: {
+        /**
+         * Code
+         */
+        code: string;
+    };
+    query: {
+        /**
+         * Year
+         */
+        year: number;
+    };
+    url: '/api/v1/countries/{code}/time';
+};
+
+export type GetCountryPastErrors = {
+    /**
+     * The request was refused
+     */
+    '4XX': ErrorResponse;
+};
+
+export type GetCountryPastError = GetCountryPastErrors[keyof GetCountryPastErrors];
+
+export type GetCountryPastResponses = {
+    /**
+     * Successful Response
+     */
+    200: CountryThen;
+};
+
+export type GetCountryPastResponse = GetCountryPastResponses[keyof GetCountryPastResponses];
+
+export type GetRecipeHistoryData = {
+    body?: never;
+    path: {
+        /**
+         * Slug
+         */
+        slug: string;
+    };
+    query?: never;
+    url: '/api/v1/recipes/{slug}/time';
+};
+
+export type GetRecipeHistoryErrors = {
+    /**
+     * The request was refused
+     */
+    '4XX': ErrorResponse;
+};
+
+export type GetRecipeHistoryError = GetRecipeHistoryErrors[keyof GetRecipeHistoryErrors];
+
+export type GetRecipeHistoryResponses = {
+    /**
+     * Successful Response
+     */
+    200: RecipeHistory;
+};
+
+export type GetRecipeHistoryResponse = GetRecipeHistoryResponses[keyof GetRecipeHistoryResponses];
 
 export type ListPostcardsData = {
     body?: never;

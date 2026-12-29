@@ -12,7 +12,7 @@ import { RecipePlate } from './RecipePlate';
 interface RecipeCardsProps {
   recipes: RecipeSummary[];
   /** Level of the titles: one below the title of the section around them. */
-  heading: 'h2' | 'h3';
+  heading: 'h2' | 'h3' | 'h4';
 }
 
 /** Recipes to choose with the eyes: a large plate, a short name and three facts. */

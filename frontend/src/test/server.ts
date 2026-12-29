@@ -38,6 +38,13 @@ export const server = setupServer(
   ),
   http.get('*/api/v1/recipes/:slug/cousins', () => HttpResponse.json({ items: [] })),
   http.get('*/api/v1/me/dinners', () => HttpResponse.json({ items: [] })),
+  http.get('*/api/v1/time', () =>
+    HttpResponse.json({ first_year: 1000, last_year: 2000, countries: [] }),
+  ),
+  http.get('*/api/v1/countries/:code/time', () => refusal(404, 'not_found')),
+  http.get('*/api/v1/recipes/:slug/time', () =>
+    HttpResponse.json({ countries: [], not_known: [] }),
+  ),
   http.get('*/api/v1/me/postcards', () => HttpResponse.json({ items: [] })),
   http.get('*/api/v1/me/journal', () => HttpResponse.json({ items: [], next_before: null })),
   http.get('*/api/v1/me/notifications/unread', () => HttpResponse.json({ count: 0 })),

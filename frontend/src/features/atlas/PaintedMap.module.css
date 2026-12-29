@@ -1,0 +1,22 @@
+.map svg {
+  display: block;
+  inline-size: 100%;
+  block-size: auto;
+}
+
+.map :is(path, circle) {
+  fill: var(--color-background);
+  stroke: var(--color-warm);
+  stroke-width: 4;
+  transition: fill 260ms linear;
+}
+
+.map [data-painted] {
+  fill: color-mix(in oklab, var(--color-accent) var(--share), var(--color-surface));
+  cursor: pointer;
+}
+
+.map [data-chosen] {
+  stroke: var(--color-ink);
+  stroke-width: 12;
+}
