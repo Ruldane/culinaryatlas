@@ -45,7 +45,7 @@ export const legal = {
     'Talk about the dish, not about the cook. No insults, no threats, no advertising, and nobody’s private life.',
   'rules.recipes.title': 'With recipes and photos',
   'rules.recipes.text':
-    'Publish what you wrote and photographed, or what its licence lets you share, and say where it comes from. A person reads each recipe before it is public.',
+    'Publish what you wrote and photographed, or what its license lets you share, and say where it comes from. A person reads each recipe before it is public.',
   'rules.safety.title': 'With food',
   'rules.safety.text':
     'Never hide an ingredient that can make someone ill. Recipes that preserve, ferment or cook at low temperature must say how they stay safe.',

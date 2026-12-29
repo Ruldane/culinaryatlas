@@ -53,7 +53,7 @@ function Security({ user }: { user: Me }) {
         />
       ) : (
         <>
-          {user.role === 'administrator' && <p>{t('security.why.administrator')}</p>}
+          {user.needs_second_factor && <p>{t('security.why.administrator')}</p>}
           <Form
             submitLabel={t('security.start')}
             onSubmit={async ({ password = '' }) => {

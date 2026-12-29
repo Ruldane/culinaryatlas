@@ -101,6 +101,14 @@ test('an administrator without it is sent to the page that sets it up', async ()
   expect(await screen.findByText(/You look after other people/)).toBeInTheDocument();
 });
 
+test('an administrator is not told that pages are closed when the site leaves them open', async () => {
+  signedInAs({ ...ada, role: 'administrator', needs_second_factor: false });
+  renderApp('/account/security');
+
+  expect(await screen.findByRole('button', { name: 'Set it up' })).toBeVisible();
+  expect(screen.queryByText(/You look after other people/)).not.toBeInTheDocument();
+});
+
 test('the copy of the data is a file', async () => {
   server.use(
     http.get('*/api/v1/me/export', () => HttpResponse.json({ account: [{ email: ada.email }] })),
