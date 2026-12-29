@@ -14,38 +14,58 @@
 }
 
 .rooms {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 19rem), 1fr));
+  gap: var(--space-4);
   margin: 0;
   padding: 0;
   list-style: none;
 }
 
+/* Doors of a kitchen cupboard. */
 .rooms li {
+  position: relative;
   display: grid;
-  gap: var(--space-1) var(--space-5);
-  align-items: baseline;
-  padding-block: var(--space-4);
-  border-block-end: 2px solid var(--color-ink);
+  align-content: start;
+  gap: var(--space-2);
+  padding: var(--space-4);
+  border: 2px solid var(--color-ink);
+  border-radius: 1.2rem;
+  background: var(--color-surface);
+  transition: background-color 260ms;
+}
+
+.rooms li:hover {
+  background: var(--color-warm);
+}
+
+.drawing {
+  inline-size: 4rem;
+  transform-origin: 50% 100%;
+  transition: transform 420ms var(--ease-serve);
+}
+
+.rooms li:hover .drawing {
+  transform: translateY(-0.6rem) rotate(-10deg) scale(1.25);
 }
 
 .rooms a {
   font-family: var(--font-display);
-  font-size: var(--text-title);
+  font-size: clamp(1.5rem, 1.3rem + 0.9vw, 2.1rem);
   line-height: 1.1;
   text-decoration: none;
+  overflow-wrap: anywhere;
 }
 
-.rooms a:hover {
-  color: var(--color-accent);
+/* The whole door opens the room. */
+.rooms a::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
 }
 
 .rooms p {
   max-inline-size: 44ch;
   margin: 0;
-  color: var(--color-muted);
-}
-
-@media (min-width: 52rem) {
-  .rooms li {
-    grid-template-columns: 7fr 5fr;
-  }
 }

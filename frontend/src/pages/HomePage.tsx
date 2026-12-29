@@ -5,6 +5,7 @@ import { AtlasPlate } from '@/components/ui/AtlasPlate';
 import { PageTitle } from '@/components/ui/PageTitle';
 import { useCountries } from '@/features/atlas/useAtlas';
 import { readFilters, writeFilters } from '@/features/recipes/filters';
+import { Orbit } from '@/features/pictures/Orbit';
 import { RecipeRows } from '@/features/recipes/RecipeRows';
 import { useRecipes } from '@/features/recipes/useRecipes';
 import { t } from '@/i18n';
@@ -13,13 +14,16 @@ import styles from './HomePage.module.css';
 
 // The home page shows the countries with the most recipes. The atlas has them all.
 const MOST = 18;
+const AROUND = ['tomato', 'fish', 'chili', 'lemon', 'bread', 'shrimp', 'rice', 'eggplant'] as const;
 
 export function HomePage() {
   return (
     <>
       <PageTitle />
       <section className={styles.hero}>
-        <AtlasPlate className={styles.plate} />
+        <Orbit foods={AROUND} className={styles.plate}>
+          <AtlasPlate />
+        </Orbit>
         <div className={styles.words}>
           <h1 className={styles.title}>{t('home.title')}</h1>
           <p className={styles.intro}>{t('home.intro')}</p>

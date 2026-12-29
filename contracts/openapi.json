@@ -1779,6 +1779,221 @@
         }
       }
     },
+    "/api/v1/assistant/family-recipes": {
+      "post": {
+        "tags": [
+          "assistant"
+        ],
+        "summary": "Read Recipe Card",
+        "description": "Receive the photo of a written recipe. It is deleted once it has been read.",
+        "operationId": "readRecipeCard",
+        "requestBody": {
+          "content": {
+            "application/octet-stream": {
+              "schema": {
+                "type": "string",
+                "format": "binary"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "202": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/KitchenHelp"
+                }
+              }
+            }
+          },
+          "4XX": {
+            "description": "The request was refused",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/assistant/told-recipes": {
+      "post": {
+        "tags": [
+          "assistant"
+        ],
+        "summary": "Tell Recipe",
+        "description": "Receive a recipe as it was told.",
+        "operationId": "tellRecipe",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/Story"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "202": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/KitchenHelp"
+                }
+              }
+            }
+          },
+          "4XX": {
+            "description": "The request was refused",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/assistant/rescues": {
+      "post": {
+        "tags": [
+          "assistant"
+        ],
+        "summary": "Ask Rescue",
+        "description": "Ask what to do with a dish that goes wrong.",
+        "operationId": "askRescue",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/Trouble"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "202": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/KitchenHelp"
+                }
+              }
+            }
+          },
+          "4XX": {
+            "description": "The request was refused",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/assistant/kitchen-help/{request_id}": {
+      "get": {
+        "tags": [
+          "assistant"
+        ],
+        "summary": "Get Kitchen Help",
+        "description": "Return a request and its answer.",
+        "operationId": "getKitchenHelp",
+        "parameters": [
+          {
+            "name": "request_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "uuid",
+              "title": "Request Id"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/KitchenHelp"
+                }
+              }
+            }
+          },
+          "4XX": {
+            "description": "The request was refused",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/assistant/kitchen-help/{request_id}/save": {
+      "post": {
+        "tags": [
+          "assistant"
+        ],
+        "summary": "Save Kept Recipe",
+        "description": "Copy the recipe to the studio, as a private draft.",
+        "operationId": "saveKeptRecipe",
+        "parameters": [
+          {
+            "name": "request_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "uuid",
+              "title": "Request Id"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/SavedRecipe"
+                }
+              }
+            }
+          },
+          "4XX": {
+            "description": "The request was refused",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
     "/api/v1/profiles/{handle}/relation": {
       "get": {
         "tags": [
@@ -3248,6 +3463,228 @@
         }
       }
     },
+    "/api/v1/me/ideas/waste": {
+      "get": {
+        "tags": [
+          "ideas"
+        ],
+        "summary": "Plan Against Waste",
+        "description": "Propose meals that use first what expires first. Nothing enters the plan.",
+        "operationId": "planAgainstWaste",
+        "parameters": [
+          {
+            "name": "start",
+            "in": "query",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "date",
+              "title": "Start"
+            }
+          },
+          {
+            "name": "days",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "integer",
+              "maximum": 14,
+              "minimum": 1,
+              "default": 7,
+              "title": "Days"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/WastePlan"
+                }
+              }
+            }
+          },
+          "4XX": {
+            "description": "The request was refused",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/me/ideas/next-buys": {
+      "get": {
+        "tags": [
+          "ideas"
+        ],
+        "summary": "Next Buys",
+        "description": "Return the single foods that would open the most recipes.",
+        "operationId": "findNextBuys",
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/NextBuys"
+                }
+              }
+            }
+          },
+          "4XX": {
+            "description": "The request was refused",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/ideas/table": {
+      "post": {
+        "tags": [
+          "ideas"
+        ],
+        "summary": "Table For Everyone",
+        "description": "Find dishes that every guest can eat. What the guests avoid is not stored.",
+        "operationId": "setTable",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/Table"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/TableAnswer"
+                }
+              }
+            }
+          },
+          "4XX": {
+            "description": "The request was refused",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/ideas/timeline": {
+      "get": {
+        "tags": [
+          "ideas"
+        ],
+        "summary": "Get Timeline",
+        "description": "Order the steps of several dishes, so that they are ready together.",
+        "operationId": "getTimeline",
+        "parameters": [
+          {
+            "name": "slug",
+            "in": "query",
+            "required": true,
+            "schema": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "maxLength": 200
+              },
+              "minItems": 1,
+              "maxItems": 5,
+              "title": "Slug"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Timeline"
+                }
+              }
+            }
+          },
+          "4XX": {
+            "description": "The request was refused",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/recipes/{slug}/cousins": {
+      "get": {
+        "tags": [
+          "ideas"
+        ],
+        "summary": "Get Cousins",
+        "description": "Return close dishes of other countries.",
+        "operationId": "getCousins",
+        "parameters": [
+          {
+            "name": "slug",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "title": "Slug"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Cousins"
+                }
+              }
+            }
+          },
+          "4XX": {
+            "description": "The request was refused",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
     "/api/v1/me/pantry/items": {
       "get": {
         "tags": [
@@ -3456,6 +3893,159 @@
               "application/json": {
                 "schema": {
                   "$ref": "#/components/schemas/PantryMatches"
+                }
+              }
+            }
+          },
+          "4XX": {
+            "description": "The request was refused",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/basket": {
+      "post": {
+        "tags": [
+          "basket"
+        ],
+        "summary": "Fill",
+        "description": "Add up some recipes. Nothing is stored. A pantry counts for the person who has one.",
+        "operationId": "fillBasket",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/Basket"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/BasketAnswer"
+                }
+              }
+            }
+          },
+          "4XX": {
+            "description": "The request was refused",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/basket/pdf": {
+      "post": {
+        "tags": [
+          "basket"
+        ],
+        "summary": "Print Basket",
+        "description": "Return the same list as a PDF, to print or to keep on a phone.",
+        "operationId": "printBasket",
+        "parameters": [
+          {
+            "name": "today",
+            "in": "query",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "date",
+              "title": "Today"
+            }
+          },
+          {
+            "name": "language",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "enum": [
+                "en",
+                "fr"
+              ],
+              "type": "string",
+              "default": "en",
+              "title": "Language"
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/Basket"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/pdf": {
+                "schema": {
+                  "type": "string",
+                  "format": "binary"
+                }
+              }
+            }
+          },
+          "4XX": {
+            "description": "The request was refused",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/me/shopping-lists/from-basket": {
+      "post": {
+        "tags": [
+          "basket"
+        ],
+        "summary": "Keep",
+        "description": "Keep the basket as a shopping list, to tick in the shop.",
+        "operationId": "keepBasket",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/BasketList"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "201": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Shopping"
                 }
               }
             }
@@ -4089,6 +4679,235 @@
         "responses": {
           "204": {
             "description": "Successful Response"
+          },
+          "4XX": {
+            "description": "The request was refused",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/me/journal": {
+      "get": {
+        "tags": [
+          "journal"
+        ],
+        "summary": "Get Journal",
+        "description": "Return what the person cooked, the latest day first.",
+        "operationId": "getJournal",
+        "parameters": [
+          {
+            "name": "slug",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "maxLength": 200
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "Slug"
+            }
+          },
+          {
+            "name": "before",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "format": "uuid"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "Before"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Journal"
+                }
+              }
+            }
+          },
+          "4XX": {
+            "description": "The request was refused",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "tags": [
+          "journal"
+        ],
+        "summary": "Add Cooked Meal",
+        "description": "Write down a dish.",
+        "operationId": "addCookedMeal",
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/NewCookedMeal"
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/JournalEntry"
+                }
+              }
+            }
+          },
+          "4XX": {
+            "description": "The request was refused",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/me/journal/{entry_id}": {
+      "patch": {
+        "tags": [
+          "journal"
+        ],
+        "summary": "Change Cooked Meal",
+        "description": "Correct a dish of the journal.",
+        "operationId": "changeCookedMeal",
+        "parameters": [
+          {
+            "name": "entry_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "uuid",
+              "title": "Entry Id"
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/CookedMealChange"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/JournalEntry"
+                }
+              }
+            }
+          },
+          "4XX": {
+            "description": "The request was refused",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      },
+      "delete": {
+        "tags": [
+          "journal"
+        ],
+        "summary": "Delete Cooked Meal",
+        "description": "Take a dish out of the journal.",
+        "operationId": "deleteCookedMeal",
+        "parameters": [
+          {
+            "name": "entry_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "uuid",
+              "title": "Entry Id"
+            }
+          }
+        ],
+        "responses": {
+          "204": {
+            "description": "Successful Response"
+          },
+          "4XX": {
+            "description": "The request was refused",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/me/passport": {
+      "get": {
+        "tags": [
+          "journal"
+        ],
+        "summary": "Get Passport",
+        "description": "Return the countries that the person has cooked, and where to go next.",
+        "operationId": "getPassport",
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Passport"
+                }
+              }
+            }
           },
           "4XX": {
             "description": "The request was refused",
@@ -5166,8 +5985,27 @@
           "admin"
         ],
         "summary": "List Reviews",
-        "description": "List the recipes that wait for a decision.",
+        "description": "List the recipes that wait for a decision, of one country or of all.",
         "operationId": "listReviews",
+        "parameters": [
+          {
+            "name": "country",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "pattern": "^[A-Z]{2}$"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "Country"
+            }
+          }
+        ],
         "responses": {
           "200": {
             "description": "Successful Response",
@@ -5175,6 +6013,48 @@
               "application/json": {
                 "schema": {
                   "$ref": "#/components/schemas/WaitingList"
+                }
+              }
+            }
+          },
+          "4XX": {
+            "description": "The request was refused",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/admin/reviews/approve": {
+      "post": {
+        "tags": [
+          "admin"
+        ],
+        "summary": "Approve Many",
+        "description": "Publish several recipes that the administrator has seen, each named with its version.",
+        "operationId": "approveRecipes",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/ManyApprovals"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ManyApproved"
                 }
               }
             }
@@ -5489,6 +6369,22 @@
         "title": "ActionItem",
         "description": "A line of the record of decisions."
       },
+      "Aisle": {
+        "type": "string",
+        "enum": [
+          "produce",
+          "bakery",
+          "meat",
+          "fish",
+          "dairy",
+          "pantry",
+          "spices",
+          "drinks",
+          "other"
+        ],
+        "title": "Aisle",
+        "description": "The parts of a shop, in the order of a usual walk."
+      },
       "AppealAnswer": {
         "properties": {
           "note": {
@@ -5614,6 +6510,222 @@
         ],
         "title": "AuthorName",
         "description": "The cook who wrote a recipe on this site."
+      },
+      "Basket": {
+        "properties": {
+          "recipes": {
+            "items": {
+              "$ref": "#/components/schemas/BasketRecipe"
+            },
+            "type": "array",
+            "maxItems": 30,
+            "minItems": 1,
+            "title": "Recipes"
+          },
+          "use_pantry": {
+            "type": "boolean",
+            "title": "Use Pantry",
+            "description": "Take away what the pantry of the person has.",
+            "default": true
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "recipes"
+        ],
+        "title": "Basket",
+        "description": "What the person pushed in, in order."
+      },
+      "BasketAnswer": {
+        "properties": {
+          "dishes": {
+            "items": {
+              "$ref": "#/components/schemas/BasketDish"
+            },
+            "type": "array",
+            "title": "Dishes"
+          },
+          "lines": {
+            "items": {
+              "$ref": "#/components/schemas/BasketLine"
+            },
+            "type": "array",
+            "title": "Lines"
+          },
+          "gone": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Gone",
+            "description": "Recipes that are no longer public."
+          }
+        },
+        "type": "object",
+        "required": [
+          "dishes",
+          "lines",
+          "gone"
+        ],
+        "title": "BasketAnswer",
+        "description": "The dishes, and the lines in the order of the shop."
+      },
+      "BasketDish": {
+        "properties": {
+          "slug": {
+            "type": "string",
+            "title": "Slug"
+          },
+          "title": {
+            "type": "string",
+            "title": "Title"
+          },
+          "servings": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Servings"
+          }
+        },
+        "type": "object",
+        "required": [
+          "slug",
+          "title",
+          "servings"
+        ],
+        "title": "BasketDish",
+        "description": "A recipe of the basket, as the list names it."
+      },
+      "BasketLine": {
+        "properties": {
+          "name": {
+            "type": "string",
+            "title": "Name"
+          },
+          "quantity": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Quantity"
+          },
+          "unit": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Unit"
+          },
+          "sources": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Sources"
+          },
+          "at_home": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/AtHome"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "description": "Probably there already: to check, not to buy."
+          },
+          "aisle": {
+            "$ref": "#/components/schemas/Aisle"
+          }
+        },
+        "type": "object",
+        "required": [
+          "name",
+          "quantity",
+          "unit",
+          "sources",
+          "at_home",
+          "aisle"
+        ],
+        "title": "BasketLine",
+        "description": "One thing to buy."
+      },
+      "BasketList": {
+        "properties": {
+          "recipes": {
+            "items": {
+              "$ref": "#/components/schemas/BasketRecipe"
+            },
+            "type": "array",
+            "maxItems": 30,
+            "minItems": 1,
+            "title": "Recipes"
+          },
+          "use_pantry": {
+            "type": "boolean",
+            "title": "Use Pantry",
+            "description": "Take away what the pantry of the person has.",
+            "default": true
+          },
+          "name": {
+            "type": "string",
+            "maxLength": 80,
+            "minLength": 1,
+            "pattern": "^[^\\x00]*$",
+            "title": "Name"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "recipes",
+          "name"
+        ],
+        "title": "BasketList",
+        "description": "A basket to keep as a shopping list."
+      },
+      "BasketRecipe": {
+        "properties": {
+          "slug": {
+            "type": "string",
+            "maxLength": 200,
+            "title": "Slug"
+          },
+          "servings": {
+            "anyOf": [
+              {
+                "type": "integer",
+                "maximum": 100.0,
+                "minimum": 1.0
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Servings"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "slug"
+        ],
+        "title": "BasketRecipe",
+        "description": "A recipe, and for how many people."
       },
       "CollectionChoice": {
         "properties": {
@@ -5913,6 +7025,53 @@
         "title": "ConfirmCode",
         "description": "The first code of the application."
       },
+      "Conflict": {
+        "properties": {
+          "guest": {
+            "type": "integer",
+            "title": "Guest",
+            "description": "Place of the guest in the request, from 0."
+          },
+          "lines": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Lines"
+          }
+        },
+        "type": "object",
+        "required": [
+          "guest",
+          "lines"
+        ],
+        "title": "Conflict",
+        "description": "Why one guest cannot eat a dish as it is."
+      },
+      "ContinentProgress": {
+        "properties": {
+          "name": {
+            "type": "string",
+            "title": "Name"
+          },
+          "cooked": {
+            "type": "integer",
+            "title": "Cooked"
+          },
+          "total": {
+            "type": "integer",
+            "title": "Total"
+          }
+        },
+        "type": "object",
+        "required": [
+          "name",
+          "cooked",
+          "total"
+        ],
+        "title": "ContinentProgress",
+        "description": "How much of a continent was cooked, among the countries that have a recipe here."
+      },
       "ConversationItem": {
         "properties": {
           "person": {
@@ -6043,6 +7202,47 @@
         "title": "CookList",
         "description": "Some people."
       },
+      "CookedMealChange": {
+        "properties": {
+          "cooked_on": {
+            "type": "string",
+            "format": "date",
+            "title": "Cooked On",
+            "default": "0001-01-01"
+          },
+          "rating": {
+            "anyOf": [
+              {
+                "type": "integer",
+                "maximum": 5.0,
+                "minimum": 1.0
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Rating"
+          },
+          "note": {
+            "type": "string",
+            "maxLength": 1000,
+            "pattern": "^[^\\x00]*$",
+            "title": "Note",
+            "default": ""
+          },
+          "next_time": {
+            "type": "string",
+            "maxLength": 1000,
+            "pattern": "^[^\\x00]*$",
+            "title": "Next Time",
+            "default": ""
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "title": "CookedMealChange",
+        "description": "The fields to change. Those left out stay as they are."
+      },
       "CountryDetail": {
         "properties": {
           "code": {
@@ -6144,6 +7344,44 @@
         ],
         "title": "CountryName",
         "description": "A country."
+      },
+      "Cousin": {
+        "properties": {
+          "recipe": {
+            "$ref": "#/components/schemas/RecipeSummary"
+          },
+          "shared": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Shared"
+          }
+        },
+        "type": "object",
+        "required": [
+          "recipe",
+          "shared"
+        ],
+        "title": "Cousin",
+        "description": "A close dish from elsewhere, and what the two share."
+      },
+      "Cousins": {
+        "properties": {
+          "items": {
+            "items": {
+              "$ref": "#/components/schemas/Cousin"
+            },
+            "type": "array",
+            "title": "Items"
+          }
+        },
+        "type": "object",
+        "required": [
+          "items"
+        ],
+        "title": "Cousins",
+        "description": "The closest first, one for each country."
       },
       "Credentials": {
         "properties": {
@@ -6726,6 +7964,26 @@
         "title": "ErrorResponse",
         "description": "Envelope of every error."
       },
+      "ExpiringFood": {
+        "properties": {
+          "name": {
+            "type": "string",
+            "title": "Name"
+          },
+          "expires_on": {
+            "type": "string",
+            "format": "date",
+            "title": "Expires On"
+          }
+        },
+        "type": "object",
+        "required": [
+          "name",
+          "expires_on"
+        ],
+        "title": "ExpiringFood",
+        "description": "Something of the pantry that has a date."
+      },
       "Failure": {
         "properties": {
           "kind": {
@@ -6918,6 +8176,35 @@
         ],
         "title": "FoundFood",
         "description": "What a model believes it saw."
+      },
+      "Guest": {
+        "properties": {
+          "groups": {
+            "items": {
+              "$ref": "#/components/schemas/FoodGroup"
+            },
+            "type": "array",
+            "maxItems": 18,
+            "title": "Groups",
+            "default": []
+          },
+          "foods": {
+            "items": {
+              "type": "string",
+              "maxLength": 60,
+              "minLength": 1,
+              "pattern": "^[^\\x00]*$"
+            },
+            "type": "array",
+            "maxItems": 30,
+            "title": "Foods",
+            "default": []
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "title": "Guest",
+        "description": "What one guest does not eat. No name: the page keeps it."
       },
       "Health": {
         "properties": {
@@ -7401,6 +8688,130 @@
         "title": "ItemChange",
         "description": "The fields to change. Those left out stay as they are."
       },
+      "Journal": {
+        "properties": {
+          "items": {
+            "items": {
+              "$ref": "#/components/schemas/JournalEntry"
+            },
+            "type": "array",
+            "title": "Items"
+          },
+          "next_before": {
+            "anyOf": [
+              {
+                "type": "string",
+                "format": "uuid"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Next Before",
+            "description": "Send it as `before` to read the next page."
+          }
+        },
+        "type": "object",
+        "required": [
+          "items",
+          "next_before"
+        ],
+        "title": "Journal",
+        "description": "One page of the journal, the latest day first."
+      },
+      "JournalEntry": {
+        "properties": {
+          "id": {
+            "type": "string",
+            "format": "uuid",
+            "title": "Id"
+          },
+          "title": {
+            "type": "string",
+            "title": "Title"
+          },
+          "cooked_on": {
+            "type": "string",
+            "format": "date",
+            "title": "Cooked On"
+          },
+          "rating": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Rating"
+          },
+          "note": {
+            "type": "string",
+            "title": "Note"
+          },
+          "next_time": {
+            "type": "string",
+            "title": "Next Time"
+          },
+          "recipe": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/RecipeSummary"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          }
+        },
+        "type": "object",
+        "required": [
+          "id",
+          "title",
+          "cooked_on",
+          "rating",
+          "note",
+          "next_time",
+          "recipe"
+        ],
+        "title": "JournalEntry",
+        "description": "A dish on a day. Its recipe is null when it is no longer public."
+      },
+      "KeptRecipeAnswer": {
+        "properties": {
+          "recipe": {
+            "$ref": "#/components/schemas/DraftContent"
+          },
+          "doubts": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Doubts"
+          },
+          "original": {
+            "type": "string",
+            "title": "Original"
+          },
+          "notes": {
+            "items": {
+              "$ref": "#/components/schemas/Note-Output"
+            },
+            "type": "array",
+            "title": "Notes"
+          }
+        },
+        "type": "object",
+        "required": [
+          "recipe",
+          "doubts",
+          "original",
+          "notes"
+        ],
+        "title": "KeptRecipeAnswer",
+        "description": "The recipe of the person, put in order, and what to check."
+      },
       "KeptRecipes": {
         "properties": {
           "items": {
@@ -7464,6 +8875,89 @@
         ],
         "title": "Kind",
         "description": "What happened."
+      },
+      "KitchenHelp": {
+        "properties": {
+          "id": {
+            "type": "string",
+            "format": "uuid",
+            "title": "Id"
+          },
+          "kind": {
+            "type": "string",
+            "enum": [
+              "photo",
+              "story",
+              "rescue"
+            ],
+            "title": "Kind"
+          },
+          "status": {
+            "type": "string",
+            "enum": [
+              "queued",
+              "running",
+              "succeeded",
+              "failed"
+            ],
+            "title": "Status"
+          },
+          "error": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Error"
+          },
+          "kept": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/KeptRecipeAnswer"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "rescue": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/RescueAnswer"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "saved_recipe_id": {
+            "anyOf": [
+              {
+                "type": "string",
+                "format": "uuid"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Saved Recipe Id"
+          }
+        },
+        "type": "object",
+        "required": [
+          "id",
+          "kind",
+          "status",
+          "error",
+          "kept",
+          "rescue",
+          "saved_recipe_id"
+        ],
+        "title": "KitchenHelp",
+        "description": "A request being answered. Ask again until `status` is final."
       },
       "LinkToken": {
         "properties": {
@@ -7534,6 +9028,48 @@
         ],
         "title": "ListSummary",
         "description": "A list among the others."
+      },
+      "ManyApprovals": {
+        "properties": {
+          "recipes": {
+            "items": {
+              "$ref": "#/components/schemas/SeenRecipe"
+            },
+            "type": "array",
+            "maxItems": 200,
+            "minItems": 1,
+            "title": "Recipes"
+          }
+        },
+        "type": "object",
+        "required": [
+          "recipes"
+        ],
+        "title": "ManyApprovals",
+        "description": "Every recipe is named: nothing that arrived since is approved with them."
+      },
+      "ManyApproved": {
+        "properties": {
+          "approved": {
+            "type": "integer",
+            "title": "Approved"
+          },
+          "left": {
+            "items": {
+              "type": "string",
+              "format": "uuid"
+            },
+            "type": "array",
+            "title": "Left"
+          }
+        },
+        "type": "object",
+        "required": [
+          "approved",
+          "left"
+        ],
+        "title": "ManyApproved",
+        "description": "What was published. The others changed or left the queue in between."
       },
       "Match": {
         "properties": {
@@ -7886,6 +9422,55 @@
         "title": "ModerationDesk",
         "description": "What waits for an administrator, the oldest first, and the latest decisions."
       },
+      "NewCookedMeal": {
+        "properties": {
+          "slug": {
+            "type": "string",
+            "maxLength": 200,
+            "title": "Slug"
+          },
+          "cooked_on": {
+            "type": "string",
+            "format": "date",
+            "title": "Cooked On"
+          },
+          "rating": {
+            "anyOf": [
+              {
+                "type": "integer",
+                "maximum": 5.0,
+                "minimum": 1.0
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Rating"
+          },
+          "note": {
+            "type": "string",
+            "maxLength": 1000,
+            "pattern": "^[^\\x00]*$",
+            "title": "Note",
+            "default": ""
+          },
+          "next_time": {
+            "type": "string",
+            "maxLength": 1000,
+            "pattern": "^[^\\x00]*$",
+            "title": "Next Time",
+            "default": ""
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "slug",
+          "cooked_on"
+        ],
+        "title": "NewCookedMeal",
+        "description": "A recipe that was cooked."
+      },
       "NewDraft": {
         "properties": {
           "slug": {
@@ -8179,6 +9764,55 @@
         ],
         "title": "NewToken",
         "description": "The only answer that ever holds the token."
+      },
+      "NextBuy": {
+        "properties": {
+          "name": {
+            "type": "string",
+            "title": "Name"
+          },
+          "count": {
+            "type": "integer",
+            "title": "Count"
+          },
+          "recipes": {
+            "items": {
+              "$ref": "#/components/schemas/RecipeSummary"
+            },
+            "type": "array",
+            "title": "Recipes"
+          }
+        },
+        "type": "object",
+        "required": [
+          "name",
+          "count",
+          "recipes"
+        ],
+        "title": "NextBuy",
+        "description": "A food, and the dishes that it makes possible."
+      },
+      "NextBuys": {
+        "properties": {
+          "ready": {
+            "type": "integer",
+            "title": "Ready"
+          },
+          "items": {
+            "items": {
+              "$ref": "#/components/schemas/NextBuy"
+            },
+            "type": "array",
+            "title": "Items"
+          }
+        },
+        "type": "object",
+        "required": [
+          "ready",
+          "items"
+        ],
+        "title": "NextBuys",
+        "description": "What to buy first. `ready` recipes need nothing at all."
       },
       "Note-Input": {
         "properties": {
@@ -8690,6 +10324,39 @@
         ],
         "title": "ParentRecipe",
         "description": "The recipe that this one adapts."
+      },
+      "Passport": {
+        "properties": {
+          "stamps": {
+            "items": {
+              "$ref": "#/components/schemas/Stamp"
+            },
+            "type": "array",
+            "title": "Stamps"
+          },
+          "continents": {
+            "items": {
+              "$ref": "#/components/schemas/ContinentProgress"
+            },
+            "type": "array",
+            "title": "Continents"
+          },
+          "next": {
+            "items": {
+              "$ref": "#/components/schemas/RecipeSummary"
+            },
+            "type": "array",
+            "title": "Next"
+          }
+        },
+        "type": "object",
+        "required": [
+          "stamps",
+          "continents",
+          "next"
+        ],
+        "title": "Passport",
+        "description": "The countries cooked so far, the newest stamp first, and where to go next."
       },
       "PasswordReset": {
         "properties": {
@@ -9535,6 +11202,46 @@
         "title": "ReportItem",
         "description": "A report that waits."
       },
+      "RescueAnswer": {
+        "properties": {
+          "throw_away": {
+            "type": "boolean",
+            "title": "Throw Away"
+          },
+          "message": {
+            "type": "string",
+            "title": "Message"
+          },
+          "now": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Now"
+          },
+          "next_time": {
+            "type": "string",
+            "title": "Next Time"
+          },
+          "notes": {
+            "items": {
+              "$ref": "#/components/schemas/Note-Output"
+            },
+            "type": "array",
+            "title": "Notes"
+          }
+        },
+        "type": "object",
+        "required": [
+          "throw_away",
+          "message",
+          "now",
+          "next_time",
+          "notes"
+        ],
+        "title": "RescueAnswer",
+        "description": "What to do now. With `throw_away`, nothing else matters."
+      },
       "Return": {
         "properties": {
           "version_id": {
@@ -9602,6 +11309,10 @@
             "format": "date-time",
             "title": "Submitted At"
           },
+          "card": {
+            "$ref": "#/components/schemas/RecipeSummary",
+            "description": "The recipe as a list would show it."
+          },
           "recipe": {
             "$ref": "#/components/schemas/RecipeDetail"
           }
@@ -9615,6 +11326,7 @@
           "author",
           "first_time",
           "submitted_at",
+          "card",
           "recipe"
         ],
         "title": "ReviewPage",
@@ -9956,6 +11668,27 @@
         "title": "SecondFactorSetup",
         "description": "What an authenticator application needs. Shown once."
       },
+      "SeenRecipe": {
+        "properties": {
+          "version_id": {
+            "type": "string",
+            "format": "uuid",
+            "title": "Version Id"
+          },
+          "id": {
+            "type": "string",
+            "format": "uuid",
+            "title": "Id"
+          }
+        },
+        "type": "object",
+        "required": [
+          "version_id",
+          "id"
+        ],
+        "title": "SeenRecipe",
+        "description": "One recipe that the administrator has seen."
+      },
       "SessionState": {
         "properties": {
           "user": {
@@ -10191,6 +11924,49 @@
         "title": "SourceCredit",
         "description": "Credits of an imported recipe."
       },
+      "Stamp": {
+        "properties": {
+          "code": {
+            "type": "string",
+            "title": "Code"
+          },
+          "name": {
+            "type": "string",
+            "title": "Name"
+          },
+          "continent": {
+            "type": "string",
+            "title": "Continent"
+          },
+          "times": {
+            "type": "integer",
+            "title": "Times"
+          },
+          "first_on": {
+            "type": "string",
+            "format": "date",
+            "title": "First On"
+          },
+          "dishes": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Dishes"
+          }
+        },
+        "type": "object",
+        "required": [
+          "code",
+          "name",
+          "continent",
+          "times",
+          "first_on",
+          "dishes"
+        ],
+        "title": "Stamp",
+        "description": "A country that the person has cooked."
+      },
       "StepItem": {
         "properties": {
           "instruction": {
@@ -10216,6 +11992,24 @@
         ],
         "title": "StepItem",
         "description": "One step of the method."
+      },
+      "Story": {
+        "properties": {
+          "story": {
+            "type": "string",
+            "maxLength": 6000,
+            "minLength": 20,
+            "pattern": "^[^\\x00]*$",
+            "title": "Story"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "story"
+        ],
+        "title": "Story",
+        "description": "A recipe as the cook tells it."
       },
       "Submission": {
         "properties": {
@@ -10295,6 +12089,110 @@
         ],
         "title": "Suggestions",
         "description": "Recipes to discover. Not personal: only the newest."
+      },
+      "Table": {
+        "properties": {
+          "guests": {
+            "items": {
+              "$ref": "#/components/schemas/Guest"
+            },
+            "type": "array",
+            "maxItems": 20,
+            "minItems": 1,
+            "title": "Guests"
+          },
+          "max_time": {
+            "anyOf": [
+              {
+                "type": "integer",
+                "maximum": 100000.0,
+                "exclusiveMinimum": 0.0
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Max Time"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "guests"
+        ],
+        "title": "Table",
+        "description": "The guests, in the order of the page."
+      },
+      "TableAnswer": {
+        "properties": {
+          "suits": {
+            "items": {
+              "$ref": "#/components/schemas/TableDish"
+            },
+            "type": "array",
+            "title": "Suits"
+          },
+          "almost": {
+            "items": {
+              "$ref": "#/components/schemas/TableDish"
+            },
+            "type": "array",
+            "title": "Almost"
+          },
+          "left_out_groups": {
+            "items": {
+              "$ref": "#/components/schemas/FoodGroup"
+            },
+            "type": "array",
+            "title": "Left Out Groups"
+          },
+          "left_out_foods": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Left Out Foods"
+          }
+        },
+        "type": "object",
+        "required": [
+          "suits",
+          "almost",
+          "left_out_groups",
+          "left_out_foods"
+        ],
+        "title": "TableAnswer",
+        "description": "Dishes for everyone, then those where a single ingredient is in the way."
+      },
+      "TableDish": {
+        "properties": {
+          "recipe": {
+            "$ref": "#/components/schemas/RecipeSummary"
+          },
+          "unchecked": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Unchecked",
+            "description": "Ingredients to read on their label."
+          },
+          "conflicts": {
+            "items": {
+              "$ref": "#/components/schemas/Conflict"
+            },
+            "type": "array",
+            "title": "Conflicts"
+          }
+        },
+        "type": "object",
+        "required": [
+          "recipe",
+          "unchecked",
+          "conflicts"
+        ],
+        "title": "TableDish",
+        "description": "A dish for the table."
       },
       "Target": {
         "type": "string",
@@ -10479,6 +12377,83 @@
         ],
         "title": "ThreadList",
         "description": "The conversations of the person."
+      },
+      "TimedStep": {
+        "properties": {
+          "dish": {
+            "type": "integer",
+            "title": "Dish"
+          },
+          "step": {
+            "type": "integer",
+            "title": "Step"
+          },
+          "instruction": {
+            "type": "string",
+            "title": "Instruction"
+          },
+          "starts_before": {
+            "type": "integer",
+            "title": "Starts Before",
+            "description": "Seconds between its start and the meal."
+          },
+          "seconds": {
+            "type": "integer",
+            "title": "Seconds"
+          },
+          "hands": {
+            "type": "boolean",
+            "title": "Hands",
+            "description": "False: it cooks or rests by itself."
+          },
+          "estimated": {
+            "type": "boolean",
+            "title": "Estimated",
+            "description": "The recipe gives no time for this step."
+          }
+        },
+        "type": "object",
+        "required": [
+          "dish",
+          "step",
+          "instruction",
+          "starts_before",
+          "seconds",
+          "hands",
+          "estimated"
+        ],
+        "title": "TimedStep",
+        "description": "One step, placed backward from the moment when everything is served."
+      },
+      "Timeline": {
+        "properties": {
+          "recipes": {
+            "items": {
+              "$ref": "#/components/schemas/RecipeSummary"
+            },
+            "type": "array",
+            "title": "Recipes"
+          },
+          "seconds": {
+            "type": "integer",
+            "title": "Seconds"
+          },
+          "steps": {
+            "items": {
+              "$ref": "#/components/schemas/TimedStep"
+            },
+            "type": "array",
+            "title": "Steps"
+          }
+        },
+        "type": "object",
+        "required": [
+          "recipes",
+          "seconds",
+          "steps"
+        ],
+        "title": "Timeline",
+        "description": "Every step of every dish, in the order to do them."
       },
       "TokenItem": {
         "properties": {
@@ -10698,6 +12673,37 @@
         "title": "Translation",
         "description": "What a model wrote. The original always stays the reference."
       },
+      "Trouble": {
+        "properties": {
+          "slug": {
+            "type": "string",
+            "maxLength": 200,
+            "title": "Slug"
+          },
+          "step": {
+            "type": "integer",
+            "maximum": 60.0,
+            "minimum": 1.0,
+            "title": "Step"
+          },
+          "problem": {
+            "type": "string",
+            "maxLength": 500,
+            "minLength": 3,
+            "pattern": "^[^\\x00]*$",
+            "title": "Problem"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "slug",
+          "step",
+          "problem"
+        ],
+        "title": "Trouble",
+        "description": "What goes wrong, and where."
+      },
       "Unread": {
         "properties": {
           "count": {
@@ -10733,6 +12739,30 @@
         "title": "Visibility",
         "description": "Hide a published recipe, or show it again."
       },
+      "WaitingCountry": {
+        "properties": {
+          "code": {
+            "type": "string",
+            "title": "Code"
+          },
+          "name": {
+            "type": "string",
+            "title": "Name"
+          },
+          "count": {
+            "type": "integer",
+            "title": "Count"
+          }
+        },
+        "type": "object",
+        "required": [
+          "code",
+          "name",
+          "count"
+        ],
+        "title": "WaitingCountry",
+        "description": "How many recipes of a country wait."
+      },
       "WaitingList": {
         "properties": {
           "items": {
@@ -10741,11 +12771,25 @@
             },
             "type": "array",
             "title": "Items"
+          },
+          "total": {
+            "type": "integer",
+            "title": "Total",
+            "description": "All that wait, with or without this country."
+          },
+          "countries": {
+            "items": {
+              "$ref": "#/components/schemas/WaitingCountry"
+            },
+            "type": "array",
+            "title": "Countries"
           }
         },
         "type": "object",
         "required": [
-          "items"
+          "items",
+          "total",
+          "countries"
         ],
         "title": "WaitingList",
         "description": "Recipes that wait for a decision, the oldest first."
@@ -10794,6 +12838,10 @@
             "type": "string",
             "format": "date-time",
             "title": "Submitted At"
+          },
+          "card": {
+            "$ref": "#/components/schemas/RecipeSummary",
+            "description": "The recipe as a list would show it."
           }
         },
         "type": "object",
@@ -10804,10 +12852,63 @@
           "origin",
           "author",
           "first_time",
-          "submitted_at"
+          "submitted_at",
+          "card"
         ],
         "title": "WaitingRecipe",
         "description": "A recipe in the queue of the administrators."
+      },
+      "WasteIdea": {
+        "properties": {
+          "day": {
+            "type": "string",
+            "format": "date",
+            "title": "Day"
+          },
+          "match": {
+            "$ref": "#/components/schemas/Match"
+          },
+          "saves": {
+            "items": {
+              "$ref": "#/components/schemas/ExpiringFood"
+            },
+            "type": "array",
+            "title": "Saves"
+          }
+        },
+        "type": "object",
+        "required": [
+          "day",
+          "match",
+          "saves"
+        ],
+        "title": "WasteIdea",
+        "description": "A meal that uses it in time. Nothing is planned until the person agrees."
+      },
+      "WastePlan": {
+        "properties": {
+          "ideas": {
+            "items": {
+              "$ref": "#/components/schemas/WasteIdea"
+            },
+            "type": "array",
+            "title": "Ideas"
+          },
+          "left": {
+            "items": {
+              "$ref": "#/components/schemas/ExpiringFood"
+            },
+            "type": "array",
+            "title": "Left"
+          }
+        },
+        "type": "object",
+        "required": [
+          "ideas",
+          "left"
+        ],
+        "title": "WastePlan",
+        "description": "Meals for the free evenings, and what no recipe could use in time."
       },
       "app__ai__orchestration__reading__SuggestedRecipe": {
         "properties": {

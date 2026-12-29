@@ -14,6 +14,13 @@
   stroke-width: 4;
   outline: none;
   transition: fill var(--duration-feedback);
+  animation: unfold 620ms var(--ease-serve) var(--wait) both;
+}
+
+.map :is(path, circle) {
+  transform-box: fill-box;
+  transform-origin: center;
+  transition: transform 420ms var(--ease-serve);
 }
 
 .empty {
@@ -26,6 +33,21 @@
 
 .map [data-active] {
   fill: var(--color-ink);
+}
+
+/* The country jumps to meet the pointer. */
+.map [data-active] :is(path, circle) {
+  transform: translateY(-14px) scale(1.14);
+}
+
+.map [data-active] circle {
+  transform: scale(2.4);
+}
+
+.plate {
+  inline-size: clamp(4rem, 9vw, 9rem);
+  margin-block-end: var(--space-2);
+  animation: serve 520ms var(--ease-serve) both;
 }
 
 /* Over the South Pacific, where there is nothing to hide. */
@@ -44,6 +66,18 @@
   font-size: var(--text-title);
   font-weight: 400;
   line-height: 1;
+}
+
+@keyframes unfold {
+  from {
+    transform: translateY(-60px) scale(0.9);
+  }
+}
+
+@keyframes serve {
+  from {
+    transform: translateY(2rem) rotate(-120deg) scale(0.3);
+  }
 }
 
 @media (max-width: 52rem) {

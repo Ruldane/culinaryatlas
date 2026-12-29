@@ -1,11 +1,14 @@
 import { accounts } from './accounts';
 import { assistant } from './assistant';
 import { atlas } from './atlas';
+import { basket } from './basket';
 import { common } from './common';
 import { community } from './community';
 import { cooking } from './cooking';
 import { household } from './household';
+import { ideas } from './ideas';
 import { imports } from './imports';
+import { journal } from './journal';
 import { legal } from './legal';
 import { library } from './library';
 import { operations } from './operations';
@@ -33,6 +36,9 @@ export const subjects = [
   security,
   operations,
   legal,
+  basket,
+  ideas,
+  journal,
 ];
 
 /** Every text of the interface. */
@@ -53,4 +59,7 @@ export const texts = {
   ...security,
   ...operations,
   ...legal,
+  ...basket,
+  ...ideas,
+  ...journal,
 };

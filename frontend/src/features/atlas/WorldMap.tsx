@@ -1,10 +1,12 @@
-import type { PointerEvent } from 'react';
+import type { CSSProperties, PointerEvent } from 'react';
 import { Link } from 'react-router';
 
 import { countRecipes, t } from '@/i18n';
 import type { CountryItem } from '@/lib/api';
 
+import { CountryPlate } from './CountryPlate';
 import { useWorld } from './shapes';
+import { useBeacon } from './useBeacon';
 import styles from './WorldMap.module.css';
 
 interface WorldMapProps {
@@ -20,7 +22,12 @@ interface WorldMapProps {
  */
 export function WorldMap({ countries, active, onActiveChange }: WorldMapProps) {
   const world = useWorld();
-  const shown = countries.find(({ code }) => code === active);
+  const cooked = countries.filter(({ recipe_count }) => recipe_count > 0);
+  const lit = useBeacon(
+    cooked.map(({ code }) => code),
+    active !== undefined,
+  );
+  const shown = countries.find(({ code }) => code === (active ?? lit));
 
   function pointOut(event: PointerEvent) {
     const country = (event.target as Element).closest('[data-code]');
@@ -38,7 +45,7 @@ export function WorldMap({ countries, active, onActiveChange }: WorldMapProps) {
         }}
       >
         {world &&
-          countries.map(({ code, recipe_count }) => {
+          countries.map(({ code, recipe_count }, position) => {
             const path = world.countries[code];
             const dot = world.dots[code];
             if (!path && !(dot && recipe_count > 0)) return null;
@@ -49,7 +56,9 @@ export function WorldMap({ countries, active, onActiveChange }: WorldMapProps) {
                 tabIndex={-1}
                 data-code={code}
                 className={recipe_count > 0 ? styles.cooked : styles.empty}
-                data-active={code === active || undefined}
+                data-active={code === shown?.code || undefined}
+                // The world opens like a fan.
+                style={{ '--wait': `${String(position * 4)}ms` } as CSSProperties}
               >
                 {path ? <path d={path} /> : <circle cx={dot?.[0]} cy={dot?.[1]} r="16" />}
               </Link>
@@ -59,6 +68,12 @@ export function WorldMap({ countries, active, onActiveChange }: WorldMapProps) {
       <p className={styles.caption}>
         {shown && (
           <>
+            <CountryPlate
+              key={shown.code}
+              country={shown.code}
+              seed={shown.code}
+              className={styles.plate}
+            />
             <strong>{shown.name}</strong>{' '}
             {shown.recipe_count > 0 ? countRecipes(shown.recipe_count) : t('atlas.none')}
           </>

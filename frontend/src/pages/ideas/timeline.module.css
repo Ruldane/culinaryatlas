@@ -1,0 +1,118 @@
+.page {
+  display: grid;
+  gap: var(--space-5);
+  padding: var(--space-5) var(--page-gutter) var(--space-7);
+}
+
+.page > * {
+  min-inline-size: 0;
+}
+
+.page h1 {
+  margin: 0;
+  font-size: var(--text-hero);
+}
+
+.page p {
+  max-inline-size: 60ch;
+  margin: 0;
+}
+
+/* Each dish keeps its color along the whole plan. */
+.page [data-dish='0'] {
+  --dish: var(--color-accent);
+}
+
+.page [data-dish='1'] {
+  --dish: var(--color-warm);
+}
+
+.page [data-dish='2'] {
+  --dish: var(--color-leaf);
+}
+
+.page [data-dish='3'] {
+  --dish: var(--paint-plum);
+}
+
+.page [data-dish='4'] {
+  --dish: var(--paint-sea);
+}
+
+.dishes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2) var(--space-5);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.dishes li::before {
+  content: '';
+  display: inline-block;
+  inline-size: 0.9em;
+  block-size: 0.9em;
+  margin-inline-end: var(--space-2);
+  border: 2px solid var(--color-ink);
+  border-radius: 50%;
+  background: var(--dish);
+  vertical-align: -0.1em;
+}
+
+.serve {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-3);
+  font-size: var(--text-lead);
+}
+
+.serve input {
+  padding: var(--space-2) var(--space-3);
+  border: 2px solid var(--color-ink);
+  border-radius: var(--radius-control);
+  background: var(--color-surface);
+  color: inherit;
+  font: inherit;
+}
+
+.steps {
+  max-inline-size: 54rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.steps li {
+  display: grid;
+  grid-template-columns: 5rem 1fr;
+  gap: var(--space-4);
+  padding-block: var(--space-3);
+}
+
+.steps li > div {
+  position: relative;
+  min-inline-size: 0;
+  padding-inline-start: var(--space-4);
+  border-inline-start: 0.5rem solid var(--dish);
+}
+
+/* Nobody has to stand there: the band is only dotted. */
+.steps li[data-hands='false'] > div {
+  border-inline-start-style: dotted;
+}
+
+.steps time {
+  font-family: var(--font-display);
+  font-size: var(--text-lead);
+}
+
+.steps small {
+  color: var(--color-muted);
+}
+
+.end p {
+  font-family: var(--font-display);
+  font-size: var(--text-title);
+}

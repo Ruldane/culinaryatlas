@@ -9,6 +9,9 @@ import { StepTimer } from '@/features/cooking/StepTimer';
 import { TimerBar } from '@/features/cooking/TimerBar';
 import { useTimers } from '@/features/cooking/useTimers';
 import { useWakeLock } from '@/features/cooking/useWakeLock';
+import { Rescue } from '@/features/kitchenHelp/Rescue';
+import { ActionPicture } from '@/features/pictures/ActionPicture';
+import { actionOf } from '@/features/pictures/actions';
 import { useReading } from '@/features/reading/useReading';
 import { IngredientList } from '@/features/recipes/IngredientList';
 import { useScale } from '@/features/recipes/scaling';
@@ -75,6 +78,11 @@ function Cooking({ recipe: original }: { recipe: RecipeDetail }) {
                 <span className="visually-hidden">{t('cook.step', { step, count })}</span>
               </h2>
               <p lang={textLanguage}>{current.instruction}</p>
+              <ActionPicture
+                key={step}
+                action={actionOf(current.instruction)}
+                className={styles.scene}
+              />
             </>
           ) : (
             <>
@@ -121,6 +129,7 @@ function Cooking({ recipe: original }: { recipe: RecipeDetail }) {
         lang={current ? textLanguage : language}
         onMove={move}
       />
+      {current && <Rescue slug={recipe.slug} step={step} />}
       <p className={styles.help}>
         {t('cook.keys')} {awake && t('cook.awake')}
       </p>

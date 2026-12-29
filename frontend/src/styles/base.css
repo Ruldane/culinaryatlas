@@ -38,7 +38,10 @@ button,
   color: var(--color-background);
   font: inherit;
   cursor: pointer;
-  transition: opacity var(--duration-feedback);
+  transition:
+    opacity var(--duration-feedback),
+    transform 260ms var(--ease-serve),
+    box-shadow 260ms var(--ease-glide);
 }
 
 .button {
@@ -55,7 +58,20 @@ button.quiet {
 
 button:hover,
 .button:hover {
-  opacity: 0.88;
+  box-shadow: 0 0.35rem 0 rgb(32 54 43 / 22%);
+  transform: translateY(-0.2rem);
+}
+
+/* Under the finger, it goes down like a real key. */
+button:active,
+.button:active {
+  box-shadow: none;
+  transform: translateY(0.1rem) scale(0.97);
+}
+
+button[aria-disabled='true']:is(:hover, :active) {
+  box-shadow: none;
+  transform: none;
 }
 
 .visually-hidden {
@@ -70,6 +86,29 @@ button:hover,
 :focus-visible {
   outline: 3px solid var(--color-accent);
   outline-offset: 3px;
+}
+
+/* What comes into sight rises to its place. It is never faded: it must stay readable. */
+@supports (animation-timeline: view()) {
+  [data-reveal] {
+    animation: rise linear both;
+    animation-range: entry 0% entry 90%;
+    animation-timeline: view();
+  }
+
+  @keyframes rise {
+    from {
+      transform: translateY(4rem) rotate(1.2deg);
+    }
+  }
+}
+
+/* The button of the footer does the same as the setting of the device below. */
+[data-calm] *,
+[data-calm] *::before,
+[data-calm] *::after {
+  animation: none !important;
+  transition: none !important;
 }
 
 @media (prefers-reduced-motion: reduce) {

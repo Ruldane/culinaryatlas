@@ -1,0 +1,105 @@
+.page {
+  display: grid;
+  gap: var(--space-6);
+  padding: var(--space-5) var(--page-gutter) var(--space-7);
+}
+
+.page > * {
+  min-inline-size: 0;
+}
+
+.page h1 {
+  margin: 0;
+  font-size: var(--text-hero);
+}
+
+.page h2 {
+  margin: 0;
+  font-size: var(--text-title);
+  overflow-wrap: anywhere;
+}
+
+.page h2 a {
+  text-decoration: none;
+}
+
+.page p {
+  max-inline-size: 60ch;
+}
+
+.days,
+.buys {
+  display: grid;
+  gap: var(--space-6);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.days > li {
+  display: grid;
+  grid-template-columns: clamp(5rem, 16vw, 10rem) 1fr;
+  gap: var(--space-2) var(--space-5);
+  align-items: center;
+}
+
+.days > li > :last-child {
+  min-inline-size: 0;
+}
+
+.day {
+  grid-column: 1 / -1;
+  margin: 0;
+  border-block-end: 2px solid var(--color-ink);
+  font-weight: 650;
+}
+
+.day::first-letter {
+  text-transform: uppercase;
+}
+
+.plate {
+  inline-size: 100%;
+}
+
+.saves {
+  color: var(--color-accent);
+  font-weight: 650;
+}
+
+.buys {
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 24rem), 1fr));
+}
+
+.buys > li {
+  display: grid;
+  grid-template-columns: 6rem 1fr;
+  gap: var(--space-4);
+  align-items: start;
+}
+
+.buys > li > div {
+  min-inline-size: 0;
+}
+
+.buys h2::first-letter {
+  text-transform: uppercase;
+}
+
+.food {
+  display: grid;
+  place-items: center;
+  block-size: 6rem;
+  border: 2px solid var(--color-ink);
+  border-radius: 50%;
+  background: var(--color-warm);
+}
+
+.food svg {
+  inline-size: 3.6rem;
+  transition: transform 420ms var(--ease-serve);
+}
+
+.buys > li:hover .food svg {
+  transform: translateY(-1rem) rotate(-14deg) scale(1.3);
+}

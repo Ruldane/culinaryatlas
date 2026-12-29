@@ -26,9 +26,26 @@
   overflow-wrap: anywhere;
 }
 
-.list input:checked + label {
+.list input:checked ~ label {
   color: var(--color-muted);
   text-decoration: line-through;
+}
+
+.drawing {
+  flex: none;
+  align-self: center;
+  inline-size: 2rem;
+  block-size: 2rem;
+  transition: transform 320ms var(--ease-serve);
+}
+
+.list li:hover .drawing {
+  transform: rotate(-14deg) scale(1.25);
+}
+
+/* The drawing has gone into the bowl. */
+.list input:checked + .drawing {
+  transform: translateY(1.5rem) scale(0);
 }
 
 .section {

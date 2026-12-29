@@ -2,8 +2,8 @@ import { useState } from 'react';
 
 import { Field } from '@/components/forms/Field';
 import { Form } from '@/components/forms/Form';
-import { FormPage } from '@/components/forms/FormPage';
 import { Notice } from '@/components/ui/Notice';
+import { WelcomePage } from '@/features/accounts/WelcomePage';
 import { t } from '@/i18n';
 import { dataOf, requestRecovery, requestVerification } from '@/lib/api';
 
@@ -18,7 +18,7 @@ export function EmailRequestPage({ kind }: { kind: keyof typeof REQUESTS }) {
     );
   }
   return (
-    <FormPage title={t(`${kind}.title`)} text={t(`${kind}.text`)}>
+    <WelcomePage title={t(`${kind}.title`)} text={t(`${kind}.text`)}>
       <Form
         submitLabel={t('recover.submit')}
         onSubmit={async ({ email = '' }) => {
@@ -34,6 +34,6 @@ export function EmailRequestPage({ kind }: { kind: keyof typeof REQUESTS }) {
           required
         />
       </Form>
-    </FormPage>
+    </WelcomePage>
   );
 }

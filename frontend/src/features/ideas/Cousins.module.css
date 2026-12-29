@@ -1,0 +1,57 @@
+.cousins {
+  padding: var(--space-6) var(--page-gutter);
+}
+
+.cousins > h2 {
+  margin: 0;
+  font-size: var(--text-title);
+}
+
+.cousins ul {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 14rem), 1fr));
+  gap: var(--space-5);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.cousins li {
+  position: relative;
+  display: grid;
+  align-content: start;
+  gap: var(--space-1);
+  min-inline-size: 0;
+}
+
+.plate {
+  inline-size: min(100%, 12rem);
+  transition: transform 420ms var(--ease-serve);
+}
+
+.cousins li:hover .plate {
+  transform: rotate(-14deg) scale(1.06);
+}
+
+.cousins h3 {
+  margin: 0;
+  font-size: var(--text-lead);
+  overflow-wrap: anywhere;
+}
+
+.cousins h3 a {
+  text-decoration: none;
+}
+
+/* The whole card leads to the recipe. */
+.cousins h3 a::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+}
+
+.cousins small,
+.cousins li p {
+  margin: 0;
+  color: var(--color-muted);
+}

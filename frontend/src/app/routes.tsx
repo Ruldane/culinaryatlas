@@ -1,4 +1,4 @@
-import type { RouteObject } from 'react-router';
+import { Navigate, type RouteObject } from 'react-router';
 
 import { AccountPage } from '@/pages/accounts/AccountPage';
 import { CookPage } from '@/pages/accounts/CookPage';
@@ -22,9 +22,17 @@ import { CommunityPage } from '@/pages/community/CommunityPage';
 import { DecisionsPage } from '@/pages/community/DecisionsPage';
 import { FeedPage } from '@/pages/community/FeedPage';
 import { NewsPage } from '@/pages/community/NewsPage';
+import { BasketPage } from '@/pages/basket/BasketPage';
 import { HomePage } from '@/pages/HomePage';
 import { MatchPage } from '@/pages/household/MatchPage';
 import { PreferencesPage } from '@/pages/household/PreferencesPage';
+import { NextBuysPage } from '@/pages/ideas/NextBuysPage';
+import { TablePage } from '@/pages/ideas/TablePage';
+import { TimelinePage } from '@/pages/ideas/TimelinePage';
+import { WastePage } from '@/pages/ideas/WastePage';
+import { FamilyPage } from '@/pages/journal/FamilyPage';
+import { JournalPage } from '@/pages/journal/JournalPage';
+import { PassportPage } from '@/pages/journal/PassportPage';
 import { KitchenPage } from '@/pages/KitchenPage';
 import { PrivacyPage, RulesPage } from '@/pages/legal/LegalPages';
 import { CollectionPage } from '@/pages/library/CollectionPage';
@@ -59,6 +67,7 @@ export const routes: RouteObject[] = [
       { path: '/recipes', element: <RecipesPage /> },
       { path: '/recipes/:slug', element: <RecipePage /> },
       { path: '/sign-in', element: <SignInPage /> },
+      { path: '/login', element: <Navigate to="/sign-in" replace /> },
       { path: '/register', element: <RegisterPage /> },
       { path: '/verify-email', element: <EmailLinkPage key="verify" kind="verify" /> },
       { path: '/reset-password', element: <EmailLinkPage key="reset" kind="reset" /> },
@@ -85,6 +94,14 @@ export const routes: RouteObject[] = [
       { path: '/shopping', element: <ShoppingPage /> },
       { path: '/shopping/:id', element: <ShoppingListPage key="list" /> },
       { path: '/discover', element: <DiscoverPage /> },
+      { path: '/basket', element: <BasketPage /> },
+      { path: '/waste', element: <WastePage /> },
+      { path: '/next-buys', element: <NextBuysPage /> },
+      { path: '/table', element: <TablePage /> },
+      { path: '/timeline', element: <TimelinePage /> },
+      { path: '/journal', element: <JournalPage /> },
+      { path: '/passport', element: <PassportPage /> },
+      { path: '/family', element: <FamilyPage /> },
       { path: '/preferences', element: <PreferencesPage /> },
       { path: '/saved', element: <SavedPage /> },
       { path: '/saved/:id', element: <CollectionPage /> },

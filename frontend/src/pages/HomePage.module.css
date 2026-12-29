@@ -18,8 +18,8 @@
 
 .plate {
   justify-self: end;
-  inline-size: min(76vw, 24rem);
-  margin-inline-end: calc(var(--page-gutter) * -0.5);
+  inline-size: min(68vw, 24rem);
+  margin-block-start: var(--space-4);
 }
 
 .title {
@@ -87,8 +87,14 @@
   color: var(--color-accent);
 }
 
+.countries a {
+  display: inline-block;
+  transition: transform 320ms var(--ease-serve);
+}
+
 .countries a:hover {
   text-decoration: underline;
+  transform: translateY(-0.3rem) rotate(-3deg) scale(1.08);
 }
 
 @media (min-width: 52rem) {
@@ -106,8 +112,7 @@
     grid-area: 1 / 8 / 2 / 13;
     justify-self: stretch;
     inline-size: auto;
-    max-inline-size: 44rem;
-    margin-inline-end: calc(var(--page-gutter) * -1.5);
+    max-inline-size: 40rem;
   }
 
   .hero::before {

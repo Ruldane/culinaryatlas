@@ -18,7 +18,7 @@ export const accounts: Record<keyof typeof en, string> = {
   'field.biography.invalid': 'Restez sous 500 caractères.',
 
   'signIn.title': 'Se connecter',
-  'signIn.text': 'L’inscription se fait sur invitation pour le moment.',
+  'signIn.text': 'Votre table est mise. L’inscription se fait sur invitation pour le moment.',
   'signIn.submit': 'Se connecter',
   'signIn.forgotten': 'J’ai oublié mon mot de passe',
   'signIn.resend': 'Renvoyer l’e-mail de confirmation',

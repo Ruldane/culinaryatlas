@@ -1,0 +1,179 @@
+.hero {
+  --field: var(--color-warm);
+
+  position: relative;
+  display: grid;
+  gap: var(--space-6);
+  padding: var(--space-4) var(--page-gutter) var(--space-6);
+}
+
+.hero[data-mood='tomato'] {
+  --field: #f0a48b;
+}
+
+.hero[data-mood='herb'] {
+  --field: #bed097;
+}
+
+.hero[data-mood='sea'] {
+  --field: #a9d0d6;
+}
+
+.hero[data-mood='rose'] {
+  --field: #f4bcae;
+}
+
+.hero[data-mood='cream'] {
+  --field: #f3dda9;
+}
+
+.hero[data-mood='cocoa'] {
+  --field: #dfb68d;
+}
+
+.hero[data-mood='plum'] {
+  --field: #d7b3c8;
+}
+
+/* The color of the dish rises behind the plate, up to the edges of the window. */
+.field {
+  position: absolute;
+  z-index: -1;
+  inset: -8rem 0 auto 30%;
+  block-size: calc(8rem + 88vw);
+  overflow: hidden;
+  border-end-start-radius: 40vw;
+  background: var(--field);
+  animation: pour 900ms var(--ease-glide) both;
+}
+
+.field svg {
+  position: absolute;
+  inset: 0;
+  inline-size: 100%;
+  block-size: 100%;
+  fill: none;
+  opacity: 0.35;
+  stroke: var(--color-surface);
+  stroke-linejoin: round;
+  stroke-width: 16;
+}
+
+.field path {
+  stroke-dasharray: 9000;
+  animation: draw 3.5s ease-out both;
+}
+
+.words {
+  display: grid;
+  align-content: start;
+  gap: var(--space-4);
+  min-inline-size: 0;
+}
+
+.words h1 {
+  max-inline-size: 13ch;
+  margin: 0;
+  font-size: var(--text-hero);
+  line-height: 0.95;
+  overflow-wrap: break-word;
+}
+
+.words :global(a.button) {
+  justify-self: start;
+  min-block-size: 3.5rem;
+  padding-inline: var(--space-5);
+  font-size: var(--text-lead);
+}
+
+.places {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+  margin: 0;
+}
+
+/* Luggage labels: where the dish comes from. */
+.places > * {
+  padding: var(--space-1) var(--space-3);
+  border: 2px solid var(--color-ink);
+  border-radius: 2em;
+  background: var(--color-surface);
+  text-decoration: none;
+  transition: transform 260ms var(--ease-serve);
+}
+
+.places a {
+  background: var(--color-ink);
+  color: var(--color-surface);
+}
+
+.places a:hover {
+  transform: rotate(-4deg) scale(1.08);
+}
+
+.description {
+  max-inline-size: 40ch;
+  margin: 0;
+  font-size: var(--text-lead);
+}
+
+.orbit {
+  grid-row: 1;
+  justify-self: end;
+  align-self: center;
+  inline-size: min(72vw, 24rem);
+  margin-block: var(--space-4);
+}
+
+.plate {
+  inline-size: 100%;
+  filter: drop-shadow(0 1.6rem 1.4rem rgb(32 54 43 / 28%));
+}
+
+@media (min-width: 52rem) {
+  .hero {
+    grid-template-columns: 7fr 5fr;
+    align-items: center;
+    min-block-size: min(46rem, 86vb);
+    padding-block-end: var(--space-7);
+  }
+
+  .field {
+    inset: -8rem 0 0 56%;
+    block-size: auto;
+    border-end-start-radius: 16rem;
+  }
+
+  .orbit {
+    grid-row: auto;
+    inline-size: min(38vw, 36rem);
+  }
+}
+
+@keyframes pour {
+  from {
+    transform: translateY(-100%);
+  }
+}
+
+@keyframes draw {
+  from {
+    stroke-dashoffset: 9000;
+  }
+}
+
+/* The plate rolls away as the reader goes down to the ingredients. */
+@supports (animation-timeline: scroll()) {
+  .plate {
+    animation: roll linear both;
+    animation-range: 0 90vh;
+    animation-timeline: scroll();
+  }
+
+  @keyframes roll {
+    to {
+      transform: rotate(75deg);
+    }
+  }
+}

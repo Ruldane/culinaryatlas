@@ -1,5 +1,5 @@
 import { useMutation, useQuery, useQueryClient } from '@tanstack/react-query';
-import { useNavigate, useParams } from 'react-router';
+import { Link, useNavigate, useParams, useSearchParams } from 'react-router';
 
 import { Field } from '@/components/forms/Field';
 import { Form } from '@/components/forms/Form';
@@ -10,7 +10,7 @@ import { Waiting } from '@/components/ui/Waiting';
 import { RequireUser } from '@/features/accounts/RequireUser';
 import { RecipeArticle } from '@/features/recipes/RecipeArticle';
 import { t } from '@/i18n';
-import { approveRecipe, dataOf, getReview, returnRecipe } from '@/lib/api';
+import { approveRecipe, dataOf, getReview, listReviews, returnRecipe } from '@/lib/api';
 
 import styles from './ReviewPage.module.css';
 
@@ -21,6 +21,8 @@ export function ReviewPage() {
 /** Read a waiting recipe as readers would, then decide. */
 function Review() {
   const { id = '' } = useParams();
+  const country = useSearchParams()[0].get('country') ?? undefined;
+  const search = country ? `?country=${country}` : '';
   const queries = useQueryClient();
   const navigate = useNavigate();
   const { data: review, error } = useQuery({
@@ -37,7 +39,9 @@ function Review() {
       else await dataOf(returnRecipe({ path, body: { version_id, note } }));
     },
     onSuccess: async () => {
-      await navigate('/admin/reviews');
+      // The next one opens by itself: many recipes can wait at once.
+      const { items } = await dataOf(listReviews({ query: { country } }));
+      await navigate(`/admin/reviews${items[0] ? `/${items[0].id}` : ''}${search}`);
       await queries.invalidateQueries();
     },
   });
@@ -47,7 +51,10 @@ function Review() {
   return (
     <>
       <PageTitle>{t('review.title', { title: review.title })}</PageTitle>
-      <RecipeArticle recipe={review.recipe} />
+      <p className={styles.back}>
+        <Link to={`/admin/reviews${search}`}>{t('review.back')}</Link>
+      </p>
+      <RecipeArticle key={review.id} recipe={review.recipe} />
       <aside className={styles.decision} aria-labelledby="decision-title">
         <h2 id="decision-title">{t('review.decide')}</h2>
         <div>

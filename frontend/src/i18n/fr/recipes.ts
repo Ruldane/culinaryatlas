@@ -19,6 +19,8 @@ export const recipes: Record<keyof typeof en, string> = {
   'recipe.origin.imported': 'Importée de {source}',
   'recipe.ingredients': 'Ingrédients',
   'recipe.unscaled': 'Les lignes sans quantité ne changent pas : fiez-vous à votre goût.',
+  'recipe.bowl': '{ready} sur {total} sur le plan de travail',
+  'recipe.bowl.full': 'Tout est prêt. En cuisine !',
   'recipe.method': 'Préparation',
   'recipe.credits': 'Crédits',
   'recipe.credits.by': 'Par {attribution}, sous la licence',

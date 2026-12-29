@@ -13,6 +13,20 @@
   --color-border: #e2d9cb;
   --color-control-border: #7d8a80;
 
+  /* Paints of the food drawings. Never for text. */
+  --paint-tomato: #cf4d2f;
+  --paint-orange: #e58a35;
+  --paint-lemon: #f0c944;
+  --paint-cream: #f8e8c4;
+  --paint-white: #fffdf8;
+  --paint-leaf: #6d8a45;
+  --paint-sprout: #a9c27d;
+  --paint-sea: #8fbcc4;
+  --paint-rose: #efa694;
+  --paint-plum: #7b4263;
+  --paint-cocoa: #8f5c39;
+  --paint-toast: #d49a5b;
+
   --font-display: 'Caprasimo', Georgia, serif;
   --font-body: 'Hanken Grotesk Variable', 'Segoe UI', sans-serif;
   --text-small: 0.9375rem;
@@ -32,4 +46,7 @@
 
   --radius-control: 0.4rem;
   --duration-feedback: 180ms;
+  /* A plate that is put down: fast, then a small bounce. */
+  --ease-serve: cubic-bezier(0.3, 1.5, 0.5, 1);
+  --ease-glide: cubic-bezier(0.2, 0.8, 0.2, 1);
 }

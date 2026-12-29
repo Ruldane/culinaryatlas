@@ -1,23 +1,23 @@
 import type { ReactNode } from 'react';
 
 import { usePreferences } from '@/features/household/usePreferences';
-import { language, nameCountry, t } from '@/i18n';
+import { moodOf } from '@/features/pictures/pictureOf';
+import { t } from '@/i18n';
 import type { RecipeDetail } from '@/lib/api';
 
 import { Contains } from './Contains';
 import { IngredientList } from './IngredientList';
-import { Credits, OriginLabel } from './Provenance';
-import { formatDuration } from './quantity';
+import { MethodSteps } from './MethodSteps';
+import { Credits } from './Provenance';
 import styles from './RecipeArticle.module.css';
-import { RecipeFacts } from './RecipeFacts';
-import { RecipePlate } from './RecipePlate';
+import { RecipeHero } from './RecipeHero';
 import { ScaleControl } from './ScaleControl';
 import { useScale } from './scaling';
 
 interface RecipeArticleProps {
   recipe: RecipeDetail;
-  /** What the reader can do. It receives the part of the address that holds the servings. */
-  actions?: (search: string) => ReactNode;
+  /** What the reader can do, with the chosen servings and the part of the address for them. */
+  actions?: (choice: { search: string; servings: number | null }) => ReactNode;
   /** The choice of measures, when there is one. */
   measures?: ReactNode;
   /** The language of the recipe itself, when it is not the one of the page. */
@@ -28,25 +28,12 @@ interface RecipeArticleProps {
 export function RecipeArticle({ recipe, actions, measures, lang }: RecipeArticleProps) {
   const { servings, factor, search, setScale } = useScale(recipe.servings);
   const { data: preferences } = usePreferences();
+  const mood = moodOf(recipe.ingredients.map(({ name }) => name));
   return (
-    <article className={styles.recipe}>
-      <header className={styles.hero}>
-        <div className={styles.words}>
-          <h1 lang={lang}>{recipe.title || t('studio.untitled')}</h1>
-          <p className={styles.places}>
-            {[...recipe.countries.map(nameCountry), ...recipe.terms.map(({ name }) => name)].join(
-              ', ',
-            )}
-          </p>
-          <p lang={lang} className={styles.description}>
-            {recipe.description}
-          </p>
-          <RecipeFacts recipe={recipe} />
-          <OriginLabel recipe={recipe} />
-          {actions?.(search)}
-        </div>
-        <RecipePlate recipe={recipe} size="large" className={styles.plate} />
-      </header>
+    <article>
+      <RecipeHero recipe={recipe} mood={mood} lang={lang}>
+        {actions?.({ search, servings })}
+      </RecipeHero>
       <div className={styles.body}>
         <section className={styles.ingredients} aria-labelledby="ingredients-title">
           <h2 id="ingredients-title">{t('recipe.ingredients')}</h2>
@@ -58,23 +45,12 @@ export function RecipeArticle({ recipe, actions, measures, lang }: RecipeArticle
             onChange={setScale}
           />
           {measures}
-          <IngredientList lang={lang} items={recipe.ingredients} factor={factor} />
+          <IngredientList lang={lang} items={recipe.ingredients} factor={factor} bowl />
           <Contains recipe={recipe} />
         </section>
         <section aria-labelledby="method-title">
           <h2 id="method-title">{t('recipe.method')}</h2>
-          <ol lang={lang} className={styles.method}>
-            {recipe.steps.map((step, position) => (
-              <li key={`${String(position)} ${step.instruction}`}>
-                <p>{step.instruction}</p>
-                {step.duration_seconds !== null && (
-                  <small lang={language}>
-                    {t('timer.set', { time: formatDuration(step.duration_seconds) })}
-                  </small>
-                )}
-              </li>
-            ))}
-          </ol>
+          <MethodSteps steps={recipe.steps} lang={lang} />
         </section>
       </div>
       <Credits recipe={recipe} />

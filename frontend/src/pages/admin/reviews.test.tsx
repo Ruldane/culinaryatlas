@@ -4,7 +4,7 @@ import { http, HttpResponse } from 'msw';
 import { expect, test } from 'vitest';
 
 import type { ReviewPage } from '@/lib/api';
-import { tagine } from '@/test/recipes';
+import { tagine, tagineSummary } from '@/test/recipes';
 import { renderApp } from '@/test/render';
 import { ada, refusal, server, signedInAs } from '@/test/server';
 
@@ -17,6 +17,7 @@ const waiting: ReviewPage = {
   first_time: true,
   submitted_at: '2026-01-02T10:00:00Z',
   recipe: tagine,
+  card: tagineSummary,
 };
 
 function openReviews() {
@@ -24,7 +25,18 @@ function openReviews() {
   const decisions: unknown[] = [];
   let items = [waiting];
   server.use(
-    http.get('*/api/v1/admin/reviews', () => HttpResponse.json({ items })),
+    http.get('*/api/v1/admin/reviews', () =>
+      HttpResponse.json({
+        items,
+        total: items.length,
+        countries: [{ code: 'MA', name: 'Morocco', count: 1 }],
+      }),
+    ),
+    http.post('*/api/v1/admin/reviews/approve', async ({ request }) => {
+      decisions.push(['all', await request.json()]);
+      items = [];
+      return HttpResponse.json({ approved: 1, left: [] });
+    }),
     http.get('*/api/v1/admin/recipes/hidden', () => HttpResponse.json({ items: [] })),
     http.get('*/api/v1/admin/reviews/r1', () => HttpResponse.json(waiting)),
     http.post('*/api/v1/admin/reviews/r1/:decision', async ({ request, params }) => {
@@ -46,6 +58,19 @@ test('an administrator reads a recipe, then publishes what was read', async () =
 
   expect(await screen.findByText('Nothing is waiting.')).toBeInTheDocument();
   expect(decisions).toEqual([['approve', { version_id: 'v1' }]]);
+});
+
+test('all that is shown can be published, after one question', async () => {
+  const decisions = openReviews();
+  renderApp('/admin/reviews');
+
+  await userEvent.selectOptions(await screen.findByLabelText('Country'), 'Morocco (1)');
+  await userEvent.click(await screen.findByRole('button', { name: 'Approve the 1 shown' }));
+  expect(decisions).toEqual([]);
+  await userEvent.click(screen.getByRole('button', { name: 'Publish them' }));
+
+  expect(await screen.findByText('Nothing is waiting.')).toBeInTheDocument();
+  expect(decisions).toEqual([['all', { recipes: [{ id: 'r1', version_id: 'v1' }] }]]);
 });
 
 test('a recipe goes back with its reason', async () => {

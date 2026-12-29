@@ -2,9 +2,9 @@ import { useState } from 'react';
 
 import { Field } from '@/components/forms/Field';
 import { Form } from '@/components/forms/Form';
-import { FormPage } from '@/components/forms/FormPage';
 import { Notice } from '@/components/ui/Notice';
 import { useLinkToken } from '@/features/accounts/useLinkToken';
+import { WelcomePage } from '@/features/accounts/WelcomePage';
 import { t } from '@/i18n';
 import { dataOf, register } from '@/lib/api';
 
@@ -21,7 +21,7 @@ export function RegisterPage() {
     );
   }
   return (
-    <FormPage title={t('register.title')} text={t('register.text')}>
+    <WelcomePage title={t('register.title')} text={t('register.text')}>
       <Form
         submitLabel={t('register.submit')}
         onSubmit={async ({ email = '', password = '', handle = '', display_name = '' }) => {
@@ -63,6 +63,6 @@ export function RegisterPage() {
           required
         />
       </Form>
-    </FormPage>
+    </WelcomePage>
   );
 }

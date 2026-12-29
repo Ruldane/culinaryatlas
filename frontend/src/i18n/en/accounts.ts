@@ -16,7 +16,7 @@ export const accounts = {
   'field.biography.invalid': 'Keep it under 500 characters.',
 
   'signIn.title': 'Sign in',
-  'signIn.text': 'Registration is by invitation for now.',
+  'signIn.text': 'Your table is laid. Registration is by invitation for now.',
   'signIn.submit': 'Sign in',
   'signIn.forgotten': 'I forgot my password',
   'signIn.resend': 'Send the confirmation email again',

@@ -1,0 +1,49 @@
+.parade {
+  display: flex;
+  inline-size: 100%;
+  overflow: hidden;
+  padding-block: 1.6rem 0;
+  border-block-end: 3px solid var(--color-ink);
+}
+
+/* Two equal groups: when the first has left, the second stands in its place. */
+.group {
+  display: flex;
+  flex: none;
+  justify-content: space-around;
+  min-inline-size: max(100%, 70rem);
+  animation: walk 80s linear infinite;
+}
+
+.walker {
+  flex: none;
+  inline-size: 2.6rem;
+  margin-block-end: -0.2rem;
+  transform-origin: 50% 100%;
+  animation: hop 1.1s ease-in-out infinite;
+}
+
+.walker:nth-child(2n) {
+  animation-delay: -0.4s;
+}
+
+.walker:nth-child(3n) {
+  animation-delay: -0.75s;
+}
+
+@keyframes walk {
+  to {
+    transform: translateX(-100%);
+  }
+}
+
+@keyframes hop {
+  0%,
+  100% {
+    transform: rotate(-7deg);
+  }
+
+  50% {
+    transform: translateY(-0.5rem) rotate(7deg);
+  }
+}

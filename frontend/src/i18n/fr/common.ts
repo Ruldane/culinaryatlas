@@ -4,6 +4,7 @@ export const common: Record<keyof typeof en, string> = {
   'app.name': 'Culinary Atlas',
   'app.skipToContent': 'Aller au contenu',
   'app.workingTitle': 'Culinary Atlas est un titre provisoire.',
+  'app.calm': 'Calmer la page : plus rien ne bouge',
   'app.loading': 'Chargement…',
   'nav.label': 'Menu principal',
   'nav.signIn': 'Se connecter',

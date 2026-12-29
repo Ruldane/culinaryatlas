@@ -18,6 +18,8 @@ export const recipes = {
   'recipe.origin.imported': 'Imported from {source}',
   'recipe.ingredients': 'Ingredients',
   'recipe.unscaled': 'Lines without a quantity stay as they are: go by taste.',
+  'recipe.bowl': '{ready} of {total} on the counter',
+  'recipe.bowl.full': 'Everything is ready. Let’s cook!',
   'recipe.method': 'Method',
   'recipe.credits': 'Credits',
   'recipe.credits.by': 'By {attribution}, under the license',

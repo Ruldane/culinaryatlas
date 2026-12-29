@@ -4,7 +4,10 @@ import { describeProblem } from '@/components/forms/problems';
 import { Notice } from '@/components/ui/Notice';
 import { PageTitle } from '@/components/ui/PageTitle';
 import { Waiting } from '@/components/ui/Waiting';
+import { PushToBasket } from '@/features/basket/PushToBasket';
 import { Comments } from '@/features/community/Comments';
+import { Cousins } from '@/features/ideas/Cousins';
+import { CookedIt } from '@/features/journal/CookedIt';
 import { KeepRecipe } from '@/features/library/KeepRecipe';
 import { PlanRecipe } from '@/features/planning/PlanRecipe';
 import { MeasureChoice } from '@/features/reading/MeasureChoice';
@@ -37,18 +40,24 @@ function Reader({ recipe: original }: { recipe: RecipeDetail }) {
         recipe={recipe}
         lang={textLanguage}
         measures={<MeasureChoice measures={measures} />}
-        actions={(search) => (
+        actions={({ search, servings }) => (
           <>
             <TranslationNote reading={reading} />
             <Link className="button" to={{ pathname: `/recipes/${recipe.slug}/cook`, search }}>
               {t('cook.start')}
             </Link>
+            <PushToBasket
+              item={{ slug: recipe.slug, title: recipe.title, servings }}
+              foods={original.ingredients.map(({ name }) => name)}
+            />
             <KeepRecipe slug={recipe.slug} />
+            <CookedIt slug={recipe.slug} />
             <PlanRecipe recipe={recipe} />
             <Link to={`/assistant?recipe=${recipe.slug}`}>{t('assistant.adapt')}</Link>
           </>
         )}
       />
+      <Cousins slug={recipe.slug} />
       <Comments slug={recipe.slug} />
       <RecipeTools recipe={original} />
     </>

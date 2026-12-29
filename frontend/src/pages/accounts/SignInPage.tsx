@@ -3,10 +3,10 @@ import { Link, useLocation, useNavigate } from 'react-router';
 
 import { Field } from '@/components/forms/Field';
 import { Form } from '@/components/forms/Form';
-import { FormPage } from '@/components/forms/FormPage';
 import { focusOnShow } from '@/components/ui/focus';
 import { CodeField } from '@/features/accounts/CodeField';
 import { useSignIn } from '@/features/accounts/useSession';
+import { WelcomePage } from '@/features/accounts/WelcomePage';
 import { t } from '@/i18n';
 import { ApiFailure } from '@/lib/api';
 
@@ -23,7 +23,7 @@ export function SignInPage() {
   const state = useLocation().state as { from?: string } | null;
 
   return (
-    <FormPage
+    <WelcomePage
       title={t('signIn.title')}
       text={t('signIn.text')}
       aside={
@@ -67,6 +67,6 @@ export function SignInPage() {
         />
         {needsCode && <CodeField hint={t('signIn.code')} ref={focusOnShow} />}
       </Form>
-    </FormPage>
+    </WelcomePage>
   );
 }

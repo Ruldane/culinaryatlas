@@ -8,10 +8,12 @@ import { createRoot } from 'react-dom/client';
 import { createBrowserRouter } from 'react-router';
 
 import { loadTexts } from '@/i18n';
+import { startCalm } from '@/lib/calm';
 
 const root = document.getElementById('root');
 if (!root) throw new Error('index.html must contain an element with the id "root"');
 
+startCalm();
 // The pages read some texts while they load, so the language comes first.
 await loadTexts();
 const [{ App }, { routes }] = await Promise.all([import('@/app/App'), import('@/app/routes')]);

@@ -1,6 +1,8 @@
 import type { ReactNode } from 'react';
 import { Link } from 'react-router';
 
+import { PushToBasket } from '@/features/basket/PushToBasket';
+import { leavePlate } from '@/features/pictures/plateFlight';
 import { nameCountry, t } from '@/i18n';
 import type { RecipeSummary } from '@/lib/api';
 
@@ -17,18 +19,27 @@ interface RecipeRowsProps {
 }
 
 /** Recipes as the lines of a menu. */
-export function RecipeRows({ recipes, heading: Heading = 'h3', action }: RecipeRowsProps) {
+export function RecipeRows(props: RecipeRowsProps) {
+  const { recipes, heading: Heading = 'h3', action } = props;
   return (
     <ul className={styles.rows}>
       {recipes.map((recipe) => (
-        <li key={recipe.slug}>
+        <li key={recipe.slug} data-reveal="">
           <RecipePlate recipe={recipe} size="small" className={styles.plate} />
           <div className={styles.words}>
             <Heading>
-              <Link to={`/recipes/${recipe.slug}`}>{recipe.title}</Link>
+              <Link
+                to={`/recipes/${recipe.slug}`}
+                onClick={({ currentTarget }) => {
+                  leavePlate(recipe.slug, currentTarget.closest('li')?.querySelector('svg'));
+                }}
+              >
+                {recipe.title}
+              </Link>
             </Heading>
             <p>{recipe.description}</p>
             {action?.(recipe)}
+            <PushToBasket small item={{ slug: recipe.slug, title: recipe.title, servings: null }} />
           </div>
           <p className={styles.facts}>
             <span>{recipe.countries.map(nameCountry).join(', ')}</span>

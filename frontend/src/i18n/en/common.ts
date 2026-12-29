@@ -3,6 +3,7 @@ export const common = {
   'app.name': 'Culinary Atlas',
   'app.skipToContent': 'Skip to content',
   'app.workingTitle': 'Culinary Atlas is a working title.',
+  'app.calm': 'Calm the page: nothing moves',
   'app.loading': 'Loading…',
   'nav.label': 'Main',
   'nav.signIn': 'Sign in',

@@ -163,3 +163,7 @@
     align-items: start;
   }
 }
+
+.scene {
+  inline-size: clamp(5rem, 14vw, 11rem);
+}

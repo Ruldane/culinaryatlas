@@ -211,3 +211,16 @@ test('the public page shows a person, or says that nobody has this name', async 
   renderApp('/cooks/nobody');
   expect(await screen.findByText('Nobody by that name')).toBeInTheDocument();
 });
+
+test('the cover of the welcome table looks away from a password', async () => {
+  const { container } = renderApp('/login');
+  const password = await screen.findByLabelText('Password');
+  const scene = () => container.querySelector('[data-secret]');
+  await userEvent.type(screen.getByLabelText('Email address'), 'ada@example.com');
+  expect(container.querySelectorAll('[data-served="true"]')).toHaveLength(5);
+  expect(scene()).toHaveAttribute('data-secret', 'false');
+
+  await userEvent.click(password);
+
+  expect(scene()).toHaveAttribute('data-secret', 'true');
+});

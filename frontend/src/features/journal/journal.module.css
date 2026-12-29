@@ -1,0 +1,23 @@
+.cooked p {
+  margin: 0;
+}
+
+.cooked summary {
+  cursor: pointer;
+  font-weight: 650;
+}
+
+.cooked form {
+  margin-block: var(--space-4);
+}
+
+/* A note pinned beside the recipe. */
+.before {
+  max-inline-size: 40ch;
+  margin-block-end: var(--space-3);
+  padding: var(--space-3) var(--space-4);
+  background: var(--color-surface);
+  box-shadow: 0 0.6rem 1.2rem -0.8rem rgb(32 54 43 / 50%);
+  transform: rotate(-1deg);
+  overflow-wrap: anywhere;
+}

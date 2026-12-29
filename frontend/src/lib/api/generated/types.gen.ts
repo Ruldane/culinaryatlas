@@ -44,6 +44,13 @@ export type ActionItem = {
 };
 
 /**
+ * Aisle
+ *
+ * The parts of a shop, in the order of a usual walk.
+ */
+export type Aisle = 'produce' | 'bakery' | 'meat' | 'fish' | 'dairy' | 'pantry' | 'spices' | 'drinks' | 'other';
+
+/**
  * AppealAnswer
  *
  * Whether the author was right.
@@ -128,6 +135,133 @@ export type AuthorName = {
      * Display Name
      */
     display_name: string;
+};
+
+/**
+ * Basket
+ *
+ * What the person pushed in, in order.
+ */
+export type Basket = {
+    /**
+     * Recipes
+     */
+    recipes: Array<BasketRecipe>;
+    /**
+     * Use Pantry
+     *
+     * Take away what the pantry of the person has.
+     */
+    use_pantry?: boolean;
+};
+
+/**
+ * BasketAnswer
+ *
+ * The dishes, and the lines in the order of the shop.
+ */
+export type BasketAnswer = {
+    /**
+     * Dishes
+     */
+    dishes: Array<BasketDish>;
+    /**
+     * Lines
+     */
+    lines: Array<BasketLine>;
+    /**
+     * Gone
+     *
+     * Recipes that are no longer public.
+     */
+    gone: Array<string>;
+};
+
+/**
+ * BasketDish
+ *
+ * A recipe of the basket, as the list names it.
+ */
+export type BasketDish = {
+    /**
+     * Slug
+     */
+    slug: string;
+    /**
+     * Title
+     */
+    title: string;
+    /**
+     * Servings
+     */
+    servings: number | null;
+};
+
+/**
+ * BasketLine
+ *
+ * One thing to buy.
+ */
+export type BasketLine = {
+    /**
+     * Name
+     */
+    name: string;
+    /**
+     * Quantity
+     */
+    quantity: string | null;
+    /**
+     * Unit
+     */
+    unit: string | null;
+    /**
+     * Sources
+     */
+    sources: Array<string>;
+    /**
+     * Probably there already: to check, not to buy.
+     */
+    at_home: AtHome | null;
+    aisle: Aisle;
+};
+
+/**
+ * BasketList
+ *
+ * A basket to keep as a shopping list.
+ */
+export type BasketList = {
+    /**
+     * Recipes
+     */
+    recipes: Array<BasketRecipe>;
+    /**
+     * Use Pantry
+     *
+     * Take away what the pantry of the person has.
+     */
+    use_pantry?: boolean;
+    /**
+     * Name
+     */
+    name: string;
+};
+
+/**
+ * BasketRecipe
+ *
+ * A recipe, and for how many people.
+ */
+export type BasketRecipe = {
+    /**
+     * Slug
+     */
+    slug: string;
+    /**
+     * Servings
+     */
+    servings?: number | null;
 };
 
 /**
@@ -314,6 +448,44 @@ export type ConfirmCode = {
 };
 
 /**
+ * Conflict
+ *
+ * Why one guest cannot eat a dish as it is.
+ */
+export type Conflict = {
+    /**
+     * Guest
+     *
+     * Place of the guest in the request, from 0.
+     */
+    guest: number;
+    /**
+     * Lines
+     */
+    lines: Array<string>;
+};
+
+/**
+ * ContinentProgress
+ *
+ * How much of a continent was cooked, among the countries that have a recipe here.
+ */
+export type ContinentProgress = {
+    /**
+     * Name
+     */
+    name: string;
+    /**
+     * Cooked
+     */
+    cooked: number;
+    /**
+     * Total
+     */
+    total: number;
+};
+
+/**
  * ConversationItem
  *
  * A conversation in the list.
@@ -404,6 +576,30 @@ export type CookList = {
 };
 
 /**
+ * CookedMealChange
+ *
+ * The fields to change. Those left out stay as they are.
+ */
+export type CookedMealChange = {
+    /**
+     * Cooked On
+     */
+    cooked_on?: string;
+    /**
+     * Rating
+     */
+    rating?: number | null;
+    /**
+     * Note
+     */
+    note?: string;
+    /**
+     * Next Time
+     */
+    next_time?: string;
+};
+
+/**
  * CountryDetail
  *
  * A country and what its recipes are about.
@@ -481,6 +677,31 @@ export type CountryName = {
      * Name
      */
     name: string;
+};
+
+/**
+ * Cousin
+ *
+ * A close dish from elsewhere, and what the two share.
+ */
+export type Cousin = {
+    recipe: RecipeSummary;
+    /**
+     * Shared
+     */
+    shared: Array<string>;
+};
+
+/**
+ * Cousins
+ *
+ * The closest first, one for each country.
+ */
+export type Cousins = {
+    /**
+     * Items
+     */
+    items: Array<Cousin>;
 };
 
 /**
@@ -797,6 +1018,22 @@ export type ErrorResponse = {
 };
 
 /**
+ * ExpiringFood
+ *
+ * Something of the pantry that has a date.
+ */
+export type ExpiringFood = {
+    /**
+     * Name
+     */
+    name: string;
+    /**
+     * Expires On
+     */
+    expires_on: string;
+};
+
+/**
  * Failure
  *
  * Work that was tried eight times. Its content is not shown.
@@ -897,6 +1134,22 @@ export type FoundFood = {
      * False: ask the person before anything else.
      */
     sure: boolean;
+};
+
+/**
+ * Guest
+ *
+ * What one guest does not eat. No name: the page keeps it.
+ */
+export type Guest = {
+    /**
+     * Groups
+     */
+    groups?: Array<FoodGroup>;
+    /**
+     * Foods
+     */
+    foods?: Array<string>;
 };
 
 /**
@@ -1182,6 +1435,78 @@ export type ItemChange = {
 };
 
 /**
+ * Journal
+ *
+ * One page of the journal, the latest day first.
+ */
+export type Journal = {
+    /**
+     * Items
+     */
+    items: Array<JournalEntry>;
+    /**
+     * Next Before
+     *
+     * Send it as `before` to read the next page.
+     */
+    next_before: string | null;
+};
+
+/**
+ * JournalEntry
+ *
+ * A dish on a day. Its recipe is null when it is no longer public.
+ */
+export type JournalEntry = {
+    /**
+     * Id
+     */
+    id: string;
+    /**
+     * Title
+     */
+    title: string;
+    /**
+     * Cooked On
+     */
+    cooked_on: string;
+    /**
+     * Rating
+     */
+    rating: number | null;
+    /**
+     * Note
+     */
+    note: string;
+    /**
+     * Next Time
+     */
+    next_time: string;
+    recipe: RecipeSummary | null;
+};
+
+/**
+ * KeptRecipeAnswer
+ *
+ * The recipe of the person, put in order, and what to check.
+ */
+export type KeptRecipeAnswer = {
+    recipe: DraftContent;
+    /**
+     * Doubts
+     */
+    doubts: Array<string>;
+    /**
+     * Original
+     */
+    original: string;
+    /**
+     * Notes
+     */
+    notes: Array<NoteOutput>;
+};
+
+/**
  * KeptRecipes
  *
  * One page of kept recipes, the last added first.
@@ -1219,6 +1544,36 @@ export type KeptState = {
  * What happened.
  */
 export type Kind = 'follow' | 'comment' | 'message' | 'approved' | 'returned' | 'moderation';
+
+/**
+ * KitchenHelp
+ *
+ * A request being answered. Ask again until `status` is final.
+ */
+export type KitchenHelp = {
+    /**
+     * Id
+     */
+    id: string;
+    /**
+     * Kind
+     */
+    kind: 'photo' | 'story' | 'rescue';
+    /**
+     * Status
+     */
+    status: 'queued' | 'running' | 'succeeded' | 'failed';
+    /**
+     * Error
+     */
+    error: string | null;
+    kept: KeptRecipeAnswer | null;
+    rescue: RescueAnswer | null;
+    /**
+     * Saved Recipe Id
+     */
+    saved_recipe_id: string | null;
+};
 
 /**
  * LinkToken
@@ -1270,6 +1625,34 @@ export type ListSummary = {
      * Bought
      */
     bought: number;
+};
+
+/**
+ * ManyApprovals
+ *
+ * Every recipe is named: nothing that arrived since is approved with them.
+ */
+export type ManyApprovals = {
+    /**
+     * Recipes
+     */
+    recipes: Array<SeenRecipe>;
+};
+
+/**
+ * ManyApproved
+ *
+ * What was published. The others changed or left the queue in between.
+ */
+export type ManyApproved = {
+    /**
+     * Approved
+     */
+    approved: number;
+    /**
+     * Left
+     */
+    left: Array<string>;
 };
 
 /**
@@ -1496,6 +1879,34 @@ export type ModerationDesk = {
 };
 
 /**
+ * NewCookedMeal
+ *
+ * A recipe that was cooked.
+ */
+export type NewCookedMeal = {
+    /**
+     * Slug
+     */
+    slug: string;
+    /**
+     * Cooked On
+     */
+    cooked_on: string;
+    /**
+     * Rating
+     */
+    rating?: number | null;
+    /**
+     * Note
+     */
+    note?: string;
+    /**
+     * Next Time
+     */
+    next_time?: string;
+};
+
+/**
  * NewDraft
  *
  * Start an empty recipe, or change the published one that has this address.
@@ -1637,6 +2048,42 @@ export type NewToken = {
      */
     token: string;
     item: TokenItem;
+};
+
+/**
+ * NextBuy
+ *
+ * A food, and the dishes that it makes possible.
+ */
+export type NextBuy = {
+    /**
+     * Name
+     */
+    name: string;
+    /**
+     * Count
+     */
+    count: number;
+    /**
+     * Recipes
+     */
+    recipes: Array<RecipeSummary>;
+};
+
+/**
+ * NextBuys
+ *
+ * What to buy first. `ready` recipes need nothing at all.
+ */
+export type NextBuys = {
+    /**
+     * Ready
+     */
+    ready: number;
+    /**
+     * Items
+     */
+    items: Array<NextBuy>;
 };
 
 /**
@@ -1919,6 +2366,26 @@ export type ParentRecipe = {
      * Title
      */
     title: string;
+};
+
+/**
+ * Passport
+ *
+ * The countries cooked so far, the newest stamp first, and where to go next.
+ */
+export type Passport = {
+    /**
+     * Stamps
+     */
+    stamps: Array<Stamp>;
+    /**
+     * Continents
+     */
+    continents: Array<ContinentProgress>;
+    /**
+     * Next
+     */
+    next: Array<RecipeSummary>;
 };
 
 /**
@@ -2375,6 +2842,34 @@ export type ReportItem = {
 };
 
 /**
+ * RescueAnswer
+ *
+ * What to do now. With `throw_away`, nothing else matters.
+ */
+export type RescueAnswer = {
+    /**
+     * Throw Away
+     */
+    throw_away: boolean;
+    /**
+     * Message
+     */
+    message: string;
+    /**
+     * Now
+     */
+    now: Array<string>;
+    /**
+     * Next Time
+     */
+    next_time: string;
+    /**
+     * Notes
+     */
+    notes: Array<NoteOutput>;
+};
+
+/**
  * Return
  *
  * The version that the administrator has read, and what to change.
@@ -2423,6 +2918,10 @@ export type ReviewPage = {
      * Submitted At
      */
     submitted_at: string;
+    /**
+     * The recipe as a list would show it.
+     */
+    card: RecipeSummary;
     recipe: RecipeDetail;
 };
 
@@ -2598,6 +3097,22 @@ export type SecondFactorSetup = {
 };
 
 /**
+ * SeenRecipe
+ *
+ * One recipe that the administrator has seen.
+ */
+export type SeenRecipe = {
+    /**
+     * Version Id
+     */
+    version_id: string;
+    /**
+     * Id
+     */
+    id: string;
+};
+
+/**
  * SessionState
  *
  * Who is signed in, and the token that every change must carry.
@@ -2750,6 +3265,38 @@ export type SourceCredit = {
 };
 
 /**
+ * Stamp
+ *
+ * A country that the person has cooked.
+ */
+export type Stamp = {
+    /**
+     * Code
+     */
+    code: string;
+    /**
+     * Name
+     */
+    name: string;
+    /**
+     * Continent
+     */
+    continent: string;
+    /**
+     * Times
+     */
+    times: number;
+    /**
+     * First On
+     */
+    first_on: string;
+    /**
+     * Dishes
+     */
+    dishes: Array<string>;
+};
+
+/**
  * StepItem
  *
  * One step of the method.
@@ -2763,6 +3310,18 @@ export type StepItem = {
      * Duration Seconds
      */
     duration_seconds: number | null;
+};
+
+/**
+ * Story
+ *
+ * A recipe as the cook tells it.
+ */
+export type Story = {
+    /**
+     * Story
+     */
+    story: string;
 };
 
 /**
@@ -2811,6 +3370,65 @@ export type Suggestions = {
      * Items
      */
     items: Array<AppModulesSuggestionsServiceSuggestedRecipe>;
+};
+
+/**
+ * Table
+ *
+ * The guests, in the order of the page.
+ */
+export type Table = {
+    /**
+     * Guests
+     */
+    guests: Array<Guest>;
+    /**
+     * Max Time
+     */
+    max_time?: number | null;
+};
+
+/**
+ * TableAnswer
+ *
+ * Dishes for everyone, then those where a single ingredient is in the way.
+ */
+export type TableAnswer = {
+    /**
+     * Suits
+     */
+    suits: Array<TableDish>;
+    /**
+     * Almost
+     */
+    almost: Array<TableDish>;
+    /**
+     * Left Out Groups
+     */
+    left_out_groups: Array<FoodGroup>;
+    /**
+     * Left Out Foods
+     */
+    left_out_foods: Array<string>;
+};
+
+/**
+ * TableDish
+ *
+ * A dish for the table.
+ */
+export type TableDish = {
+    recipe: RecipeSummary;
+    /**
+     * Unchecked
+     *
+     * Ingredients to read on their label.
+     */
+    unchecked: Array<string>;
+    /**
+     * Conflicts
+     */
+    conflicts: Array<Conflict>;
 };
 
 /**
@@ -2943,6 +3561,68 @@ export type ThreadList = {
      * False: no model answers, the assistant only searches.
      */
     writes: boolean;
+};
+
+/**
+ * TimedStep
+ *
+ * One step, placed backward from the moment when everything is served.
+ */
+export type TimedStep = {
+    /**
+     * Dish
+     */
+    dish: number;
+    /**
+     * Step
+     */
+    step: number;
+    /**
+     * Instruction
+     */
+    instruction: string;
+    /**
+     * Starts Before
+     *
+     * Seconds between its start and the meal.
+     */
+    starts_before: number;
+    /**
+     * Seconds
+     */
+    seconds: number;
+    /**
+     * Hands
+     *
+     * False: it cooks or rests by itself.
+     */
+    hands: boolean;
+    /**
+     * Estimated
+     *
+     * The recipe gives no time for this step.
+     */
+    estimated: boolean;
+};
+
+/**
+ * Timeline
+ *
+ * Every step of every dish, in the order to do them.
+ */
+export type Timeline = {
+    /**
+     * Recipes
+     */
+    recipes: Array<RecipeSummary>;
+    /**
+     * Seconds
+     */
+    seconds: number;
+    /**
+     * Steps
+     */
+    steps: Array<TimedStep>;
 };
 
 /**
@@ -3079,6 +3759,26 @@ export type Translation = {
 };
 
 /**
+ * Trouble
+ *
+ * What goes wrong, and where.
+ */
+export type Trouble = {
+    /**
+     * Slug
+     */
+    slug: string;
+    /**
+     * Step
+     */
+    step: number;
+    /**
+     * Problem
+     */
+    problem: string;
+};
+
+/**
  * Unread
  *
  * How many notifications wait.
@@ -3107,6 +3807,26 @@ export type Visibility = {
 };
 
 /**
+ * WaitingCountry
+ *
+ * How many recipes of a country wait.
+ */
+export type WaitingCountry = {
+    /**
+     * Code
+     */
+    code: string;
+    /**
+     * Name
+     */
+    name: string;
+    /**
+     * Count
+     */
+    count: number;
+};
+
+/**
  * WaitingList
  *
  * Recipes that wait for a decision, the oldest first.
@@ -3116,6 +3836,16 @@ export type WaitingList = {
      * Items
      */
     items: Array<WaitingRecipe>;
+    /**
+     * Total
+     *
+     * All that wait, with or without this country.
+     */
+    total: number;
+    /**
+     * Countries
+     */
+    countries: Array<WaitingCountry>;
 };
 
 /**
@@ -3151,6 +3881,43 @@ export type WaitingRecipe = {
      * Submitted At
      */
     submitted_at: string;
+    /**
+     * The recipe as a list would show it.
+     */
+    card: RecipeSummary;
+};
+
+/**
+ * WasteIdea
+ *
+ * A meal that uses it in time. Nothing is planned until the person agrees.
+ */
+export type WasteIdea = {
+    /**
+     * Day
+     */
+    day: string;
+    match: Match;
+    /**
+     * Saves
+     */
+    saves: Array<ExpiringFood>;
+};
+
+/**
+ * WastePlan
+ *
+ * Meals for the free evenings, and what no recipe could use in time.
+ */
+export type WastePlan = {
+    /**
+     * Ideas
+     */
+    ideas: Array<WasteIdea>;
+    /**
+     * Left
+     */
+    left: Array<ExpiringFood>;
 };
 
 /**
@@ -3273,6 +4040,10 @@ export type ReviewPageWritable = {
      * Submitted At
      */
     submitted_at: string;
+    /**
+     * The recipe as a list would show it.
+     */
+    card: RecipeSummary;
     recipe: RecipeDetailWritable;
 };
 
@@ -4586,6 +5357,141 @@ export type GetFoodPhotoResponses = {
 
 export type GetFoodPhotoResponse = GetFoodPhotoResponses[keyof GetFoodPhotoResponses];
 
+export type ReadRecipeCardData = {
+    body: Blob | File;
+    path?: never;
+    query?: never;
+    url: '/api/v1/assistant/family-recipes';
+};
+
+export type ReadRecipeCardErrors = {
+    /**
+     * The request was refused
+     */
+    '4XX': ErrorResponse;
+};
+
+export type ReadRecipeCardError = ReadRecipeCardErrors[keyof ReadRecipeCardErrors];
+
+export type ReadRecipeCardResponses = {
+    /**
+     * Successful Response
+     */
+    202: KitchenHelp;
+};
+
+export type ReadRecipeCardResponse = ReadRecipeCardResponses[keyof ReadRecipeCardResponses];
+
+export type TellRecipeData = {
+    body: Story;
+    path?: never;
+    query?: never;
+    url: '/api/v1/assistant/told-recipes';
+};
+
+export type TellRecipeErrors = {
+    /**
+     * The request was refused
+     */
+    '4XX': ErrorResponse;
+};
+
+export type TellRecipeError = TellRecipeErrors[keyof TellRecipeErrors];
+
+export type TellRecipeResponses = {
+    /**
+     * Successful Response
+     */
+    202: KitchenHelp;
+};
+
+export type TellRecipeResponse = TellRecipeResponses[keyof TellRecipeResponses];
+
+export type AskRescueData = {
+    body: Trouble;
+    path?: never;
+    query?: never;
+    url: '/api/v1/assistant/rescues';
+};
+
+export type AskRescueErrors = {
+    /**
+     * The request was refused
+     */
+    '4XX': ErrorResponse;
+};
+
+export type AskRescueError = AskRescueErrors[keyof AskRescueErrors];
+
+export type AskRescueResponses = {
+    /**
+     * Successful Response
+     */
+    202: KitchenHelp;
+};
+
+export type AskRescueResponse = AskRescueResponses[keyof AskRescueResponses];
+
+export type GetKitchenHelpData = {
+    body?: never;
+    path: {
+        /**
+         * Request Id
+         */
+        request_id: string;
+    };
+    query?: never;
+    url: '/api/v1/assistant/kitchen-help/{request_id}';
+};
+
+export type GetKitchenHelpErrors = {
+    /**
+     * The request was refused
+     */
+    '4XX': ErrorResponse;
+};
+
+export type GetKitchenHelpError = GetKitchenHelpErrors[keyof GetKitchenHelpErrors];
+
+export type GetKitchenHelpResponses = {
+    /**
+     * Successful Response
+     */
+    200: KitchenHelp;
+};
+
+export type GetKitchenHelpResponse = GetKitchenHelpResponses[keyof GetKitchenHelpResponses];
+
+export type SaveKeptRecipeData = {
+    body?: never;
+    path: {
+        /**
+         * Request Id
+         */
+        request_id: string;
+    };
+    query?: never;
+    url: '/api/v1/assistant/kitchen-help/{request_id}/save';
+};
+
+export type SaveKeptRecipeErrors = {
+    /**
+     * The request was refused
+     */
+    '4XX': ErrorResponse;
+};
+
+export type SaveKeptRecipeError = SaveKeptRecipeErrors[keyof SaveKeptRecipeErrors];
+
+export type SaveKeptRecipeResponses = {
+    /**
+     * Successful Response
+     */
+    200: SavedRecipe;
+};
+
+export type SaveKeptRecipeResponse = SaveKeptRecipeResponses[keyof SaveKeptRecipeResponses];
+
 export type GetRelationData = {
     body?: never;
     path: {
@@ -5580,6 +6486,150 @@ export type MatchIngredientsResponses = {
 
 export type MatchIngredientsResponse = MatchIngredientsResponses[keyof MatchIngredientsResponses];
 
+export type PlanAgainstWasteData = {
+    body?: never;
+    path?: never;
+    query: {
+        /**
+         * Start
+         */
+        start: string;
+        /**
+         * Days
+         */
+        days?: number;
+    };
+    url: '/api/v1/me/ideas/waste';
+};
+
+export type PlanAgainstWasteErrors = {
+    /**
+     * The request was refused
+     */
+    '4XX': ErrorResponse;
+};
+
+export type PlanAgainstWasteError = PlanAgainstWasteErrors[keyof PlanAgainstWasteErrors];
+
+export type PlanAgainstWasteResponses = {
+    /**
+     * Successful Response
+     */
+    200: WastePlan;
+};
+
+export type PlanAgainstWasteResponse = PlanAgainstWasteResponses[keyof PlanAgainstWasteResponses];
+
+export type FindNextBuysData = {
+    body?: never;
+    path?: never;
+    query?: never;
+    url: '/api/v1/me/ideas/next-buys';
+};
+
+export type FindNextBuysErrors = {
+    /**
+     * The request was refused
+     */
+    '4XX': ErrorResponse;
+};
+
+export type FindNextBuysError = FindNextBuysErrors[keyof FindNextBuysErrors];
+
+export type FindNextBuysResponses = {
+    /**
+     * Successful Response
+     */
+    200: NextBuys;
+};
+
+export type FindNextBuysResponse = FindNextBuysResponses[keyof FindNextBuysResponses];
+
+export type SetTableData = {
+    body: Table;
+    path?: never;
+    query?: never;
+    url: '/api/v1/ideas/table';
+};
+
+export type SetTableErrors = {
+    /**
+     * The request was refused
+     */
+    '4XX': ErrorResponse;
+};
+
+export type SetTableError = SetTableErrors[keyof SetTableErrors];
+
+export type SetTableResponses = {
+    /**
+     * Successful Response
+     */
+    200: TableAnswer;
+};
+
+export type SetTableResponse = SetTableResponses[keyof SetTableResponses];
+
+export type GetTimelineData = {
+    body?: never;
+    path?: never;
+    query: {
+        /**
+         * Slug
+         */
+        slug: Array<string>;
+    };
+    url: '/api/v1/ideas/timeline';
+};
+
+export type GetTimelineErrors = {
+    /**
+     * The request was refused
+     */
+    '4XX': ErrorResponse;
+};
+
+export type GetTimelineError = GetTimelineErrors[keyof GetTimelineErrors];
+
+export type GetTimelineResponses = {
+    /**
+     * Successful Response
+     */
+    200: Timeline;
+};
+
+export type GetTimelineResponse = GetTimelineResponses[keyof GetTimelineResponses];
+
+export type GetCousinsData = {
+    body?: never;
+    path: {
+        /**
+         * Slug
+         */
+        slug: string;
+    };
+    query?: never;
+    url: '/api/v1/recipes/{slug}/cousins';
+};
+
+export type GetCousinsErrors = {
+    /**
+     * The request was refused
+     */
+    '4XX': ErrorResponse;
+};
+
+export type GetCousinsError = GetCousinsErrors[keyof GetCousinsErrors];
+
+export type GetCousinsResponses = {
+    /**
+     * Successful Response
+     */
+    200: Cousins;
+};
+
+export type GetCousinsResponse = GetCousinsResponses[keyof GetCousinsResponses];
+
 export type ListPantryData = {
     body?: never;
     path?: never;
@@ -5723,6 +6773,90 @@ export type MatchPantryResponses = {
 };
 
 export type MatchPantryResponse = MatchPantryResponses[keyof MatchPantryResponses];
+
+export type FillBasketData = {
+    body: Basket;
+    path?: never;
+    query?: never;
+    url: '/api/v1/basket';
+};
+
+export type FillBasketErrors = {
+    /**
+     * The request was refused
+     */
+    '4XX': ErrorResponse;
+};
+
+export type FillBasketError = FillBasketErrors[keyof FillBasketErrors];
+
+export type FillBasketResponses = {
+    /**
+     * Successful Response
+     */
+    200: BasketAnswer;
+};
+
+export type FillBasketResponse = FillBasketResponses[keyof FillBasketResponses];
+
+export type PrintBasketData = {
+    body: Basket;
+    path?: never;
+    query: {
+        /**
+         * Today
+         */
+        today: string;
+        /**
+         * Language
+         */
+        language?: 'en' | 'fr';
+    };
+    url: '/api/v1/basket/pdf';
+};
+
+export type PrintBasketErrors = {
+    /**
+     * The request was refused
+     */
+    '4XX': ErrorResponse;
+};
+
+export type PrintBasketError = PrintBasketErrors[keyof PrintBasketErrors];
+
+export type PrintBasketResponses = {
+    /**
+     * Successful Response
+     */
+    200: Blob | File;
+};
+
+export type PrintBasketResponse = PrintBasketResponses[keyof PrintBasketResponses];
+
+export type KeepBasketData = {
+    body: BasketList;
+    path?: never;
+    query?: never;
+    url: '/api/v1/me/shopping-lists/from-basket';
+};
+
+export type KeepBasketErrors = {
+    /**
+     * The request was refused
+     */
+    '4XX': ErrorResponse;
+};
+
+export type KeepBasketError = KeepBasketErrors[keyof KeepBasketErrors];
+
+export type KeepBasketResponses = {
+    /**
+     * Successful Response
+     */
+    201: Shopping;
+};
+
+export type KeepBasketResponse = KeepBasketResponses[keyof KeepBasketResponses];
 
 export type GetMealPlanData = {
     body?: never;
@@ -6135,6 +7269,150 @@ export type ChangeShoppingItemResponses = {
 };
 
 export type ChangeShoppingItemResponse = ChangeShoppingItemResponses[keyof ChangeShoppingItemResponses];
+
+export type GetJournalData = {
+    body?: never;
+    path?: never;
+    query?: {
+        /**
+         * Slug
+         */
+        slug?: string | null;
+        /**
+         * Before
+         */
+        before?: string | null;
+    };
+    url: '/api/v1/me/journal';
+};
+
+export type GetJournalErrors = {
+    /**
+     * The request was refused
+     */
+    '4XX': ErrorResponse;
+};
+
+export type GetJournalError = GetJournalErrors[keyof GetJournalErrors];
+
+export type GetJournalResponses = {
+    /**
+     * Successful Response
+     */
+    200: Journal;
+};
+
+export type GetJournalResponse = GetJournalResponses[keyof GetJournalResponses];
+
+export type AddCookedMealData = {
+    body: NewCookedMeal;
+    path?: never;
+    query?: never;
+    url: '/api/v1/me/journal';
+};
+
+export type AddCookedMealErrors = {
+    /**
+     * The request was refused
+     */
+    '4XX': ErrorResponse;
+};
+
+export type AddCookedMealError = AddCookedMealErrors[keyof AddCookedMealErrors];
+
+export type AddCookedMealResponses = {
+    /**
+     * Successful Response
+     */
+    201: JournalEntry;
+};
+
+export type AddCookedMealResponse = AddCookedMealResponses[keyof AddCookedMealResponses];
+
+export type DeleteCookedMealData = {
+    body?: never;
+    path: {
+        /**
+         * Entry Id
+         */
+        entry_id: string;
+    };
+    query?: never;
+    url: '/api/v1/me/journal/{entry_id}';
+};
+
+export type DeleteCookedMealErrors = {
+    /**
+     * The request was refused
+     */
+    '4XX': ErrorResponse;
+};
+
+export type DeleteCookedMealError = DeleteCookedMealErrors[keyof DeleteCookedMealErrors];
+
+export type DeleteCookedMealResponses = {
+    /**
+     * Successful Response
+     */
+    204: void;
+};
+
+export type DeleteCookedMealResponse = DeleteCookedMealResponses[keyof DeleteCookedMealResponses];
+
+export type ChangeCookedMealData = {
+    body: CookedMealChange;
+    path: {
+        /**
+         * Entry Id
+         */
+        entry_id: string;
+    };
+    query?: never;
+    url: '/api/v1/me/journal/{entry_id}';
+};
+
+export type ChangeCookedMealErrors = {
+    /**
+     * The request was refused
+     */
+    '4XX': ErrorResponse;
+};
+
+export type ChangeCookedMealError = ChangeCookedMealErrors[keyof ChangeCookedMealErrors];
+
+export type ChangeCookedMealResponses = {
+    /**
+     * Successful Response
+     */
+    200: JournalEntry;
+};
+
+export type ChangeCookedMealResponse = ChangeCookedMealResponses[keyof ChangeCookedMealResponses];
+
+export type GetPassportData = {
+    body?: never;
+    path?: never;
+    query?: never;
+    url: '/api/v1/me/passport';
+};
+
+export type GetPassportErrors = {
+    /**
+     * The request was refused
+     */
+    '4XX': ErrorResponse;
+};
+
+export type GetPassportError = GetPassportErrors[keyof GetPassportErrors];
+
+export type GetPassportResponses = {
+    /**
+     * Successful Response
+     */
+    200: Passport;
+};
+
+export type GetPassportResponse = GetPassportResponses[keyof GetPassportResponses];
 
 export type ListSuggestionsData = {
     body?: never;
@@ -6864,7 +8142,12 @@ export type WithdrawDraftResponse = WithdrawDraftResponses[keyof WithdrawDraftRe
 export type ListReviewsData = {
     body?: never;
     path?: never;
-    query?: never;
+    query?: {
+        /**
+         * Country
+         */
+        country?: string | null;
+    };
     url: '/api/v1/admin/reviews';
 };
 
@@ -6885,6 +8168,31 @@ export type ListReviewsResponses = {
 };
 
 export type ListReviewsResponse = ListReviewsResponses[keyof ListReviewsResponses];
+
+export type ApproveRecipesData = {
+    body: ManyApprovals;
+    path?: never;
+    query?: never;
+    url: '/api/v1/admin/reviews/approve';
+};
+
+export type ApproveRecipesErrors = {
+    /**
+     * The request was refused
+     */
+    '4XX': ErrorResponse;
+};
+
+export type ApproveRecipesError = ApproveRecipesErrors[keyof ApproveRecipesErrors];
+
+export type ApproveRecipesResponses = {
+    /**
+     * Successful Response
+     */
+    200: ManyApproved;
+};
+
+export type ApproveRecipesResponse = ApproveRecipesResponses[keyof ApproveRecipesResponses];
 
 export type GetReviewData = {
     body?: never;

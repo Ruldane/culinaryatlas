@@ -1,0 +1,80 @@
+.page {
+  display: grid;
+  gap: var(--space-5);
+  padding: var(--space-5) var(--page-gutter) var(--space-7);
+}
+
+.page h1 {
+  margin: 0 0 var(--space-3);
+  font-size: var(--text-hero);
+}
+
+.page p {
+  max-inline-size: 60ch;
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+
+/* A thread runs through the meals, from the last one to the first. */
+.meals {
+  position: relative;
+  display: grid;
+  gap: var(--space-6);
+  max-inline-size: 60rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.meals::before {
+  content: '';
+  position: absolute;
+  inset: 0 auto 0 calc(clamp(4rem, 14vw, 8rem) / 2);
+  border-inline-start: 3px dotted var(--color-warm);
+}
+
+.meals > li {
+  position: relative;
+  display: grid;
+  grid-template-columns: clamp(4rem, 14vw, 8rem) 1fr;
+  gap: var(--space-5);
+  align-items: start;
+}
+
+.plate {
+  inline-size: 100%;
+}
+
+.meal {
+  grid-column: 2;
+  display: grid;
+  gap: var(--space-3);
+  min-inline-size: 0;
+}
+
+.meal h2 {
+  margin: 0;
+  font-size: var(--text-title);
+  overflow-wrap: anywhere;
+}
+
+.meal h2 a {
+  text-decoration: none;
+}
+
+.meal time,
+.meal small {
+  color: var(--color-muted);
+}
+
+.stars {
+  color: var(--color-accent);
+  font-size: var(--text-lead);
+  letter-spacing: 0.15em;
+}
+
+.tools {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-3);
+}

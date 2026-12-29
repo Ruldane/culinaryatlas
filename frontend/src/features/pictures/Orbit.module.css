@@ -1,0 +1,41 @@
+.orbit {
+  position: relative;
+}
+
+.ring {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  animation: turn 90s linear infinite;
+}
+
+.place {
+  position: absolute;
+  inset: 0;
+  transform: rotate(var(--turn));
+}
+
+/* Each food sits on the rim, and stays upright while the ring turns. */
+.food {
+  position: absolute;
+  inset-block-start: -4%;
+  inset-inline-start: 43%;
+  inline-size: 14%;
+  animation: upright 90s linear infinite;
+}
+
+@keyframes turn {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes upright {
+  from {
+    transform: rotate(calc(-1 * var(--turn)));
+  }
+
+  to {
+    transform: rotate(calc(-1 * var(--turn) - 360deg));
+  }
+}
