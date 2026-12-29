@@ -7,7 +7,7 @@ from uuid import UUID
 
 from pydantic import BaseModel, ConfigDict, Field, PlainSerializer, computed_field
 
-from app.modules.catalog.content import Difficulty
+from app.modules.catalog.content import Difficulty, Fact
 from app.modules.catalog.foods import FoodGroup, read_foods
 
 # "1.5", never "1.500" and never a binary float.
@@ -90,6 +90,8 @@ class RecipeSummary(_Output):
     description: str
     total_minutes: int | None
     difficulty: Difficulty | None
+    # What an AI estimated, because the recipe does not say it.
+    estimated: list[Fact]
     origin: Literal["user", "imported", "ai"]
     countries: list[CountryName]
     photo: PhotoLink | None

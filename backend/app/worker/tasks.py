@@ -4,6 +4,7 @@ from typing import Any
 
 from celery import Celery
 
+from app.ai.estimates.service import EstimateWork
 from app.ai.kitchen.service import KitchenWork, purge_requests
 from app.ai.orchestration.meter import Meter
 from app.ai.orchestration.work import AssistantWork
@@ -63,7 +64,8 @@ def register_tasks(celery: Celery, settings: Settings) -> None:
             photos = PhotoWork(factory, store, meter)
             kitchen = KitchenWork(factory, store, meter)
             translations = TranslationWork(factory, meter)
-            models = (assistant, photos, kitchen, translations)
+            estimates = EstimateWork(factory, meter)
+            models = (assistant, photos, kitchen, translations, estimates)
             workers = (emails, media, imports, classics, vectors, *models)
             process_outbox(factory, {k: do for w in workers for k, do in w.handlers().items()})
 

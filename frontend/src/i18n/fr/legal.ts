@@ -25,7 +25,7 @@ export const legal: Record<keyof typeof en, string> = {
     'Vos listes, votre garde-manger, vos repas, votre carnet de cuisine et vos goûts sont pour vous seul. Rien n’est vendu, et rien n’entraîne un modèle.',
   'privacy.assistant.title': 'L’assistant',
   'privacy.assistant.text':
-    'Une question à l’assistant, une photo de votre étagère ou d’une fiche de recette, une recette racontée ou un appel à l’aide en cuisine part chez Anthropic, l’entreprise qui fait le modèle, avec ce que vous écartez de vos repas, le nombre de personnes et les recettes trouvées. Votre nom, votre adresse et vos messages ne sont jamais envoyés. Anthropic peut garder ces demandes 30 jours, pour la sécurité.',
+    'Une question à l’assistant, une photo de votre étagère ou d’une fiche de recette, une recette racontée, une recette envoyée sans son temps, ses portions ou sa difficulté, ou un appel à l’aide en cuisine part chez Anthropic, l’entreprise qui fait le modèle, avec ce que vous écartez de vos repas, le nombre de personnes et les recettes trouvées. Votre nom, votre adresse et vos messages ne sont jamais envoyés. Anthropic peut garder ces demandes 30 jours, pour la sécurité.',
   'privacy.time.title': 'Combien de temps',
   'privacy.time.account':
     'Votre compte et ce que vous avez écrit : jusqu’à ce que vous les supprimiez.',

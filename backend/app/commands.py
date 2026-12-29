@@ -22,6 +22,7 @@ from app.infrastructure.storage import FileStore
 from app.modules.accounts import second_factor
 from app.modules.accounts.invitations import create_invitation
 from app.modules.accounts.models import Role, User
+from app.modules.catalog.estimates import ask_for_all_estimates
 from app.modules.catalog.samples import load_samples
 from app.modules.catalog.search_index import ask_for_vectors, index_recipes
 from app.modules.imports.classics import request_classics, request_sample_photos
@@ -106,6 +107,13 @@ def load_classics(settings: Settings, options: Namespace) -> None:
     with _change(settings) as db:
         count = request_classics(db, options.countries)
     print(f"The worker prepares {count} recipes and the free pages. They wait for your approval.")
+
+
+def estimate(settings: Settings, _: Namespace) -> None:
+    """Ask the worker to estimate what recipes do not say."""
+    _need_model(settings)
+    with _change(settings) as db:
+        print(f"The worker estimates what is missing in {ask_for_all_estimates(db)} recipes")
 
 
 def find_sample_photos(settings: Settings, _: Namespace) -> None:

@@ -9,6 +9,7 @@ from sqlalchemy.orm import Session
 
 from app.core.errors import ApiError
 from app.modules.accounts.models import User
+from app.modules.catalog.estimates import ask_for_estimates
 from app.modules.catalog.models import Origin, Recipe, RecipePhoto, RecipeVersion
 from app.modules.catalog.publication import add_version
 from app.modules.media.models import MediaAsset
@@ -147,6 +148,7 @@ def submit(db: Session, draft: RecipeDraft) -> None:
     _refuse_submitted(draft)
     content = complete(DraftContent.model_validate(draft.content), draft.source)
     version = add_version(db, draft.recipe, content, Origin(draft.origin), draft.parent_version_id)
+    ask_for_estimates(db, version)
     draft.submitted_version_id = version.id
     draft.status = DraftStatus.SUBMITTED
     draft.note = None

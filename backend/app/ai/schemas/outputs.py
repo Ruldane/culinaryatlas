@@ -89,6 +89,16 @@ class KeptRecipe(_Output):
     original: Annotated[str, Field(max_length=8000)]
 
 
+class EstimatedFacts(_Output):
+    """What a recipe does not say. The page shows it as an estimate."""
+
+    servings: Annotated[int, Field(gt=0, le=100)]
+    prep_minutes: Annotated[int, Field(ge=0, le=10080)]
+    cook_minutes: Annotated[int, Field(ge=0, le=10080)]
+    total_minutes: Annotated[int, Field(gt=0, le=20160)]
+    difficulty: Difficulty
+
+
 class RescuePlan(_Output):
     """What to do with a dish that goes wrong."""
 

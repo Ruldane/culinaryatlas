@@ -6,7 +6,7 @@ import { leavePlate } from '@/features/pictures/plateFlight';
 import { nameCountry, t } from '@/i18n';
 import type { RecipeSummary } from '@/lib/api';
 
-import { formatMinutes } from './quantity';
+import { describeTime } from './describeTime';
 import { RecipePlate } from './RecipePlate';
 import styles from './RecipeRows.module.css';
 
@@ -43,7 +43,7 @@ export function RecipeRows(props: RecipeRowsProps) {
           </div>
           <p className={styles.facts}>
             <span>{recipe.countries.map(nameCountry).join(', ')}</span>
-            {recipe.total_minutes !== null && <span>{formatMinutes(recipe.total_minutes)}</span>}
+            {recipe.total_minutes !== null && <span>{describeTime(recipe)}</span>}
             {recipe.origin === 'ai' && <span>{t('recipe.origin.ai.short')}</span>}
           </p>
         </li>

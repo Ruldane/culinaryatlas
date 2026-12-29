@@ -23,7 +23,7 @@ export const legal = {
     'Your lists, pantry, meals, cooking journal and tastes are yours alone. Nothing is sold, and nothing trains a model.',
   'privacy.assistant.title': 'The assistant',
   'privacy.assistant.text':
-    'A question to the assistant, a photo of your shelf or of a recipe card, a recipe that you tell, or a call for help while cooking goes to Anthropic, the company that makes the model, with what you leave out of your meals, the number of people and the recipes found. Your name, address and messages are never sent. Anthropic can keep these requests for 30 days, for safety.',
+    'A question to the assistant, a photo of your shelf or of a recipe card, a recipe that you tell, a recipe that you send for approval without its time, servings or difficulty, or a call for help while cooking goes to Anthropic, the company that makes the model, with what you leave out of your meals, the number of people and the recipes found. Your name, address and messages are never sent. Anthropic can keep these requests for 30 days, for safety.',
   'privacy.time.title': 'For how long',
   'privacy.time.account': 'Your account and what you wrote: until you delete them.',
   'privacy.time.shelf': 'Photos of your shelf: until they are read, one day at most.',

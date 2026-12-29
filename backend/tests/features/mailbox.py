@@ -5,6 +5,7 @@ from email.message import EmailMessage
 
 from sqlalchemy.orm import Session, sessionmaker
 
+from app.ai.estimates.service import EstimateWork
 from app.ai.kitchen.service import KitchenWork
 from app.ai.orchestration.meter import Meter
 from app.ai.orchestration.work import AssistantWork
@@ -69,7 +70,8 @@ class Mailbox:
             | assistant.handlers()
             | photos.handlers()
             | kitchen.handlers()
-            | translations.handlers(),
+            | translations.handlers()
+            | EstimateWork(self._factory, meter).handlers(),
         )
         return self.messages[already:]
 

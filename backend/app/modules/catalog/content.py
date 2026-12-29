@@ -26,6 +26,8 @@ Unit = Literal[
     "can",
 ]
 Difficulty = Literal["easy", "medium", "hard"]
+# What an AI may estimate when a recipe does not say it.
+Fact = Literal["servings", "time", "difficulty"]
 
 
 def _text(maximum: int) -> StringConstraints:

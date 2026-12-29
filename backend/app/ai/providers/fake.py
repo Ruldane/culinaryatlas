@@ -91,6 +91,15 @@ class FakeModel:
             "original": original,
         }
 
+    def _estimate(self, _: dict[str, Any]) -> dict[str, Any]:
+        return {
+            "servings": 4,
+            "prep_minutes": 15,
+            "cook_minutes": 30,
+            "total_minutes": 45,
+            "difficulty": "easy",
+        }
+
     def _rescue(self, data: dict[str, Any]) -> dict[str, Any]:
         return {
             "throw_away": False,

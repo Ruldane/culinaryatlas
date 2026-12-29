@@ -102,7 +102,7 @@ class Recipe(Base):
 
 
 class RecipeVersion(Base):
-    """The content of a recipe at one moment. It never changes after publication."""
+    """The content of a recipe at one moment. Its words never change after publication."""
 
     __tablename__ = "recipe_versions"
     __table_args__ = (
@@ -119,12 +119,14 @@ class RecipeVersion(Base):
     language: Mapped[str] = mapped_column(server_default="en")
     title: Mapped[str]
     description: Mapped[str]
-    # Many imported recipes do not say these. Unknown is never replaced by a guess.
+    # Many imported recipes do not say these. An AI then estimates them, and `estimated` says so.
     servings: Mapped[int | None]
     prep_minutes: Mapped[int | None]
     cook_minutes: Mapped[int | None]
     total_minutes: Mapped[int | None]
     difficulty: Mapped[str | None]
+    # Among servings, time and difficulty.
+    estimated: Mapped[list[str]] = mapped_column(ARRAY(Text), server_default=text("'{}'"))
     # The version that this one adapts.
     parent_version_id: Mapped[UUID | None] = mapped_column(
         ForeignKey("recipe_versions.id", ondelete="SET NULL"), index=True

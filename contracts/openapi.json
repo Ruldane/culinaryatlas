@@ -10763,6 +10763,18 @@
             ],
             "title": "Difficulty"
           },
+          "estimated": {
+            "items": {
+              "type": "string",
+              "enum": [
+                "servings",
+                "time",
+                "difficulty"
+              ]
+            },
+            "type": "array",
+            "title": "Estimated"
+          },
           "origin": {
             "type": "string",
             "enum": [
@@ -10899,6 +10911,7 @@
           "description",
           "total_minutes",
           "difficulty",
+          "estimated",
           "origin",
           "countries",
           "photo",
@@ -10998,6 +11011,18 @@
             ],
             "title": "Difficulty"
           },
+          "estimated": {
+            "items": {
+              "type": "string",
+              "enum": [
+                "servings",
+                "time",
+                "difficulty"
+              ]
+            },
+            "type": "array",
+            "title": "Estimated"
+          },
           "origin": {
             "type": "string",
             "enum": [
@@ -11032,6 +11057,7 @@
           "description",
           "total_minutes",
           "difficulty",
+          "estimated",
           "origin",
           "countries",
           "photo"

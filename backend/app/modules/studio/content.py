@@ -129,6 +129,10 @@ def from_version(version: RecipeVersion) -> DraftContent:
     """Start from what readers see."""
     kept = ("title", "description", "servings", "prep_minutes", "cook_minutes", "total_minutes")
     values: dict[str, Any] = {name: getattr(version, name) for name in (*kept, "difficulty")}
+    # An estimate is not a word of the recipe: the next version gets its own.
+    if "time" in version.estimated:
+        values |= {"prep_minutes": None, "cook_minutes": None, "total_minutes": None}
+    values |= {name: None for name in ("servings", "difficulty") if name in version.estimated}
     values["countries"] = [country.code for country in version.countries]
     values["terms"] = [
         {"kind": term.kind, "name": term.name, "country": term.country_code}

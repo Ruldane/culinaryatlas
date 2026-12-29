@@ -41,6 +41,7 @@ def read_arguments(arguments: Sequence[str] | None = None) -> argparse.Namespace
     command.add_argument("pages", nargs="+", help="titles or addresses")
     command = add("load-classics", commands.load_classics, "prepare the classics of each country")
     command.add_argument("countries", nargs="*", help="codes such as FR; all when there is none")
+    add("estimate", commands.estimate, "let the AI estimate missing servings, times, difficulty")
     add("sample-photos", commands.find_sample_photos, "find free photos for the sample recipes")
     add("evaluate-search", commands.try_search, "measure the search on known questions")
     add("evaluate-assistant", commands.try_assistant, "try the assistant, for about one dollar")

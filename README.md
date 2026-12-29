@@ -103,7 +103,7 @@ Some choices that shape the code:
 - **One application, small modules.** Each feature owns its folder. No source file passes 280 lines, and a check refuses longer ones.
 - **The contract comes first.** The [OpenAPI file](contracts) is committed, and the typed client of the browser is generated from it.
 - **Work cannot be lost.** A job is written in the same transaction as the change that needs it.
-- **Honest data.** "Unknown" stays unknown. A food that nobody checked is never shown as safe for an allergy.
+- **Honest data.** What a recipe does not say, such as its time, is estimated by the AI and labeled so. A food that nobody checked is never shown as safe for an allergy.
 - **AI on a short leash.** A daily budget, limits for each person, sources for each answer, fixed safety rules, and a person who approves before anything is public.
 - **No animation library.** Some forty foods are drawn for this project, a few paths each, and CSS makes them move.
 

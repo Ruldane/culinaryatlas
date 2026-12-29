@@ -91,6 +91,10 @@ The owner asked for ten more features, a basket with a PDF, classics of nearly e
 - **The basket stays in the browser.** The server computes and forgets, so no table and no account are needed.
 - **Approval of many recipes at once** carries the version of each one that was on the screen. A recipe that changed meanwhile stays in the queue.
 
+## Estimates in place of "Not given" (2026-12-29)
+
+The owner does not want to read "Not given" on a recipe. The AI estimates the missing servings, time and difficulty, and the page says so. This replaces the earlier rule that an unknown value is never guessed. Allergens keep that rule: a food that nobody checked is never shown as safe.
+
 ## License (2026-12-29)
 
 The owner chose the [MIT license](../LICENSE) for the project. Imported recipes, photos, fonts and libraries keep their own: see [RIGHTS](product/RIGHTS.md).

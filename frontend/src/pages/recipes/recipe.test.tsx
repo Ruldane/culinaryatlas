@@ -41,7 +41,7 @@ test('an ingredient can be ticked off', async () => {
   expect(line).toBeChecked();
 });
 
-test('says what the recipe does not give', async () => {
+test('an unknown fact takes no place', async () => {
   await open({
     ...tagine,
     servings: null,
@@ -51,8 +51,17 @@ test('says what the recipe does not give', async () => {
     difficulty: null,
   });
 
-  expect(screen.getAllByText('Not given')).toHaveLength(2);
-  expect(screen.queryByText('Difficulty')).not.toBeInTheDocument();
+  for (const fact of ['Serves', 'Time', 'Difficulty']) {
+    expect(screen.queryByRole('term', { name: fact })).not.toBeInTheDocument();
+    expect(screen.queryByText(fact)).not.toBeInTheDocument();
+  }
+});
+
+test('says which facts an AI estimated', async () => {
+  await open({ ...tagine, estimated: ['servings', 'time'] });
+
+  expect(screen.getByText('About 1 h 20 min')).toBeInTheDocument();
+  expect(screen.getAllByText('Estimated by an AI')).toHaveLength(2);
 });
 
 test('an AI recipe says so, and that nobody tested it', async () => {

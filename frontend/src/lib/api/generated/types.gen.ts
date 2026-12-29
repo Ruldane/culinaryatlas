@@ -2633,6 +2633,10 @@ export type RecipeDetail = {
      */
     difficulty: 'easy' | 'medium' | 'hard' | null;
     /**
+     * Estimated
+     */
+    estimated: Array<'servings' | 'time' | 'difficulty'>;
+    /**
      * Origin
      */
     origin: 'user' | 'imported' | 'ai';
@@ -2734,6 +2738,10 @@ export type RecipeSummary = {
      * Difficulty
      */
     difficulty: 'easy' | 'medium' | 'hard' | null;
+    /**
+     * Estimated
+     */
+    estimated: Array<'servings' | 'time' | 'difficulty'>;
     /**
      * Origin
      */
@@ -3969,6 +3977,10 @@ export type RecipeDetailWritable = {
      * Difficulty
      */
     difficulty: 'easy' | 'medium' | 'hard' | null;
+    /**
+     * Estimated
+     */
+    estimated: Array<'servings' | 'time' | 'difficulty'>;
     /**
      * Origin
      */

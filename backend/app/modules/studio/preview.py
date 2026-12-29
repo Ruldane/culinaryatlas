@@ -35,6 +35,7 @@ def preview_content(db: Session, content: DraftContent, **page: Any) -> RecipeDe
     times = (content.prep_minutes or 0) + (content.cook_minutes or 0)
     values |= {
         "total_minutes": content.total_minutes or times or None,
+        "estimated": [],
         "countries": [
             {"code": code, "name": names[code]} for code in content.countries if code in names
         ],
