@@ -3,9 +3,10 @@
 from datetime import date
 from typing import Annotated, Any
 
-from fastapi import APIRouter, Query, Request, Response
+from fastapi import APIRouter, Depends, Query, Request, Response
 
-from app.api.v1.dependencies import CurrentUser, Db, Limiter, Visitor, client_address
+from app.api.v1.dependencies import Db, Limiter, Visitor, client_address
+from app.api.v1.token_access import HouseholdWriter, read_recipes
 from app.infrastructure.paper import Language
 from app.modules.planning.basket import (
     Basket,
@@ -24,11 +25,14 @@ PDF_FILE = {"schema": {"type": "string", "format": "binary"}}
 PDF: dict[int | str, dict[str, Any]] = {200: {"content": {"application/pdf": PDF_FILE}}}
 
 
-@router.post("/basket", operation_id="fillBasket")
+@router.post("/basket", operation_id="fillBasket", dependencies=[Depends(read_recipes)])
 def fill(
     body: Basket, visitor: Visitor, request: Request, db: Db, limiter: Limiter
 ) -> BasketAnswer:
-    """Add up some recipes. Nothing is stored. A pantry counts for the person who has one."""
+    """Add up some recipes. Nothing is stored. A pantry counts for the person who has one.
+
+    A program never sees the pantry here: only a session does.
+    """
     limiter.hit("basket", client_address(request), limit=120, seconds=60)
     return fill_basket(db, body, visitor.id if visitor else None)
 
@@ -57,6 +61,6 @@ def print_basket(
 
 
 @router.post("/me/shopping-lists/from-basket", operation_id="keepBasket", status_code=201)
-def keep(body: BasketList, user: CurrentUser, db: Db) -> Shopping:
+def keep(body: BasketList, user: HouseholdWriter, db: Db) -> Shopping:
     """Keep the basket as a shopping list, to tick in the shop."""
     return describe(db, keep_basket(db, user.id, body))

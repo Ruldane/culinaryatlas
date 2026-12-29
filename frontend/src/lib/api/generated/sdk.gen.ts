@@ -1376,6 +1376,8 @@ export const matchPantry = <ThrowOnError extends boolean = false>(options?: Opti
  * Fill
  *
  * Add up some recipes. Nothing is stored. A pantry counts for the person who has one.
+ *
+ * A program never sees the pantry here: only a session does.
  */
 export const fillBasket = <ThrowOnError extends boolean = false>(options: Options<FillBasketData, ThrowOnError>): RequestResult<FillBasketResponses, FillBasketErrors, ThrowOnError> => (options.client ?? client).post<FillBasketResponses, FillBasketErrors, ThrowOnError>({
     url: '/api/v1/basket',

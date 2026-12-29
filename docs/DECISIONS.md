@@ -111,6 +111,14 @@ The owner found `/recipes` hard to read and asked for filters such as quick and 
 - **Refused:** one scope for everything (a program that reads would also write), and tools that delete or send.
 - **Private links** hold their secret after the `#`, and the API receives it in a header. An address with the secret would stay in logs.
 
+## Programs and the household (2026-12-29)
+
+- **Asked by the owner:** every feature is also a tool of the MCP server, so the earlier ones joined it: pantry, meals, lists, journal, passport, favorites, suggestions, table, timeline, cousins, basket, told recipe and rescue.
+- **Two more scopes**, `household:read` and `household:write`. `kitchen:read` was not widened: a token made for the little wonders would have opened a pantry without anyone agreeing.
+- **What a program adds, it can also see.** The API answers a new food with the whole pantry. The page of the tokens says so.
+- **A basket hides the pantry from programs.** `recipe:read` opens `/basket`, so only a session takes away what is at home.
+- **Refused:** changing or deleting, setting the exclusions, and anything that speaks to other people.
+
 ## License (2026-12-29)
 
 The owner chose the [MIT license](../LICENSE) for the project. Imported recipes, photos, fonts and libraries keep their own: see [RIGHTS](product/RIGHTS.md).

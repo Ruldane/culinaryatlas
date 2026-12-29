@@ -46,6 +46,13 @@ _REFUSALS = {
     "no_ghost": "The person has met every recipe that they can eat.",
     "no_more_clues": "The ghost has given every clue.",
     "too_many_capsules": "The person has fifty capsules. They delete an old one on the site first.",
+    "basket_empty": "None of these recipes can be read any more.",
+    "day_full": "This day has too many meals.",
+    "too_many_lists": "The person has too many shopping lists. They delete one on the site first.",
+    "list_full": "This list has too many lines.",
+    "pantry_full": "The pantry holds too many different things.",
+    "journal_full": "The journal holds too many dishes.",
+    "nothing_to_save": "There is no recipe to keep. Read the answer first.",
     "invalid_request": "The API refused these values.",
 }
 
@@ -74,6 +81,10 @@ class CulinaryApi:
         """Ask for something to be done for the person behind the token."""
         return await self._call(answer, "POST", path, {}, body)
 
+    async def put(self, path: str) -> None:
+        """Set something of the person. The answer is empty."""
+        await self._ask("PUT", path, {}, None)
+
     async def _call[Answer: BaseModel](
         self,
         answer: type[Answer],
@@ -82,6 +93,11 @@ class CulinaryApi:
         params: dict[str, Any],
         body: dict[str, Any] | None,
     ) -> Answer:
+        return self._read(answer, await self._ask(method, path, params, body), path)
+
+    async def _ask(
+        self, method: str, path: str, params: dict[str, Any], body: dict[str, Any] | None
+    ) -> bytes:
         token = self._settings.culinary_api_token
         if not token.get_secret_value():
             raise ToolError(HOW_TO_CONNECT)
@@ -90,7 +106,7 @@ class CulinaryApi:
         status, content = await self._send(method, path, known, body, PersonalToken(token))
         if status >= httpx.codes.BAD_REQUEST:
             raise ToolError(_explain(status, content))
-        return self._read(answer, content, path)
+        return content
 
     async def _send(
         self,

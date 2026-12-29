@@ -20,6 +20,10 @@ from culinary_mcp.tools.dinners import add_dinners
 from culinary_mcp.tools.discovery import add_discovery
 from culinary_mcp.tools.duels import add_duels
 from culinary_mcp.tools.ghosts import add_ghosts
+from culinary_mcp.tools.helping import add_helping
+from culinary_mcp.tools.household import add_household
+from culinary_mcp.tools.housekeeping import add_housekeeping
+from culinary_mcp.tools.ideas import add_ideas
 from culinary_mcp.tools.journeys import add_journeys
 from culinary_mcp.tools.memories import add_memories
 from culinary_mcp.tools.postcards import add_postcards
@@ -62,6 +66,10 @@ def create_server(
     add_restaurants(server, api)
     add_ghosts(server, api)
     add_capsules(server, api)
+    add_ideas(server, api)
+    add_household(server, api)
+    add_housekeeping(server, api)
+    add_helping(server, api)
     add_catalog(server, api)
     return server
 

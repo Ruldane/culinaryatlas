@@ -8,11 +8,14 @@ import os
 import sys
 import time
 from datetime import UTC, datetime, timedelta
+from functools import partial
 from typing import Any
 
 import anyio
 from mcp import Client
 from mcp.client.stdio import StdioServerParameters, stdio_client
+
+from tests.live_household import keep_house
 
 
 async def _use(client: Client, tool: str, **arguments: Any) -> Any:  # noqa: ANN401
@@ -83,6 +86,7 @@ async def main() -> None:
         matches = await _use(client, "match_ingredients", have=["eggs", "potatoes"])
         run = await _use(client, "request_adaptation", slug=slug, change="without eggs")
         wonders = await _wonders(client, slug)
+        household = await keep_house(partial(_use, client), slug)
         deadline = time.monotonic() + 30
         while run["status"] in ("queued", "running") and time.monotonic() < deadline:
             await anyio.sleep(1)
@@ -98,6 +102,7 @@ async def main() -> None:
                 "adapted": adapted["title"],
                 "origin": adapted["origin"],
                 "wonders": wonders,
+                "household": household,
             }
         )
     )

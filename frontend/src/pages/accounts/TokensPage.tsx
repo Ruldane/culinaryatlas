@@ -23,7 +23,14 @@ import { Choices } from '@/components/forms/Choices';
 import styles from './TokensPage.module.css';
 
 const TOKENS = ['tokens'];
-const SCOPES: Scope[] = ['recipe:read', 'assistant:run', 'kitchen:read', 'kitchen:write'];
+const SCOPES: Scope[] = [
+  'recipe:read',
+  'assistant:run',
+  'kitchen:read',
+  'kitchen:write',
+  'household:read',
+  'household:write',
+];
 const LIFETIMES = (['30', '7', '90'] as const).map(
   (days) => [days, t(`tokens.days.${days}`)] as const,
 );

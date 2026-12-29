@@ -6,6 +6,7 @@ from uuid import UUID
 from fastapi import APIRouter, Depends, Query
 
 from app.api.v1.dependencies import CurrentUser, Db
+from app.api.v1.token_access import HouseholdReader, HouseholdWriter
 from app.modules.library import service
 from app.modules.library.models import Collection
 from app.modules.library.schemas import (
@@ -36,13 +37,13 @@ def get_kept(slug: str, user: CurrentUser, db: Db) -> KeptState:
 
 
 @router.get("/favorites", operation_id="listFavorites")
-def list_favorites(user: CurrentUser, db: Db, cursor: Cursor = None) -> KeptRecipes:
+def list_favorites(user: HouseholdReader, db: Db, cursor: Cursor = None) -> KeptRecipes:
     """List the favorites."""
     return service.list_favorites(db, user.id, cursor)
 
 
 @router.put("/favorites/{slug}", operation_id="addFavorite", status_code=204)
-def add_favorite(slug: str, user: CurrentUser, db: Db) -> None:
+def add_favorite(slug: str, user: HouseholdWriter, db: Db) -> None:
     """Keep a recipe."""
     service.add_favorite(db, user.id, slug)
 

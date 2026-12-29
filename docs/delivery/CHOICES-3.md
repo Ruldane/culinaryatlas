@@ -6,7 +6,7 @@ The owner asked for these ten ideas on 2026-12-29, in this order, each one on th
 
 - **Private links (F37, F38, F44, F46).** The guest needs no account. The secret has 256 random bits, stands after the `#` so that no log holds it, is shown once and is stored as a hash. It travels to the API in the header `X-Link-Secret`.
 - **The site writes to nobody.** The person copies the link, shows its code to a camera, or opens their own mail program.
-- **Two new permissions for programs:** `kitchen:read` and `kitchen:write`. They open the little wonders only, never the pantry, the journal's words, the messages or the account. No tool deletes, sends or publishes.
+- **Two new permissions for programs:** `kitchen:read` and `kitchen:write`. They open the little wonders only. The pantry and the journal have two permissions of their own, `household:read` and `household:write`. Messages and account stay closed. No tool deletes, sends or publishes.
 - Everything is in the copy of one's data, and leaves with the account.
 
 ## Dinner together, far apart (F37)

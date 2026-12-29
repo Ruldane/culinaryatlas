@@ -6,6 +6,7 @@ from uuid import UUID
 from fastapi import APIRouter, Depends, Query
 
 from app.api.v1.dependencies import CurrentUser, Db
+from app.api.v1.token_access import HouseholdReader, HouseholdWriter
 from app.modules.journal import passport, service
 from app.modules.journal.models import CookedMeal
 from app.modules.journal.schemas import (
@@ -28,7 +29,7 @@ OwnEntry = Annotated[CookedMeal, Depends(_own_entry)]
 
 @router.get("/journal", operation_id="getJournal")
 def get_journal(
-    user: CurrentUser,
+    user: HouseholdReader,
     db: Db,
     slug: Annotated[str | None, Query(max_length=200)] = None,
     before: UUID | None = None,
@@ -38,7 +39,7 @@ def get_journal(
 
 
 @router.post("/journal", operation_id="addCookedMeal", status_code=201)
-def add_cooked_meal(body: NewCookedMeal, user: CurrentUser, db: Db) -> JournalEntry:
+def add_cooked_meal(body: NewCookedMeal, user: HouseholdWriter, db: Db) -> JournalEntry:
     """Write down a dish."""
     return service.add_meal(db, user.id, body)
 
@@ -56,6 +57,6 @@ def delete_cooked_meal(entry: OwnEntry, db: Db) -> None:
 
 
 @router.get("/passport", operation_id="getPassport")
-def get_passport(user: CurrentUser, db: Db) -> Passport:
+def get_passport(user: HouseholdReader, db: Db) -> Passport:
     """Return the countries that the person has cooked, and where to go next."""
     return passport.read_passport(db, user.id)

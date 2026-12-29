@@ -4,7 +4,7 @@
 
 **Cook your way around the world, one plate at a time.**
 
-243 countries and territories. 1348 classic dishes. A pantry that plans dinner, an assistant that quotes its sources, and a kitchen where everything moves.
+243 countries and territories. 1348 classic dishes. A pantry that plans dinner, a time machine, a restaurant for one evening, and a kitchen where everything moves.
 
 ![A recipe page: the foods turn around the plate, then fly to the basket](docs/images/alive.webp)
 
@@ -55,9 +55,21 @@ Prefer stillness? One button at the foot of every page calms everything, and the
 - A cooking journal: what you made, how it went, what to change next time.
 - Write recipes with versions and photos, follow cooks, comment, send messages, report.
 
+**Wonder**
+- *Dinner together, far apart*: two distant kitchens on one clock, with a link and no account for the guest.
+- *Edible postcards*: a dish, a few words and a stamp.
+- *The time machine*: what each country could cook in any year from 1000 to 2000, with a source for each date.
+- *The dish of your life*: tell a memory, answer a few questions, and meet the dish again, doubts included.
+- *Around the world in 80 dinners*: a road, a map that fills, a notebook to print.
+- *The duel of the grandmothers*: two versions of one dish. Only those who cooked both can vote.
+- *The weather on the plate*: what people cook where the sky looks like yours.
+- *A restaurant for one evening*: a menu in play money, bookings by link, and bills paid in songs.
+- *The ghost recipe*: a dish that lost its name, and gives it back clue by clue.
+- *The capsule*: a recipe, your words and your voice, sealed until the day you choose.
+
 **Ask**
 - An assistant answers from the recipes of the site and links each one it used. It can adapt or translate a recipe, and fixed food safety rules read its answers.
-- Programs can search and draft through an [MCP server](mcp), with a token that never publishes.
+- Nearly all of this is also a tool for your own AI, through an [MCP server](mcp) with 57 tools. You choose what each token opens. None of them deletes, sends or publishes ([list](docs/ai/MCP.md)).
 
 The interface speaks English and French.
 

@@ -4279,7 +4279,7 @@ export type SavedRecipe = {
  *
  * What a token opens.
  */
-export type Scope = 'recipe:read' | 'assistant:run' | 'kitchen:read' | 'kitchen:write';
+export type Scope = 'recipe:read' | 'assistant:run' | 'kitchen:read' | 'kitchen:write' | 'household:read' | 'household:write';
 
 /**
  * Seat

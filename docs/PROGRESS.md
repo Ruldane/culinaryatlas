@@ -40,7 +40,7 @@ For each feature, check only after implementation, required tests, docs and acce
 - [ ] F23 Localization, built with a fake model: [translation tests](../backend/tests/features/ai/test_translations.py), [languages](../frontend/src/i18n/i18n.test.ts), [measures](../frontend/src/features/recipes/measures.test.ts), [screen tests](../frontend/src/features/reading/reading.test.tsx), [browser journey](../frontend/tests/e2e/reading.spec.ts).
 - [ ] F24 Voice cooking, built with a fake voice: [screen tests](../frontend/src/features/voice/voice.test.tsx), [browser journey](../frontend/tests/e2e/reading.spec.ts).
 - [ ] F25 Recommendations, built: [API tests](../backend/tests/features/planning/test_suggestions.py), [screen tests](../frontend/src/pages/planning/planning.test.tsx), [browser journey](../frontend/tests/e2e/planning.spec.ts).
-- [ ] F26 Product MCP, built: [setup and tools](ai/MCP.md), [server tests](../mcp/tests), [token tests](../backend/tests/features/accounts/test_api_tokens.py), [browser journey](../frontend/tests/e2e/mcp.spec.ts).
+- [ ] F26 Product MCP, built: [setup and tools](ai/MCP.md), [server tests](../mcp/tests), [token tests](../backend/tests/features/accounts/test_api_tokens.py), [household tests](../backend/tests/features/accounts/test_household_tokens.py), [browser journey](../frontend/tests/e2e/mcp.spec.ts).
 - [ ] F27 Cooking journal, F28 Culinary passport, built: [API tests](../backend/tests/features/journal), [screen tests](../frontend/src/pages/journal/journal.test.tsx), [browser journey](../frontend/tests/e2e/living.spec.ts).
 - [ ] F29 Family recipe card, F30 Told recipe, F31 Dish rescue, built: [API tests](../backend/tests/features/ai/test_kitchen_help.py), [screen tests](../frontend/src/pages/journal/journal.test.tsx).
 - [ ] F32 Dinners against waste, F33 Next purchase, built: [API tests](../backend/tests/features/ideas/test_pantry_ideas.py), [screen tests](../frontend/src/pages/ideas/ideas.test.tsx).
@@ -60,6 +60,7 @@ For each feature, check only after implementation, required tests, docs and acce
 
 ## Latest evidence
 
+- [Ten wonders report](delivery/reports/2026-12-29-ten-wonders.md): F37 to F46, and nearly every feature as a tool for programs.
 - F44 to F46: API, screen, MCP and browser journeys passed on 2026-12-29, on desktop and phone. Choices and limits: [CHOICES-3](delivery/CHOICES-3.md).
 - F41 to F43: API, screen, MCP and browser journeys passed on 2026-12-29, on desktop and phone. Choices and limits: [CHOICES-3](delivery/CHOICES-3.md).
 - F39: dates read twice for the most visible ones, tests and browser journeys passed. Choices and limits: [CHOICES-3](delivery/CHOICES-3.md).

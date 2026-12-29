@@ -39,10 +39,38 @@ The server calls the API with the access token of one person. It holds no busine
 | release_ghost_recipe | Gives up and reads the name (F45) | kitchen:write |
 | seal_capsule | Closes the words of the person until a day and gives the link (F46) | kitchen:write |
 | list_capsules | The capsules and their days, never what they say (F46) | kitchen:read |
+| set_table | Dishes for guests who do not eat the same things (F34) | recipe:read |
+| plan_timeline | The steps of several dishes, ready together (F35) | recipe:read |
+| find_cousins | Dishes of other countries with the same main foods (F36) | recipe:read |
+| fill_basket | What to buy for some recipes, by aisle, without looking at the pantry | recipe:read |
+| rescue_dish | Ask how to save a dish that goes wrong (F31) | assistant:run |
+| tell_family_recipe | Put a recipe that someone tells in order (F30) | assistant:run |
+| get_kitchen_help | The answer to one of these two | assistant:run |
+| keep_family_recipe | Keep a told recipe as a private draft | household:write |
+| get_pantry, add_to_pantry | What is at home (F18) | household:read, household:write |
+| plan_against_waste, find_next_buys | Dinners around what expires, and the food that opens the most recipes (F32, F33) | household:read |
+| get_meal_plan, plan_meal | The meals of the week (F19) | household:read, household:write |
+| list_shopping_lists, get_shopping_list, keep_shopping_list | The shopping lists (F19) | household:read, household:write |
+| read_cooking_journal, write_in_journal | What was cooked, and how it went (F27) | household:read, household:write |
+| get_passport | The countries cooked so far (F28) | household:read |
+| list_favorites, keep_recipe | The favorites (F07) | household:read, household:write |
+| get_suggestions | Recipes to discover, each with its reason (F25) | household:read |
 
 Resources: `culinary://recipes/{slug}` and `culinary://cuisines`, with the scope recipe:read.
 
-A future pantry tool requires separate consent, identity scoping and an ADR. A tool that gives a private link gives it to the person: no tool sends anything. Nothing deletes either: that stays on the site.
+The household has its own two permissions, because it says more about a person than a recipe does. Each one is ticked on the page of the tokens, and an older token never gains them ([decision](../DECISIONS.md#programs-and-the-household-2026-12-29)). A program that may add also sees what it added to: `add_to_pantry` answers with the whole pantry.
+
+What stays on the site, on purpose or because it needs a screen:
+
+| Not a tool | Why |
+|---|---|
+| Comments, follows, messages, reports (F13 to F17) | They speak to other people in the name of the person |
+| Publishing a recipe, photos (F05, F06), account, exclusions, imports, administration | They need the person, and exclusions protect them |
+| The voice of a capsule, reading aloud, photos of a card or a pantry (F22, F24, F29, F46) | They need a microphone, a speaker or a camera |
+| Translation (F23) | The program already speaks the language of the person |
+| Collections (F07), PDF pages | Not built as tools |
+
+A tool that gives a private link gives it to the person: no tool sends anything. Nothing deletes either: that stays on the site.
 
 Private messages, administration, fetching of an address, shell, SQL and publication are never exposed.
 
@@ -91,4 +119,5 @@ Use the actual versioned Playwright E2E suite under frontend/tests/e2e for repro
 - [test_server.py](../../mcp/tests/test_server.py): the exact list of tools, missing or refused token, missing scope, unknown recipe, invalid arguments, busy, too many calls, API down or slow, answer too long, no secret in errors or logs, and the choices compared with the contract of the API.
 - [test_tools.py](../../mcp/tests/test_tools.py): what each tool sends and returns, links, credits, safety notes and resources.
 - [test_api_tokens.py](../../backend/tests/features/accounts/test_api_tokens.py): scopes, expiry, revocation, limits, and the routes that a token does not open.
+- [test_household_tokens.py](../../backend/tests/features/accounts/test_household_tokens.py): what a program reads and adds at home, that it changes and deletes nothing, and that a basket never shows it the pantry.
 - [mcp.spec.ts](../../frontend/tests/e2e/mcp.spec.ts): a token created in the browser, a real client over stdio, an adaptation with the fake model, nothing published, then the token revoked.

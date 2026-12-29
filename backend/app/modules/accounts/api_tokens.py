@@ -21,9 +21,12 @@ class Scope(StrEnum):
 
     RECIPE_READ = "recipe:read"
     ASSISTANT_RUN = "assistant:run"
-    # Only what the routes of token_access open: never the pantry, the messages or the account.
+    # Only what the routes of token_access open: never the messages or the account.
     KITCHEN_READ = "kitchen:read"
     KITCHEN_WRITE = "kitchen:write"
+    # Pantry, meals, lists, journal and kept recipes: more private, so asked for apart.
+    HOUSEHOLD_READ = "household:read"
+    HOUSEHOLD_WRITE = "household:write"
 
 
 def create_api_token(

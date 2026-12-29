@@ -14,6 +14,7 @@ from tests.features.people import Join
 
 READ, RUN = "recipe:read", "assistant:run"
 KITCHEN, CHANGE = "kitchen:read", "kitchen:write"
+HOUSEHOLD, FILL = "household:read", "household:write"
 
 
 def create(cook: Browser, *scopes: str, days: int = 30) -> str:
@@ -74,6 +75,18 @@ def test_a_token_reads_recipes_and_adapts_them(
         (READ, "/assistant/runs"),
         (READ, "/me/dinners"),
         (CHANGE, "/me/dinners"),
+        (KITCHEN, "/me/pantry/items"),
+        (FILL, "/me/pantry/items"),
+        (KITCHEN, "/me/ideas/waste?start=2026-12-29"),
+        (KITCHEN, "/me/ideas/next-buys"),
+        (KITCHEN, "/me/journal"),
+        (KITCHEN, "/me/passport"),
+        (KITCHEN, "/me/meal-plan?start=2026-12-29&end=2026-12-30"),
+        (KITCHEN, "/me/shopping-lists"),
+        (KITCHEN, "/me/favorites"),
+        (KITCHEN, "/me/suggestions"),
+        (HOUSEHOLD, "/ideas/timeline?slug=x"),
+        (HOUSEHOLD, "/recipes/x/cousins"),
     ],
 )
 def test_a_token_does_only_what_it_was_made_for(
@@ -109,7 +122,9 @@ def test_reading_the_kitchen_and_changing_it_are_two_permissions(
         "/me/preferences",
         "/studio/recipes",
         "/assistant/threads",
-        "/me/journal",
+        "/me/collections",
+        "/conversations",
+        "/me/export",
     ],
 )
 def test_a_token_opens_nothing_else(path: str, join: Join, browser: Browser) -> None:

@@ -57,7 +57,7 @@ All endpoints are under /api/v1 except health/readiness and generated documentat
 | Review queue (built) | GET /admin/reviews?country= with a card and the count of each country; POST /admin/reviews/approve takes up to 200 recipes, each with the version that was shown, and answers those that changed meanwhile |
 | Accounts, Phase 5 (built) | `code` in /auth/login: 401 `code_required` only after a right password. POST /me/second-factor (password, answers a secret), /me/second-factor/confirm (first code, answers 10 recovery codes), /me/second-factor/remove (password and code). GET /me/export; POST /me/delete (password, and a code when it is on) |
 | Operation, Phase 5 (built) | GET /admin/status: numbers and codes of problems, never words of anybody |
-| F26 (built) | GET/POST /me/tokens; DELETE /me/tokens/{id}. With `Authorization: Bearer`, a token opens the public catalog and /matches (`recipe:read`), POST /assistant/runs and GET /assistant/runs/{id} (`assistant:run`), and the routes of F37 to F46 under /me (`kitchen:read`, `kitchen:write`) |
+| F26 (built) | GET/POST /me/tokens; DELETE /me/tokens/{id}. With `Authorization: Bearer`, a token opens the public catalog and /matches (`recipe:read`), POST /assistant/runs and GET /assistant/runs/{id} (`assistant:run`), and the routes of F37 to F46 under /me (`kitchen:read`, `kitchen:write`). `household:read` and `household:write` open the readings and the additions of pantry, meals, lists, journal, passport, favorites and suggestions, never a change or a deletion |
 
 Exact naming is provisional. Record final API contract in an ADR before publishing externally.
 

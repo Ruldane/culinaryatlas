@@ -6,6 +6,7 @@ from uuid import UUID
 from fastapi import APIRouter, Depends, Query
 
 from app.api.v1.dependencies import CurrentUser, Db
+from app.api.v1.token_access import HouseholdReader, HouseholdWriter
 from app.modules.planning import plan, shopping
 from app.modules.planning.models import MealPlanEntry, ShoppingItem, ShoppingList
 from app.modules.planning.schemas import (
@@ -46,13 +47,13 @@ OwnItem = Annotated[ShoppingItem, Depends(_own_item)]
 
 
 @router.get("/meal-plan", operation_id="getMealPlan")
-def get_meal_plan(period: Annotated[Period, Query()], user: CurrentUser, db: Db) -> MealPlan:
+def get_meal_plan(period: Annotated[Period, Query()], user: HouseholdReader, db: Db) -> MealPlan:
     """Return the meals of a period, at most 35 days."""
     return MealPlan(items=[plan.describe(*row) for row in plan.read_plan(db, user.id, period)])
 
 
 @router.post("/meal-plan/entries", operation_id="addMeal", status_code=201)
-def add_meal(body: NewMeal, user: CurrentUser, db: Db) -> Meal:
+def add_meal(body: NewMeal, user: HouseholdWriter, db: Db) -> Meal:
     """Plan a recipe."""
     return plan.add_meal(db, user.id, body)
 
@@ -70,7 +71,7 @@ def remove_meal(entry: OwnMeal, db: Db) -> None:
 
 
 @router.get("/shopping-lists", operation_id="listShoppingLists")
-def list_shopping_lists(user: CurrentUser, db: Db) -> ListOfLists:
+def list_shopping_lists(user: HouseholdReader, db: Db) -> ListOfLists:
     """List the shopping lists."""
     return ListOfLists(items=shopping.list_lists(db, user.id))
 
@@ -88,9 +89,9 @@ def shop_for_plan(body: PlanToBuy, user: CurrentUser, db: Db) -> Shopping:
 
 
 @router.get("/shopping-lists/{list_id}", operation_id="getShoppingList")
-def get_shopping_list(own_list: OwnList, db: Db) -> Shopping:
+def get_shopping_list(list_id: UUID, user: HouseholdReader, db: Db) -> Shopping:
     """Return a list with its lines."""
-    return shopping.describe(db, own_list)
+    return shopping.describe(db, shopping.find_list(db, user.id, list_id))
 
 
 @router.patch("/shopping-lists/{list_id}", operation_id="renameShoppingList", status_code=204)

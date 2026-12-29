@@ -10,7 +10,8 @@ import httpx2 as httpx
 import pytest
 from mcp import Client
 
-from culinary_mcp.tools import assistant, discovery
+from culinary_mcp.answers import household
+from culinary_mcp.tools import assistant, discovery, housekeeping
 from tests.conftest import TOKEN, FakeApi
 
 CONTRACT = Path(__file__).parents[2] / "contracts" / "openapi.json"
@@ -50,9 +51,40 @@ TOOLS = {
     "release_ghost_recipe",
     "list_capsules",
     "seal_capsule",
+    "get_kitchen_help",
+    "set_table",
+    "plan_timeline",
+    "find_cousins",
+    "fill_basket",
+    "get_pantry",
+    "plan_against_waste",
+    "find_next_buys",
+    "read_cooking_journal",
+    "get_passport",
+    "get_meal_plan",
+    "list_shopping_lists",
+    "get_shopping_list",
+    "list_favorites",
+    "get_suggestions",
+    "add_to_pantry",
+    "plan_meal",
+    "keep_shopping_list",
+    "write_in_journal",
+    "keep_recipe",
+    "rescue_dish",
+    "tell_family_recipe",
+    "keep_family_recipe",
 }
 # None of them can publish, send, or delete.
 CHANGING = {
+    "add_to_pantry",
+    "plan_meal",
+    "keep_shopping_list",
+    "write_in_journal",
+    "keep_recipe",
+    "rescue_dish",
+    "tell_family_recipe",
+    "keep_family_recipe",
     "seal_capsule",
     "release_ghost_recipe",
     "guess_ghost_recipe",
@@ -73,6 +105,19 @@ CHANGING = {
 # The routes behind the tools, as the contract writes them.
 ROUTES = {
     "get": [
+        "recipes/{slug}/cousins",
+        "ideas/timeline",
+        "me/pantry/items",
+        "me/ideas/waste",
+        "me/ideas/next-buys",
+        "me/journal",
+        "me/passport",
+        "me/meal-plan",
+        "me/shopping-lists",
+        "me/shopping-lists/{list_id}",
+        "me/favorites",
+        "me/suggestions",
+        "assistant/kitchen-help/{request_id}",
         "me/capsules",
         "me/ghost",
         "me/restaurants",
@@ -91,7 +136,17 @@ ROUTES = {
         "me/dinners",
         "me/dinners/{dinner_id}",
     ],
+    "put": ["me/favorites/{slug}"],
     "post": [
+        "ideas/table",
+        "basket",
+        "me/pantry/items",
+        "me/meal-plan/entries",
+        "me/shopping-lists/from-basket",
+        "me/journal",
+        "assistant/rescues",
+        "assistant/told-recipes",
+        "assistant/kitchen-help/{request_id}/save",
         "me/capsules",
         "me/ghost",
         "me/ghost/clue",
@@ -139,6 +194,9 @@ def test_the_choices_are_those_of_the_api() -> None:
     schemas = contract["components"]["schemas"]
 
     assert list(get_args(discovery.Group)) == schemas["FoodGroup"]["enum"]
+    assert list(get_args(household.Slot)) == schemas["Slot"]["enum"]
+    units = schemas["NewPantryItem"]["properties"]["unit"]["anyOf"][0]["enum"]
+    assert list(get_args(housekeeping.Unit)) == units
     assert set(get_args(assistant.Appliance)) < set(schemas["Appliance"]["enum"])
     for method, paths in ROUTES.items():
         for path in paths:

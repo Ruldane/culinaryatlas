@@ -8,6 +8,7 @@ from pydantic import BaseModel, Field
 
 from app.api.v1.dependencies import AppSettings, CurrentUser, Db
 from app.api.v1.model_access import may_use_model
+from app.api.v1.token_access import HouseholdReader, HouseholdWriter
 from app.core.config import Settings
 from app.modules.accounts.models import User
 from app.modules.catalog.foods import FoodGroup
@@ -45,13 +46,15 @@ def _read(user: User, db: Db, settings: Settings) -> Pantry:
 
 
 @router.get("/items", operation_id="listPantry")
-def list_pantry(user: CurrentUser, db: Db, settings: AppSettings) -> Pantry:
+def list_pantry(user: HouseholdReader, db: Db, settings: AppSettings) -> Pantry:
     """List what is at home."""
     return _read(user, db, settings)
 
 
 @router.post("/items", operation_id="addToPantry", status_code=201)
-def add_to_pantry(body: NewPantryItems, user: CurrentUser, db: Db, settings: AppSettings) -> Pantry:
+def add_to_pantry(
+    body: NewPantryItems, user: HouseholdWriter, db: Db, settings: AppSettings
+) -> Pantry:
     """Add things, and return the whole pantry."""
     pantry.add_items(db, user.id, body.items)
     return _read(user, db, settings)

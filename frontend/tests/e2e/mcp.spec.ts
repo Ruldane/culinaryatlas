@@ -28,6 +28,8 @@ test('a program with a token searches and adapts, and publishes nothing', async 
   await page.getByLabel('Ask the assistant for me, and read its answers').check();
   await page.getByLabel(/^Read my little wonders/).check();
   await page.getByLabel(/^Add to them for me/).check();
+  await page.getByLabel(/^Read what I keep at home/).check();
+  await page.getByLabel(/^Add to what I keep at home/).check();
   await page.getByRole('button', { name: 'Create a token' }).click();
   const token = (await page.locator('code').textContent()) ?? '';
   expect(token).toMatch(/^culinary_/);
@@ -54,6 +56,22 @@ test('a program with a token searches and adapts, and publishes nothing', async 
     ghost: [1, null, 'no'],
     capsule: expect.stringContaining('/capsule#token='),
     past: expect.arrayContaining(['Potato']),
+  });
+
+  const ours = 'potato-tortilla';
+  expect(seen.household).toEqual({
+    pantry: ['eggs'],
+    waste: true,
+    plan: [ours],
+    lists: ['Friday'],
+    to_buy: true,
+    journal: true,
+    stamps: true,
+    favorites: [ours],
+    ideas: true,
+    table: true,
+    steps: true,
+    basket: true,
   });
 
   // The answer waits in the conversations of the person, and nowhere public.

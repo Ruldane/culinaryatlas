@@ -13,6 +13,7 @@ from app.api.v1.assistant import SavedRecipe
 from app.api.v1.dependencies import AppSettings, CurrentUser, Db, Limiter, Store
 from app.api.v1.media import FILE, read_file
 from app.api.v1.model_access import may_use_model
+from app.api.v1.token_access import AssistantUser, HouseholdWriter
 from app.core.errors import ApiError
 from app.modules.studio.content import DraftContent
 
@@ -90,7 +91,7 @@ def _describe(request: KitchenRequest) -> KitchenHelp:
     )
 
 
-def _check_access(user: CurrentUser, settings: AppSettings, limiter: Limiter) -> None:
+def _check_access(user: AssistantUser, settings: AppSettings, limiter: Limiter) -> None:
     if not may_use_model(settings, user):
         raise ApiError(409, "model_off", "No model answers for this account.")
     limiter.hit("assistant", str(user.id), limit=30, seconds=3600)
@@ -114,20 +115,20 @@ def read_recipe_card(
 
 
 @router.post("/told-recipes", operation_id="tellRecipe", status_code=202, dependencies=MODEL)
-def tell_recipe(body: Story, user: CurrentUser, db: Db) -> KitchenHelp:
+def tell_recipe(body: Story, user: AssistantUser, db: Db) -> KitchenHelp:
     """Receive a recipe as it was told."""
     return _describe(service.receive_story(db, body.story, user.id))
 
 
 @router.post("/rescues", operation_id="askRescue", status_code=202, dependencies=MODEL)
-def ask_rescue(body: Trouble, user: CurrentUser, db: Db) -> KitchenHelp:
+def ask_rescue(body: Trouble, user: AssistantUser, db: Db) -> KitchenHelp:
     """Ask what to do with a dish that goes wrong."""
     return _describe(service.ask_rescue(db, user.id, body.slug, body.step, body.problem))
 
 
 @router.get("/kitchen-help/{request_id}", operation_id="getKitchenHelp")
 def get_kitchen_help(
-    request_id: UUID, user: CurrentUser, db: Db, response: Response
+    request_id: UUID, user: AssistantUser, db: Db, response: Response
 ) -> KitchenHelp:
     """Return a request and its answer."""
     response.headers["Cache-Control"] = "no-store"
@@ -135,7 +136,7 @@ def get_kitchen_help(
 
 
 @router.post("/kitchen-help/{request_id}/save", operation_id="saveKeptRecipe")
-def save_kept_recipe(request_id: UUID, user: CurrentUser, db: Db) -> SavedRecipe:
+def save_kept_recipe(request_id: UUID, user: HouseholdWriter, db: Db) -> SavedRecipe:
     """Copy the recipe to the studio, as a private draft."""
     request = service.find_help(db, user.id, request_id, lock=True)
     return SavedRecipe(recipe_id=service.save_recipe(db, request))

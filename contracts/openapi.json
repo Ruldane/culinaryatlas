@@ -6228,7 +6228,7 @@
           "basket"
         ],
         "summary": "Fill",
-        "description": "Add up some recipes. Nothing is stored. A pantry counts for the person who has one.",
+        "description": "Add up some recipes. Nothing is stored. A pantry counts for the person who has one.\n\nA program never sees the pantry here: only a session does.",
         "operationId": "fillBasket",
         "requestBody": {
           "content": {
@@ -15950,7 +15950,9 @@
           "recipe:read",
           "assistant:run",
           "kitchen:read",
-          "kitchen:write"
+          "kitchen:write",
+          "household:read",
+          "household:write"
         ],
         "title": "Scope",
         "description": "What a token opens."
