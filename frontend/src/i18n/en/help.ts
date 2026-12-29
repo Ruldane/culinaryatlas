@@ -61,6 +61,13 @@ export const help = {
   'help.pocket.gives':
     'An icon on your screen, recipes that open anywhere, and ticks that are never lost.',
 
+  'help.receipt.does':
+    'It puts a whole bag of shopping in the pantry, and remembers what each thing cost.',
+  'help.receipt.asks':
+    'A photo of the receipt, or a few lines by hand, and your look on each line.',
+  'help.receipt.gives':
+    'A full pantry, real prices for your basket, and the cost of a plate on each recipe.',
+
   'help.shopping.does': 'It keeps your lists of what to buy.',
   'help.shopping.asks':
     'A week of planned meals, which makes the list for you, or lines that you write.',

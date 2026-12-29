@@ -66,6 +66,13 @@ export const help: Record<keyof typeof en, string> = {
   'help.pocket.gives':
     'Une icône sur votre écran, des recettes qui s’ouvrent partout, et des coches jamais perdues.',
 
+  'help.receipt.does':
+    'Il range tout un sac de courses dans le placard, et retient le prix de chaque chose.',
+  'help.receipt.asks':
+    'Une photo du ticket, ou quelques lignes à la main, et votre œil sur chaque ligne.',
+  'help.receipt.gives':
+    'Un placard rempli, de vrais prix pour votre panier, et le coût d’une assiette sur chaque recette.',
+
   'help.shopping.does': 'Garde vos listes de courses.',
   'help.shopping.asks':
     'Une semaine de repas prévus, qui remplit la liste pour vous, ou des lignes que vous écrivez.',

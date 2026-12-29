@@ -69,6 +69,8 @@ U = unit; I = integration/API; C = frontend component; E = Playwright end-to-end
 | F49 | U/I/C/E | Hidden score, one vote each, closing by the last vote or the hour, exclusions of everyone, winner told once |
 | F50 | U/I/C/E | Real steps of the catalog, "better" is not "must", late meals said, told once, calendar file, freezer |
 | F51 | C/E | Real browser without network: list, recipe and tick; the tick told later; everything erased at sign-out |
+| F52 | I/C/E/Q | Nothing kept before a yes, link and impossible day dropped, a receipt is not a shelf, shop of another person refused, a fresh price not replaced by an old receipt |
+| F53 | I/C/E | Part of a pack, price of one plate, missing foods said, staples not counted |
 | Basket | U/I/C/E | Units added, scaled servings, pantry left out, PDF in both languages, withdrawn recipe |
 | Motion | C/E | Calm button kept, reduced motion of the device, contrast while things move |
 

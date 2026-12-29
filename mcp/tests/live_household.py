@@ -75,10 +75,15 @@ async def _price(use: Use, slug: str) -> dict[str, Any]:
             break
         await asyncio.sleep(1)
         search = await use("get_price_search", search_id=search["id"])
+    bought = {"name": food, "quantity": 1, "unit": "kg", "price": 3.1}
+    receipt = await use("keep_receipt", shop_id=shop["id"], lines=[bought])
+    dish = await use("cost_dish", shop_id=shop["id"], slug=slug)
     return {
         "shop": [known["name"], known["currency"]],
         "priced": [estimate["foods"][0]["price"]["found_by"], float(estimate["total"]) > 0],
         "searched": search["status"],
+        "receipt": [receipt["added"] == [food], receipt["priced"] == [food]],
+        "dish": [float(dish["dish"]) > 0, food in [one["name"] for one in dish["foods"]]],
     }
 
 

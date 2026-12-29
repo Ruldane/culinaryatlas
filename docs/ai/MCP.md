@@ -60,6 +60,8 @@ The server calls the API with the access token of one person. It holds no busine
 | estimate_basket | What some recipes cost in a shop, roughly, and the foods without a price (F47) | household:read |
 | note_shop_prices | Writes prices that the program read online, each with its page (F47) | household:write |
 | search_shop_prices, get_price_search | The model of the site searches instead, for a program that cannot (F47) | assistant:run |
+| keep_receipt | Puts the food of a receipt in the pantry with what it cost; the program reads the photo itself (F52) | household:write |
+| cost_dish | What a dish and one plate of it cost in a shop, and the foods without a price (F53) | household:read |
 | get_passport | The countries cooked so far (F28) | household:read |
 | list_favorites, keep_recipe | The favorites (F07) | household:read, household:write |
 | get_suggestions | Recipes to discover, each with its reason (F25) | household:read |
@@ -130,5 +132,6 @@ Use the actual versioned Playwright E2E suite under frontend/tests/e2e for repro
 - [test_api_tokens.py](../../backend/tests/features/accounts/test_api_tokens.py): scopes, expiry, revocation, limits, and the routes that a token does not open.
 - [test_household_tokens.py](../../backend/tests/features/accounts/test_household_tokens.py): what a program reads and adds at home, that it ticks a line but deletes nothing, and that a basket never shows it the pantry.
 - [test_shops.py](../../mcp/tests/test_shops.py): a price needs its page, and what an estimate says.
+- [test_receipts.py](../../mcp/tests/test_receipts.py): a confirmed receipt, and the cost of a plate.
 - [test_homes.py](../../mcp/tests/test_homes.py): the home without private details, and votes that hide the score.
 - [mcp.spec.ts](../../frontend/tests/e2e/mcp.spec.ts): a token created in the browser, a real client over stdio, an adaptation with the fake model, nothing published, then the token revoked.

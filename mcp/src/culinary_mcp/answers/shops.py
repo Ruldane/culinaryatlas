@@ -33,7 +33,7 @@ class SeenPrice(BaseModel):
     unit: str | None
     basis: Literal["shop", "other"] = Field(description="other: another shop of the country.")
     source: str | None
-    found_by: Literal["person", "program", "assistant"]
+    found_by: Literal["person", "program", "assistant", "receipt"]
     found_on: datetime
     old: bool = Field(description="Seen more than 60 days ago: worth looking again.")
 
@@ -84,3 +84,31 @@ class PriceSearch(BaseModel):
     asked: list[str]
     found: list[str]
     not_found: list[str]
+
+
+class ReceiptKept(BaseModel):
+    """What entered the pantry, and whose price is now known."""
+
+    added: list[str]
+    priced: list[str]
+
+
+class PlateFood(BaseModel):
+    """What one food adds to the dish."""
+
+    name: str
+    cost: str
+    rough: bool
+    old: bool = Field(description="The price is more than 60 days old.")
+
+
+class PlateCost(BaseModel):
+    """What a dish costs, roughly. Only the part of each packet that is used counts."""
+
+    shop: Shop
+    servings: int | None
+    dish: str
+    plate: str | None = Field(description="Null: the recipe does not say how many it serves.")
+    foods: list[PlateFood]
+    missing: list[UnpricedFood] = Field(description="Without a price: the dish costs more.")
+    staples: list[str] = Field(description="Not counted.")

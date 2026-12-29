@@ -43,9 +43,10 @@ export function useShops(signedIn: boolean) {
     chosen: signedIn ? data?.items.find(({ id }) => id === wanted) : undefined,
     choose,
     add: async (body: NewShop) => {
-      const { id } = await dataOf(addShop({ body }));
+      const shop = await dataOf(addShop({ body }));
       await queries.invalidateQueries({ queryKey: SHOPS });
-      choose(id);
+      choose(shop.id);
+      return shop;
     },
     remove: async (id: string) => {
       await dataOf(removeShop({ path: { shop_id: id } }));
@@ -72,7 +73,10 @@ export function useEstimate(shopId: string | undefined, order: Basket) {
 /** Write a price, or forget one. Every estimate then changes. */
 export function usePrices(shopId: string) {
   const queries = useQueryClient();
-  const refresh = () => queries.invalidateQueries({ queryKey: ESTIMATES });
+  const refresh = async () => {
+    await queries.invalidateQueries({ queryKey: ESTIMATES });
+    await queries.invalidateQueries({ queryKey: ['plate'] });
+  };
   return {
     note: async (price: NewPrice) => {
       await dataOf(notePrices({ path: { shop_id: shopId }, body: { prices: [price] } }));

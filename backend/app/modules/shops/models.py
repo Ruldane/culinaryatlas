@@ -30,6 +30,8 @@ class FoundBy(StrEnum):
     PROGRAM = "program"
     # The model of the site.
     ASSISTANT = "assistant"
+    # A till receipt that the person confirmed: what was really paid.
+    RECEIPT = "receipt"
 
 
 class Shop(Base):
@@ -57,7 +59,9 @@ class ShopPrice(Base):
         CheckConstraint("price > 0", name="price"),
         CheckConstraint("quantity > 0", name="quantity"),
         CheckConstraint("basis IN ('shop', 'other')", name="basis"),
-        CheckConstraint("found_by IN ('person', 'program', 'assistant')", name="found_by"),
+        CheckConstraint(
+            "found_by IN ('person', 'program', 'assistant', 'receipt')", name="found_by"
+        ),
     )
 
     id: Mapped[UUID] = mapped_column(primary_key=True, server_default=text("uuidv7()"))

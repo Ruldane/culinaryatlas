@@ -69,6 +69,18 @@ class FakeModel:
             ]
         }
 
+    def _read_receipt(self, _: dict[str, Any]) -> dict[str, Any]:
+        line = {"packs": 1, "quantity": 1, "unit": "kg", "loose": False, "sure": True}
+        return {
+            "shop": "Corner Market",
+            "day": None,
+            "currency": "EUR",
+            "foods": [
+                line | {"name": "aubergine", "product": "AUBERGINES", "price": 3.2},
+                line | {"name": "tomato", "product": "TOMATES GRAPPE", "price": 2.5},
+            ],
+        }
+
     def _read_card(self, _: dict[str, Any]) -> dict[str, Any]:
         return self._kept("Grandma's potato cake", "Pommes de terre, 1 kg. Beurre.")
 

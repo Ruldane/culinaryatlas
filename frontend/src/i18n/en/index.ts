@@ -24,6 +24,7 @@ import { planning } from './planning';
 import { postcards } from './postcards';
 import { reading } from './reading';
 import { pocket } from './pocket';
+import { receipts } from './receipts';
 import { recipes } from './recipes';
 import { reminders } from './reminders';
 import { security } from './security';
@@ -38,6 +39,7 @@ export const subjects = [
   common,
   accounts,
   pocket,
+  receipts,
   recipes,
   reminders,
   atlas,
@@ -76,6 +78,7 @@ export const texts = {
   ...common,
   ...accounts,
   ...pocket,
+  ...receipts,
   ...recipes,
   ...reminders,
   ...atlas,

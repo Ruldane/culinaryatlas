@@ -60,6 +60,7 @@ For each feature, check only after implementation, required tests, docs and acce
 - [ ] F48 The shared home and F49 the vote of the evening, built: [API tests](../backend/tests/features/homes), [vote tests](../backend/tests/features/votes), [screen tests](../frontend/src/pages/homes/homes.test.tsx), [MCP tests](../mcp/tests/test_homes.py), [browser journey](../frontend/tests/e2e/homes.spec.ts).
 - [ ] F50 The evening before, built: [rules and API tests](../backend/tests/features/reminders), [screen tests](../frontend/src/pages/planning/reminders.test.tsx), [MCP tests](../mcp/tests/test_household.py), [browser journey](../frontend/tests/e2e/reminders.spec.ts).
 - [ ] F51 The site in the pocket, built: [screen tests](../frontend/src/pages/pocket/pocket.test.tsx), [token tests](../backend/tests/features/accounts/test_household_tokens.py), [browser journey without network](../frontend/tests/e2e/pocket.spec.ts).
+- [ ] F52 The till receipt and F53 what a plate costs, built: [API tests](../backend/tests/features/shops/test_receipts.py), [screen tests](../frontend/src/pages/planning/receipt.test.tsx), [MCP tests](../mcp/tests/test_receipts.py), [browser journey](../frontend/tests/e2e/receipt.spec.ts).
 - [ ] Basket and PDF, classics of the world, living site, built: [screen tests](../frontend/src/pages/basket/basket.test.tsx), [classics tests](../backend/tests/unit/test_classics.py), [browser journey](../frontend/tests/e2e/living.spec.ts).
 
 ## Latest evidence

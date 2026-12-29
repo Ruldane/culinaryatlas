@@ -1,10 +1,10 @@
 """Keep the shops of a person, and the prices that were seen there."""
 
 from collections.abc import Sequence
-from datetime import timedelta
+from datetime import datetime, timedelta
 from uuid import UUID
 
-from sqlalchemy import func, literal, or_, select
+from sqlalchemy import and_, func, literal, or_, select
 from sqlalchemy.dialects.postgresql import insert
 from sqlalchemy.orm import Session
 
@@ -19,6 +19,8 @@ MOST_SHOPS = 10
 MOST_PRICES = 1000
 # After two months a price is still an idea, and the page says its age.
 OLD_AFTER = timedelta(days=60)
+# What the person read or paid. Nothing found online replaces it while it is fresh.
+SURE = (FoundBy.PERSON, FoundBy.RECEIPT)
 
 
 def list_shops(db: Session, user_id: UUID) -> Sequence[Shop]:
@@ -54,10 +56,14 @@ def add_shop(db: Session, user_id: UUID, wanted: NewShop) -> Shop:
 
 
 def note_prices(
-    db: Session, shop: Shop, prices: Sequence[NewPrice], found_by: FoundBy
+    db: Session,
+    shop: Shop,
+    prices: Sequence[NewPrice],
+    found_by: FoundBy,
+    found_on: datetime | None = None,
 ) -> PricesNoted:
     """Write prices. What the person read themselves stays until it is old."""
-    if found_by != FoundBy.PERSON and any(price.source is None for price in prices):
+    if found_by not in SURE and any(price.source is None for price in prices):
         raise ApiError(
             422, "source_needed", "Give the page that shows each price.", fields=["source"]
         )
@@ -69,17 +75,21 @@ def note_prices(
         raise ApiError(409, "too_many_prices", "This shop has too many prices.")
     answer = PricesNoted(noted=[], kept=[])
     for key, price in by_key.items():
-        values = price.model_dump() | {"found_by": found_by, "found_on": func.now()}
+        values = price.model_dump() | {"found_by": found_by, "found_on": found_on or func.now()}
         written = db.scalar(
             insert(ShopPrice)
             .values(shop_id=shop.id, key=key, **values)
             .on_conflict_do_update(
                 index_elements=["shop_id", "key"],
                 set_=values,
-                where=or_(
-                    ShopPrice.found_by != FoundBy.PERSON,
-                    ShopPrice.found_on < func.now() - OLD_AFTER,
-                    literal(found_by == FoundBy.PERSON),
+                where=and_(
+                    # An old receipt does not hide what is known since.
+                    ShopPrice.found_on <= (found_on or func.now()),
+                    or_(
+                        ShopPrice.found_by.not_in(SURE),
+                        ShopPrice.found_on < func.now() - OLD_AFTER,
+                        literal(found_by in SURE),
+                    ),
                 ),
             )
             .returning(ShopPrice.id)

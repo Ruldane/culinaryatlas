@@ -7131,6 +7131,77 @@
         }
       }
     },
+    "/api/v1/me/shops/{shop_id}/plates/{slug}": {
+      "get": {
+        "tags": [
+          "shops"
+        ],
+        "summary": "Read Plate",
+        "description": "Say what a dish and one plate of it cost, with the prices of this shop.",
+        "operationId": "costPlate",
+        "parameters": [
+          {
+            "name": "shop_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "uuid",
+              "title": "Shop Id"
+            }
+          },
+          {
+            "name": "slug",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "title": "Slug"
+            }
+          },
+          {
+            "name": "servings",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "type": "integer",
+                  "maximum": 100,
+                  "minimum": 1
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "Servings"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/PlateCost"
+                }
+              }
+            }
+          },
+          "4XX": {
+            "description": "The request was refused",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
     "/api/v1/me/shops/{shop_id}/prices": {
       "post": {
         "tags": [
@@ -7301,6 +7372,135 @@
               "application/json": {
                 "schema": {
                   "$ref": "#/components/schemas/PriceSearch"
+                }
+              }
+            }
+          },
+          "4XX": {
+            "description": "The request was refused",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/assistant/receipt-images": {
+      "post": {
+        "tags": [
+          "assistant"
+        ],
+        "summary": "Read Receipt Photo",
+        "description": "Receive a photo as the body of the request. It is deleted once it has been read.",
+        "operationId": "readReceiptPhoto",
+        "requestBody": {
+          "content": {
+            "application/octet-stream": {
+              "schema": {
+                "type": "string",
+                "format": "binary"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "202": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ReceiptPhoto"
+                }
+              }
+            }
+          },
+          "4XX": {
+            "description": "The request was refused",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/assistant/receipt-images/{photo_id}": {
+      "get": {
+        "tags": [
+          "assistant"
+        ],
+        "summary": "Get Receipt Photo",
+        "description": "Return what was read, for the person to correct.",
+        "operationId": "getReceiptPhoto",
+        "parameters": [
+          {
+            "name": "photo_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "uuid",
+              "title": "Photo Id"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ReceiptPhoto"
+                }
+              }
+            }
+          },
+          "4XX": {
+            "description": "The request was refused",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/me/receipts": {
+      "post": {
+        "tags": [
+          "shops"
+        ],
+        "summary": "Keep Receipt",
+        "description": "Fill the pantry with the confirmed lines, and note what they cost.",
+        "operationId": "keepReceipt",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/Receipt"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "201": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/PutAway"
                 }
               }
             }
@@ -12029,7 +12229,8 @@
         "enum": [
           "person",
           "program",
-          "assistant"
+          "assistant",
+          "receipt"
         ],
         "title": "FoundBy",
         "description": "Who wrote a price."
@@ -15855,6 +16056,106 @@
         "title": "PlannedDinners",
         "description": "The dinners of a person, the latest first."
       },
+      "PlateCost": {
+        "properties": {
+          "shop": {
+            "$ref": "#/components/schemas/ShopItem"
+          },
+          "servings": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Servings",
+            "description": "Null: the recipe does not say."
+          },
+          "dish": {
+            "type": "string",
+            "title": "Dish"
+          },
+          "plate": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Plate"
+          },
+          "foods": {
+            "items": {
+              "$ref": "#/components/schemas/PlateFood"
+            },
+            "type": "array",
+            "title": "Foods",
+            "description": "The most expensive first."
+          },
+          "missing": {
+            "items": {
+              "$ref": "#/components/schemas/UnpricedFood"
+            },
+            "type": "array",
+            "title": "Missing"
+          },
+          "staples": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Staples",
+            "description": "Salt, water and the like: not counted."
+          }
+        },
+        "type": "object",
+        "required": [
+          "shop",
+          "servings",
+          "dish",
+          "plate",
+          "foods",
+          "missing",
+          "staples"
+        ],
+        "title": "PlateCost",
+        "description": "Only the part of each packet that goes in the dish. Foods without a price are said."
+      },
+      "PlateFood": {
+        "properties": {
+          "name": {
+            "type": "string",
+            "title": "Name"
+          },
+          "cost": {
+            "type": "string",
+            "title": "Cost"
+          },
+          "rough": {
+            "type": "boolean",
+            "title": "Rough",
+            "description": "The amounts could not be compared well."
+          },
+          "old": {
+            "type": "boolean",
+            "title": "Old",
+            "description": "The price is more than 60 days old."
+          }
+        },
+        "type": "object",
+        "required": [
+          "name",
+          "cost",
+          "rough",
+          "old"
+        ],
+        "title": "PlateFood",
+        "description": "What one food adds to the dish."
+      },
       "PostcardCreated": {
         "properties": {
           "postcard": {
@@ -16323,6 +16624,31 @@
         "title": "Progress",
         "description": "What changed in one kitchen. What is left out stays as it is."
       },
+      "PutAway": {
+        "properties": {
+          "added": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Added"
+          },
+          "priced": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Priced"
+          }
+        },
+        "type": "object",
+        "required": [
+          "added",
+          "priced"
+        ],
+        "title": "PutAway",
+        "description": "What entered the pantry, and whose price is now known."
+      },
       "ReactionKind": {
         "type": "string",
         "enum": [
@@ -16396,6 +16722,233 @@
         ],
         "title": "Reason",
         "description": "Why."
+      },
+      "Receipt": {
+        "properties": {
+          "shop_id": {
+            "anyOf": [
+              {
+                "type": "string",
+                "format": "uuid"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Shop Id"
+          },
+          "day": {
+            "anyOf": [
+              {
+                "type": "string",
+                "format": "date"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Day"
+          },
+          "lines": {
+            "items": {
+              "$ref": "#/components/schemas/ReceiptLine"
+            },
+            "type": "array",
+            "maxItems": 60,
+            "minItems": 1,
+            "title": "Lines"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "lines"
+        ],
+        "title": "Receipt",
+        "description": "What was bought, and where. Without a shop, the prices are not kept."
+      },
+      "ReceiptLine": {
+        "properties": {
+          "quantity": {
+            "anyOf": [
+              {
+                "type": "number",
+                "maximum": 100000.0,
+                "exclusiveMinimum": 0.0
+              },
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Quantity"
+          },
+          "unit": {
+            "anyOf": [
+              {
+                "type": "string",
+                "enum": [
+                  "g",
+                  "kg",
+                  "ml",
+                  "l",
+                  "tsp",
+                  "tbsp",
+                  "cup",
+                  "oz",
+                  "lb",
+                  "clove",
+                  "slice",
+                  "sprig",
+                  "bunch",
+                  "can"
+                ]
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Unit"
+          },
+          "name": {
+            "type": "string",
+            "maxLength": 60,
+            "minLength": 1,
+            "pattern": "^[^\\x00]*$",
+            "title": "Name",
+            "description": "Plain, as a recipe would say it."
+          },
+          "product": {
+            "type": "string",
+            "maxLength": 160,
+            "minLength": 0,
+            "pattern": "^[^\\x00]*$",
+            "title": "Product",
+            "description": "The words of the receipt.",
+            "default": ""
+          },
+          "packs": {
+            "type": "integer",
+            "maximum": 100.0,
+            "minimum": 1.0,
+            "title": "Packs",
+            "default": 1
+          },
+          "price": {
+            "anyOf": [
+              {
+                "type": "number",
+                "exclusiveMaximum": 10000000.0,
+                "exclusiveMinimum": 0.0
+              },
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Price",
+            "description": "Paid for the whole line."
+          },
+          "loose": {
+            "type": "boolean",
+            "title": "Loose",
+            "description": "Weighed at the shop.",
+            "default": false
+          },
+          "frozen": {
+            "type": "boolean",
+            "title": "Frozen",
+            "description": "It goes in the freezer.",
+            "default": false
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "name"
+        ],
+        "title": "ReceiptLine",
+        "description": "One line, as the person confirmed it. Its amount is that of one pack."
+      },
+      "ReceiptPhoto": {
+        "properties": {
+          "id": {
+            "type": "string",
+            "format": "uuid",
+            "title": "Id"
+          },
+          "status": {
+            "type": "string",
+            "enum": [
+              "queued",
+              "running",
+              "succeeded",
+              "failed"
+            ],
+            "title": "Status"
+          },
+          "lines": {
+            "items": {
+              "$ref": "#/components/schemas/SeenLine"
+            },
+            "type": "array",
+            "title": "Lines"
+          },
+          "shop": {
+            "type": "string",
+            "title": "Shop"
+          },
+          "day": {
+            "anyOf": [
+              {
+                "type": "string",
+                "format": "date"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Day"
+          },
+          "currency": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Currency"
+          },
+          "error": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Error"
+          }
+        },
+        "type": "object",
+        "required": [
+          "id",
+          "status",
+          "lines",
+          "shop",
+          "day",
+          "currency",
+          "error"
+        ],
+        "title": "ReceiptPhoto",
+        "description": "A receipt being read. Ask again until `status` is final."
       },
       "RecipeDetail": {
         "properties": {
@@ -17709,6 +18262,79 @@
         ],
         "title": "SecretLink",
         "description": "The secret of a link. It is shown once: the site only keeps its hash."
+      },
+      "SeenLine": {
+        "properties": {
+          "name": {
+            "type": "string",
+            "title": "Name"
+          },
+          "product": {
+            "type": "string",
+            "title": "Product"
+          },
+          "packs": {
+            "type": "integer",
+            "title": "Packs"
+          },
+          "quantity": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Quantity",
+            "description": "What one pack holds."
+          },
+          "unit": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Unit"
+          },
+          "price": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Price",
+            "description": "Paid for the whole line, with its cents."
+          },
+          "loose": {
+            "type": "boolean",
+            "title": "Loose"
+          },
+          "sure": {
+            "type": "boolean",
+            "title": "Sure",
+            "description": "False: ask the person before anything else."
+          }
+        },
+        "type": "object",
+        "required": [
+          "name",
+          "product",
+          "packs",
+          "quantity",
+          "unit",
+          "price",
+          "loose",
+          "sure"
+        ],
+        "title": "SeenLine",
+        "description": "What a model believes it read."
       },
       "SeenRecipe": {
         "properties": {

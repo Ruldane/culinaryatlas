@@ -73,6 +73,8 @@ Prefer stillness? One button at the foot of every page calms everything, and the
 - *The vote of the evening*: a few dishes, one vote each, and the site announces the winner.
 - *The evening before*: "soak the chickpeas tonight", read in the recipe itself.
 - *The site in the pocket*: it installs like an app, and your lists open in a shop without network.
+- *The till receipt*: a photo, your look on each line, and the pantry fills with what you really paid.
+- *What a plate costs*: on each recipe, with the prices of your own shop.
 
 **Ask**
 - An assistant answers from the recipes of the site and links each one it used. It can adapt or translate a recipe, and fixed food safety rules read its answers.

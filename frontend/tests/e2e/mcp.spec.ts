@@ -79,6 +79,8 @@ test('a program with a token searches and adapts, and publishes nothing', async 
     steps: true,
     basket: true,
     shop: ['Corner Market', 'EUR'],
+    receipt: [true, true],
+    dish: [true, true],
     priced: ['program', true],
     searched: 'succeeded',
     home: 'Rue des Lilas',

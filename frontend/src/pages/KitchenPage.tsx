@@ -26,6 +26,7 @@ const GROUPS = [
       ['/vote', t('kitchen.vote'), t('kitchen.vote.text'), 'chili'],
       ['/pantry', t('kitchen.pantry'), t('kitchen.pantry.text'), 'honey'],
       ['/shopping', t('kitchen.shopping'), t('kitchen.shopping.text'), 'carrot'],
+      ['/receipt', t('kitchen.receipt'), t('kitchen.receipt.text'), 'oil'],
       ['/plan', t('kitchen.plan'), t('kitchen.plan.text'), 'rice'],
       ['/reminders', t('kitchen.reminders'), t('kitchen.reminders.text'), 'milk'],
       ['/pocket', t('kitchen.pocket'), t('kitchen.pocket.text'), 'shell'],

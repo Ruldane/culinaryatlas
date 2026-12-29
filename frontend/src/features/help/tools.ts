@@ -9,6 +9,7 @@ export const TOOLS = {
   pantry: '/pantry',
   basket: '/basket',
   shopping: '/shopping',
+  receipt: '/receipt',
   plan: '/plan',
   reminders: '/reminders',
   pocket: '/pocket',

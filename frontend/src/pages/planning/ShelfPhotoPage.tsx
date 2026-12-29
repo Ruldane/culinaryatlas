@@ -1,5 +1,5 @@
 import { useMutation, useQuery } from '@tanstack/react-query';
-import { useId, useState } from 'react';
+import { useState } from 'react';
 import { Link, useNavigate } from 'react-router';
 
 import { Field } from '@/components/forms/Field';
@@ -9,9 +9,10 @@ import { PageTitle } from '@/components/ui/PageTitle';
 import { Waiting } from '@/components/ui/Waiting';
 import { RequireUser } from '@/features/accounts/RequireUser';
 import { MeasureFields } from '@/features/planning/MeasureFields';
+import { describeReason, isRead, PhotoInput } from '@/features/planning/PhotoInput';
 import { usePantry, useRefreshPlanning } from '@/features/planning/usePlanning';
 import { readMeasure } from '@/features/recipes/units';
-import { hasMessage, t } from '@/i18n';
+import { t } from '@/i18n';
 import { addToPantry, dataOf, type FoundFood, getFoodPhoto, readFoodPhoto } from '@/lib/api';
 
 import styles from './planning.module.css';
@@ -46,11 +47,10 @@ function Reader() {
     queryKey: ['food-photo', id],
     queryFn: ({ signal }) => dataOf(getFoodPhoto({ path: { photo_id: id ?? '' }, signal })),
     enabled: Boolean(id),
-    refetchInterval: ({ state }) =>
-      state.data?.status === 'succeeded' || state.data?.status === 'failed' ? false : 1000,
+    refetchInterval: ({ state }) => (isRead(state.data?.status) ? false : 1000),
   });
   const problem = upload.error ?? error;
-  const reading = upload.isPending || (id && !error && !isOver(photo?.status));
+  const reading = upload.isPending || (id && !error && !isRead(photo?.status));
   return (
     <>
       <div className={styles.notes}>
@@ -59,7 +59,9 @@ function Reader() {
           <strong>{t('shelf.privacy')}</strong>
         </p>
       </div>
-      {!reading && <PhotoInput again={Boolean(id)} onFile={upload.mutate} />}
+      {!reading && (
+        <PhotoInput label={t(id ? 'shelf.again' : 'shelf.choose')} onFile={upload.mutate} />
+      )}
       <p role="status">{reading && t('shelf.reading')}</p>
       {problem && <p role="alert">{describeProblem(problem)}</p>}
       {photo?.status === 'failed' && (
@@ -69,34 +71,6 @@ function Reader() {
       )}
       {photo?.status === 'succeeded' && <Found key={photo.id} foods={photo.foods} />}
     </>
-  );
-}
-
-const isOver = (status?: string) => status === 'succeeded' || status === 'failed';
-
-function describeReason(code: string | null): string {
-  const key = `problem.${code ?? ''}`;
-  return hasMessage(key) ? t(key) : t('problem.unexpected');
-}
-
-function PhotoInput({ again, onFile }: { again: boolean; onFile: (file: File) => void }) {
-  const id = useId();
-  return (
-    <div className={styles.notes}>
-      <label htmlFor={id}>{t(again ? 'shelf.again' : 'shelf.choose')}</label>
-      <input
-        id={id}
-        type="file"
-        className={styles.file}
-        accept="image/jpeg,image/png,image/webp"
-        onChange={(event) => {
-          const [file] = event.target.files ?? [];
-          // The same file can be chosen again after a problem.
-          event.target.value = '';
-          if (file) onFile(file);
-        }}
-      />
-    </div>
   );
 }
 

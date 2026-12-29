@@ -1535,7 +1535,7 @@ export type FoodPrice = {
  *
  * Who wrote a price.
  */
-export type FoundBy = 'person' | 'program' | 'assistant';
+export type FoundBy = 'person' | 'program' | 'assistant' | 'receipt';
 
 /**
  * FoundFood
@@ -3763,6 +3763,73 @@ export type PlannedDinners = {
 };
 
 /**
+ * PlateCost
+ *
+ * Only the part of each packet that goes in the dish. Foods without a price are said.
+ */
+export type PlateCost = {
+    shop: ShopItem;
+    /**
+     * Servings
+     *
+     * Null: the recipe does not say.
+     */
+    servings: number | null;
+    /**
+     * Dish
+     */
+    dish: string;
+    /**
+     * Plate
+     */
+    plate: string | null;
+    /**
+     * Foods
+     *
+     * The most expensive first.
+     */
+    foods: Array<PlateFood>;
+    /**
+     * Missing
+     */
+    missing: Array<UnpricedFood>;
+    /**
+     * Staples
+     *
+     * Salt, water and the like: not counted.
+     */
+    staples: Array<string>;
+};
+
+/**
+ * PlateFood
+ *
+ * What one food adds to the dish.
+ */
+export type PlateFood = {
+    /**
+     * Name
+     */
+    name: string;
+    /**
+     * Cost
+     */
+    cost: string;
+    /**
+     * Rough
+     *
+     * The amounts could not be compared well.
+     */
+    rough: boolean;
+    /**
+     * Old
+     *
+     * The price is more than 60 days old.
+     */
+    old: boolean;
+};
+
+/**
  * PostcardCreated
  *
  * The card, and the secret of its link. It is shown once.
@@ -4043,6 +4110,22 @@ export type Progress = {
 };
 
 /**
+ * PutAway
+ *
+ * What entered the pantry, and whose price is now known.
+ */
+export type PutAway = {
+    /**
+     * Added
+     */
+    added: Array<string>;
+    /**
+     * Priced
+     */
+    priced: Array<string>;
+};
+
+/**
  * ReactionKind
  *
  * What a reader can say of a recipe without words.
@@ -4093,6 +4176,112 @@ export type ReadinessReport = {
  * Why.
  */
 export type Reason = 'unsafe' | 'harassment' | 'spam' | 'rights' | 'other';
+
+/**
+ * Receipt
+ *
+ * What was bought, and where. Without a shop, the prices are not kept.
+ */
+export type Receipt = {
+    /**
+     * Shop Id
+     */
+    shop_id?: string | null;
+    /**
+     * Day
+     */
+    day?: string | null;
+    /**
+     * Lines
+     */
+    lines: Array<ReceiptLine>;
+};
+
+/**
+ * ReceiptLine
+ *
+ * One line, as the person confirmed it. Its amount is that of one pack.
+ */
+export type ReceiptLine = {
+    /**
+     * Quantity
+     */
+    quantity?: number | string | null;
+    /**
+     * Unit
+     */
+    unit?: 'g' | 'kg' | 'ml' | 'l' | 'tsp' | 'tbsp' | 'cup' | 'oz' | 'lb' | 'clove' | 'slice' | 'sprig' | 'bunch' | 'can' | null;
+    /**
+     * Name
+     *
+     * Plain, as a recipe would say it.
+     */
+    name: string;
+    /**
+     * Product
+     *
+     * The words of the receipt.
+     */
+    product?: string;
+    /**
+     * Packs
+     */
+    packs?: number;
+    /**
+     * Price
+     *
+     * Paid for the whole line.
+     */
+    price?: number | string | null;
+    /**
+     * Loose
+     *
+     * Weighed at the shop.
+     */
+    loose?: boolean;
+    /**
+     * Frozen
+     *
+     * It goes in the freezer.
+     */
+    frozen?: boolean;
+};
+
+/**
+ * ReceiptPhoto
+ *
+ * A receipt being read. Ask again until `status` is final.
+ */
+export type ReceiptPhoto = {
+    /**
+     * Id
+     */
+    id: string;
+    /**
+     * Status
+     */
+    status: 'queued' | 'running' | 'succeeded' | 'failed';
+    /**
+     * Lines
+     */
+    lines: Array<SeenLine>;
+    /**
+     * Shop
+     */
+    shop: string;
+    /**
+     * Day
+     */
+    day: string | null;
+    /**
+     * Currency
+     */
+    currency: string | null;
+    /**
+     * Error
+     */
+    error: string | null;
+};
 
 /**
  * RecipeDetail
@@ -4798,6 +4987,52 @@ export type SecretLink = {
      * Secret
      */
     secret: string;
+};
+
+/**
+ * SeenLine
+ *
+ * What a model believes it read.
+ */
+export type SeenLine = {
+    /**
+     * Name
+     */
+    name: string;
+    /**
+     * Product
+     */
+    product: string;
+    /**
+     * Packs
+     */
+    packs: number;
+    /**
+     * Quantity
+     *
+     * What one pack holds.
+     */
+    quantity: string | null;
+    /**
+     * Unit
+     */
+    unit: string | null;
+    /**
+     * Price
+     *
+     * Paid for the whole line, with its cents.
+     */
+    price: string | null;
+    /**
+     * Loose
+     */
+    loose: boolean;
+    /**
+     * Sure
+     *
+     * False: ask the person before anything else.
+     */
+    sure: boolean;
 };
 
 /**
@@ -10946,6 +11181,45 @@ export type EstimateBasketResponses = {
 
 export type EstimateBasketResponse = EstimateBasketResponses[keyof EstimateBasketResponses];
 
+export type CostPlateData = {
+    body?: never;
+    path: {
+        /**
+         * Shop Id
+         */
+        shop_id: string;
+        /**
+         * Slug
+         */
+        slug: string;
+    };
+    query?: {
+        /**
+         * Servings
+         */
+        servings?: number | null;
+    };
+    url: '/api/v1/me/shops/{shop_id}/plates/{slug}';
+};
+
+export type CostPlateErrors = {
+    /**
+     * The request was refused
+     */
+    '4XX': ErrorResponse;
+};
+
+export type CostPlateError = CostPlateErrors[keyof CostPlateErrors];
+
+export type CostPlateResponses = {
+    /**
+     * Successful Response
+     */
+    200: PlateCost;
+};
+
+export type CostPlateResponse = CostPlateResponses[keyof CostPlateResponses];
+
 export type NotePricesData = {
     body: NewPrices;
     path: {
@@ -11064,6 +11338,86 @@ export type GetPriceSearchResponses = {
 };
 
 export type GetPriceSearchResponse = GetPriceSearchResponses[keyof GetPriceSearchResponses];
+
+export type ReadReceiptPhotoData = {
+    body: Blob | File;
+    path?: never;
+    query?: never;
+    url: '/api/v1/assistant/receipt-images';
+};
+
+export type ReadReceiptPhotoErrors = {
+    /**
+     * The request was refused
+     */
+    '4XX': ErrorResponse;
+};
+
+export type ReadReceiptPhotoError = ReadReceiptPhotoErrors[keyof ReadReceiptPhotoErrors];
+
+export type ReadReceiptPhotoResponses = {
+    /**
+     * Successful Response
+     */
+    202: ReceiptPhoto;
+};
+
+export type ReadReceiptPhotoResponse = ReadReceiptPhotoResponses[keyof ReadReceiptPhotoResponses];
+
+export type GetReceiptPhotoData = {
+    body?: never;
+    path: {
+        /**
+         * Photo Id
+         */
+        photo_id: string;
+    };
+    query?: never;
+    url: '/api/v1/assistant/receipt-images/{photo_id}';
+};
+
+export type GetReceiptPhotoErrors = {
+    /**
+     * The request was refused
+     */
+    '4XX': ErrorResponse;
+};
+
+export type GetReceiptPhotoError = GetReceiptPhotoErrors[keyof GetReceiptPhotoErrors];
+
+export type GetReceiptPhotoResponses = {
+    /**
+     * Successful Response
+     */
+    200: ReceiptPhoto;
+};
+
+export type GetReceiptPhotoResponse = GetReceiptPhotoResponses[keyof GetReceiptPhotoResponses];
+
+export type KeepReceiptData = {
+    body: Receipt;
+    path?: never;
+    query?: never;
+    url: '/api/v1/me/receipts';
+};
+
+export type KeepReceiptErrors = {
+    /**
+     * The request was refused
+     */
+    '4XX': ErrorResponse;
+};
+
+export type KeepReceiptError = KeepReceiptErrors[keyof KeepReceiptErrors];
+
+export type KeepReceiptResponses = {
+    /**
+     * Successful Response
+     */
+    201: PutAway;
+};
+
+export type KeepReceiptResponse = KeepReceiptResponses[keyof KeepReceiptResponses];
 
 export type GetMealPlanData = {
     body?: never;

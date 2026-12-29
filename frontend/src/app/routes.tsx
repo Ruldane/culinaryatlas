@@ -47,6 +47,7 @@ import { DiscoverPage } from '@/pages/planning/DiscoverPage';
 import { PantryPage } from '@/pages/planning/PantryPage';
 import { PlanPage } from '@/pages/planning/PlanPage';
 import { PocketPage } from '@/pages/pocket/PocketPage';
+import { ReceiptPage } from '@/pages/planning/ReceiptPage';
 import { RemindersPage } from '@/pages/planning/RemindersPage';
 import { ShelfPhotoPage } from '@/pages/planning/ShelfPhotoPage';
 import { ShoppingListPage } from '@/pages/planning/ShoppingListPage';
@@ -117,6 +118,7 @@ export const routes: RouteObject[] = [
       { path: '/pantry/photo', element: <ShelfPhotoPage /> },
       { path: '/plan', element: <PlanPage /> },
       { path: '/pocket', element: <PocketPage /> },
+      { path: '/receipt', element: <ReceiptPage /> },
       { path: '/reminders', element: <RemindersPage /> },
       { path: '/shopping', element: <ShoppingPage /> },
       { path: '/shopping/:id', element: <ShoppingListPage key="list" /> },

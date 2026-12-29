@@ -36,7 +36,8 @@ class FoodPhoto(BaseModel):
     error: str | None
 
 
-def _check_access(user: CurrentUser, settings: AppSettings) -> None:
+def check_access(user: CurrentUser, settings: AppSettings) -> None:
+    """Refuse a person to whom no model is open."""
     if not may_use_model(settings, user):
         raise ApiError(409, "model_off", "No model reads photos for this account.")
 
@@ -46,7 +47,7 @@ def _check_access(user: CurrentUser, settings: AppSettings) -> None:
     operation_id="readFoodPhoto",
     status_code=202,
     openapi_extra={"requestBody": FILE},
-    dependencies=[Depends(_check_access)],
+    dependencies=[Depends(check_access)],
 )
 def read_food_photo(
     user: CurrentUser, content: Annotated[bytes, Depends(read_file)], db: Db, store: Store

@@ -32,3 +32,16 @@ The owner chose these ten ideas on 2026-12-29 and asked for all of them without 
 - Signing out, or another person signing in, erases everything that was kept, waiting ticks included.
 - The token of the session is never kept, so nothing can be changed with a kept page alone.
 - A phone installs the site from an HTTPS address only. On `localhost`, a computer can.
+
+## The till receipt (F52)
+
+- The photo is read by the model of the site, with the same key, budget and `AI_OPEN_TO` as the photo of the shelves, and deleted once read. Without the model, the same page takes lines by hand.
+- Nothing enters the pantry before the person has seen every line. Lines that the model doubts start without a tick.
+- The price kept is that of one pack: the price of the line divided by the packs. It counts as a price that the person read: nothing found online replaces it for 60 days. An older receipt never replaces a newer price.
+- Without a shop, the pantry fills and the prices are not kept. A name on the paper that looks like a shop of the person chooses it in the list; they can change it.
+- A program reads the receipt itself and sends the lines. The same receipt sent twice fills the pantry twice, and the tool says so.
+
+## What a plate costs (F53)
+
+- Only the part of each packet that goes in the dish counts, whatever is at home: what is there was paid too. The basket keeps its own way of counting, by whole packets.
+- A food without a price is named, and the amount then says "or more". Salt, water and the like are named and not counted.

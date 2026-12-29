@@ -66,7 +66,7 @@ Draft changes must not silently overwrite a published version. Publishing is tra
 | assistant_threads | user_id, title, timestamps; distinct from private-message conversations |
 | ai_runs | thread_id, user_id, request_key, kind, question, options, parent_version_id, status, stage, checked result, error, saved_recipe_id |
 | ai_calls | run_id, task, model, prompt version, outcome, tokens, cost, latency; no text, and kept without its run when the conversation is deleted, for the budget |
-| pantry_photos | user_id, status, foods (JSON), error; the file goes once it is read, the row after one day |
+| pantry_photos | user_id, kind (shelf, receipt), status, foods (JSON), receipt (JSON: shop, day, currency), error; the file goes once it is read, the row after one day |
 | recipe_translations | version_id and language, unique together; status, content (JSON), error; a new version of a recipe starts without translation |
 | outbox | event type, resource IDs, payload, status, attempts; covers indexing, notifications and deletion cleanup |
 
@@ -81,7 +81,7 @@ Do not retain raw third-party page text if rights do not permit it. Use versione
 | shopping_lists | user_id, name |
 | cooked_meals | user_id, recipe_id (empty once the recipe is gone), title, cooked_on, rating, note, next_time |
 | shops | user_id, name, place, country, currency; 10 at most for each person |
-| shop_prices | shop_id, key, food, product, price, quantity, unit, loose, basis (shop, other), source, found_by (person, program, assistant), found_on; unique shop and key |
+| shop_prices | shop_id, key, food, product, price, quantity, unit, loose, basis (shop, other), source, found_by (person, program, assistant, receipt), found_on; unique shop and key |
 | homes, home_members | name, link_hash, link_until; user_id is the key of a member, so that nobody lives twice |
 | home_votes, home_vote_dishes, home_ballots | home_id, user_id, day, closes_at, announced_at; one ballot for each person |
 | kitchen_requests | user_id, kind (photo, story, rescue, prices), question, status, answer (JSON), error, saved_recipe_id |

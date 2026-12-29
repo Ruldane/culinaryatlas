@@ -28,6 +28,7 @@ from culinary_mcp.tools.ideas import add_ideas
 from culinary_mcp.tools.journeys import add_journeys
 from culinary_mcp.tools.memories import add_memories
 from culinary_mcp.tools.postcards import add_postcards
+from culinary_mcp.tools.receipts import add_receipts
 from culinary_mcp.tools.recipes import add_recipes
 from culinary_mcp.tools.restaurants import add_restaurants
 from culinary_mcp.tools.shops import add_shops
@@ -74,6 +75,7 @@ def create_server(
     add_housekeeping(server, api)
     add_helping(server, api)
     add_shops(server, api)
+    add_receipts(server, api)
     add_homes(server, api)
     add_catalog(server, api)
     return server

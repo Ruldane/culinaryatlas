@@ -15,6 +15,7 @@ import { TranslationNote } from '@/features/reading/TranslationNote';
 import { useReading } from '@/features/reading/useReading';
 import { RecipeArticle } from '@/features/recipes/RecipeArticle';
 import { useRecipe } from '@/features/recipes/useRecipe';
+import { PlateCost } from '@/features/shops/PlateCost';
 import { RecipeTools } from '@/features/studio/RecipeTools';
 import { RecipePast } from '@/features/time/RecipePast';
 import { WondersOf } from '@/features/wonders/WondersOf';
@@ -55,6 +56,7 @@ function Reader({ recipe: original }: { recipe: RecipeDetail }) {
             <KeepRecipe slug={recipe.slug} />
             <CookedIt slug={recipe.slug} />
             <PlanRecipe recipe={recipe} />
+            <PlateCost slug={recipe.slug} servings={servings} />
             <Link to={`/assistant?recipe=${recipe.slug}`}>{t('assistant.adapt')}</Link>
           </>
         )}

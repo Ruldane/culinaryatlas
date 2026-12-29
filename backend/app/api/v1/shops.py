@@ -3,15 +3,17 @@
 from typing import Annotated
 from uuid import UUID
 
-from fastapi import APIRouter, Depends, Request
+from fastapi import APIRouter, Depends, Query, Request
 
 from app.api.v1.dependencies import AppSettings, CurrentUser, Db
 from app.api.v1.model_access import may_use_model
 from app.api.v1.token_access import HouseholdReader, HouseholdWriter
 from app.modules.planning.basket import Basket
+from app.modules.planning.schemas import Servings
 from app.modules.shops import service
 from app.modules.shops.estimate import estimate_basket
 from app.modules.shops.models import FoundBy, Shop
+from app.modules.shops.plate import PlateCost, cost_plate
 from app.modules.shops.schemas import (
     Estimate,
     NewPrices,
@@ -54,6 +56,18 @@ def remove_shop(shop: OwnShop, db: Db) -> None:
 def estimate(shop_id: UUID, body: Basket, user: HouseholdReader, db: Db) -> Estimate:
     """Say what a basket costs in this shop, roughly. Nothing is stored."""
     return estimate_basket(db, service.find_shop(db, user.id, shop_id), body, user.id)
+
+
+@router.get("/{shop_id}/plates/{slug}", operation_id="costPlate")
+def read_plate(
+    shop_id: UUID,
+    slug: str,
+    user: HouseholdReader,
+    db: Db,
+    servings: Annotated[Servings | None, Query()] = None,
+) -> PlateCost:
+    """Say what a dish and one plate of it cost, with the prices of this shop."""
+    return cost_plate(db, service.find_shop(db, user.id, shop_id), slug, servings, user.id)
 
 
 @router.post("/{shop_id}/prices", operation_id="notePrices")

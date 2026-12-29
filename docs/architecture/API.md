@@ -58,6 +58,8 @@ All endpoints are under /api/v1 except health/readiness and generated documentat
 | F49 (built) | GET, POST /me/home/votes; POST /me/home/votes/{id}/ballot; DELETE /me/home/votes/{id} |
 | F50 (built) | GET /me/reminders?today=, GET /me/reminders/calendar?today=&language= (iCalendar); `frozen` on the items of the pantry |
 | F51 (built) | No route of its own. A token with `household:write` may now tick or correct a line of a list, PATCH /me/shopping-lists/{id}/items/{id} |
+| F52 (built) | POST /assistant/receipt-images (the photo is the body, 202), GET /assistant/receipt-images/{id}; POST /me/receipts keeps the confirmed lines |
+| F53 (built) | GET /me/shops/{id}/plates/{slug}?servings= |
 | Basket (built) | POST /basket answers the lines by aisle, POST /basket/pdf?today&language the same on paper; public, and nothing is stored. POST /me/shopping-lists/from-basket keeps it as a list |
 | Review queue (built) | GET /admin/reviews?country= with a card and the count of each country; POST /admin/reviews/approve takes up to 200 recipes, each with the version that was shown, and answers those that changed meanwhile |
 | Accounts, Phase 5 (built) | `code` in /auth/login: 401 `code_required` only after a right password. POST /me/second-factor (password, answers a secret), /me/second-factor/confirm (first code, answers 10 recovery codes), /me/second-factor/remove (password and code). GET /me/export; POST /me/delete (password, and a code when it is on) |

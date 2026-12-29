@@ -142,6 +142,28 @@ class SeenFoods(_Output):
     foods: Annotated[list[SeenFood], Field(max_length=50)]
 
 
+class BoughtFood(_Output):
+    """One line of a till receipt."""
+
+    name: Annotated[str, Field(min_length=1, max_length=60)]
+    product: Annotated[str, Field(max_length=160)]
+    packs: Annotated[int, Field(ge=1, le=100)]
+    quantity: Annotated[float, Field(gt=0, le=100_000)] | None
+    unit: Unit | None
+    price: Annotated[float, Field(gt=0, lt=10_000_000)] | None
+    loose: bool
+    sure: bool
+
+
+class SeenReceipt(_Output):
+    """What a till receipt says."""
+
+    shop: Annotated[str, Field(max_length=80)]
+    day: str | None
+    currency: Annotated[str, Field(pattern="^[A-Z]{3}$")] | None
+    foods: Annotated[list[BoughtFood], Field(max_length=60)]
+
+
 class TranslatedLine(_Output):
     """One line of the list. Its quantity is not here: it does not change."""
 
