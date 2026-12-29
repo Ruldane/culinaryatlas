@@ -71,7 +71,7 @@
     },
     {
       "title": "Cocada amarela, yellow coconut pudding",
-      "wikipedia": "Cocada amarela",
+      "wikipedia": "Cocada amarela", "pictured": false,
       "description": "A spoon dessert of coconut, clove syrup and many egg yolks, bright yellow and very sweet. Serve it in small cups and keep the heat low once the yolks are in.",
       "servings": 6, "prep_minutes": 20, "cook_minutes": 35, "total_minutes": 175,
       "difficulty": "medium",

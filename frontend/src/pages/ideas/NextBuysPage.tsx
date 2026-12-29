@@ -7,6 +7,7 @@ import { RequireUser } from '@/features/accounts/RequireUser';
 import { useNextBuys } from '@/features/ideas/useIdeas';
 import { FoodPicture } from '@/features/pictures/FoodPicture';
 import { pictureOf } from '@/features/pictures/pictureOf';
+import { EmptyPlate } from '@/features/pictures/EmptyPlate';
 import { countRecipes, t } from '@/i18n';
 import type { NextBuy } from '@/lib/api';
 
@@ -30,9 +31,11 @@ function NextBuys() {
       {error && <p role="alert">{describeProblem(error)}</p>}
       {!data && !error && <Waiting />}
       {data?.items.length === 0 && (
-        <p>
-          {t('nextBuys.empty')} <Link to="/pantry">{t('waste.empty.pantry')}</Link>
-        </p>
+        <EmptyPlate foods={['onion', 'rice', 'lemon', 'mushroom']}>
+          <p>
+            {t('nextBuys.empty')} <Link to="/pantry">{t('waste.empty.pantry')}</Link>
+          </p>
+        </EmptyPlate>
       )}
       {data && (
         <ul className={styles.buys}>

@@ -7,6 +7,7 @@ import { PageTitle } from '@/components/ui/PageTitle';
 import { RequireUser } from '@/features/accounts/RequireUser';
 import { COMMUNITY, useFeed } from '@/features/community/useCommunity';
 import { RecipeRows } from '@/features/recipes/RecipeRows';
+import { EmptyPlate } from '@/features/pictures/EmptyPlate';
 import { t } from '@/i18n';
 import { dataOf, listFollowing } from '@/lib/api';
 import library from '@/pages/library/library.module.css';
@@ -31,7 +32,11 @@ function Feed() {
       <PageTitle>{t('feed.title')}</PageTitle>
       <h1>{t('feed.title')}</h1>
       {feed.error && <p role="alert">{describeProblem(feed.error)}</p>}
-      {feed.data && items.length === 0 && <p>{t('feed.empty')}</p>}
+      {feed.data && items.length === 0 && (
+        <EmptyPlate foods={['bread', 'tomato', 'shrimp']}>
+          <p>{t('feed.empty')}</p>
+        </EmptyPlate>
+      )}
       <RecipeRows
         recipes={items.map(({ recipe }) => recipe)}
         heading="h2"

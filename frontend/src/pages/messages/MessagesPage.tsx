@@ -4,6 +4,7 @@ import { FormPage } from '@/components/forms/FormPage';
 import { describeProblem } from '@/components/forms/problems';
 import { RequireUser } from '@/features/accounts/RequireUser';
 import { useConversations } from '@/features/messages/useMessages';
+import { EmptyPlate } from '@/features/pictures/EmptyPlate';
 import { formatMoment, t } from '@/i18n';
 
 import styles from './messages.module.css';
@@ -22,7 +23,11 @@ function Conversations() {
       aside={<Link to="/account/community">{t('account.community')}</Link>}
     >
       {error && <p role="alert">{describeProblem(error)}</p>}
-      {data?.length === 0 && <p>{t('messages.empty')}</p>}
+      {data?.length === 0 && (
+        <EmptyPlate foods={['egg', 'bread', 'cheese']}>
+          <p>{t('messages.empty')}</p>
+        </EmptyPlate>
+      )}
       <ul className={styles.people}>
         {data?.map(({ person, updated_at, unread }) => (
           <li key={person.handle}>

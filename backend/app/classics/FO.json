@@ -32,7 +32,7 @@
     },
     {
       "title": "Haddock and potatoes with garnatálg, melted lamb tallow",
-      "wikipedia": "Garnatálg",
+      "wikipedia": "Garnatálg", "pictured": false,
       "description": "Poached haddock and boiled potatoes under hot melted sheep fat, the plainest dinner of the islands. The matured tallow is hard to find abroad: fresh lamb fat with onion is a mild stand-in.",
       "servings": 4, "prep_minutes": 15, "cook_minutes": 40, "total_minutes": 55,
       "difficulty": "easy",

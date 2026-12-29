@@ -5,6 +5,7 @@ import { FormPage } from '@/components/forms/FormPage';
 import { describeProblem } from '@/components/forms/problems';
 import { RequireUser } from '@/features/accounts/RequireUser';
 import { useStartRecipe } from '@/features/studio/useStudio';
+import { EmptyPlate } from '@/features/pictures/EmptyPlate';
 import { formatDate, t } from '@/i18n';
 import { dataOf, listOwnRecipes, type OwnRecipe } from '@/lib/api';
 
@@ -38,7 +39,11 @@ function Studio() {
       }
     >
       {problem && <p role="alert">{describeProblem(problem)}</p>}
-      {data?.length === 0 && <p>{t('studio.empty')}</p>}
+      {data?.length === 0 && (
+        <EmptyPlate foods={['wheat', 'egg', 'butter', 'milk']}>
+          <p>{t('studio.empty')}</p>
+        </EmptyPlate>
+      )}
       {data && data.length > 0 && (
         <ul className={styles.recipes}>
           {data.map((recipe) => (

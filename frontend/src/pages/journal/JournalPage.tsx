@@ -10,6 +10,7 @@ import { RequireUser } from '@/features/accounts/RequireUser';
 import { MealFields, readMeal } from '@/features/journal/MealFields';
 import { useChangeMeal, useDeleteMeal, useJournal } from '@/features/journal/useJournal';
 import { RecipePlate } from '@/features/recipes/RecipePlate';
+import { EmptyPlate } from '@/features/pictures/EmptyPlate';
 import { formatDate, t } from '@/i18n';
 import type { JournalEntry } from '@/lib/api';
 
@@ -32,9 +33,11 @@ function Journal() {
       {error && <p role="alert">{describeProblem(error)}</p>}
       {!meals && !error && <Waiting />}
       {meals?.length === 0 && (
-        <p>
-          {t('journal.empty')} <Link to="/recipes">{t('basket.find')}</Link>
-        </p>
+        <EmptyPlate foods={['egg', 'chili', 'fish', 'corn']}>
+          <p>
+            {t('journal.empty')} <Link to="/recipes">{t('basket.find')}</Link>
+          </p>
+        </EmptyPlate>
       )}
       {meals && (
         <ol className={styles.meals}>

@@ -5,6 +5,7 @@ import { PageTitle } from '@/components/ui/PageTitle';
 import { RequireUser } from '@/features/accounts/RequireUser';
 import { useCollections, useFavorites } from '@/features/library/useLibrary';
 import { RecipeRows } from '@/features/recipes/RecipeRows';
+import { EmptyPlate } from '@/features/pictures/EmptyPlate';
 import { countRecipes, t } from '@/i18n';
 
 import styles from './library.module.css';
@@ -40,9 +41,11 @@ function Saved() {
       <section aria-labelledby="favorites-title">
         <h2 id="favorites-title">{t('saved.favorites')}</h2>
         {recipes?.length === 0 && (
-          <p>
-            {t('saved.empty')} <Link to="/recipes">{t('saved.browse')}</Link>
-          </p>
+          <EmptyPlate foods={['chili', 'corn', 'mushroom', 'lemon']}>
+            <p>
+              {t('saved.empty')} <Link to="/recipes">{t('saved.browse')}</Link>
+            </p>
+          </EmptyPlate>
         )}
         {recipes && <RecipeRows recipes={recipes} />}
         <MoreButton query={favorites} />

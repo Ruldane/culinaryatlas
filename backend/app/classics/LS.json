@@ -60,7 +60,7 @@
     },
     {
       "title": "Moroho, braised greens",
-      "wikipedia": "Morogo",
+      "wikipedia": "Morogo", "pictured": false,
       "description": "Leafy greens cooked down with onion and very little water until soft, the daily partner of stiff maize porridge. Use shop greens such as Swiss chard, spinach or young kale.",
       "servings": 4, "prep_minutes": 15, "cook_minutes": 20, "total_minutes": 35,
       "difficulty": "easy",

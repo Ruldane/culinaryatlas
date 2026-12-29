@@ -7,7 +7,7 @@
   "recipes": [
     {
       "title": "Kapenta, small dried fish with tomato and onion",
-      "wikipedia": "Kapenta",
+      "wikipedia": "Kapenta", "pictured": false,
       "description": "Tiny dried lake fish fried until crisp, then turned in tomato and onion. They are salty and strong, so a small amount seasons a whole plate of maize porridge.",
       "servings": 4, "prep_minutes": 25, "cook_minutes": 25, "total_minutes": 50,
       "difficulty": "easy",

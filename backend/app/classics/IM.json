@@ -28,7 +28,7 @@
     },
     {
       "title": "Manx queenies with bacon and garlic butter",
-      "wikipedia": "Queen scallop",
+      "wikipedia": "Queen scallop", "pictured": false,
       "description": "Small, sweet queen scallops tossed in a very hot pan with bacon, garlic and lemon. They need two minutes: any longer and they turn to rubber.",
       "servings": 4, "prep_minutes": 10, "cook_minutes": 10, "total_minutes": 20,
       "difficulty": "easy",

@@ -1,0 +1,31 @@
+.empty {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-6);
+  padding-block: var(--space-6);
+}
+
+.table {
+  flex: none;
+  inline-size: min(14rem, 60vw);
+  margin: var(--space-4);
+}
+
+.plate {
+  aspect-ratio: 1;
+  border: 2px solid var(--color-ink);
+  border-radius: 50%;
+  background: radial-gradient(
+    circle,
+    var(--color-surface) 0 44%,
+    var(--color-ink) 44.5% 45%,
+    var(--color-surface) 45.5%
+  );
+}
+
+.words {
+  flex: 1 1 16rem;
+  max-inline-size: 28rem;
+  font-size: 1.15rem;
+}

@@ -14,6 +14,7 @@ import { BasketAisles } from '@/features/basket/BasketAisles';
 import { ServingsStepper } from '@/features/basket/ServingsStepper';
 import { downloadBasket, toOrder, useBasketLines } from '@/features/basket/useBasketLines';
 import { useRefreshPlanning } from '@/features/planning/usePlanning';
+import { EmptyPlate } from '@/features/pictures/EmptyPlate';
 import { joinNames, t } from '@/i18n';
 import { type Basket, dataOf, keepBasket } from '@/lib/api';
 import { formatDay, today } from '@/lib/days';
@@ -34,14 +35,14 @@ export function BasketPage() {
 
 function Empty() {
   return (
-    <>
+    <EmptyPlate foods={['tomato', 'carrot', 'bread', 'lemon', 'cheese']}>
       <p>{t('basket.empty')}</p>
       <p>
         <Link className="button" to="/recipes">
           {t('basket.find')}
         </Link>
       </p>
-    </>
+    </EmptyPlate>
   );
 }
 

@@ -65,7 +65,7 @@
     },
     {
       "title": "Torta Tre Monti, wafer cake with hazelnut cream",
-      "wikipedia": "Torta Tre Monti",
+      "wikipedia": "Torta Tre Monti", "pictured": false,
       "description": "Thin round wafers stacked with chocolate and hazelnut cream, with dark chocolate around the edge. It is named after the three towers of San Marino. No oven needed.",
       "servings": 12, "prep_minutes": 35, "cook_minutes": 5, "total_minutes": 160,
       "difficulty": "easy",

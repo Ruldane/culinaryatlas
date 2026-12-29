@@ -4,7 +4,7 @@
   "recipes": [
     {
       "title": "Laplap with chicken",
-      "wikipedia": "Laplap",
+      "wikipedia": "Laplap", "pictured": false,
       "description": "The national dish: grated yam baked in banana leaves with chicken, onion, tomato and coconut milk until it sets like a savory pudding. Cut it in thick squares.",
       "servings": 6,
       "prep_minutes": 45,

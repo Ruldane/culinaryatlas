@@ -76,7 +76,7 @@
     },
     {
       "title": "Cachapas with queso de mano",
-      "wikipedia": "Cachapa",
+      "wikipedia": "Cachapa", "pictured": false,
       "description": "Thick, sweet pancakes of ground fresh corn, folded over soft white cheese, from roadside stands. Keep the heat low: the sugar of the corn burns before the middle is set.",
       "servings": 4, "prep_minutes": 20, "cook_minutes": 35, "total_minutes": 55,
       "difficulty": "easy",

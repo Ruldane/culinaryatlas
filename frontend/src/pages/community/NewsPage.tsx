@@ -7,6 +7,7 @@ import { describeProblem } from '@/components/forms/problems';
 import { MoreButton } from '@/components/ui/MoreButton';
 import { RequireUser } from '@/features/accounts/RequireUser';
 import { unreadKey, useNews } from '@/features/community/useCommunity';
+import { EmptyPlate } from '@/features/pictures/EmptyPlate';
 import { formatMoment, t } from '@/i18n';
 import { dataOf, type NotificationItem, readNotifications } from '@/lib/api';
 
@@ -37,7 +38,11 @@ function News() {
       aside={<Link to="/account/community">{t('account.community')}</Link>}
     >
       {news.error && <p role="alert">{describeProblem(news.error)}</p>}
-      {items?.length === 0 && <p>{t('news.empty')}</p>}
+      {items?.length === 0 && (
+        <EmptyPlate foods={['lemon', 'garlic', 'pepper']}>
+          <p>{t('news.empty')}</p>
+        </EmptyPlate>
+      )}
       <ul className={styles.news}>
         {items?.map((item) => (
           <li key={item.id} data-new={!item.read}>

@@ -34,7 +34,7 @@
     },
     {
       "title": "Alloco, fried ripe plantain with chili sauce",
-      "wikipedia": "Fried plantain",
+      "wikipedia": "Fried plantain", "pictured": false,
       "description": "Ripe plantain fried until the edges caramelize, served with a hot onion and tomato sauce. Choose plantains that are yellow with many black spots, soft but not mushy.",
       "servings": 4, "prep_minutes": 15, "cook_minutes": 30, "total_minutes": 45,
       "difficulty": "easy",
