@@ -1,0 +1,143 @@
+{
+  "country": "SY",
+  "imports": [],
+  "recipes": [
+    {
+      "title": "Muhammara, red pepper and walnut dip",
+      "wikipedia": "Muhammara",
+      "description": "Roasted red peppers pounded with walnuts, breadcrumbs and pomegranate molasses: sweet, sour and a little hot. Keep it coarse, and rest it before serving.",
+      "servings": 6,
+      "prep_minutes": 20,
+      "cook_minutes": 30,
+      "total_minutes": 85,
+      "difficulty": "easy",
+      "countries": ["SY"],
+      "terms": [{"kind": "region", "name": "Aleppo", "country": "SY"}, {"kind": "specialty", "name": "Sauce"}],
+      "ingredients": [
+        {"name": "red bell peppers", "ingredient": "Red bell pepper", "quantity": "4"},
+        {"name": "walnuts", "ingredient": "Walnut", "quantity": "150", "unit": "g"},
+        {"name": "dry breadcrumbs", "ingredient": "Breadcrumbs", "quantity": "50", "unit": "g"},
+        {"name": "pomegranate molasses", "ingredient": "Pomegranate molasses", "quantity": "3", "unit": "tbsp"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "1", "unit": "clove"},
+        {"name": "Aleppo pepper flakes", "ingredient": "Aleppo pepper", "quantity": "1", "unit": "tbsp", "note": "or 2 teaspoons of sweet paprika and 1 of chili flakes"},
+        {"name": "ground cumin", "ingredient": "Cumin", "quantity": "1", "unit": "tsp"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1", "unit": "tsp"},
+        {"name": "lemon juice", "ingredient": "Lemon", "quantity": "1", "unit": "tbsp"},
+        {"name": "olive oil", "ingredient": "Olive oil", "quantity": "80", "unit": "ml"}
+      ],
+      "steps": [
+        {"instruction": "Heat the oven to 230 °C and roast the peppers whole, turning once, until the skin is black in places.", "duration_seconds": 1800},
+        {"instruction": "Put them in a covered bowl, then peel them and take out the seeds. Leave the flesh in a sieve to drain.", "duration_seconds": 900},
+        {"instruction": "Toast the walnuts in a dry pan for 4 minutes, stirring. Keep a few for the top."},
+        {"instruction": "Grind the walnuts, breadcrumbs, garlic, Aleppo pepper, cumin and salt to coarse crumbs in a food processor."},
+        {"instruction": "Add the peppers, pomegranate molasses and lemon juice, then 60 ml of the olive oil, and blend in short bursts to a thick, grainy paste."},
+        {"instruction": "Rest it in the fridge. Spread on a plate and finish with the rest of the oil and the walnuts. Serve cool.", "duration_seconds": 1800}
+      ]
+    },
+    {
+      "title": "Fattoush, salad with crisp bread",
+      "wikipedia": "Fattoush",
+      "description": "Lettuce, cucumber, tomato and radish with a sharp sumac dressing and shards of fried or baked flatbread. Add the bread at the last minute so it stays crisp.",
+      "servings": 4,
+      "prep_minutes": 25,
+      "cook_minutes": 10,
+      "total_minutes": 35,
+      "difficulty": "easy",
+      "countries": ["SY", "LB", "JO", "PS"],
+      "terms": [{"kind": "specialty", "name": "Salad"}],
+      "ingredients": [
+        {"name": "pita breads", "ingredient": "Pita", "quantity": "2", "note": "one day old"},
+        {"name": "olive oil", "ingredient": "Olive oil", "quantity": "100", "unit": "ml"},
+        {"name": "romaine lettuce", "ingredient": "Romaine lettuce", "quantity": "1", "note": "cut in strips"},
+        {"name": "tomatoes", "ingredient": "Tomato", "quantity": "3", "note": "in chunks"},
+        {"name": "small cucumbers", "ingredient": "Cucumber", "quantity": "3", "note": "sliced"},
+        {"name": "radishes", "ingredient": "Radish", "quantity": "6", "note": "sliced"},
+        {"name": "scallions", "ingredient": "Scallion", "quantity": "4", "note": "sliced"},
+        {"name": "parsley", "ingredient": "Parsley", "quantity": "1", "unit": "bunch", "note": "leaves only"},
+        {"name": "mint", "ingredient": "Mint", "quantity": "1", "unit": "bunch", "note": "leaves only"},
+        {"name": "sumac", "ingredient": "Sumac", "quantity": "1", "unit": "tbsp", "note": "plus a little for the top", "section": "For the dressing"},
+        {"name": "lemon juice", "ingredient": "Lemon", "quantity": "3", "unit": "tbsp", "section": "For the dressing"},
+        {"name": "pomegranate molasses", "ingredient": "Pomegranate molasses", "quantity": "1", "unit": "tbsp", "section": "For the dressing"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "1", "unit": "clove", "note": "crushed", "section": "For the dressing"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1", "unit": "tsp", "section": "For the dressing"}
+      ],
+      "steps": [
+        {"instruction": "Heat the oven to 200 °C. Split the pita, tear it into pieces and toss with 2 tablespoons of the olive oil."},
+        {"instruction": "Bake the pita on a sheet until brown and crisp, turning once. Let it cool.", "duration_seconds": 600},
+        {"instruction": "Whisk the sumac, lemon juice, pomegranate molasses, garlic and salt with the rest of the olive oil."},
+        {"instruction": "Put the lettuce, tomatoes, cucumbers, radishes, scallions, parsley and mint in a wide bowl."},
+        {"instruction": "Pour the dressing over and toss. Add the crisp pita, toss once more, sprinkle with sumac and serve immediately."}
+      ]
+    },
+    {
+      "title": "Shakriyeh, lamb in warm yogurt sauce",
+      "wikipedia": "Shakriyeh",
+      "description": "Tender lamb and onions in a smooth white yogurt sauce, eaten over rice. Egg and cornstarch keep the yogurt from splitting, as long as you keep stirring.",
+      "servings": 6,
+      "prep_minutes": 20,
+      "cook_minutes": 115,
+      "total_minutes": 135,
+      "difficulty": "medium",
+      "countries": ["SY", "LB", "JO", "PS"],
+      "terms": [{"kind": "specialty", "name": "Stew"}],
+      "ingredients": [
+        {"name": "boneless lamb shoulder", "ingredient": "Lamb", "quantity": "1", "unit": "kg", "note": "in 4 cm cubes"},
+        {"name": "ghee", "ingredient": "Ghee", "quantity": "2", "unit": "tbsp"},
+        {"name": "pearl onions", "ingredient": "Pearl onion", "quantity": "12", "note": "peeled; or 3 small onions in quarters"},
+        {"name": "water", "ingredient": "Water", "quantity": "1.2", "unit": "l"},
+        {"name": "bay leaves", "ingredient": "Bay leaf", "quantity": "2"},
+        {"name": "cardamom pods", "ingredient": "Cardamom", "quantity": "4", "note": "cracked"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "2", "unit": "tsp"},
+        {"name": "plain whole-milk yogurt", "ingredient": "Yogurt", "quantity": "1", "unit": "kg", "note": "at room temperature"},
+        {"name": "cornstarch", "ingredient": "Cornstarch", "quantity": "2", "unit": "tbsp"},
+        {"name": "egg", "ingredient": "Egg", "quantity": "1"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "2", "unit": "clove", "note": "crushed"},
+        {"name": "dried mint", "ingredient": "Mint", "quantity": "1", "unit": "tsp"},
+        {"name": "rice", "ingredient": "Rice", "quantity": "300", "unit": "g", "note": "cooked, to serve"}
+      ],
+      "steps": [
+        {"instruction": "Brown the lamb in the ghee in a heavy pot. Add the water, bay leaves, cardamom and salt, bring to a boil and skim."},
+        {"instruction": "Cover and simmer until the lamb is nearly tender.", "duration_seconds": 4500},
+        {"instruction": "Add the pearl onions and simmer until both are soft. Strain and keep 500 ml of the broth, and take out the bay leaves and cardamom.", "duration_seconds": 1200},
+        {"instruction": "Whisk the yogurt, cornstarch and egg until smooth, and pass through a sieve into a clean pot."},
+        {"instruction": "Heat the yogurt over medium heat, stirring all the time in one direction, until it thickens and just starts to bubble.", "duration_seconds": 720},
+        {"instruction": "Stir in the hot broth little by little, then the garlic, the lamb and the onions."},
+        {"instruction": "Simmer gently without a lid, stirring often. Sprinkle with the dried mint and serve over the hot rice.", "duration_seconds": 600}
+      ]
+    },
+    {
+      "title": "Halawet el jibn, sweet cheese rolls with cream",
+      "wikipedia": "Halawet el jibn",
+      "description": "A stretchy dough of cheese and semolina rolled around thick cream, with rose syrup and pistachios. Roll it while it is still warm, before it turns firm.",
+      "servings": 8,
+      "prep_minutes": 40,
+      "cook_minutes": 20,
+      "total_minutes": 120,
+      "difficulty": "hard",
+      "countries": ["SY", "LB"],
+      "terms": [{"kind": "region", "name": "Hama", "country": "SY"}, {"kind": "specialty", "name": "Dessert"}],
+      "ingredients": [
+        {"name": "sugar", "ingredient": "Sugar", "quantity": "250", "unit": "g", "section": "For the syrup"},
+        {"name": "water", "ingredient": "Water", "quantity": "150", "unit": "ml", "section": "For the syrup"},
+        {"name": "lemon juice", "ingredient": "Lemon", "quantity": "1", "unit": "tsp", "section": "For the syrup"},
+        {"name": "rose water", "ingredient": "Rose water", "quantity": "1", "unit": "tbsp", "section": "For the syrup"},
+        {"name": "water", "ingredient": "Water", "quantity": "250", "unit": "ml", "section": "For the dough"},
+        {"name": "sugar", "ingredient": "Sugar", "quantity": "100", "unit": "g", "section": "For the dough"},
+        {"name": "fine semolina", "ingredient": "Semolina", "quantity": "120", "unit": "g", "section": "For the dough"},
+        {"name": "unsalted akkawi cheese", "ingredient": "Akkawi cheese", "quantity": "350", "unit": "g", "note": "or low-moisture mozzarella, grated", "section": "For the dough"},
+        {"name": "rose water", "ingredient": "Rose water", "quantity": "1", "unit": "tbsp", "section": "For the dough"},
+        {"name": "qishta", "ingredient": "Clotted cream", "quantity": "350", "unit": "g", "note": "or clotted cream, or mascarpone", "section": "For the filling"},
+        {"name": "pistachios", "ingredient": "Pistachio", "quantity": "30", "unit": "g", "note": "finely chopped", "section": "For the filling"}
+      ],
+      "steps": [
+        {"instruction": "For the syrup, boil the sugar, water and lemon juice until slightly thick. Stir in the rose water and let it cool.", "duration_seconds": 480},
+        {"instruction": "For the dough, bring the water and sugar to a boil in a non-stick pan. Pour in the semolina and stir on low heat for 2 minutes until thick."},
+        {"instruction": "Add the cheese and rose water and stir hard with a wooden spoon until the cheese melts and you have one smooth, elastic ball.", "duration_seconds": 300},
+        {"instruction": "Brush a sheet of baking paper with syrup, put the hot dough on it, cover with a second sheet and roll it out to a rectangle of about 30 by 40 cm."},
+        {"instruction": "Let it cool until just warm. Take off the top sheet and trim the edges.", "duration_seconds": 900},
+        {"instruction": "Spoon the qishta in a line along both long sides, roll each side to the middle and cut down the center to get two rolls."},
+        {"instruction": "Chill the rolls in the fridge, then cut them into 3 cm pieces. Serve with the syrup and pistachios, and keep the rest cold for no more than 2 days.", "duration_seconds": 1800}
+      ]
+    }
+  ]
+}

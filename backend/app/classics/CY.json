@@ -1,0 +1,133 @@
+{
+  "country": "CY",
+  "imports": [],
+  "recipes": [
+    {
+      "title": "Afelia, pork in red wine with coriander seed",
+      "wikipedia": "Afelia",
+      "description": "Pork marinated in dry red wine, then cooked down with plenty of crushed coriander seed. Crush the seeds coarsely, just before use.",
+      "servings": 4,
+      "prep_minutes": 20,
+      "cook_minutes": 70,
+      "total_minutes": 570,
+      "difficulty": "easy",
+      "countries": ["CY"],
+      "terms": [{"kind": "specialty", "name": "Stew"}],
+      "ingredients": [
+        {"name": "pork shoulder", "ingredient": "Pork", "quantity": "900", "unit": "g", "note": "in 3 cm cubes"},
+        {"name": "dry red wine", "ingredient": "Red wine", "quantity": "350", "unit": "ml"},
+        {"name": "coriander seeds", "ingredient": "Coriander seed", "quantity": "2", "unit": "tbsp", "note": "coarsely crushed"},
+        {"name": "olive oil", "ingredient": "Olive oil", "quantity": "4", "unit": "tbsp"},
+        {"name": "cinnamon stick", "ingredient": "Cinnamon", "quantity": "1"},
+        {"name": "black pepper", "ingredient": "Black pepper", "quantity": "1", "unit": "tsp"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1.5", "unit": "tsp"},
+        {"name": "water", "ingredient": "Water", "quantity": "100", "unit": "ml"}
+      ],
+      "steps": [
+        {"instruction": "Mix the pork with the red wine and half of the coriander seeds. Cover and marinate in the fridge.", "duration_seconds": 28800},
+        {"instruction": "Lift out the pork and pat it dry. Keep the marinade."},
+        {"instruction": "Heat the olive oil in a wide pot and brown the pork in batches until dark golden."},
+        {"instruction": "Return all the pork to the pot with the salt, black pepper, cinnamon stick, water and the marinade. Bring to a full boil."},
+        {"instruction": "Cover and simmer over low heat until the pork is tender.", "duration_seconds": 3000},
+        {"instruction": "Uncover, add the rest of the coriander seeds and boil until the sauce is short and glossy. Serve with bulgur or potatoes.", "duration_seconds": 600}
+      ]
+    },
+    {
+      "title": "Souvla, large pieces of lamb on the spit",
+      "wikipedia": "Souvla",
+      "description": "Big chunks of lamb on the bone, turned slowly high above charcoal until the outside is crisp. Patience does the work: start far from the heat.",
+      "servings": 6,
+      "prep_minutes": 20,
+      "cook_minutes": 100,
+      "total_minutes": 150,
+      "difficulty": "medium",
+      "countries": ["CY"],
+      "terms": [{"kind": "specialty", "name": "Grill"}],
+      "ingredients": [
+        {"name": "lamb shoulder", "ingredient": "Lamb", "quantity": "2", "unit": "kg", "note": "on the bone, cut into 6 cm pieces"},
+        {"name": "olive oil", "ingredient": "Olive oil", "quantity": "3", "unit": "tbsp"},
+        {"name": "dried oregano", "ingredient": "Oregano", "quantity": "1", "unit": "tbsp"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "2", "unit": "tsp"},
+        {"name": "black pepper", "ingredient": "Black pepper", "quantity": "1", "unit": "tsp"},
+        {"name": "lemons", "ingredient": "Lemon", "quantity": "2", "note": "in wedges"}
+      ],
+      "steps": [
+        {"instruction": "Take the lamb out of the fridge and light the charcoal. Wait until the coals are covered with grey ash.", "duration_seconds": 1800},
+        {"instruction": "Rub the lamb with the olive oil, half of the oregano and the black pepper."},
+        {"instruction": "Thread the pieces on long, thick metal skewers, fat side out, close together."},
+        {"instruction": "Turn the skewers about 40 cm above the coals for the first hour, so that the fat melts slowly.", "duration_seconds": 3600},
+        {"instruction": "Lower the skewers to about 20 cm, sprinkle with the salt, and keep turning until the meat is brown, crisp and tender. It must reach at least 63 °C, and is best near 85 °C.", "duration_seconds": 2100},
+        {"instruction": "Rest the meat for 10 minutes, sprinkle with the rest of the oregano and serve with the lemons."}
+      ]
+    },
+    {
+      "title": "Flaounes, Easter cheese pastries",
+      "wikipedia": "Flaounes",
+      "description": "Yeast pastries folded around a risen filling of cheese, eggs, mint and raisins, covered with sesame. They taste salty and slightly sweet at once.",
+      "servings": 12,
+      "prep_minutes": 60,
+      "cook_minutes": 30,
+      "total_minutes": 210,
+      "difficulty": "hard",
+      "countries": ["CY", "GR"],
+      "terms": [{"kind": "specialty", "name": "Pastry"}, {"kind": "specialty", "name": "Bread"}],
+      "ingredients": [
+        {"name": "flaouna cheese or pecorino", "ingredient": "Pecorino", "quantity": "400", "unit": "g", "note": "grated", "section": "For the filling"},
+        {"name": "halloumi", "ingredient": "Halloumi", "quantity": "200", "unit": "g", "note": "grated", "section": "For the filling"},
+        {"name": "fine semolina", "ingredient": "Semolina", "quantity": "60", "unit": "g", "section": "For the filling"},
+        {"name": "baking powder", "ingredient": "Baking powder", "quantity": "1", "unit": "tsp", "section": "For the filling"},
+        {"name": "eggs", "ingredient": "Egg", "quantity": "5", "section": "For the filling"},
+        {"name": "dried mint", "ingredient": "Mint", "quantity": "2", "unit": "tbsp", "section": "For the filling"},
+        {"name": "raisins", "ingredient": "Raisin", "quantity": "80", "unit": "g", "section": "For the filling"},
+        {"name": "strong white flour", "ingredient": "Wheat flour", "quantity": "600", "unit": "g", "section": "For the dough"},
+        {"name": "instant yeast", "ingredient": "Yeast", "quantity": "7", "unit": "g", "section": "For the dough"},
+        {"name": "sugar", "ingredient": "Sugar", "quantity": "1", "unit": "tsp", "section": "For the dough"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1", "unit": "tsp", "section": "For the dough"},
+        {"name": "olive oil", "ingredient": "Olive oil", "quantity": "60", "unit": "ml", "section": "For the dough"},
+        {"name": "warm milk", "ingredient": "Milk", "quantity": "330", "unit": "ml", "section": "For the dough"},
+        {"name": "egg for brushing", "ingredient": "Egg", "quantity": "1", "section": "For the coating"},
+        {"name": "sesame seeds", "ingredient": "Sesame", "quantity": "100", "unit": "g", "section": "For the coating"}
+      ],
+      "steps": [
+        {"instruction": "Mix the pecorino, halloumi, semolina and baking powder. Beat the 5 eggs and stir in enough to make a stiff paste. Add the mint and raisins, cover and put in the fridge."},
+        {"instruction": "Mix the flour, yeast, sugar and salt. Add the olive oil and warm milk and knead for 10 minutes to a smooth dough."},
+        {"instruction": "Cover the dough and let it rise until doubled. Take the filling out of the fridge after half of this time.", "duration_seconds": 5400},
+        {"instruction": "Heat the oven to 190 °C. Divide the dough into 12 pieces and roll each one to a 14 cm circle."},
+        {"instruction": "Beat the egg for brushing. Press one side of each circle into the sesame seeds, then lay it down with the seeds underneath."},
+        {"instruction": "Put a large spoon of filling in the middle. Fold in three or four sides, leave the center open, and press the corners with a fork."},
+        {"instruction": "Let the pastries rest on lined trays, then brush them with the egg.", "duration_seconds": 1200},
+        {"instruction": "Bake until they are puffed and deep golden, and the filling is set. Cool on a rack.", "duration_seconds": 1680}
+      ]
+    },
+    {
+      "title": "Pourgouri, bulgur pilaf with tomato",
+      "wikipedia": "Cypriot cuisine", "pictured": false,
+      "description": "Coarse bulgur cooked with fried vermicelli, onion and tomato, a daily side dish that is good enough alone. A cloth under the lid keeps the grains fluffy.",
+      "servings": 4,
+      "prep_minutes": 10,
+      "cook_minutes": 25,
+      "total_minutes": 45,
+      "difficulty": "easy",
+      "countries": ["CY"],
+      "terms": [],
+      "ingredients": [
+        {"name": "olive oil", "ingredient": "Olive oil", "quantity": "3", "unit": "tbsp"},
+        {"name": "onion", "ingredient": "Onion", "quantity": "1", "note": "finely chopped"},
+        {"name": "vermicelli", "ingredient": "Vermicelli", "quantity": "40", "unit": "g", "note": "broken in short pieces"},
+        {"name": "coarse bulgur", "ingredient": "Bulgur", "quantity": "250", "unit": "g"},
+        {"name": "tomatoes", "ingredient": "Tomato", "quantity": "300", "unit": "g", "note": "grated, or canned and chopped"},
+        {"name": "vegetable stock", "ingredient": "Vegetable stock", "quantity": "450", "unit": "ml", "note": "hot"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1", "unit": "tsp"},
+        {"name": "plain yogurt", "ingredient": "Yogurt", "quantity": "200", "unit": "g", "note": "to serve"}
+      ],
+      "steps": [
+        {"instruction": "Heat the olive oil in a pot and cook the onion until soft and golden.", "duration_seconds": 480},
+        {"instruction": "Add the vermicelli and stir until it turns light brown."},
+        {"instruction": "Stir in the bulgur, then the tomatoes and salt, and cook for 2 minutes."},
+        {"instruction": "Pour in the hot stock, bring to a boil, cover and cook over low heat until the liquid is gone.", "duration_seconds": 720},
+        {"instruction": "Take the pot off the heat, put a clean cloth under the lid and let it stand.", "duration_seconds": 600},
+        {"instruction": "Loosen the grains with a fork and serve with the yogurt."}
+      ]
+    }
+  ]
+}

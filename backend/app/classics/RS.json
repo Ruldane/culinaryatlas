@@ -1,0 +1,138 @@
+{
+  "country": "RS",
+  "imports": [],
+  "recipes": [
+    {
+      "title": "Pljeskavica, big spiced grilled patty",
+      "wikipedia": "Pljeskavica",
+      "description": "A wide, thin patty of mixed meat, grilled and served in warm flatbread with onion and kajmak. Rest the meat overnight for a firm, juicy bite.",
+      "servings": 4,
+      "prep_minutes": 25,
+      "cook_minutes": 12,
+      "total_minutes": 520,
+      "difficulty": "easy",
+      "countries": ["RS", "BA", "ME", "HR", "MK"],
+      "terms": [{"kind": "specialty", "name": "Grill"}],
+      "ingredients": [
+        {"name": "ground beef", "ingredient": "Beef", "quantity": "500", "unit": "g", "note": "about 20 percent fat"},
+        {"name": "ground pork", "ingredient": "Pork", "quantity": "300", "unit": "g"},
+        {"name": "onion", "ingredient": "Onion", "quantity": "1", "note": "grated"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "2", "unit": "clove", "note": "crushed"},
+        {"name": "sweet paprika", "ingredient": "Paprika", "quantity": "1.5", "unit": "tsp"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1.5", "unit": "tsp"},
+        {"name": "black pepper", "ingredient": "Black pepper", "quantity": "0.5", "unit": "tsp"},
+        {"name": "baking soda", "ingredient": "Baking soda", "quantity": "0.5", "unit": "tsp"},
+        {"name": "sparkling water", "ingredient": "Sparkling water", "quantity": "60", "unit": "ml", "note": "cold"},
+        {"name": "sunflower oil", "ingredient": "Sunflower oil", "quantity": "1", "unit": "tbsp", "note": "for the grill"},
+        {"name": "lepinja flatbreads", "ingredient": "Flatbread", "quantity": "4", "note": "or thick pita"},
+        {"name": "red onion", "ingredient": "Onion", "quantity": "1", "note": "sliced"},
+        {"name": "kajmak", "ingredient": "Kaymak", "quantity": "120", "unit": "g", "note": "or thick sour cream mixed with feta"}
+      ],
+      "steps": [
+        {"instruction": "Mix the ground beef and ground pork with the onion, garlic, paprika, salt, black pepper and baking soda."},
+        {"instruction": "Knead for 5 minutes and add the sparkling water little by little. Cover and leave in the fridge overnight.", "duration_seconds": 28800},
+        {"instruction": "Divide the meat into 4 balls. Press each one between two sheets of oiled baking paper to a patty 1.5 cm thick and 15 cm wide."},
+        {"instruction": "Heat a grill or a heavy pan until very hot and brush it with the sunflower oil."},
+        {"instruction": "Grill the patties for 5 to 6 minutes on each side, until well browned and 71 °C in the center."},
+        {"instruction": "Warm the flatbreads on the grill and open them."},
+        {"instruction": "Fill them with the patties, red onion and kajmak and serve at once."}
+      ]
+    },
+    {
+      "title": "Gibanica, crumpled cheese pie",
+      "wikipedia": "Gibanica",
+      "description": "Crumpled filo soaked in egg, cheese and yogurt, baked high and golden. Do not lay the sheets flat: the folds make it light.",
+      "servings": 8,
+      "prep_minutes": 25,
+      "cook_minutes": 45,
+      "total_minutes": 90,
+      "difficulty": "easy",
+      "countries": ["RS", "ME", "BA", "MK", "SI", "HR"],
+      "terms": [{"kind": "specialty", "name": "Pie"}, {"kind": "specialty", "name": "Pastry"}],
+      "ingredients": [
+        {"name": "filo pastry", "ingredient": "Filo pastry", "quantity": "500", "unit": "g", "note": "thawed if frozen"},
+        {"name": "eggs", "ingredient": "Egg", "quantity": "4"},
+        {"name": "feta", "ingredient": "Feta cheese", "quantity": "500", "unit": "g", "note": "or a mix of white cheese and curd cheese, crumbled"},
+        {"name": "kajmak", "ingredient": "Kaymak", "quantity": "150", "unit": "g", "note": "or sour cream"},
+        {"name": "plain yogurt", "ingredient": "Yogurt", "quantity": "300", "unit": "g"},
+        {"name": "sparkling water", "ingredient": "Sparkling water", "quantity": "200", "unit": "ml"},
+        {"name": "sunflower oil", "ingredient": "Sunflower oil", "quantity": "120", "unit": "ml"},
+        {"name": "baking powder", "ingredient": "Baking powder", "quantity": "0.5", "unit": "tsp"}
+      ],
+      "steps": [
+        {"instruction": "Heat the oven to 190 °C and oil a deep 25 x 35 cm baking pan with a little of the sunflower oil."},
+        {"instruction": "Beat the eggs. Stir in the feta, kajmak, yogurt, sparkling water, baking powder and the rest of the oil."},
+        {"instruction": "Keep 4 sheets of filo aside. Lay 2 of them in the pan with the edges hanging over the sides."},
+        {"instruction": "Tear the rest of the filo into large pieces. Dip each piece in the cheese mixture, crumple it loosely and set it in the pan, close to the next one."},
+        {"instruction": "Pour most of the mixture that is left over the top. Fold the edges in, cover with the last 2 sheets and brush with the rest of the mixture."},
+        {"instruction": "Bake until puffed and deep golden, and a knife comes out clean.", "duration_seconds": 2580},
+        {"instruction": "Cover with a cloth and rest before cutting. Serve with yogurt.", "duration_seconds": 900}
+      ]
+    },
+    {
+      "title": "Karađorđeva šnicla, rolled veal cutlet with kajmak",
+      "wikipedia": "Karađorđeva šnicla",
+      "description": "A long roll of thin veal filled with kajmak, breaded and fried until golden. Chill the roll before frying, so that the filling stays inside.",
+      "servings": 4,
+      "prep_minutes": 35,
+      "cook_minutes": 20,
+      "total_minutes": 90,
+      "difficulty": "medium",
+      "countries": ["RS"],
+      "terms": [],
+      "ingredients": [
+        {"name": "veal cutlets", "ingredient": "Veal", "quantity": "4", "note": "about 150 g each, or pork loin"},
+        {"name": "kajmak", "ingredient": "Kaymak", "quantity": "160", "unit": "g", "note": "cold, or thick clotted cream with a little feta"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1", "unit": "tsp"},
+        {"name": "black pepper", "ingredient": "Black pepper", "quantity": "0.5", "unit": "tsp"},
+        {"name": "plain flour", "ingredient": "Wheat flour", "quantity": "80", "unit": "g"},
+        {"name": "eggs", "ingredient": "Egg", "quantity": "2"},
+        {"name": "dry breadcrumbs", "ingredient": "Breadcrumbs", "quantity": "150", "unit": "g"},
+        {"name": "sunflower oil", "ingredient": "Sunflower oil", "quantity": "700", "unit": "ml", "note": "for frying"},
+        {"name": "lemon", "ingredient": "Lemon", "quantity": "1", "note": "in wedges"},
+        {"name": "tartar sauce", "ingredient": "Tartar sauce", "quantity": "150", "unit": "g", "note": "to serve"}
+      ],
+      "steps": [
+        {"instruction": "Pound the veal between two sheets of baking paper to 4 mm, without holes. Season with the salt and black pepper."},
+        {"instruction": "Shape the kajmak into 4 sticks and lay one on each cutlet, 2 cm from the edges."},
+        {"instruction": "Fold in the sides and roll up tightly. Roll each one in flour, then beaten egg, then breadcrumbs. Repeat the egg and breadcrumbs."},
+        {"instruction": "Chill the rolls in the fridge, seam down.", "duration_seconds": 1800},
+        {"instruction": "Heat the sunflower oil in a deep pan to 165 °C. Do not fill the pan more than half."},
+        {"instruction": "Fry two rolls at a time, turning them, until deep golden and the meat reaches 63 °C.", "duration_seconds": 540},
+        {"instruction": "Rest for 3 minutes on paper. Serve with the lemon and tartar sauce."}
+      ]
+    },
+    {
+      "title": "Proja, quick cornbread with cheese",
+      "wikipedia": "Proja",
+      "description": "A plain yellow cornbread, crisp at the edges, that goes with stews, cabbage and yogurt. Sparkling water keeps the crumb light.",
+      "servings": 8,
+      "prep_minutes": 10,
+      "cook_minutes": 35,
+      "total_minutes": 55,
+      "difficulty": "easy",
+      "countries": ["RS", "BA", "ME"],
+      "terms": [{"kind": "specialty", "name": "Bread"}],
+      "ingredients": [
+        {"name": "fine cornmeal", "ingredient": "Cornmeal", "quantity": "300", "unit": "g"},
+        {"name": "plain flour", "ingredient": "Wheat flour", "quantity": "120", "unit": "g"},
+        {"name": "baking powder", "ingredient": "Baking powder", "quantity": "2", "unit": "tsp"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1", "unit": "tsp"},
+        {"name": "eggs", "ingredient": "Egg", "quantity": "2"},
+        {"name": "plain yogurt", "ingredient": "Yogurt", "quantity": "200", "unit": "g"},
+        {"name": "sparkling water", "ingredient": "Sparkling water", "quantity": "200", "unit": "ml"},
+        {"name": "sunflower oil", "ingredient": "Sunflower oil", "quantity": "100", "unit": "ml"},
+        {"name": "white cheese", "ingredient": "Cheese", "quantity": "150", "unit": "g", "note": "such as feta, crumbled"}
+      ],
+      "steps": [
+        {"instruction": "Heat the oven to 200 °C. Oil a 20 x 30 cm baking pan and put it in the oven for 5 minutes."},
+        {"instruction": "Mix the cornmeal, flour, baking powder and salt."},
+        {"instruction": "Beat the eggs with the yogurt and sunflower oil and stir them into the dry mixture with the cheese."},
+        {"instruction": "Pour in the sparkling water and stir briefly. The batter should be loose."},
+        {"instruction": "Pour the batter into the hot pan."},
+        {"instruction": "Bake until golden, with crisp edges, and a knife comes out clean.", "duration_seconds": 1800},
+        {"instruction": "Cool for 10 minutes, cut into squares and serve warm.", "duration_seconds": 600}
+      ]
+    }
+  ]
+}

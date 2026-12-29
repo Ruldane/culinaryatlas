@@ -1,0 +1,74 @@
+{
+  "country": "GF",
+  "imports": [],
+  "recipes": [
+    {
+      "title": "Bouillon d'awara, Easter stew with palm fruit",
+      "wikipedia": "Awara broth",
+      "description": "The great Easter dish of French Guiana: smoked meats, fish and vegetables in a thick orange sauce of awara palm fruit. Families simmer it for more than a day; bought paste brings it down to an afternoon.",
+      "servings": 10, "prep_minutes": 60, "cook_minutes": 220, "total_minutes": 1720,
+      "difficulty": "hard",
+      "countries": ["GF"],
+      "terms": [{"kind": "specialty", "name": "Stew"}],
+      "ingredients": [
+        {"name": "salted pork", "ingredient": "Pork", "quantity": "400", "unit": "g", "note": "in pieces"},
+        {"name": "salt cod", "ingredient": "Cod", "quantity": "300", "unit": "g"},
+        {"name": "awara paste", "ingredient": "Awara", "quantity": "1", "unit": "kg", "note": "frozen or in jars from a Guianese shop, or canned palm nut pulp, which is milder"},
+        {"name": "water", "ingredient": "Water", "quantity": "2.5", "unit": "l"},
+        {"name": "smoked chicken", "ingredient": "Chicken", "quantity": "1", "unit": "kg", "note": "in pieces"},
+        {"name": "onions", "ingredient": "Onion", "quantity": "2", "note": "chopped"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "5", "unit": "clove", "note": "chopped"},
+        {"name": "white cabbage", "ingredient": "Cabbage", "quantity": "600", "unit": "g", "note": "in strips"},
+        {"name": "eggplants", "ingredient": "Eggplant", "quantity": "2", "note": "diced"},
+        {"name": "green beans", "ingredient": "Green bean", "quantity": "300", "unit": "g", "note": "cut in half"},
+        {"name": "spinach", "ingredient": "Spinach", "quantity": "500", "unit": "g"},
+        {"name": "smoked fish", "ingredient": "Smoked fish", "quantity": "400", "unit": "g", "note": "without skin and bones, in large pieces"},
+        {"name": "Scotch bonnet chile", "ingredient": "Chile pepper", "quantity": "1", "note": "whole"},
+        {"name": "peeled large shrimp", "ingredient": "Shrimp", "quantity": "500", "unit": "g"},
+        {"name": "long-grain rice", "ingredient": "Rice", "quantity": "600", "unit": "g"}
+      ],
+      "steps": [
+        {"instruction": "Soak the salted pork and the salt cod in separate bowls of cold water in the fridge for a day. Change the water three times.", "duration_seconds": 86400},
+        {"instruction": "Simmer the salted pork in fresh water for 45 minutes and drain it. Take the skin and bones out of the cod.", "duration_seconds": 2700},
+        {"instruction": "Stir the awara paste into the 2.5 liters of water in a very large pot. Simmer, stirring often, until it is smooth, dark orange and lightly thick.", "duration_seconds": 3000},
+        {"instruction": "Add the pork, smoked chicken, onions and garlic and simmer gently.", "duration_seconds": 2400},
+        {"instruction": "Add the cabbage, eggplants and green beans and cook until soft. Stir down to the bottom, because the sauce catches.", "duration_seconds": 2400},
+        {"instruction": "Stir in the spinach, then the cod, smoked fish and the whole chile. Cook over low heat until the vegetables melt into the sauce. The chicken must read 74 °C in the center.", "duration_seconds": 1800},
+        {"instruction": "Add the shrimp and cook until they are pink and firm all through. Taste before you add any salt.", "duration_seconds": 480},
+        {"instruction": "Meanwhile, cook the rice in salted water until tender. Take out the chile and serve the stew over the rice.", "duration_seconds": 1080}
+      ]
+    },
+    {
+      "title": "Salade de couac, cassava semolina salad with shrimp",
+      "wikipedia": "Couac",
+      "pictured": false,
+      "description": "Toasted cassava grains soaked in lime juice, with shrimp, cucumber, tomato and avocado, a fresh lunch from Cayenne. Give the grains time to swell, because they are as hard as gravel when dry.",
+      "servings": 4, "prep_minutes": 30, "cook_minutes": 5, "total_minutes": 65,
+      "difficulty": "easy",
+      "countries": ["GF"],
+      "terms": [{"kind": "specialty", "name": "Salad"}],
+      "ingredients": [
+        {"name": "couac", "ingredient": "Cassava flour", "quantity": "250", "unit": "g", "note": "toasted cassava semolina, or coarse yellow Brazilian farinha d'água"},
+        {"name": "cold water", "ingredient": "Water", "quantity": "250", "unit": "ml"},
+        {"name": "limes", "ingredient": "Lime", "quantity": "3", "note": "juiced"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1", "unit": "tsp"},
+        {"name": "peeled shrimp", "ingredient": "Shrimp", "quantity": "400", "unit": "g"},
+        {"name": "vegetable oil", "ingredient": "Vegetable oil", "quantity": "5", "unit": "tbsp"},
+        {"name": "cucumber", "ingredient": "Cucumber", "quantity": "1", "note": "diced"},
+        {"name": "tomatoes", "ingredient": "Tomato", "quantity": "3", "note": "diced"},
+        {"name": "red onion", "ingredient": "Onion", "quantity": "1", "note": "finely chopped"},
+        {"name": "mild red chile", "ingredient": "Chile pepper", "quantity": "1", "note": "seeded and finely chopped"},
+        {"name": "parsley", "ingredient": "Parsley", "quantity": "4", "unit": "tbsp", "note": "chopped"},
+        {"name": "avocado", "ingredient": "Avocado", "quantity": "1", "note": "diced"}
+      ],
+      "steps": [
+        {"instruction": "Use only couac that was toasted and is ready to eat, as the package says. Never replace it with flour from uncooked cassava."},
+        {"instruction": "Mix the couac with the cold water, half of the lime juice and the salt. Let it swell until the grains are tender but separate. Add a little water if they are still hard.", "duration_seconds": 1800},
+        {"instruction": "Fry the shrimp in 1 tablespoon of the vegetable oil until they are pink and firm all through. Cool them in the fridge.", "duration_seconds": 240},
+        {"instruction": "Loosen the couac with a fork. Mix in the cucumber, tomatoes, red onion, chile and parsley with the rest of the oil and lime juice."},
+        {"instruction": "Fold in the shrimp and avocado and taste for salt and lime."},
+        {"instruction": "Serve cold on the same day."}
+      ]
+    }
+  ]
+}

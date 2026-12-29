@@ -1,0 +1,141 @@
+{
+  "country": "PE",
+  "imports": [],
+  "recipes": [
+    {
+      "title": "Ceviche de pescado",
+      "wikipedia": "Ceviche",
+      "description": "Cubes of very fresh sea fish turned for minutes in cold lime juice with chile, red onion and cilantro. Everything must be ice cold, and the fish goes in the lime only when the guests sit down.",
+      "servings": 4, "prep_minutes": 35, "cook_minutes": 25, "total_minutes": 60,
+      "difficulty": "medium",
+      "countries": ["PE", "EC", "CL", "CO"],
+      "terms": [],
+      "ingredients": [
+        {"name": "skinless sea bass or corvina fillet", "ingredient": "Sea bass", "quantity": "700", "unit": "g", "note": "sold for eating raw, frozen before at -20 °C for at least 7 days and thawed in the fridge"},
+        {"name": "sweet potatoes", "ingredient": "Sweet potato", "quantity": "2"},
+        {"name": "corn cobs", "ingredient": "Corn", "quantity": "2", "note": "large Andean corn if possible"},
+        {"name": "red onion", "ingredient": "Onion", "quantity": "1", "note": "sliced as thin as paper"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1.5", "unit": "tsp"},
+        {"name": "celery stalk", "ingredient": "Celery", "quantity": "1", "note": "sliced"},
+        {"name": "fresh ginger", "ingredient": "Ginger", "quantity": "10", "unit": "g", "note": "sliced"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "1", "unit": "clove"},
+        {"name": "lime juice", "ingredient": "Lime", "quantity": "220", "unit": "ml", "note": "freshly pressed from about 10 limes"},
+        {"name": "ají limo or habanero chile", "ingredient": "Chile pepper", "quantity": "1", "note": "seeded and finely chopped"},
+        {"name": "cilantro", "ingredient": "Cilantro", "quantity": "4", "unit": "tbsp", "note": "chopped"},
+        {"name": "ice cubes", "ingredient": "Ice", "quantity": "4"},
+        {"name": "lettuce leaves", "ingredient": "Lettuce", "quantity": "4"}
+      ],
+      "steps": [
+        {"instruction": "Buy fish that was frozen for raw eating, as the list says. Lime juice makes the fish white and firm, but it does not kill parasites or bacteria. Pregnant women, small children and people in fragile health should not eat this dish."},
+        {"instruction": "Boil the sweet potatoes in their skins until soft and the corn until tender. Cool, then peel and slice the sweet potatoes and take the kernels off the cobs.", "duration_seconds": 1500},
+        {"instruction": "Rinse the red onion in ice water, drain it well and keep it cold."},
+        {"instruction": "Cut the cold fish into cubes of 2 cm on a clean board. Put 60 g of the cubes in a blender and the rest in a chilled bowl in the fridge."},
+        {"instruction": "Blend the small portion of fish with the lime juice, celery, ginger, garlic and half a teaspoon of the salt. Strain it: this is the leche de tigre."},
+        {"instruction": "Season the fish cubes with the rest of the salt and the chile. Add the ice cubes, the leche de tigre and half of the onion. Stir for a minute, leave it for 5 minutes and take out the ice.", "duration_seconds": 360},
+        {"instruction": "Stir in the cilantro. Serve at once on the lettuce with the rest of the onion, the sweet potatoes and the corn. Do not keep leftovers."}
+      ]
+    },
+    {
+      "title": "Lomo saltado, stir-fried beef with fries",
+      "wikipedia": "Lomo saltado",
+      "description": "Strips of beef seared in a smoking wok with onion, tomato, soy sauce and vinegar, then tossed with fries and served with rice. Cook the meat in small batches, so that it browns.",
+      "servings": 4, "prep_minutes": 30, "cook_minutes": 45, "total_minutes": 75,
+      "difficulty": "medium",
+      "countries": ["PE"],
+      "terms": [],
+      "ingredients": [
+        {"name": "long-grain rice", "ingredient": "Rice", "quantity": "300", "unit": "g"},
+        {"name": "potatoes", "ingredient": "Potato", "quantity": "700", "unit": "g", "note": "cut into thick fries"},
+        {"name": "vegetable oil", "ingredient": "Vegetable oil", "quantity": "750", "unit": "ml", "note": "for frying"},
+        {"name": "beef sirloin", "ingredient": "Beef", "quantity": "700", "unit": "g", "note": "in strips as thick as a finger"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1", "unit": "tsp"},
+        {"name": "black pepper", "ingredient": "Black pepper", "quantity": "0.5", "unit": "tsp"},
+        {"name": "ground cumin", "ingredient": "Cumin", "quantity": "0.5", "unit": "tsp"},
+        {"name": "red onions", "ingredient": "Onion", "quantity": "2", "note": "in thick wedges"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "3", "unit": "clove", "note": "chopped"},
+        {"name": "ají amarillo", "ingredient": "Chile pepper", "quantity": "1", "note": "in strips, or 1 tablespoon of the paste, or another mild yellow chile"},
+        {"name": "tomatoes", "ingredient": "Tomato", "quantity": "3", "note": "in wedges, seeds removed"},
+        {"name": "soy sauce", "ingredient": "Soy sauce", "quantity": "4", "unit": "tbsp"},
+        {"name": "red wine vinegar", "ingredient": "Vinegar", "quantity": "3", "unit": "tbsp"},
+        {"name": "beef stock", "ingredient": "Beef stock", "quantity": "80", "unit": "ml"},
+        {"name": "cilantro", "ingredient": "Cilantro", "quantity": "4", "unit": "tbsp", "note": "chopped"}
+      ],
+      "steps": [
+        {"instruction": "Cook the rice in 600 ml of salted water, covered, until dry and tender.", "duration_seconds": 1080},
+        {"instruction": "Soak the cut potatoes in cold water for 10 minutes and dry them very well. Fry them in the vegetable oil at 160 °C until soft, then lift them out.", "duration_seconds": 420},
+        {"instruction": "Heat the oil to 185 °C and fry them again until crisp and golden. Drain on kitchen paper.", "duration_seconds": 240},
+        {"instruction": "Pat the beef dry and season it with the salt, pepper and cumin. Heat a wok with 2 tablespoons of the oil until it smokes."},
+        {"instruction": "Sear the beef in 3 batches, about 2 minutes for each one, until it is brown and reads 63 °C. Keep it on a plate.", "duration_seconds": 360},
+        {"instruction": "Add another spoonful of oil and toss the onions over full heat for one minute. Add the garlic and chile, then the tomatoes.", "duration_seconds": 150},
+        {"instruction": "Pour in the soy sauce, vinegar and stock and let them bubble. Return the beef with its juices for 30 seconds.", "duration_seconds": 60},
+        {"instruction": "Toss in the fries and cilantro and serve at once beside the rice."}
+      ]
+    },
+    {
+      "title": "Papa a la huancaína, potatoes in yellow chile and cheese sauce",
+      "wikipedia": "Papa a la huancaína",
+      "description": "Cold boiled potatoes under a smooth, gently hot sauce of ají amarillo and fresh cheese, a starter at every party. The sauce must coat a spoon: thin it with milk, thicken it with crackers.",
+      "servings": 6, "prep_minutes": 25, "cook_minutes": 35, "total_minutes": 80,
+      "difficulty": "easy",
+      "countries": ["PE"],
+      "terms": [{"kind": "specialty", "name": "Sauce"}, {"kind": "specialty", "name": "Salad"}],
+      "ingredients": [
+        {"name": "yellow waxy potatoes", "ingredient": "Potato", "quantity": "1.2", "unit": "kg"},
+        {"name": "eggs", "ingredient": "Egg", "quantity": "3"},
+        {"name": "vegetable oil", "ingredient": "Vegetable oil", "quantity": "80", "unit": "ml"},
+        {"name": "red onion", "ingredient": "Onion", "quantity": "0.5", "note": "chopped"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "2", "unit": "clove", "note": "chopped"},
+        {"name": "ají amarillo paste", "ingredient": "Chile pepper", "quantity": "5", "unit": "tbsp", "note": "or 1 yellow bell pepper with 1 hot yellow chile, seeded"},
+        {"name": "queso fresco", "ingredient": "Cheese", "quantity": "300", "unit": "g", "note": "or a mild feta, rinsed"},
+        {"name": "evaporated milk", "ingredient": "Evaporated milk", "quantity": "180", "unit": "ml"},
+        {"name": "soda crackers", "ingredient": "Cracker", "quantity": "8"},
+        {"name": "salt", "ingredient": "Salt", "text": "Salt, to taste"},
+        {"name": "lettuce leaves", "ingredient": "Lettuce", "quantity": "6"},
+        {"name": "black olives", "ingredient": "Olive", "quantity": "12"}
+      ],
+      "steps": [
+        {"instruction": "Boil the potatoes in their skins until a knife goes in easily. Cool, peel and slice them thickly.", "duration_seconds": 1500},
+        {"instruction": "Boil the eggs for 10 minutes, cool them in cold water, peel and quarter them.", "duration_seconds": 600},
+        {"instruction": "Heat 2 tablespoons of the vegetable oil and cook the onion, garlic and ají amarillo until soft and fragrant. Let them cool.", "duration_seconds": 480},
+        {"instruction": "Blend this mixture with the queso fresco, evaporated milk, crackers and the rest of the oil until silky. Taste before you add salt, because the cheese is salty."},
+        {"instruction": "Chill the sauce if you like it firmer.", "duration_seconds": 1200},
+        {"instruction": "Lay the lettuce on a platter with the potatoes on top. Pour the sauce over them and finish with the eggs and olives."}
+      ]
+    },
+    {
+      "title": "Picarones, squash and sweet potato doughnuts",
+      "wikipedia": "Picarones",
+      "description": "Light, crisp rings of squash and sweet potato dough in a dark syrup of raw sugar, clove and orange. The dough is as sticky as thick batter: wet your fingers in salted water to shape it.",
+      "servings": 8, "prep_minutes": 40, "cook_minutes": 65, "total_minutes": 190,
+      "difficulty": "medium",
+      "countries": ["PE"],
+      "terms": [{"kind": "specialty", "name": "Fritter"}, {"kind": "specialty", "name": "Dessert"}],
+      "ingredients": [
+        {"name": "winter squash", "ingredient": "Winter squash", "quantity": "350", "unit": "g", "note": "peeled, in pieces", "section": "For the dough"},
+        {"name": "sweet potato", "ingredient": "Sweet potato", "quantity": "350", "unit": "g", "note": "peeled, in pieces", "section": "For the dough"},
+        {"name": "cinnamon stick", "ingredient": "Cinnamon", "quantity": "1", "section": "For the dough"},
+        {"name": "anise seeds", "ingredient": "Anise", "quantity": "1", "unit": "tsp", "section": "For the dough"},
+        {"name": "sugar", "ingredient": "Sugar", "quantity": "2", "unit": "tbsp", "section": "For the dough"},
+        {"name": "instant yeast", "ingredient": "Yeast", "quantity": "10", "unit": "g", "section": "For the dough"},
+        {"name": "wheat flour", "ingredient": "Flour", "quantity": "450", "unit": "g", "section": "For the dough"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "0.5", "unit": "tsp", "section": "For the dough"},
+        {"name": "vegetable oil", "ingredient": "Vegetable oil", "quantity": "1", "unit": "l", "note": "for frying", "section": "For the dough"},
+        {"name": "chancaca", "ingredient": "Panela", "quantity": "350", "unit": "g", "note": "or panela or dark brown sugar", "section": "For the syrup"},
+        {"name": "water", "ingredient": "Water", "quantity": "350", "unit": "ml", "section": "For the syrup"},
+        {"name": "whole cloves", "ingredient": "Clove", "quantity": "4", "section": "For the syrup"},
+        {"name": "cinnamon stick", "ingredient": "Cinnamon", "quantity": "1", "section": "For the syrup"},
+        {"name": "orange peel", "ingredient": "Orange", "quantity": "1", "note": "a wide strip", "section": "For the syrup"}
+      ],
+      "steps": [
+        {"instruction": "Boil the squash and sweet potato with the cinnamon and anise in just enough water to cover them, until very soft. Drain, keep 200 ml of the water and take out the cinnamon. Mash very smooth.", "duration_seconds": 1500},
+        {"instruction": "Stir the sugar and yeast into 150 ml of the water, when it is only lukewarm. Mix with the mash."},
+        {"instruction": "Add the flour and salt and beat with your hand for 8 minutes, until the dough is elastic and sticky. Add more of the water if it is stiff.", "duration_seconds": 480},
+        {"instruction": "Cover and leave in a warm place until doubled and full of bubbles.", "duration_seconds": 4500},
+        {"instruction": "Simmer the chancaca with the water, cloves, cinnamon and orange peel until it runs like thin honey, then strain it.", "duration_seconds": 1200},
+        {"instruction": "Heat the vegetable oil in a wide pot, no more than half full, to 175 °C. Wet your hand, take a piece of dough, push your thumb through it and drop the ring in the oil."},
+        {"instruction": "Turn the ring with a stick through the hole and fry until crisp and golden on both sides, about 3 minutes. Fry a few at a time.", "duration_seconds": 1200},
+        {"instruction": "Drain them and serve hot with plenty of the syrup."}
+      ]
+    }
+  ]
+}

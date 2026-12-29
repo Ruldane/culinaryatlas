@@ -1,0 +1,126 @@
+{
+  "country": "ML",
+  "imports": [],
+  "recipes": [
+    {
+      "title": "Tigadèguèna, beef in peanut sauce",
+      "wikipedia": "Peanut stew",
+      "description": "The peanut stew of the Bambara and Mandinka kitchens: beef and vegetables in a smooth, brick colored sauce over rice. It is ready when the peanut oil rises to the top.",
+      "servings": 6, "prep_minutes": 20, "cook_minutes": 100, "total_minutes": 120,
+      "difficulty": "easy",
+      "countries": ["ML"],
+      "terms": [{"kind": "specialty", "name": "Stew"}],
+      "ingredients": [
+        {"name": "stewing beef", "ingredient": "Beef", "quantity": "800", "unit": "g", "note": "in cubes"},
+        {"name": "peanut oil", "ingredient": "Peanut oil", "quantity": "3", "unit": "tbsp"},
+        {"name": "onions", "ingredient": "Onion", "quantity": "2", "note": "chopped"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "4", "unit": "clove", "note": "crushed"},
+        {"name": "tomato paste", "ingredient": "Tomato paste", "quantity": "3", "unit": "tbsp"},
+        {"name": "tomatoes", "ingredient": "Tomato", "quantity": "3", "note": "blended"},
+        {"name": "bay leaf", "ingredient": "Bay leaf", "quantity": "1"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1.5", "unit": "tsp"},
+        {"name": "hot chili", "ingredient": "Chili", "quantity": "1", "note": "whole"},
+        {"name": "unsweetened smooth peanut butter", "ingredient": "Peanut butter", "quantity": "200", "unit": "g"},
+        {"name": "carrots", "ingredient": "Carrot", "quantity": "3", "note": "in thick pieces"},
+        {"name": "sweet potato", "ingredient": "Sweet potato", "quantity": "400", "unit": "g", "note": "peeled, in large pieces"},
+        {"name": "white cabbage", "ingredient": "Cabbage", "quantity": "300", "unit": "g", "note": "in wedges"},
+        {"name": "white rice", "ingredient": "Rice", "quantity": "450", "unit": "g", "note": "cooked, to serve"}
+      ],
+      "steps": [
+        {"instruction": "Heat the peanut oil in a heavy pot and brown the beef on all sides, about 8 minutes. Add the onions and cook for 6 minutes.", "duration_seconds": 840},
+        {"instruction": "Stir in the garlic and tomato paste for 3 minutes, until the paste darkens. Add the tomatoes and cook for 5 minutes.", "duration_seconds": 480},
+        {"instruction": "Pour in 1.5 liters of water, add the bay leaf, salt and whole chili, cover and simmer for 45 minutes.", "duration_seconds": 2700},
+        {"instruction": "Loosen the peanut butter in a bowl with two ladles of the hot broth until it flows, then stir it into the pot."},
+        {"instruction": "Add the carrots, sweet potato and cabbage. Simmer, half covered, for 30 minutes, stirring along the bottom, because peanut sauce catches easily.", "duration_seconds": 1800},
+        {"instruction": "The stew is ready when the beef is soft and spots of oil float on the sauce. Take out the chili and bay leaf and serve over the hot rice."}
+      ]
+    },
+    {
+      "title": "Fakoye, lamb in jute leaf sauce with dates",
+      "wikipedia": "Malian cuisine", "pictured": false,
+      "description": "Lamb cooked for a long time in a nearly black sauce of dried jute leaves, sweetened with dates and warmed with cinnamon. The leaf powder makes the sauce silky, so whisk it in slowly.",
+      "servings": 6, "prep_minutes": 20, "cook_minutes": 140, "total_minutes": 160,
+      "difficulty": "medium",
+      "countries": ["ML"],
+      "terms": [{"kind": "specialty", "name": "Stew"}],
+      "ingredients": [
+        {"name": "lamb shoulder", "ingredient": "Lamb", "quantity": "1", "unit": "kg", "note": "in large pieces, with some bones"},
+        {"name": "peanut oil", "ingredient": "Peanut oil", "quantity": "5", "unit": "tbsp"},
+        {"name": "onions", "ingredient": "Onion", "quantity": "3", "note": "finely chopped"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "5", "unit": "clove", "note": "crushed"},
+        {"name": "tomato paste", "ingredient": "Tomato paste", "quantity": "2", "unit": "tbsp"},
+        {"name": "ground cinnamon", "ingredient": "Cinnamon", "quantity": "1", "unit": "tsp"},
+        {"name": "ground cumin", "ingredient": "Cumin", "quantity": "1", "unit": "tsp"},
+        {"name": "black pepper", "ingredient": "Black pepper", "quantity": "0.5", "unit": "tsp"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1.5", "unit": "tsp"},
+        {"name": "dates", "ingredient": "Date", "quantity": "8", "note": "pitted and chopped"},
+        {"name": "dried jute leaves", "ingredient": "Jute leaves", "quantity": "50", "unit": "g", "note": "ground to a powder; sold as dried molokhia"},
+        {"name": "white rice", "ingredient": "Rice", "quantity": "450", "unit": "g", "note": "cooked, to serve"}
+      ],
+      "steps": [
+        {"instruction": "Heat 3 tablespoons of the peanut oil in a heavy pot and brown the lamb well, about 10 minutes. Take it out.", "duration_seconds": 600},
+        {"instruction": "Cook the onions in the same pot for 10 minutes until golden. Add the garlic, tomato paste, cinnamon, cumin and black pepper and stir for 2 minutes.", "duration_seconds": 720},
+        {"instruction": "Return the lamb with the salt, dates and 1.8 liters of water. Cover and simmer for 60 minutes.", "duration_seconds": 3600},
+        {"instruction": "Whisk the jute leaf powder with the other 2 tablespoons of oil and 300 ml of cold water until there are no lumps. Stir it into the pot a little at a time."},
+        {"instruction": "Simmer, half covered, for 50 to 60 minutes, stirring often, until the sauce is dark, thick and shiny and the lamb comes off the bone.", "duration_seconds": 3600},
+        {"instruction": "Taste for salt and serve hot over the rice."}
+      ]
+    },
+    {
+      "title": "Diabadji, beef in onion sauce",
+      "wikipedia": "Malian cuisine", "pictured": false,
+      "description": "A golden stew with nearly as much onion as meat, sharpened with a little vinegar and mustard. Cook the onions until they collapse: they are the sauce.",
+      "servings": 5, "prep_minutes": 25, "cook_minutes": 85, "total_minutes": 110,
+      "difficulty": "easy",
+      "countries": ["ML"],
+      "terms": [{"kind": "specialty", "name": "Stew"}],
+      "ingredients": [
+        {"name": "stewing beef", "ingredient": "Beef", "quantity": "800", "unit": "g", "note": "in cubes"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "5", "unit": "clove", "note": "crushed"},
+        {"name": "black pepper", "ingredient": "Black pepper", "quantity": "1", "unit": "tsp"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1.5", "unit": "tsp"},
+        {"name": "peanut oil", "ingredient": "Peanut oil", "quantity": "5", "unit": "tbsp"},
+        {"name": "onions", "ingredient": "Onion", "quantity": "1", "unit": "kg", "note": "sliced"},
+        {"name": "bay leaves", "ingredient": "Bay leaf", "quantity": "2"},
+        {"name": "Dijon mustard", "ingredient": "Mustard", "quantity": "1", "unit": "tbsp"},
+        {"name": "vinegar", "ingredient": "Vinegar", "quantity": "2", "unit": "tbsp"},
+        {"name": "hot chili", "ingredient": "Chili", "quantity": "1", "note": "whole"},
+        {"name": "white rice", "ingredient": "Rice", "quantity": "400", "unit": "g", "note": "cooked, to serve"}
+      ],
+      "steps": [
+        {"instruction": "Rub the beef with half of the garlic, the black pepper and salt. Heat the peanut oil in a wide, heavy pot and brown the beef in two batches, about 6 minutes each.", "duration_seconds": 720},
+        {"instruction": "Return all the beef to the pot with the bay leaves, whole chili and 800 ml of water. Cover and simmer for 45 minutes.", "duration_seconds": 2700},
+        {"instruction": "Add the onions, the rest of the garlic, the mustard and the vinegar and stir well."},
+        {"instruction": "Cook uncovered on medium heat for 25 to 30 minutes, until the onions are soft and golden, the water is nearly gone and the oil shows around the beef. Stir more often towards the end.", "duration_seconds": 1800},
+        {"instruction": "Take out the chili and bay leaves and serve over the hot rice."}
+      ]
+    },
+    {
+      "title": "Maasa, millet and rice pancakes",
+      "wikipedia": "Malian cuisine", "pictured": false,
+      "description": "Small, thick yeast pancakes with crisp edges, eaten for breakfast with sugar. A little fresh ginger in the batter wakes up the nutty taste of the millet.",
+      "servings": 4, "prep_minutes": 15, "cook_minutes": 25, "total_minutes": 100,
+      "difficulty": "easy",
+      "countries": ["ML"],
+      "terms": [{"kind": "specialty", "name": "Dessert"}],
+      "ingredients": [
+        {"name": "fine millet flour", "ingredient": "Millet", "quantity": "200", "unit": "g"},
+        {"name": "rice flour", "ingredient": "Rice flour", "quantity": "150", "unit": "g"},
+        {"name": "instant yeast", "ingredient": "Yeast", "quantity": "7", "unit": "g"},
+        {"name": "sugar", "ingredient": "Sugar", "quantity": "60", "unit": "g", "note": "plus 2 tbsp to sprinkle"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "0.5", "unit": "tsp"},
+        {"name": "fresh ginger", "ingredient": "Ginger", "quantity": "1", "unit": "tsp", "note": "grated"},
+        {"name": "milk", "ingredient": "Milk", "quantity": "200", "unit": "ml", "note": "lukewarm"},
+        {"name": "warm water", "ingredient": "Water", "quantity": "220", "unit": "ml"},
+        {"name": "peanut oil", "ingredient": "Peanut oil", "quantity": "120", "unit": "ml", "note": "for frying"}
+      ],
+      "steps": [
+        {"instruction": "Mix the millet flour, rice flour, yeast, sugar and salt. Whisk in the milk, warm water and ginger to a batter like thick cream."},
+        {"instruction": "Cover and leave in a warm place for 60 minutes, until bubbles cover the top. Stir it once.", "duration_seconds": 3600},
+        {"instruction": "Heat 2 tablespoons of the peanut oil in a frying pan on medium heat. Pour in small ladles of batter to make pancakes about 8 cm wide."},
+        {"instruction": "Fry for 2 to 3 minutes, until the edges are brown and the holes on top stay open. Turn and fry for 2 minutes more, until the center is set.", "duration_seconds": 300},
+        {"instruction": "Go on with the rest of the batter and oil. Sprinkle the hot pancakes with sugar and eat them at once."}
+      ]
+    }
+  ]
+}

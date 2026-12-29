@@ -1,0 +1,116 @@
+{
+  "country": "IR",
+  "imports": ["Cookbook:Ghormeh Sabzi (Iranian Herb Stew)"],
+  "recipes": [
+    {
+      "title": "Chelow kabab koobideh, ground lamb skewers with saffron rice",
+      "wikipedia": "Chelow kabab",
+      "description": "Juicy skewers of ground lamb and onion on steamed white rice, with grilled tomatoes, butter and sumac. Squeeze the onion dry, or the meat falls off the skewer.",
+      "servings": 4,
+      "prep_minutes": 45,
+      "cook_minutes": 60,
+      "total_minutes": 135,
+      "difficulty": "medium",
+      "countries": ["IR"],
+      "terms": [{"kind": "specialty", "name": "Grill"}, {"kind": "specialty", "name": "Rice"}],
+      "ingredients": [
+        {"name": "basmati rice", "ingredient": "Basmati rice", "quantity": "400", "unit": "g"},
+        {"name": "vegetable oil", "ingredient": "Vegetable oil", "quantity": "3", "unit": "tbsp"},
+        {"name": "butter", "ingredient": "Butter", "quantity": "50", "unit": "g"},
+        {"name": "saffron", "ingredient": "Saffron", "text": "1 large pinch"},
+        {"name": "ground lamb", "ingredient": "Lamb", "quantity": "800", "unit": "g", "note": "about 20 percent fat; or half beef"},
+        {"name": "onions", "ingredient": "Onion", "quantity": "2"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "2", "unit": "clove", "note": "crushed"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "2", "unit": "tsp", "note": "plus more for the rice water"},
+        {"name": "black pepper", "ingredient": "Black pepper", "quantity": "1", "unit": "tsp"},
+        {"name": "ground turmeric", "ingredient": "Turmeric", "quantity": "0.5", "unit": "tsp"},
+        {"name": "tomatoes", "ingredient": "Tomato", "quantity": "4", "note": "halved"},
+        {"name": "sumac", "ingredient": "Sumac", "quantity": "1", "unit": "tbsp", "note": "to serve"}
+      ],
+      "steps": [
+        {"instruction": "Grate the onions, squeeze them hard in a cloth and throw the juice away. Knead the lamb with the onions, garlic, salt, pepper and turmeric for 5 minutes, until sticky."},
+        {"instruction": "Cover the meat and chill it. Meanwhile rinse the rice and soak it in salted cold water.", "duration_seconds": 3600},
+        {"instruction": "Bring a large pot of salted water to a boil, add the drained rice and boil until the grains are soft outside and still firm inside. Drain.", "duration_seconds": 420},
+        {"instruction": "Heat the oil in the same pot, heap the rice in it, poke a few holes, wrap the lid in a cloth and steam on low heat.", "duration_seconds": 2400},
+        {"instruction": "Crush the saffron and leave it in 3 tablespoons of hot water."},
+        {"instruction": "With wet hands press the meat around 8 flat metal skewers, about 1.5 cm thick, and pinch it every 2 cm. Without skewers, shape strips on a lined baking sheet."},
+        {"instruction": "Grill the skewers and the tomatoes over hot coals or under a hot oven grill, turning often, until the meat is browned and reads 71 °C in the center.", "duration_seconds": 600},
+        {"instruction": "Mix a cup of the rice with the saffron water. Serve the white rice with the saffron rice and butter on top, the skewers and tomatoes beside it, and sumac to sprinkle."}
+      ]
+    },
+    {
+      "title": "Ash reshteh, noodle soup with herbs and beans",
+      "wikipedia": "Aush reshteh",
+      "description": "A thick green soup of beans, lentils, herbs and flat noodles, finished with tangy kashk and fried mint. It thickens as it stands: loosen it with hot water.",
+      "servings": 8,
+      "prep_minutes": 40,
+      "cook_minutes": 120,
+      "total_minutes": 880,
+      "difficulty": "medium",
+      "countries": ["IR"],
+      "terms": [{"kind": "specialty", "name": "Soup"}, {"kind": "specialty", "name": "Noodles"}],
+      "ingredients": [
+        {"name": "dried chickpeas", "ingredient": "Chickpea", "quantity": "120", "unit": "g"},
+        {"name": "dried red kidney beans", "ingredient": "Kidney bean", "quantity": "120", "unit": "g"},
+        {"name": "brown lentils", "ingredient": "Lentil", "quantity": "150", "unit": "g"},
+        {"name": "water", "ingredient": "Water", "quantity": "2.8", "unit": "l", "note": "plus more for soaking"},
+        {"name": "vegetable oil", "ingredient": "Vegetable oil", "quantity": "4", "unit": "tbsp"},
+        {"name": "onions", "ingredient": "Onion", "quantity": "3", "note": "thinly sliced"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "6", "unit": "clove", "note": "sliced"},
+        {"name": "ground turmeric", "ingredient": "Turmeric", "quantity": "1.5", "unit": "tsp"},
+        {"name": "spinach", "ingredient": "Spinach", "quantity": "500", "unit": "g", "note": "chopped"},
+        {"name": "parsley", "ingredient": "Parsley", "quantity": "2", "unit": "bunch", "note": "chopped"},
+        {"name": "cilantro", "ingredient": "Cilantro", "quantity": "1", "unit": "bunch", "note": "chopped"},
+        {"name": "chives or scallions", "ingredient": "Chive", "quantity": "2", "unit": "bunch", "note": "chopped"},
+        {"name": "reshteh noodles", "ingredient": "Noodles", "quantity": "250", "unit": "g", "note": "or linguine, broken in half"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "2.5", "unit": "tsp", "note": "less when the noodles are salted"},
+        {"name": "kashk", "ingredient": "Kashk", "quantity": "200", "unit": "g", "note": "or thick sour yogurt or sour cream"},
+        {"name": "dried mint", "ingredient": "Mint", "quantity": "2", "unit": "tbsp"}
+      ],
+      "steps": [
+        {"instruction": "Soak the chickpeas and kidney beans overnight in plenty of cold water, then drain and rinse.", "duration_seconds": 43200},
+        {"instruction": "Put the chickpeas and kidney beans in a large pot with the 2.8 l of water and boil hard, uncovered.", "duration_seconds": 600},
+        {"instruction": "Lower the heat, cover and simmer until both are almost soft.", "duration_seconds": 3600},
+        {"instruction": "Meanwhile fry the onions in 3 tablespoons of the oil until deep golden, about 15 minutes. Add the garlic and turmeric for 1 minute. Set a third aside for the top."},
+        {"instruction": "Add the lentils and the rest of the onions to the pot and simmer.", "duration_seconds": 1200},
+        {"instruction": "Stir in the spinach, parsley, cilantro and chives and simmer, stirring now and then.", "duration_seconds": 1200},
+        {"instruction": "Add the noodles and salt and cook until the noodles are soft and the soup is thick.", "duration_seconds": 720},
+        {"instruction": "Warm the last tablespoon of oil, take it off the heat and stir in the dried mint for a few seconds only, as it burns fast."},
+        {"instruction": "Take the pot off the heat, stir in half of the kashk, and top the bowls with the rest, the onions and the mint oil."}
+      ]
+    },
+    {
+      "title": "Sholezard, saffron rice pudding",
+      "wikipedia": "Sholezard",
+      "description": "A bright yellow pudding made with water, not milk, scented with saffron and rose water. Add the sugar only when the rice is fully soft, because it stops the cooking.",
+      "servings": 8,
+      "prep_minutes": 15,
+      "cook_minutes": 90,
+      "total_minutes": 225,
+      "difficulty": "easy",
+      "countries": ["IR"],
+      "terms": [{"kind": "specialty", "name": "Dessert"}],
+      "ingredients": [
+        {"name": "short-grain or broken rice", "ingredient": "Rice", "quantity": "200", "unit": "g"},
+        {"name": "water", "ingredient": "Water", "quantity": "1.8", "unit": "l"},
+        {"name": "sugar", "ingredient": "Sugar", "quantity": "280", "unit": "g"},
+        {"name": "saffron threads", "ingredient": "Saffron", "quantity": "0.5", "unit": "tsp", "note": "ground with a pinch of the sugar"},
+        {"name": "butter", "ingredient": "Butter", "quantity": "50", "unit": "g"},
+        {"name": "rose water", "ingredient": "Rose water", "quantity": "60", "unit": "ml"},
+        {"name": "ground cardamom", "ingredient": "Cardamom", "quantity": "0.5", "unit": "tsp"},
+        {"name": "slivered almonds", "ingredient": "Almond", "quantity": "40", "unit": "g"},
+        {"name": "ground cinnamon", "ingredient": "Cinnamon", "quantity": "1", "unit": "tsp", "note": "to decorate"},
+        {"name": "slivered pistachios", "ingredient": "Pistachio", "quantity": "1", "unit": "tbsp", "note": "to decorate"}
+      ],
+      "steps": [
+        {"instruction": "Rinse the rice until the water runs clear. Put it in a heavy pot with the water and bring to a boil."},
+        {"instruction": "Simmer on low heat, stirring now and then, until the grains are very soft and start to fall apart.", "duration_seconds": 3600},
+        {"instruction": "Dissolve the ground saffron in 3 tablespoons of hot water."},
+        {"instruction": "Stir in the sugar until it melts, then add the saffron water, butter, rose water, cardamom and half of the almonds."},
+        {"instruction": "Cook on the lowest heat, stirring often, until the pudding coats the spoon. It sets more as it cools.", "duration_seconds": 1500},
+        {"instruction": "Pour it into bowls and let the steam go for 20 minutes."},
+        {"instruction": "Chill in the fridge, then decorate with lines of cinnamon, the pistachios and the rest of the almonds.", "duration_seconds": 7200}
+      ]
+    }
+  ]
+}

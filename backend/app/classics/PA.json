@@ -1,0 +1,125 @@
+{
+  "country": "PA",
+  "imports": [],
+  "recipes": [
+    {
+      "title": "Sancocho de gallina",
+      "wikipedia": "Sancocho",
+      "pictured": false,
+      "description": "Panama's national soup is short and clear: chicken, a white yam called ñame, and a lot of culantro. The yam melts at the edges and thickens the broth by itself.",
+      "servings": 6, "prep_minutes": 20, "cook_minutes": 80, "total_minutes": 100,
+      "difficulty": "easy",
+      "countries": ["PA", "CO", "DO", "HN", "PR", "VE"],
+      "terms": [{"kind": "specialty", "name": "Soup"}],
+      "ingredients": [
+        {"name": "chicken", "ingredient": "Chicken", "quantity": "1.8", "unit": "kg", "note": "in 8 pieces; a stewing hen is even better"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "5", "unit": "clove", "note": "crushed"},
+        {"name": "dried oregano", "ingredient": "Oregano", "quantity": "2", "unit": "tsp"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1", "unit": "tbsp"},
+        {"name": "vegetable oil", "ingredient": "Vegetable oil", "quantity": "1", "unit": "tbsp"},
+        {"name": "onion", "ingredient": "Onion", "quantity": "1", "note": "chopped"},
+        {"name": "culantro leaves", "ingredient": "Culantro", "quantity": "8", "note": "chopped; or 1 bunch of coriander"},
+        {"name": "white yam (ñame)", "ingredient": "Yam", "quantity": "1.2", "unit": "kg", "note": "or potatoes with some cassava"},
+        {"name": "cooked white rice", "ingredient": "Rice", "quantity": "900", "unit": "g", "note": "to serve"}
+      ],
+      "steps": [
+        {"instruction": "Rub the chicken with the garlic, oregano and salt."},
+        {"instruction": "Heat the oil in a large pot. Add the chicken and onion, cover, and let them sweat over medium heat until the juices run.", "duration_seconds": 900},
+        {"instruction": "Add half of the culantro and 2.5 liters of water. Bring to a boil, skim, and simmer until the chicken is nearly tender. A stewing hen needs up to an hour more.", "duration_seconds": 1800},
+        {"instruction": "Peel the white yam thickly with gloves on, because the raw juice can itch. Cut it into 4 cm pieces."},
+        {"instruction": "Add the yam and simmer until it is soft and its edges dissolve into the broth, and the chicken reaches 74 °C in the center.", "duration_seconds": 2100},
+        {"instruction": "Stir in the rest of the culantro, taste for salt, and serve with the rice in a separate bowl."}
+      ]
+    },
+    {
+      "title": "Carimañolas",
+      "wikipedia": "Carimañola",
+      "description": "Torpedoes of mashed cassava with a savory beef filling, fried until the crust crackles. Mash the cassava while hot and dry; wet cassava bursts open in the oil.",
+      "servings": 5, "prep_minutes": 45, "cook_minutes": 55, "total_minutes": 100,
+      "difficulty": "medium",
+      "countries": ["PA", "CO"],
+      "terms": [{"kind": "specialty", "name": "Fritter"}],
+      "ingredients": [
+        {"name": "cassava", "ingredient": "Cassava", "quantity": "1", "unit": "kg", "note": "or 850 g of frozen peeled cassava"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "2", "unit": "tsp"},
+        {"name": "vegetable oil", "ingredient": "Vegetable oil", "quantity": "700", "unit": "ml", "note": "for frying"},
+        {"name": "onion", "ingredient": "Onion", "quantity": "1", "note": "finely chopped"},
+        {"name": "red bell pepper", "ingredient": "Bell pepper", "quantity": "0.5", "note": "finely diced"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "2", "unit": "clove", "note": "minced"},
+        {"name": "ground beef", "ingredient": "Beef", "quantity": "350", "unit": "g"},
+        {"name": "tomato paste", "ingredient": "Tomato paste", "quantity": "1", "unit": "tbsp"},
+        {"name": "ground cumin", "ingredient": "Cumin", "quantity": "0.5", "unit": "tsp"},
+        {"name": "fresh coriander", "ingredient": "Coriander", "quantity": "2", "unit": "tbsp", "note": "chopped"}
+      ],
+      "steps": [
+        {"instruction": "Peel the cassava thickly, cut it into pieces and cover it with water. Add 1 teaspoon of the salt and boil until completely soft, with no hard white part left.", "duration_seconds": 1800},
+        {"instruction": "Drain it, pull out the woody core, and return the cassava to the hot pot for 2 minutes to dry. Mash it until smooth and let it cool until you can touch it.", "duration_seconds": 120},
+        {"instruction": "Heat 1 tablespoon of the oil in a pan and soften the onion, bell pepper and garlic. Add the beef and break it up until no pink is left and it reaches 71 °C in the center.", "duration_seconds": 600},
+        {"instruction": "Stir in the tomato paste, cumin, coriander and the other teaspoon of salt with 3 tablespoons of water. Cook until almost dry.", "duration_seconds": 240},
+        {"instruction": "With oiled hands, flatten a ball of cassava the size of a golf ball. Put a spoon of beef in it, close it, and shape a short torpedo without cracks. You should get about 15."},
+        {"instruction": "Heat the rest of the oil to 180 °C and fry the carimañolas in batches, turning them, until golden and crisp.", "duration_seconds": 360},
+        {"instruction": "Drain on kitchen paper and serve hot."}
+      ]
+    },
+    {
+      "title": "Patacones",
+      "wikipedia": "Tostones",
+      "description": "Green plantain fried, flattened and fried again: crisp edges, tender middle. They go with fish, soup and almost everything in Panama. Use hard, fully green plantains.",
+      "servings": 4, "prep_minutes": 15, "cook_minutes": 20, "total_minutes": 35,
+      "difficulty": "easy",
+      "countries": ["PA", "CO", "CR", "EC", "PR", "DO", "HT", "VE"],
+      "terms": [{"kind": "specialty", "name": "Fritter"}],
+      "ingredients": [
+        {"name": "green plantains", "ingredient": "Plantain", "quantity": "3", "note": "very firm"},
+        {"name": "vegetable oil", "ingredient": "Vegetable oil", "quantity": "400", "unit": "ml", "note": "for frying"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "2", "unit": "clove", "note": "crushed"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1.5", "unit": "tsp"},
+        {"name": "lime", "ingredient": "Lime", "quantity": "1", "note": "in wedges"}
+      ],
+      "steps": [
+        {"instruction": "Cut off the ends of the plantains, slit the skin along its length and pry it off. Cut the flesh into rounds of 3 cm."},
+        {"instruction": "Stir the garlic and 1 teaspoon of the salt into 300 ml of warm water in a bowl."},
+        {"instruction": "Heat the oil in a deep pan to 160 °C. Fry the rounds, turning them, until pale yellow and soft inside. Drain them.", "duration_seconds": 360},
+        {"instruction": "Flatten each hot round to a disk of 1 cm between two sheets of baking paper with the bottom of a glass."},
+        {"instruction": "Dip the disks quickly in the garlic water and dry them very well with kitchen paper. Wet plantain makes hot oil spit."},
+        {"instruction": "Bring the oil to 185 °C and fry the disks in batches until crisp and golden.", "duration_seconds": 180},
+        {"instruction": "Drain, sprinkle with the rest of the salt, and serve at once with the lime."}
+      ]
+    },
+    {
+      "title": "Tamal de olla",
+      "wikipedia": "Panamanian cuisine",
+      "pictured": false,
+      "description": "All the taste of a tamal without the leaves: soft corn dough baked over and under a pork and tomato stew with olives and raisins. Let it stand before serving, so that it sets.",
+      "servings": 6, "prep_minutes": 30, "cook_minutes": 75, "total_minutes": 105,
+      "difficulty": "medium",
+      "countries": ["PA"],
+      "terms": [{"kind": "specialty", "name": "Pie"}],
+      "ingredients": [
+        {"name": "pork shoulder", "ingredient": "Pork", "quantity": "700", "unit": "g", "note": "in 2 cm cubes"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "2", "unit": "tsp"},
+        {"name": "vegetable oil", "ingredient": "Vegetable oil", "quantity": "3", "unit": "tbsp"},
+        {"name": "onion", "ingredient": "Onion", "quantity": "1", "note": "chopped"},
+        {"name": "red bell pepper", "ingredient": "Bell pepper", "quantity": "1", "note": "chopped"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "4", "unit": "clove", "note": "minced"},
+        {"name": "crushed tomatoes", "ingredient": "Tomato", "quantity": "400", "unit": "g"},
+        {"name": "dried oregano", "ingredient": "Oregano", "quantity": "1", "unit": "tsp"},
+        {"name": "culantro or coriander", "ingredient": "Coriander", "quantity": "0.5", "unit": "bunch", "note": "chopped"},
+        {"name": "green olives", "ingredient": "Olive", "quantity": "60", "unit": "g", "note": "pitted"},
+        {"name": "raisins", "ingredient": "Raisin", "quantity": "40", "unit": "g"},
+        {"name": "fine cornmeal", "ingredient": "Cornmeal", "quantity": "300", "unit": "g", "note": "precooked cornmeal for arepas also works"},
+        {"name": "chicken stock", "ingredient": "Chicken stock", "quantity": "1.3", "unit": "l"},
+        {"name": "butter", "ingredient": "Butter", "quantity": "50", "unit": "g"}
+      ],
+      "steps": [
+        {"instruction": "Season the pork with 1 teaspoon of the salt and brown it in the oil. Add the onion, bell pepper and garlic and cook until soft.", "duration_seconds": 720},
+        {"instruction": "Add the tomatoes, oregano and 200 ml of water. Cover and simmer until the pork is tender and the sauce is thick.", "duration_seconds": 2400},
+        {"instruction": "Stir in the culantro, olives and raisins. Heat the oven to 180 °C and butter a deep dish of 2.5 liters with a little of the butter."},
+        {"instruction": "Whisk the cornmeal into the cold stock with 1 teaspoon of salt. Bring to a boil, stirring, and cook until thick and smooth. Beat in the rest of the butter and 4 spoons of sauce from the pork.", "duration_seconds": 720},
+        {"instruction": "Spread half of the corn dough in the dish, add the pork stew, and cover it with the rest of the dough."},
+        {"instruction": "Bake until the top is dry and lightly golden.", "duration_seconds": 1500},
+        {"instruction": "Let it stand for 10 minutes, then serve with a spoon.", "duration_seconds": 600}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "country": "ZA",
+  "imports": [
+    "Cookbook:Bobotie",
+    "Cookbook:Bunny Chow",
+    "Cookbook:Koeksisters (Fried Braided Pastry in Syrup)"
+  ],
+  "recipes": [
+    {
+      "title": "Chakalaka, spicy vegetable and bean relish",
+      "wikipedia": "Chakalaka",
+      "description": "Carrot, bell pepper and cabbage in a hot curried tomato sauce with baked beans. It goes with grilled meat, maize porridge or bread, warm or cold.",
+      "servings": 6, "prep_minutes": 20, "cook_minutes": 30, "total_minutes": 50,
+      "difficulty": "easy",
+      "countries": ["ZA"],
+      "terms": [{"kind": "region", "name": "Johannesburg", "country": "ZA"}],
+      "ingredients": [
+        {"name": "vegetable oil", "ingredient": "Vegetable oil", "quantity": "3", "unit": "tbsp"},
+        {"name": "onions", "ingredient": "Onion", "quantity": "2", "note": "chopped"},
+        {"name": "green chiles", "ingredient": "Chile pepper", "quantity": "2", "note": "chopped"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "3", "unit": "clove", "note": "chopped"},
+        {"name": "fresh ginger", "ingredient": "Ginger", "quantity": "15", "unit": "g", "note": "grated"},
+        {"name": "curry powder", "ingredient": "Curry powder", "quantity": "1.5", "unit": "tbsp"},
+        {"name": "bell peppers", "ingredient": "Bell pepper", "quantity": "2", "note": "one red and one green, diced"},
+        {"name": "carrots", "ingredient": "Carrot", "quantity": "4", "note": "coarsely grated"},
+        {"name": "white cabbage", "ingredient": "Cabbage", "quantity": "200", "unit": "g", "note": "finely shredded"},
+        {"name": "chopped tomatoes", "ingredient": "Tomato", "quantity": "1", "unit": "can", "note": "400 g"},
+        {"name": "baked beans in tomato sauce", "ingredient": "Baked beans", "quantity": "1", "unit": "can", "note": "400 g"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1", "unit": "tsp"}
+      ],
+      "steps": [
+        {"instruction": "Heat the vegetable oil in a wide pot and soften the onions.", "duration_seconds": 360},
+        {"instruction": "Add the chiles, garlic, ginger and curry powder and stir until fragrant.", "duration_seconds": 60},
+        {"instruction": "Add the bell peppers and carrots and cook, stirring, until they begin to soften.", "duration_seconds": 300},
+        {"instruction": "Stir in the cabbage, tomatoes and salt. Cover and simmer until the vegetables are tender with a little bite.", "duration_seconds": 600},
+        {"instruction": "Add the baked beans and simmer uncovered until thick.", "duration_seconds": 300},
+        {"instruction": "Taste for salt and serve hot, or cool it quickly and keep it in the fridge for up to 3 days."}
+      ]
+    }
+  ]
+}

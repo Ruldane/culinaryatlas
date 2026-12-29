@@ -1,0 +1,72 @@
+{
+  "country": "ET",
+  "imports": [
+    "Cookbook:Shiro (Ethiopian Spiced Chickpea or Lentil Stew)"
+  ],
+  "recipes": [
+    {
+      "title": "Doro wat, chicken and egg stew",
+      "wikipedia": "Doro wat",
+      "description": "The dish of the great Ethiopian feasts: chicken and whole eggs in a dark, spicy onion sauce. The onions need a good half hour, first without fat. Nothing else thickens the sauce, so do not rush them.",
+      "servings": 4,
+      "prep_minutes": 35,
+      "cook_minutes": 110,
+      "total_minutes": 145,
+      "difficulty": "medium",
+      "countries": ["ET", "ER"],
+      "terms": [{"kind": "specialty", "name": "Stew"}],
+      "ingredients": [
+        {"name": "chicken legs", "ingredient": "Chicken", "quantity": "1.2", "unit": "kg", "note": "skin removed, cut at the joint"},
+        {"name": "lemon", "ingredient": "Lemon", "quantity": "1", "note": "juiced"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1.5", "unit": "tsp"},
+        {"name": "red onions", "ingredient": "Onion", "quantity": "1", "unit": "kg", "note": "very finely chopped"},
+        {"name": "niter kibbeh", "ingredient": "Ghee", "quantity": "100", "unit": "g", "note": "Ethiopian spiced butter; or ghee"},
+        {"name": "berbere", "ingredient": "Berbere", "quantity": "5", "unit": "tbsp", "note": "less, if yours is very hot"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "5", "unit": "clove", "note": "crushed"},
+        {"name": "fresh ginger", "ingredient": "Ginger", "quantity": "1", "unit": "tbsp", "note": "grated"},
+        {"name": "water", "ingredient": "Water", "quantity": "400", "unit": "ml", "note": "hot"},
+        {"name": "eggs", "ingredient": "Egg", "quantity": "4"},
+        {"name": "ground cardamom", "ingredient": "Cardamom", "quantity": "0.5", "unit": "tsp"},
+        {"name": "injera", "ingredient": "Injera", "quantity": "4", "note": "or soft flatbreads"}
+      ],
+      "steps": [
+        {"instruction": "Rub the chicken with the lemon juice and salt. Leave it in the fridge while you cook the onions."},
+        {"instruction": "Cook the red onions alone in a heavy pot over medium-low heat. Stir often, and add a spoonful of water when they stick, until they are a brown paste.", "duration_seconds": 2100},
+        {"instruction": "Add the niter kibbeh and the berbere. Fry gently for 10 minutes, until the sauce is dark red and smells toasted.", "duration_seconds": 600},
+        {"instruction": "Stir in the garlic and ginger, then the hot water. Bring to a simmer."},
+        {"instruction": "Add the chicken, cover and cook on low heat until it is tender and reads 74 °C in the center.", "duration_seconds": 2700},
+        {"instruction": "Meanwhile, boil the eggs for 10 minutes. Cool them in cold water, peel them and make a few shallow cuts in the whites.", "duration_seconds": 600},
+        {"instruction": "Add the eggs and the cardamom to the pot. Simmer uncovered until the sauce is thick and the butter shines on top.", "duration_seconds": 600},
+        {"instruction": "Serve hot on the injera, with an egg for each person."}
+      ]
+    },
+    {
+      "title": "Dabo kolo, crunchy spiced dough bites",
+      "wikipedia": "Dabo kolo",
+      "description": "Tiny nuggets of spiced dough, as crunchy as nuts, eaten by the handful with coffee. They are often fried; the oven gives the same crunch with less work. They keep for two weeks in a closed jar.",
+      "servings": 8,
+      "prep_minutes": 30,
+      "cook_minutes": 30,
+      "total_minutes": 90,
+      "difficulty": "easy",
+      "countries": ["ET", "ER"],
+      "terms": [{"kind": "specialty", "name": "Bread"}],
+      "ingredients": [
+        {"name": "wheat flour", "ingredient": "Flour", "quantity": "400", "unit": "g"},
+        {"name": "berbere", "ingredient": "Berbere", "quantity": "1", "unit": "tbsp", "note": "or sweet paprika with a little chili"},
+        {"name": "sugar", "ingredient": "Sugar", "quantity": "2", "unit": "tbsp"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1", "unit": "tsp"},
+        {"name": "butter", "ingredient": "Butter", "quantity": "60", "unit": "g", "note": "soft"},
+        {"name": "water", "ingredient": "Water", "quantity": "150", "unit": "ml"}
+      ],
+      "steps": [
+        {"instruction": "Mix the flour, berbere, sugar and salt. Rub in the butter until it disappears."},
+        {"instruction": "Add the water little by little and knead for 5 minutes into a stiff, smooth dough. Cover and let it rest.", "duration_seconds": 900},
+        {"instruction": "Heat the oven to 175 °C. Roll pieces of the dough into ropes as thick as a pencil, and cut them into 1 cm bits."},
+        {"instruction": "Spread the bits on two dry trays in one layer."},
+        {"instruction": "Bake until brown and hard, and shake the trays every 10 minutes.", "duration_seconds": 1800},
+        {"instruction": "Let them cool completely: they become crunchy as they cool.", "duration_seconds": 900}
+      ]
+    }
+  ]
+}

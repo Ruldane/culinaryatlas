@@ -1,0 +1,125 @@
+{
+  "country": "CI",
+  "imports": [],
+  "recipes": [
+    {
+      "title": "Kedjenou de poulet",
+      "wikipedia": "Kedjenou",
+      "description": "Chicken sealed in a pot with vegetables and left to cook in nothing but its own juice. Do not lift the lid: shake the pot instead, which is how the dish is cooked at home.",
+      "servings": 5, "prep_minutes": 25, "cook_minutes": 75, "total_minutes": 100,
+      "difficulty": "easy",
+      "countries": ["CI"],
+      "terms": [{"kind": "specialty", "name": "Stew"}],
+      "ingredients": [
+        {"name": "chicken", "ingredient": "Chicken", "quantity": "1.5", "unit": "kg", "note": "cut into 10 pieces"},
+        {"name": "onions", "ingredient": "Onion", "quantity": "3", "note": "sliced"},
+        {"name": "tomatoes", "ingredient": "Tomato", "quantity": "5", "note": "cut into pieces"},
+        {"name": "eggplants", "ingredient": "Eggplant", "quantity": "2", "note": "in large cubes"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "4", "unit": "clove", "note": "crushed"},
+        {"name": "fresh ginger", "ingredient": "Ginger", "quantity": "1", "unit": "tbsp", "note": "grated"},
+        {"name": "thyme", "ingredient": "Thyme", "quantity": "4", "unit": "sprig"},
+        {"name": "bay leaf", "ingredient": "Bay leaf", "quantity": "1"},
+        {"name": "Scotch bonnet chili", "ingredient": "Scotch bonnet chili", "quantity": "1", "note": "whole"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "2", "unit": "tsp"},
+        {"name": "black pepper", "ingredient": "Black pepper", "quantity": "0.5", "unit": "tsp"}
+      ],
+      "steps": [
+        {"instruction": "Mix the chicken with the garlic, ginger, salt and black pepper."},
+        {"instruction": "Put half of the onions, tomatoes and eggplants in a heavy pot with a tight lid. Lay the chicken on top with the thyme, bay leaf and whole chili, and cover with the other half of the vegetables. Add no water."},
+        {"instruction": "Seal the pot: lay a sheet of baking paper over it and press the lid down firmly."},
+        {"instruction": "Cook on medium heat for 10 minutes, until you hear it bubble, then on low heat for 60 minutes. Every 10 minutes hold the lid and shake the pot well.", "duration_seconds": 4200},
+        {"instruction": "Open the pot. The chicken must come off the bone and show 74 °C in the center. If there is a lot of juice, boil it uncovered for 5 minutes."},
+        {"instruction": "Take out the thyme, bay leaf and chili. Serve with attiéké or rice."}
+      ]
+    },
+    {
+      "title": "Alloco, fried ripe plantain with chili sauce",
+      "wikipedia": "Fried plantain",
+      "description": "Ripe plantain fried until the edges caramelize, served with a hot onion and tomato sauce. Choose plantains that are yellow with many black spots, soft but not mushy.",
+      "servings": 4, "prep_minutes": 15, "cook_minutes": 30, "total_minutes": 45,
+      "difficulty": "easy",
+      "countries": ["CI"],
+      "terms": [{"kind": "specialty", "name": "Fritter"}],
+      "ingredients": [
+        {"name": "ripe plantains", "ingredient": "Plantain", "quantity": "4"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "0.75", "unit": "tsp"},
+        {"name": "peanut oil", "ingredient": "Peanut oil", "quantity": "500", "unit": "ml", "note": "for frying; replace a little with red palm oil for color"},
+        {"name": "onions", "ingredient": "Onion", "quantity": "2", "note": "finely sliced"},
+        {"name": "tomatoes", "ingredient": "Tomato", "quantity": "3", "note": "grated"},
+        {"name": "hot chilies", "ingredient": "Chili", "quantity": "1", "quantity_max": "2", "note": "finely chopped"},
+        {"name": "eggs", "ingredient": "Egg", "quantity": "4", "note": "hard-boiled and halved, to serve"}
+      ],
+      "steps": [
+        {"instruction": "Put 3 tablespoons of the peanut oil in a small pan and cook the onions for 8 minutes until soft. Add the tomatoes, chilies and half of the salt.", "duration_seconds": 480},
+        {"instruction": "Simmer for 12 minutes, until the sauce is thick and the oil shows at the edge.", "duration_seconds": 720},
+        {"instruction": "Peel the plantains, cut them into slices 1.5 cm thick and sprinkle them with the rest of the salt."},
+        {"instruction": "Heat the rest of the oil to 170 °C in a deep pan. Fry the plantain in batches for 4 to 5 minutes, turning once, until deep golden with dark edges.", "duration_seconds": 300},
+        {"instruction": "Drain on kitchen paper and serve at once with the sauce and the eggs."}
+      ]
+    },
+    {
+      "title": "Attiéké with grilled fish",
+      "wikipedia": "Acheke",
+      "description": "Steamed grains of cassava, light and a little sour, with a whole grilled fish and a fresh tomato and onion salad. Attiéké is sold frozen or dried, already prepared for steaming.",
+      "servings": 4, "prep_minutes": 30, "cook_minutes": 25, "total_minutes": 90,
+      "difficulty": "easy",
+      "countries": ["CI"],
+      "terms": [{"kind": "region", "name": "Lagoons of southern Ivory Coast", "country": "CI"}, {"kind": "specialty", "name": "Grill"}],
+      "ingredients": [
+        {"name": "sea bream or tilapia", "ingredient": "Fish", "quantity": "4", "note": "about 350 g each, scaled and gutted", "section": "For the fish"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "4", "unit": "clove", "note": "crushed", "section": "For the fish"},
+        {"name": "fresh ginger", "ingredient": "Ginger", "quantity": "1", "unit": "tbsp", "note": "grated", "section": "For the fish"},
+        {"name": "Dijon mustard", "ingredient": "Mustard", "quantity": "1", "unit": "tbsp", "section": "For the fish"},
+        {"name": "lemon", "ingredient": "Lemon", "quantity": "1", "note": "juice only", "section": "For the fish"},
+        {"name": "peanut oil", "ingredient": "Peanut oil", "quantity": "3", "unit": "tbsp", "section": "For the fish"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1", "unit": "tsp", "section": "For the fish"},
+        {"name": "attiéké", "ingredient": "Attiéké", "quantity": "600", "unit": "g", "note": "frozen and thawed; or 350 g couscous, prepared as the packet says", "section": "For the attiéké and the salad"},
+        {"name": "peanut oil for the salad", "ingredient": "Peanut oil", "quantity": "3", "unit": "tbsp", "section": "For the attiéké and the salad"},
+        {"name": "tomatoes", "ingredient": "Tomato", "quantity": "3", "note": "diced small", "section": "For the attiéké and the salad"},
+        {"name": "cucumber", "ingredient": "Cucumber", "quantity": "0.5", "note": "diced small", "section": "For the attiéké and the salad"},
+        {"name": "onion", "ingredient": "Onion", "quantity": "1", "note": "finely chopped", "section": "For the attiéké and the salad"},
+        {"name": "green chili", "ingredient": "Chili", "quantity": "1", "note": "finely chopped", "section": "For the attiéké and the salad"},
+        {"name": "vinegar", "ingredient": "Vinegar", "quantity": "1", "unit": "tbsp", "section": "For the attiéké and the salad"},
+        {"name": "salt for the salad", "ingredient": "Salt", "quantity": "0.5", "unit": "tsp", "section": "For the attiéké and the salad"}
+      ],
+      "steps": [
+        {"instruction": "Mix the garlic, ginger, mustard, lemon juice, peanut oil and salt. Slash the fish three times on each side, rub it inside and out with this paste and leave it in the fridge for 30 minutes.", "duration_seconds": 1800},
+        {"instruction": "Heat a well oiled grill, or the oven grill, until hot. Grill the fish for 7 to 9 minutes on each side, until the skin is charred in spots and the flesh at the bone flakes and reaches 63 °C.", "duration_seconds": 1080},
+        {"instruction": "Meanwhile mix the tomatoes, cucumber, onion, chili, vinegar and the salt for the salad with 2 tablespoons of the peanut oil."},
+        {"instruction": "Sprinkle the attiéké with 3 tablespoons of water and steam it for 8 to 10 minutes, or cover it and heat it in the microwave, until it is hot all through.", "duration_seconds": 600},
+        {"instruction": "Loosen the attiéké with a fork and the last tablespoon of oil. Serve it with the hot fish and the salad."}
+      ]
+    },
+    {
+      "title": "Foutou banane with sauce graine",
+      "wikipedia": "Ivorian cuisine", "pictured": false,
+      "description": "A smooth, stretchy dough of plantain and cassava, to dip in a deep red stew of palm nut cream and beef. Canned palm nut concentrate saves hours of pounding.",
+      "servings": 5, "prep_minutes": 40, "cook_minutes": 95, "total_minutes": 135,
+      "difficulty": "hard",
+      "countries": ["CI"],
+      "terms": [{"kind": "specialty", "name": "Stew"}],
+      "ingredients": [
+        {"name": "stewing beef", "ingredient": "Beef", "quantity": "800", "unit": "g", "note": "in cubes", "section": "For the sauce graine"},
+        {"name": "onions", "ingredient": "Onion", "quantity": "2", "note": "chopped", "section": "For the sauce graine"},
+        {"name": "tomatoes", "ingredient": "Tomato", "quantity": "3", "note": "blended", "section": "For the sauce graine"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "3", "unit": "clove", "note": "crushed", "section": "For the sauce graine"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1.5", "unit": "tsp", "section": "For the sauce graine"},
+        {"name": "palm nut concentrate", "ingredient": "Palm nut", "quantity": "800", "unit": "g", "note": "canned, sold as sauce graine or palm cream", "section": "For the sauce graine"},
+        {"name": "hot chili", "ingredient": "Chili", "quantity": "1", "note": "whole", "section": "For the sauce graine"},
+        {"name": "eggplant", "ingredient": "Eggplant", "quantity": "1", "note": "cut into 5 pieces", "section": "For the sauce graine"},
+        {"name": "smoked fish", "ingredient": "Smoked fish", "quantity": "200", "unit": "g", "note": "boned, in large pieces", "section": "For the sauce graine"},
+        {"name": "yellow plantains", "ingredient": "Plantain", "quantity": "5", "note": "firm, just ripe", "section": "For the foutou"},
+        {"name": "cassava", "ingredient": "Cassava", "quantity": "500", "unit": "g", "section": "For the foutou"}
+      ],
+      "steps": [
+        {"instruction": "Put the beef in a pot with the onions, tomatoes, garlic, salt and 1.2 liters of water. Cover and simmer for 40 minutes.", "duration_seconds": 2400},
+        {"instruction": "Whisk in the palm nut concentrate, add the whole chili and simmer uncovered for 30 minutes, stirring now and then.", "duration_seconds": 1800},
+        {"instruction": "Add the eggplant and smoked fish and simmer for 20 minutes, until the red oil floats on top and the beef is tender.", "duration_seconds": 1200},
+        {"instruction": "Meanwhile peel the cassava down to the white flesh, remove the core and cut it into small pieces. Boil it for 15 minutes, add the peeled plantains in pieces and boil for 20 minutes more, until all is very soft.", "duration_seconds": 2100},
+        {"instruction": "Drain, but keep a cup of the cooking water. Pound the cassava to a paste in a mortar, or work it in a strong food processor, then add the plantains a few at a time."},
+        {"instruction": "Put the paste in a pan on low heat and beat it with a wooden spoon for 5 minutes, with a little cooking water, until it is smooth and elastic.", "duration_seconds": 300},
+        {"instruction": "Shape 5 balls with wet hands. Take the chili out of the sauce and ladle it hot around the foutou."}
+      ]
+    }
+  ]
+}

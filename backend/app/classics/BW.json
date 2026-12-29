@@ -1,0 +1,110 @@
+{
+  "country": "BW",
+  "imports": [],
+  "recipes": [
+    {
+      "title": "Seswaa, pounded beef",
+      "wikipedia": "Seswaa",
+      "description": "Beef on the bone boiled with nothing but salt until it falls apart, then pounded into rich threads. Shank and neck, with their marrow and gelatin, taste best.",
+      "servings": 6, "prep_minutes": 10, "cook_minutes": 240, "total_minutes": 250,
+      "difficulty": "easy",
+      "countries": ["BW", "ZA"],
+      "terms": [{"kind": "specialty", "name": "Stew"}],
+      "ingredients": [
+        {"name": "beef on the bone", "ingredient": "Beef", "quantity": "2", "unit": "kg", "note": "shank, neck or short ribs"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1", "unit": "tbsp"},
+        {"name": "vegetable oil", "ingredient": "Vegetable oil", "quantity": "1", "unit": "tbsp"},
+        {"name": "water", "ingredient": "Water", "quantity": "2.5", "unit": "l"}
+      ],
+      "steps": [
+        {"instruction": "Put the beef in a heavy pot with the salt and the vegetable oil. Pour in water until the meat is just covered."},
+        {"instruction": "Bring to a boil, skim, cover and simmer gently until the meat falls off the bone. Add hot water if the meat is no longer covered.", "duration_seconds": 12600},
+        {"instruction": "Lift out the bones and any large pieces of fat. Keep the meat in the pot."},
+        {"instruction": "Boil without the lid until only a little rich broth is left.", "duration_seconds": 1200},
+        {"instruction": "Pound the meat in the pot with a wooden spoon or a pestle until it breaks into fine threads."},
+        {"instruction": "Stir the threads over low heat until they have taken in the broth and just start to catch on the bottom.", "duration_seconds": 420},
+        {"instruction": "Taste for salt and serve hot."}
+      ]
+    },
+    {
+      "title": "Dikgobe, samp and beans",
+      "wikipedia": "Dikgobe",
+      "description": "Cracked white maize and beans cooked together until creamy, served at weddings and other big gatherings. An overnight soak saves more than an hour of cooking.",
+      "servings": 6, "prep_minutes": 10, "cook_minutes": 130, "total_minutes": 620,
+      "difficulty": "easy",
+      "countries": ["BW", "ZA"],
+      "terms": [{"kind": "specialty", "name": "Porridge"}],
+      "ingredients": [
+        {"name": "dried samp", "ingredient": "Hominy", "quantity": "300", "unit": "g", "note": "cracked white maize; or dried white hominy"},
+        {"name": "dried cowpeas", "ingredient": "Cowpea", "quantity": "250", "unit": "g", "note": "or black-eyed peas"},
+        {"name": "water", "ingredient": "Water", "quantity": "2.5", "unit": "l"},
+        {"name": "butter", "ingredient": "Butter", "quantity": "40", "unit": "g", "note": "or vegetable oil"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "2", "unit": "tsp"}
+      ],
+      "steps": [
+        {"instruction": "Rinse the samp and the cowpeas, cover them with cold water in two bowls and soak them overnight in the fridge.", "duration_seconds": 28800},
+        {"instruction": "Drain the samp, put it in a heavy pot with the measured water and boil hard.", "duration_seconds": 600},
+        {"instruction": "Lower the heat, cover and simmer.", "duration_seconds": 2700},
+        {"instruction": "Drain the cowpeas, add them to the pot, bring back to a full boil and boil hard.", "duration_seconds": 600},
+        {"instruction": "Simmer, stirring now and then, until both are soft and the liquid is creamy. Add hot water if it sticks.", "duration_seconds": 3600},
+        {"instruction": "Stir in the butter and the salt. Leave covered for 5 minutes and serve hot."}
+      ]
+    },
+    {
+      "title": "Koko ya Setswana with madombi, chicken and dumplings",
+      "wikipedia": "Botswana cuisine", "pictured": false,
+      "description": "Free-range chicken stewed in an iron pot, with soft yeast dumplings steamed on top of the sauce. Keep the lid shut while the dumplings cook, or they turn heavy.",
+      "servings": 6, "prep_minutes": 30, "cook_minutes": 110, "total_minutes": 140,
+      "difficulty": "medium",
+      "countries": ["BW"],
+      "terms": [{"kind": "specialty", "name": "Stew"}, {"kind": "specialty", "name": "Dumpling"}],
+      "ingredients": [
+        {"name": "free-range chicken", "ingredient": "Chicken", "quantity": "1.8", "unit": "kg", "note": "cut into pieces", "section": "For the chicken"},
+        {"name": "vegetable oil", "ingredient": "Vegetable oil", "quantity": "2", "unit": "tbsp", "section": "For the chicken"},
+        {"name": "onions", "ingredient": "Onion", "quantity": "2", "note": "chopped", "section": "For the chicken"},
+        {"name": "tomatoes", "ingredient": "Tomato", "quantity": "2", "note": "chopped", "section": "For the chicken"},
+        {"name": "water", "ingredient": "Water", "quantity": "1.2", "unit": "l", "section": "For the chicken"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "2", "unit": "tsp", "section": "For the chicken"},
+        {"name": "all-purpose flour", "ingredient": "Flour", "quantity": "400", "unit": "g", "section": "For the madombi"},
+        {"name": "instant yeast", "ingredient": "Yeast", "quantity": "1.5", "unit": "tsp", "section": "For the madombi"},
+        {"name": "sugar", "ingredient": "Sugar", "quantity": "2", "unit": "tsp", "section": "For the madombi"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1", "unit": "tsp", "section": "For the madombi"},
+        {"name": "lukewarm water", "ingredient": "Water", "quantity": "250", "unit": "ml", "section": "For the madombi"}
+      ],
+      "steps": [
+        {"instruction": "Mix the flour, yeast, sugar and salt for the madombi with the lukewarm water and knead to a smooth, soft dough."},
+        {"instruction": "Cover the dough and let it rise in a warm place until doubled, while the chicken cooks.", "duration_seconds": 3600},
+        {"instruction": "Heat the vegetable oil in a wide heavy pot, brown the chicken in batches and set it aside. Soften the onions and tomatoes in the same pot."},
+        {"instruction": "Return the chicken with the water and the salt. Cover and simmer until it is almost tender.", "duration_seconds": 3600},
+        {"instruction": "With oiled hands, shape the dough into 8 balls. The chicken should stand partly out of the liquid; top up with hot water if the pot is dry."},
+        {"instruction": "Set the balls on top of the chicken, put the lid on tightly and steam on low heat. Do not open the pot.", "duration_seconds": 1800},
+        {"instruction": "Check that a skewer comes out of the dumplings dry and that the chicken reads 74 °C in the center."},
+        {"instruction": "Tear the dumplings open and serve them with the chicken and plenty of sauce."}
+      ]
+    },
+    {
+      "title": "Diphaphatha, griddle flat cakes",
+      "wikipedia": "Botswana cuisine", "pictured": false,
+      "description": "Thick round breads baked slowly in a dry pan until they sound hollow. Keep the heat low, so that the middle is done before the crust gets dark.",
+      "servings": 4, "prep_minutes": 25, "cook_minutes": 30, "total_minutes": 115,
+      "difficulty": "easy",
+      "countries": ["BW"],
+      "terms": [{"kind": "specialty", "name": "Bread"}],
+      "ingredients": [
+        {"name": "all-purpose flour", "ingredient": "Flour", "quantity": "500", "unit": "g", "note": "plus a little for shaping"},
+        {"name": "instant yeast", "ingredient": "Yeast", "quantity": "1.5", "unit": "tsp"},
+        {"name": "sugar", "ingredient": "Sugar", "quantity": "1", "unit": "tbsp"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1.5", "unit": "tsp"},
+        {"name": "lukewarm water", "ingredient": "Water", "quantity": "300", "unit": "ml"}
+      ],
+      "steps": [
+        {"instruction": "Mix the flour, yeast, sugar and salt, add the lukewarm water and knead until smooth."},
+        {"instruction": "Cover the dough and let it rise in a warm place until doubled.", "duration_seconds": 3600},
+        {"instruction": "Roll the dough out 2 cm thick on a floured counter and cut 8 rounds of about 9 cm."},
+        {"instruction": "Dust a heavy pan with flour and set it over low heat."},
+        {"instruction": "Bake the rounds in two batches, about 7 minutes on each side, until browned and firm at the edges. They should sound hollow when you tap them.", "duration_seconds": 1680},
+        {"instruction": "Wrap the breads in a cloth for a few minutes, then split them while warm."}
+      ]
+    }
+  ]
+}

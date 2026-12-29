@@ -1,0 +1,60 @@
+{
+  "country": "FO",
+  "imports": [],
+  "recipes": [
+    {
+      "title": "Lippur, crisp fried cod tongues",
+      "wikipedia": "Cod tongue",
+      "description": "The tender piece from under the jaw of the cod, in a breadcrumb coat, fried in butter. Cod cheeks or thick cubes of cod fillet cook in just the same way.",
+      "servings": 4, "prep_minutes": 15, "cook_minutes": 25, "total_minutes": 40,
+      "difficulty": "easy",
+      "countries": ["FO", "NO", "IS", "CA"],
+      "terms": [],
+      "ingredients": [
+        {"name": "cod tongues", "ingredient": "Cod", "quantity": "700", "unit": "g", "note": "or cod cheeks, or cod fillet in 4 cm cubes"},
+        {"name": "plain flour", "ingredient": "Flour", "quantity": "60", "unit": "g"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1", "unit": "tsp"},
+        {"name": "black pepper", "ingredient": "Black pepper", "quantity": "0.5", "unit": "tsp"},
+        {"name": "eggs", "ingredient": "Egg", "quantity": "2"},
+        {"name": "dry breadcrumbs", "ingredient": "Breadcrumbs", "quantity": "120", "unit": "g"},
+        {"name": "butter", "ingredient": "Butter", "quantity": "60", "unit": "g"},
+        {"name": "neutral oil", "ingredient": "Vegetable oil", "quantity": "2", "unit": "tbsp"},
+        {"name": "potatoes", "ingredient": "Potato", "quantity": "800", "unit": "g"},
+        {"name": "lemon", "ingredient": "Lemon", "quantity": "1", "note": "in wedges"}
+      ],
+      "steps": [
+        {"instruction": "Boil the potatoes until a knife slides in, then drain them.", "duration_seconds": 1200},
+        {"instruction": "Rinse the cod tongues, trim off loose skin and dry them very well."},
+        {"instruction": "Mix the flour with the salt and pepper. Beat the eggs. Turn the cod in the flour, then in the egg, then in the breadcrumbs."},
+        {"instruction": "Heat the butter and oil in a wide pan over medium heat. Fry the cod in two batches, turning once, until golden and 63 °C in the center.", "duration_seconds": 420},
+        {"instruction": "Drain on kitchen paper and serve at once with the potatoes and lemon wedges."}
+      ]
+    },
+    {
+      "title": "Haddock and potatoes with garnatálg, melted lamb tallow",
+      "wikipedia": "Garnatálg",
+      "description": "Poached haddock and boiled potatoes under hot melted sheep fat, the plainest dinner of the islands. The matured tallow is hard to find abroad: fresh lamb fat with onion is a mild stand-in.",
+      "servings": 4, "prep_minutes": 15, "cook_minutes": 40, "total_minutes": 55,
+      "difficulty": "easy",
+      "countries": ["FO"],
+      "terms": [],
+      "ingredients": [
+        {"name": "potatoes", "ingredient": "Potato", "quantity": "1", "unit": "kg"},
+        {"name": "garnatálg", "ingredient": "Lamb fat", "quantity": "150", "unit": "g", "note": "or fresh lamb fat or beef suet, finely chopped"},
+        {"name": "onion", "ingredient": "Onion", "quantity": "1", "note": "finely chopped"},
+        {"name": "haddock fillets", "ingredient": "Haddock", "quantity": "800", "unit": "g", "note": "or cod, in large pieces"},
+        {"name": "water", "ingredient": "Water", "quantity": "1.5", "unit": "l"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1.5", "unit": "tbsp"},
+        {"name": "black pepper", "ingredient": "Black pepper", "quantity": "0.25", "unit": "tsp"}
+      ],
+      "steps": [
+        {"instruction": "Boil the potatoes in their skins until tender. Drain and peel them.", "duration_seconds": 1500},
+        {"instruction": "Melt the garnatálg or the fresh lamb fat in a small pan over low heat. Fresh fat takes longer: wait until it is liquid and the small bits are golden.", "duration_seconds": 900},
+        {"instruction": "Add the onion to the fat and cook until soft and golden.", "duration_seconds": 360},
+        {"instruction": "Bring the water and salt to the boil in a wide pan. Lower the heat, slide in the haddock and poach without boiling, until it flakes and reaches 63 °C.", "duration_seconds": 480},
+        {"instruction": "Lift out the fish with a slotted spoon and drain it well."},
+        {"instruction": "Serve the fish and potatoes on hot plates with the pepper and the hot fat spooned over, because it sets quickly."}
+      ]
+    }
+  ]
+}

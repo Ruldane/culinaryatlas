@@ -1,0 +1,153 @@
+{
+  "country": "BO",
+  "imports": [],
+  "recipes": [
+    {
+      "title": "Salteñas, juicy baked meat pastries",
+      "wikipedia": "Salteña",
+      "description": "Plump, slightly sweet pastries that hold a hot beef stew with potato and pea, eaten mid-morning. The stew is chilled to a jelly and melts in the oven: bite a corner and drink the juice first.",
+      "servings": 8, "prep_minutes": 90, "cook_minutes": 80, "total_minutes": 680,
+      "difficulty": "hard",
+      "countries": ["BO"],
+      "terms": [{"kind": "specialty", "name": "Pastry"}],
+      "ingredients": [
+        {"name": "lard", "ingredient": "Lard", "quantity": "40", "unit": "g", "section": "For the filling"},
+        {"name": "onions", "ingredient": "Onion", "quantity": "2", "note": "finely chopped", "section": "For the filling"},
+        {"name": "ají panca paste", "ingredient": "Chile pepper", "quantity": "3", "unit": "tbsp", "note": "or 2 tablespoons of sweet paprika with 1 teaspoon of chili flakes", "section": "For the filling"},
+        {"name": "ground cumin", "ingredient": "Cumin", "quantity": "1", "unit": "tsp", "section": "For the filling"},
+        {"name": "dried oregano", "ingredient": "Oregano", "quantity": "1", "unit": "tsp", "section": "For the filling"},
+        {"name": "beef sirloin", "ingredient": "Beef", "quantity": "600", "unit": "g", "note": "in cubes of 5 mm", "section": "For the filling"},
+        {"name": "beef stock", "ingredient": "Beef stock", "quantity": "600", "unit": "ml", "section": "For the filling"},
+        {"name": "sugar", "ingredient": "Sugar", "quantity": "1", "unit": "tbsp", "section": "For the filling"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1.5", "unit": "tsp", "section": "For the filling"},
+        {"name": "potatoes", "ingredient": "Potato", "quantity": "300", "unit": "g", "note": "in cubes of 5 mm", "section": "For the filling"},
+        {"name": "peas", "ingredient": "Pea", "quantity": "100", "unit": "g", "note": "fresh or frozen", "section": "For the filling"},
+        {"name": "powdered gelatin", "ingredient": "Gelatin", "quantity": "14", "unit": "g", "note": "unflavored", "section": "For the filling"},
+        {"name": "cold water", "ingredient": "Water", "quantity": "80", "unit": "ml", "section": "For the filling"},
+        {"name": "parsley", "ingredient": "Parsley", "quantity": "3", "unit": "tbsp", "note": "chopped", "section": "For the filling"},
+        {"name": "hard-boiled eggs", "ingredient": "Egg", "quantity": "2", "note": "cut into 8 wedges each", "section": "For the filling"},
+        {"name": "black olives", "ingredient": "Olive", "quantity": "16", "note": "pitted", "section": "For the filling"},
+        {"name": "wheat flour", "ingredient": "Flour", "quantity": "700", "unit": "g", "section": "For the dough"},
+        {"name": "sugar", "ingredient": "Sugar", "quantity": "80", "unit": "g", "section": "For the dough"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "2", "unit": "tsp", "section": "For the dough"},
+        {"name": "ground annatto", "ingredient": "Annatto", "quantity": "1", "unit": "tsp", "note": "or turmeric, for the color", "section": "For the dough"},
+        {"name": "melted lard", "ingredient": "Lard", "quantity": "170", "unit": "g", "note": "hot, or butter", "section": "For the dough"},
+        {"name": "egg", "ingredient": "Egg", "quantity": "1", "section": "For the dough"},
+        {"name": "hot water", "ingredient": "Water", "quantity": "200", "unit": "ml", "section": "For the dough"},
+        {"name": "egg", "ingredient": "Egg", "quantity": "1", "note": "beaten with 1 tablespoon of water", "section": "To glaze"}
+      ],
+      "steps": [
+        {"instruction": "Melt the lard and soften the onions. Stir in the ají paste, cumin and oregano for 2 minutes, then add the beef and turn it until it is no longer pink.", "duration_seconds": 840},
+        {"instruction": "Pour in the beef stock, add the sugar, salt and potatoes and simmer until the potatoes are just tender. Stir in the peas.", "duration_seconds": 720},
+        {"instruction": "Sprinkle the gelatin over the cold water, wait 5 minutes and stir it into the hot stew until it melts. Add the parsley. Cool the stew quickly in a shallow dish, then chill it until it is a firm jelly.", "duration_seconds": 28800},
+        {"instruction": "For the dough, mix the flour, sugar, salt and annatto. Stir in the melted lard, then the egg and the hot water, and knead until firm and smooth. Rest it under a cloth.", "duration_seconds": 1200},
+        {"instruction": "Divide the dough into 16 balls and roll each one to a round of 13 cm, a little thicker in the middle than at the edge."},
+        {"instruction": "Put a big spoonful of the jelly on each round with a wedge of egg and an olive. Wet the edge, bring the two sides up and close them on top with a tight braid. Chill for 20 minutes.", "duration_seconds": 1200},
+        {"instruction": "Heat the oven to 240 °C. Stand the pastries upright on a lined tray, seam on top, and brush them with the beaten egg."},
+        {"instruction": "Bake until they are well browned and the filling is boiling hot inside.", "duration_seconds": 1200},
+        {"instruction": "Wait 5 minutes and serve them upright, with a napkin, because the juice is very hot.", "duration_seconds": 300}
+      ]
+    },
+    {
+      "title": "Sopa de maní, peanut and beef soup",
+      "wikipedia": "Peanut soup",
+      "pictured": false,
+      "description": "A creamy pale soup from Cochabamba, thickened with ground raw peanuts and topped with thin fries. Stir it while the peanuts cook, because they catch on the bottom and foam over.",
+      "servings": 6, "prep_minutes": 30, "cook_minutes": 130, "total_minutes": 160,
+      "difficulty": "medium",
+      "countries": ["BO"],
+      "terms": [{"kind": "region", "name": "Cochabamba", "country": "BO"}, {"kind": "specialty", "name": "Soup"}],
+      "ingredients": [
+        {"name": "vegetable oil", "ingredient": "Vegetable oil", "quantity": "3", "unit": "tbsp"},
+        {"name": "beef short ribs", "ingredient": "Beef", "quantity": "900", "unit": "g", "note": "cut into pieces"},
+        {"name": "onion", "ingredient": "Onion", "quantity": "1", "note": "chopped"},
+        {"name": "carrot", "ingredient": "Carrot", "quantity": "1", "note": "diced"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "3", "unit": "clove", "note": "chopped"},
+        {"name": "ground cumin", "ingredient": "Cumin", "quantity": "0.5", "unit": "tsp"},
+        {"name": "dried oregano", "ingredient": "Oregano", "quantity": "1", "unit": "tsp"},
+        {"name": "water", "ingredient": "Water", "quantity": "2.7", "unit": "l"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "2", "unit": "tsp"},
+        {"name": "raw blanched peanuts", "ingredient": "Peanut", "quantity": "220", "unit": "g", "note": "not roasted, without skins"},
+        {"name": "short macaroni", "ingredient": "Pasta", "quantity": "100", "unit": "g"},
+        {"name": "potatoes", "ingredient": "Potato", "quantity": "500", "unit": "g", "note": "peeled, in quarters"},
+        {"name": "peas", "ingredient": "Pea", "quantity": "100", "unit": "g"},
+        {"name": "parsley", "ingredient": "Parsley", "quantity": "4", "unit": "tbsp", "note": "chopped"},
+        {"name": "potatoes", "ingredient": "Potato", "quantity": "300", "unit": "g", "note": "cut into thin matchsticks", "section": "For the topping"},
+        {"name": "vegetable oil", "ingredient": "Vegetable oil", "quantity": "300", "unit": "ml", "note": "for frying", "section": "For the topping"}
+      ],
+      "steps": [
+        {"instruction": "Heat the 3 tablespoons of vegetable oil in a large pot and brown the ribs. Add the onion, carrot, garlic, cumin and oregano and cook until soft.", "duration_seconds": 900},
+        {"instruction": "Pour in 2.3 liters of the water, add the salt and simmer until the beef is almost tender. Skim off the foam.", "duration_seconds": 3600},
+        {"instruction": "Blend the peanuts with the other 400 ml of water until very smooth."},
+        {"instruction": "Pour the peanut cream into the pot and simmer gently, stirring often, until it no longer tastes raw.", "duration_seconds": 1800},
+        {"instruction": "Toast the macaroni in a dry pan until golden. Add it to the soup with the quartered potatoes and cook until both are tender. Add the peas for the last 5 minutes.", "duration_seconds": 1200},
+        {"instruction": "Heat the oil for the topping to 180 °C and fry the potato matchsticks until crisp. Drain them on kitchen paper.", "duration_seconds": 360},
+        {"instruction": "Taste for salt and add water if the soup is too thick. Serve each bowl with a rib, the parsley and a handful of the fries."}
+      ]
+    },
+    {
+      "title": "Silpancho cochabambino",
+      "wikipedia": "Silpancho",
+      "description": "A paper-thin breaded steak as wide as the plate, over rice and fried potatoes, with a fried egg and a fresh onion relish. Pound the meat with the crumbs, so that they stay on.",
+      "servings": 4, "prep_minutes": 40, "cook_minutes": 50, "total_minutes": 90,
+      "difficulty": "medium",
+      "countries": ["BO"],
+      "terms": [{"kind": "region", "name": "Cochabamba", "country": "BO"}],
+      "ingredients": [
+        {"name": "long-grain rice", "ingredient": "Rice", "quantity": "300", "unit": "g"},
+        {"name": "potatoes", "ingredient": "Potato", "quantity": "800", "unit": "g"},
+        {"name": "beef sirloin steaks", "ingredient": "Beef", "quantity": "4", "note": "about 130 g each"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "2", "unit": "clove", "note": "crushed"},
+        {"name": "ground cumin", "ingredient": "Cumin", "quantity": "0.5", "unit": "tsp"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1.5", "unit": "tsp"},
+        {"name": "dry breadcrumbs", "ingredient": "Breadcrumbs", "quantity": "150", "unit": "g"},
+        {"name": "vegetable oil", "ingredient": "Vegetable oil", "quantity": "150", "unit": "ml"},
+        {"name": "eggs", "ingredient": "Egg", "quantity": "4"},
+        {"name": "red onion", "ingredient": "Onion", "quantity": "1", "note": "finely diced", "section": "For the relish"},
+        {"name": "tomatoes", "ingredient": "Tomato", "quantity": "2", "note": "finely diced", "section": "For the relish"},
+        {"name": "green chile", "ingredient": "Chile pepper", "quantity": "1", "note": "locoto or jalapeño, finely chopped", "section": "For the relish"},
+        {"name": "parsley", "ingredient": "Parsley", "quantity": "3", "unit": "tbsp", "note": "chopped", "section": "For the relish"},
+        {"name": "vinegar", "ingredient": "Vinegar", "quantity": "1", "unit": "tbsp", "section": "For the relish"}
+      ],
+      "steps": [
+        {"instruction": "Boil the potatoes in their skins until just tender. Cool them, peel them and cut them into thick slices.", "duration_seconds": 1500},
+        {"instruction": "Cook the rice in 600 ml of salted water, covered, until the water is gone. Keep it hot.", "duration_seconds": 1080},
+        {"instruction": "Mix the onion, tomatoes, chile, parsley and vinegar with a pinch of the salt for the relish."},
+        {"instruction": "Rub the steaks with the garlic, cumin and the rest of the salt. Lay each one on a thick bed of breadcrumbs, scatter more on top and pound it with a rolling pin until 3 mm thin. Turn it and add crumbs as you go."},
+        {"instruction": "Heat a third of the vegetable oil in a wide pan and fry the potato slices until golden on both sides. Keep them hot.", "duration_seconds": 600},
+        {"instruction": "Add more oil and fry the steaks one by one over high heat, until the crumbs are brown and the meat is cooked through, about 90 seconds on each side.", "duration_seconds": 720},
+        {"instruction": "Fry the eggs in the same pan until the whites are set and the yolks have thickened.", "duration_seconds": 240},
+        {"instruction": "Spread the rice on the plates, cover it with the potatoes, then the steak and the egg. Spoon the relish on top."}
+      ]
+    },
+    {
+      "title": "Humintas al horno, baked fresh corn cakes with cheese",
+      "wikipedia": "Humita",
+      "description": "Sweet and salty parcels of ground fresh corn with anise and melting cheese, baked in corn husks. Corn sold abroad is wetter than Andean corn, so a little cornmeal gives it body.",
+      "servings": 6, "prep_minutes": 45, "cook_minutes": 45, "total_minutes": 90,
+      "difficulty": "medium",
+      "countries": ["BO", "PE", "EC", "CL", "AR"],
+      "terms": [],
+      "ingredients": [
+        {"name": "dried corn husks", "ingredient": "Corn husk", "quantity": "24", "note": "or squares of baking paper"},
+        {"name": "corn kernels", "ingredient": "Corn", "quantity": "1", "unit": "kg", "note": "cut from about 8 cobs, or frozen and thawed"},
+        {"name": "butter", "ingredient": "Butter", "quantity": "100", "unit": "g", "note": "melted, or lard"},
+        {"name": "cornmeal", "ingredient": "Cornmeal", "quantity": "150", "unit": "g", "note": "fine"},
+        {"name": "sugar", "ingredient": "Sugar", "quantity": "2", "unit": "tbsp"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1.5", "unit": "tsp"},
+        {"name": "anise seeds", "ingredient": "Anise", "quantity": "1", "unit": "tsp"},
+        {"name": "mild chili powder", "ingredient": "Chili powder", "quantity": "1", "unit": "tsp"},
+        {"name": "fresh white cheese", "ingredient": "Cheese", "quantity": "250", "unit": "g", "note": "queso fresco or mozzarella, in sticks"}
+      ],
+      "steps": [
+        {"instruction": "Soak the corn husks in hot water until they bend without breaking. Drain and dry them.", "duration_seconds": 1200},
+        {"instruction": "Blend the corn kernels to a coarse purée, without any water."},
+        {"instruction": "Mix the purée with the butter, cornmeal, sugar, salt, anise and chili powder. Leave it for 10 minutes. It should hold its shape on a spoon.", "duration_seconds": 600},
+        {"instruction": "Heat the oven to 200 °C. Overlap two husks, put 3 spoonfuls of the mixture in the middle and press a stick of cheese into it."},
+        {"instruction": "Fold in the sides, then the ends, and lay the parcels seam down, close together, on a tray. You should have 12."},
+        {"instruction": "Bake until the husks are brown at the edges and the filling is firm.", "duration_seconds": 2700},
+        {"instruction": "Wait 5 minutes, open the husks and eat the humintas hot.", "duration_seconds": 300}
+      ]
+    }
+  ]
+}

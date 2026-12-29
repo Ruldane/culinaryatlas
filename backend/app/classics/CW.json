@@ -1,0 +1,70 @@
+{
+  "country": "CW",
+  "imports": [],
+  "recipes": [
+    {
+      "title": "Keshi yena",
+      "wikipedia": "Keshi yena",
+      "description": "Spiced chicken with olives, raisins and capers, baked inside a coat of Gouda. The dish began with the hollow rinds of Dutch cheeses. Slices of cheese in an oven dish do the same job today.",
+      "servings": 6, "prep_minutes": 40, "cook_minutes": 75, "total_minutes": 125,
+      "difficulty": "medium",
+      "countries": ["CW", "AW", "BQ"],
+      "terms": [],
+      "ingredients": [
+        {"name": "skinless chicken thighs", "ingredient": "Chicken", "quantity": "700", "unit": "g"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1", "unit": "tsp"},
+        {"name": "butter", "ingredient": "Butter", "quantity": "40", "unit": "g"},
+        {"name": "onions", "ingredient": "Onion", "quantity": "2", "note": "chopped"},
+        {"name": "green bell pepper", "ingredient": "Bell pepper", "quantity": "1", "note": "chopped"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "3", "unit": "clove", "note": "minced"},
+        {"name": "tomatoes", "ingredient": "Tomato", "quantity": "3", "note": "chopped"},
+        {"name": "green olives", "ingredient": "Olive", "quantity": "60", "unit": "g", "note": "pitted and sliced"},
+        {"name": "raisins", "ingredient": "Raisin", "quantity": "50", "unit": "g"},
+        {"name": "capers", "ingredient": "Caper", "quantity": "1", "unit": "tbsp"},
+        {"name": "piccalilli or mustard pickle", "ingredient": "Piccalilli", "quantity": "2", "unit": "tbsp"},
+        {"name": "Worcestershire sauce", "ingredient": "Worcestershire sauce", "quantity": "1", "unit": "tbsp"},
+        {"name": "hot pepper sauce", "ingredient": "Hot sauce", "quantity": "1", "unit": "tsp"},
+        {"name": "eggs", "ingredient": "Egg", "quantity": "2", "note": "beaten"},
+        {"name": "mature Gouda or Edam", "ingredient": "Gouda", "quantity": "500", "unit": "g", "note": "in slices 3 mm thick"}
+      ],
+      "steps": [
+        {"instruction": "Cover the chicken with water, add the salt, and simmer until it reaches 74 °C in the center. Drain and shred it.", "duration_seconds": 1200},
+        {"instruction": "Melt 30 g of the butter in a wide pan and soften the onions, bell pepper and garlic. Add the tomatoes and cook until thick.", "duration_seconds": 900},
+        {"instruction": "Stir in the chicken, olives, raisins, capers, piccalilli, Worcestershire sauce and pepper sauce. Simmer until there is no loose liquid, then let it cool for 10 minutes.", "duration_seconds": 600},
+        {"instruction": "Heat the oven to 175 °C. Butter a round dish of 1.5 liters and line the bottom and sides with two thirds of the Gouda, the slices overlapping."},
+        {"instruction": "Mix the eggs into the chicken, fill the dish, and cover the top with the rest of the Gouda."},
+        {"instruction": "Stand the dish in a larger pan with 2 cm of hot water and bake until the cheese has melted and the filling is set.", "duration_seconds": 2100},
+        {"instruction": "Let it stand for 10 minutes. Pour off any fat, turn it out if you like, and serve it hot, because the cheese gets firm as it cools.", "duration_seconds": 600}
+      ]
+    },
+    {
+      "title": "Tutu, cornmeal with black-eyed peas",
+      "wikipedia": "Curaçao",
+      "pictured": false,
+      "description": "A richer cousin of funchi, the daily cornmeal of Curaçao: mashed black-eyed peas, coconut milk, a little sugar and cheese. It comes with fried fish or stew, or stands alone for lunch.",
+      "servings": 6, "prep_minutes": 15, "cook_minutes": 65, "total_minutes": 560,
+      "difficulty": "easy",
+      "countries": ["CW", "BQ", "AW"],
+      "terms": [{"kind": "specialty", "name": "Porridge"}],
+      "ingredients": [
+        {"name": "dried black-eyed peas", "ingredient": "Black-eyed pea", "quantity": "250", "unit": "g"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "2", "unit": "clove", "note": "crushed"},
+        {"name": "coconut milk", "ingredient": "Coconut milk", "quantity": "400", "unit": "ml"},
+        {"name": "brown sugar", "ingredient": "Brown sugar", "quantity": "2", "unit": "tbsp"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1.5", "unit": "tsp"},
+        {"name": "fine yellow cornmeal", "ingredient": "Cornmeal", "quantity": "250", "unit": "g"},
+        {"name": "butter", "ingredient": "Butter", "quantity": "50", "unit": "g"},
+        {"name": "mature Gouda", "ingredient": "Gouda", "quantity": "120", "unit": "g", "note": "grated"}
+      ],
+      "steps": [
+        {"instruction": "Soak the black-eyed peas overnight and drain them.", "duration_seconds": 28800},
+        {"instruction": "Cover them with 1.2 liters of fresh water and boil hard for 10 minutes. Add the garlic and simmer until very soft.", "duration_seconds": 2700},
+        {"instruction": "Keep the cooking liquid and top it up with water to 700 ml. Crush the peas with a whisk or a masher, but leave a few whole."},
+        {"instruction": "Put the peas, the 700 ml of liquid, the coconut milk, sugar and salt in a heavy pot and bring to a boil."},
+        {"instruction": "Pour in the cornmeal in a thin stream, whisking. Turn the heat to low and stir with a wooden spoon until the mass is stiff and leaves the side of the pot.", "duration_seconds": 900},
+        {"instruction": "Beat in the butter and half of the Gouda."},
+        {"instruction": "Press it into a wet bowl, turn it out on a plate, and cover it with the rest of the Gouda. Serve hot."}
+      ]
+    }
+  ]
+}

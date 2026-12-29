@@ -1,0 +1,75 @@
+{
+  "country": "FK",
+  "imports": [],
+  "recipes": [
+    {
+      "title": "Falklands roast lamb with mint sauce",
+      "wikipedia": "Culture of the Falkland Islands",
+      "pictured": false,
+      "description": "A leg of lamb or mutton with potatoes roasted in its fat, gravy and sharp mint sauce, the Sunday dinner of a land of sheep farms. Mutton has more taste, but needs a slower oven and an hour more.",
+      "servings": 8, "prep_minutes": 35, "cook_minutes": 115, "total_minutes": 170,
+      "difficulty": "easy",
+      "countries": ["FK"],
+      "terms": [],
+      "ingredients": [
+        {"name": "leg of lamb", "ingredient": "Lamb", "quantity": "2.3", "unit": "kg", "note": "with bone"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "4", "unit": "clove", "note": "in slivers"},
+        {"name": "rosemary", "ingredient": "Rosemary", "quantity": "4", "unit": "sprig"},
+        {"name": "vegetable oil", "ingredient": "Vegetable oil", "quantity": "3", "unit": "tbsp"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "2", "unit": "tsp"},
+        {"name": "black pepper", "ingredient": "Black pepper", "quantity": "1", "unit": "tsp"},
+        {"name": "potatoes", "ingredient": "Potato", "quantity": "1.6", "unit": "kg", "note": "peeled, in large pieces"},
+        {"name": "carrots", "ingredient": "Carrot", "quantity": "6", "note": "halved lengthwise"},
+        {"name": "onions", "ingredient": "Onion", "quantity": "2", "note": "quartered"},
+        {"name": "wheat flour", "ingredient": "Flour", "quantity": "2", "unit": "tbsp"},
+        {"name": "lamb or beef stock", "ingredient": "Beef stock", "quantity": "500", "unit": "ml"},
+        {"name": "mint", "ingredient": "Mint", "quantity": "1", "unit": "bunch", "note": "leaves very finely chopped", "section": "For the mint sauce"},
+        {"name": "sugar", "ingredient": "Sugar", "quantity": "1", "unit": "tbsp", "section": "For the mint sauce"},
+        {"name": "boiling water", "ingredient": "Water", "quantity": "4", "unit": "tbsp", "section": "For the mint sauce"},
+        {"name": "malt vinegar", "ingredient": "Vinegar", "quantity": "4", "unit": "tbsp", "note": "or white wine vinegar", "section": "For the mint sauce"}
+      ],
+      "steps": [
+        {"instruction": "Heat the oven to 200 °C. Cut small slits in the lamb and push in the garlic and tufts of rosemary. Rub it with 1 tablespoon of the vegetable oil, the salt and pepper."},
+        {"instruction": "Lay the onions in a large roasting tin with the lamb on top and roast.", "duration_seconds": 1800},
+        {"instruction": "Meanwhile, boil the potatoes for 8 minutes, drain them and shake them until the edges are rough. Turn them in the rest of the oil.", "duration_seconds": 480},
+        {"instruction": "Lower the oven to 180 °C. Put the potatoes and carrots around the lamb and roast until the meat reads at least 63 °C in the thickest part. Turn the vegetables once.", "duration_seconds": 4200},
+        {"instruction": "Pour the boiling water over the mint and sugar, let it cool and stir in the vinegar.", "duration_seconds": 600},
+        {"instruction": "Move the lamb to a warm board and rest it. Give the vegetables more time in the oven if they are not yet brown.", "duration_seconds": 1200},
+        {"instruction": "Set the tin on the stove, stir the flour into 3 tablespoons of the fat, add the stock and scrape. Simmer until you have a smooth gravy.", "duration_seconds": 420},
+        {"instruction": "Carve the lamb and serve it with the vegetables, gravy and mint sauce."}
+      ]
+    },
+    {
+      "title": "Falklands squid rings with garlic mayonnaise",
+      "wikipedia": "Doryteuthis gahi",
+      "pictured": false,
+      "description": "Tender rings of the small squid that is fished around the islands, in a thin crisp coat. One minute in hot oil is enough: longer makes them rubbery.",
+      "servings": 4, "prep_minutes": 25, "cook_minutes": 10, "total_minutes": 65,
+      "difficulty": "easy",
+      "countries": ["FK"],
+      "terms": [{"kind": "specialty", "name": "Fritter"}],
+      "ingredients": [
+        {"name": "cleaned small squid", "ingredient": "Squid", "quantity": "800", "unit": "g", "note": "bodies in rings 1 cm wide, tentacles whole"},
+        {"name": "milk", "ingredient": "Milk", "quantity": "250", "unit": "ml"},
+        {"name": "wheat flour", "ingredient": "Flour", "quantity": "150", "unit": "g"},
+        {"name": "cornstarch", "ingredient": "Cornstarch", "quantity": "50", "unit": "g"},
+        {"name": "sweet paprika", "ingredient": "Paprika", "quantity": "1", "unit": "tsp"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1.5", "unit": "tsp"},
+        {"name": "black pepper", "ingredient": "Black pepper", "quantity": "0.5", "unit": "tsp"},
+        {"name": "vegetable oil", "ingredient": "Vegetable oil", "quantity": "1", "unit": "l", "note": "for frying"},
+        {"name": "mayonnaise", "ingredient": "Mayonnaise", "quantity": "150", "unit": "g"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "1", "unit": "clove", "note": "crushed"},
+        {"name": "lemon", "ingredient": "Lemon", "quantity": "1", "note": "half juiced, half in wedges"}
+      ],
+      "steps": [
+        {"instruction": "Cover the squid with the milk and leave it in the fridge, which makes it tender.", "duration_seconds": 1800},
+        {"instruction": "Stir the garlic and lemon juice into the mayonnaise and keep it cold."},
+        {"instruction": "Mix the flour, cornstarch, paprika, salt and pepper in a wide dish."},
+        {"instruction": "Heat the vegetable oil in a deep pot, no more than half full, to 185 °C."},
+        {"instruction": "Drain the squid well, turn a handful at a time in the flour and shake off what does not stick."},
+        {"instruction": "Fry in small batches until pale gold, crisp and opaque all through, 60 to 90 seconds. Let the oil heat up again between batches.", "duration_seconds": 480},
+        {"instruction": "Drain on kitchen paper and serve at once with the garlic mayonnaise and lemon wedges."}
+      ]
+    }
+  ]
+}

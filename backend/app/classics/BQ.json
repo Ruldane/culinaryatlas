@@ -1,0 +1,74 @@
+{
+  "country": "BQ",
+  "imports": [],
+  "recipes": [
+    {
+      "title": "Kabritu stoba, goat stew",
+      "wikipedia": "Bonaire",
+      "pictured": false,
+      "description": "Goats roam freely on Bonaire, and this slow stew is what they are best known for: tender meat in a dark sauce with cumin, lime, olives and potatoes. Serve it with funchi or rice.",
+      "servings": 6, "prep_minutes": 30, "cook_minutes": 150, "total_minutes": 180,
+      "difficulty": "easy",
+      "countries": ["BQ", "CW", "AW"],
+      "terms": [{"kind": "specialty", "name": "Stew"}],
+      "ingredients": [
+        {"name": "goat shoulder or leg", "ingredient": "Goat", "quantity": "1.5", "unit": "kg", "note": "in 4 cm pieces, bone in; or lamb"},
+        {"name": "limes", "ingredient": "Lime", "quantity": "2", "note": "juiced"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "2", "unit": "tsp"},
+        {"name": "ground cumin", "ingredient": "Cumin", "quantity": "1.5", "unit": "tsp"},
+        {"name": "black pepper", "ingredient": "Black pepper", "quantity": "0.5", "unit": "tsp"},
+        {"name": "vegetable oil", "ingredient": "Vegetable oil", "quantity": "3", "unit": "tbsp"},
+        {"name": "onions", "ingredient": "Onion", "quantity": "2", "note": "chopped"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "5", "unit": "clove", "note": "minced"},
+        {"name": "green bell pepper", "ingredient": "Bell pepper", "quantity": "1", "note": "chopped"},
+        {"name": "celery stalks", "ingredient": "Celery", "quantity": "2", "note": "chopped"},
+        {"name": "tomatoes", "ingredient": "Tomato", "quantity": "4", "note": "chopped"},
+        {"name": "tomato paste", "ingredient": "Tomato paste", "quantity": "2", "unit": "tbsp"},
+        {"name": "brown sugar", "ingredient": "Brown sugar", "quantity": "1", "unit": "tbsp"},
+        {"name": "bay leaves", "ingredient": "Bay leaf", "quantity": "2"},
+        {"name": "hot red chili", "ingredient": "Chili", "quantity": "1", "note": "whole"},
+        {"name": "potatoes", "ingredient": "Potato", "quantity": "500", "unit": "g", "note": "in 3 cm cubes"},
+        {"name": "green olives", "ingredient": "Olive", "quantity": "60", "unit": "g"}
+      ],
+      "steps": [
+        {"instruction": "Rub the goat with half of the lime juice, the salt, cumin and pepper. Leave it for 15 minutes.", "duration_seconds": 900},
+        {"instruction": "Brown the meat in the oil in batches in a heavy pot, and take it out.", "duration_seconds": 900},
+        {"instruction": "Cook the onions, garlic, bell pepper and celery in the same pot until soft. Add the tomatoes, tomato paste and sugar and cook until dark red.", "duration_seconds": 720},
+        {"instruction": "Return the goat to the pot with the bay leaves, whole chili and 700 ml of water. Cover and simmer until the meat starts to leave the bone.", "duration_seconds": 5400},
+        {"instruction": "Add the potatoes and olives and simmer without a lid until the potatoes are tender and the sauce is thick.", "duration_seconds": 1800},
+        {"instruction": "Take out the chili and bay leaves. Stir in the rest of the lime juice and taste for salt."}
+      ]
+    },
+    {
+      "title": "Repa di pampuna, pumpkin pancakes",
+      "wikipedia": "Bonaire",
+      "pictured": false,
+      "description": "Small orange pancakes of mashed pumpkin with cinnamon, raisins and a crisp buttery edge, eaten as a snack or beside stews. Dry the pumpkin well: a wet mash makes heavy pancakes.",
+      "servings": 4, "prep_minutes": 15, "cook_minutes": 40, "total_minutes": 55,
+      "difficulty": "easy",
+      "countries": ["BQ", "CW", "AW"],
+      "terms": [{"kind": "specialty", "name": "Dessert"}],
+      "ingredients": [
+        {"name": "pumpkin", "ingredient": "Pumpkin", "quantity": "600", "unit": "g", "note": "peeled, in cubes"},
+        {"name": "egg", "ingredient": "Egg", "quantity": "1"},
+        {"name": "milk", "ingredient": "Milk", "quantity": "100", "unit": "ml"},
+        {"name": "brown sugar", "ingredient": "Brown sugar", "quantity": "3", "unit": "tbsp"},
+        {"name": "vanilla extract", "ingredient": "Vanilla", "quantity": "1", "unit": "tsp"},
+        {"name": "plain flour", "ingredient": "Flour", "quantity": "150", "unit": "g"},
+        {"name": "baking powder", "ingredient": "Baking powder", "quantity": "1.5", "unit": "tsp"},
+        {"name": "ground cinnamon", "ingredient": "Cinnamon", "quantity": "1", "unit": "tsp"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "0.25", "unit": "tsp"},
+        {"name": "raisins", "ingredient": "Raisin", "quantity": "50", "unit": "g"},
+        {"name": "butter", "ingredient": "Butter", "quantity": "40", "unit": "g"}
+      ],
+      "steps": [
+        {"instruction": "Steam or boil the pumpkin until soft. Drain it very well, return it to the hot pot for a minute to dry, and mash it. You need about 400 g.", "duration_seconds": 900},
+        {"instruction": "Beat the pumpkin with the egg, milk, sugar and vanilla."},
+        {"instruction": "Stir in the flour, baking powder, cinnamon and salt, then the raisins. The batter must be thick enough to hold a spoon mark."},
+        {"instruction": "Melt a little butter in a pan over medium-low heat. Drop in heaped tablespoons of batter and flatten them to 1 cm."},
+        {"instruction": "Fry until the bottom is brown and the top looks dry, then turn them and fry until they spring back. Add butter for each batch.", "duration_seconds": 300},
+        {"instruction": "Serve warm."}
+      ]
+    }
+  ]
+}

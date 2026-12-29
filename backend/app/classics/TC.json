@@ -1,0 +1,76 @@
+{
+  "country": "TC",
+  "imports": [],
+  "recipes": [
+    {
+      "title": "Peas and grits",
+      "wikipedia": "Turks and Caicos Islands",
+      "pictured": false,
+      "description": "Corn grits cooked in the brown gravy of pigeon peas, with bacon, onion, tomato and thyme. In these islands grits take the place of rice, and fish or shellfish goes on top.",
+      "servings": 6, "prep_minutes": 10, "cook_minutes": 45, "total_minutes": 55,
+      "difficulty": "easy",
+      "countries": ["TC", "BS"],
+      "terms": [{"kind": "specialty", "name": "Porridge"}],
+      "ingredients": [
+        {"name": "smoked bacon", "ingredient": "Bacon", "quantity": "120", "unit": "g", "note": "diced"},
+        {"name": "onion", "ingredient": "Onion", "quantity": "1", "note": "chopped"},
+        {"name": "celery stalk", "ingredient": "Celery", "quantity": "1", "note": "chopped"},
+        {"name": "green bell pepper", "ingredient": "Bell pepper", "quantity": "1", "note": "chopped"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "2", "unit": "clove", "note": "minced"},
+        {"name": "fresh thyme", "ingredient": "Thyme", "quantity": "5", "unit": "sprig"},
+        {"name": "tomato paste", "ingredient": "Tomato paste", "quantity": "2", "unit": "tbsp"},
+        {"name": "canned pigeon peas", "ingredient": "Pigeon pea", "quantity": "425", "unit": "g", "note": "with their liquid"},
+        {"name": "water", "ingredient": "Water", "quantity": "1.3", "unit": "l"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1", "unit": "tsp"},
+        {"name": "goat pepper or Scotch bonnet chili", "ingredient": "Scotch bonnet chili", "quantity": "1", "note": "whole"},
+        {"name": "corn grits", "ingredient": "Grits", "quantity": "300", "unit": "g", "note": "coarse; or coarse polenta"},
+        {"name": "butter", "ingredient": "Butter", "quantity": "20", "unit": "g"}
+      ],
+      "steps": [
+        {"instruction": "Cook the bacon in a heavy pot over medium heat until its fat runs and the edges brown.", "duration_seconds": 360},
+        {"instruction": "Add the onion, celery, bell pepper, garlic and thyme and cook until soft.", "duration_seconds": 420},
+        {"instruction": "Stir in the tomato paste and fry it until it turns brick red.", "duration_seconds": 120},
+        {"instruction": "Add the pigeon peas with their liquid, the water, the salt and the whole chili. Simmer for 10 minutes.", "duration_seconds": 600},
+        {"instruction": "Pour in the grits in a thin stream, stirring. Cook over low heat, stirring often, until they are thick and no grain is hard. Add a splash of water if they stiffen too soon.", "duration_seconds": 1500},
+        {"instruction": "Take out the chili and thyme, stir in the butter, and let it stand for 5 minutes before serving.", "duration_seconds": 300}
+      ]
+    },
+    {
+      "title": "Island seafood chowder",
+      "wikipedia": "Turks and Caicos Islands",
+      "pictured": false,
+      "description": "A red chowder with tomato, thyme, potatoes and hot pepper. The islands make it with conch, a sea snail whose trade is limited. Clams give the same firm bite and are easier to buy.",
+      "servings": 6, "prep_minutes": 25, "cook_minutes": 50, "total_minutes": 75,
+      "difficulty": "easy",
+      "countries": ["TC", "BS"],
+      "terms": [{"kind": "specialty", "name": "Soup"}],
+      "ingredients": [
+        {"name": "live clams", "ingredient": "Clam", "quantity": "1.5", "unit": "kg", "note": "rinsed well; or 400 g of canned clams with their juice"},
+        {"name": "water", "ingredient": "Water", "quantity": "1", "unit": "l"},
+        {"name": "smoked bacon", "ingredient": "Bacon", "quantity": "100", "unit": "g", "note": "diced"},
+        {"name": "onion", "ingredient": "Onion", "quantity": "1", "note": "chopped"},
+        {"name": "celery stalks", "ingredient": "Celery", "quantity": "2", "note": "chopped"},
+        {"name": "carrots", "ingredient": "Carrot", "quantity": "2", "note": "diced"},
+        {"name": "green bell pepper", "ingredient": "Bell pepper", "quantity": "1", "note": "chopped"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "3", "unit": "clove", "note": "minced"},
+        {"name": "fresh thyme", "ingredient": "Thyme", "quantity": "5", "unit": "sprig"},
+        {"name": "bay leaves", "ingredient": "Bay leaf", "quantity": "2"},
+        {"name": "crushed tomatoes", "ingredient": "Tomato", "quantity": "400", "unit": "g"},
+        {"name": "potatoes", "ingredient": "Potato", "quantity": "500", "unit": "g", "note": "in 1.5 cm cubes"},
+        {"name": "firm white fish", "ingredient": "Fish", "quantity": "300", "unit": "g", "note": "in 3 cm pieces"},
+        {"name": "goat pepper or Scotch bonnet chili", "ingredient": "Scotch bonnet chili", "quantity": "1", "note": "whole"},
+        {"name": "lime", "ingredient": "Lime", "quantity": "1", "note": "juiced"},
+        {"name": "salt", "ingredient": "Salt", "text": "Salt, to taste"}
+      ],
+      "steps": [
+        {"instruction": "Discard any clam that is broken or stays open when you tap it. Bring the water to a boil, add the clams, cover, and cook until they open.", "duration_seconds": 360},
+        {"instruction": "Throw away the clams that stayed closed. Take the others out of their shells and chop them. Strain the broth through a fine cloth to catch the sand."},
+        {"instruction": "Cook the bacon in a large pot until its fat runs. Add the onion, celery, carrots, bell pepper and garlic and cook until soft.", "duration_seconds": 600},
+        {"instruction": "Add the thyme, bay leaves, tomatoes, clam broth, potatoes and whole chili. Simmer until the potatoes are tender and the soup is slightly thick.", "duration_seconds": 1500},
+        {"instruction": "Add the fish and simmer until it flakes and reaches 63 °C in the center.", "duration_seconds": 360},
+        {"instruction": "Stir in the clams and heat them for 1 minute only. Take out the chili, thyme and bay leaves.", "duration_seconds": 60},
+        {"instruction": "Add the lime juice, taste before you add salt, and serve hot."}
+      ]
+    }
+  ]
+}

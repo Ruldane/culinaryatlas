@@ -1,0 +1,65 @@
+{
+  "country": "AX",
+  "imports": [],
+  "recipes": [
+    {
+      "title": "Ålandspannkaka, oven pancake with cardamom",
+      "wikipedia": "Åland pancake",
+      "description": "A thick, creamy oven pancake made from semolina porridge, scented with cardamom. It is eaten warm or cold with prune jam and whipped cream.",
+      "servings": 8, "prep_minutes": 15, "cook_minutes": 55, "total_minutes": 90,
+      "difficulty": "easy",
+      "countries": ["AX", "FI"],
+      "terms": [{"kind": "specialty", "name": "Dessert"}],
+      "ingredients": [
+        {"name": "whole milk", "ingredient": "Milk", "quantity": "1", "unit": "l"},
+        {"name": "semolina", "ingredient": "Semolina", "quantity": "90", "unit": "g"},
+        {"name": "eggs", "ingredient": "Egg", "quantity": "4"},
+        {"name": "sugar", "ingredient": "Sugar", "quantity": "80", "unit": "g"},
+        {"name": "plain flour", "ingredient": "Flour", "quantity": "60", "unit": "g"},
+        {"name": "ground cardamom", "ingredient": "Cardamom", "quantity": "1.5", "unit": "tsp"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "0.5", "unit": "tsp"},
+        {"name": "butter", "ingredient": "Butter", "quantity": "50", "unit": "g"},
+        {"name": "prune jam", "ingredient": "Prune", "quantity": "200", "unit": "g"},
+        {"name": "whipping cream", "ingredient": "Cream", "quantity": "200", "unit": "ml", "note": "whipped"}
+      ],
+      "steps": [
+        {"instruction": "Bring the milk to the boil, whisk in the semolina and simmer, stirring, until it is a loose porridge.", "duration_seconds": 480},
+        {"instruction": "Take the pan off the heat and let it cool until lukewarm. Heat the oven to 200 °C.", "duration_seconds": 1200},
+        {"instruction": "Beat the eggs with the sugar. Stir them into the porridge with the flour, cardamom and salt until smooth."},
+        {"instruction": "Melt the butter in a 24 by 32 cm baking dish in the oven. Pour the batter into the hot dish."},
+        {"instruction": "Bake until golden brown with a center that is just set.", "duration_seconds": 2700},
+        {"instruction": "Let it cool a little, cut it into squares and serve with the prune jam and whipped cream.", "duration_seconds": 900}
+      ]
+    },
+    {
+      "title": "Svartbröd, dark island bread with malt and syrup",
+      "wikipedia": "Finnish cuisine", "pictured": false,
+      "description": "A dark, sweet and sour loaf of rye, malt and syrup, baked slowly and brushed with syrup until almost black. Wait a day before slicing, then eat it thin, with butter and cheese or herring.",
+      "servings": 16, "prep_minutes": 25, "cook_minutes": 150, "total_minutes": 1720,
+      "difficulty": "medium",
+      "countries": ["AX"],
+      "terms": [{"kind": "specialty", "name": "Bread"}],
+      "ingredients": [
+        {"name": "buttermilk", "ingredient": "Buttermilk", "quantity": "500", "unit": "ml"},
+        {"name": "dried yeast", "ingredient": "Yeast", "quantity": "7", "unit": "g"},
+        {"name": "dark sugar syrup", "ingredient": "Dark syrup", "quantity": "150", "unit": "g", "note": "or half golden syrup and half molasses"},
+        {"name": "rye malt", "ingredient": "Malt", "quantity": "60", "unit": "g", "note": "ground, or dark malt extract"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "2", "unit": "tsp"},
+        {"name": "dark rye flour", "ingredient": "Rye flour", "quantity": "300", "unit": "g"},
+        {"name": "bread flour", "ingredient": "Flour", "quantity": "400", "unit": "g"},
+        {"name": "butter", "ingredient": "Butter", "quantity": "1", "unit": "tbsp", "note": "for the tin"},
+        {"name": "dark sugar syrup", "ingredient": "Dark syrup", "quantity": "3", "unit": "tbsp", "section": "To brush"},
+        {"name": "hot water", "ingredient": "Water", "quantity": "3", "unit": "tbsp", "section": "To brush"}
+      ],
+      "steps": [
+        {"instruction": "Warm the buttermilk until lukewarm. Stir in the yeast, the 150 g of syrup, the malt and the salt."},
+        {"instruction": "Work in the rye flour and then the bread flour, and stir hard for 5 minutes to a heavy, sticky dough."},
+        {"instruction": "Cover and let the dough rise until it is clearly bigger.", "duration_seconds": 5400},
+        {"instruction": "Press it with wet hands into a deep 1.5 liter loaf tin greased with the butter. Cover and let it rise again. Heat the oven to 175 °C.", "duration_seconds": 2700},
+        {"instruction": "Bake on a low rack. Mix the syrup for brushing with the hot water.", "duration_seconds": 3600},
+        {"instruction": "Lower the oven to 130 °C. Brush the bread with the syrup water every 30 minutes and bake until it is very dark and at least 96 °C inside.", "duration_seconds": 5400},
+        {"instruction": "Cool on a rack, wrap in a towel and leave until the next day before slicing.", "duration_seconds": 75600}
+      ]
+    }
+  ]
+}

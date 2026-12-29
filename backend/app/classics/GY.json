@@ -1,0 +1,111 @@
+{
+  "country": "GY",
+  "imports": [],
+  "recipes": [
+    {
+      "title": "Guyanese pepperpot",
+      "wikipedia": "Guyanese pepperpot",
+      "description": "Beef simmered for hours in cassareep, a black syrup of cooked cassava juice, with cinnamon, clove and hot pepper. It is Christmas breakfast in Guyana, with plaited bread to wipe the bowl.",
+      "servings": 8, "prep_minutes": 25, "cook_minutes": 210, "total_minutes": 235,
+      "difficulty": "easy",
+      "countries": ["GY"],
+      "terms": [{"kind": "specialty", "name": "Stew"}],
+      "ingredients": [
+        {"name": "beef chuck", "ingredient": "Beef", "quantity": "1.5", "unit": "kg", "note": "in 4 cm pieces"},
+        {"name": "oxtail or cow heel", "ingredient": "Oxtail", "quantity": "700", "unit": "g", "note": "cut into pieces, for a sticky sauce"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "2", "unit": "tsp"},
+        {"name": "vegetable oil", "ingredient": "Vegetable oil", "quantity": "2", "unit": "tbsp"},
+        {"name": "onion", "ingredient": "Onion", "quantity": "1", "note": "chopped"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "6", "unit": "clove", "note": "chopped"},
+        {"name": "cassareep", "ingredient": "Cassareep", "quantity": "200", "unit": "ml", "note": "bottled, from a Caribbean shop; molasses with a little Worcestershire sauce comes near but is not the same"},
+        {"name": "brown sugar", "ingredient": "Sugar", "quantity": "3", "unit": "tbsp"},
+        {"name": "cinnamon sticks", "ingredient": "Cinnamon", "quantity": "3"},
+        {"name": "whole cloves", "ingredient": "Clove", "quantity": "6"},
+        {"name": "orange peel", "ingredient": "Orange", "quantity": "1", "note": "a wide strip"},
+        {"name": "thyme", "ingredient": "Thyme", "quantity": "5", "unit": "sprig"},
+        {"name": "wiri wiri peppers", "ingredient": "Chile pepper", "quantity": "4", "note": "or 1 whole Scotch bonnet chile"},
+        {"name": "water", "ingredient": "Water", "quantity": "1.8", "unit": "l"},
+        {"name": "white bread", "ingredient": "Bread", "quantity": "8", "unit": "slice", "note": "thick, plaited bread if you can"}
+      ],
+      "steps": [
+        {"instruction": "Season the beef and the oxtail with the salt. Heat the vegetable oil in a heavy pot and brown the meat in batches.", "duration_seconds": 900},
+        {"instruction": "Add the onion and garlic to the pot and stir until soft.", "duration_seconds": 300},
+        {"instruction": "Return the meat and add the cassareep, brown sugar, cinnamon, cloves, orange peel, thyme and the whole peppers. Pour in the water and bring to a boil."},
+        {"instruction": "Cover and simmer gently, stirring now and then, until the oxtail falls off the bone. Take care not to burst the peppers if you want it mild.", "duration_seconds": 9000},
+        {"instruction": "Uncover and cook until the sauce is dark, shiny and as thick as syrup.", "duration_seconds": 1800},
+        {"instruction": "Skim off the fat, take out the peppers, spices, peel and thyme stalks, and taste for salt and sugar."},
+        {"instruction": "Serve with the white bread. Cool the rest within 2 hours and keep it in the fridge for up to 3 days. Boil it again before you eat it."}
+      ]
+    },
+    {
+      "title": "Cook-up rice with black-eyed peas and chicken",
+      "wikipedia": "Culture of Guyana",
+      "pictured": false,
+      "description": "Rice, black-eyed peas, chicken and greens cooked together in coconut milk, the pot for a Saturday or for New Year's Eve. Do not stir once the rice is in, so that the grains stay loose.",
+      "servings": 6, "prep_minutes": 30, "cook_minutes": 90, "total_minutes": 600,
+      "difficulty": "easy",
+      "countries": ["GY"],
+      "terms": [{"kind": "specialty", "name": "Rice"}],
+      "ingredients": [
+        {"name": "dried black-eyed peas", "ingredient": "Black-eyed pea", "quantity": "250", "unit": "g"},
+        {"name": "boneless chicken thighs", "ingredient": "Chicken", "quantity": "700", "unit": "g", "note": "in 3 cm pieces"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "2", "unit": "tsp"},
+        {"name": "black pepper", "ingredient": "Black pepper", "quantity": "0.5", "unit": "tsp"},
+        {"name": "vegetable oil", "ingredient": "Vegetable oil", "quantity": "3", "unit": "tbsp"},
+        {"name": "brown sugar", "ingredient": "Sugar", "quantity": "1", "unit": "tbsp"},
+        {"name": "onion", "ingredient": "Onion", "quantity": "1", "note": "chopped"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "4", "unit": "clove", "note": "chopped"},
+        {"name": "thyme", "ingredient": "Thyme", "quantity": "5", "unit": "sprig"},
+        {"name": "spring onions", "ingredient": "Spring onion", "quantity": "3", "note": "sliced"},
+        {"name": "long-grain parboiled rice", "ingredient": "Rice", "quantity": "400", "unit": "g", "note": "rinsed"},
+        {"name": "coconut milk", "ingredient": "Coconut milk", "quantity": "400", "unit": "ml"},
+        {"name": "chicken stock", "ingredient": "Chicken stock", "quantity": "450", "unit": "ml", "note": "hot"},
+        {"name": "wiri wiri or Scotch bonnet pepper", "ingredient": "Chile pepper", "quantity": "1", "note": "whole"},
+        {"name": "spinach", "ingredient": "Spinach", "quantity": "200", "unit": "g", "note": "chopped, or callaloo"}
+      ],
+      "steps": [
+        {"instruction": "Soak the black-eyed peas in cold water overnight.", "duration_seconds": 28800},
+        {"instruction": "Drain the peas, cover them with fresh water and boil them hard for 10 minutes. Simmer until just tender, then drain.", "duration_seconds": 2400},
+        {"instruction": "Season the chicken with half of the salt and the pepper. Heat the vegetable oil in a wide, heavy pot and let the brown sugar melt in it until dark amber. Add the chicken at once and turn it until brown.", "duration_seconds": 480},
+        {"instruction": "Add the onion, garlic, thyme and spring onions and cook until soft.", "duration_seconds": 300},
+        {"instruction": "Stir in the rice and peas, then the coconut milk, hot stock and the rest of the salt. Lay the whole pepper on top and bring to a boil."},
+        {"instruction": "Cover tightly and cook over low heat until the rice is tender and the liquid is gone.", "duration_seconds": 1380},
+        {"instruction": "Scatter the spinach on top, cover again and let it wilt. A piece of chicken must read 74 °C in the center.", "duration_seconds": 300},
+        {"instruction": "Take out the pepper and the thyme stalks, loosen the rice with a fork and serve. Put what is left in the fridge within 1 hour."}
+      ]
+    },
+    {
+      "title": "Pine tarts, pineapple pastries",
+      "wikipedia": "Culture of Guyana",
+      "pictured": false,
+      "description": "Three-cornered pastries with a dark, spiced pineapple jam, found in every bakery of Guyana. Cook the jam until a spoon leaves a clean path, or it will leak in the oven.",
+      "servings": 14, "prep_minutes": 50, "cook_minutes": 70, "total_minutes": 190,
+      "difficulty": "medium",
+      "countries": ["GY"],
+      "terms": [{"kind": "specialty", "name": "Pastry"}, {"kind": "specialty", "name": "Dessert"}],
+      "ingredients": [
+        {"name": "pineapple", "ingredient": "Pineapple", "quantity": "900", "unit": "g", "note": "peeled and cored, grated or crushed", "section": "For the pineapple jam"},
+        {"name": "brown sugar", "ingredient": "Sugar", "quantity": "170", "unit": "g", "section": "For the pineapple jam"},
+        {"name": "ground cinnamon", "ingredient": "Cinnamon", "quantity": "0.5", "unit": "tsp", "section": "For the pineapple jam"},
+        {"name": "ground nutmeg", "ingredient": "Nutmeg", "quantity": "0.25", "unit": "tsp", "section": "For the pineapple jam"},
+        {"name": "lime juice", "ingredient": "Lime", "quantity": "1", "unit": "tbsp", "section": "For the pineapple jam"},
+        {"name": "vanilla extract", "ingredient": "Vanilla", "quantity": "1", "unit": "tsp", "section": "For the pineapple jam"},
+        {"name": "wheat flour", "ingredient": "Flour", "quantity": "450", "unit": "g", "section": "For the pastry"},
+        {"name": "sugar", "ingredient": "Sugar", "quantity": "1", "unit": "tbsp", "section": "For the pastry"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1", "unit": "tsp", "section": "For the pastry"},
+        {"name": "cold butter", "ingredient": "Butter", "quantity": "250", "unit": "g", "note": "in cubes", "section": "For the pastry"},
+        {"name": "ice-cold water", "ingredient": "Water", "quantity": "110", "unit": "ml", "section": "For the pastry"},
+        {"name": "egg", "ingredient": "Egg", "quantity": "1", "note": "beaten", "section": "For the pastry"}
+      ],
+      "steps": [
+        {"instruction": "Cook the pineapple with the brown sugar, cinnamon and nutmeg in a wide pan, stirring often, until thick, sticky and amber. Stir in the lime juice and vanilla and cool completely.", "duration_seconds": 2400},
+        {"instruction": "Mix the flour, sugar and salt and rub in the butter until it looks like coarse crumbs. Add the cold water, press together and chill.", "duration_seconds": 2700},
+        {"instruction": "Heat the oven to 190 °C. Roll out the pastry 3 mm thick and cut 14 rounds of 12 cm."},
+        {"instruction": "Put a spoonful of pineapple jam in the middle of each round. Brush the edge with egg and fold in three sides, so that you get a triangle with a little jam showing."},
+        {"instruction": "Press the corners well, set the tarts on a lined tray and brush them with egg."},
+        {"instruction": "Bake until golden brown.", "duration_seconds": 1620},
+        {"instruction": "Let them cool on the tray, because the jam is very hot.", "duration_seconds": 900}
+      ]
+    }
+  ]
+}

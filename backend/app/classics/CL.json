@@ -1,0 +1,139 @@
+{
+  "country": "CL",
+  "imports": [],
+  "recipes": [
+    {
+      "title": "Pastel de choclo, beef and chicken under a corn crust",
+      "wikipedia": "Pastel de choclo",
+      "description": "A summer bake with a savory beef and onion base, chicken, egg and olives under a sweet basil and corn purée. Sugar on top gives the brown crust that everybody wants.",
+      "servings": 6, "prep_minutes": 45, "cook_minutes": 95, "total_minutes": 140,
+      "difficulty": "medium",
+      "countries": ["CL", "AR", "BO", "PE"],
+      "terms": [{"kind": "specialty", "name": "Pie"}],
+      "ingredients": [
+        {"name": "boneless chicken thighs", "ingredient": "Chicken", "quantity": "500", "unit": "g", "note": "without skin", "section": "For the filling"},
+        {"name": "vegetable oil", "ingredient": "Vegetable oil", "quantity": "2", "unit": "tbsp", "section": "For the filling"},
+        {"name": "onions", "ingredient": "Onion", "quantity": "4", "note": "finely chopped", "section": "For the filling"},
+        {"name": "ground beef", "ingredient": "Beef", "quantity": "600", "unit": "g", "section": "For the filling"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "2", "unit": "clove", "note": "chopped", "section": "For the filling"},
+        {"name": "sweet paprika", "ingredient": "Paprika", "quantity": "1", "unit": "tbsp", "section": "For the filling"},
+        {"name": "ground cumin", "ingredient": "Cumin", "quantity": "1.5", "unit": "tsp", "section": "For the filling"},
+        {"name": "dried oregano", "ingredient": "Oregano", "quantity": "1", "unit": "tsp", "section": "For the filling"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1.5", "unit": "tsp", "section": "For the filling"},
+        {"name": "wheat flour", "ingredient": "Flour", "quantity": "1", "unit": "tbsp", "section": "For the filling"},
+        {"name": "eggs", "ingredient": "Egg", "quantity": "3", "note": "hard-boiled and quartered", "section": "For the filling"},
+        {"name": "black olives", "ingredient": "Olive", "quantity": "12", "note": "pitted", "section": "For the filling"},
+        {"name": "raisins", "ingredient": "Raisin", "quantity": "40", "unit": "g", "section": "For the filling"},
+        {"name": "corn kernels", "ingredient": "Corn", "quantity": "1.3", "unit": "kg", "note": "fresh, or frozen and thawed", "section": "For the corn topping"},
+        {"name": "whole milk", "ingredient": "Milk", "quantity": "150", "unit": "ml", "section": "For the corn topping"},
+        {"name": "basil leaves", "ingredient": "Basil", "quantity": "12", "section": "For the corn topping"},
+        {"name": "butter", "ingredient": "Butter", "quantity": "50", "unit": "g", "section": "For the corn topping"},
+        {"name": "cornmeal", "ingredient": "Cornmeal", "quantity": "3", "unit": "tbsp", "note": "if the purée stays thin", "section": "For the corn topping"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1", "unit": "tsp", "section": "For the corn topping"},
+        {"name": "sugar", "ingredient": "Sugar", "quantity": "1.5", "unit": "tbsp", "note": "to sprinkle", "section": "For the corn topping"}
+      ],
+      "steps": [
+        {"instruction": "Simmer the chicken in 500 ml of salted water until it reads 74 °C in the center. Keep 150 ml of this broth and cut the chicken into large pieces.", "duration_seconds": 1200},
+        {"instruction": "Heat the vegetable oil and cook the onions slowly until very soft.", "duration_seconds": 900},
+        {"instruction": "Add the beef, garlic, paprika, cumin, oregano and salt. Fry until brown and at least 71 °C in the center of the pan. Stir in the flour and the broth and simmer until juicy but not wet.", "duration_seconds": 900},
+        {"instruction": "Blend the corn with the milk and basil. Melt the butter in a pot, add the purée and salt, and stir until it is thick enough to leave a trail. Add the cornmeal only if it stays runny.", "duration_seconds": 900},
+        {"instruction": "Heat the oven to 200 °C. Spread the beef in a deep baking dish and arrange the chicken, eggs, olives and raisins on it."},
+        {"instruction": "Cover with the corn purée, smooth it and sprinkle it with the sugar."},
+        {"instruction": "Bake until the edges bubble and the top has dark golden patches.", "duration_seconds": 2100},
+        {"instruction": "Let it rest before you serve it, because the corn holds the heat.", "duration_seconds": 600}
+      ]
+    },
+    {
+      "title": "Caldillo de congrio, conger and potato soup",
+      "wikipedia": "Caldillo de congrio",
+      "description": "The fisherman's soup that Pablo Neruda put into a poem: firm white fish, potatoes and tomato in a wine broth with a little cream. Put the fish in last, because it cooks in minutes.",
+      "servings": 4, "prep_minutes": 30, "cook_minutes": 50, "total_minutes": 80,
+      "difficulty": "easy",
+      "countries": ["CL"],
+      "terms": [{"kind": "specialty", "name": "Soup"}],
+      "ingredients": [
+        {"name": "olive oil", "ingredient": "Olive oil", "quantity": "3", "unit": "tbsp"},
+        {"name": "onions", "ingredient": "Onion", "quantity": "2", "note": "sliced"},
+        {"name": "carrots", "ingredient": "Carrot", "quantity": "2", "note": "sliced"},
+        {"name": "red bell pepper", "ingredient": "Bell pepper", "quantity": "1", "note": "in strips"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "3", "unit": "clove", "note": "chopped"},
+        {"name": "sweet paprika", "ingredient": "Paprika", "quantity": "1", "unit": "tsp"},
+        {"name": "dried oregano", "ingredient": "Oregano", "quantity": "1", "unit": "tsp"},
+        {"name": "tomatoes", "ingredient": "Tomato", "quantity": "4", "note": "peeled and chopped"},
+        {"name": "dry white wine", "ingredient": "White wine", "quantity": "200", "unit": "ml"},
+        {"name": "fish stock", "ingredient": "Fish stock", "quantity": "1", "unit": "l"},
+        {"name": "potatoes", "ingredient": "Potato", "quantity": "600", "unit": "g", "note": "in thick slices"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1", "unit": "tsp"},
+        {"name": "pink cusk-eel steaks", "ingredient": "White fish", "quantity": "800", "unit": "g", "note": "congrio, or ling, hake or monkfish"},
+        {"name": "cream", "ingredient": "Cream", "quantity": "100", "unit": "ml"},
+        {"name": "cilantro", "ingredient": "Cilantro", "quantity": "4", "unit": "tbsp", "note": "chopped"},
+        {"name": "lemon", "ingredient": "Lemon", "quantity": "1", "note": "in wedges"}
+      ],
+      "steps": [
+        {"instruction": "Heat the olive oil in a wide pot and cook the onions, carrots and bell pepper until soft but not brown.", "duration_seconds": 600},
+        {"instruction": "Add the garlic, paprika, oregano and tomatoes and cook until the tomatoes fall apart.", "duration_seconds": 480},
+        {"instruction": "Pour in the white wine and let it boil for 3 minutes.", "duration_seconds": 180},
+        {"instruction": "Add the fish stock, potatoes and salt and simmer until the potatoes are nearly done.", "duration_seconds": 960},
+        {"instruction": "Lay the cusk-eel in the broth, cover and poach over low heat until it is opaque, flakes and reads 63 °C.", "duration_seconds": 540},
+        {"instruction": "Stir in the cream around the fish and heat without boiling.", "duration_seconds": 120},
+        {"instruction": "Serve in deep bowls with the cilantro and lemon. Watch out for bones."}
+      ]
+    },
+    {
+      "title": "Porotos granados, cranberry beans with corn and squash",
+      "wikipedia": "Porotos granados",
+      "description": "A thick summer stew of cranberry beans, sweet squash and corn with plenty of basil and no meat. Half of the corn is blended, which makes the sauce creamy.",
+      "servings": 6, "prep_minutes": 30, "cook_minutes": 95, "total_minutes": 610,
+      "difficulty": "easy",
+      "countries": ["CL"],
+      "terms": [{"kind": "specialty", "name": "Stew"}],
+      "ingredients": [
+        {"name": "dried cranberry beans", "ingredient": "Cranberry bean", "quantity": "350", "unit": "g", "note": "also sold as borlotti beans"},
+        {"name": "olive oil", "ingredient": "Olive oil", "quantity": "4", "unit": "tbsp"},
+        {"name": "onions", "ingredient": "Onion", "quantity": "2", "note": "chopped"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "3", "unit": "clove", "note": "chopped"},
+        {"name": "sweet paprika", "ingredient": "Paprika", "quantity": "1", "unit": "tbsp"},
+        {"name": "ground cumin", "ingredient": "Cumin", "quantity": "1", "unit": "tsp"},
+        {"name": "dried oregano", "ingredient": "Oregano", "quantity": "1", "unit": "tsp"},
+        {"name": "winter squash", "ingredient": "Winter squash", "quantity": "700", "unit": "g", "note": "peeled, in 2 cm cubes"},
+        {"name": "corn kernels", "ingredient": "Corn", "quantity": "500", "unit": "g", "note": "fresh or frozen"},
+        {"name": "basil", "ingredient": "Basil", "quantity": "1", "unit": "bunch", "note": "leaves torn"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "2", "unit": "tsp"}
+      ],
+      "steps": [
+        {"instruction": "Soak the beans in plenty of cold water overnight.", "duration_seconds": 28800},
+        {"instruction": "Drain the beans, cover them with 2 liters of fresh water and boil them hard for 10 minutes.", "duration_seconds": 600},
+        {"instruction": "Lower the heat and simmer until they are almost tender.", "duration_seconds": 2700},
+        {"instruction": "Meanwhile, heat the olive oil and cook the onions until golden. Take the pan off the heat and stir in the garlic, paprika, cumin and oregano.", "duration_seconds": 600},
+        {"instruction": "Add this mixture to the beans with the squash and half of the basil. Simmer until the squash begins to break up.", "duration_seconds": 1200},
+        {"instruction": "Blend half of the corn with a ladle of the broth. Stir it into the pot with the whole kernels and the salt. Cook, stirring often, until thick.", "duration_seconds": 720},
+        {"instruction": "Stir in the rest of the basil, let the stew stand for 5 minutes and serve it in deep bowls.", "duration_seconds": 300}
+      ]
+    },
+    {
+      "title": "Mote con huesillo, peaches and wheat in syrup",
+      "wikipedia": "Mote con huesillo",
+      "description": "Half drink, half dessert: dried peaches in cold cinnamon syrup over chewy wheat, sold from carts all summer. Drink the syrup first and eat the rest with a spoon.",
+      "servings": 6, "prep_minutes": 15, "cook_minutes": 60, "total_minutes": 740,
+      "difficulty": "easy",
+      "countries": ["CL"],
+      "terms": [{"kind": "specialty", "name": "Dessert"}],
+      "ingredients": [
+        {"name": "dried peaches", "ingredient": "Peach", "quantity": "350", "unit": "g", "note": "whole if you can find them"},
+        {"name": "water", "ingredient": "Water", "quantity": "2", "unit": "l"},
+        {"name": "pearled wheat berries", "ingredient": "Wheat", "quantity": "200", "unit": "g", "note": "mote, or pearl barley"},
+        {"name": "sugar", "ingredient": "Sugar", "quantity": "200", "unit": "g"},
+        {"name": "cinnamon stick", "ingredient": "Cinnamon", "quantity": "1"},
+        {"name": "orange peel", "ingredient": "Orange", "quantity": "1", "note": "a wide strip, without the white part"}
+      ],
+      "steps": [
+        {"instruction": "Rinse the dried peaches and soak them in the 2 liters of water in the fridge overnight. Keep the water.", "duration_seconds": 28800},
+        {"instruction": "Melt half of the sugar in a dry heavy pot, without stirring, until it is amber. Stand back and pour in the water from the peaches, which will spit.", "duration_seconds": 360},
+        {"instruction": "Add the peaches, the rest of the sugar, the cinnamon and the orange peel. Simmer until the caramel has dissolved and the peaches are soft but whole.", "duration_seconds": 2400},
+        {"instruction": "Cool the pot quickly in cold water, then chill the peaches in their syrup until very cold.", "duration_seconds": 10800},
+        {"instruction": "Boil the wheat in plenty of unsalted water until tender but chewy. Drain it, rinse it under cold water and chill it.", "duration_seconds": 1800},
+        {"instruction": "Put 3 spoonfuls of the wheat in each tall glass, add the peaches and fill up with the syrup. Serve ice cold."}
+      ]
+    }
+  ]
+}

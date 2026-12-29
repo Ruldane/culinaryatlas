@@ -1,0 +1,112 @@
+{
+  "country": "LS",
+  "imports": [],
+  "recipes": [
+    {
+      "title": "Likhobe, sorghum and bean stew",
+      "wikipedia": "Cuisine of Lesotho", "pictured": false,
+      "description": "Whole sorghum, wheat berries and beans simmered until soft and chewy, seasoned with only butter and salt. It is a filling bowl by itself and keeps 3 days in the fridge.",
+      "servings": 6, "prep_minutes": 10, "cook_minutes": 115, "total_minutes": 605,
+      "difficulty": "easy",
+      "countries": ["LS"],
+      "terms": [{"kind": "specialty", "name": "Stew"}],
+      "ingredients": [
+        {"name": "whole sorghum", "ingredient": "Sorghum", "quantity": "200", "unit": "g"},
+        {"name": "wheat berries", "ingredient": "Wheat berries", "quantity": "100", "unit": "g"},
+        {"name": "dried speckled beans", "ingredient": "Bean", "quantity": "250", "unit": "g", "note": "sugar beans, borlotti or pinto"},
+        {"name": "water", "ingredient": "Water", "quantity": "2.5", "unit": "l"},
+        {"name": "butter", "ingredient": "Butter", "quantity": "40", "unit": "g"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "2", "unit": "tsp"}
+      ],
+      "steps": [
+        {"instruction": "Rinse the sorghum and wheat berries in one bowl and the beans in another. Cover both with cold water and soak them overnight in the fridge.", "duration_seconds": 28800},
+        {"instruction": "Drain the beans and boil them hard in the measured water.", "duration_seconds": 600},
+        {"instruction": "Drain the sorghum and wheat berries and add them to the pot. Cover halfway and simmer until the beans are creamy and the grains are tender with a little chew.", "duration_seconds": 5400},
+        {"instruction": "Look into the pot now and then, and add hot water to keep everything just covered."},
+        {"instruction": "Add the butter and the salt and simmer uncovered until only a little thick broth is left.", "duration_seconds": 600},
+        {"instruction": "Serve hot in bowls."}
+      ]
+    },
+    {
+      "title": "Basotho oxtail stew",
+      "wikipedia": "Cuisine of Lesotho", "pictured": false,
+      "description": "Oxtail cooked for hours with carrot, onion and tomato until the meat slides off the bone. Make it a day ahead if you can: the fat sets in the fridge and lifts off easily.",
+      "servings": 4, "prep_minutes": 25, "cook_minutes": 225, "total_minutes": 250,
+      "difficulty": "easy",
+      "countries": ["LS"],
+      "terms": [{"kind": "specialty", "name": "Stew"}],
+      "ingredients": [
+        {"name": "oxtail", "ingredient": "Oxtail", "quantity": "1.6", "unit": "kg", "note": "cut at the joints"},
+        {"name": "all-purpose flour", "ingredient": "Flour", "quantity": "3", "unit": "tbsp"},
+        {"name": "vegetable oil", "ingredient": "Vegetable oil", "quantity": "3", "unit": "tbsp"},
+        {"name": "onions", "ingredient": "Onion", "quantity": "2", "note": "chopped"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "3", "unit": "clove", "note": "crushed"},
+        {"name": "tomatoes", "ingredient": "Tomato", "quantity": "3", "note": "chopped"},
+        {"name": "bay leaves", "ingredient": "Bay leaf", "quantity": "2"},
+        {"name": "beef stock", "ingredient": "Beef stock", "quantity": "1.2", "unit": "l"},
+        {"name": "carrots", "ingredient": "Carrot", "quantity": "4", "note": "in thick rounds"},
+        {"name": "potatoes", "ingredient": "Potato", "quantity": "4", "note": "quartered"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "2", "unit": "tsp"},
+        {"name": "ground black pepper", "ingredient": "Black pepper", "quantity": "0.5", "unit": "tsp"}
+      ],
+      "steps": [
+        {"instruction": "Dry the oxtail, season it with the salt and black pepper and roll it in the flour."},
+        {"instruction": "Heat the vegetable oil in a heavy pot and brown the oxtail well on all sides. Set it aside.", "duration_seconds": 720},
+        {"instruction": "Soften the onions in the same pot, then add the garlic and tomatoes and scrape up the brown bits.", "duration_seconds": 480},
+        {"instruction": "Return the oxtail with the beef stock and bay leaves. Cover and simmer very gently until the meat starts to come off the bone.", "duration_seconds": 9900},
+        {"instruction": "Add the carrots and potatoes and cook until they are tender.", "duration_seconds": 2100},
+        {"instruction": "Take out the bay leaves, skim the fat from the top, taste for salt and serve hot."}
+      ]
+    },
+    {
+      "title": "Moroho, braised greens",
+      "wikipedia": "Morogo",
+      "description": "Leafy greens cooked down with onion and very little water until soft, the daily partner of stiff maize porridge. Use shop greens such as Swiss chard, spinach or young kale.",
+      "servings": 4, "prep_minutes": 15, "cook_minutes": 20, "total_minutes": 35,
+      "difficulty": "easy",
+      "countries": ["LS", "ZA", "BW"],
+      "terms": [],
+      "ingredients": [
+        {"name": "Swiss chard", "ingredient": "Swiss chard", "quantity": "600", "unit": "g"},
+        {"name": "spinach", "ingredient": "Spinach", "quantity": "400", "unit": "g"},
+        {"name": "vegetable oil", "ingredient": "Vegetable oil", "quantity": "3", "unit": "tbsp"},
+        {"name": "onion", "ingredient": "Onion", "quantity": "1", "note": "chopped"},
+        {"name": "water", "ingredient": "Water", "quantity": "80", "unit": "ml"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1", "unit": "tsp"}
+      ],
+      "steps": [
+        {"instruction": "Wash the Swiss chard and the spinach well. Slice the chard stems thinly and shred all the leaves."},
+        {"instruction": "Heat the vegetable oil in a wide pot and cook the onion with the chard stems until soft.", "duration_seconds": 480},
+        {"instruction": "Add the leaves by the handful and stir until they collapse."},
+        {"instruction": "Add the water and the salt, cover and cook on low heat until the greens are very soft.", "duration_seconds": 480},
+        {"instruction": "Uncover and let the last of the liquid cook away.", "duration_seconds": 180},
+        {"instruction": "Taste for salt and serve hot."}
+      ]
+    },
+    {
+      "title": "Beetroot salad",
+      "wikipedia": "Cuisine of Lesotho", "pictured": false,
+      "description": "Grated boiled beets in a sweet and sour onion dressing, a cool side dish on almost every plate. Boil the beets in their skins so that they keep their color.",
+      "servings": 6, "prep_minutes": 20, "cook_minutes": 50, "total_minutes": 130,
+      "difficulty": "easy",
+      "countries": ["LS", "ZA"],
+      "terms": [{"kind": "specialty", "name": "Salad"}],
+      "ingredients": [
+        {"name": "beets", "ingredient": "Beet", "quantity": "1", "unit": "kg", "note": "whole and unpeeled, stems trimmed"},
+        {"name": "onion", "ingredient": "Onion", "quantity": "1", "note": "finely chopped"},
+        {"name": "white vinegar", "ingredient": "Vinegar", "quantity": "4", "unit": "tbsp"},
+        {"name": "sugar", "ingredient": "Sugar", "quantity": "1.5", "unit": "tbsp"},
+        {"name": "vegetable oil", "ingredient": "Vegetable oil", "quantity": "2", "unit": "tbsp"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1", "unit": "tsp"},
+        {"name": "ground black pepper", "ingredient": "Black pepper", "quantity": "0.25", "unit": "tsp"}
+      ],
+      "steps": [
+        {"instruction": "Cover the beets with water and boil them until a knife slides in easily.", "duration_seconds": 2700},
+        {"instruction": "Drain the beets. When you can touch them, rub off the skins under running water."},
+        {"instruction": "Stir the vinegar with the sugar, salt and black pepper until the sugar dissolves. Mix in the onion and the vegetable oil."},
+        {"instruction": "Grate the beets coarsely and toss them in the dressing."},
+        {"instruction": "Chill in the fridge, taste again for salt and vinegar, and serve cold. It keeps for 3 days.", "duration_seconds": 3600}
+      ]
+    }
+  ]
+}

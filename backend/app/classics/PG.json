@@ -1,0 +1,100 @@
+{
+  "country": "PG",
+  "imports": [],
+  "recipes": [
+    {
+      "title": "Mumu, pork with sweet potato and greens",
+      "wikipedia": "Papua New Guinean cuisine", "pictured": false,
+      "description": "Pork, sweet potato, taro, plantain and greens cooked slowly together in banana leaves with coconut milk. A covered pot in the oven stands in for the hot stones.",
+      "servings": 8,
+      "prep_minutes": 40,
+      "cook_minutes": 200,
+      "total_minutes": 240,
+      "difficulty": "medium",
+      "countries": ["PG"],
+      "terms": [],
+      "ingredients": [
+        {"name": "boneless pork shoulder", "ingredient": "Pork", "quantity": "1.4", "unit": "kg", "note": "in 6 cm pieces"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "2.5", "unit": "tsp"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "5", "unit": "clove", "note": "crushed"},
+        {"name": "fresh ginger", "ingredient": "Ginger", "quantity": "2", "unit": "tbsp", "note": "grated"},
+        {"name": "banana leaves", "ingredient": "Banana leaf", "quantity": "4", "note": "thawed; or baking paper"},
+        {"name": "taro", "ingredient": "Taro", "quantity": "600", "unit": "g", "note": "peeled, in 3 cm pieces; or potatoes"},
+        {"name": "sweet potatoes", "ingredient": "Sweet potato", "quantity": "800", "unit": "g", "note": "peeled, in large pieces"},
+        {"name": "ripe plantains", "ingredient": "Plantain", "quantity": "2", "note": "in thick slices"},
+        {"name": "spinach", "ingredient": "Spinach", "quantity": "400", "unit": "g", "note": "or other cooking greens"},
+        {"name": "coconut milk", "ingredient": "Coconut milk", "quantity": "400", "unit": "ml"}
+      ],
+      "steps": [
+        {"instruction": "Heat the oven to 170 °C. Rub the pork with 2 teaspoons of the salt, the garlic and the ginger."},
+        {"instruction": "Soften the banana leaves over a flame or in a hot pan and line a large heavy pot with them, with the ends hanging over the edge."},
+        {"instruction": "Put the taro in the bottom, then the pork, sweet potatoes and plantains, and the spinach on top."},
+        {"instruction": "Pour the coconut milk over everything and sprinkle with the rest of the salt."},
+        {"instruction": "Fold the leaves over to close the parcel and put the lid on. Seal the edge with foil if it is loose."},
+        {"instruction": "Bake until the pork falls apart and the taro is completely soft.", "duration_seconds": 11700},
+        {"instruction": "Open the leaves at the table and serve in bowls with the coconut juices."}
+      ]
+    },
+    {
+      "title": "Aigir, chicken and greens in coconut milk",
+      "wikipedia": "Papua New Guinean cuisine", "pictured": false,
+      "description": "Chicken, plantain, sweet potato and leafy greens simmered in gingery coconut milk. Hot stones cook it in the village; a wide pot does it in under an hour.",
+      "servings": 5,
+      "prep_minutes": 20,
+      "cook_minutes": 45,
+      "total_minutes": 65,
+      "difficulty": "easy",
+      "countries": ["PG"],
+      "terms": [{"kind": "specialty", "name": "Stew"}],
+      "ingredients": [
+        {"name": "boneless chicken thighs", "ingredient": "Chicken", "quantity": "1", "unit": "kg", "note": "halved"},
+        {"name": "coconut milk", "ingredient": "Coconut milk", "quantity": "800", "unit": "ml"},
+        {"name": "water", "ingredient": "Water", "quantity": "200", "unit": "ml"},
+        {"name": "fresh ginger", "ingredient": "Ginger", "quantity": "4", "unit": "tbsp", "note": "cut in thin strips"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "4", "unit": "clove", "note": "sliced"},
+        {"name": "onion", "ingredient": "Onion", "quantity": "1", "note": "sliced"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "2", "unit": "tsp"},
+        {"name": "sweet potatoes", "ingredient": "Sweet potato", "quantity": "500", "unit": "g", "note": "in 3 cm pieces"},
+        {"name": "green plantains", "ingredient": "Plantain", "quantity": "2", "note": "in 2 cm slices"},
+        {"name": "spinach", "ingredient": "Spinach", "quantity": "400", "unit": "g", "note": "or bok choy or pumpkin leaves, chopped"},
+        {"name": "scallions", "ingredient": "Scallion", "quantity": "4", "note": "sliced"},
+        {"name": "lime", "ingredient": "Lime", "quantity": "1"}
+      ],
+      "steps": [
+        {"instruction": "Bring the coconut milk, water, ginger, garlic, onion and salt to a simmer in a wide pot.", "duration_seconds": 300},
+        {"instruction": "Add the plantains and simmer.", "duration_seconds": 720},
+        {"instruction": "Add the sweet potatoes and chicken and simmer gently until the vegetables are soft and the chicken reads 74 °C in the center.", "duration_seconds": 1200},
+        {"instruction": "Stir in the spinach and cook until it is wilted and tender.", "duration_seconds": 240},
+        {"instruction": "Take off the heat, squeeze in the lime juice, scatter the scallions on top and serve in deep bowls."}
+      ]
+    },
+    {
+      "title": "Dia, sago and banana dumplings with coconut cream",
+      "wikipedia": "Papua New Guinean cuisine", "pictured": false,
+      "description": "Ripe bananas and sago starch steamed in banana leaves until chewy, with thick salted coconut cream. The bananas are the only sugar, so take spotted ones.",
+      "servings": 6,
+      "prep_minutes": 30,
+      "cook_minutes": 45,
+      "total_minutes": 80,
+      "difficulty": "easy",
+      "countries": ["PG"],
+      "terms": [{"kind": "specialty", "name": "Dumpling"}, {"kind": "specialty", "name": "Dessert"}],
+      "ingredients": [
+        {"name": "very ripe bananas", "ingredient": "Banana", "quantity": "600", "unit": "g", "note": "weighed after peeling"},
+        {"name": "sago starch", "ingredient": "Sago", "quantity": "200", "unit": "g", "note": "or tapioca starch"},
+        {"name": "salt", "ingredient": "Salt", "text": "1 pinch", "note": "for the dough"},
+        {"name": "banana leaves", "ingredient": "Banana leaf", "quantity": "3", "note": "thawed; or baking paper"},
+        {"name": "coconut cream", "ingredient": "Coconut cream", "quantity": "400", "unit": "ml"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "0.25", "unit": "tsp", "note": "for the cream"}
+      ],
+      "steps": [
+        {"instruction": "Mash the bananas until smooth and mix in the sago starch and a pinch of salt to a thick, sticky dough."},
+        {"instruction": "Soften the banana leaves over a flame or in a hot pan and cut 12 squares of about 20 cm."},
+        {"instruction": "Put 2 tablespoons of dough on each square, shape it like a short sausage, fold the leaf around it and tie it or tuck the ends under."},
+        {"instruction": "Steam over boiling water until the dumplings are clear and firm all the way through.", "duration_seconds": 2400},
+        {"instruction": "Meanwhile simmer the coconut cream with the salt until thick.", "duration_seconds": 360},
+        {"instruction": "Unwrap the dumplings while warm and pour the coconut cream over them."}
+      ]
+    }
+  ]
+}

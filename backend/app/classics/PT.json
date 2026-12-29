@@ -1,0 +1,96 @@
+{
+  "country": "PT",
+  "imports": ["Cookbook:Salt Cod and Potato Casserole (Bacalhau à Gomes de Sá)"],
+  "recipes": [
+    {
+      "title": "Caldo verde, green soup with chouriço",
+      "wikipedia": "Caldo verde",
+      "description": "A smooth potato soup with very fine ribbons of greens and a slice of smoky sausage in each bowl. Cut the leaves as thin as grass, so that they cook in minutes.",
+      "servings": 4, "prep_minutes": 15, "cook_minutes": 35, "total_minutes": 50,
+      "difficulty": "easy",
+      "countries": ["PT"],
+      "terms": [{"kind": "region", "name": "Minho", "country": "PT"}, {"kind": "specialty", "name": "Soup"}],
+      "ingredients": [
+        {"name": "floury potatoes", "ingredient": "Potato", "quantity": "700", "unit": "g", "note": "in chunks"},
+        {"name": "onion", "ingredient": "Onion", "quantity": "1", "note": "chopped"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "3", "unit": "clove", "note": "sliced"},
+        {"name": "water", "ingredient": "Water", "quantity": "1.5", "unit": "l"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1.5", "unit": "tsp"},
+        {"name": "chouriço sausage", "ingredient": "Chorizo", "quantity": "150", "unit": "g", "note": "Portuguese smoked sausage, or Spanish chorizo"},
+        {"name": "collard greens", "ingredient": "Collard greens", "quantity": "250", "unit": "g", "note": "without stems, or kale"},
+        {"name": "olive oil", "ingredient": "Olive oil", "quantity": "5", "unit": "tbsp"},
+        {"name": "black pepper", "ingredient": "Black pepper", "quantity": "0.25", "unit": "tsp"}
+      ],
+      "steps": [
+        {"instruction": "Boil the potatoes, onion and garlic in the water with the salt and 3 tablespoons of the olive oil until the potatoes fall apart.", "duration_seconds": 1500},
+        {"instruction": "Meanwhile slice the sausage and fry it in a dry pan until it is browned and reaches 71 °C in the center.", "duration_seconds": 480},
+        {"instruction": "Roll up the collard greens and cut them across into the thinnest strips you can."},
+        {"instruction": "Blend the soup until smooth. Bring it back to the boil and thin it with water if needed."},
+        {"instruction": "Stir in the greens and boil without a lid until tender but still bright green.", "duration_seconds": 300},
+        {"instruction": "Serve with the sausage, the pepper and the rest of the olive oil."}
+      ]
+    },
+    {
+      "title": "Pastéis de nata, custard tarts",
+      "wikipedia": "Pastel de nata",
+      "description": "Crisp, flaky cups of puff pastry with a custard that blisters black in a very hot oven. The syrup is boiled first, which keeps the custard smooth.",
+      "servings": 12, "prep_minutes": 40, "cook_minutes": 15, "total_minutes": 85,
+      "difficulty": "hard",
+      "countries": ["PT"],
+      "terms": [{"kind": "region", "name": "Lisbon", "country": "PT"}, {"kind": "specialty", "name": "Pastry"}, {"kind": "specialty", "name": "Dessert"}],
+      "ingredients": [
+        {"name": "puff pastry", "ingredient": "Puff pastry", "quantity": "375", "unit": "g", "note": "all butter, chilled, in one sheet"},
+        {"name": "sugar", "ingredient": "Sugar", "quantity": "250", "unit": "g"},
+        {"name": "water", "ingredient": "Water", "quantity": "150", "unit": "ml"},
+        {"name": "cinnamon stick", "ingredient": "Cinnamon", "quantity": "1"},
+        {"name": "lemon", "ingredient": "Lemon", "quantity": "1", "note": "2 wide strips of zest only"},
+        {"name": "plain flour", "ingredient": "Flour", "quantity": "40", "unit": "g"},
+        {"name": "whole milk", "ingredient": "Milk", "quantity": "300", "unit": "ml"},
+        {"name": "egg yolks", "ingredient": "Egg", "quantity": "6"},
+        {"name": "ground cinnamon", "ingredient": "Cinnamon", "quantity": "1", "unit": "tsp", "note": "to serve"}
+      ],
+      "steps": [
+        {"instruction": "Roll the puff pastry sheet up tightly into a log 4 cm thick and chill it. Cut it into 12 slices.", "duration_seconds": 1200},
+        {"instruction": "Lay each slice flat in a cup of a muffin tin. With wet thumbs press it from the center up the sides until it is very thin and stands just above the rim. Chill the tin."},
+        {"instruction": "Boil the sugar, water, cinnamon stick and lemon zest for 3 minutes, without stirring. Take out the cinnamon and zest.", "duration_seconds": 180},
+        {"instruction": "Whisk the flour with a little of the cold milk. Heat the rest of the milk, whisk in the flour and stir until it boils and thickens. Whisk in the hot syrup in a thin stream."},
+        {"instruction": "Let the mixture cool until lukewarm, then whisk in the egg yolks and strain it."},
+        {"instruction": "Heat the oven to its highest setting, 250 °C or more, with a rack near the top. Fill the cups three quarters full."},
+        {"instruction": "Bake until the pastry is deep golden and the custard has dark spots.", "duration_seconds": 840},
+        {"instruction": "Cool for 10 minutes and serve lukewarm with the ground cinnamon."}
+      ]
+    },
+    {
+      "title": "Carne de porco à alentejana, pork with clams",
+      "wikipedia": "Carne de porco à alentejana",
+      "description": "Pork marinated in wine, garlic and red pepper paste, fried with clams and tossed with golden potato cubes and coriander. A squeeze of lemon pulls it together.",
+      "servings": 4, "prep_minutes": 30, "cook_minutes": 35, "total_minutes": 305,
+      "difficulty": "medium",
+      "countries": ["PT"],
+      "terms": [{"kind": "specialty", "name": "Stew"}],
+      "ingredients": [
+        {"name": "pork loin or shoulder", "ingredient": "Pork", "quantity": "800", "unit": "g", "note": "in 3 cm cubes"},
+        {"name": "dry white wine", "ingredient": "White wine", "quantity": "250", "unit": "ml"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "4", "unit": "clove", "note": "crushed"},
+        {"name": "red pepper paste", "ingredient": "Red pepper paste", "quantity": "2", "unit": "tbsp", "note": "or 1 tablespoon of sweet paprika"},
+        {"name": "bay leaves", "ingredient": "Bay leaf", "quantity": "2"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1", "unit": "tsp"},
+        {"name": "live clams", "ingredient": "Clam", "quantity": "700", "unit": "g"},
+        {"name": "potatoes", "ingredient": "Potato", "quantity": "700", "unit": "g", "note": "in 2 cm cubes"},
+        {"name": "neutral oil", "ingredient": "Vegetable oil", "quantity": "500", "unit": "ml", "note": "for frying the potatoes"},
+        {"name": "olive oil", "ingredient": "Olive oil", "quantity": "3", "unit": "tbsp"},
+        {"name": "fresh coriander", "ingredient": "Coriander", "quantity": "0.5", "unit": "bunch", "note": "chopped"},
+        {"name": "lemon", "ingredient": "Lemon", "quantity": "1", "note": "in wedges"}
+      ],
+      "steps": [
+        {"instruction": "Mix the pork with the wine, garlic, red pepper paste, bay leaves and half of the salt. Cover and marinate in the fridge.", "duration_seconds": 14400},
+        {"instruction": "Leave the clams in cold salted water in the fridge to lose their sand, then rinse them. Throw away broken ones and those that stay open when you tap them.", "duration_seconds": 3600},
+        {"instruction": "Dry the potatoes well and fry them in the neutral oil at 175 °C until golden and tender. Drain and sprinkle with the rest of the salt.", "duration_seconds": 600},
+        {"instruction": "Drain the pork, keep the marinade and pat the meat dry. Brown it in the olive oil in a wide pan, in two batches.", "duration_seconds": 600},
+        {"instruction": "Pour in the marinade and boil hard until it is reduced by half and the pork reaches 63 °C.", "duration_seconds": 300},
+        {"instruction": "Add the clams, cover and cook over high heat until they open. Throw away those that stay closed.", "duration_seconds": 300},
+        {"instruction": "Toss with the potatoes and coriander and serve at once with the lemon wedges."}
+      ]
+    }
+  ]
+}

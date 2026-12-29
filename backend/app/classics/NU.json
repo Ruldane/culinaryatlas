@@ -1,0 +1,63 @@
+{
+  "country": "NU",
+  "imports": [],
+  "recipes": [
+    {
+      "title": "Takihi, taro and papaya baked in coconut cream",
+      "wikipedia": "Takihi",
+      "description": "Thin layers of taro and papaya with coconut cream, baked into a soft, sweet and savory cake. The national dish, served in slices next to fish.",
+      "servings": 8,
+      "prep_minutes": 35,
+      "cook_minutes": 105,
+      "total_minutes": 155,
+      "difficulty": "easy",
+      "countries": ["NU"],
+      "terms": [],
+      "ingredients": [
+        {"name": "taro", "ingredient": "Taro", "quantity": "1.2", "unit": "kg", "note": "peeled, in slices no thicker than 5 mm"},
+        {"name": "large ripe papaya", "ingredient": "Papaya", "quantity": "1", "note": "about 1 kg, peeled, seeded, in 5 mm slices"},
+        {"name": "coconut cream", "ingredient": "Coconut cream", "quantity": "500", "unit": "ml"},
+        {"name": "water", "ingredient": "Water", "quantity": "100", "unit": "ml"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1.5", "unit": "tsp"},
+        {"name": "coconut oil", "ingredient": "Coconut oil", "quantity": "1", "unit": "tbsp", "note": "for the dish"}
+      ],
+      "steps": [
+        {"instruction": "Heat the oven to 180 °C and oil a deep 20 by 30 cm dish with the coconut oil. Wear gloves to slice the raw taro."},
+        {"instruction": "Mix the coconut cream, water and salt."},
+        {"instruction": "Lay a third of the taro in the dish, cover with half of the papaya and pour on a quarter of the coconut cream."},
+        {"instruction": "Repeat, finish with a layer of taro and pour the rest of the coconut cream over it."},
+        {"instruction": "Press everything flat, cover tightly with foil and bake until a knife goes through all the layers without effort. Taro must be fully soft, or it stings the throat.", "duration_seconds": 5400},
+        {"instruction": "Take off the foil and bake until the top is light brown.", "duration_seconds": 900},
+        {"instruction": "Let it stand so it holds together, then cut it in slices.", "duration_seconds": 900}
+      ]
+    },
+    {
+      "title": "Nane pia, arrowroot and coconut porridge",
+      "wikipedia": "Niuean cuisine", "pictured": false,
+      "description": "A clear, thick and slippery porridge of arrowroot with coconut, gentle in taste. Stir without a break, because it thickens all at once.",
+      "servings": 4,
+      "prep_minutes": 5,
+      "cook_minutes": 12,
+      "total_minutes": 17,
+      "difficulty": "easy",
+      "countries": ["NU"],
+      "terms": [{"kind": "specialty", "name": "Porridge"}],
+      "ingredients": [
+        {"name": "arrowroot starch", "ingredient": "Arrowroot", "quantity": "90", "unit": "g", "note": "or tapioca starch"},
+        {"name": "water", "ingredient": "Water", "quantity": "700", "unit": "ml"},
+        {"name": "coconut milk", "ingredient": "Coconut milk", "quantity": "300", "unit": "ml"},
+        {"name": "grated coconut", "ingredient": "Coconut", "quantity": "60", "unit": "g", "note": "fresh or frozen"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "0.25", "unit": "tsp"},
+        {"name": "sugar", "ingredient": "Sugar", "quantity": "2", "unit": "tbsp", "note": "if you like it sweet"}
+      ],
+      "steps": [
+        {"instruction": "Stir the arrowroot into 200 ml of the cold water until there are no lumps."},
+        {"instruction": "Bring the rest of the water to a boil with the salt and sugar."},
+        {"instruction": "Turn the heat to low, stir the arrowroot mix again and pour it in slowly while stirring."},
+        {"instruction": "Cook, stirring all the time, until it turns from white to clear and thick.", "duration_seconds": 240},
+        {"instruction": "Add the coconut milk and grated coconut and stir until hot and smooth.", "duration_seconds": 180},
+        {"instruction": "Serve warm in bowls."}
+      ]
+    }
+  ]
+}

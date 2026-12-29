@@ -1,0 +1,58 @@
+{
+  "country": "JE",
+  "imports": [],
+  "recipes": [
+    {
+      "title": "Jersey wonders, twisted doughnuts",
+      "wikipedia": "Culture of Jersey", "pictured": false,
+      "description": "Small twisted cakes of rich dough, fried without filling or sugar on top, for fairs and festivals. Each strip has a slit and one end is pulled through it.",
+      "servings": 24, "prep_minutes": 35, "cook_minutes": 20, "total_minutes": 90,
+      "difficulty": "easy",
+      "countries": ["JE"],
+      "terms": [{"kind": "specialty", "name": "Fritter"}, {"kind": "specialty", "name": "Dessert"}],
+      "ingredients": [
+        {"name": "self-raising flour", "ingredient": "Flour", "quantity": "450", "unit": "g", "note": "or plain flour with 4 teaspoons of baking powder"},
+        {"name": "cold butter", "ingredient": "Butter", "quantity": "100", "unit": "g", "note": "in cubes"},
+        {"name": "sugar", "ingredient": "Sugar", "quantity": "120", "unit": "g"},
+        {"name": "ground nutmeg", "ingredient": "Nutmeg", "quantity": "0.25", "unit": "tsp"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "0.25", "unit": "tsp"},
+        {"name": "eggs", "ingredient": "Egg", "quantity": "4", "note": "beaten"},
+        {"name": "neutral oil", "ingredient": "Vegetable oil", "quantity": "1", "unit": "l", "note": "or lard, for frying"}
+      ],
+      "steps": [
+        {"instruction": "Rub the butter into the flour. Stir in the sugar, nutmeg and salt."},
+        {"instruction": "Add the eggs and mix to a soft dough. Knead it for 1 minute, no longer."},
+        {"instruction": "Shape 24 small balls, cover them and let them rest.", "duration_seconds": 1800},
+        {"instruction": "Roll each ball into an oval of 6 by 10 cm. Cut a slit along the middle and pull one end through it, to make a twist."},
+        {"instruction": "Heat the oil to 175 °C in a deep pan that is no more than half full. Fry a few at a time, turning once, until deep golden and cooked through.", "duration_seconds": 240},
+        {"instruction": "Drain on kitchen paper. Eat them warm or cold on the same day."}
+      ]
+    },
+    {
+      "title": "Nièr beurre, black apple butter with cider",
+      "wikipedia": "Nièr beurre",
+      "description": "Apples cooked down in reduced cider with lemon, spice and liquorice to a dark spread for bread. This small batch is made in an afternoon and kept in the fridge.",
+      "servings": 20, "prep_minutes": 30, "cook_minutes": 170, "total_minutes": 200,
+      "difficulty": "easy",
+      "countries": ["JE"],
+      "terms": [{"kind": "specialty", "name": "Sauce"}],
+      "ingredients": [
+        {"name": "dry cider", "ingredient": "Cider", "quantity": "1", "unit": "l", "note": "or cloudy apple juice"},
+        {"name": "mixed apples", "ingredient": "Apple", "quantity": "1.5", "unit": "kg", "note": "half sweet, half sour"},
+        {"name": "brown sugar", "ingredient": "Sugar", "quantity": "150", "unit": "g"},
+        {"name": "lemon", "ingredient": "Lemon", "quantity": "1", "note": "finely grated zest and juice"},
+        {"name": "pure hard liquorice", "ingredient": "Liquorice", "quantity": "10", "unit": "g", "note": "crushed"},
+        {"name": "ground allspice", "ingredient": "Allspice", "quantity": "1", "unit": "tsp"},
+        {"name": "ground cinnamon", "ingredient": "Cinnamon", "quantity": "0.5", "unit": "tsp"}
+      ],
+      "steps": [
+        {"instruction": "Boil the cider in a wide heavy pan until only a third is left and it looks like thin syrup.", "duration_seconds": 2400},
+        {"instruction": "Meanwhile peel, core and slice the apples."},
+        {"instruction": "Add the apples to the cider, cover and cook gently until they fall apart.", "duration_seconds": 2700},
+        {"instruction": "Stir in the brown sugar, lemon zest and juice, liquorice, allspice and cinnamon. Cook without a lid over low heat, stirring often and then all the time, until dark and thick.", "duration_seconds": 4500},
+        {"instruction": "It is ready when a spoon drawn across the bottom leaves a clear path for two seconds."},
+        {"instruction": "Spoon it into clean jars, cool, and keep in the fridge for up to 2 weeks. Freeze what you do not use by then."}
+      ]
+    }
+  ]
+}

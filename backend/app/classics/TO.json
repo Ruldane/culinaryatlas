@@ -1,0 +1,93 @@
+{
+  "country": "TO",
+  "imports": [],
+  "recipes": [
+    {
+      "title": "ʻOta ʻika, raw fish in lime and coconut",
+      "wikipedia": "'Ota 'ika",
+      "description": "Cubes of very fresh fish turned white by citrus juice and dressed with coconut milk, tomato and cucumber. The lime does not cook the fish, so buy fish sold for eating raw.",
+      "servings": 5,
+      "prep_minutes": 25,
+      "cook_minutes": null,
+      "total_minutes": 50,
+      "difficulty": "easy",
+      "countries": ["TO", "FJ", "WS", "AS", "CK", "PF", "NU", "TK", "TV", "NR"],
+      "terms": [{"kind": "specialty", "name": "Salad"}],
+      "ingredients": [
+        {"name": "skinless tuna or snapper", "ingredient": "Tuna", "quantity": "600", "unit": "g", "note": "previously frozen fish sold for eating raw"},
+        {"name": "lime juice", "ingredient": "Lime", "quantity": "120", "unit": "ml", "note": "or lemon juice, about 5 limes"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1", "unit": "tsp"},
+        {"name": "cucumber", "ingredient": "Cucumber", "quantity": "1", "note": "seeded, in small cubes"},
+        {"name": "tomatoes", "ingredient": "Tomato", "quantity": "3", "note": "seeded, in small cubes"},
+        {"name": "scallions", "ingredient": "Scallion", "quantity": "3", "note": "sliced"},
+        {"name": "red chili", "ingredient": "Red chili", "quantity": "1", "note": "finely chopped"},
+        {"name": "coconut milk", "ingredient": "Coconut milk", "quantity": "250", "unit": "ml", "note": "cold"},
+        {"name": "cilantro", "ingredient": "Cilantro", "quantity": "0.5", "unit": "bunch", "note": "chopped"}
+      ],
+      "steps": [
+        {"instruction": "Buy fish that was frozen for eating raw, thaw it in the fridge and use it the same day. Pregnant women, small children and people with weak immunity should skip this dish."},
+        {"instruction": "Cut the tuna into 1.5 cm cubes with a clean knife on a clean board."},
+        {"instruction": "Mix the fish with the lime juice and half of the salt in a glass bowl and leave it in the fridge, stirring once, until the outside is pale.", "duration_seconds": 1200},
+        {"instruction": "Pour off most of the juice."},
+        {"instruction": "Fold in the cucumber, tomatoes, scallions, chili, coconut milk and the rest of the salt."},
+        {"instruction": "Scatter the cilantro on top and serve immediately, very cold. Do not keep leftovers."}
+      ]
+    },
+    {
+      "title": "Lū sipi, lamb in taro leaves",
+      "wikipedia": "Lūʻau (food)", "pictured": false,
+      "description": "Lamb with onion and coconut cream wrapped in taro leaves and baked for hours, the Sunday lunch of Tonga. The leaves turn into a dark, creamy sauce.",
+      "servings": 6,
+      "prep_minutes": 30,
+      "cook_minutes": 180,
+      "total_minutes": 215,
+      "difficulty": "easy",
+      "countries": ["TO"],
+      "terms": [],
+      "ingredients": [
+        {"name": "lamb shoulder or neck", "ingredient": "Lamb", "quantity": "1.2", "unit": "kg", "note": "in 4 cm pieces"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "2", "unit": "tsp"},
+        {"name": "onions", "ingredient": "Onion", "quantity": "2", "note": "chopped"},
+        {"name": "tomatoes", "ingredient": "Tomato", "quantity": "2", "note": "chopped"},
+        {"name": "coconut cream", "ingredient": "Coconut cream", "quantity": "400", "unit": "ml"},
+        {"name": "taro leaves", "ingredient": "Taro leaf", "quantity": "30", "note": "stems cut out; or 1 kg Swiss chard or spinach"}
+      ],
+      "steps": [
+        {"instruction": "Heat the oven to 170 °C. Mix the lamb with the salt, onions and tomatoes."},
+        {"instruction": "Wear gloves for raw taro leaves. Stack 5 leaves on a large square of foil lined with baking paper."},
+        {"instruction": "Put a sixth of the lamb in the middle, pour a sixth of the coconut cream over it, gather the leaves around it and close the foil tightly. Make 6 parcels."},
+        {"instruction": "Set the parcels close together in a deep roasting tin with 1 cm of hot water in it."},
+        {"instruction": "Bake until the lamb breaks with a fork and the leaves are completely soft. Add hot water to the tin if it dries out.", "duration_seconds": 10800},
+        {"instruction": "Open the parcels on the plates and serve hot, with their juices."}
+      ]
+    },
+    {
+      "title": "ʻOtai, watermelon and coconut drink",
+      "wikipedia": "'otai",
+      "description": "A pink, icy drink you nearly eat with a spoon: grated watermelon, pineapple and coconut in coconut milk. Make it just before you serve it.",
+      "servings": 6,
+      "prep_minutes": 20,
+      "cook_minutes": null,
+      "total_minutes": 20,
+      "difficulty": "easy",
+      "countries": ["TO", "WS", "NU", "TK", "TV", "WF"],
+      "terms": [],
+      "ingredients": [
+        {"name": "watermelon", "ingredient": "Watermelon", "quantity": "1.5", "unit": "kg", "note": "seeds and rind removed, about 1 kg of flesh"},
+        {"name": "pineapple", "ingredient": "Pineapple", "quantity": "200", "unit": "g", "note": "peeled, finely chopped"},
+        {"name": "coconut milk", "ingredient": "Coconut milk", "quantity": "250", "unit": "ml", "note": "cold"},
+        {"name": "coconut water", "ingredient": "Coconut water", "quantity": "400", "unit": "ml", "note": "cold"},
+        {"name": "grated coconut", "ingredient": "Coconut", "quantity": "60", "unit": "g", "note": "fresh or frozen, or unsweetened dried"},
+        {"name": "lime", "ingredient": "Lime", "quantity": "1", "note": "juiced"},
+        {"name": "sugar", "ingredient": "Sugar", "quantity": "2", "unit": "tbsp", "note": "or less, to taste"},
+        {"name": "ice", "ingredient": "Ice", "text": "A handful of ice cubes"}
+      ],
+      "steps": [
+        {"instruction": "Crush two thirds of the watermelon with a fork or on a coarse grater, and cut the rest into very small cubes."},
+        {"instruction": "Mix the coconut milk, coconut water, lime juice and sugar in a large jug until the sugar melts."},
+        {"instruction": "Stir in all the watermelon, the pineapple and the grated coconut."},
+        {"instruction": "Add the ice, taste for sugar and serve immediately in tall glasses with spoons."}
+      ]
+    }
+  ]
+}

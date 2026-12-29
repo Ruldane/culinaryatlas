@@ -1,0 +1,39 @@
+{
+  "country": "SJ",
+  "imports": [],
+  "recipes": [
+    {
+      "title": "Finnbiff, creamed reindeer with mushrooms",
+      "wikipedia": "Sautéed reindeer",
+      "description": "Thin shavings of reindeer browned fast, then simmered in sour cream with mushrooms and juniper. Slice the meat while it is half frozen. Use farmed reindeer, or lean beef.",
+      "servings": 4, "prep_minutes": 20, "cook_minutes": 30, "total_minutes": 50,
+      "difficulty": "easy",
+      "countries": ["SJ", "NO", "SE", "FI"],
+      "terms": [{"kind": "specialty", "name": "Stew"}],
+      "ingredients": [
+        {"name": "farmed reindeer meat", "ingredient": "Reindeer", "quantity": "600", "unit": "g", "note": "shaved very thin while half frozen"},
+        {"name": "bacon", "ingredient": "Bacon", "quantity": "100", "unit": "g", "note": "in strips"},
+        {"name": "butter", "ingredient": "Butter", "quantity": "30", "unit": "g"},
+        {"name": "onion", "ingredient": "Onion", "quantity": "1", "note": "sliced"},
+        {"name": "button mushrooms", "ingredient": "Mushroom", "quantity": "250", "unit": "g", "note": "sliced"},
+        {"name": "juniper berries", "ingredient": "Juniper berry", "quantity": "5", "note": "crushed"},
+        {"name": "dried thyme", "ingredient": "Thyme", "quantity": "1", "unit": "tsp"},
+        {"name": "beef stock", "ingredient": "Beef stock", "quantity": "300", "unit": "ml"},
+        {"name": "sour cream", "ingredient": "Sour cream", "quantity": "250", "unit": "ml", "note": "full fat"},
+        {"name": "Norwegian brown cheese", "ingredient": "Brown cheese", "quantity": "30", "unit": "g", "note": "optional"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1", "unit": "tsp"},
+        {"name": "black pepper", "ingredient": "Black pepper", "quantity": "0.5", "unit": "tsp"},
+        {"name": "mashed potatoes", "ingredient": "Potato", "quantity": "800", "unit": "g", "note": "hot, to serve"},
+        {"name": "lingonberry jam", "ingredient": "Lingonberry", "quantity": "100", "unit": "g", "note": "or cranberry sauce"}
+      ],
+      "steps": [
+        {"instruction": "Fry the bacon in a wide pan until golden. Take it out and leave the fat in the pan.", "duration_seconds": 360},
+        {"instruction": "Add the butter and brown the reindeer over high heat in three batches, until no pink is left. Set it aside.", "duration_seconds": 360},
+        {"instruction": "Cook the onion and mushrooms in the same pan until their liquid has gone.", "duration_seconds": 480},
+        {"instruction": "Return the reindeer and bacon with the juniper berries, thyme and stock, and simmer until the stock is reduced by half.", "duration_seconds": 600},
+        {"instruction": "Stir in the sour cream and the brown cheese and simmer gently until the sauce is smooth. Season with the salt and pepper.", "duration_seconds": 240},
+        {"instruction": "Serve with the mashed potatoes and lingonberry jam."}
+      ]
+    }
+  ]
+}

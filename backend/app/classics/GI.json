@@ -1,0 +1,30 @@
+{
+  "country": "GI",
+  "imports": ["Cookbook:Rolitos (Gibraltarian Beef Rolls)"],
+  "recipes": [
+    {
+      "title": "Calentita, baked chickpea flour pancake",
+      "wikipedia": "Gibraltarian cuisine", "pictured": false,
+      "description": "Chickpea flour, water and olive oil baked in a very hot tin: crusty on top, almost like custard inside. It is cut into squares and eaten warm with plenty of pepper.",
+      "servings": 6, "prep_minutes": 10, "cook_minutes": 50, "total_minutes": 180,
+      "difficulty": "easy",
+      "countries": ["GI"],
+      "terms": [{"kind": "specialty", "name": "Bread"}],
+      "ingredients": [
+        {"name": "chickpea flour", "ingredient": "Chickpea flour", "quantity": "250", "unit": "g"},
+        {"name": "water", "ingredient": "Water", "quantity": "1", "unit": "l"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1.25", "unit": "tsp"},
+        {"name": "black pepper", "ingredient": "Black pepper", "quantity": "0.5", "unit": "tsp"},
+        {"name": "olive oil", "ingredient": "Olive oil", "quantity": "100", "unit": "ml"}
+      ],
+      "steps": [
+        {"instruction": "Whisk the chickpea flour with a little of the water to a smooth paste. Whisk in the rest of the water, the salt and the pepper."},
+        {"instruction": "Let the batter rest, then skim off the foam and stir it well.", "duration_seconds": 7200},
+        {"instruction": "Heat the oven to 220 °C. Pour the olive oil into a metal tin of about 25 by 30 cm and heat it in the oven until it is very hot.", "duration_seconds": 600},
+        {"instruction": "Take the tin out with care and pour in the batter in one go. The oil comes up around the edges."},
+        {"instruction": "Bake until the top is brown in places and a knife comes out almost clean.", "duration_seconds": 3000},
+        {"instruction": "Cool for 10 minutes, cut into squares and serve warm with more pepper."}
+      ]
+    }
+  ]
+}

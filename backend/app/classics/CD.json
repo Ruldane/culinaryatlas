@@ -1,0 +1,122 @@
+{
+  "country": "CD",
+  "imports": [],
+  "recipes": [
+    {
+      "title": "Pondu, cassava leaves with smoked fish",
+      "wikipedia": "Congolese cuisine", "pictured": false,
+      "description": "Pounded cassava leaves cooked for a long time, then enriched with palm oil and smoked fish. Buy the leaves frozen and already pounded, and never eat them undercooked.",
+      "servings": 6, "prep_minutes": 20, "cook_minutes": 100, "total_minutes": 120,
+      "difficulty": "medium",
+      "countries": ["CD", "CG"],
+      "terms": [{"kind": "specialty", "name": "Stew"}],
+      "ingredients": [
+        {"name": "pounded cassava leaves", "ingredient": "Cassava leaves", "quantity": "800", "unit": "g", "note": "frozen, thawed; African shops sell them as pondu or saka-saka"},
+        {"name": "water", "ingredient": "Water", "quantity": "1.5", "unit": "l"},
+        {"name": "onion", "ingredient": "Onion", "quantity": "1", "note": "chopped"},
+        {"name": "scallions", "ingredient": "Scallion", "quantity": "4", "note": "chopped"},
+        {"name": "green bell pepper", "ingredient": "Bell pepper", "quantity": "1", "note": "chopped"},
+        {"name": "eggplant", "ingredient": "Eggplant", "quantity": "1", "note": "cubed"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "4", "unit": "clove", "note": "crushed"},
+        {"name": "red palm oil", "ingredient": "Palm oil", "quantity": "100", "unit": "ml"},
+        {"name": "smoked fish", "ingredient": "Smoked fish", "quantity": "250", "unit": "g", "note": "skin and bones removed, flaked"},
+        {"name": "hot chile", "ingredient": "Chile pepper", "quantity": "1", "note": "left whole"},
+        {"name": "salt", "ingredient": "Salt", "text": "Salt, to taste"}
+      ],
+      "steps": [
+        {"instruction": "Boil the cassava leaves in the water in a large pot without a lid, with the window open. The steam has to escape. Stir now and then and add water if it gets low.", "duration_seconds": 3600},
+        {"instruction": "Add the onion, scallions, bell pepper, eggplant, garlic and chile and simmer until the vegetables melt into the leaves.", "duration_seconds": 1200},
+        {"instruction": "Stir in the palm oil and the smoked fish. Cook on low heat, stirring, until the water is gone and the oil shines on the surface.", "duration_seconds": 1200},
+        {"instruction": "Remove the chile. Taste before you add salt, because the fish is already salty."},
+        {"instruction": "Serve hot. The leaves should be soft and dark green, with no raw or bitter taste."}
+      ]
+    },
+    {
+      "title": "Ntaba, grilled goat with onions and chile",
+      "wikipedia": "Congolese cuisine", "pictured": false,
+      "description": "Goat marinated with garlic, ginger and mustard, grilled over coals and eaten with sliced onion and hot chile. A few hours in the marinade make the meat tender.",
+      "servings": 4, "prep_minutes": 25, "cook_minutes": 20, "total_minutes": 285,
+      "difficulty": "easy",
+      "countries": ["CD", "CG"],
+      "terms": [{"kind": "specialty", "name": "Grill"}],
+      "ingredients": [
+        {"name": "goat leg", "ingredient": "Goat", "quantity": "1", "unit": "kg", "note": "boneless, in 3 cm cubes; lamb leg also works"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "5", "unit": "clove"},
+        {"name": "fresh ginger", "ingredient": "Ginger", "quantity": "20", "unit": "g", "note": "peeled"},
+        {"name": "Dijon mustard", "ingredient": "Mustard", "quantity": "2", "unit": "tbsp"},
+        {"name": "lemons", "ingredient": "Lemon", "quantity": "2", "note": "juiced"},
+        {"name": "vegetable oil", "ingredient": "Vegetable oil", "quantity": "4", "unit": "tbsp"},
+        {"name": "ground black pepper", "ingredient": "Black pepper", "quantity": "1", "unit": "tsp"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "2", "unit": "tsp"},
+        {"name": "onions", "ingredient": "Onion", "quantity": "2", "note": "sliced into thin rings"},
+        {"name": "hot chiles", "ingredient": "Chile pepper", "quantity": "2", "note": "finely chopped"}
+      ],
+      "steps": [
+        {"instruction": "Blend the garlic, ginger, mustard, black pepper, salt, vegetable oil and half of the lemon juice to a paste."},
+        {"instruction": "Rub the paste into the goat, cover and marinate in the fridge.", "duration_seconds": 14400},
+        {"instruction": "Mix the onions and chiles with the rest of the lemon juice and a pinch of salt. Leave them to soften."},
+        {"instruction": "Light a charcoal grill or heat a grill pan until very hot. Thread the goat on skewers if the pieces could fall through."},
+        {"instruction": "Grill the goat, turning every few minutes, until it is browned outside and at least 63 °C in the center.", "duration_seconds": 900},
+        {"instruction": "Let the meat rest under foil.", "duration_seconds": 300},
+        {"instruction": "Pile the onions and chiles over the goat and serve."}
+      ]
+    },
+    {
+      "title": "Loso na madesu, rice and stewed white beans",
+      "wikipedia": "Congolese cuisine", "pictured": false,
+      "description": "White beans in a thick tomato sauce, served over plain rice. It is an everyday plate that needs no meat; crushing a few beans gives the sauce its body.",
+      "servings": 6, "prep_minutes": 20, "cook_minutes": 125, "total_minutes": 625,
+      "difficulty": "easy",
+      "countries": ["CD", "CG"],
+      "terms": [{"kind": "specialty", "name": "Rice"}],
+      "ingredients": [
+        {"name": "dried white beans", "ingredient": "White bean", "quantity": "400", "unit": "g"},
+        {"name": "bay leaf", "ingredient": "Bay leaf", "quantity": "1"},
+        {"name": "vegetable oil", "ingredient": "Vegetable oil", "quantity": "5", "unit": "tbsp"},
+        {"name": "onions", "ingredient": "Onion", "quantity": "2", "note": "chopped"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "4", "unit": "clove", "note": "chopped"},
+        {"name": "celery", "ingredient": "Celery", "quantity": "2", "note": "stalks, finely chopped"},
+        {"name": "green bell pepper", "ingredient": "Bell pepper", "quantity": "1", "note": "chopped"},
+        {"name": "tomatoes", "ingredient": "Tomato", "quantity": "4", "note": "chopped"},
+        {"name": "tomato paste", "ingredient": "Tomato paste", "quantity": "3", "unit": "tbsp"},
+        {"name": "long-grain rice", "ingredient": "Rice", "quantity": "450", "unit": "g"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "2", "unit": "tsp"}
+      ],
+      "steps": [
+        {"instruction": "Cover the beans with plenty of cold water and soak them overnight in the fridge.", "duration_seconds": 28800},
+        {"instruction": "Drain the beans, cover them with fresh water by 5 cm and boil hard.", "duration_seconds": 600},
+        {"instruction": "Add the bay leaf, lower the heat and simmer until the beans are completely soft. Keep the cooking liquid.", "duration_seconds": 4500},
+        {"instruction": "Heat the vegetable oil in a second pot and cook the onions, celery, bell pepper and garlic until soft.", "duration_seconds": 480},
+        {"instruction": "Add the tomatoes, tomato paste and half of the salt and cook until the oil rises.", "duration_seconds": 600},
+        {"instruction": "Stir in the beans with about 500 ml of their liquid. Crush a spoonful against the side of the pot and simmer until thick.", "duration_seconds": 1200},
+        {"instruction": "While the sauce simmers, cook the rice in boiling water with the rest of the salt until tender, then drain it."},
+        {"instruction": "Remove the bay leaf and spoon the beans over the hot rice."}
+      ]
+    },
+    {
+      "title": "Lituma, baked plantain balls",
+      "wikipedia": "Congolese cuisine", "pictured": false,
+      "description": "Mashed plantain with fried onion, rolled into balls and baked until the outside is crisp. Yellow plantains with a few black spots give the best balance of sweet and savory.",
+      "servings": 4, "prep_minutes": 25, "cook_minutes": 50, "total_minutes": 75,
+      "difficulty": "easy",
+      "countries": ["CD"],
+      "terms": [],
+      "ingredients": [
+        {"name": "yellow plantains", "ingredient": "Plantain", "quantity": "4", "note": "about 1 kg"},
+        {"name": "onion", "ingredient": "Onion", "quantity": "1", "note": "finely chopped"},
+        {"name": "vegetable oil", "ingredient": "Vegetable oil", "quantity": "4", "unit": "tbsp"},
+        {"name": "cayenne pepper", "ingredient": "Cayenne pepper", "quantity": "0.25", "unit": "tsp"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1", "unit": "tsp"}
+      ],
+      "steps": [
+        {"instruction": "Peel the plantains, cut them into chunks and boil them in water until very soft.", "duration_seconds": 1200},
+        {"instruction": "Meanwhile fry the onion in 3 tablespoons of the vegetable oil until golden.", "duration_seconds": 480},
+        {"instruction": "Heat the oven to 200 °C and oil a baking tray with the rest of the oil."},
+        {"instruction": "Drain the plantains well and mash them while hot with the onion and its oil, the cayenne pepper and the salt. The mash should hold its shape."},
+        {"instruction": "Wet your hands and roll the mash into 12 balls. Set them on the tray."},
+        {"instruction": "Bake until the balls are browned and crisp outside, turning them once.", "duration_seconds": 1500},
+        {"instruction": "Serve hot."}
+      ]
+    }
+  ]
+}

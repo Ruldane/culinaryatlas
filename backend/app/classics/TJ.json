@@ -1,0 +1,146 @@
+{
+  "country": "TJ",
+  "imports": [],
+  "recipes": [
+    {
+      "title": "Qurutob, flatbread in warm yogurt cheese sauce",
+      "wikipedia": "Qurutob",
+      "description": "Torn flaky bread soaked in a salty yogurt sauce, with fried onions and fresh vegetables on top. Everyone eats with the hands from one wide dish.",
+      "servings": 4,
+      "prep_minutes": 25,
+      "cook_minutes": 20,
+      "total_minutes": 45,
+      "difficulty": "easy",
+      "countries": ["TJ"],
+      "terms": [],
+      "ingredients": [
+        {"name": "qurut", "ingredient": "Qurut", "quantity": "150", "unit": "g", "note": "dried yogurt balls, or 200 g feta blended with 200 g thick yogurt"},
+        {"name": "hot water", "ingredient": "Water", "quantity": "500", "unit": "ml", "note": "only 200 ml if you use feta and yogurt"},
+        {"name": "fatir", "ingredient": "Flatbread", "quantity": "500", "unit": "g", "note": "flaky flatbread, or puff paratha"},
+        {"name": "sunflower oil", "ingredient": "Sunflower oil", "quantity": "80", "unit": "ml"},
+        {"name": "onions", "ingredient": "Onion", "quantity": "3", "note": "sliced"},
+        {"name": "tomatoes", "ingredient": "Tomato", "quantity": "3", "note": "in wedges"},
+        {"name": "small cucumbers", "ingredient": "Cucumber", "quantity": "2", "note": "sliced"},
+        {"name": "spring onions", "ingredient": "Spring onion", "quantity": "4", "note": "sliced"},
+        {"name": "cilantro", "ingredient": "Cilantro", "quantity": "0.5", "unit": "bunch", "note": "leaves"},
+        {"name": "basil", "ingredient": "Basil", "quantity": "0.5", "unit": "bunch", "note": "leaves"},
+        {"name": "green chili", "ingredient": "Chili", "quantity": "1", "note": "sliced"}
+      ],
+      "steps": [
+        {"instruction": "Crush the qurut and soak it in the hot water, then rub or blend it until you have a smooth, salty sauce the thickness of cream.", "duration_seconds": 600},
+        {"instruction": "Fry the onions in the sunflower oil until golden brown. Keep the oil.", "duration_seconds": 720},
+        {"instruction": "Warm the sauce over low heat without boiling it."},
+        {"instruction": "Warm the fatir in a dry pan and tear it into bite-size pieces in a wide, shallow dish."},
+        {"instruction": "Pour the sauce over the bread and wait a minute, until it starts to soften."},
+        {"instruction": "Pour the onions with their hot oil on top."},
+        {"instruction": "Cover with the tomatoes, cucumbers, spring onions, cilantro, basil and green chili and eat at once."}
+      ]
+    },
+    {
+      "title": "Ugro, homemade noodle soup with chickpeas",
+      "wikipedia": "Tajik cuisine", "pictured": false,
+      "description": "A meat soup with fine hand-cut noodles, chickpeas and carrots, finished with sour milk and herbs. It turns thick as it stands, so serve it right away.",
+      "servings": 5,
+      "prep_minutes": 40,
+      "cook_minutes": 110,
+      "total_minutes": 630,
+      "difficulty": "medium",
+      "countries": ["TJ"],
+      "terms": [{"kind": "specialty", "name": "Soup"}, {"kind": "specialty", "name": "Noodles"}],
+      "ingredients": [
+        {"name": "dried chickpeas", "ingredient": "Chickpea", "quantity": "120", "unit": "g"},
+        {"name": "lamb or beef shoulder", "ingredient": "Lamb", "quantity": "500", "unit": "g", "note": "in 2 cm cubes"},
+        {"name": "sunflower oil", "ingredient": "Sunflower oil", "quantity": "2", "unit": "tbsp"},
+        {"name": "onion", "ingredient": "Onion", "quantity": "1", "note": "chopped"},
+        {"name": "carrots", "ingredient": "Carrot", "quantity": "2", "note": "in small cubes"},
+        {"name": "potatoes", "ingredient": "Potato", "quantity": "300", "unit": "g", "note": "in small cubes"},
+        {"name": "water", "ingredient": "Water", "quantity": "2", "unit": "l"},
+        {"name": "ground cumin", "ingredient": "Cumin", "quantity": "1", "unit": "tsp"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "2", "unit": "tsp"},
+        {"name": "plain flour", "ingredient": "Wheat flour", "quantity": "250", "unit": "g"},
+        {"name": "egg", "ingredient": "Egg", "quantity": "1"},
+        {"name": "cold water for the noodles", "ingredient": "Water", "quantity": "80", "unit": "ml"},
+        {"name": "plain yogurt", "ingredient": "Yogurt", "quantity": "200", "unit": "g", "note": "to serve"},
+        {"name": "cilantro", "ingredient": "Cilantro", "quantity": "0.5", "unit": "bunch", "note": "chopped"}
+      ],
+      "steps": [
+        {"instruction": "Soak the chickpeas overnight in plenty of cold water in the fridge. Drain them, boil them hard in fresh water for 10 minutes and drain again.", "duration_seconds": 28800},
+        {"instruction": "Brown the lamb in the sunflower oil, add the onion and carrots and cook for 5 minutes."},
+        {"instruction": "Add the water, chickpeas and cumin and simmer until the meat and chickpeas are soft.", "duration_seconds": 4800},
+        {"instruction": "Mix the flour, egg, the water for the noodles and a pinch of the salt. Knead to a firm dough and let it rest.", "duration_seconds": 1500},
+        {"instruction": "Roll the dough very thin, dust it with flour, fold it and cut it into the finest strips you can."},
+        {"instruction": "Add the potatoes and the rest of the salt to the soup and simmer until soft.", "duration_seconds": 720},
+        {"instruction": "Shake in the noodles, stir and boil until tender.", "duration_seconds": 240},
+        {"instruction": "Serve at once with a spoon of the yogurt and the cilantro."}
+      ]
+    },
+    {
+      "title": "Sambusa with pumpkin and onion",
+      "wikipedia": "Tajik cuisine", "pictured": false,
+      "description": "Triangles of thin layered dough with sweet pumpkin, onion and cumin, baked until crisp. Cut the pumpkin small, and do not grate it.",
+      "servings": 5,
+      "prep_minutes": 55,
+      "cook_minutes": 35,
+      "total_minutes": 130,
+      "difficulty": "medium",
+      "countries": ["TJ", "UZ"],
+      "terms": [{"kind": "specialty", "name": "Pastry"}],
+      "ingredients": [
+        {"name": "plain flour", "ingredient": "Wheat flour", "quantity": "400", "unit": "g", "section": "For the dough"},
+        {"name": "water", "ingredient": "Water", "quantity": "190", "unit": "ml", "section": "For the dough"},
+        {"name": "salt for the dough", "ingredient": "Salt", "quantity": "0.5", "unit": "tsp", "section": "For the dough"},
+        {"name": "soft butter", "ingredient": "Butter", "quantity": "90", "unit": "g", "section": "For the dough"},
+        {"name": "pumpkin", "ingredient": "Pumpkin", "quantity": "600", "unit": "g", "note": "peeled, in 5 mm cubes", "section": "For the filling"},
+        {"name": "onions", "ingredient": "Onion", "quantity": "2", "note": "finely chopped", "section": "For the filling"},
+        {"name": "sunflower oil", "ingredient": "Sunflower oil", "quantity": "2", "unit": "tbsp", "section": "For the filling"},
+        {"name": "cumin seeds", "ingredient": "Cumin", "quantity": "1", "unit": "tsp", "section": "For the filling"},
+        {"name": "sugar", "ingredient": "Sugar", "quantity": "1", "unit": "tsp", "section": "For the filling"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1", "unit": "tsp", "section": "For the filling"},
+        {"name": "black pepper", "ingredient": "Black pepper", "quantity": "0.5", "unit": "tsp", "section": "For the filling"},
+        {"name": "egg", "ingredient": "Egg", "quantity": "1", "note": "beaten", "section": "For the top"},
+        {"name": "sesame seeds", "ingredient": "Sesame", "quantity": "1", "unit": "tbsp", "section": "For the top"}
+      ],
+      "steps": [
+        {"instruction": "Mix the flour, water and the salt for the dough, knead for 8 minutes and let it rest.", "duration_seconds": 1200},
+        {"instruction": "Roll the dough to a very thin sheet, spread it with the soft butter and roll it up tightly. Chill the roll.", "duration_seconds": 1800},
+        {"instruction": "Mix the pumpkin with the onions, sunflower oil, cumin seeds, sugar, salt and black pepper."},
+        {"instruction": "Cut the roll into 15 slices. Press each slice flat and roll it to an 11 cm circle, thinner at the edge."},
+        {"instruction": "Put 2 tablespoons of filling in the middle and fold three sides over it to make a closed triangle. Pinch the seams."},
+        {"instruction": "Heat the oven to 200 °C. Lay the triangles seam down on a lined tray, brush with the egg and sprinkle with the sesame seeds."},
+        {"instruction": "Bake until deep golden, with soft pumpkin inside. Serve hot.", "duration_seconds": 1980}
+      ]
+    },
+    {
+      "title": "Kulcha, soft milk bread",
+      "wikipedia": "Tajik cuisine", "pictured": false,
+      "description": "Small round breads made with milk and butter, stamped in the middle and eaten for breakfast with tea. Press the center well, so that only the rim rises.",
+      "servings": 8,
+      "prep_minutes": 30,
+      "cook_minutes": 20,
+      "total_minutes": 150,
+      "difficulty": "easy",
+      "countries": ["TJ"],
+      "terms": [{"kind": "specialty", "name": "Bread"}],
+      "ingredients": [
+        {"name": "plain flour", "ingredient": "Wheat flour", "quantity": "500", "unit": "g"},
+        {"name": "instant yeast", "ingredient": "Yeast", "quantity": "7", "unit": "g"},
+        {"name": "sugar", "ingredient": "Sugar", "quantity": "1", "unit": "tbsp"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1.5", "unit": "tsp"},
+        {"name": "warm milk", "ingredient": "Milk", "quantity": "290", "unit": "ml"},
+        {"name": "melted butter", "ingredient": "Butter", "quantity": "60", "unit": "g"},
+        {"name": "egg yolk", "ingredient": "Egg", "quantity": "1"},
+        {"name": "sesame seeds", "ingredient": "Sesame", "quantity": "1", "unit": "tbsp", "note": "or nigella seeds"}
+      ],
+      "steps": [
+        {"instruction": "Mix the flour, yeast, sugar and salt. Add the warm milk and melted butter and knead for 10 minutes until soft and smooth."},
+        {"instruction": "Cover and let the dough rise until doubled.", "duration_seconds": 4500},
+        {"instruction": "Divide the dough into 8 balls, cover them and let them rest for 10 minutes.", "duration_seconds": 600},
+        {"instruction": "Flatten each ball to a 12 cm round with a thicker rim."},
+        {"instruction": "Press the middle down firmly and prick it many times with a fork or a bread stamp."},
+        {"instruction": "Lay the rounds on lined trays and let them rise a little while the oven heats to 210 °C.", "duration_seconds": 900},
+        {"instruction": "Brush with the egg yolk and sprinkle with the sesame seeds."},
+        {"instruction": "Bake until golden, then wrap in a cloth, so that the breads stay soft.", "duration_seconds": 960}
+      ]
+    }
+  ]
+}

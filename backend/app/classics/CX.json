@@ -1,0 +1,84 @@
+{
+  "country": "CX",
+  "imports": [],
+  "recipes": [
+    {
+      "title": "Mee goreng, spicy fried noodles with tofu and egg",
+      "wikipedia": "Christmas Island cuisine",
+      "pictured": false,
+      "description": "Yellow noodles tossed in a hot wok with chili, tomato, potato and tofu, a dish that the island shares with Malaysia. A good squeeze of lime at the end wakes it up.",
+      "servings": 3,
+      "prep_minutes": 20,
+      "cook_minutes": 12,
+      "total_minutes": 32,
+      "difficulty": "easy",
+      "countries": ["CX", "MY", "SG", "ID"],
+      "terms": [{"kind": "specialty", "name": "Noodles"}],
+      "ingredients": [
+        {"name": "fresh yellow wheat noodles", "ingredient": "Wheat noodles", "quantity": "450", "unit": "g", "note": "or 250 g dried, boiled and drained"},
+        {"name": "vegetable oil", "ingredient": "Vegetable oil", "quantity": "4", "unit": "tbsp"},
+        {"name": "firm tofu", "ingredient": "Tofu", "quantity": "200", "unit": "g", "note": "in cubes, dried well"},
+        {"name": "onion", "ingredient": "Onion", "quantity": "1", "note": "sliced"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "3", "unit": "clove", "note": "chopped"},
+        {"name": "potato", "ingredient": "Potato", "quantity": "1", "note": "boiled, in cubes"},
+        {"name": "tomato", "ingredient": "Tomato", "quantity": "1", "note": "in wedges"},
+        {"name": "choy sum", "ingredient": "Choy sum", "quantity": "150", "unit": "g", "note": "or cabbage, cut up"},
+        {"name": "eggs", "ingredient": "Egg", "quantity": "2"},
+        {"name": "bean sprouts", "ingredient": "Bean sprouts", "quantity": "100", "unit": "g"},
+        {"name": "lime", "ingredient": "Lime", "quantity": "1", "note": "in wedges"},
+        {"name": "chili paste", "ingredient": "Chili paste", "quantity": "2", "unit": "tbsp", "note": "sambal oelek", "section": "For the sauce"},
+        {"name": "ketchup", "ingredient": "Ketchup", "quantity": "3", "unit": "tbsp", "section": "For the sauce"},
+        {"name": "soy sauce", "ingredient": "Soy sauce", "quantity": "2", "unit": "tbsp", "section": "For the sauce"},
+        {"name": "kecap manis", "ingredient": "Sweet soy sauce", "quantity": "1", "unit": "tbsp", "note": "sweet soy sauce, or soy sauce with brown sugar", "section": "For the sauce"}
+      ],
+      "steps": [
+        {"instruction": "Mix the chili paste, ketchup, soy sauce and kecap manis. Rinse the fresh noodles in hot water and drain them well."},
+        {"instruction": "Fry the tofu in 2 tablespoons of the oil in a wok until golden. Take it out.", "duration_seconds": 240},
+        {"instruction": "Heat the rest of the oil and fry the onion and garlic until soft. Add the potato and tomato and fry over high heat.", "duration_seconds": 180},
+        {"instruction": "Add the noodles, choy sum and sauce and toss until every noodle is red.", "duration_seconds": 180},
+        {"instruction": "Push everything to one side, break in the eggs, scramble them until set and fold them in.", "duration_seconds": 60},
+        {"instruction": "Add the bean sprouts and tofu, toss for 1 minute and serve with the lime."}
+      ]
+    },
+    {
+      "title": "Ikan bakar, grilled fish with sambal in banana leaf",
+      "wikipedia": "Christmas Island cuisine",
+      "pictured": false,
+      "description": "Fish under a thick red sambal, grilled on a leaf until it smells of smoke, with a sour soy dip. The leaf keeps the fish moist and saves it from sticking.",
+      "servings": 4,
+      "prep_minutes": 25,
+      "cook_minutes": 20,
+      "total_minutes": 65,
+      "difficulty": "easy",
+      "countries": ["CX", "MY", "ID", "SG"],
+      "terms": [{"kind": "specialty", "name": "Grill"}],
+      "ingredients": [
+        {"name": "snapper fillets", "ingredient": "Snapper", "quantity": "4", "note": "about 180 g each, or another firm white fish"},
+        {"name": "ground turmeric", "ingredient": "Turmeric", "quantity": "1", "unit": "tsp"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1", "unit": "tsp"},
+        {"name": "vegetable oil", "ingredient": "Vegetable oil", "quantity": "5", "unit": "tbsp"},
+        {"name": "banana leaves", "ingredient": "Banana leaf", "quantity": "300", "unit": "g", "note": "thawed from frozen, or foil"},
+        {"name": "jasmine rice", "ingredient": "Rice", "quantity": "300", "unit": "g", "note": "cooked, to serve"},
+        {"name": "red chiles", "ingredient": "Chili", "quantity": "8", "section": "For the sambal"},
+        {"name": "shallots", "ingredient": "Shallot", "quantity": "6", "section": "For the sambal"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "3", "unit": "clove", "section": "For the sambal"},
+        {"name": "stalks of lemongrass", "ingredient": "Lemongrass", "quantity": "2", "note": "the soft white part", "section": "For the sambal"},
+        {"name": "shrimp paste", "ingredient": "Shrimp paste", "quantity": "1", "unit": "tsp", "note": "belacan", "section": "For the sambal"},
+        {"name": "tamarind paste", "ingredient": "Tamarind", "quantity": "1", "unit": "tbsp", "section": "For the sambal"},
+        {"name": "palm sugar", "ingredient": "Palm sugar", "quantity": "1.5", "unit": "tbsp", "note": "or brown sugar", "section": "For the sambal"},
+        {"name": "soy sauce", "ingredient": "Soy sauce", "quantity": "3", "unit": "tbsp", "section": "For the dip"},
+        {"name": "lime juice", "ingredient": "Lime", "quantity": "2", "unit": "tbsp", "section": "For the dip"},
+        {"name": "shallot for the dip", "ingredient": "Shallot", "quantity": "1", "note": "thinly sliced", "section": "For the dip"}
+      ],
+      "steps": [
+        {"instruction": "Rub the snapper with the turmeric and salt and leave it in the fridge.", "duration_seconds": 1200},
+        {"instruction": "Blend the chiles, shallots, garlic, lemongrass and shrimp paste. Fry the paste in 4 tablespoons of the oil over low heat until dark.", "duration_seconds": 480},
+        {"instruction": "Stir in the tamarind and palm sugar, cook for 2 minutes and let the sambal cool a little.", "duration_seconds": 120},
+        {"instruction": "Pass the banana leaves over a flame until they bend, cut 4 large pieces and brush them with the rest of the oil."},
+        {"instruction": "Lay a fillet on each leaf, spread it thickly with sambal and fold the leaf over it."},
+        {"instruction": "Grill over medium-high heat, turning once, until the leaf is charred and the fish is 63 °C in the center and flakes.", "duration_seconds": 660},
+        {"instruction": "Mix the soy sauce, lime juice and sliced shallot, and serve this dip with the fish and rice."}
+      ]
+    }
+  ]
+}

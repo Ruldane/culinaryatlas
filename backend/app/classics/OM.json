@@ -1,0 +1,113 @@
+{
+  "country": "OM",
+  "imports": [],
+  "recipes": [
+    {
+      "title": "Shuwaa, slow-roasted lamb in banana leaves",
+      "wikipedia": "Omani cuisine", "pictured": false,
+      "description": "Lamb under a spicy date paste, wrapped in banana leaves and roasted until it falls apart. A feast dish: the pit of hot coals becomes a low oven.",
+      "servings": 8,
+      "prep_minutes": 35,
+      "cook_minutes": 320,
+      "total_minutes": 1820,
+      "difficulty": "medium",
+      "countries": ["OM", "AE"],
+      "terms": [],
+      "ingredients": [
+        {"name": "lamb shoulder on the bone", "ingredient": "Lamb", "quantity": "2.3", "unit": "kg", "note": "or goat"},
+        {"name": "banana leaves", "ingredient": "Banana leaf", "quantity": "2", "note": "thawed; or baking paper"},
+        {"name": "soft dates", "ingredient": "Date", "quantity": "80", "unit": "g", "note": "pitted", "section": "For the paste"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "10", "unit": "clove", "section": "For the paste"},
+        {"name": "ground coriander", "ingredient": "Coriander seed", "quantity": "2", "unit": "tbsp", "section": "For the paste"},
+        {"name": "ground cumin", "ingredient": "Cumin", "quantity": "1", "unit": "tbsp", "section": "For the paste"},
+        {"name": "chili flakes", "ingredient": "Chili flakes", "quantity": "1", "unit": "tbsp", "section": "For the paste"},
+        {"name": "black pepper", "ingredient": "Black pepper", "quantity": "2", "unit": "tsp", "section": "For the paste"},
+        {"name": "ground cardamom", "ingredient": "Cardamom", "quantity": "2", "unit": "tsp", "section": "For the paste"},
+        {"name": "ground cinnamon", "ingredient": "Cinnamon", "quantity": "1", "unit": "tsp", "section": "For the paste"},
+        {"name": "ground cloves", "ingredient": "Clove", "quantity": "0.5", "unit": "tsp", "section": "For the paste"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "4", "unit": "tsp", "section": "For the paste"},
+        {"name": "vinegar", "ingredient": "Vinegar", "quantity": "80", "unit": "ml", "section": "For the paste"},
+        {"name": "vegetable oil", "ingredient": "Vegetable oil", "quantity": "80", "unit": "ml", "section": "For the paste"}
+      ],
+      "steps": [
+        {"instruction": "Blend the dates, garlic, coriander, cumin, chili flakes, pepper, cardamom, cinnamon, cloves, salt, vinegar and oil to a thick paste."},
+        {"instruction": "Cut deep slits all over the lamb and rub the paste in."},
+        {"instruction": "Cover the lamb and leave it in the fridge for a day.", "duration_seconds": 86400},
+        {"instruction": "Heat the oven to 150 °C. Pass the banana leaves over a flame or a hot pan until they turn soft and shiny."},
+        {"instruction": "Wrap the lamb in the leaves, then tightly in two layers of foil, and set it in a roasting tin."},
+        {"instruction": "Roast until the meat comes off the bone when you pull it.", "duration_seconds": 18000},
+        {"instruction": "Open the parcel, raise the heat to 220 °C and roast until the top is dark and crisp.", "duration_seconds": 1200},
+        {"instruction": "Pull the lamb into large pieces, spoon the juices over it and serve hot."}
+      ]
+    },
+    {
+      "title": "Mashuai, roast kingfish with lemon rice",
+      "wikipedia": "Omani cuisine", "pictured": false,
+      "description": "Kingfish rubbed with garlic, turmeric and lemon, grilled until charred at the edges and set on lemony rice. Steaks replace the whole fish on the spit.",
+      "servings": 4,
+      "prep_minutes": 25,
+      "cook_minutes": 35,
+      "total_minutes": 80,
+      "difficulty": "easy",
+      "countries": ["OM"],
+      "terms": [{"kind": "specialty", "name": "Grill"}, {"kind": "specialty", "name": "Rice"}],
+      "ingredients": [
+        {"name": "king mackerel steaks", "ingredient": "King mackerel", "quantity": "4", "note": "about 220 g each; or Spanish mackerel or swordfish", "section": "For the fish"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "4", "unit": "clove", "note": "crushed", "section": "For the fish"},
+        {"name": "ground turmeric", "ingredient": "Turmeric", "quantity": "1", "unit": "tsp", "section": "For the fish"},
+        {"name": "ground cumin", "ingredient": "Cumin", "quantity": "1", "unit": "tsp", "section": "For the fish"},
+        {"name": "ground coriander", "ingredient": "Coriander seed", "quantity": "1", "unit": "tsp", "section": "For the fish"},
+        {"name": "chili powder", "ingredient": "Chili powder", "quantity": "0.5", "unit": "tsp", "section": "For the fish"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1.5", "unit": "tsp", "section": "For the fish"},
+        {"name": "lemon", "ingredient": "Lemon", "quantity": "1", "note": "juiced", "section": "For the fish"},
+        {"name": "vegetable oil", "ingredient": "Vegetable oil", "quantity": "3", "unit": "tbsp", "section": "For the fish"},
+        {"name": "basmati rice", "ingredient": "Basmati rice", "quantity": "350", "unit": "g", "section": "For the lemon rice"},
+        {"name": "ghee", "ingredient": "Ghee", "quantity": "2", "unit": "tbsp", "section": "For the lemon rice"},
+        {"name": "onion", "ingredient": "Onion", "quantity": "1", "note": "finely chopped", "section": "For the lemon rice"},
+        {"name": "cardamom pods", "ingredient": "Cardamom", "quantity": "4", "note": "cracked", "section": "For the lemon rice"},
+        {"name": "water", "ingredient": "Water", "quantity": "530", "unit": "ml", "section": "For the lemon rice"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1", "unit": "tsp", "section": "For the lemon rice"},
+        {"name": "lemon", "ingredient": "Lemon", "quantity": "1", "note": "zest and juice", "section": "For the lemon rice"}
+      ],
+      "steps": [
+        {"instruction": "Mix the garlic, turmeric, cumin, coriander, chili powder, salt, lemon juice and oil. Rub it on the fish and keep in the fridge. Rinse the rice and soak it.", "duration_seconds": 1800},
+        {"instruction": "Cook the onion in the ghee with the cardamom until soft. Add the drained rice and stir for 1 minute."},
+        {"instruction": "Add the water and salt, bring to a boil, cover and cook on the lowest heat until the water is gone.", "duration_seconds": 900},
+        {"instruction": "Take the rice off the heat and leave it covered. Then fork in the lemon zest and juice.", "duration_seconds": 600},
+        {"instruction": "Heat the oven grill to its highest and oil a baking sheet."},
+        {"instruction": "Grill the fish close to the heat, turning once, until charred at the edges and 63 °C in the center.", "duration_seconds": 600},
+        {"instruction": "Heap the rice on plates and put the fish on top with its juices."}
+      ]
+    },
+    {
+      "title": "Sakhana, wheat and date soup",
+      "wikipedia": "Omani cuisine", "pictured": false,
+      "description": "A thick, sweet soup of cracked wheat, milk, dates and date syrup for Ramadan evenings. It sets as it cools, so keep some hot milk to thin it.",
+      "servings": 6,
+      "prep_minutes": 10,
+      "cook_minutes": 50,
+      "total_minutes": 60,
+      "difficulty": "easy",
+      "countries": ["OM"],
+      "terms": [{"kind": "specialty", "name": "Soup"}, {"kind": "specialty", "name": "Porridge"}],
+      "ingredients": [
+        {"name": "cracked wheat", "ingredient": "Bulgur", "quantity": "180", "unit": "g", "note": "or coarse bulgur"},
+        {"name": "water", "ingredient": "Water", "quantity": "1.2", "unit": "l"},
+        {"name": "soft dates", "ingredient": "Date", "quantity": "150", "unit": "g", "note": "pitted and chopped"},
+        {"name": "whole milk", "ingredient": "Milk", "quantity": "600", "unit": "ml"},
+        {"name": "date syrup", "ingredient": "Date syrup", "quantity": "3", "unit": "tbsp", "note": "or molasses"},
+        {"name": "ground cardamom", "ingredient": "Cardamom", "quantity": "0.5", "unit": "tsp"},
+        {"name": "ground cinnamon", "ingredient": "Cinnamon", "quantity": "0.5", "unit": "tsp"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "0.25", "unit": "tsp"},
+        {"name": "ghee", "ingredient": "Ghee", "quantity": "2", "unit": "tbsp"}
+      ],
+      "steps": [
+        {"instruction": "Rinse the cracked wheat and put it in a heavy pot with the water and salt."},
+        {"instruction": "Bring to a boil and simmer on low heat, stirring now and then, until the wheat is very soft.", "duration_seconds": 1800},
+        {"instruction": "Add the dates and mash them into the wheat as they melt.", "duration_seconds": 480},
+        {"instruction": "Stir in the milk, date syrup, cardamom and cinnamon and simmer gently, stirring often, until creamy.", "duration_seconds": 600},
+        {"instruction": "Pour into bowls and put a little ghee on each. Serve hot."}
+      ]
+    }
+  ]
+}

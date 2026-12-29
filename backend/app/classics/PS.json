@@ -1,0 +1,149 @@
+{
+  "country": "PS",
+  "imports": [],
+  "recipes": [
+    {
+      "title": "Musakhan, chicken with sumac onions on taboon bread",
+      "wikipedia": "Musakhan",
+      "description": "Roast chicken on flatbread soaked with olive oil, under a thick layer of soft onions dark with sumac. Use far more onion than seems right.",
+      "servings": 4,
+      "prep_minutes": 25,
+      "cook_minutes": 95,
+      "total_minutes": 120,
+      "difficulty": "medium",
+      "countries": ["PS", "JO"],
+      "terms": [],
+      "ingredients": [
+        {"name": "chicken legs, thighs and drumsticks", "ingredient": "Chicken", "quantity": "1.4", "unit": "kg"},
+        {"name": "onions", "ingredient": "Onion", "quantity": "1", "unit": "kg", "note": "sliced"},
+        {"name": "olive oil", "ingredient": "Olive oil", "quantity": "150", "unit": "ml"},
+        {"name": "sumac", "ingredient": "Sumac", "quantity": "5", "unit": "tbsp"},
+        {"name": "ground allspice", "ingredient": "Allspice", "quantity": "1.5", "unit": "tsp"},
+        {"name": "ground cinnamon", "ingredient": "Cinnamon", "quantity": "0.5", "unit": "tsp"},
+        {"name": "black pepper", "ingredient": "Black pepper", "quantity": "1", "unit": "tsp"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "2.5", "unit": "tsp"},
+        {"name": "water", "ingredient": "Water", "quantity": "150", "unit": "ml"},
+        {"name": "taboon breads", "ingredient": "Flatbread", "quantity": "4", "note": "or thick naan"},
+        {"name": "pine nuts", "ingredient": "Pine nut", "quantity": "60", "unit": "g"}
+      ],
+      "steps": [
+        {"instruction": "Heat the oven to 200 °C. Mix 1 tablespoon of the sumac, the allspice, cinnamon, pepper and 1.5 teaspoons of the salt, and rub it on the chicken with 2 tablespoons of the olive oil."},
+        {"instruction": "Put the chicken in a roasting tin with the water and roast until brown and 74 °C in the center of the thickest piece.", "duration_seconds": 3000},
+        {"instruction": "Meanwhile cook the onions with the rest of the oil and salt in a wide pan on medium-low heat, stirring, until very soft but not brown.", "duration_seconds": 2100},
+        {"instruction": "Take the onions off the heat and stir in the rest of the sumac. Fry the pine nuts in a small pan with a spoon of the onion oil until golden."},
+        {"instruction": "Dip one side of each bread in the chicken juices and lay the breads on baking sheets. Spread the onions with their oil on top and add the chicken."},
+        {"instruction": "Put back in the oven until the edges of the bread are crisp. Scatter the pine nuts over and eat with your hands.", "duration_seconds": 480}
+      ]
+    },
+    {
+      "title": "Maqluba, upside-down rice with chicken and eggplant",
+      "wikipedia": "Maqluba",
+      "description": "Rice, chicken and roasted vegetables cooked in layers in one pot, then turned out like a cake. Let the pot rest, or the tower falls.",
+      "servings": 6,
+      "prep_minutes": 40,
+      "cook_minutes": 110,
+      "total_minutes": 165,
+      "difficulty": "medium",
+      "countries": ["PS", "JO", "SY", "LB", "IQ"],
+      "terms": [{"kind": "specialty", "name": "Rice"}],
+      "ingredients": [
+        {"name": "chicken thighs and drumsticks", "ingredient": "Chicken", "quantity": "1.3", "unit": "kg"},
+        {"name": "water", "ingredient": "Water", "quantity": "1.6", "unit": "l"},
+        {"name": "bay leaves", "ingredient": "Bay leaf", "quantity": "2"},
+        {"name": "cardamom pods", "ingredient": "Cardamom", "quantity": "5", "note": "cracked"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "2.5", "unit": "tsp"},
+        {"name": "basmati or medium-grain rice", "ingredient": "Rice", "quantity": "450", "unit": "g"},
+        {"name": "eggplants", "ingredient": "Eggplant", "quantity": "2", "note": "in 1.5 cm slices"},
+        {"name": "small cauliflower", "ingredient": "Cauliflower", "quantity": "1", "note": "in florets"},
+        {"name": "olive oil", "ingredient": "Olive oil", "quantity": "100", "unit": "ml"},
+        {"name": "tomatoes", "ingredient": "Tomato", "quantity": "2", "note": "in thick slices"},
+        {"name": "ground allspice", "ingredient": "Allspice", "quantity": "2", "unit": "tsp"},
+        {"name": "ground turmeric", "ingredient": "Turmeric", "quantity": "1", "unit": "tsp"},
+        {"name": "ground cinnamon", "ingredient": "Cinnamon", "quantity": "0.5", "unit": "tsp"},
+        {"name": "slivered almonds", "ingredient": "Almond", "quantity": "50", "unit": "g", "note": "toasted"},
+        {"name": "plain yogurt", "ingredient": "Yogurt", "quantity": "400", "unit": "g", "note": "to serve"}
+      ],
+      "steps": [
+        {"instruction": "Put the chicken, water, bay leaves, cardamom and 2 teaspoons of the salt in a pot, bring to a boil and simmer until the meat reads 74 °C in the center. Strain and keep 800 ml of the broth.", "duration_seconds": 2400},
+        {"instruction": "Meanwhile heat the oven to 220 °C. Toss the eggplants and cauliflower with the olive oil and the rest of the salt and roast on two sheets until well browned.", "duration_seconds": 1800},
+        {"instruction": "Rinse the rice and soak it for 20 minutes, then drain and mix it with the allspice, turmeric and cinnamon."},
+        {"instruction": "Oil a wide heavy pot. Cover the bottom with the tomato slices, then add the chicken, the eggplants and the cauliflower. Spread the rice on top and press lightly."},
+        {"instruction": "Pour the hot broth over the rice slowly. It should stand 1 cm above the rice."},
+        {"instruction": "Bring to a boil, cover and cook on low heat until the rice is tender and the broth is gone.", "duration_seconds": 1800},
+        {"instruction": "Take the pot off the heat and leave it closed.", "duration_seconds": 900},
+        {"instruction": "Put a large platter over the pot, turn both over in one move, wait 2 minutes and lift the pot. Scatter the almonds on top and serve with the yogurt."}
+      ]
+    },
+    {
+      "title": "Sumaghiyyeh, beef and chard stew with sumac and tahini",
+      "wikipedia": "Sumaghiyyeh",
+      "description": "A thick, purple-brown stew from Gaza, sour with sumac and rich with tahini, with dill seed and green chili. Eaten just warm or cold, scooped with bread.",
+      "servings": 6,
+      "prep_minutes": 30,
+      "cook_minutes": 125,
+      "total_minutes": 185,
+      "difficulty": "medium",
+      "countries": ["PS"],
+      "terms": [{"kind": "region", "name": "Gaza", "country": "PS"}, {"kind": "specialty", "name": "Stew"}],
+      "ingredients": [
+        {"name": "sumac", "ingredient": "Sumac", "quantity": "70", "unit": "g", "note": "berries or coarse powder"},
+        {"name": "hot water", "ingredient": "Water", "quantity": "600", "unit": "ml", "note": "for the sumac"},
+        {"name": "stewing beef", "ingredient": "Beef", "quantity": "700", "unit": "g", "note": "in 2 cm cubes"},
+        {"name": "olive oil", "ingredient": "Olive oil", "quantity": "4", "unit": "tbsp"},
+        {"name": "onions", "ingredient": "Onion", "quantity": "2", "note": "chopped"},
+        {"name": "water", "ingredient": "Water", "quantity": "700", "unit": "ml", "note": "for the beef"},
+        {"name": "Swiss chard", "ingredient": "Swiss chard", "quantity": "700", "unit": "g", "note": "leaves and stems, chopped"},
+        {"name": "chickpeas", "ingredient": "Chickpea", "quantity": "1", "unit": "can", "note": "about 400 g, drained"},
+        {"name": "all-purpose flour", "ingredient": "Flour", "quantity": "40", "unit": "g"},
+        {"name": "tahini", "ingredient": "Tahini", "quantity": "150", "unit": "g"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "5", "unit": "clove"},
+        {"name": "green chilies", "ingredient": "Green chili", "quantity": "2"},
+        {"name": "dill seeds", "ingredient": "Dill seed", "quantity": "1", "unit": "tbsp"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "2", "unit": "tsp"},
+        {"name": "flatbreads", "ingredient": "Flatbread", "quantity": "4", "note": "to serve"}
+      ],
+      "steps": [
+        {"instruction": "Pour the hot water over the sumac and leave it. Strain through a fine cloth and press out all the red liquid.", "duration_seconds": 1800},
+        {"instruction": "Brown the beef in 2 tablespoons of the olive oil, add the onions and cook until soft."},
+        {"instruction": "Add the water for the beef and the salt, cover and simmer until the beef is tender.", "duration_seconds": 5400},
+        {"instruction": "Stir in the chard and chickpeas and cook until the chard is soft.", "duration_seconds": 600},
+        {"instruction": "Whisk the flour into the cold sumac liquid until there are no lumps, then whisk in the tahini."},
+        {"instruction": "Pour this into the pot and simmer, stirring all the time, until the stew is thick and coats the spoon.", "duration_seconds": 600},
+        {"instruction": "Pound the garlic, chilies and dill seeds, fry them in the rest of the olive oil until fragrant, and stir them in."},
+        {"instruction": "Pour into shallow bowls and let it stand for 30 minutes at most. Serve just warm with the flatbreads, or chill it and eat it cold."}
+      ]
+    },
+    {
+      "title": "Knafeh nabulsiyeh, cheese pastry in syrup",
+      "wikipedia": "Knafeh",
+      "description": "Shredded pastry crisp with ghee over a layer of melted white cheese, soaked in orange blossom syrup. Serve it straight from the oven while the cheese pulls.",
+      "servings": 10,
+      "prep_minutes": 35,
+      "cook_minutes": 45,
+      "total_minutes": 90,
+      "difficulty": "medium",
+      "countries": ["PS", "JO", "SY", "LB"],
+      "terms": [{"kind": "region", "name": "Nablus", "country": "PS"}, {"kind": "specialty", "name": "Pastry"}, {"kind": "specialty", "name": "Dessert"}],
+      "ingredients": [
+        {"name": "sugar", "ingredient": "Sugar", "quantity": "300", "unit": "g", "section": "For the syrup"},
+        {"name": "water", "ingredient": "Water", "quantity": "180", "unit": "ml", "section": "For the syrup"},
+        {"name": "lemon juice", "ingredient": "Lemon", "quantity": "1", "unit": "tsp", "section": "For the syrup"},
+        {"name": "orange blossom water", "ingredient": "Orange blossom water", "quantity": "1", "unit": "tbsp", "section": "For the syrup"},
+        {"name": "kadayif pastry", "ingredient": "Kadayif pastry", "quantity": "400", "unit": "g", "note": "shredded filo, thawed", "section": "For the pastry"},
+        {"name": "ghee", "ingredient": "Ghee", "quantity": "200", "unit": "g", "note": "melted", "section": "For the pastry"},
+        {"name": "unsalted akkawi cheese", "ingredient": "Akkawi cheese", "quantity": "350", "unit": "g", "note": "or low-moisture mozzarella, grated", "section": "For the pastry"},
+        {"name": "ricotta", "ingredient": "Ricotta", "quantity": "250", "unit": "g", "note": "drained", "section": "For the pastry"},
+        {"name": "pistachios", "ingredient": "Pistachio", "quantity": "40", "unit": "g", "note": "finely chopped", "section": "For the pastry"}
+      ],
+      "steps": [
+        {"instruction": "For the syrup, boil the sugar, water and lemon juice until slightly thick. Stir in the orange blossom water and let it cool.", "duration_seconds": 600},
+        {"instruction": "Heat the oven to 190 °C. Cut the kadayif into 2 cm pieces and rub it with the ghee until every strand is coated."},
+        {"instruction": "Press two thirds of the pastry firmly into a metal tin 30 cm wide, greased with a little more of the ghee, and a little up the sides."},
+        {"instruction": "Mix the akkawi and ricotta, spread them over the pastry up to 1 cm from the edge, and cover with the rest of the pastry. Press lightly."},
+        {"instruction": "Bake until the edges and the bottom are deep golden.", "duration_seconds": 2100},
+        {"instruction": "Run a knife around the edge, cover with a large plate and turn the knafeh out with oven gloves on."},
+        {"instruction": "Pour two thirds of the cool syrup over the hot pastry, scatter the pistachios and serve at once, with the rest of the syrup on the side."}
+      ]
+    }
+  ]
+}

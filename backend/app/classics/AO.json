@@ -1,0 +1,99 @@
+{
+  "country": "AO",
+  "imports": [
+    "Cookbook:Funje (Cassava Flour Pudding)"
+  ],
+  "recipes": [
+    {
+      "title": "Calulu de peixe, fish stew with okra and greens",
+      "wikipedia": "Calulu",
+      "description": "Fresh and smoked fish layered with okra, tomato and greens, then simmered in red palm oil. Do not stir it: shake the pot, so the fish stays in large pieces.",
+      "servings": 4, "prep_minutes": 30, "cook_minutes": 35, "total_minutes": 65,
+      "difficulty": "medium",
+      "countries": ["AO", "ST"],
+      "terms": [{"kind": "specialty", "name": "Stew"}],
+      "ingredients": [
+        {"name": "firm white fish steaks", "ingredient": "White fish", "quantity": "700", "unit": "g", "note": "grouper, sea bass or hake"},
+        {"name": "smoked fish", "ingredient": "Smoked fish", "quantity": "200", "unit": "g", "note": "skin and bones removed; smoked mackerel works well"},
+        {"name": "lemon", "ingredient": "Lemon", "quantity": "1", "note": "juiced"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "3", "unit": "clove", "note": "crushed"},
+        {"name": "onions", "ingredient": "Onion", "quantity": "2", "note": "sliced"},
+        {"name": "tomatoes", "ingredient": "Tomato", "quantity": "4", "note": "sliced"},
+        {"name": "okra", "ingredient": "Okra", "quantity": "250", "unit": "g", "note": "ends trimmed"},
+        {"name": "sweet potato leaves", "ingredient": "Sweet potato leaves", "quantity": "300", "unit": "g", "note": "or spinach"},
+        {"name": "red palm oil", "ingredient": "Palm oil", "quantity": "5", "unit": "tbsp"},
+        {"name": "hot chile", "ingredient": "Chile pepper", "quantity": "1", "note": "left whole"},
+        {"name": "water", "ingredient": "Water", "quantity": "250", "unit": "ml"},
+        {"name": "salt", "ingredient": "Salt", "text": "Salt, to taste"}
+      ],
+      "steps": [
+        {"instruction": "Rub the fish steaks with the lemon juice, the garlic and a little salt. Keep them in the fridge while you cut the vegetables."},
+        {"instruction": "In a wide pot, layer half of the onions, tomatoes, okra and sweet potato leaves. Put the fish steaks and the smoked fish on top, then cover with the rest of the vegetables."},
+        {"instruction": "Pour the palm oil and the water over the layers and add the whole chile."},
+        {"instruction": "Bring to a simmer, cover and cook on low heat. Shake the pot now and then instead of stirring.", "duration_seconds": 1500},
+        {"instruction": "Check that the thickest piece of fish reaches 63 °C and flakes easily, and that the okra is soft."},
+        {"instruction": "Uncover and let the sauce reduce until the red oil rises to the surface.", "duration_seconds": 300},
+        {"instruction": "Take out the chile, taste for salt and serve hot."}
+      ]
+    },
+    {
+      "title": "Caldeirada de cabrito, goat and potato stew",
+      "wikipedia": "Angolan cuisine", "pictured": false,
+      "description": "Goat cooked slowly in white wine with tomatoes, peppers and potatoes, a dish served with rice on independence day. Meat on the bone gives a much richer sauce.",
+      "servings": 6, "prep_minutes": 30, "cook_minutes": 150, "total_minutes": 180,
+      "difficulty": "medium",
+      "countries": ["AO"],
+      "terms": [{"kind": "specialty", "name": "Stew"}],
+      "ingredients": [
+        {"name": "goat shoulder", "ingredient": "Goat", "quantity": "1.5", "unit": "kg", "note": "on the bone, in large pieces; lamb shoulder also works"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "5", "unit": "clove", "note": "crushed"},
+        {"name": "olive oil", "ingredient": "Olive oil", "quantity": "4", "unit": "tbsp"},
+        {"name": "onions", "ingredient": "Onion", "quantity": "3", "note": "sliced"},
+        {"name": "bell peppers", "ingredient": "Bell pepper", "quantity": "2", "note": "one red and one green, in strips"},
+        {"name": "tomatoes", "ingredient": "Tomato", "quantity": "5", "note": "chopped"},
+        {"name": "bay leaves", "ingredient": "Bay leaf", "quantity": "2"},
+        {"name": "dry white wine", "ingredient": "White wine", "quantity": "250", "unit": "ml"},
+        {"name": "water", "ingredient": "Water", "quantity": "400", "unit": "ml"},
+        {"name": "hot chile", "ingredient": "Chile pepper", "quantity": "1", "note": "slit"},
+        {"name": "potatoes", "ingredient": "Potato", "quantity": "1", "unit": "kg", "note": "in thick slices"},
+        {"name": "parsley", "ingredient": "Parsley", "quantity": "3", "unit": "tbsp", "note": "chopped"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "2", "unit": "tsp"}
+      ],
+      "steps": [
+        {"instruction": "Rub the goat with the garlic and the salt."},
+        {"instruction": "Heat the olive oil in a heavy pot and brown the goat on all sides, in two batches. Set it aside."},
+        {"instruction": "Soften the onions and bell peppers in the same oil.", "duration_seconds": 480},
+        {"instruction": "Add the tomatoes, bay leaves and chile and cook until the tomatoes collapse. Pour in the white wine and let it boil for 2 minutes."},
+        {"instruction": "Return the goat with the water. Cover and simmer gently until a fork goes in with little effort.", "duration_seconds": 6000},
+        {"instruction": "Push the potatoes into the sauce, cover and cook until they are tender and the meat comes off the bone. Add a little water if the pot looks dry.", "duration_seconds": 1800},
+        {"instruction": "Remove the bay leaves, taste for salt, scatter the parsley and serve."}
+      ]
+    },
+    {
+      "title": "Cocada amarela, yellow coconut pudding",
+      "wikipedia": "Cocada amarela",
+      "description": "A spoon dessert of coconut, clove syrup and many egg yolks, bright yellow and very sweet. Serve it in small cups and keep the heat low once the yolks are in.",
+      "servings": 6, "prep_minutes": 20, "cook_minutes": 35, "total_minutes": 175,
+      "difficulty": "medium",
+      "countries": ["AO", "MZ"],
+      "terms": [{"kind": "specialty", "name": "Dessert"}],
+      "ingredients": [
+        {"name": "sugar", "ingredient": "Sugar", "quantity": "250", "unit": "g"},
+        {"name": "water", "ingredient": "Water", "quantity": "400", "unit": "ml"},
+        {"name": "cloves", "ingredient": "Clove", "quantity": "3"},
+        {"name": "coconut", "ingredient": "Coconut", "quantity": "200", "unit": "g", "note": "finely grated; frozen grated coconut is fine"},
+        {"name": "egg yolks", "ingredient": "Egg", "quantity": "6"},
+        {"name": "ground cinnamon", "ingredient": "Cinnamon", "quantity": "1", "unit": "tsp"}
+      ],
+      "steps": [
+        {"instruction": "Put the sugar, water and cloves in a saucepan and stir over medium heat until the sugar dissolves."},
+        {"instruction": "Boil without stirring until you have a light syrup that coats a spoon. Lift out the cloves.", "duration_seconds": 600},
+        {"instruction": "Lower the heat, add the coconut and simmer, stirring often, until it turns translucent.", "duration_seconds": 600},
+        {"instruction": "Beat the egg yolks in a bowl. Whisk in 5 spoonfuls of the hot coconut, one at a time, to warm them gently."},
+        {"instruction": "Pour the yolks into the pan and stir all the time on low heat, without boiling, until the pudding is thick and passes 71 °C.", "duration_seconds": 480},
+        {"instruction": "Divide between small cups, let the steam go, then chill in the fridge.", "duration_seconds": 7200},
+        {"instruction": "Dust with the cinnamon and serve cold."}
+      ]
+    }
+  ]
+}

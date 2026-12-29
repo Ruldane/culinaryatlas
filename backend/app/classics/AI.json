@@ -1,0 +1,69 @@
+{
+  "country": "AI",
+  "imports": [],
+  "recipes": [
+    {
+      "title": "Grilled Anguilla crayfish with lime butter",
+      "wikipedia": "Spiny lobster",
+      "pictured": false,
+      "description": "In Anguilla crayfish means a small, sweet spiny lobster, split and grilled over charcoal on the beach. Take it off the fire as soon as the flesh turns white: a minute too long makes it tough.",
+      "servings": 4, "prep_minutes": 20, "cook_minutes": 15, "total_minutes": 35,
+      "difficulty": "easy",
+      "countries": ["AI"],
+      "terms": [{"kind": "specialty", "name": "Grill"}],
+      "ingredients": [
+        {"name": "small spiny lobsters", "ingredient": "Lobster", "quantity": "4", "note": "about 400 g each, halved lengthwise and cleaned; or lobster tails or langoustines"},
+        {"name": "butter", "ingredient": "Butter", "quantity": "120", "unit": "g", "note": "soft"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "4", "unit": "clove", "note": "crushed"},
+        {"name": "limes", "ingredient": "Lime", "quantity": "2"},
+        {"name": "fresh thyme", "ingredient": "Thyme", "quantity": "3", "unit": "sprig", "note": "leaves only"},
+        {"name": "flat-leaf parsley", "ingredient": "Parsley", "quantity": "3", "unit": "tbsp", "note": "finely chopped"},
+        {"name": "hot pepper sauce", "ingredient": "Hot sauce", "quantity": "1", "unit": "tsp"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "0.75", "unit": "tsp"},
+        {"name": "vegetable oil", "ingredient": "Vegetable oil", "quantity": "1", "unit": "tbsp"}
+      ],
+      "steps": [
+        {"instruction": "Ask the fish shop to split and clean the lobsters, and keep them on ice in the fridge until you cook."},
+        {"instruction": "Mix the butter with the garlic, the zest and juice of 1 lime, the thyme, parsley, pepper sauce and half of the salt. Melt half of this butter in a small pan."},
+        {"instruction": "Heat a grill to medium-high. Brush the lobster flesh with the oil and sprinkle it with the rest of the salt."},
+        {"instruction": "Lay the lobsters on the grill with the flesh down for 2 minutes, until they have light grill marks.", "duration_seconds": 120},
+        {"instruction": "Turn them onto the shell and brush them with the melted butter. Grill until the flesh is white, firm and 63 °C in the center.", "duration_seconds": 360},
+        {"instruction": "Put the rest of the soft butter on the hot flesh and serve with the other lime in wedges."}
+      ]
+    },
+    {
+      "title": "Pigeon pea soup with dumplings",
+      "wikipedia": "Anguillian cuisine",
+      "pictured": false,
+      "description": "Pigeon peas are the everyday pea of Anguilla. This thick soup cooks them with smoked meat, pumpkin, sweet potato and chewy little dumplings. It gets thicker as it stands.",
+      "servings": 6, "prep_minutes": 30, "cook_minutes": 90, "total_minutes": 600,
+      "difficulty": "easy",
+      "countries": ["AI", "VC"],
+      "terms": [{"kind": "specialty", "name": "Soup"}],
+      "ingredients": [
+        {"name": "dried pigeon peas", "ingredient": "Pigeon pea", "quantity": "400", "unit": "g", "note": "or 800 g canned, added with the vegetables"},
+        {"name": "smoked ham hock", "ingredient": "Smoked ham", "quantity": "600", "unit": "g"},
+        {"name": "onion", "ingredient": "Onion", "quantity": "1", "note": "chopped"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "4", "unit": "clove", "note": "crushed"},
+        {"name": "celery stalk", "ingredient": "Celery", "quantity": "1", "note": "chopped"},
+        {"name": "fresh thyme", "ingredient": "Thyme", "quantity": "5", "unit": "sprig"},
+        {"name": "pumpkin", "ingredient": "Pumpkin", "quantity": "400", "unit": "g", "note": "in 3 cm cubes"},
+        {"name": "sweet potato", "ingredient": "Sweet potato", "quantity": "400", "unit": "g", "note": "in 3 cm cubes"},
+        {"name": "plain flour", "ingredient": "Flour", "quantity": "150", "unit": "g"},
+        {"name": "fine cornmeal", "ingredient": "Cornmeal", "quantity": "50", "unit": "g"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1.5", "unit": "tsp"},
+        {"name": "butter", "ingredient": "Butter", "quantity": "20", "unit": "g"},
+        {"name": "Scotch bonnet chili", "ingredient": "Scotch bonnet chili", "quantity": "1", "note": "whole"}
+      ],
+      "steps": [
+        {"instruction": "Soak the pigeon peas overnight in plenty of cold water, then drain them.", "duration_seconds": 28800},
+        {"instruction": "Cover the peas and ham hock with 2.5 liters of fresh water. Boil hard for 10 minutes and skim off the foam.", "duration_seconds": 600},
+        {"instruction": "Add the onion, garlic, celery and thyme. Simmer until the peas are nearly soft.", "duration_seconds": 3000},
+        {"instruction": "Mix the flour, cornmeal and half a teaspoon of salt, rub in the butter, and knead with about 100 ml of water to a firm dough. Roll small finger shapes."},
+        {"instruction": "Add the pumpkin, sweet potato, whole chili and dumplings. Simmer until the dumplings are firm to the center and some of the pumpkin melts into the soup.", "duration_seconds": 1500},
+        {"instruction": "Lift out the hock, pull the meat off the bone, and return the meat to the pot. Remove the chili and thyme stalks."},
+        {"instruction": "Add the last teaspoon of salt little by little, tasting first, because the ham is salty."}
+      ]
+    }
+  ]
+}

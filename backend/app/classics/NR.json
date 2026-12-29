@@ -1,0 +1,70 @@
+{
+  "country": "NR",
+  "imports": [],
+  "recipes": [
+    {
+      "title": "Banana and coconut Christmas cake",
+      "wikipedia": "Nauruan cuisine", "pictured": false,
+      "description": "A moist, dark-edged cake of ripe bananas and coconut for the Christmas table. The blacker the bananas, the better the cake.",
+      "servings": 12,
+      "prep_minutes": 20,
+      "cook_minutes": 55,
+      "total_minutes": 105,
+      "difficulty": "easy",
+      "countries": ["NR"],
+      "terms": [{"kind": "specialty", "name": "Dessert"}],
+      "ingredients": [
+        {"name": "very ripe bananas", "ingredient": "Banana", "quantity": "450", "unit": "g", "note": "weighed after peeling"},
+        {"name": "butter", "ingredient": "Butter", "quantity": "120", "unit": "g", "note": "soft, plus a little for the tin"},
+        {"name": "brown sugar", "ingredient": "Brown sugar", "quantity": "180", "unit": "g"},
+        {"name": "eggs", "ingredient": "Egg", "quantity": "2"},
+        {"name": "coconut milk", "ingredient": "Coconut milk", "quantity": "100", "unit": "ml"},
+        {"name": "all-purpose flour", "ingredient": "Flour", "quantity": "260", "unit": "g"},
+        {"name": "baking powder", "ingredient": "Baking powder", "quantity": "2", "unit": "tsp"},
+        {"name": "baking soda", "ingredient": "Baking soda", "quantity": "0.5", "unit": "tsp"},
+        {"name": "ground cinnamon", "ingredient": "Cinnamon", "quantity": "1", "unit": "tsp"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "0.25", "unit": "tsp"},
+        {"name": "unsweetened dried coconut", "ingredient": "Coconut", "quantity": "100", "unit": "g", "note": "grated"},
+        {"name": "raisins", "ingredient": "Raisin", "quantity": "80", "unit": "g"}
+      ],
+      "steps": [
+        {"instruction": "Heat the oven to 175 °C and butter a round 23 cm tin."},
+        {"instruction": "Beat the butter and brown sugar until pale, then beat in the eggs one at a time."},
+        {"instruction": "Mash the bananas and stir them in with the coconut milk."},
+        {"instruction": "Fold in the flour, baking powder, baking soda, cinnamon and salt, then the raisins and most of the coconut."},
+        {"instruction": "Spread the batter in the tin and scatter the rest of the coconut on top."},
+        {"instruction": "Bake until a skewer comes out clean. Cover with foil if the top gets too dark.", "duration_seconds": 3300},
+        {"instruction": "Cool in the tin before you turn it out.", "duration_seconds": 1800}
+      ]
+    },
+    {
+      "title": "Coconut mousse",
+      "wikipedia": "Nauruan cuisine", "pictured": false,
+      "description": "A light, cold coconut cream set with a little gelatin, served in small glasses. Let the coconut milk cool well before the whipped cream goes in.",
+      "servings": 6,
+      "prep_minutes": 25,
+      "cook_minutes": 5,
+      "total_minutes": 270,
+      "difficulty": "medium",
+      "countries": ["NR"],
+      "terms": [{"kind": "specialty", "name": "Dessert"}],
+      "ingredients": [
+        {"name": "coconut milk", "ingredient": "Coconut milk", "quantity": "400", "unit": "ml"},
+        {"name": "sugar", "ingredient": "Sugar", "quantity": "90", "unit": "g"},
+        {"name": "powdered gelatin", "ingredient": "Gelatin", "quantity": "8", "unit": "g"},
+        {"name": "cold water", "ingredient": "Water", "quantity": "3", "unit": "tbsp"},
+        {"name": "lime juice", "ingredient": "Lime", "quantity": "1", "unit": "tbsp"},
+        {"name": "heavy cream", "ingredient": "Cream", "quantity": "250", "unit": "ml", "note": "cold"},
+        {"name": "unsweetened dried coconut", "ingredient": "Coconut", "quantity": "40", "unit": "g", "note": "toasted"}
+      ],
+      "steps": [
+        {"instruction": "Sprinkle the gelatin over the cold water and let it swell.", "duration_seconds": 300},
+        {"instruction": "Warm the coconut milk and sugar until the sugar melts and the milk steams, without boiling."},
+        {"instruction": "Take off the heat, stir in the gelatin until it has dissolved, and add the lime juice."},
+        {"instruction": "Cool in the fridge, stirring now and then, until it starts to thicken like egg white.", "duration_seconds": 1500},
+        {"instruction": "Whip the cream until soft and fold it in gently in two parts."},
+        {"instruction": "Pour into 6 glasses and chill until set. Scatter the toasted coconut on top just before serving.", "duration_seconds": 14400}
+      ]
+    }
+  ]
+}

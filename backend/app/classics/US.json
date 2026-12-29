@@ -1,0 +1,164 @@
+{
+  "country": "US",
+  "imports": [
+    "Cookbook:New England Clam Chowder"
+  ],
+  "recipes": [
+    {
+      "title": "Chicken and sausage gumbo",
+      "wikipedia": "Gumbo",
+      "description": "A dark, smoky Louisiana stew of chicken, andouille and the trio of onion, celery and green pepper, poured over rice. The roux gives all the depth: stir it without a break until it has the color of chocolate.",
+      "servings": 6, "prep_minutes": 30, "cook_minutes": 120, "total_minutes": 150,
+      "difficulty": "medium",
+      "countries": ["US"],
+      "terms": [{"kind": "region", "name": "Louisiana", "country": "US"}, {"kind": "specialty", "name": "Stew"}],
+      "ingredients": [
+        {"name": "vegetable oil", "ingredient": "Vegetable oil", "quantity": "120", "unit": "ml"},
+        {"name": "wheat flour", "ingredient": "Flour", "quantity": "120", "unit": "g"},
+        {"name": "onions", "ingredient": "Onion", "quantity": "2", "note": "chopped"},
+        {"name": "green bell pepper", "ingredient": "Bell pepper", "quantity": "1", "note": "chopped"},
+        {"name": "celery stalks", "ingredient": "Celery", "quantity": "3", "note": "chopped"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "4", "unit": "clove", "note": "chopped"},
+        {"name": "andouille sausage", "ingredient": "Sausage", "quantity": "350", "unit": "g", "note": "sliced, or another smoked pork sausage"},
+        {"name": "chicken stock", "ingredient": "Chicken stock", "quantity": "2", "unit": "l", "note": "at room temperature"},
+        {"name": "bone-in chicken thighs", "ingredient": "Chicken", "quantity": "1", "unit": "kg", "note": "without skin"},
+        {"name": "bay leaves", "ingredient": "Bay leaf", "quantity": "2"},
+        {"name": "dried thyme", "ingredient": "Thyme", "quantity": "1", "unit": "tsp"},
+        {"name": "cayenne pepper", "ingredient": "Cayenne pepper", "quantity": "0.5", "unit": "tsp"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1.5", "unit": "tsp"},
+        {"name": "long-grain rice", "ingredient": "Rice", "quantity": "350", "unit": "g"},
+        {"name": "spring onions", "ingredient": "Spring onion", "quantity": "4", "note": "sliced"}
+      ],
+      "steps": [
+        {"instruction": "Heat the vegetable oil in a heavy pot over medium-low heat and stir in the flour. Keep stirring, into the corners too, until this roux is as brown as milk chocolate. Start again if you see black specks.", "duration_seconds": 1500},
+        {"instruction": "Add the onions, bell pepper and celery at once, which stops the roux from burning. Stir until they soften, then add the garlic for one minute.", "duration_seconds": 480},
+        {"instruction": "Add the sausage, then pour in the chicken stock little by little, stirring, so that no lumps form."},
+        {"instruction": "Add the chicken thighs, bay leaves, thyme, cayenne and salt. Bring to a boil, then simmer half covered and skim off the fat that rises.", "duration_seconds": 3600},
+        {"instruction": "Lift out the chicken. It must read 74 °C in the center and come off the bone easily, and the sausage must have reached 71 °C in the center."},
+        {"instruction": "Pull the meat into pieces, throw the bones away and put the chicken back in the pot. Simmer until the gumbo coats a spoon lightly.", "duration_seconds": 1200},
+        {"instruction": "Meanwhile, cook the rice in salted water until tender and drain it.", "duration_seconds": 1080},
+        {"instruction": "Take out the bay leaves, taste for salt, and ladle the gumbo over a scoop of rice. Scatter the spring onions on top."}
+      ]
+    },
+    {
+      "title": "Texas chili con carne",
+      "wikipedia": "Chili con carne",
+      "description": "Cubes of beef simmered until soft in a thick red sauce of dried chiles and cumin, with no beans, as Texas likes it. Toast the chiles only until they smell sweet: burnt ones turn bitter.",
+      "servings": 6, "prep_minutes": 40, "cook_minutes": 170, "total_minutes": 210,
+      "difficulty": "medium",
+      "countries": ["US"],
+      "terms": [{"kind": "region", "name": "Texas", "country": "US"}, {"kind": "specialty", "name": "Stew"}],
+      "ingredients": [
+        {"name": "dried ancho chiles", "ingredient": "Chile pepper", "quantity": "5", "note": "stems and seeds removed"},
+        {"name": "dried guajillo chiles", "ingredient": "Chile pepper", "quantity": "4", "note": "stems and seeds removed"},
+        {"name": "beef stock", "ingredient": "Beef stock", "quantity": "1", "unit": "l"},
+        {"name": "beef chuck", "ingredient": "Beef", "quantity": "1.4", "unit": "kg", "note": "in 2 cm cubes"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "2", "unit": "tsp"},
+        {"name": "vegetable oil", "ingredient": "Vegetable oil", "quantity": "3", "unit": "tbsp"},
+        {"name": "onions", "ingredient": "Onion", "quantity": "2", "note": "chopped"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "6", "unit": "clove", "note": "chopped"},
+        {"name": "ground cumin", "ingredient": "Cumin", "quantity": "1.5", "unit": "tbsp"},
+        {"name": "dried oregano", "ingredient": "Oregano", "quantity": "2", "unit": "tsp"},
+        {"name": "masa harina", "ingredient": "Corn flour", "quantity": "2", "unit": "tbsp", "note": "or fine cornmeal"},
+        {"name": "brown sugar", "ingredient": "Sugar", "quantity": "1", "unit": "tbsp"},
+        {"name": "lime", "ingredient": "Lime", "quantity": "1", "note": "juiced"}
+      ],
+      "steps": [
+        {"instruction": "Toast the ancho and guajillo chiles in a dry pan, a few seconds on each side, until they are fragrant and supple."},
+        {"instruction": "Cover them with 500 ml of the beef stock, brought to a boil, and let them soften. Blend until completely smooth.", "duration_seconds": 1200},
+        {"instruction": "Season the beef with the salt. Heat the vegetable oil in a heavy pot and brown the beef in three batches, so that it sears and does not steam.", "duration_seconds": 900},
+        {"instruction": "Soften the onions in the same pot, then stir in the garlic, cumin and oregano for one minute.", "duration_seconds": 420},
+        {"instruction": "Return the beef, add the chile purée and the rest of the stock, and scrape the bottom. Bring to a boil, then cover and simmer very gently until the beef is easy to crush with a fork.", "duration_seconds": 7200},
+        {"instruction": "Mix the masa harina with 4 tablespoons of cold water and stir it in with the brown sugar. Simmer uncovered until the sauce is thick and shiny.", "duration_seconds": 900},
+        {"instruction": "Add the lime juice, taste for salt and serve."}
+      ]
+    },
+    {
+      "title": "Cheeseburger",
+      "wikipedia": "Cheeseburger",
+      "description": "A seared beef patty under melted cheese in a soft toasted bun, with crisp pickles and lettuce. Handle the meat as little as you can, because pressed meat turns dense.",
+      "servings": 4, "prep_minutes": 20, "cook_minutes": 12, "total_minutes": 32,
+      "difficulty": "easy",
+      "countries": ["US"],
+      "terms": [{"kind": "specialty", "name": "Grill"}],
+      "ingredients": [
+        {"name": "ground beef", "ingredient": "Beef", "quantity": "640", "unit": "g", "note": "with 20% fat, very cold"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1", "unit": "tsp"},
+        {"name": "black pepper", "ingredient": "Black pepper", "quantity": "0.5", "unit": "tsp"},
+        {"name": "vegetable oil", "ingredient": "Vegetable oil", "quantity": "1", "unit": "tbsp"},
+        {"name": "American cheese or mild cheddar", "ingredient": "Cheese", "quantity": "4", "unit": "slice"},
+        {"name": "burger buns", "ingredient": "Bread", "quantity": "4", "note": "split"},
+        {"name": "butter", "ingredient": "Butter", "quantity": "20", "unit": "g", "note": "soft"},
+        {"name": "mayonnaise", "ingredient": "Mayonnaise", "quantity": "2", "unit": "tbsp"},
+        {"name": "ketchup", "ingredient": "Ketchup", "quantity": "2", "unit": "tbsp"},
+        {"name": "yellow mustard", "ingredient": "Mustard", "quantity": "1", "unit": "tbsp"},
+        {"name": "lettuce leaves", "ingredient": "Lettuce", "quantity": "4"},
+        {"name": "tomato", "ingredient": "Tomato", "quantity": "1", "note": "sliced"},
+        {"name": "red onion", "ingredient": "Onion", "quantity": "0.5", "note": "sliced thin"},
+        {"name": "pickled cucumber slices", "ingredient": "Pickled cucumber", "quantity": "12"}
+      ],
+      "steps": [
+        {"instruction": "Divide the beef into 4 loose balls and flatten them to patties 2 cm thick and a little wider than the buns. Press a shallow hollow in the middle, so that they stay flat. Wash your hands."},
+        {"instruction": "Spread the butter on the cut sides of the buns and toast them in a hot pan until golden. Set them aside.", "duration_seconds": 90},
+        {"instruction": "Season the patties with the salt and pepper just before cooking. Heat the vegetable oil in the pan until it shimmers and sear the patties without moving them.", "duration_seconds": 240},
+        {"instruction": "Turn them over, lay a slice of cheese on each one and cook until the cheese melts and the meat reads 71 °C in the center.", "duration_seconds": 240},
+        {"instruction": "Stir the mayonnaise, ketchup and mustard together and spread this sauce on the buns."},
+        {"instruction": "Stack the lettuce, tomato, patty, onion and pickled cucumber in the buns and serve at once."}
+      ]
+    },
+    {
+      "title": "Skillet buttermilk cornbread",
+      "wikipedia": "Cornbread",
+      "description": "A Southern cornbread with a coarse, savory crumb and a dark crust, made without flour or sugar. The skillet must be so hot that the batter sizzles when it goes in.",
+      "servings": 8, "prep_minutes": 10, "cook_minutes": 25, "total_minutes": 45,
+      "difficulty": "easy",
+      "countries": ["US"],
+      "terms": [{"kind": "region", "name": "Southern United States", "country": "US"}, {"kind": "specialty", "name": "Bread"}],
+      "ingredients": [
+        {"name": "cornmeal", "ingredient": "Cornmeal", "quantity": "280", "unit": "g", "note": "medium grind"},
+        {"name": "baking powder", "ingredient": "Baking powder", "quantity": "2", "unit": "tsp"},
+        {"name": "baking soda", "ingredient": "Baking soda", "quantity": "0.5", "unit": "tsp"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1", "unit": "tsp"},
+        {"name": "eggs", "ingredient": "Egg", "quantity": "2"},
+        {"name": "buttermilk", "ingredient": "Buttermilk", "quantity": "400", "unit": "ml", "note": "or 380 ml of milk with 2 tablespoons of lemon juice"},
+        {"name": "butter", "ingredient": "Butter", "quantity": "60", "unit": "g"}
+      ],
+      "steps": [
+        {"instruction": "Put a 25 cm cast-iron skillet in the oven and heat both to 220 °C."},
+        {"instruction": "Mix the cornmeal, baking powder, baking soda and salt in a bowl."},
+        {"instruction": "Whisk the eggs with the buttermilk, pour them over the cornmeal and stir until just combined. The batter should be easy to pour."},
+        {"instruction": "Put the butter in the hot skillet and swirl until it foams. Pour most of it into the batter, stir, and scrape the batter into the skillet at once."},
+        {"instruction": "Bake until the edges are dark gold and a skewer comes out dry.", "duration_seconds": 1320},
+        {"instruction": "Leave it in the skillet for 10 minutes, then cut it into wedges and eat it warm.", "duration_seconds": 600}
+      ]
+    },
+    {
+      "title": "Key lime pie",
+      "wikipedia": "Key lime pie",
+      "description": "The pie of the Florida Keys: a sharp, silky lime filling of egg yolks and condensed milk in a crumb crust. Chill it well, because it only cuts cleanly when it is cold.",
+      "servings": 8, "prep_minutes": 25, "cook_minutes": 27, "total_minutes": 260,
+      "difficulty": "easy",
+      "countries": ["US"],
+      "terms": [{"kind": "region", "name": "Florida", "country": "US"}, {"kind": "specialty", "name": "Pie"}, {"kind": "specialty", "name": "Dessert"}],
+      "ingredients": [
+        {"name": "graham crackers", "ingredient": "Biscuit", "quantity": "180", "unit": "g", "note": "or digestive biscuits"},
+        {"name": "sugar", "ingredient": "Sugar", "quantity": "2", "unit": "tbsp"},
+        {"name": "butter", "ingredient": "Butter", "quantity": "85", "unit": "g", "note": "melted"},
+        {"name": "egg yolks", "ingredient": "Egg", "quantity": "4"},
+        {"name": "sweetened condensed milk", "ingredient": "Condensed milk", "quantity": "400", "unit": "g"},
+        {"name": "Key lime juice", "ingredient": "Lime", "quantity": "120", "unit": "ml", "note": "freshly pressed, or juice of ordinary limes"},
+        {"name": "lime zest", "ingredient": "Lime", "quantity": "2", "unit": "tsp", "note": "finely grated"},
+        {"name": "whipping cream", "ingredient": "Cream", "quantity": "200", "unit": "ml", "note": "very cold"},
+        {"name": "icing sugar", "ingredient": "Icing sugar", "quantity": "2", "unit": "tbsp"}
+      ],
+      "steps": [
+        {"instruction": "Heat the oven to 175 °C. Crush the graham crackers to fine crumbs and mix them with the sugar and butter."},
+        {"instruction": "Press the crumbs firmly over the bottom and sides of a 23 cm pie dish and bake until lightly browned.", "duration_seconds": 600},
+        {"instruction": "Whisk the egg yolks with the lime zest until they turn pale. Beat in the condensed milk, then the lime juice. The mixture thickens by itself."},
+        {"instruction": "Pour the filling into the crust and bake until the edge is set, the middle still trembles a little and a thermometer reads 71 °C.", "duration_seconds": 1020},
+        {"instruction": "Cool for 45 minutes, then chill the pie until firm.", "duration_seconds": 9000},
+        {"instruction": "Whip the cream with the icing sugar to soft peaks and spread it over the pie. Keep what is left in the fridge."}
+      ]
+    }
+  ]
+}

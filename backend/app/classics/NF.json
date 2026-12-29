@@ -1,0 +1,34 @@
+{
+  "country": "NF",
+  "imports": [],
+  "recipes": [
+    {
+      "title": "Mudda, green banana dumplings in coconut milk",
+      "wikipedia": "Norfolk Island", "pictured": false,
+      "description": "Soft gray-green dumplings of grated green banana, boiled and then warmed in salted coconut milk. Use hard green bananas: ripe ones will not hold.",
+      "servings": 4,
+      "prep_minutes": 25,
+      "cook_minutes": 30,
+      "total_minutes": 55,
+      "difficulty": "easy",
+      "countries": ["NF", "PN"],
+      "terms": [{"kind": "specialty", "name": "Dumpling"}],
+      "ingredients": [
+        {"name": "hard green bananas", "ingredient": "Green banana", "quantity": "1", "unit": "kg", "note": "about 7; or green plantains"},
+        {"name": "all-purpose flour", "ingredient": "Flour", "quantity": "50", "unit": "g"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1", "unit": "tsp"},
+        {"name": "water", "ingredient": "Water", "quantity": "2", "unit": "l"},
+        {"name": "coconut milk", "ingredient": "Coconut milk", "quantity": "400", "unit": "ml"},
+        {"name": "scallions", "ingredient": "Scallion", "quantity": "2", "note": "sliced"}
+      ],
+      "steps": [
+        {"instruction": "Peel the green bananas under water with a knife, as the sap stains, and grate them finely."},
+        {"instruction": "Mix the bananas at once with the flour and half of the salt to a sticky dough."},
+        {"instruction": "Bring the water to a gentle boil. Drop in tablespoons of dough, a few at a time."},
+        {"instruction": "Simmer until the dumplings float and are firm all the way through. Cut one open to check, and lift them out.", "duration_seconds": 720},
+        {"instruction": "Heat the coconut milk with the rest of the salt in a wide pan, add the dumplings and simmer gently until the milk coats them.", "duration_seconds": 480},
+        {"instruction": "Scatter the scallions on top and serve hot."}
+      ]
+    }
+  ]
+}

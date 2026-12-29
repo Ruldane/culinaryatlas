@@ -1,0 +1,150 @@
+{
+  "country": "SA",
+  "imports": [],
+  "recipes": [
+    {
+      "title": "Kabsa, spiced rice with lamb",
+      "wikipedia": "Kabsa",
+      "description": "Basmati rice cooked in a lamb broth with tomato, dried lime and warm spices, with raisins and toasted almonds on top. The rice drinks the broth, so measure it.",
+      "servings": 6,
+      "prep_minutes": 30,
+      "cook_minutes": 130,
+      "total_minutes": 160,
+      "difficulty": "medium",
+      "countries": ["SA", "KW", "BH", "QA", "AE", "OM", "YE"],
+      "terms": [{"kind": "specialty", "name": "Rice"}],
+      "ingredients": [
+        {"name": "lamb shoulder on the bone", "ingredient": "Lamb", "quantity": "1.4", "unit": "kg", "note": "in large pieces"},
+        {"name": "basmati rice", "ingredient": "Basmati rice", "quantity": "500", "unit": "g"},
+        {"name": "ghee", "ingredient": "Ghee", "quantity": "3", "unit": "tbsp", "note": "or oil"},
+        {"name": "onions", "ingredient": "Onion", "quantity": "2", "note": "chopped"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "4", "unit": "clove", "note": "crushed"},
+        {"name": "tomatoes", "ingredient": "Tomato", "quantity": "3", "note": "chopped"},
+        {"name": "tomato paste", "ingredient": "Tomato paste", "quantity": "2", "unit": "tbsp"},
+        {"name": "dried limes", "ingredient": "Dried lime", "quantity": "2", "note": "pierced; or 3 wide strips of lemon zest"},
+        {"name": "cinnamon stick", "ingredient": "Cinnamon", "quantity": "1"},
+        {"name": "cardamom pods", "ingredient": "Cardamom", "quantity": "6", "note": "cracked"},
+        {"name": "whole cloves", "ingredient": "Clove", "quantity": "5"},
+        {"name": "ground coriander", "ingredient": "Coriander seed", "quantity": "2", "unit": "tsp"},
+        {"name": "ground cumin", "ingredient": "Cumin", "quantity": "1.5", "unit": "tsp"},
+        {"name": "black pepper", "ingredient": "Black pepper", "quantity": "1", "unit": "tsp"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "2.5", "unit": "tsp"},
+        {"name": "water", "ingredient": "Water", "quantity": "1.6", "unit": "l"},
+        {"name": "raisins", "ingredient": "Raisin", "quantity": "60", "unit": "g"},
+        {"name": "blanched almonds", "ingredient": "Almond", "quantity": "60", "unit": "g"}
+      ],
+      "steps": [
+        {"instruction": "Heat 2 tablespoons of the ghee in a heavy pot and brown the lamb on all sides, then add the onions and cook until golden, about 10 minutes."},
+        {"instruction": "Stir in the garlic, tomato paste, cinnamon, cardamom, cloves, coriander, cumin and pepper for 1 minute, then add the tomatoes, dried limes, salt and water."},
+        {"instruction": "Bring to a boil, cover and simmer gently until the lamb comes off the bone with a fork.", "duration_seconds": 6000},
+        {"instruction": "Meanwhile rinse the rice until the water runs clear, and soak it in cold water.", "duration_seconds": 1200},
+        {"instruction": "Lift the lamb onto a tray and brown it under a hot grill for 5 to 8 minutes. Measure the broth: you need 800 ml, so boil it down or add water."},
+        {"instruction": "Drain the rice, stir it into the 800 ml of boiling broth, cover and cook on the lowest heat until the liquid is gone.", "duration_seconds": 900},
+        {"instruction": "Take the pot off the heat and leave it covered.", "duration_seconds": 600},
+        {"instruction": "Fry the almonds in the last tablespoon of ghee until golden, add the raisins and stir until they swell. Fluff the rice, take out the limes and whole spices, and serve with the lamb, almonds and raisins on top."}
+      ]
+    },
+    {
+      "title": "Saleeg, creamy white rice with roast chicken",
+      "wikipedia": "Saleeg",
+      "description": "Short-grain rice cooked soft in chicken broth and milk, spread on a platter under a browned chicken. Mild and creamy, so serve something sharp and spicy beside it.",
+      "servings": 6,
+      "prep_minutes": 20,
+      "cook_minutes": 100,
+      "total_minutes": 120,
+      "difficulty": "medium",
+      "countries": ["SA"],
+      "terms": [{"kind": "region", "name": "Hejaz", "country": "SA"}, {"kind": "specialty", "name": "Rice"}],
+      "ingredients": [
+        {"name": "whole chicken", "ingredient": "Chicken", "quantity": "1.5", "unit": "kg"},
+        {"name": "water", "ingredient": "Water", "quantity": "2.2", "unit": "l"},
+        {"name": "onion", "ingredient": "Onion", "quantity": "1", "note": "halved"},
+        {"name": "cardamom pods", "ingredient": "Cardamom", "quantity": "6", "note": "cracked"},
+        {"name": "cinnamon stick", "ingredient": "Cinnamon", "quantity": "1"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "2.5", "unit": "tsp"},
+        {"name": "short-grain rice", "ingredient": "Short-grain rice", "quantity": "400", "unit": "g", "note": "Egyptian, Calrose or risotto rice"},
+        {"name": "whole milk", "ingredient": "Milk", "quantity": "500", "unit": "ml"},
+        {"name": "butter", "ingredient": "Butter", "quantity": "60", "unit": "g"},
+        {"name": "ground white pepper", "ingredient": "White pepper", "quantity": "0.5", "unit": "tsp"},
+        {"name": "lemon", "ingredient": "Lemon", "quantity": "1", "note": "in wedges, to serve"}
+      ],
+      "steps": [
+        {"instruction": "Put the chicken, water, onion, cardamom, cinnamon and salt in a pot. Bring to a boil, skim, and simmer covered until the chicken is tender and reads 74 °C in the center of the thigh.", "duration_seconds": 3000},
+        {"instruction": "Heat the oven to 220 °C. Move the chicken to a roasting tin, rub it with half of the butter and strain the broth."},
+        {"instruction": "Roast the chicken until the skin is brown.", "duration_seconds": 1200},
+        {"instruction": "Rinse the rice. Bring 1.4 l of the broth to a boil, add the rice and simmer uncovered, stirring now and then, until most of the broth is absorbed.", "duration_seconds": 1200},
+        {"instruction": "Add the milk and white pepper and cook on low heat, stirring often, until the rice is soft and flows slowly like a thick porridge. Add a little more broth if it gets stiff.", "duration_seconds": 900},
+        {"instruction": "Stir in the rest of the butter and taste for salt."},
+        {"instruction": "Spread the rice on a wide platter, put the chicken on top and serve at once with the lemon wedges."}
+      ]
+    },
+    {
+      "title": "Tharid, bread soaked in beef and vegetable stew",
+      "wikipedia": "Tharid",
+      "description": "Torn flatbread under a loose beef stew with pumpkin and zucchini. The bread turns soft and takes up all the broth, so bring it to the table right away.",
+      "servings": 6,
+      "prep_minutes": 25,
+      "cook_minutes": 125,
+      "total_minutes": 150,
+      "difficulty": "easy",
+      "countries": ["SA", "AE", "KW", "BH", "QA", "OM", "IQ"],
+      "terms": [{"kind": "specialty", "name": "Stew"}, {"kind": "specialty", "name": "Soup"}],
+      "ingredients": [
+        {"name": "stewing beef", "ingredient": "Beef", "quantity": "800", "unit": "g", "note": "in 4 cm pieces"},
+        {"name": "oil", "ingredient": "Vegetable oil", "quantity": "2", "unit": "tbsp"},
+        {"name": "onions", "ingredient": "Onion", "quantity": "2", "note": "chopped"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "4", "unit": "clove", "note": "crushed"},
+        {"name": "tomato paste", "ingredient": "Tomato paste", "quantity": "2", "unit": "tbsp"},
+        {"name": "tomatoes", "ingredient": "Tomato", "quantity": "2", "note": "chopped"},
+        {"name": "ground coriander", "ingredient": "Coriander seed", "quantity": "2", "unit": "tsp"},
+        {"name": "ground cumin", "ingredient": "Cumin", "quantity": "1", "unit": "tsp"},
+        {"name": "ground turmeric", "ingredient": "Turmeric", "quantity": "0.5", "unit": "tsp"},
+        {"name": "black pepper", "ingredient": "Black pepper", "quantity": "1", "unit": "tsp"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "2", "unit": "tsp"},
+        {"name": "water", "ingredient": "Water", "quantity": "1.5", "unit": "l"},
+        {"name": "carrots", "ingredient": "Carrot", "quantity": "3", "note": "in thick pieces"},
+        {"name": "potatoes", "ingredient": "Potato", "quantity": "2", "note": "quartered"},
+        {"name": "pumpkin", "ingredient": "Pumpkin", "quantity": "300", "unit": "g", "note": "in large cubes"},
+        {"name": "zucchini", "ingredient": "Zucchini", "quantity": "2", "note": "in thick pieces"},
+        {"name": "thin flatbread", "ingredient": "Flatbread", "quantity": "300", "unit": "g", "note": "markook, saj or lavash"}
+      ],
+      "steps": [
+        {"instruction": "Heat the oil in a large pot and brown the beef in two batches. Take it out."},
+        {"instruction": "Cook the onions in the same pot until golden, then stir in the garlic, tomato paste, coriander, cumin, turmeric and pepper for 1 minute."},
+        {"instruction": "Put the beef back with the tomatoes, salt and water. Bring to a boil, cover and simmer until the beef is almost tender.", "duration_seconds": 4800},
+        {"instruction": "Add the carrots and potatoes and simmer.", "duration_seconds": 900},
+        {"instruction": "Add the pumpkin and zucchini and simmer until all the vegetables are soft and the beef breaks with a spoon. The stew must stay soupy: add hot water if needed.", "duration_seconds": 900},
+        {"instruction": "Tear the flatbread into bite-size pieces and lay them in a deep platter."},
+        {"instruction": "Ladle the hot broth over the bread until it is soaked, then add the beef and vegetables on top and serve at once."}
+      ]
+    },
+    {
+      "title": "Hininy, warm dates with brown bread and ghee",
+      "wikipedia": "Hininy",
+      "description": "A winter sweet of dates mashed with crumbled brown flatbread, ghee, cardamom and saffron. Eat it warm with a spoon, in small bowls.",
+      "servings": 6,
+      "prep_minutes": 15,
+      "cook_minutes": 15,
+      "total_minutes": 30,
+      "difficulty": "easy",
+      "countries": ["SA"],
+      "terms": [{"kind": "region", "name": "Najd", "country": "SA"}, {"kind": "specialty", "name": "Dessert"}],
+      "ingredients": [
+        {"name": "whole-wheat flatbread", "ingredient": "Whole-wheat flatbread", "quantity": "300", "unit": "g", "note": "plain, one day old"},
+        {"name": "soft dates", "ingredient": "Date", "quantity": "350", "unit": "g", "note": "pitted and chopped"},
+        {"name": "hot water", "ingredient": "Water", "quantity": "150", "unit": "ml"},
+        {"name": "ghee", "ingredient": "Ghee", "quantity": "70", "unit": "g"},
+        {"name": "ground cardamom", "ingredient": "Cardamom", "quantity": "1", "unit": "tsp"},
+        {"name": "saffron", "ingredient": "Saffron", "text": "1 pinch"},
+        {"name": "salt", "ingredient": "Salt", "text": "A pinch of salt"}
+      ],
+      "steps": [
+        {"instruction": "Tear the flatbread into pieces and pulse it in a food processor until it looks like coarse crumbs."},
+        {"instruction": "Crush the saffron and leave it in 2 tablespoons of the hot water while you prepare the dates."},
+        {"instruction": "Put the dates and the rest of the water in a wide pan over low heat and mash with a wooden spoon until you have a thick paste.", "duration_seconds": 360},
+        {"instruction": "Add the bread crumbs, 50 g of the ghee, the cardamom, the saffron water and the salt. Stir over low heat until the mixture is hot, even and pulls away from the pan.", "duration_seconds": 360},
+        {"instruction": "Spoon it into small bowls, melt the rest of the ghee and pour it on top. Serve warm."}
+      ]
+    }
+  ]
+}

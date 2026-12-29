@@ -1,0 +1,112 @@
+{
+  "country": "LB",
+  "imports": ["Cookbook:Tabbouleh II"],
+  "recipes": [
+    {
+      "title": "Kibbeh bil sanieh, baked lamb and bulgur",
+      "wikipedia": "Kibbeh",
+      "description": "Two thin layers of lamb and bulgur around a filling of onions and pine nuts, scored in diamonds and baked in olive oil. Good hot or cold, with yogurt.",
+      "servings": 8,
+      "prep_minutes": 45,
+      "cook_minutes": 50,
+      "total_minutes": 110,
+      "difficulty": "medium",
+      "countries": ["LB", "SY"],
+      "terms": [],
+      "ingredients": [
+        {"name": "fine bulgur", "ingredient": "Bulgur", "quantity": "250", "unit": "g", "section": "For the shell"},
+        {"name": "lean ground lamb", "ingredient": "Lamb", "quantity": "600", "unit": "g", "note": "or beef, very cold", "section": "For the shell"},
+        {"name": "onion", "ingredient": "Onion", "quantity": "1", "note": "quartered", "section": "For the shell"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "2", "unit": "tsp", "section": "For the shell"},
+        {"name": "ground allspice", "ingredient": "Allspice", "quantity": "1", "unit": "tsp", "section": "For the shell"},
+        {"name": "ground cinnamon", "ingredient": "Cinnamon", "quantity": "0.5", "unit": "tsp", "section": "For the shell"},
+        {"name": "black pepper", "ingredient": "Black pepper", "quantity": "0.5", "unit": "tsp", "section": "For the shell"},
+        {"name": "ice water", "ingredient": "Water", "quantity": "80", "unit": "ml", "section": "For the shell"},
+        {"name": "olive oil", "ingredient": "Olive oil", "quantity": "2", "unit": "tbsp", "section": "For the filling"},
+        {"name": "onions", "ingredient": "Onion", "quantity": "2", "note": "finely chopped", "section": "For the filling"},
+        {"name": "ground lamb", "ingredient": "Lamb", "quantity": "300", "unit": "g", "section": "For the filling"},
+        {"name": "pine nuts", "ingredient": "Pine nut", "quantity": "60", "unit": "g", "section": "For the filling"},
+        {"name": "ground allspice", "ingredient": "Allspice", "quantity": "1", "unit": "tsp", "section": "For the filling"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "0.5", "unit": "tsp", "section": "For the filling"},
+        {"name": "olive oil", "ingredient": "Olive oil", "quantity": "100", "unit": "ml", "section": "For the tin"}
+      ],
+      "steps": [
+        {"instruction": "Rinse the bulgur, drain it well and leave it to soften.", "duration_seconds": 900},
+        {"instruction": "For the shell, grind the quartered onion in a food processor with the salt, allspice, cinnamon and pepper. Add the lean lamb, the bulgur and the ice water and blend to a smooth paste. Keep it in the fridge."},
+        {"instruction": "For the filling, cook the chopped onions in the olive oil until soft. Add the ground lamb, allspice and salt and fry until no pink is left. Stir in the pine nuts and let it cool.", "duration_seconds": 720},
+        {"instruction": "Heat the oven to 190 °C and oil a round 30 cm baking tin with 2 tablespoons of the oil."},
+        {"instruction": "With wet hands press half of the paste over the bottom of the tin. Spread the filling on it, then cover with the rest of the paste, flattened piece by piece, and smooth it."},
+        {"instruction": "Cut the top into diamonds with a wet knife, run the knife around the edge and pour the rest of the olive oil over."},
+        {"instruction": "Bake until the top is brown and crisp at the edges and the center reads 71 °C.", "duration_seconds": 2700},
+        {"instruction": "Let it rest, then cut along the lines and serve.", "duration_seconds": 600}
+      ]
+    },
+    {
+      "title": "Manakish with za'atar",
+      "wikipedia": "Manakish",
+      "description": "Flatbread covered with thyme, sumac and sesame in olive oil, eaten hot for breakfast with tomatoes, mint and olives. Leave the center soft, so it can be folded.",
+      "servings": 6,
+      "prep_minutes": 30,
+      "cook_minutes": 24,
+      "total_minutes": 125,
+      "difficulty": "easy",
+      "countries": ["LB", "SY", "JO", "PS"],
+      "terms": [{"kind": "specialty", "name": "Bread"}],
+      "ingredients": [
+        {"name": "all-purpose flour", "ingredient": "Flour", "quantity": "500", "unit": "g"},
+        {"name": "instant yeast", "ingredient": "Yeast", "quantity": "7", "unit": "g"},
+        {"name": "sugar", "ingredient": "Sugar", "quantity": "1", "unit": "tsp"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1.5", "unit": "tsp"},
+        {"name": "lukewarm water", "ingredient": "Water", "quantity": "310", "unit": "ml"},
+        {"name": "olive oil", "ingredient": "Olive oil", "quantity": "2", "unit": "tbsp"},
+        {"name": "za'atar", "ingredient": "Za'atar", "quantity": "60", "unit": "g", "note": "the mix of dried thyme, sumac and sesame seeds", "section": "For the topping"},
+        {"name": "olive oil", "ingredient": "Olive oil", "quantity": "130", "unit": "ml", "section": "For the topping"},
+        {"name": "tomatoes", "ingredient": "Tomato", "quantity": "2", "note": "sliced", "section": "To serve"},
+        {"name": "mint", "ingredient": "Mint", "quantity": "1", "unit": "bunch", "section": "To serve"}
+      ],
+      "steps": [
+        {"instruction": "Mix the flour, yeast, sugar and salt, add the water and 2 tablespoons of olive oil, and knead for 8 minutes to a smooth, soft dough."},
+        {"instruction": "Cover and leave in a warm place until doubled.", "duration_seconds": 3600},
+        {"instruction": "Heat the oven to 250 °C with a heavy baking sheet inside. Stir the za'atar into the olive oil for the topping."},
+        {"instruction": "Divide the dough into 6 balls and let them rest under a cloth.", "duration_seconds": 900},
+        {"instruction": "Roll each ball into a round 20 cm wide, put it on baking paper and press the surface all over with your fingertips so it does not puff up."},
+        {"instruction": "Spread 2 tablespoons of the za'atar oil on each round, leaving a finger-wide border."},
+        {"instruction": "Bake two at a time on the hot sheet until the edges are golden and the center is still soft. Serve hot with the tomatoes and mint.", "duration_seconds": 480}
+      ]
+    },
+    {
+      "title": "Sfouf, turmeric semolina cake",
+      "wikipedia": "Sfouf",
+      "description": "A golden, eggless cake with turmeric and aniseed, dry enough to dip in tea. Tahini in the tin keeps it from sticking and gives a nutty edge.",
+      "servings": 24,
+      "prep_minutes": 15,
+      "cook_minutes": 35,
+      "total_minutes": 90,
+      "difficulty": "easy",
+      "countries": ["LB"],
+      "terms": [{"kind": "specialty", "name": "Dessert"}],
+      "ingredients": [
+        {"name": "fine semolina", "ingredient": "Semolina", "quantity": "350", "unit": "g"},
+        {"name": "all-purpose flour", "ingredient": "Flour", "quantity": "130", "unit": "g"},
+        {"name": "ground turmeric", "ingredient": "Turmeric", "quantity": "1", "unit": "tbsp"},
+        {"name": "baking powder", "ingredient": "Baking powder", "quantity": "2.5", "unit": "tsp"},
+        {"name": "ground aniseed", "ingredient": "Anise", "quantity": "1", "unit": "tsp"},
+        {"name": "salt", "ingredient": "Salt", "text": "1 pinch"},
+        {"name": "milk", "ingredient": "Milk", "quantity": "350", "unit": "ml"},
+        {"name": "sugar", "ingredient": "Sugar", "quantity": "280", "unit": "g"},
+        {"name": "vegetable oil", "ingredient": "Vegetable oil", "quantity": "180", "unit": "ml"},
+        {"name": "tahini", "ingredient": "Tahini", "quantity": "2", "unit": "tbsp", "note": "for the tin"},
+        {"name": "pine nuts", "ingredient": "Pine nut", "quantity": "30", "unit": "g"}
+      ],
+      "steps": [
+        {"instruction": "Heat the oven to 180 °C and spread the tahini over the bottom and sides of a 23 by 33 cm tin."},
+        {"instruction": "Mix the semolina, flour, turmeric, baking powder, aniseed and salt in a large bowl."},
+        {"instruction": "In another bowl stir the milk and sugar until the sugar dissolves, then add the oil."},
+        {"instruction": "Pour the liquid into the dry mix and stir until there are no lumps. The batter is thin."},
+        {"instruction": "Pour it into the tin and scatter the pine nuts over it."},
+        {"instruction": "Bake until the edges are brown and a skewer comes out clean.", "duration_seconds": 2100},
+        {"instruction": "Let the cake cool in the tin, then cut it into 24 squares or diamonds.", "duration_seconds": 2400}
+      ]
+    }
+  ]
+}

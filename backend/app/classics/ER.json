@@ -1,0 +1,134 @@
+{
+  "country": "ER",
+  "imports": [],
+  "recipes": [
+    {
+      "title": "Zigni, beef stew with berbere",
+      "wikipedia": "Zigni",
+      "description": "The red, spicy stew that Eritreans put in the middle of the injera. The onions cook first without any fat, for a long time, and give the sauce its body. Berbere varies a lot in heat: start with less.",
+      "servings": 4,
+      "prep_minutes": 25,
+      "cook_minutes": 160,
+      "total_minutes": 185,
+      "difficulty": "medium",
+      "countries": ["ER", "ET"],
+      "terms": [{"kind": "specialty", "name": "Stew"}],
+      "ingredients": [
+        {"name": "red onions", "ingredient": "Onion", "quantity": "700", "unit": "g", "note": "very finely chopped"},
+        {"name": "ghee", "ingredient": "Ghee", "quantity": "5", "unit": "tbsp", "note": "or Eritrean spiced butter (tesmi)"},
+        {"name": "berbere", "ingredient": "Berbere", "quantity": "4", "unit": "tbsp", "note": "or sweet paprika with chili, ginger and fenugreek"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "4", "unit": "clove", "note": "crushed"},
+        {"name": "fresh ginger", "ingredient": "Ginger", "quantity": "1", "unit": "tbsp", "note": "grated"},
+        {"name": "tomato paste", "ingredient": "Tomato paste", "quantity": "2", "unit": "tbsp"},
+        {"name": "chopped tomatoes", "ingredient": "Tomato", "quantity": "400", "unit": "g", "note": "canned"},
+        {"name": "beef chuck", "ingredient": "Beef", "quantity": "900", "unit": "g", "note": "in 3 cm cubes"},
+        {"name": "water", "ingredient": "Water", "quantity": "500", "unit": "ml", "note": "hot"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1.5", "unit": "tsp"},
+        {"name": "injera", "ingredient": "Injera", "quantity": "4", "note": "or soft flatbreads"}
+      ],
+      "steps": [
+        {"instruction": "Cook the red onions alone in a heavy pot over medium-low heat. Stir often, and add a spoonful of water when they catch, until they are soft and brown.", "duration_seconds": 1200},
+        {"instruction": "Add the ghee and the berbere. Fry gently until it smells toasted, and do not let it burn.", "duration_seconds": 300},
+        {"instruction": "Stir in the garlic, ginger, tomato paste and tomatoes. Cook until the fat rises.", "duration_seconds": 600},
+        {"instruction": "Add the beef and the salt, and turn the meat in the sauce for 5 minutes.", "duration_seconds": 300},
+        {"instruction": "Pour in the hot water, cover and simmer on low heat until the beef falls apart under a fork.", "duration_seconds": 6600},
+        {"instruction": "Take off the lid and reduce until the sauce is thick and dark.", "duration_seconds": 600},
+        {"instruction": "Spoon the stew over the injera and serve, with more injera to pick it up."}
+      ]
+    },
+    {
+      "title": "Himbasha, celebration bread with raisins and cardamom",
+      "wikipedia": "Himbasha",
+      "description": "A round, slightly sweet bread marked like a wheel, broken and shared at feasts and with coffee. The Eritrean one has raisins. Cut the pattern deep, because the dough closes again as it rises.",
+      "servings": 8,
+      "prep_minutes": 30,
+      "cook_minutes": 30,
+      "total_minutes": 165,
+      "difficulty": "easy",
+      "countries": ["ER", "ET"],
+      "terms": [{"kind": "specialty", "name": "Bread"}],
+      "ingredients": [
+        {"name": "wheat flour", "ingredient": "Flour", "quantity": "500", "unit": "g"},
+        {"name": "instant yeast", "ingredient": "Yeast", "quantity": "2", "unit": "tsp"},
+        {"name": "sugar", "ingredient": "Sugar", "quantity": "70", "unit": "g"},
+        {"name": "ground cardamom", "ingredient": "Cardamom", "quantity": "1.5", "unit": "tsp"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1", "unit": "tsp"},
+        {"name": "raisins", "ingredient": "Raisins", "quantity": "100", "unit": "g"},
+        {"name": "neutral oil", "ingredient": "Vegetable oil", "quantity": "60", "unit": "ml", "note": "plus a little for the pan"},
+        {"name": "water", "ingredient": "Water", "quantity": "260", "unit": "ml", "note": "lukewarm"},
+        {"name": "sesame seeds", "ingredient": "Sesame", "quantity": "1", "unit": "tbsp"}
+      ],
+      "steps": [
+        {"instruction": "Mix the flour, yeast, sugar, cardamom and salt. Add the oil and the water, and knead for 10 minutes until smooth and elastic.", "duration_seconds": 600},
+        {"instruction": "Work in the raisins. Cover the dough and let it rise until doubled.", "duration_seconds": 3600},
+        {"instruction": "Oil a round pan of 28 cm. Press the dough into it to an even thickness."},
+        {"instruction": "With a blunt knife, draw a small circle in the middle, spokes toward the edge, and short lines between them. Press almost to the bottom."},
+        {"instruction": "Sprinkle with the sesame seeds, cover and let the dough puff up.", "duration_seconds": 1500},
+        {"instruction": "Bake at 180 °C until golden brown, and until the bread sounds hollow when you tap the base.", "duration_seconds": 1800},
+        {"instruction": "Cool it for 15 minutes, then break it along the lines.", "duration_seconds": 900}
+      ]
+    },
+    {
+      "title": "Kitcha fit-fit, torn flatbread with spiced butter",
+      "wikipedia": "Fit-fit",
+      "description": "A quick breakfast: thin unleavened bread, torn small while hot and tossed in butter and berbere, with cool yogurt beside it. Tear it as soon as you can touch it, so that it drinks the butter.",
+      "servings": 4,
+      "prep_minutes": 15,
+      "cook_minutes": 20,
+      "total_minutes": 45,
+      "difficulty": "easy",
+      "countries": ["ER", "ET"],
+      "terms": [{"kind": "specialty", "name": "Bread"}],
+      "ingredients": [
+        {"name": "wheat flour", "ingredient": "Flour", "quantity": "300", "unit": "g", "note": "half of it whole wheat, if you like"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "0.75", "unit": "tsp"},
+        {"name": "water", "ingredient": "Water", "quantity": "190", "unit": "ml"},
+        {"name": "ghee", "ingredient": "Ghee", "quantity": "80", "unit": "g", "note": "or spiced butter"},
+        {"name": "berbere", "ingredient": "Berbere", "quantity": "1.5", "unit": "tbsp", "note": "or sweet paprika with a little chili"},
+        {"name": "plain yogurt", "ingredient": "Yogurt", "quantity": "200", "unit": "g"}
+      ],
+      "steps": [
+        {"instruction": "Mix the flour, salt and water into a firm dough. Knead for 5 minutes, cover and let it rest.", "duration_seconds": 600},
+        {"instruction": "Divide the dough in two. Roll each piece into a round about 5 mm thick."},
+        {"instruction": "Cook the rounds in a dry pan over medium heat, 5 minutes on each side, until they have brown spots and no raw dough in the middle.", "duration_seconds": 600},
+        {"instruction": "Tear the hot bread into pieces the size of a thumbnail."},
+        {"instruction": "Melt the ghee in the same pan on low heat. Stir in the berbere for 1 minute, without letting it darken.", "duration_seconds": 60},
+        {"instruction": "Toss the bread in the red butter until every piece is coated. Serve hot, with the yogurt in the middle."}
+      ]
+    },
+    {
+      "title": "Alicha, turmeric vegetables without chili",
+      "wikipedia": "Eritrean cuisine", "pictured": false,
+      "description": "The mild stew on an Eritrean platter: potatoes, carrots, green beans and peppers, yellow with turmeric. It calms the hot stews around it. Cut the vegetables large, so that they keep their shape.",
+      "servings": 4,
+      "prep_minutes": 20,
+      "cook_minutes": 40,
+      "total_minutes": 60,
+      "difficulty": "easy",
+      "countries": ["ER", "ET"],
+      "terms": [{"kind": "specialty", "name": "Stew"}],
+      "ingredients": [
+        {"name": "neutral oil", "ingredient": "Vegetable oil", "quantity": "4", "unit": "tbsp"},
+        {"name": "onions", "ingredient": "Onion", "quantity": "2", "note": "sliced"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "4", "unit": "clove", "note": "sliced"},
+        {"name": "fresh ginger", "ingredient": "Ginger", "quantity": "1", "unit": "tbsp", "note": "grated"},
+        {"name": "ground turmeric", "ingredient": "Turmeric", "quantity": "1.5", "unit": "tsp"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1.5", "unit": "tsp"},
+        {"name": "potatoes", "ingredient": "Potato", "quantity": "600", "unit": "g", "note": "peeled, in thick wedges"},
+        {"name": "carrots", "ingredient": "Carrot", "quantity": "3", "note": "in sticks"},
+        {"name": "water", "ingredient": "Water", "quantity": "350", "unit": "ml", "note": "hot"},
+        {"name": "green beans", "ingredient": "Green beans", "quantity": "300", "unit": "g", "note": "trimmed"},
+        {"name": "green peppers", "ingredient": "Green pepper", "quantity": "2", "note": "in wide strips"},
+        {"name": "ground black pepper", "ingredient": "Black pepper", "quantity": "0.5", "unit": "tsp"}
+      ],
+      "steps": [
+        {"instruction": "Heat the oil in a wide pot. Cook the onions until soft, without browning them.", "duration_seconds": 480},
+        {"instruction": "Add the garlic, ginger, turmeric and salt, and stir for 1 minute.", "duration_seconds": 60},
+        {"instruction": "Add the potatoes, carrots and hot water. Cover and cook over medium-low heat.", "duration_seconds": 720},
+        {"instruction": "Add the green beans and the green peppers. Cover again and cook until a knife slides into the potatoes.", "duration_seconds": 900},
+        {"instruction": "Take off the lid and let the last liquid turn into a thin yellow sauce.", "duration_seconds": 300},
+        {"instruction": "Season with the black pepper, stir gently and serve warm."}
+      ]
+    }
+  ]
+}

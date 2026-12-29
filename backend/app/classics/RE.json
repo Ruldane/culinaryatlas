@@ -1,0 +1,95 @@
+{
+  "country": "RE",
+  "imports": [],
+  "recipes": [
+    {
+      "title": "Rougail saucisses, sausages in tomato and ginger sauce",
+      "wikipedia": "Rougaille",
+      "description": "Pork sausages cooked in a thick tomato sauce with ginger, turmeric, thyme and chile, always served with rice. Boiling the sausages first takes out extra salt and fat.",
+      "servings": 4, "prep_minutes": 15, "cook_minutes": 55, "total_minutes": 70,
+      "difficulty": "easy",
+      "countries": ["RE", "MU"],
+      "terms": [{"kind": "specialty", "name": "Stew"}],
+      "ingredients": [
+        {"name": "pork sausages", "ingredient": "Pork sausage", "quantity": "700", "unit": "g", "note": "fresh or smoked, coarse and well seasoned"},
+        {"name": "vegetable oil", "ingredient": "Vegetable oil", "quantity": "2", "unit": "tbsp"},
+        {"name": "onions", "ingredient": "Onion", "quantity": "3", "note": "sliced"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "5", "unit": "clove", "note": "crushed"},
+        {"name": "fresh ginger", "ingredient": "Ginger", "quantity": "20", "unit": "g", "note": "grated"},
+        {"name": "ground turmeric", "ingredient": "Turmeric", "quantity": "1", "unit": "tsp"},
+        {"name": "thyme", "ingredient": "Thyme", "quantity": "3", "unit": "sprig"},
+        {"name": "tomatoes", "ingredient": "Tomato", "quantity": "6", "note": "ripe, chopped"},
+        {"name": "small hot chiles", "ingredient": "Chile pepper", "quantity": "2", "note": "chopped"},
+        {"name": "water", "ingredient": "Water", "quantity": "100", "unit": "ml"},
+        {"name": "salt", "ingredient": "Salt", "text": "Salt, to taste"}
+      ],
+      "steps": [
+        {"instruction": "Prick the sausages, cover them with cold water, bring to a boil and simmer. Throw the water away.", "duration_seconds": 900},
+        {"instruction": "Cut the sausages into thick slices."},
+        {"instruction": "Heat the vegetable oil in a heavy pot and brown the sausages well.", "duration_seconds": 480},
+        {"instruction": "Add the onions and cook until golden. Stir in the garlic, ginger, turmeric and thyme for the last minute.", "duration_seconds": 480},
+        {"instruction": "Add the tomatoes, chiles and the measured water. Cover and simmer until the tomatoes melt into a thick sauce and the sausages reach 71 °C in the center.", "duration_seconds": 1500},
+        {"instruction": "Remove the thyme stems, taste before you add salt, and serve hot."}
+      ]
+    },
+    {
+      "title": "Gratin de chouchou, creamy chayote gratin",
+      "wikipedia": "Cuisine of Réunion", "pictured": false,
+      "description": "Tender chayote in a nutmeg white sauce under a crust of melted cheese. Drain the chayote very well, because it holds a lot of water.",
+      "servings": 6, "prep_minutes": 25, "cook_minutes": 60, "total_minutes": 85,
+      "difficulty": "easy",
+      "countries": ["RE"],
+      "terms": [],
+      "ingredients": [
+        {"name": "chayotes", "ingredient": "Chayote", "quantity": "5", "note": "about 1.3 kg, sold as chouchou or christophine"},
+        {"name": "butter", "ingredient": "Butter", "quantity": "50", "unit": "g", "note": "plus a little for the dish"},
+        {"name": "onion", "ingredient": "Onion", "quantity": "1", "note": "finely chopped"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "2", "unit": "clove", "note": "chopped"},
+        {"name": "all-purpose flour", "ingredient": "Flour", "quantity": "50", "unit": "g"},
+        {"name": "milk", "ingredient": "Milk", "quantity": "500", "unit": "ml"},
+        {"name": "ground nutmeg", "ingredient": "Nutmeg", "quantity": "0.25", "unit": "tsp"},
+        {"name": "grated Gruyère cheese", "ingredient": "Gruyère cheese", "quantity": "150", "unit": "g", "note": "or Emmental"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1", "unit": "tsp"},
+        {"name": "ground black pepper", "ingredient": "Black pepper", "quantity": "0.25", "unit": "tsp"}
+      ],
+      "steps": [
+        {"instruction": "Peel the chayotes under running water, remove the core and cut the flesh into 2 cm cubes."},
+        {"instruction": "Boil the chayotes in salted water until tender, then drain them in a colander and press out the water gently.", "duration_seconds": 1200},
+        {"instruction": "Heat the oven to 200 °C and butter a gratin dish."},
+        {"instruction": "Melt the butter and soften the onion and garlic in it without browning.", "duration_seconds": 300},
+        {"instruction": "Stir in the flour for 1 minute, then whisk in the milk little by little."},
+        {"instruction": "Simmer the sauce, stirring, until it coats the spoon. Season with the nutmeg, salt and black pepper and stir in half of the cheese.", "duration_seconds": 300},
+        {"instruction": "Mix the chayotes with the sauce, spread them in the dish and cover with the rest of the cheese. Bake until brown and bubbling.", "duration_seconds": 1500},
+        {"instruction": "Let the gratin stand before you serve it.", "duration_seconds": 300}
+      ]
+    },
+    {
+      "title": "Gâteau patate, sweet potato cake",
+      "wikipedia": "Cuisine of Réunion", "pictured": false,
+      "description": "A dense, smooth cake of mashed sweet potato with butter, vanilla and rum, halfway between a cake and a flan. Pale sweet potatoes give the finest texture.",
+      "servings": 8, "prep_minutes": 25, "cook_minutes": 85, "total_minutes": 230,
+      "difficulty": "easy",
+      "countries": ["RE"],
+      "terms": [{"kind": "specialty", "name": "Dessert"}],
+      "ingredients": [
+        {"name": "sweet potatoes", "ingredient": "Sweet potato", "quantity": "1", "unit": "kg", "note": "white or yellow flesh if possible"},
+        {"name": "butter", "ingredient": "Butter", "quantity": "120", "unit": "g", "note": "soft, plus a little for the pan"},
+        {"name": "sugar", "ingredient": "Sugar", "quantity": "130", "unit": "g"},
+        {"name": "eggs", "ingredient": "Egg", "quantity": "3"},
+        {"name": "vanilla extract", "ingredient": "Vanilla", "quantity": "2", "unit": "tsp"},
+        {"name": "dark rum", "ingredient": "Rum", "quantity": "2", "unit": "tbsp", "note": "or orange juice"},
+        {"name": "all-purpose flour", "ingredient": "Flour", "quantity": "50", "unit": "g"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "0.25", "unit": "tsp"}
+      ],
+      "steps": [
+        {"instruction": "Peel the sweet potatoes, cut them into chunks and boil them until very soft.", "duration_seconds": 1500},
+        {"instruction": "Drain them well and leave them in the hot pot for a few minutes to dry. Heat the oven to 180 °C and butter a 22 cm cake pan."},
+        {"instruction": "Mash the sweet potatoes while hot with the butter and the sugar until there are no lumps."},
+        {"instruction": "Let the mash cool until just warm, then beat in the eggs one by one, the vanilla extract and the dark rum."},
+        {"instruction": "Stir in the flour and the salt and spread the batter in the pan."},
+        {"instruction": "Bake until the top is brown and a knife comes out almost clean.", "duration_seconds": 3300},
+        {"instruction": "Cool completely in the pan: the cake firms up as it cools.", "duration_seconds": 7200}
+      ]
+    }
+  ]
+}

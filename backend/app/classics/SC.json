@@ -1,0 +1,102 @@
+{
+  "country": "SC",
+  "imports": [],
+  "recipes": [
+    {
+      "title": "Kari koko zourit, octopus in coconut curry",
+      "wikipedia": "Seychellois cuisine", "pictured": false,
+      "description": "Tender octopus in a yellow coconut curry with cinnamon, the best-known kari of the islands. Simmer the octopus on its own first: added raw to the coconut milk, it stays tough and makes the sauce watery.",
+      "servings": 4,
+      "prep_minutes": 25,
+      "cook_minutes": 90,
+      "total_minutes": 115,
+      "difficulty": "medium",
+      "countries": ["SC"],
+      "terms": [{"kind": "specialty", "name": "Curry"}],
+      "ingredients": [
+        {"name": "octopus", "ingredient": "Octopus", "quantity": "1.2", "unit": "kg", "note": "cleaned; frozen and thawed in the fridge is more tender"},
+        {"name": "neutral oil", "ingredient": "Vegetable oil", "quantity": "3", "unit": "tbsp"},
+        {"name": "onions", "ingredient": "Onion", "quantity": "2", "note": "finely chopped"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "4", "unit": "clove", "note": "crushed"},
+        {"name": "fresh ginger", "ingredient": "Ginger", "quantity": "1", "unit": "tbsp", "note": "grated"},
+        {"name": "mild curry powder", "ingredient": "Curry powder", "quantity": "2", "unit": "tbsp"},
+        {"name": "ground turmeric", "ingredient": "Turmeric", "quantity": "1", "unit": "tsp"},
+        {"name": "cinnamon stick", "ingredient": "Cinnamon", "quantity": "1", "note": "cinnamon leaves on the islands"},
+        {"name": "curry leaves", "ingredient": "Curry leaves", "quantity": "10", "note": "or 2 bay leaves"},
+        {"name": "eggplant", "ingredient": "Eggplant", "quantity": "1", "note": "in cubes"},
+        {"name": "coconut milk", "ingredient": "Coconut milk", "quantity": "400", "unit": "ml"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1", "unit": "tsp"},
+        {"name": "lime", "ingredient": "Lime", "quantity": "1", "note": "juiced"}
+      ],
+      "steps": [
+        {"instruction": "Put the octopus in a pot, cover it with cold water and simmer gently until a knife slides into the thickest part.", "duration_seconds": 3000},
+        {"instruction": "Drain it, keep 150 ml of the liquid, and cut the octopus into bite-sized pieces."},
+        {"instruction": "Heat the oil in a wide pot and cook the onions until golden. Add the garlic, ginger, curry powder, turmeric, cinnamon stick and curry leaves, and stir for 2 minutes.", "duration_seconds": 600},
+        {"instruction": "Add the eggplant and the octopus, and turn them in the spices for 3 minutes.", "duration_seconds": 180},
+        {"instruction": "Pour in the coconut milk and the kept liquid, and add the salt. Simmer uncovered until the sauce is thick and the eggplant is soft.", "duration_seconds": 1500},
+        {"instruction": "Take the pot off the heat, stir in the lime juice and serve hot."}
+      ]
+    },
+    {
+      "title": "Bourzwa griye, grilled red snapper",
+      "wikipedia": "Seychellois cuisine", "pictured": false,
+      "description": "A whole red snapper, cut to the bone, rubbed with ginger, garlic and chili and grilled until the skin crackles. Oil both the fish and the grill, and turn it only once.",
+      "servings": 4,
+      "prep_minutes": 20,
+      "cook_minutes": 25,
+      "total_minutes": 75,
+      "difficulty": "medium",
+      "countries": ["SC"],
+      "terms": [{"kind": "specialty", "name": "Grill"}],
+      "ingredients": [
+        {"name": "whole red snapper", "ingredient": "Red snapper", "quantity": "1.4", "unit": "kg", "note": "scaled and cleaned; or sea bream"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "4", "unit": "clove", "note": "crushed"},
+        {"name": "fresh ginger", "ingredient": "Ginger", "quantity": "1.5", "unit": "tbsp", "note": "grated"},
+        {"name": "red chilies", "ingredient": "Chili", "quantity": "2", "note": "finely chopped"},
+        {"name": "onion", "ingredient": "Onion", "quantity": "1", "note": "grated"},
+        {"name": "limes", "ingredient": "Lime", "quantity": "2", "note": "one juiced, one in wedges"},
+        {"name": "neutral oil", "ingredient": "Vegetable oil", "quantity": "4", "unit": "tbsp"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1.5", "unit": "tsp"},
+        {"name": "ground black pepper", "ingredient": "Black pepper", "quantity": "0.5", "unit": "tsp"}
+      ],
+      "steps": [
+        {"instruction": "Pat the red snapper dry. Cut 4 deep slashes to the bone on each side."},
+        {"instruction": "Mix the garlic, ginger, red chilies, onion, lime juice, 3 tbsp of the oil, the salt and the pepper. Put 2 tbsp of this paste aside in a clean bowl."},
+        {"instruction": "Rub the rest of the paste into the cuts, the belly and the skin. Leave the fish in the fridge for 30 minutes.", "duration_seconds": 1800},
+        {"instruction": "Heat a grill to medium. Scrape the paste off the skin so that it does not burn. Oil the grill and the fish with the rest of the oil."},
+        {"instruction": "Grill the fish on the first side without moving it, until it comes off the grill by itself.", "duration_seconds": 660},
+        {"instruction": "Turn it and brush the cooked side with the clean paste. Grill until the flesh is white at the bone and reads 63 °C.", "duration_seconds": 660},
+        {"instruction": "Turn it for one more minute, so that the paste is cooked, and serve with the lime wedges.", "duration_seconds": 60}
+      ]
+    },
+    {
+      "title": "Ladob, plantains in vanilla coconut milk",
+      "wikipedia": "Ladob",
+      "description": "Ripe plantains and sweet potato simmered in coconut milk with vanilla and nutmeg, until the sauce turns to cream. Good warm or cold. Choose plantains with black spots: they are the sweetest.",
+      "servings": 4,
+      "prep_minutes": 15,
+      "cook_minutes": 35,
+      "total_minutes": 50,
+      "difficulty": "easy",
+      "countries": ["SC"],
+      "terms": [{"kind": "specialty", "name": "Dessert"}],
+      "ingredients": [
+        {"name": "ripe plantains", "ingredient": "Plantain", "quantity": "3"},
+        {"name": "sweet potato", "ingredient": "Sweet potato", "quantity": "300", "unit": "g", "note": "peeled"},
+        {"name": "coconut milk", "ingredient": "Coconut milk", "quantity": "600", "unit": "ml"},
+        {"name": "water", "ingredient": "Water", "quantity": "150", "unit": "ml"},
+        {"name": "sugar", "ingredient": "Sugar", "quantity": "70", "unit": "g"},
+        {"name": "vanilla pod", "ingredient": "Vanilla", "quantity": "1", "note": "split; or 2 tsp vanilla extract"},
+        {"name": "ground nutmeg", "ingredient": "Nutmeg", "quantity": "0.5", "unit": "tsp"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "0.25", "unit": "tsp"}
+      ],
+      "steps": [
+        {"instruction": "Peel the plantains and halve them lengthwise and across. Cut the sweet potato into slices 1 cm thick."},
+        {"instruction": "Put the coconut milk, water, sugar, nutmeg and salt in a wide pot. Scrape in the vanilla seeds and add the pod. Warm until the sugar melts."},
+        {"instruction": "Add the sweet potato and simmer gently.", "duration_seconds": 600},
+        {"instruction": "Add the plantains in one layer. Simmer on low heat without a lid until everything is soft and the sauce coats a spoon. Shake the pot instead of stirring.", "duration_seconds": 1200},
+        {"instruction": "Take out the vanilla pod. Let the dessert stand for 5 minutes: it thickens as it cools.", "duration_seconds": 300}
+      ]
+    }
+  ]
+}

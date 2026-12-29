@@ -1,0 +1,104 @@
+{
+  "country": "GD",
+  "imports": [],
+  "recipes": [
+    {
+      "title": "Oil down",
+      "wikipedia": "Oil down",
+      "description": "Grenada's national dish: breadfruit, salted meat, dumplings and greens steamed in turmeric and coconut milk until only the coconut oil is left at the bottom. Pack the pot in layers and do not stir.",
+      "servings": 8, "prep_minutes": 45, "cook_minutes": 80, "total_minutes": 125,
+      "difficulty": "medium",
+      "countries": ["GD"],
+      "terms": [{"kind": "specialty", "name": "Stew"}],
+      "ingredients": [
+        {"name": "salted beef or smoked pork", "ingredient": "Salt beef", "quantity": "500", "unit": "g"},
+        {"name": "chicken drumsticks and wings", "ingredient": "Chicken", "quantity": "800", "unit": "g"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1", "unit": "tsp"},
+        {"name": "breadfruit", "ingredient": "Breadfruit", "quantity": "1", "note": "about 1.5 kg; or 1.3 kg of potatoes and green bananas"},
+        {"name": "onion", "ingredient": "Onion", "quantity": "1", "note": "chopped"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "4", "unit": "clove", "note": "chopped"},
+        {"name": "spring onions", "ingredient": "Spring onion", "quantity": "4", "note": "chopped"},
+        {"name": "fresh thyme", "ingredient": "Thyme", "quantity": "6", "unit": "sprig"},
+        {"name": "bell pepper", "ingredient": "Bell pepper", "quantity": "1", "note": "chopped"},
+        {"name": "carrots", "ingredient": "Carrot", "quantity": "3", "note": "in thick pieces"},
+        {"name": "coconut milk", "ingredient": "Coconut milk", "quantity": "1.2", "unit": "l"},
+        {"name": "ground turmeric", "ingredient": "Turmeric", "quantity": "1", "unit": "tbsp"},
+        {"name": "Scotch bonnet chili", "ingredient": "Scotch bonnet chili", "quantity": "1", "note": "whole"},
+        {"name": "plain flour", "ingredient": "Flour", "quantity": "250", "unit": "g"},
+        {"name": "water", "ingredient": "Water", "quantity": "140", "unit": "ml", "note": "for the dumplings"},
+        {"name": "spinach or callaloo leaves", "ingredient": "Spinach", "quantity": "400", "unit": "g"}
+      ],
+      "steps": [
+        {"instruction": "Boil the salted beef in plenty of water for 30 minutes, drain it, and cut it into pieces.", "duration_seconds": 1800},
+        {"instruction": "Peel the breadfruit, cut out the core, and slice it into 8 thick wedges. Rub the chicken with half of the salt."},
+        {"instruction": "Lay the breadfruit in a very large heavy pot. Add the salted beef and chicken, then the onion, garlic, spring onions, thyme, bell pepper and carrots."},
+        {"instruction": "Stir the turmeric into the coconut milk and pour it over. Set the whole chili on top, bring to a boil, cover, and simmer.", "duration_seconds": 1800},
+        {"instruction": "Meanwhile knead the flour, the rest of the salt and 140 ml of water to a firm dough. Roll it into 16 finger-long dumplings."},
+        {"instruction": "Lay the dumplings in the pot and cover them with the spinach. Close the pot and cook gently without stirring.", "duration_seconds": 1500},
+        {"instruction": "Take off the lid and cook until the liquid is absorbed and coconut oil sizzles at the bottom. The chicken must reach 74 °C in the center.", "duration_seconds": 600},
+        {"instruction": "Remove the chili and serve from the bottom up, so that everyone gets some of each layer."}
+      ]
+    },
+    {
+      "title": "Nutmeg ice cream",
+      "wikipedia": "Nutmeg",
+      "pictured": false,
+      "description": "A rich custard ice cream with the spice that is on Grenada's flag. Grate the nutmeg yourself just before you use it: ready-ground nutmeg has lost most of its perfume.",
+      "servings": 8, "prep_minutes": 20, "cook_minutes": 15, "total_minutes": 455,
+      "difficulty": "medium",
+      "countries": ["GD"],
+      "terms": [{"kind": "specialty", "name": "Dessert"}],
+      "ingredients": [
+        {"name": "whole milk", "ingredient": "Milk", "quantity": "400", "unit": "ml"},
+        {"name": "cream", "ingredient": "Cream", "quantity": "400", "unit": "ml"},
+        {"name": "sugar", "ingredient": "Sugar", "quantity": "140", "unit": "g"},
+        {"name": "salt", "ingredient": "Salt", "text": "1 pinch of salt"},
+        {"name": "whole nutmeg", "ingredient": "Nutmeg", "quantity": "1", "note": "you need about 1.5 teaspoons, freshly grated"},
+        {"name": "egg yolks", "ingredient": "Egg", "quantity": "6"},
+        {"name": "vanilla extract", "ingredient": "Vanilla", "quantity": "1", "unit": "tsp"}
+      ],
+      "steps": [
+        {"instruction": "Heat the milk, half of the cream, half of the sugar, the salt and 1 teaspoon of grated nutmeg until steaming. Take the pan off the heat and let it infuse.", "duration_seconds": 1200},
+        {"instruction": "Whisk the egg yolks with the other half of the sugar until pale. Pour in the hot milk slowly, whisking all the time."},
+        {"instruction": "Return it to the pan and stir over low heat until the custard coats the spoon and reaches 82 °C. It must not boil.", "duration_seconds": 480},
+        {"instruction": "Strain it into a cold bowl and stir in the rest of the cream and the vanilla. Set the bowl in iced water, then chill it in the fridge until very cold.", "duration_seconds": 10800},
+        {"instruction": "Churn in an ice cream machine until thick. Without a machine, freeze it in a flat box and beat it with a fork every 40 minutes, four times.", "duration_seconds": 2400},
+        {"instruction": "Freeze until firm.", "duration_seconds": 10800},
+        {"instruction": "Leave it in the fridge for 10 minutes before you scoop it, and grate a little nutmeg on top."}
+      ]
+    },
+    {
+      "title": "Cassava pone",
+      "wikipedia": "Cassava-based dishes",
+      "pictured": false,
+      "description": "A chewy, dark golden pudding cake of grated cassava, coconut and spice, with a crisp top. Use frozen grated cassava if you can find it. The center is done when it is no longer white.",
+      "servings": 12, "prep_minutes": 30, "cook_minutes": 70, "total_minutes": 190,
+      "difficulty": "easy",
+      "countries": ["GD", "TT", "VC", "BB"],
+      "terms": [{"kind": "specialty", "name": "Dessert"}],
+      "ingredients": [
+        {"name": "cassava", "ingredient": "Cassava", "quantity": "1", "unit": "kg", "note": "peeled and cored; or 800 g of frozen grated cassava"},
+        {"name": "grated coconut", "ingredient": "Coconut", "quantity": "200", "unit": "g", "note": "fresh or frozen"},
+        {"name": "pumpkin", "ingredient": "Pumpkin", "quantity": "150", "unit": "g", "note": "finely grated"},
+        {"name": "brown sugar", "ingredient": "Brown sugar", "quantity": "250", "unit": "g"},
+        {"name": "ground cinnamon", "ingredient": "Cinnamon", "quantity": "1.5", "unit": "tsp"},
+        {"name": "grated nutmeg", "ingredient": "Nutmeg", "quantity": "1", "unit": "tsp"},
+        {"name": "fresh ginger", "ingredient": "Ginger", "quantity": "1", "unit": "tbsp", "note": "grated"},
+        {"name": "black pepper", "ingredient": "Black pepper", "quantity": "0.25", "unit": "tsp"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "0.5", "unit": "tsp"},
+        {"name": "melted butter", "ingredient": "Butter", "quantity": "80", "unit": "g", "note": "plus a little for the tin"},
+        {"name": "evaporated milk", "ingredient": "Evaporated milk", "quantity": "350", "unit": "ml"},
+        {"name": "vanilla extract", "ingredient": "Vanilla", "quantity": "2", "unit": "tsp"},
+        {"name": "raisins", "ingredient": "Raisin", "quantity": "80", "unit": "g"}
+      ],
+      "steps": [
+        {"instruction": "Heat the oven to 180 °C and butter a tin of 20 by 30 cm."},
+        {"instruction": "Grate the peeled cassava on the fine side of the grater and throw away the woody core. Do not taste it raw."},
+        {"instruction": "Mix the cassava with the coconut, pumpkin, sugar, cinnamon, nutmeg, ginger, pepper and salt."},
+        {"instruction": "Stir in the butter, evaporated milk, vanilla and raisins to a wet, heavy batter."},
+        {"instruction": "Spread it in the tin, no more than 4 cm deep, and bake until the top is brown and crisp and a skewer comes out sticky but clean.", "duration_seconds": 4200},
+        {"instruction": "Cool it in the tin for at least 90 minutes: warm pone is too soft to cut. Slice into squares.", "duration_seconds": 5400}
+      ]
+    }
+  ]
+}

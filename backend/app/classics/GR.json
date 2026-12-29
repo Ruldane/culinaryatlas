@@ -1,0 +1,85 @@
+{
+  "country": "GR",
+  "imports": ["Cookbook:Spanakopita", "Cookbook:Galaktoboureko (Greek Semolina Custard Pastry)"],
+  "recipes": [
+    {
+      "title": "Moussaka, baked eggplant with meat and béchamel",
+      "wikipedia": "Moussaka",
+      "description": "Layers of eggplant and potato, cinnamon meat sauce and a thick golden béchamel. Let it rest before cutting, or the layers slide apart.",
+      "servings": 8,
+      "prep_minutes": 60,
+      "cook_minutes": 130,
+      "total_minutes": 220,
+      "difficulty": "hard",
+      "countries": ["GR", "CY"],
+      "terms": [],
+      "ingredients": [
+        {"name": "large eggplants", "ingredient": "Eggplant", "quantity": "3", "note": "in 1 cm slices", "section": "For the layers"},
+        {"name": "potatoes", "ingredient": "Potato", "quantity": "500", "unit": "g", "note": "in 5 mm slices", "section": "For the layers"},
+        {"name": "olive oil", "ingredient": "Olive oil", "quantity": "80", "unit": "ml", "section": "For the layers"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1.5", "unit": "tsp", "section": "For the layers"},
+        {"name": "ground beef", "ingredient": "Beef", "quantity": "700", "unit": "g", "note": "or lamb", "section": "For the meat sauce"},
+        {"name": "onions", "ingredient": "Onion", "quantity": "2", "note": "chopped", "section": "For the meat sauce"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "3", "unit": "clove", "note": "chopped", "section": "For the meat sauce"},
+        {"name": "chopped tomatoes", "ingredient": "Tomato", "quantity": "400", "unit": "g", "note": "canned", "section": "For the meat sauce"},
+        {"name": "tomato paste", "ingredient": "Tomato paste", "quantity": "2", "unit": "tbsp", "section": "For the meat sauce"},
+        {"name": "dry red wine", "ingredient": "Red wine", "quantity": "150", "unit": "ml", "section": "For the meat sauce"},
+        {"name": "cinnamon stick", "ingredient": "Cinnamon", "quantity": "1", "section": "For the meat sauce"},
+        {"name": "dried oregano", "ingredient": "Oregano", "quantity": "1", "unit": "tsp", "section": "For the meat sauce"},
+        {"name": "black pepper", "ingredient": "Black pepper", "quantity": "0.5", "unit": "tsp", "section": "For the meat sauce"},
+        {"name": "butter", "ingredient": "Butter", "quantity": "100", "unit": "g", "section": "For the béchamel"},
+        {"name": "plain flour", "ingredient": "Wheat flour", "quantity": "100", "unit": "g", "section": "For the béchamel"},
+        {"name": "warm milk", "ingredient": "Milk", "quantity": "900", "unit": "ml", "section": "For the béchamel"},
+        {"name": "egg yolks", "ingredient": "Egg", "quantity": "2", "section": "For the béchamel"},
+        {"name": "kefalotyri", "ingredient": "Kefalotyri", "quantity": "100", "unit": "g", "note": "grated, or pecorino", "section": "For the béchamel"},
+        {"name": "nutmeg", "ingredient": "Nutmeg", "section": "For the béchamel", "text": "A little nutmeg, grated"}
+      ],
+      "steps": [
+        {"instruction": "Heat the oven to 200 °C. Brush the eggplants and potatoes with most of the olive oil, sprinkle with half of the salt and roast on trays until soft and golden.", "duration_seconds": 2100},
+        {"instruction": "Fry the onions in the rest of the oil until soft. Add the garlic and ground beef and cook until the meat is brown and crumbly."},
+        {"instruction": "Add the tomato paste, wine, tomatoes, cinnamon stick, oregano, black pepper and the rest of the salt. Simmer until almost no liquid is left, then remove the cinnamon.", "duration_seconds": 1800},
+        {"instruction": "Melt the butter, stir in the flour and cook for 2 minutes. Whisk in the warm milk and simmer until thick."},
+        {"instruction": "Take the béchamel off the heat and beat in the egg yolks, nutmeg and half of the kefalotyri."},
+        {"instruction": "Lay the potatoes in a deep 25 x 35 cm dish, then half of the eggplant, all the meat sauce and the rest of the eggplant."},
+        {"instruction": "Pour the béchamel on top, sprinkle with the rest of the cheese and bake at 180 °C until golden and at least 71 °C in the center.", "duration_seconds": 3000},
+        {"instruction": "Let the moussaka stand before cutting it into squares.", "duration_seconds": 1800}
+      ]
+    },
+    {
+      "title": "Fasolada, white bean and olive oil soup",
+      "wikipedia": "Fasolada",
+      "description": "A thick bean soup with carrot, celery and tomato, finished with plenty of olive oil. It is even better the next day, with olives and bread.",
+      "servings": 6,
+      "prep_minutes": 15,
+      "cook_minutes": 100,
+      "total_minutes": 600,
+      "difficulty": "easy",
+      "countries": ["GR", "CY"],
+      "terms": [{"kind": "specialty", "name": "Soup"}],
+      "ingredients": [
+        {"name": "dried white beans", "ingredient": "White beans", "quantity": "500", "unit": "g", "note": "medium size"},
+        {"name": "water", "ingredient": "Water", "quantity": "2", "unit": "l"},
+        {"name": "onions", "ingredient": "Onion", "quantity": "2", "note": "chopped"},
+        {"name": "carrots", "ingredient": "Carrot", "quantity": "3", "note": "in thin rounds"},
+        {"name": "celery stalks", "ingredient": "Celery", "quantity": "3", "note": "sliced, with the leaves"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "2", "unit": "clove", "note": "sliced"},
+        {"name": "chopped tomatoes", "ingredient": "Tomato", "quantity": "400", "unit": "g", "note": "canned"},
+        {"name": "tomato paste", "ingredient": "Tomato paste", "quantity": "1", "unit": "tbsp"},
+        {"name": "bay leaves", "ingredient": "Bay leaf", "quantity": "2"},
+        {"name": "olive oil", "ingredient": "Olive oil", "quantity": "120", "unit": "ml"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "2", "unit": "tsp"},
+        {"name": "black pepper", "ingredient": "Black pepper", "quantity": "0.5", "unit": "tsp"},
+        {"name": "parsley", "ingredient": "Parsley", "quantity": "2", "unit": "tbsp", "note": "chopped"}
+      ],
+      "steps": [
+        {"instruction": "Soak the beans overnight in plenty of cold water in the fridge, then drain them.", "duration_seconds": 28800},
+        {"instruction": "Cover the beans with fresh water and boil them hard for 10 minutes. Drain and rinse.", "duration_seconds": 600},
+        {"instruction": "Return the beans to the pot with the 2 liters of water, onions and bay leaves. Simmer until almost tender.", "duration_seconds": 2700},
+        {"instruction": "Add the carrots, celery, garlic, tomatoes, tomato paste and half of the olive oil."},
+        {"instruction": "Simmer until the beans are creamy and the soup is thick. Add hot water if needed.", "duration_seconds": 2400},
+        {"instruction": "Season with the salt and black pepper, remove the bay leaves and stir in the rest of the olive oil."},
+        {"instruction": "Sprinkle with the parsley and serve."}
+      ]
+    }
+  ]
+}

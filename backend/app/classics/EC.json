@@ -1,0 +1,141 @@
+{
+  "country": "EC",
+  "imports": [],
+  "recipes": [
+    {
+      "title": "Encebollado, tuna and cassava soup",
+      "wikipedia": "Encebollado",
+      "description": "The great soup of the Ecuadorian coast: tuna and soft cassava in a tomato and cumin broth under a heap of lime-pickled red onion. Cook part of the cassava until it breaks, to give the broth body.",
+      "servings": 4, "prep_minutes": 35, "cook_minutes": 60, "total_minutes": 95,
+      "difficulty": "easy",
+      "countries": ["EC"],
+      "terms": [{"kind": "specialty", "name": "Soup"}],
+      "ingredients": [
+        {"name": "red onions", "ingredient": "Onion", "quantity": "2", "note": "sliced very thin"},
+        {"name": "limes", "ingredient": "Lime", "quantity": "4", "note": "juiced"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "2", "unit": "tsp"},
+        {"name": "vegetable oil", "ingredient": "Vegetable oil", "quantity": "3", "unit": "tbsp"},
+        {"name": "white onion", "ingredient": "Onion", "quantity": "1", "note": "chopped"},
+        {"name": "tomatoes", "ingredient": "Tomato", "quantity": "4", "note": "chopped"},
+        {"name": "ground cumin", "ingredient": "Cumin", "quantity": "2", "unit": "tsp"},
+        {"name": "mild chili powder", "ingredient": "Chili powder", "quantity": "1", "unit": "tsp"},
+        {"name": "water", "ingredient": "Water", "quantity": "2", "unit": "l"},
+        {"name": "cilantro", "ingredient": "Cilantro", "quantity": "1", "unit": "bunch"},
+        {"name": "fresh albacore or other tuna", "ingredient": "Tuna", "quantity": "800", "unit": "g", "note": "in thick steaks, kept very cold"},
+        {"name": "cassava", "ingredient": "Cassava", "quantity": "800", "unit": "g", "note": "peeled, in large pieces, fresh or frozen"},
+        {"name": "plantain chips", "ingredient": "Plantain", "quantity": "100", "unit": "g"}
+      ],
+      "steps": [
+        {"instruction": "Rub the red onions with half a teaspoon of the salt, rinse them and drain. Mix them with the lime juice and keep them in the fridge until they turn pink.", "duration_seconds": 1800},
+        {"instruction": "Heat the vegetable oil in a large pot and cook the white onion, tomatoes, cumin and chili powder to a soft paste.", "duration_seconds": 600},
+        {"instruction": "Add the water, the cilantro stems and the rest of the salt and bring to a simmer. Poach the tuna in it until it is opaque through and reads 63 °C. Lift it out and break it into large flakes.", "duration_seconds": 900},
+        {"instruction": "Strain the broth or blend it smooth. Return it to the pot with the cassava, cover and boil gently until the cassava is completely soft and starts to split.", "duration_seconds": 2100},
+        {"instruction": "Cut the cassava into bites and pull out the hard strings. Mash a few pieces into the broth to thicken it."},
+        {"instruction": "Put the tuna back and heat it through. Taste for salt.", "duration_seconds": 180},
+        {"instruction": "Chop the cilantro leaves. Serve the soup with a heap of the pink onions, the cilantro and the plantain chips."}
+      ]
+    },
+    {
+      "title": "Llapingachos, potato and cheese patties with peanut sauce",
+      "wikipedia": "Llapingacho",
+      "description": "Golden potato patties with a heart of melted cheese and a mild peanut sauce, from the highlands. Chill the patties before frying, so that a crust forms and they do not break.",
+      "servings": 4, "prep_minutes": 40, "cook_minutes": 55, "total_minutes": 125,
+      "difficulty": "medium",
+      "countries": ["EC"],
+      "terms": [{"kind": "specialty", "name": "Sauce"}],
+      "ingredients": [
+        {"name": "floury potatoes", "ingredient": "Potato", "quantity": "1.2", "unit": "kg", "note": "peeled, in pieces"},
+        {"name": "vegetable oil", "ingredient": "Vegetable oil", "quantity": "4", "unit": "tbsp"},
+        {"name": "ground annatto", "ingredient": "Annatto", "quantity": "1", "unit": "tsp", "note": "or sweet paprika"},
+        {"name": "white onion", "ingredient": "Onion", "quantity": "1", "note": "very finely chopped"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1.5", "unit": "tsp"},
+        {"name": "fresh white cheese", "ingredient": "Cheese", "quantity": "200", "unit": "g", "note": "queso fresco or mozzarella, grated"},
+        {"name": "spring onions", "ingredient": "Spring onion", "quantity": "2", "note": "finely sliced"},
+        {"name": "unsweetened peanut butter", "ingredient": "Peanut", "quantity": "130", "unit": "g", "section": "For the peanut sauce"},
+        {"name": "whole milk", "ingredient": "Milk", "quantity": "350", "unit": "ml", "section": "For the peanut sauce"},
+        {"name": "ground cumin", "ingredient": "Cumin", "quantity": "0.5", "unit": "tsp", "section": "For the peanut sauce"},
+        {"name": "avocado", "ingredient": "Avocado", "quantity": "1", "note": "sliced", "section": "To serve"},
+        {"name": "tomatoes", "ingredient": "Tomato", "quantity": "2", "note": "sliced", "section": "To serve"}
+      ],
+      "steps": [
+        {"instruction": "Boil the potatoes until very soft, drain them and let them steam dry.", "duration_seconds": 1200},
+        {"instruction": "Warm 2 tablespoons of the vegetable oil with the annatto and cook the white onion in it until soft. Mash the potatoes with half of this onion and 1 teaspoon of the salt.", "duration_seconds": 420},
+        {"instruction": "Cool the mash until you can handle it. Mix the cheese with the spring onions."},
+        {"instruction": "Shape 12 balls, press a spoonful of the cheese into each one, close them and flatten them to patties 2 cm thick. Chill them.", "duration_seconds": 1800},
+        {"instruction": "Put the rest of the onion in a small pot with the peanut butter, milk, cumin and the last half teaspoon of salt. Whisk over low heat until smooth and as thick as cream.", "duration_seconds": 600},
+        {"instruction": "Heat the rest of the oil in a nonstick pan and fry the patties without moving them, until a brown crust forms. Turn them once.", "duration_seconds": 960},
+        {"instruction": "Serve them hot with the peanut sauce, avocado and tomatoes."}
+      ]
+    },
+    {
+      "title": "Seco de chivo, goat stewed in beer",
+      "wikipedia": "Seco (food)",
+      "description": "A dark, slightly sour goat stew with beer, tomato and naranjilla, for Sundays and parties. Lamb shoulder works just as well and needs half an hour less.",
+      "servings": 6, "prep_minutes": 35, "cook_minutes": 160, "total_minutes": 195,
+      "difficulty": "medium",
+      "countries": ["EC", "PE"],
+      "terms": [{"kind": "specialty", "name": "Stew"}],
+      "ingredients": [
+        {"name": "goat shoulder or leg", "ingredient": "Goat", "quantity": "1.5", "unit": "kg", "note": "with bone, in pieces, or lamb"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "2", "unit": "tsp"},
+        {"name": "ground cumin", "ingredient": "Cumin", "quantity": "2", "unit": "tsp"},
+        {"name": "dried oregano", "ingredient": "Oregano", "quantity": "1", "unit": "tsp"},
+        {"name": "vegetable oil", "ingredient": "Vegetable oil", "quantity": "4", "unit": "tbsp"},
+        {"name": "ground annatto", "ingredient": "Annatto", "quantity": "1", "unit": "tsp", "note": "or sweet paprika"},
+        {"name": "red onions", "ingredient": "Onion", "quantity": "2", "note": "chopped"},
+        {"name": "red bell pepper", "ingredient": "Bell pepper", "quantity": "1", "note": "chopped"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "6", "unit": "clove", "note": "chopped"},
+        {"name": "tomatoes", "ingredient": "Tomato", "quantity": "5", "note": "chopped"},
+        {"name": "red chile", "ingredient": "Chile pepper", "quantity": "1", "note": "seeded and chopped"},
+        {"name": "lager beer", "ingredient": "Beer", "quantity": "500", "unit": "ml"},
+        {"name": "naranjilla pulp", "ingredient": "Naranjilla", "quantity": "150", "unit": "ml", "note": "sold frozen as lulo, or passion fruit pulp"},
+        {"name": "brown sugar", "ingredient": "Sugar", "quantity": "1", "unit": "tbsp", "note": "or panela"},
+        {"name": "cilantro", "ingredient": "Cilantro", "quantity": "1", "unit": "bunch", "note": "chopped"},
+        {"name": "long-grain rice", "ingredient": "Rice", "quantity": "400", "unit": "g"},
+        {"name": "ripe plantains", "ingredient": "Plantain", "quantity": "2", "note": "in slices"}
+      ],
+      "steps": [
+        {"instruction": "Rub the goat with the salt, cumin and oregano. Brown it in 2 tablespoons of the vegetable oil in a heavy pot, in two batches.", "duration_seconds": 900},
+        {"instruction": "Add the annatto, onions and bell pepper to the pot and cook until soft. Stir in the garlic, tomatoes and chile and cook to a thick sauce.", "duration_seconds": 900},
+        {"instruction": "Pour in the beer and the naranjilla pulp, add the sugar and half of the cilantro, and scrape the bottom."},
+        {"instruction": "Return the goat, cover and simmer very gently until the meat comes away from the bone. Add a little water if it dries out.", "duration_seconds": 7200},
+        {"instruction": "Uncover for the last minutes, until the sauce is dark and coats the meat.", "duration_seconds": 600},
+        {"instruction": "Meanwhile, cook the rice in salted water until tender, and fry the plantains in the rest of the oil until brown.", "duration_seconds": 1200},
+        {"instruction": "Stir in the rest of the cilantro and serve with the rice and plantains."}
+      ]
+    },
+    {
+      "title": "Colada morada, purple corn and berry drink",
+      "wikipedia": "Colada morada",
+      "description": "A warm, thick drink of purple corn flour, berries, pineapple and spices for the Day of the Dead, served with sweet bread. Whisk the flour into cold liquid first, or it makes lumps.",
+      "servings": 10, "prep_minutes": 30, "cook_minutes": 55, "total_minutes": 85,
+      "difficulty": "easy",
+      "countries": ["EC"],
+      "terms": [],
+      "ingredients": [
+        {"name": "pineapple", "ingredient": "Pineapple", "quantity": "1", "note": "washed very well"},
+        {"name": "water", "ingredient": "Water", "quantity": "2.5", "unit": "l"},
+        {"name": "cinnamon sticks", "ingredient": "Cinnamon", "quantity": "3"},
+        {"name": "whole cloves", "ingredient": "Clove", "quantity": "6"},
+        {"name": "allspice berries", "ingredient": "Allspice", "quantity": "6"},
+        {"name": "orange peel", "ingredient": "Orange", "quantity": "1", "note": "a wide strip"},
+        {"name": "lemongrass stalks", "ingredient": "Lemongrass", "quantity": "2", "note": "crushed"},
+        {"name": "panela", "ingredient": "Panela", "quantity": "220", "unit": "g", "note": "or dark brown sugar"},
+        {"name": "blackberries", "ingredient": "Blackberry", "quantity": "500", "unit": "g"},
+        {"name": "blueberries", "ingredient": "Blueberry", "quantity": "300", "unit": "g"},
+        {"name": "naranjilla pulp", "ingredient": "Naranjilla", "quantity": "200", "unit": "ml", "note": "sold frozen as lulo, or passion fruit pulp"},
+        {"name": "purple corn flour", "ingredient": "Corn flour", "quantity": "110", "unit": "g", "note": "or 70 g of cornstarch"},
+        {"name": "strawberries", "ingredient": "Strawberry", "quantity": "250", "unit": "g", "note": "sliced"}
+      ],
+      "steps": [
+        {"instruction": "Peel the pineapple. Put the peel and core in a large pot with 2 liters of the water, the cinnamon, cloves, allspice, orange peel, lemongrass and panela. Simmer, then strain.", "duration_seconds": 1500},
+        {"instruction": "Boil the blackberries and half of the blueberries in the other 500 ml of water.", "duration_seconds": 600},
+        {"instruction": "Blend the berries with their water and press them through a sieve. Throw the seeds away and let the juice cool."},
+        {"instruction": "Whisk the purple corn flour into the cold berry juice until there are no lumps."},
+        {"instruction": "Pour this into the spiced water with the naranjilla pulp. Stir over medium heat until it boils and thickens, then cook it gently until it no longer tastes of raw flour.", "duration_seconds": 900},
+        {"instruction": "Dice 300 g of the pineapple flesh. Add it with the rest of the blueberries and simmer for 5 minutes.", "duration_seconds": 300},
+        {"instruction": "Stir in the strawberries off the heat. Drink it warm or cold. It thickens as it cools and keeps for 2 days in the fridge."}
+      ]
+    }
+  ]
+}

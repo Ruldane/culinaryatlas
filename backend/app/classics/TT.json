@@ -1,0 +1,121 @@
+{
+  "country": "TT",
+  "imports": [
+    "Cookbook:Kurma (Trinidadian Fried Dough in Syrup)"
+  ],
+  "recipes": [
+    {
+      "title": "Doubles",
+      "wikipedia": "Doubles (food)",
+      "description": "Two soft fried flatbreads called bara around curried chickpeas, with cucumber and pepper sauce. The dough must be sticky: oil your hands and do not add flour.",
+      "servings": 6, "prep_minutes": 50, "cook_minutes": 40, "total_minutes": 160,
+      "difficulty": "medium",
+      "countries": ["TT"],
+      "terms": [{"kind": "specialty", "name": "Bread"}, {"kind": "specialty", "name": "Curry"}],
+      "ingredients": [
+        {"name": "plain flour", "ingredient": "Flour", "quantity": "350", "unit": "g", "section": "For the bara"},
+        {"name": "ground turmeric", "ingredient": "Turmeric", "quantity": "0.5", "unit": "tsp", "section": "For the bara"},
+        {"name": "ground cumin", "ingredient": "Cumin", "quantity": "0.5", "unit": "tsp", "section": "For the bara"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1", "unit": "tsp", "section": "For the bara"},
+        {"name": "sugar", "ingredient": "Sugar", "quantity": "1", "unit": "tsp", "section": "For the bara"},
+        {"name": "instant yeast", "ingredient": "Yeast", "quantity": "1.5", "unit": "tsp", "section": "For the bara"},
+        {"name": "warm water", "ingredient": "Water", "quantity": "270", "unit": "ml", "section": "For the bara"},
+        {"name": "vegetable oil", "ingredient": "Vegetable oil", "quantity": "600", "unit": "ml", "note": "for frying", "section": "For the bara"},
+        {"name": "onion", "ingredient": "Onion", "quantity": "1", "note": "finely chopped", "section": "For the channa"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "4", "unit": "clove", "note": "minced", "section": "For the channa"},
+        {"name": "Trinidad curry powder", "ingredient": "Curry powder", "quantity": "1.5", "unit": "tbsp", "section": "For the channa"},
+        {"name": "cooked chickpeas", "ingredient": "Chickpea", "quantity": "800", "unit": "g", "note": "two cans, drained", "section": "For the channa"},
+        {"name": "ground cumin", "ingredient": "Cumin", "quantity": "1", "unit": "tsp", "section": "For the channa"},
+        {"name": "culantro or coriander", "ingredient": "Coriander", "quantity": "3", "unit": "tbsp", "note": "chopped", "section": "For the channa"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1", "unit": "tsp", "section": "For the channa"},
+        {"name": "cucumber", "ingredient": "Cucumber", "quantity": "1", "note": "grated, with a pinch of salt", "section": "To serve"},
+        {"name": "hot pepper sauce", "ingredient": "Hot sauce", "text": "Hot pepper sauce, to taste", "section": "To serve"}
+      ],
+      "steps": [
+        {"instruction": "Mix the flour, turmeric, half a teaspoon of cumin, 1 teaspoon of salt, the sugar and the yeast. Stir in the warm water to a soft, sticky dough. Cover and let it rise until double.", "duration_seconds": 5400},
+        {"instruction": "Heat 2 tablespoons of the oil and soften the onion and garlic. Mix the curry powder with 4 tablespoons of water, add it, and fry until thick and fragrant.", "duration_seconds": 420},
+        {"instruction": "Add the chickpeas and 500 ml of water. Simmer until very soft, then crush a quarter of them to thicken the sauce.", "duration_seconds": 1500},
+        {"instruction": "Stir in 1 teaspoon of cumin, the culantro and 1 teaspoon of salt. The channa must be loose and spoonable."},
+        {"instruction": "With oiled hands, pinch off 12 small balls of dough. Let them rest for 10 minutes, then press each to a thin round of 11 cm on an oiled board.", "duration_seconds": 600},
+        {"instruction": "Heat the rest of the oil to 185 °C. Fry the bara one at a time, about 15 seconds on each side, until puffed but still soft. Stack them in a cloth.", "duration_seconds": 30},
+        {"instruction": "Lay two bara side by side with their edges over each other, and spoon on the channa, cucumber and pepper sauce. Serve at once."}
+      ]
+    },
+    {
+      "title": "Pelau",
+      "wikipedia": "Pelau",
+      "description": "Chicken browned in burnt sugar, then cooked with rice, pigeon peas, pumpkin and coconut milk in one pot. The sugar must smoke and turn nearly black before the chicken goes in.",
+      "servings": 6, "prep_minutes": 30, "cook_minutes": 60, "total_minutes": 210,
+      "difficulty": "medium",
+      "countries": ["TT", "GD", "VC"],
+      "terms": [{"kind": "specialty", "name": "Rice"}],
+      "ingredients": [
+        {"name": "chicken thighs and drumsticks", "ingredient": "Chicken", "quantity": "1.3", "unit": "kg", "note": "skin removed"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "4", "unit": "clove", "note": "minced"},
+        {"name": "spring onions", "ingredient": "Spring onion", "quantity": "4", "note": "chopped"},
+        {"name": "fresh thyme", "ingredient": "Thyme", "quantity": "5", "unit": "sprig", "note": "leaves only"},
+        {"name": "culantro or coriander", "ingredient": "Coriander", "quantity": "4", "unit": "tbsp", "note": "chopped"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "2", "unit": "tsp"},
+        {"name": "vegetable oil", "ingredient": "Vegetable oil", "quantity": "3", "unit": "tbsp"},
+        {"name": "brown sugar", "ingredient": "Brown sugar", "quantity": "3", "unit": "tbsp"},
+        {"name": "onion", "ingredient": "Onion", "quantity": "1", "note": "chopped"},
+        {"name": "carrots", "ingredient": "Carrot", "quantity": "2", "note": "diced"},
+        {"name": "pumpkin", "ingredient": "Pumpkin", "quantity": "300", "unit": "g", "note": "in 2 cm cubes"},
+        {"name": "cooked pigeon peas", "ingredient": "Pigeon pea", "quantity": "400", "unit": "g", "note": "one can, drained"},
+        {"name": "long-grain parboiled rice", "ingredient": "Rice", "quantity": "400", "unit": "g", "note": "rinsed"},
+        {"name": "coconut milk", "ingredient": "Coconut milk", "quantity": "400", "unit": "ml"},
+        {"name": "chicken stock", "ingredient": "Chicken stock", "quantity": "500", "unit": "ml"},
+        {"name": "Scotch bonnet chili", "ingredient": "Scotch bonnet chili", "quantity": "1", "note": "whole"},
+        {"name": "ketchup", "ingredient": "Ketchup", "quantity": "2", "unit": "tbsp"}
+      ],
+      "steps": [
+        {"instruction": "Mix the chicken with the garlic, spring onions, thyme, culantro and 1 teaspoon of the salt. Leave it in the fridge for at least 2 hours.", "duration_seconds": 7200},
+        {"instruction": "Heat the oil in a heavy pot, sprinkle in the sugar, and let it melt without stirring until it froths and turns very dark brown.", "duration_seconds": 240},
+        {"instruction": "Add the chicken at once and stand back, because it spits. Turn it until every piece is brown.", "duration_seconds": 480},
+        {"instruction": "Add the onion, carrots, pumpkin and pigeon peas and stir for 3 minutes. Stir in the rice and ketchup.", "duration_seconds": 180},
+        {"instruction": "Pour in the coconut milk and stock, add the other teaspoon of salt and the whole chili, and bring to a boil."},
+        {"instruction": "Cover and simmer over low heat until the rice is tender, the pot is moist but not soupy, and the chicken reaches 74 °C in the center.", "duration_seconds": 1800},
+        {"instruction": "Lift out the chili without breaking it. Let the pelau stand for 5 minutes and serve.", "duration_seconds": 300}
+      ]
+    },
+    {
+      "title": "Bake and shark, with firm white fish",
+      "wikipedia": "Bake and shark",
+      "description": "The beach sandwich of Maracas Bay: seasoned fried fish in a puffed fried bread, with slaw, tamarind and garlic sauce. Many sharks are threatened, so this version takes another firm white fish.",
+      "servings": 4, "prep_minutes": 40, "cook_minutes": 25, "total_minutes": 125,
+      "difficulty": "medium",
+      "countries": ["TT"],
+      "terms": [{"kind": "specialty", "name": "Bread"}],
+      "ingredients": [
+        {"name": "plain flour", "ingredient": "Flour", "quantity": "350", "unit": "g", "section": "For the bakes"},
+        {"name": "baking powder", "ingredient": "Baking powder", "quantity": "2", "unit": "tsp", "section": "For the bakes"},
+        {"name": "sugar", "ingredient": "Sugar", "quantity": "1", "unit": "tbsp", "section": "For the bakes"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "0.75", "unit": "tsp", "section": "For the bakes"},
+        {"name": "butter", "ingredient": "Butter", "quantity": "25", "unit": "g", "section": "For the bakes"},
+        {"name": "water", "ingredient": "Water", "quantity": "200", "unit": "ml", "section": "For the bakes"},
+        {"name": "firm white fish fillets", "ingredient": "Fish", "quantity": "600", "unit": "g", "note": "hake, pollock or mahi-mahi", "section": "For the fish"},
+        {"name": "lime", "ingredient": "Lime", "quantity": "1", "note": "juiced", "section": "For the fish"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "3", "unit": "clove", "note": "crushed", "section": "For the fish"},
+        {"name": "culantro or coriander", "ingredient": "Coriander", "quantity": "3", "unit": "tbsp", "note": "finely chopped", "section": "For the fish"},
+        {"name": "fresh thyme", "ingredient": "Thyme", "quantity": "3", "unit": "sprig", "note": "leaves only", "section": "For the fish"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1", "unit": "tsp", "section": "For the fish"},
+        {"name": "plain flour", "ingredient": "Flour", "quantity": "100", "unit": "g", "note": "for coating", "section": "For the fish"},
+        {"name": "vegetable oil", "ingredient": "Vegetable oil", "quantity": "700", "unit": "ml", "note": "for frying", "section": "For the fish"},
+        {"name": "mayonnaise", "ingredient": "Mayonnaise", "quantity": "100", "unit": "g", "section": "For the toppings"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "1", "unit": "clove", "note": "crushed", "section": "For the toppings"},
+        {"name": "tamarind sauce", "ingredient": "Tamarind", "quantity": "4", "unit": "tbsp", "note": "ready-made", "section": "For the toppings"},
+        {"name": "white cabbage", "ingredient": "Cabbage", "quantity": "200", "unit": "g", "note": "finely shredded", "section": "For the toppings"},
+        {"name": "tomatoes", "ingredient": "Tomato", "quantity": "2", "note": "sliced", "section": "For the toppings"},
+        {"name": "hot pepper sauce", "ingredient": "Hot sauce", "text": "Hot pepper sauce, to taste", "section": "For the toppings"}
+      ],
+      "steps": [
+        {"instruction": "Mix 350 g of flour with the baking powder, sugar and 0.75 teaspoon of salt. Rub in the butter, add the water, and knead to a smooth dough. Divide it in 4 and let it rest.", "duration_seconds": 1800},
+        {"instruction": "Cut the fish into 4 to 8 pieces. Rub it with the lime juice, 3 cloves of garlic, the culantro, the thyme and 1 teaspoon of salt. Keep it in the fridge for 30 minutes.", "duration_seconds": 1800},
+        {"instruction": "Stir the last clove of garlic into the mayonnaise."},
+        {"instruction": "Heat the oil to 180 °C. Roll the dough to rounds of 14 cm and fry them one at a time, turning once, until puffed and golden. Drain.", "duration_seconds": 120},
+        {"instruction": "Turn the fish in 100 g of flour and fry it in two batches until crisp and 63 °C in the center.", "duration_seconds": 300},
+        {"instruction": "Split the bakes and fill them with the fish, cabbage, tomatoes, garlic mayonnaise, tamarind sauce and pepper sauce. Eat at once."}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,134 @@
+{
+  "country": "BE",
+  "imports": [],
+  "recipes": [
+    {
+      "title": "Moules-frites, mussels with fries",
+      "wikipedia": "Moules-frites",
+      "description": "A pot of mussels steamed with celery, leek and white wine, with a heap of twice-fried potatoes beside it. Use an empty shell as tongs, and dip the fries in mayonnaise.",
+      "servings": 2, "prep_minutes": 35, "cook_minutes": 25, "total_minutes": 60,
+      "difficulty": "medium",
+      "countries": ["BE", "FR"],
+      "terms": [],
+      "ingredients": [
+        {"name": "floury potatoes", "ingredient": "Potato", "quantity": "600", "unit": "g"},
+        {"name": "neutral oil", "ingredient": "Vegetable oil", "quantity": "1", "unit": "l", "note": "or beef dripping, for frying"},
+        {"name": "live mussels", "ingredient": "Mussel", "quantity": "2", "unit": "kg"},
+        {"name": "butter", "ingredient": "Butter", "quantity": "30", "unit": "g"},
+        {"name": "onion", "ingredient": "Onion", "quantity": "1", "note": "sliced"},
+        {"name": "celery stalks", "ingredient": "Celery", "quantity": "2", "note": "sliced"},
+        {"name": "small leek", "ingredient": "Leek", "quantity": "1", "note": "sliced"},
+        {"name": "dry white wine", "ingredient": "White wine", "quantity": "200", "unit": "ml"},
+        {"name": "flat-leaf parsley", "ingredient": "Parsley", "quantity": "0.5", "unit": "bunch", "note": "chopped"},
+        {"name": "black pepper", "ingredient": "Black pepper", "quantity": "1", "unit": "tsp"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1", "unit": "tsp"},
+        {"name": "mayonnaise", "ingredient": "Mayonnaise", "quantity": "4", "unit": "tbsp", "note": "to serve"}
+      ],
+      "steps": [
+        {"instruction": "Peel the potatoes, cut them into sticks 1 cm thick and leave them in cold water. Dry them very well in a towel.", "duration_seconds": 900},
+        {"instruction": "Heat the oil to 150 °C in a deep pan that is no more than half full. Fry the potatoes in two batches until soft but still pale, then drain.", "duration_seconds": 360},
+        {"instruction": "Scrub the mussels in cold water and pull off the beards. Throw away broken ones and those that stay open when you tap them."},
+        {"instruction": "Melt the butter in a large pot. Soften the onion, celery and leek without browning them.", "duration_seconds": 480},
+        {"instruction": "Add the wine and pepper and bring to a fierce boil. Tip in the mussels, cover and cook over high heat, shaking the pot twice, until the shells are wide open.", "duration_seconds": 300},
+        {"instruction": "Heat the oil to 180 °C and fry the potatoes again until crisp and golden. Drain and sprinkle with the salt.", "duration_seconds": 180},
+        {"instruction": "Throw away the mussels that stayed closed. Stir in the parsley and serve the pot at once with the fries and the mayonnaise."}
+      ]
+    },
+    {
+      "title": "Stoofvlees, beef stewed in brown beer",
+      "wikipedia": "Carbonade flamande",
+      "description": "Beef cooked slowly in dark beer until it falls apart, in a sweet and sour sauce thickened with mustard bread. It is even better on the next day, with fries.",
+      "servings": 6, "prep_minutes": 30, "cook_minutes": 180, "total_minutes": 210,
+      "difficulty": "easy",
+      "countries": ["BE"],
+      "terms": [{"kind": "region", "name": "Flanders", "country": "BE"}, {"kind": "specialty", "name": "Stew"}],
+      "ingredients": [
+        {"name": "beef chuck", "ingredient": "Beef", "quantity": "1.5", "unit": "kg", "note": "in 4 cm cubes"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "2", "unit": "tsp"},
+        {"name": "black pepper", "ingredient": "Black pepper", "quantity": "1", "unit": "tsp"},
+        {"name": "butter", "ingredient": "Butter", "quantity": "50", "unit": "g"},
+        {"name": "onions", "ingredient": "Onion", "quantity": "4", "note": "sliced"},
+        {"name": "Belgian brown beer", "ingredient": "Beer", "quantity": "750", "unit": "ml", "note": "a malty one that is not bitter"},
+        {"name": "beef stock", "ingredient": "Beef stock", "quantity": "250", "unit": "ml"},
+        {"name": "thyme", "ingredient": "Thyme", "quantity": "3", "unit": "sprig"},
+        {"name": "bay leaves", "ingredient": "Bay leaf", "quantity": "2"},
+        {"name": "cloves", "ingredient": "Clove", "quantity": "2"},
+        {"name": "brown bread", "ingredient": "Bread", "quantity": "2", "unit": "slice"},
+        {"name": "sharp mustard", "ingredient": "Mustard", "quantity": "2", "unit": "tbsp"},
+        {"name": "brown sugar", "ingredient": "Sugar", "quantity": "1.5", "unit": "tbsp"},
+        {"name": "cider vinegar", "ingredient": "Vinegar", "quantity": "1", "unit": "tbsp"}
+      ],
+      "steps": [
+        {"instruction": "Season the beef with the salt and pepper. Brown it in the butter in a heavy pot, in three batches, until it has a dark crust. Set it aside."},
+        {"instruction": "Cook the onions in the same fat over medium heat until soft and brown.", "duration_seconds": 900},
+        {"instruction": "Pour in the beer and scrape the bottom of the pot. Add the stock, thyme, bay leaves and cloves, and return the beef."},
+        {"instruction": "Spread the bread with the mustard and lay it on top, mustard side down. It will melt into the sauce."},
+        {"instruction": "Cover and simmer very gently, stirring now and then, until the beef breaks under a fork.", "duration_seconds": 9000},
+        {"instruction": "Stir in the sugar and vinegar and simmer without the lid until the sauce coats a spoon. Take out the thyme, bay leaves and cloves before serving.", "duration_seconds": 900}
+      ]
+    },
+    {
+      "title": "Gentse waterzooi, chicken and vegetable stew with cream",
+      "wikipedia": "Waterzooi",
+      "description": "Between a soup and a stew: chicken and fine vegetable strips in a pale broth bound with cream and egg yolk. Serve it in deep plates with bread for the sauce.",
+      "servings": 4, "prep_minutes": 30, "cook_minutes": 60, "total_minutes": 90,
+      "difficulty": "medium",
+      "countries": ["BE"],
+      "terms": [{"kind": "region", "name": "Ghent", "country": "BE"}, {"kind": "specialty", "name": "Stew"}, {"kind": "specialty", "name": "Soup"}],
+      "ingredients": [
+        {"name": "chicken legs", "ingredient": "Chicken", "quantity": "1.4", "unit": "kg", "note": "bone in"},
+        {"name": "chicken stock", "ingredient": "Chicken stock", "quantity": "1.5", "unit": "l"},
+        {"name": "bay leaf", "ingredient": "Bay leaf", "quantity": "1"},
+        {"name": "thyme", "ingredient": "Thyme", "quantity": "3", "unit": "sprig"},
+        {"name": "butter", "ingredient": "Butter", "quantity": "40", "unit": "g"},
+        {"name": "leeks", "ingredient": "Leek", "quantity": "2", "note": "white part, in fine strips"},
+        {"name": "carrots", "ingredient": "Carrot", "quantity": "3", "note": "in fine strips"},
+        {"name": "celery stalks", "ingredient": "Celery", "quantity": "3", "note": "in fine strips"},
+        {"name": "waxy potatoes", "ingredient": "Potato", "quantity": "500", "unit": "g", "note": "in 2 cm cubes"},
+        {"name": "whipping cream", "ingredient": "Cream", "quantity": "200", "unit": "ml"},
+        {"name": "egg yolks", "ingredient": "Egg", "quantity": "2"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1", "unit": "tsp"},
+        {"name": "ground nutmeg", "ingredient": "Nutmeg", "quantity": "0.25", "unit": "tsp"},
+        {"name": "parsley", "ingredient": "Parsley", "quantity": "0.5", "unit": "bunch", "note": "chopped"}
+      ],
+      "steps": [
+        {"instruction": "Put the chicken in a pot with the stock, bay leaf and thyme. Bring to the boil, skim, and simmer gently until the thickest part reaches 74 °C in the center.", "duration_seconds": 2400},
+        {"instruction": "Lift out the chicken, take off the skin and bones and pull the meat into large pieces. Strain the broth and keep 1 liter hot."},
+        {"instruction": "Melt the butter in the pot and soften the leeks, carrots and celery without browning them.", "duration_seconds": 480},
+        {"instruction": "Add the potatoes and the hot broth and simmer until the potatoes are tender.", "duration_seconds": 900},
+        {"instruction": "Whisk the cream with the egg yolks and a ladle of hot broth. Pour it back into the pot and stir over low heat until the broth thickens slightly. It must not boil, or the yolks will curdle."},
+        {"instruction": "Return the chicken and heat it until steaming. Season with the salt and nutmeg, scatter the parsley on top and serve."}
+      ]
+    },
+    {
+      "title": "Liège waffles with pearl sugar",
+      "wikipedia": "Belgian waffle",
+      "description": "Small, dense waffles of butter dough with lumps of sugar that melt and caramelize on the iron. Eat them warm and plain. Wipe the iron with care: the sugar is very hot.",
+      "servings": 10, "prep_minutes": 25, "cook_minutes": 30, "total_minutes": 145,
+      "difficulty": "medium",
+      "countries": ["BE"],
+      "terms": [{"kind": "region", "name": "Liège", "country": "BE"}, {"kind": "specialty", "name": "Dessert"}],
+      "ingredients": [
+        {"name": "lukewarm milk", "ingredient": "Milk", "quantity": "120", "unit": "ml"},
+        {"name": "dried yeast", "ingredient": "Yeast", "quantity": "7", "unit": "g"},
+        {"name": "bread flour", "ingredient": "Flour", "quantity": "400", "unit": "g"},
+        {"name": "brown sugar", "ingredient": "Sugar", "quantity": "20", "unit": "g"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1", "unit": "tsp"},
+        {"name": "ground cinnamon", "ingredient": "Cinnamon", "quantity": "0.5", "unit": "tsp"},
+        {"name": "eggs", "ingredient": "Egg", "quantity": "2"},
+        {"name": "vanilla extract", "ingredient": "Vanilla", "quantity": "2", "unit": "tsp"},
+        {"name": "soft butter", "ingredient": "Butter", "quantity": "180", "unit": "g"},
+        {"name": "pearl sugar", "ingredient": "Sugar", "quantity": "200", "unit": "g", "note": "or sugar cubes, roughly crushed"}
+      ],
+      "steps": [
+        {"instruction": "Stir the yeast into the milk and wait until it foams.", "duration_seconds": 300},
+        {"instruction": "Mix the flour, brown sugar, salt and cinnamon. Add the yeast milk, eggs and vanilla and knead for 5 minutes."},
+        {"instruction": "Knead in the butter piece by piece, for about 8 minutes, until the dough is smooth and pulls away from the bowl."},
+        {"instruction": "Cover and let it rise until doubled.", "duration_seconds": 5400},
+        {"instruction": "Knead in the pearl sugar quickly, divide the dough into 10 balls and let them rest.", "duration_seconds": 900},
+        {"instruction": "Heat a waffle iron with deep squares to medium. Bake each ball for about 4 minutes, until deep brown with a glossy layer of caramel.", "duration_seconds": 240},
+        {"instruction": "Cool on a rack for a few minutes, because the melted sugar burns. Serve warm."}
+      ]
+    }
+  ]
+}

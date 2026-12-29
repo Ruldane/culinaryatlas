@@ -1,0 +1,65 @@
+{
+  "country": "TV",
+  "imports": [],
+  "recipes": [
+    {
+      "title": "Taro leaf and coconut soup",
+      "wikipedia": "Tuvaluan cuisine", "pictured": false,
+      "description": "A smooth green soup from the outer islands, with coconut milk and lime. With spinach it takes half an hour; true taro leaves need long boiling.",
+      "servings": 4,
+      "prep_minutes": 15,
+      "cook_minutes": 35,
+      "total_minutes": 50,
+      "difficulty": "easy",
+      "countries": ["TV"],
+      "terms": [{"kind": "specialty", "name": "Soup"}],
+      "ingredients": [
+        {"name": "coconut oil", "ingredient": "Coconut oil", "quantity": "1", "unit": "tbsp"},
+        {"name": "onion", "ingredient": "Onion", "quantity": "1", "note": "chopped"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "3", "unit": "clove", "note": "chopped"},
+        {"name": "fresh ginger", "ingredient": "Ginger", "quantity": "1", "unit": "tbsp", "note": "grated"},
+        {"name": "taro root", "ingredient": "Taro", "quantity": "350", "unit": "g", "note": "peeled, in 1 cm cubes; or potato"},
+        {"name": "vegetable stock", "ingredient": "Vegetable stock", "quantity": "800", "unit": "ml"},
+        {"name": "spinach", "ingredient": "Spinach", "quantity": "500", "unit": "g", "note": "in place of taro leaves, which must first boil for 45 minutes"},
+        {"name": "coconut milk", "ingredient": "Coconut milk", "quantity": "400", "unit": "ml"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1", "unit": "tsp"},
+        {"name": "lime", "ingredient": "Lime", "quantity": "1"}
+      ],
+      "steps": [
+        {"instruction": "Cook the onion in the coconut oil in a pot until soft, then add the garlic and ginger for 1 minute.", "duration_seconds": 420},
+        {"instruction": "Add the taro root and stock and simmer until the taro is completely soft.", "duration_seconds": 1200},
+        {"instruction": "Add the spinach and stir until it wilts.", "duration_seconds": 180},
+        {"instruction": "Blend half of the soup, or all of it for a smooth one, and put it back in the pot."},
+        {"instruction": "Stir in the coconut milk and salt and heat without boiling hard.", "duration_seconds": 240},
+        {"instruction": "Squeeze in the lime juice and serve hot."}
+      ]
+    },
+    {
+      "title": "Fekei, steamed grated taro in coconut cream",
+      "wikipedia": "Tuvaluan cuisine", "pictured": false,
+      "description": "Grated swamp taro steamed in leaves, cut up and coated in warm coconut cream with a little coconut syrup. Ordinary taro replaces the pulaka root.",
+      "servings": 6,
+      "prep_minutes": 35,
+      "cook_minutes": 85,
+      "total_minutes": 120,
+      "difficulty": "medium",
+      "countries": ["TV", "TK"],
+      "terms": [{"kind": "specialty", "name": "Dessert"}],
+      "ingredients": [
+        {"name": "taro", "ingredient": "Taro", "quantity": "1.2", "unit": "kg", "note": "in place of pulaka; peeled"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "0.5", "unit": "tsp"},
+        {"name": "banana leaves", "ingredient": "Banana leaf", "quantity": "2", "note": "thawed; or baking paper"},
+        {"name": "coconut cream", "ingredient": "Coconut cream", "quantity": "400", "unit": "ml"},
+        {"name": "coconut syrup", "ingredient": "Coconut syrup", "quantity": "80", "unit": "ml", "note": "in place of toddy; or brown sugar"}
+      ],
+      "steps": [
+        {"instruction": "Put on gloves and grate the taro finely. Mix it with half of the salt."},
+        {"instruction": "Soften the banana leaves over a flame or in a hot pan and cut them into 6 large squares."},
+        {"instruction": "Divide the taro between the leaves, shape flat cakes 2 cm thick and fold the leaves around them."},
+        {"instruction": "Steam over boiling water until the cakes are firm and gray-purple all the way through. Raw taro stings the mouth, so cook it fully.", "duration_seconds": 4500},
+        {"instruction": "Warm the coconut cream, coconut syrup and the rest of the salt in a wide pan without boiling.", "duration_seconds": 300},
+        {"instruction": "Unwrap the cakes, cut them into cubes and turn them in the coconut cream. Serve warm."}
+      ]
+    }
+  ]
+}

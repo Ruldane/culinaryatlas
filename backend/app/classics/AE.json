@@ -1,0 +1,104 @@
+{
+  "country": "AE",
+  "imports": [],
+  "recipes": [
+    {
+      "title": "Harees, creamy wheat and lamb",
+      "wikipedia": "Harees",
+      "description": "Whole wheat and lamb cooked for hours and beaten to a smooth porridge, with melted ghee on top. Plain, filling food for Ramadan and weddings.",
+      "servings": 8,
+      "prep_minutes": 20,
+      "cook_minutes": 210,
+      "total_minutes": 950,
+      "difficulty": "easy",
+      "countries": ["AE", "BH", "KW", "QA", "OM", "SA"],
+      "terms": [{"kind": "specialty", "name": "Porridge"}],
+      "ingredients": [
+        {"name": "pearled wheat berries", "ingredient": "Wheat berry", "quantity": "500", "unit": "g", "note": "husked wheat, sold as harees or pelted wheat"},
+        {"name": "lamb shoulder on the bone", "ingredient": "Lamb", "quantity": "800", "unit": "g", "note": "in large pieces"},
+        {"name": "water", "ingredient": "Water", "quantity": "3", "unit": "l", "note": "plus more for soaking"},
+        {"name": "cinnamon stick", "ingredient": "Cinnamon", "quantity": "1"},
+        {"name": "cardamom pods", "ingredient": "Cardamom", "quantity": "4", "note": "cracked"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "2.5", "unit": "tsp"},
+        {"name": "ghee", "ingredient": "Ghee", "quantity": "80", "unit": "g"},
+        {"name": "ground cinnamon", "ingredient": "Cinnamon", "quantity": "1", "unit": "tsp", "note": "to serve"}
+      ],
+      "steps": [
+        {"instruction": "Rinse the wheat and soak it overnight in the fridge in plenty of cold water. Drain.", "duration_seconds": 43200},
+        {"instruction": "Put the wheat, lamb, water, cinnamon stick and cardamom in a large heavy pot, bring to a boil and skim."},
+        {"instruction": "Cover and simmer on the lowest heat, stirring now and then, until the wheat bursts and the lamb falls off the bone. Add hot water if it sticks.", "duration_seconds": 10800},
+        {"instruction": "Take out the bones, cinnamon stick and cardamom. Add the salt."},
+        {"instruction": "Beat the mixture with a wooden spoon for 10 minutes, or in short bursts with a stick blender, until thick, smooth and stretchy."},
+        {"instruction": "Stir over low heat until it falls slowly from the spoon.", "duration_seconds": 900},
+        {"instruction": "Spread in a wide dish, make hollows with a spoon, pour in the melted ghee and dust with the ground cinnamon."}
+      ]
+    },
+    {
+      "title": "Luqaimat, saffron dumplings with date syrup",
+      "wikipedia": "Emirati cuisine", "pictured": false,
+      "description": "Small fried dough balls, crisp outside and airy inside, with date syrup and sesame. The wetter the batter, the lighter they are.",
+      "servings": 6,
+      "prep_minutes": 20,
+      "cook_minutes": 25,
+      "total_minutes": 105,
+      "difficulty": "medium",
+      "countries": ["AE", "BH", "KW", "QA"],
+      "terms": [{"kind": "specialty", "name": "Fritter"}, {"kind": "specialty", "name": "Dessert"}],
+      "ingredients": [
+        {"name": "all-purpose flour", "ingredient": "Flour", "quantity": "300", "unit": "g"},
+        {"name": "cornstarch", "ingredient": "Cornstarch", "quantity": "2", "unit": "tbsp"},
+        {"name": "instant yeast", "ingredient": "Yeast", "quantity": "7", "unit": "g"},
+        {"name": "sugar", "ingredient": "Sugar", "quantity": "1", "unit": "tbsp"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "0.5", "unit": "tsp"},
+        {"name": "ground cardamom", "ingredient": "Cardamom", "quantity": "0.5", "unit": "tsp"},
+        {"name": "saffron", "ingredient": "Saffron", "text": "1 pinch"},
+        {"name": "plain yogurt", "ingredient": "Yogurt", "quantity": "2", "unit": "tbsp"},
+        {"name": "lukewarm water", "ingredient": "Water", "quantity": "300", "unit": "ml"},
+        {"name": "vegetable oil", "ingredient": "Vegetable oil", "quantity": "1", "unit": "l", "note": "for frying"},
+        {"name": "date syrup", "ingredient": "Date syrup", "quantity": "150", "unit": "ml"},
+        {"name": "sesame seeds", "ingredient": "Sesame", "quantity": "2", "unit": "tbsp", "note": "toasted"}
+      ],
+      "steps": [
+        {"instruction": "Crush the saffron and dissolve it in the lukewarm water for 5 minutes."},
+        {"instruction": "Mix the flour, cornstarch, yeast, sugar, salt and cardamom. Beat in the yogurt and the saffron water for 3 minutes to a thick, stretchy batter."},
+        {"instruction": "Cover and leave in a warm place until full of bubbles.", "duration_seconds": 3600},
+        {"instruction": "Heat the oil to 175 °C in a deep pot, no more than half full."},
+        {"instruction": "Wet your hand and a teaspoon, squeeze a walnut of batter out of your fist and drop it in the oil with the spoon. Fry about 10 at a time."},
+        {"instruction": "Roll them around with a skimmer until evenly golden and crisp. Drain on paper.", "duration_seconds": 300},
+        {"instruction": "Put them in a bowl, pour the date syrup over, scatter the sesame seeds and eat within the hour."}
+      ]
+    },
+    {
+      "title": "Balaleet, sweet vermicelli with omelette",
+      "wikipedia": "Balaleet",
+      "description": "Fine noodles with sugar, cardamom, saffron and rose water under a thin salted omelette. A breakfast between sweet and savory, served on Eid morning.",
+      "servings": 4,
+      "prep_minutes": 10,
+      "cook_minutes": 20,
+      "total_minutes": 30,
+      "difficulty": "easy",
+      "countries": ["AE", "BH", "KW", "QA", "SA", "OM"],
+      "terms": [{"kind": "specialty", "name": "Noodles"}],
+      "ingredients": [
+        {"name": "wheat vermicelli", "ingredient": "Vermicelli", "quantity": "250", "unit": "g", "note": "broken in 5 cm pieces"},
+        {"name": "ghee", "ingredient": "Ghee", "quantity": "60", "unit": "g"},
+        {"name": "sugar", "ingredient": "Sugar", "quantity": "80", "unit": "g"},
+        {"name": "ground cardamom", "ingredient": "Cardamom", "quantity": "0.75", "unit": "tsp"},
+        {"name": "saffron", "ingredient": "Saffron", "text": "1 pinch"},
+        {"name": "rose water", "ingredient": "Rose water", "quantity": "2", "unit": "tbsp"},
+        {"name": "eggs", "ingredient": "Egg", "quantity": "4"},
+        {"name": "black pepper", "ingredient": "Black pepper", "text": "1 pinch"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "0.5", "unit": "tsp"}
+      ],
+      "steps": [
+        {"instruction": "Crush the saffron and leave it in the rose water."},
+        {"instruction": "Fry the vermicelli in 30 g of the ghee in a wide pot, stirring all the time, until deep golden.", "duration_seconds": 240},
+        {"instruction": "Cover the vermicelli with boiling water by 3 cm, cook until just tender, and drain well.", "duration_seconds": 240},
+        {"instruction": "Put it back in the pot with the sugar, cardamom, saffron rose water and 20 g of the ghee. Toss on low heat until the sugar has melted and the noodles are shiny.", "duration_seconds": 300},
+        {"instruction": "Beat the eggs with the salt and pepper."},
+        {"instruction": "Heat the rest of the ghee in a frying pan and cook the eggs as a thin omelette, turned once, until fully set.", "duration_seconds": 240},
+        {"instruction": "Heap the noodles on a plate and lay the omelette on top. Serve warm."}
+      ]
+    }
+  ]
+}

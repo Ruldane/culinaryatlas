@@ -1,0 +1,57 @@
+{
+  "country": "IM",
+  "imports": [],
+  "recipes": [
+    {
+      "title": "Spuds and herrin, potatoes with herring",
+      "wikipedia": "Culture of the Isle of Man", "pictured": false,
+      "description": "New potatoes boiled in their skins with herring steamed on top, butter and raw onion on the side. The old dinner of Manx farmers who also fished.",
+      "servings": 4, "prep_minutes": 10, "cook_minutes": 30, "total_minutes": 40,
+      "difficulty": "easy",
+      "countries": ["IM"],
+      "terms": [],
+      "ingredients": [
+        {"name": "small floury potatoes", "ingredient": "Potato", "quantity": "1", "unit": "kg", "note": "scrubbed"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1.5", "unit": "tsp"},
+        {"name": "whole herring", "ingredient": "Herring", "quantity": "4", "note": "cleaned, heads off"},
+        {"name": "salted butter", "ingredient": "Butter", "quantity": "60", "unit": "g"},
+        {"name": "onion", "ingredient": "Onion", "quantity": "1", "note": "thinly sliced"},
+        {"name": "black pepper", "ingredient": "Black pepper", "quantity": "0.25", "unit": "tsp"}
+      ],
+      "steps": [
+        {"instruction": "Put the potatoes in a wide pot with the salt and cover them with water. Boil until almost tender.", "duration_seconds": 1080},
+        {"instruction": "Pour off water until it stands just below the top of the potatoes."},
+        {"instruction": "Lay the herring on the potatoes, cover tightly and steam over medium heat until the fish comes off the bone and reaches 63 °C.", "duration_seconds": 600},
+        {"instruction": "Lift the herring onto hot plates. Drain the potatoes and shake them dry over the heat for 1 minute."},
+        {"instruction": "Serve with the butter, onion and pepper. Everyone peels their own potatoes and lifts out the backbone of the fish."}
+      ]
+    },
+    {
+      "title": "Manx queenies with bacon and garlic butter",
+      "wikipedia": "Queen scallop",
+      "description": "Small, sweet queen scallops tossed in a very hot pan with bacon, garlic and lemon. They need two minutes: any longer and they turn to rubber.",
+      "servings": 4, "prep_minutes": 10, "cook_minutes": 10, "total_minutes": 20,
+      "difficulty": "easy",
+      "countries": ["IM"],
+      "terms": [],
+      "ingredients": [
+        {"name": "queen scallops", "ingredient": "Scallop", "quantity": "500", "unit": "g", "note": "shelled"},
+        {"name": "smoked bacon", "ingredient": "Bacon", "quantity": "120", "unit": "g", "note": "in small strips"},
+        {"name": "butter", "ingredient": "Butter", "quantity": "50", "unit": "g"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "2", "unit": "clove", "note": "finely chopped"},
+        {"name": "lemon juice", "ingredient": "Lemon", "quantity": "1", "unit": "tbsp"},
+        {"name": "parsley", "ingredient": "Parsley", "quantity": "2", "unit": "tbsp", "note": "chopped"},
+        {"name": "black pepper", "ingredient": "Black pepper", "quantity": "0.25", "unit": "tsp"},
+        {"name": "crusty bread", "ingredient": "Bread", "quantity": "4", "unit": "slice"}
+      ],
+      "steps": [
+        {"instruction": "Take the scallops out of the fridge 10 minutes before cooking and pat them very dry."},
+        {"instruction": "Fry the bacon in a wide pan until crisp. Lift it out and leave the fat in the pan.", "duration_seconds": 360},
+        {"instruction": "Turn the heat to high. Add the scallops in one layer and sear for about 1 minute on each side, until they are white all through, firm and 63 °C in the center.", "duration_seconds": 120},
+        {"instruction": "Lower the heat, add the butter and garlic and shake the pan until the butter foams.", "duration_seconds": 60},
+        {"instruction": "Return the bacon, add the lemon juice, parsley and pepper and toss."},
+        {"instruction": "Serve at once with the bread for the butter."}
+      ]
+    }
+  ]
+}

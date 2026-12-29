@@ -1,0 +1,119 @@
+{
+  "country": "BH",
+  "imports": [],
+  "recipes": [
+    {
+      "title": "Muhammar, sweet date rice with fried fish",
+      "wikipedia": "Muhammar",
+      "description": "Rice browned with date syrup and scented with cardamom, saffron and rose water, always beside fried fish. The sweet rice needs the salty, lemony fish.",
+      "servings": 4,
+      "prep_minutes": 30,
+      "cook_minutes": 50,
+      "total_minutes": 110,
+      "difficulty": "medium",
+      "countries": ["BH"],
+      "terms": [{"kind": "specialty", "name": "Rice"}],
+      "ingredients": [
+        {"name": "basmati rice", "ingredient": "Basmati rice", "quantity": "400", "unit": "g", "section": "For the rice"},
+        {"name": "date syrup", "ingredient": "Date syrup", "quantity": "100", "unit": "ml", "note": "also sold as date molasses", "section": "For the rice"},
+        {"name": "sugar", "ingredient": "Sugar", "quantity": "2", "unit": "tbsp", "section": "For the rice"},
+        {"name": "ghee", "ingredient": "Ghee", "quantity": "50", "unit": "g", "section": "For the rice"},
+        {"name": "ground cardamom", "ingredient": "Cardamom", "quantity": "0.5", "unit": "tsp", "section": "For the rice"},
+        {"name": "saffron", "ingredient": "Saffron", "text": "1 pinch", "section": "For the rice"},
+        {"name": "rose water", "ingredient": "Rose water", "quantity": "2", "unit": "tbsp", "section": "For the rice"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1", "unit": "tbsp", "note": "for the rice water", "section": "For the rice"},
+        {"name": "whole small sea bream", "ingredient": "Sea bream", "quantity": "4", "note": "about 350 g each, scaled and gutted", "section": "For the fish"},
+        {"name": "ground turmeric", "ingredient": "Turmeric", "quantity": "1", "unit": "tsp", "section": "For the fish"},
+        {"name": "ground cumin", "ingredient": "Cumin", "quantity": "1", "unit": "tsp", "section": "For the fish"},
+        {"name": "ground coriander", "ingredient": "Coriander seed", "quantity": "1", "unit": "tsp", "section": "For the fish"},
+        {"name": "chili powder", "ingredient": "Chili powder", "quantity": "0.5", "unit": "tsp", "section": "For the fish"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1.5", "unit": "tsp", "section": "For the fish"},
+        {"name": "lemons", "ingredient": "Lemon", "quantity": "2", "section": "For the fish"},
+        {"name": "vegetable oil", "ingredient": "Vegetable oil", "quantity": "150", "unit": "ml", "note": "for frying", "section": "For the fish"}
+      ],
+      "steps": [
+        {"instruction": "Rinse the rice and soak it. Leave the saffron in the rose water.", "duration_seconds": 1800},
+        {"instruction": "Cut 3 slashes in each side of the sea bream. Rub with the turmeric, cumin, coriander, chili powder, salt and the juice of 1 lemon and keep in the fridge.", "duration_seconds": 1200},
+        {"instruction": "Boil the drained rice in plenty of water with the salt until the grains are soft outside and still firm inside. Drain.", "duration_seconds": 360},
+        {"instruction": "Put the rice in a bowl and mix it gently with the date syrup, sugar and cardamom until it is evenly brown."},
+        {"instruction": "Melt the ghee in the pot, add the rice, pour the saffron rose water over it, cover with a cloth and a lid and steam on the lowest heat until tender.", "duration_seconds": 1800},
+        {"instruction": "Dry the fish well. Heat the oil in a wide pan until a grain of rice sizzles at once."},
+        {"instruction": "Fry the fish two at a time, turning once, until crisp and the flesh at the bone is opaque and reads 63 °C.", "duration_seconds": 720},
+        {"instruction": "Serve the rice with the fish and the other lemon in wedges."}
+      ]
+    },
+    {
+      "title": "Mumawwash, rice with green lentils and shrimp",
+      "wikipedia": "Bahraini cuisine", "pictured": false,
+      "description": "Rice and green lentils cooked together with tomato and dried lime, under a topping of onions fried with small shrimp. Leave out the shrimp for a meatless meal.",
+      "servings": 5,
+      "prep_minutes": 20,
+      "cook_minutes": 60,
+      "total_minutes": 85,
+      "difficulty": "easy",
+      "countries": ["BH", "KW"],
+      "terms": [{"kind": "specialty", "name": "Rice"}],
+      "ingredients": [
+        {"name": "green lentils", "ingredient": "Lentil", "quantity": "200", "unit": "g"},
+        {"name": "basmati rice", "ingredient": "Basmati rice", "quantity": "400", "unit": "g"},
+        {"name": "ghee", "ingredient": "Ghee", "quantity": "4", "unit": "tbsp"},
+        {"name": "onions", "ingredient": "Onion", "quantity": "3", "note": "sliced"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "3", "unit": "clove", "note": "crushed"},
+        {"name": "tomatoes", "ingredient": "Tomato", "quantity": "2", "note": "chopped"},
+        {"name": "dried lime", "ingredient": "Dried lime", "quantity": "1", "note": "pierced; or 2 strips of lemon zest"},
+        {"name": "ground turmeric", "ingredient": "Turmeric", "quantity": "1", "unit": "tsp"},
+        {"name": "ground cumin", "ingredient": "Cumin", "quantity": "1", "unit": "tsp"},
+        {"name": "ground coriander", "ingredient": "Coriander seed", "quantity": "1", "unit": "tsp"},
+        {"name": "black pepper", "ingredient": "Black pepper", "quantity": "0.5", "unit": "tsp"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "2", "unit": "tsp"},
+        {"name": "water", "ingredient": "Water", "quantity": "650", "unit": "ml", "note": "for the rice"},
+        {"name": "small peeled shrimp", "ingredient": "Shrimp", "quantity": "300", "unit": "g", "note": "or 50 g dried shrimp, soaked 20 minutes"},
+        {"name": "cilantro", "ingredient": "Cilantro", "quantity": "0.5", "unit": "bunch", "note": "chopped"}
+      ],
+      "steps": [
+        {"instruction": "Rinse the rice and soak it. Boil the lentils in plenty of water until just tender but whole, then drain.", "duration_seconds": 1200},
+        {"instruction": "Cook a third of the onions in 2 tablespoons of the ghee until golden. Add the garlic, turmeric, cumin, coriander and pepper for 1 minute.", "duration_seconds": 600},
+        {"instruction": "Add the tomatoes and dried lime and cook until thick. Pour in the water, add the salt and bring to a boil."},
+        {"instruction": "Add the drained rice and the lentils, cover and cook on the lowest heat until the water is gone.", "duration_seconds": 1080},
+        {"instruction": "Take the pot off the heat and leave it covered.", "duration_seconds": 600},
+        {"instruction": "Meanwhile fry the rest of the onions in the rest of the ghee until brown.", "duration_seconds": 900},
+        {"instruction": "Add the shrimp to the onions and fry on high heat until pink and firm all through. Stir in the cilantro.", "duration_seconds": 240},
+        {"instruction": "Fluff the rice, take out the dried lime and serve with the shrimp and onions on top."}
+      ]
+    },
+    {
+      "title": "Khanfaroosh, saffron and cardamom fritters",
+      "wikipedia": "Bahraini cuisine", "pictured": false,
+      "description": "Flat golden fritters with rice flour, eggs, saffron and rose water, eaten at breakfast with tea. Fry them gently so the center cooks through.",
+      "servings": 18,
+      "prep_minutes": 15,
+      "cook_minutes": 25,
+      "total_minutes": 70,
+      "difficulty": "easy",
+      "countries": ["BH", "KW", "QA"],
+      "terms": [{"kind": "specialty", "name": "Fritter"}, {"kind": "specialty", "name": "Dessert"}],
+      "ingredients": [
+        {"name": "all-purpose flour", "ingredient": "Flour", "quantity": "150", "unit": "g"},
+        {"name": "rice flour", "ingredient": "Rice flour", "quantity": "150", "unit": "g"},
+        {"name": "baking powder", "ingredient": "Baking powder", "quantity": "2", "unit": "tsp"},
+        {"name": "ground cardamom", "ingredient": "Cardamom", "quantity": "1", "unit": "tsp"},
+        {"name": "salt", "ingredient": "Salt", "text": "1 pinch"},
+        {"name": "eggs", "ingredient": "Egg", "quantity": "3"},
+        {"name": "sugar", "ingredient": "Sugar", "quantity": "140", "unit": "g"},
+        {"name": "saffron", "ingredient": "Saffron", "text": "1 large pinch"},
+        {"name": "rose water", "ingredient": "Rose water", "quantity": "2", "unit": "tbsp"},
+        {"name": "milk", "ingredient": "Milk", "quantity": "100", "unit": "ml"},
+        {"name": "vegetable oil", "ingredient": "Vegetable oil", "quantity": "500", "unit": "ml", "note": "for frying"}
+      ],
+      "steps": [
+        {"instruction": "Leave the saffron in the rose water for 10 minutes."},
+        {"instruction": "Beat the eggs and sugar until pale and thick, about 4 minutes. Stir in the saffron rose water and the milk."},
+        {"instruction": "Fold in the flour, rice flour, baking powder, cardamom and salt to a thick batter that drops from the spoon."},
+        {"instruction": "Cover and leave the batter in the fridge.", "duration_seconds": 1800},
+        {"instruction": "Heat 3 cm of the oil in a wide pan to 165 °C."},
+        {"instruction": "Slide in tablespoons of batter, a few at a time, and fry until puffed and golden brown on both sides and dry in the center.", "duration_seconds": 300},
+        {"instruction": "Drain on paper and serve warm."}
+      ]
+    }
+  ]
+}

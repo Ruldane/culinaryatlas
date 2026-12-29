@@ -1,0 +1,82 @@
+{
+  "country": "DZ",
+  "imports": [
+    "Cookbook:Algerian Couscous with Meat and Vegetables",
+    "Cookbook:Chorba Frik (Freekeh Soup)"
+  ],
+  "recipes": [
+    {
+      "title": "Rechta, thin noodles with chicken and turnips",
+      "wikipedia": "Rechta",
+      "description": "The festive dish of Algiers: flat, thin noodles steamed over a pale chicken broth with cinnamon, turnips and chickpeas. Steam the noodles instead of boiling them, so that they stay light and drink the broth.",
+      "servings": 6,
+      "prep_minutes": 30,
+      "cook_minutes": 75,
+      "total_minutes": 105,
+      "difficulty": "medium",
+      "countries": ["DZ"],
+      "terms": [{"kind": "region", "name": "Algiers", "country": "DZ"}, {"kind": "specialty", "name": "Noodles"}],
+      "ingredients": [
+        {"name": "chicken legs", "ingredient": "Chicken", "quantity": "1.2", "unit": "kg", "note": "bone in"},
+        {"name": "onions", "ingredient": "Onion", "quantity": "2", "note": "grated"},
+        {"name": "ghee", "ingredient": "Ghee", "quantity": "2", "unit": "tbsp", "note": "or butter"},
+        {"name": "cinnamon stick", "ingredient": "Cinnamon", "quantity": "1"},
+        {"name": "ground black pepper", "ingredient": "Black pepper", "quantity": "0.5", "unit": "tsp"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "2", "unit": "tsp"},
+        {"name": "water", "ingredient": "Water", "quantity": "1.5", "unit": "l"},
+        {"name": "turnips", "ingredient": "Turnip", "quantity": "500", "unit": "g", "note": "peeled, cut into sticks"},
+        {"name": "zucchini", "ingredient": "Zucchini", "quantity": "2", "note": "cut into sticks"},
+        {"name": "cooked chickpeas", "ingredient": "Chickpeas", "quantity": "400", "unit": "g", "note": "drained weight, from cans"},
+        {"name": "fresh rechta noodles", "ingredient": "Noodles", "quantity": "500", "unit": "g", "note": "or fresh linguine, as thin as possible"},
+        {"name": "neutral oil", "ingredient": "Vegetable oil", "quantity": "1", "unit": "tbsp"}
+      ],
+      "steps": [
+        {"instruction": "Melt the ghee in the bottom of a large steamer pot. Cook the onions and the chicken over medium heat for 10 minutes, without letting them brown.", "duration_seconds": 600},
+        {"instruction": "Add the cinnamon stick, pepper, salt and water. Bring to a boil, cover and simmer.", "duration_seconds": 1500},
+        {"instruction": "Add the turnips. Rub the noodles with the oil, loosen them in the steamer basket and set it over the simmering broth. Steam for 10 minutes.", "duration_seconds": 600},
+        {"instruction": "Tip the noodles into a wide dish, sprinkle them with 2 ladles of broth and separate them with a fork. Let them drink the broth for 5 minutes.", "duration_seconds": 300},
+        {"instruction": "Add the zucchini and the chickpeas to the pot. Steam the noodles again above it until they are tender, about 15 minutes.", "duration_seconds": 900},
+        {"instruction": "Check that the chicken has reached 74 °C in the center and that a knife slides into the turnips. Taste the broth for salt."},
+        {"instruction": "Spread the noodles on a warm dish, moisten them with broth, and set the chicken, vegetables and chickpeas on top. Serve the rest of the broth in a bowl."}
+      ]
+    },
+    {
+      "title": "Kalb el louz, semolina and almond cake in syrup",
+      "wikipedia": "Kalb el louz",
+      "description": "A dense semolina cake with an almond heart, soaked in orange blossom syrup and much loved in Ramadan evenings. Mix the semolina with your fingertips only: kneading makes it hard.",
+      "servings": 16,
+      "prep_minutes": 35,
+      "cook_minutes": 50,
+      "total_minutes": 385,
+      "difficulty": "medium",
+      "countries": ["DZ"],
+      "terms": [{"kind": "specialty", "name": "Dessert"}],
+      "ingredients": [
+        {"name": "medium semolina", "ingredient": "Semolina", "quantity": "500", "unit": "g", "section": "For the semolina"},
+        {"name": "sugar", "ingredient": "Sugar", "quantity": "200", "unit": "g", "section": "For the semolina"},
+        {"name": "butter", "ingredient": "Butter", "quantity": "120", "unit": "g", "note": "melted", "section": "For the semolina"},
+        {"name": "water", "ingredient": "Water", "quantity": "120", "unit": "ml", "section": "For the semolina"},
+        {"name": "orange blossom water", "ingredient": "Orange blossom water", "quantity": "60", "unit": "ml", "section": "For the semolina"},
+        {"name": "ground almonds", "ingredient": "Almond", "quantity": "150", "unit": "g", "section": "For the almond layer"},
+        {"name": "sugar", "ingredient": "Sugar", "quantity": "50", "unit": "g", "section": "For the almond layer"},
+        {"name": "ground cinnamon", "ingredient": "Cinnamon", "quantity": "0.5", "unit": "tsp", "section": "For the almond layer"},
+        {"name": "orange blossom water", "ingredient": "Orange blossom water", "quantity": "2", "unit": "tbsp", "section": "For the almond layer"},
+        {"name": "whole blanched almonds", "ingredient": "Almond", "quantity": "16", "note": "for the top", "section": "For the almond layer"},
+        {"name": "sugar", "ingredient": "Sugar", "quantity": "350", "unit": "g", "section": "For the syrup"},
+        {"name": "water", "ingredient": "Water", "quantity": "450", "unit": "ml", "section": "For the syrup"},
+        {"name": "lemon juice", "ingredient": "Lemon", "quantity": "1", "unit": "tbsp", "section": "For the syrup"},
+        {"name": "orange blossom water", "ingredient": "Orange blossom water", "quantity": "2", "unit": "tbsp", "section": "For the syrup"}
+      ],
+      "steps": [
+        {"instruction": "Rub the semolina, sugar and melted butter together until every grain is coated. Sprinkle in the water and orange blossom water, and mix lightly with your fingertips."},
+        {"instruction": "For the almond layer, mix the ground almonds, sugar, cinnamon and orange blossom water into a damp crumble."},
+        {"instruction": "Butter a 25 cm square pan. Spread half of the semolina in it, cover with the almond layer, then with the rest of the semolina. Smooth the top gently and let it rest.", "duration_seconds": 3600},
+        {"instruction": "Heat the oven to 180 °C. Cut the cake into 16 squares with a wet knife and press a whole almond into each one."},
+        {"instruction": "Bake until the top is deep golden.", "duration_seconds": 3000},
+        {"instruction": "Meanwhile, boil the sugar, water and lemon juice for 10 minutes. Take the syrup off the heat and add the orange blossom water.", "duration_seconds": 600},
+        {"instruction": "Cut along the lines again. Pour the warm syrup slowly over the hot cake, one ladle at a time, until it takes no more."},
+        {"instruction": "Let the cake rest until it has absorbed the syrup and is cold.", "duration_seconds": 14400}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "country": "VI",
+  "imports": [],
+  "recipes": [
+    {
+      "title": "Pates, fried turnovers with spiced beef",
+      "wikipedia": "Culture of the Virgin Islands",
+      "pictured": false,
+      "description": "Say pah-tays: hot turnovers from roadside vans in Saint Croix and Saint Thomas, with beef, salt fish or chicken inside. The filling must be dry and cold, or the dough tears.",
+      "servings": 10, "prep_minutes": 45, "cook_minutes": 35, "total_minutes": 110,
+      "difficulty": "medium",
+      "countries": ["VI", "VG"],
+      "terms": [{"kind": "specialty", "name": "Fritter"}, {"kind": "specialty", "name": "Pastry"}],
+      "ingredients": [
+        {"name": "plain flour", "ingredient": "Flour", "quantity": "450", "unit": "g", "section": "For the dough"},
+        {"name": "baking powder", "ingredient": "Baking powder", "quantity": "1.5", "unit": "tsp", "section": "For the dough"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1", "unit": "tsp", "section": "For the dough"},
+        {"name": "shortening or butter", "ingredient": "Butter", "quantity": "70", "unit": "g", "section": "For the dough"},
+        {"name": "cold water", "ingredient": "Water", "quantity": "210", "unit": "ml", "section": "For the dough"},
+        {"name": "vegetable oil", "ingredient": "Vegetable oil", "quantity": "1", "unit": "l", "note": "mostly for frying", "section": "For the filling"},
+        {"name": "onion", "ingredient": "Onion", "quantity": "1", "note": "finely chopped", "section": "For the filling"},
+        {"name": "green bell pepper", "ingredient": "Bell pepper", "quantity": "1", "note": "finely diced", "section": "For the filling"},
+        {"name": "celery stalk", "ingredient": "Celery", "quantity": "1", "note": "finely diced", "section": "For the filling"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "3", "unit": "clove", "note": "minced", "section": "For the filling"},
+        {"name": "Scotch bonnet chili", "ingredient": "Scotch bonnet chili", "quantity": "0.5", "note": "seeded and minced", "section": "For the filling"},
+        {"name": "ground beef", "ingredient": "Beef", "quantity": "500", "unit": "g", "section": "For the filling"},
+        {"name": "tomato paste", "ingredient": "Tomato paste", "quantity": "2", "unit": "tbsp", "section": "For the filling"},
+        {"name": "dried thyme", "ingredient": "Thyme", "quantity": "1", "unit": "tsp", "section": "For the filling"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1.25", "unit": "tsp", "section": "For the filling"}
+      ],
+      "steps": [
+        {"instruction": "Mix the flour, baking powder and 1 teaspoon of salt. Rub in the shortening, add the cold water, and knead to a smooth dough. Cover it for 30 minutes.", "duration_seconds": 1800},
+        {"instruction": "Heat 1 tablespoon of the oil and soften the onion, bell pepper, celery, garlic and chili.", "duration_seconds": 360},
+        {"instruction": "Add the beef and break it up over high heat until no pink is left and it reaches 71 °C in the center.", "duration_seconds": 480},
+        {"instruction": "Stir in the tomato paste, thyme, 1.25 teaspoons of salt and 60 ml of water. Cook until dry, then let it cool completely.", "duration_seconds": 300},
+        {"instruction": "Divide the dough into 10 balls and roll each to a circle of 15 cm. Put 3 tablespoons of filling on one half, wet the edge, fold, and press shut with a fork."},
+        {"instruction": "Heat the rest of the oil to 175 °C. Fry 2 or 3 pates at a time until golden brown on both sides and hot in the middle.", "duration_seconds": 300},
+        {"instruction": "Drain on kitchen paper and cool for a few minutes before you bite."}
+      ]
+    },
+    {
+      "title": "Red grout, guava tapioca",
+      "wikipedia": "Culture of the Virgin Islands",
+      "pictured": false,
+      "description": "A tart red pudding of guava and tapioca, served cold with cream. Virgin Islanders eat it around Transfer Day, 31 March. Stir until the tapioca turns clear, or it stays gritty.",
+      "servings": 6, "prep_minutes": 15, "cook_minutes": 35, "total_minutes": 230,
+      "difficulty": "easy",
+      "countries": ["VI"],
+      "terms": [{"kind": "specialty", "name": "Dessert"}],
+      "ingredients": [
+        {"name": "ripe pink guavas", "ingredient": "Guava", "quantity": "700", "unit": "g", "note": "or 600 ml of guava nectar without added sugar"},
+        {"name": "water", "ingredient": "Water", "quantity": "900", "unit": "ml"},
+        {"name": "cinnamon stick", "ingredient": "Cinnamon", "quantity": "1"},
+        {"name": "sugar", "ingredient": "Sugar", "quantity": "150", "unit": "g"},
+        {"name": "small tapioca pearls", "ingredient": "Tapioca", "quantity": "100", "unit": "g"},
+        {"name": "salt", "ingredient": "Salt", "text": "1 pinch of salt"},
+        {"name": "lime", "ingredient": "Lime", "quantity": "1", "note": "juiced"},
+        {"name": "vanilla extract", "ingredient": "Vanilla", "quantity": "1", "unit": "tsp"},
+        {"name": "cream", "ingredient": "Cream", "quantity": "200", "unit": "ml", "note": "or custard, to serve"}
+      ],
+      "steps": [
+        {"instruction": "Quarter the guavas and simmer them in the water with the cinnamon stick until very soft. With nectar, add only 300 ml of water and warm them together.", "duration_seconds": 1200},
+        {"instruction": "Push the guavas through a sieve and discard the seeds. You need 900 ml of juice; add water if there is less."},
+        {"instruction": "Return the juice to the pan with the sugar, tapioca and salt. Bring to a gentle simmer, stirring."},
+        {"instruction": "Cook, stirring often, until the tapioca pearls are clear with no white dot in the middle.", "duration_seconds": 900},
+        {"instruction": "Stir in the lime juice and vanilla. Pour into 6 glasses and cool."},
+        {"instruction": "Chill in the fridge until set to a soft jelly, and pour the cream on top.", "duration_seconds": 10800}
+      ]
+    }
+  ]
+}

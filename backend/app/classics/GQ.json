@@ -1,0 +1,90 @@
+{
+  "country": "GQ",
+  "imports": [],
+  "recipes": [
+    {
+      "title": "Pepesup de pescado, hot pepper fish soup",
+      "wikipedia": "Cuisine of Equatorial Guinea", "pictured": false,
+      "description": "A thin, fiery fish soup scented with nutmeg, ginger and basil, the best-known dish of the country. Leave the chile whole for warmth, or chop it for real heat.",
+      "servings": 4, "prep_minutes": 20, "cook_minutes": 35, "total_minutes": 55,
+      "difficulty": "easy",
+      "countries": ["GQ"],
+      "terms": [{"kind": "specialty", "name": "Soup"}],
+      "ingredients": [
+        {"name": "firm white fish", "ingredient": "White fish", "quantity": "800", "unit": "g", "note": "snapper, grouper or sea bass, in large pieces"},
+        {"name": "lime", "ingredient": "Lime", "quantity": "1", "note": "juiced"},
+        {"name": "onions", "ingredient": "Onion", "quantity": "2", "note": "chopped"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "4", "unit": "clove"},
+        {"name": "fresh ginger", "ingredient": "Ginger", "quantity": "25", "unit": "g", "note": "peeled"},
+        {"name": "tomatoes", "ingredient": "Tomato", "quantity": "2", "note": "chopped"},
+        {"name": "fish stock", "ingredient": "Fish stock", "quantity": "1.5", "unit": "l"},
+        {"name": "ground nutmeg", "ingredient": "Nutmeg", "quantity": "0.5", "unit": "tsp", "note": "or ground calabash nutmeg"},
+        {"name": "habanero chile", "ingredient": "Chile pepper", "quantity": "1"},
+        {"name": "basil", "ingredient": "Basil", "quantity": "1", "unit": "bunch", "note": "small"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1", "unit": "tsp"}
+      ],
+      "steps": [
+        {"instruction": "Turn the fish in the lime juice and half of the salt and keep it in the fridge."},
+        {"instruction": "Blend the onions, garlic, ginger and tomatoes with a ladle of the fish stock."},
+        {"instruction": "Bring the rest of the stock to a boil, add the blended vegetables, the nutmeg, the habanero chile and the rest of the salt, and simmer until it no longer smells of raw onion.", "duration_seconds": 1200},
+        {"instruction": "Slide in the fish and simmer very gently, without stirring, until it flakes and reaches 63 °C in the center.", "duration_seconds": 480},
+        {"instruction": "Tear the basil into the pot and leave it for 1 minute off the heat."},
+        {"instruction": "Take out the chile and serve the soup very hot in deep bowls."}
+      ]
+    },
+    {
+      "title": "Sopa de pescado con cacahuete, fish and peanut soup",
+      "wikipedia": "Cuisine of Equatorial Guinea", "pictured": false,
+      "description": "A creamy soup of fish, onion and tomato thickened with peanut butter. Stir the peanut base well before the fish goes in, so that you do not break the pieces later.",
+      "servings": 4, "prep_minutes": 15, "cook_minutes": 40, "total_minutes": 55,
+      "difficulty": "easy",
+      "countries": ["GQ"],
+      "terms": [{"kind": "specialty", "name": "Soup"}],
+      "ingredients": [
+        {"name": "firm white fish fillets", "ingredient": "White fish", "quantity": "600", "unit": "g", "note": "in 4 cm pieces"},
+        {"name": "peanut oil", "ingredient": "Peanut oil", "quantity": "2", "unit": "tbsp"},
+        {"name": "onions", "ingredient": "Onion", "quantity": "2", "note": "chopped"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "3", "unit": "clove", "note": "chopped"},
+        {"name": "tomatoes", "ingredient": "Tomato", "quantity": "4", "note": "chopped"},
+        {"name": "fish stock", "ingredient": "Fish stock", "quantity": "1.2", "unit": "l"},
+        {"name": "peanut butter", "ingredient": "Peanut butter", "quantity": "180", "unit": "g", "note": "smooth, unsweetened"},
+        {"name": "hot chile", "ingredient": "Chile pepper", "quantity": "1", "note": "left whole"},
+        {"name": "lemon juice", "ingredient": "Lemon", "quantity": "1", "unit": "tbsp"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1", "unit": "tsp"}
+      ],
+      "steps": [
+        {"instruction": "Heat the peanut oil in a pot and soften the onions and garlic.", "duration_seconds": 480},
+        {"instruction": "Add the tomatoes and cook until thick.", "duration_seconds": 480},
+        {"instruction": "Whisk the peanut butter with two ladles of the warm fish stock until smooth."},
+        {"instruction": "Add the peanut mixture, the rest of the stock, the whole chile and the salt. Simmer, stirring often, until creamy and dotted with oil.", "duration_seconds": 900},
+        {"instruction": "Lower the heat, add the fish and cook without stirring until it flakes and reaches 63 °C in the center.", "duration_seconds": 420},
+        {"instruction": "Take out the chile, add the lemon juice, taste for salt and serve hot."}
+      ]
+    },
+    {
+      "title": "Akwadu, baked bananas with coconut",
+      "wikipedia": "Cuisine of Equatorial Guinea", "pictured": false,
+      "description": "Bananas baked in butter, orange and lemon juice under a crust of coconut and brown sugar. Ready in under half an hour, and best eaten hot from the dish.",
+      "servings": 4, "prep_minutes": 10, "cook_minutes": 15, "total_minutes": 25,
+      "difficulty": "easy",
+      "countries": ["GQ", "GH"],
+      "terms": [{"kind": "specialty", "name": "Dessert"}],
+      "ingredients": [
+        {"name": "ripe bananas", "ingredient": "Banana", "quantity": "5"},
+        {"name": "butter", "ingredient": "Butter", "quantity": "40", "unit": "g"},
+        {"name": "orange juice", "ingredient": "Orange juice", "quantity": "80", "unit": "ml"},
+        {"name": "lemon juice", "ingredient": "Lemon", "quantity": "1", "unit": "tbsp"},
+        {"name": "brown sugar", "ingredient": "Brown sugar", "quantity": "3", "unit": "tbsp"},
+        {"name": "grated coconut", "ingredient": "Coconut", "quantity": "80", "unit": "g", "note": "fresh, or dried and unsweetened"}
+      ],
+      "steps": [
+        {"instruction": "Heat the oven to 190 °C and use a little of the butter to grease a baking dish."},
+        {"instruction": "Peel the bananas, cut them in half lengthwise and across, and lay them in the dish."},
+        {"instruction": "Dot the bananas with the rest of the butter and pour the orange juice and lemon juice over them."},
+        {"instruction": "Sprinkle with the brown sugar and the coconut."},
+        {"instruction": "Bake until the coconut is golden and the juice bubbles at the edges.", "duration_seconds": 840},
+        {"instruction": "Serve hot with the juice from the dish."}
+      ]
+    }
+  ]
+}

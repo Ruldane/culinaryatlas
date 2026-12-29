@@ -1,0 +1,148 @@
+{
+  "country": "BD",
+  "imports": [],
+  "recipes": [
+    {
+      "title": "Shorshe ilish, hilsa in mustard sauce",
+      "wikipedia": "Shorshe ilish",
+      "description": "Rich, oily fish in a sharp golden sauce of ground mustard and green chili, eaten with plain rice. Grind the mustard with a chile and salt, so it does not turn bitter.",
+      "servings": 4,
+      "prep_minutes": 25,
+      "cook_minutes": 20,
+      "total_minutes": 60,
+      "difficulty": "medium",
+      "countries": ["BD", "IN"],
+      "terms": [{"kind": "specialty", "name": "Curry"}],
+      "ingredients": [
+        {"name": "hilsa steaks", "ingredient": "Hilsa", "quantity": "800", "unit": "g", "note": "or mackerel or shad, 2.5 cm thick"},
+        {"name": "ground turmeric", "ingredient": "Turmeric", "quantity": "1", "unit": "tsp"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1.5", "unit": "tsp"},
+        {"name": "yellow mustard seeds", "ingredient": "Mustard seed", "quantity": "2", "unit": "tbsp"},
+        {"name": "black mustard seeds", "ingredient": "Mustard seed", "quantity": "1", "unit": "tbsp"},
+        {"name": "green chiles", "ingredient": "Chili", "quantity": "6", "note": "2 whole for the paste, 4 slit"},
+        {"name": "plain yogurt", "ingredient": "Yogurt", "quantity": "3", "unit": "tbsp"},
+        {"name": "mustard oil", "ingredient": "Mustard oil", "quantity": "5", "unit": "tbsp", "note": "sold for cooking, or vegetable oil with 1 tsp mustard powder"},
+        {"name": "nigella seeds", "ingredient": "Nigella", "quantity": "0.5", "unit": "tsp"},
+        {"name": "warm water", "ingredient": "Water", "quantity": "250", "unit": "ml"},
+        {"name": "jasmine rice", "ingredient": "Rice", "quantity": "300", "unit": "g", "note": "cooked, to serve"}
+      ],
+      "steps": [
+        {"instruction": "Soak both kinds of mustard seeds in warm water. Drain them.", "duration_seconds": 1200},
+        {"instruction": "Rub the fish with half of the turmeric and half of the salt."},
+        {"instruction": "Blend the mustard seeds with the 2 whole chiles, the rest of the salt and a little water to a smooth paste. Stir in the yogurt and the rest of the turmeric."},
+        {"instruction": "Heat the mustard oil until it just smokes, lower the heat and fry the fish for 1 minute on each side. Take it out.", "duration_seconds": 120},
+        {"instruction": "Drop the nigella seeds and the slit chiles into the same oil. After a few seconds add the mustard paste and the warm water and bring to a simmer.", "duration_seconds": 180},
+        {"instruction": "Slide in the fish, cover and cook over low heat until it flakes and is 63 °C in the center.", "duration_seconds": 600},
+        {"instruction": "Serve hot with plain rice. Take care: hilsa has many fine bones."}
+      ]
+    },
+    {
+      "title": "Kala bhuna, black beef curry from Chittagong",
+      "wikipedia": "Kala bhuna",
+      "description": "Beef cooked slowly in its own juice, then fried in the pot until almost black. The color comes from patience and spices, not from burning, so keep the fire low.",
+      "servings": 6,
+      "prep_minutes": 25,
+      "cook_minutes": 170,
+      "total_minutes": 255,
+      "difficulty": "medium",
+      "countries": ["BD"],
+      "terms": [{"kind": "region", "name": "Chittagong", "country": "BD"}, {"kind": "specialty", "name": "Curry"}],
+      "ingredients": [
+        {"name": "boneless beef shoulder", "ingredient": "Beef", "quantity": "1.5", "unit": "kg", "note": "in 3 cm cubes"},
+        {"name": "onions", "ingredient": "Onion", "quantity": "5", "note": "3 sliced, 2 sliced for the end"},
+        {"name": "grated ginger", "ingredient": "Ginger", "quantity": "2", "unit": "tbsp"},
+        {"name": "crushed garlic", "ingredient": "Garlic", "quantity": "2", "unit": "tbsp"},
+        {"name": "plain yogurt", "ingredient": "Yogurt", "quantity": "100", "unit": "g"},
+        {"name": "chili powder", "ingredient": "Chili", "quantity": "1", "unit": "tbsp"},
+        {"name": "ground turmeric", "ingredient": "Turmeric", "quantity": "1", "unit": "tsp"},
+        {"name": "ground coriander", "ingredient": "Coriander seed", "quantity": "1", "unit": "tbsp"},
+        {"name": "ground cumin", "ingredient": "Cumin", "quantity": "1", "unit": "tbsp"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "2", "unit": "tsp"},
+        {"name": "cinnamon sticks", "ingredient": "Cinnamon", "quantity": "2"},
+        {"name": "cardamom pods", "ingredient": "Cardamom", "quantity": "6"},
+        {"name": "cloves", "ingredient": "Clove", "quantity": "5", "note": "the spice"},
+        {"name": "bay leaves", "ingredient": "Bay leaf", "quantity": "2"},
+        {"name": "mustard oil", "ingredient": "Mustard oil", "quantity": "150", "unit": "ml", "note": "sold for cooking, or vegetable oil"},
+        {"name": "garam masala", "ingredient": "Garam masala", "quantity": "1.5", "unit": "tsp"},
+        {"name": "dried red chiles", "ingredient": "Chili", "quantity": "5"},
+        {"name": "jasmine rice", "ingredient": "Rice", "quantity": "450", "unit": "g", "note": "cooked, to serve"}
+      ],
+      "steps": [
+        {"instruction": "Mix the beef with 3 of the sliced onions, the ginger, garlic, yogurt, chili powder, turmeric, coriander, cumin, salt, cinnamon, cardamom, cloves, bay leaves and 100 ml of the mustard oil. Leave it in the fridge.", "duration_seconds": 3600},
+        {"instruction": "Put everything in a heavy pot over medium heat and stir until the meat gives its juice.", "duration_seconds": 900},
+        {"instruction": "Cover and cook over low heat until the beef is tender, stirring now and then. Add a little hot water only if it sticks.", "duration_seconds": 6000},
+        {"instruction": "Take off the lid and fry the meat in its own fat, turning it often, until the sauce is gone and the beef is very dark.", "duration_seconds": 2100},
+        {"instruction": "In another pan fry the other 2 onions in the rest of the oil until deep brown. Add the dried chiles for the last minute.", "duration_seconds": 600},
+        {"instruction": "Pour the onions, chiles and their oil over the beef, add the garam masala and cook for 5 minutes more, stirring.", "duration_seconds": 300},
+        {"instruction": "Take out the bay leaves and cinnamon and serve with the rice."}
+      ]
+    },
+    {
+      "title": "Bhuna khichuri, roasted mung dal and rice",
+      "wikipedia": "Khichdi",
+      "description": "The dish for a rainy day: fragrant rice and toasted yellow lentils with ghee and warm spices, loose and golden. Toast the dal until it smells of nuts.",
+      "servings": 5,
+      "prep_minutes": 15,
+      "cook_minutes": 45,
+      "total_minutes": 90,
+      "difficulty": "easy",
+      "countries": ["BD", "IN", "PK", "NP"],
+      "terms": [{"kind": "specialty", "name": "Rice"}],
+      "ingredients": [
+        {"name": "split yellow mung dal", "ingredient": "Mung bean", "quantity": "200", "unit": "g"},
+        {"name": "short aromatic rice", "ingredient": "Rice", "quantity": "300", "unit": "g", "note": "kalijira or chinigura, or basmati"},
+        {"name": "ghee", "ingredient": "Ghee", "quantity": "4", "unit": "tbsp"},
+        {"name": "onions", "ingredient": "Onion", "quantity": "2", "note": "sliced"},
+        {"name": "grated ginger", "ingredient": "Ginger", "quantity": "1", "unit": "tbsp"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "3", "unit": "clove", "note": "crushed"},
+        {"name": "cinnamon stick", "ingredient": "Cinnamon", "quantity": "1"},
+        {"name": "cardamom pods", "ingredient": "Cardamom", "quantity": "4"},
+        {"name": "cloves", "ingredient": "Clove", "quantity": "4", "note": "the spice"},
+        {"name": "bay leaves", "ingredient": "Bay leaf", "quantity": "2"},
+        {"name": "ground turmeric", "ingredient": "Turmeric", "quantity": "1", "unit": "tsp"},
+        {"name": "ground cumin", "ingredient": "Cumin", "quantity": "1", "unit": "tsp"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1.75", "unit": "tsp"},
+        {"name": "cauliflower", "ingredient": "Cauliflower", "quantity": "200", "unit": "g", "note": "in small florets"},
+        {"name": "peas", "ingredient": "Pea", "quantity": "100", "unit": "g", "note": "fresh or frozen"},
+        {"name": "hot water", "ingredient": "Water", "quantity": "1", "unit": "l"},
+        {"name": "green chiles", "ingredient": "Chili", "quantity": "5", "note": "slit"}
+      ],
+      "steps": [
+        {"instruction": "Toast the mung dal in a dry pan, stirring, until golden. Rinse it with the rice and drain both.", "duration_seconds": 360},
+        {"instruction": "Let them stand in the sieve to dry a little.", "duration_seconds": 1200},
+        {"instruction": "Heat 3 tablespoons of the ghee in a heavy pot with the cinnamon, cardamom, cloves and bay leaves. Fry the onions in it until brown.", "duration_seconds": 540},
+        {"instruction": "Stir in the ginger, garlic, turmeric and cumin. Add the rice, dal and cauliflower and fry until the grains shine.", "duration_seconds": 300},
+        {"instruction": "Pour in the hot water and salt, bring to a boil, cover and cook over low heat.", "duration_seconds": 900},
+        {"instruction": "Put the peas and green chiles on top, cover again and cook until the rice and dal are soft and the water is gone.", "duration_seconds": 420},
+        {"instruction": "Leave it covered off the heat for 10 minutes. Fold in the last spoon of ghee and serve.", "duration_seconds": 600}
+      ]
+    },
+    {
+      "title": "Mishti doi, sweet caramel yogurt",
+      "wikipedia": "Mishti doi",
+      "description": "Yogurt set overnight with caramel and thick milk, firm enough to stand a spoon in. Keep the pot warm and still while it sets, then chill it well.",
+      "servings": 6,
+      "prep_minutes": 15,
+      "cook_minutes": 40,
+      "total_minutes": 760,
+      "difficulty": "easy",
+      "countries": ["BD", "IN"],
+      "terms": [{"kind": "specialty", "name": "Dessert"}],
+      "ingredients": [
+        {"name": "whole milk", "ingredient": "Milk", "quantity": "1.2", "unit": "l", "note": "pasteurized"},
+        {"name": "sugar", "ingredient": "Sugar", "quantity": "130", "unit": "g"},
+        {"name": "water", "ingredient": "Water", "quantity": "2", "unit": "tbsp"},
+        {"name": "plain live yogurt", "ingredient": "Yogurt", "quantity": "120", "unit": "g", "note": "full fat, at room temperature"}
+      ],
+      "steps": [
+        {"instruction": "Simmer the milk in a wide pan, stirring often, until it is reduced by a third.", "duration_seconds": 1800},
+        {"instruction": "Melt 80 g of the sugar with the water in a small pan until it is an amber caramel. Take it off the heat.", "duration_seconds": 300},
+        {"instruction": "Pour the caramel into the hot milk with care, because it spits. Add the rest of the sugar and stir until it is all melted."},
+        {"instruction": "Let the milk cool to 43 °C, so that a clean finger can stay in it.", "duration_seconds": 1800},
+        {"instruction": "Whisk the yogurt smooth, thin it with a cup of the milk, then stir it gently into the rest."},
+        {"instruction": "Pour it into clean clay or glass pots, cover them and keep them at about 40 °C, in the oven with only the light on, until set.", "duration_seconds": 28800},
+        {"instruction": "Chill before serving, and eat it within 4 days.", "duration_seconds": 10800}
+      ]
+    }
+  ]
+}

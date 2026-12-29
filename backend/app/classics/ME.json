@@ -1,0 +1,98 @@
+{
+  "country": "ME",
+  "imports": [],
+  "recipes": [
+    {
+      "title": "Kačamak, potato and cornmeal mash with cheese",
+      "wikipedia": "Kačamak",
+      "description": "Mountain food: potatoes beaten with cornmeal until stretchy, with kajmak and cheese melting in it. Strong arms and a long spoon make it smooth.",
+      "servings": 4,
+      "prep_minutes": 15,
+      "cook_minutes": 50,
+      "total_minutes": 65,
+      "difficulty": "easy",
+      "countries": ["ME", "RS", "BA"],
+      "terms": [{"kind": "specialty", "name": "Porridge"}],
+      "ingredients": [
+        {"name": "floury potatoes", "ingredient": "Potato", "quantity": "800", "unit": "g", "note": "in chunks"},
+        {"name": "water", "ingredient": "Water", "quantity": "800", "unit": "ml"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1.5", "unit": "tsp"},
+        {"name": "fine cornmeal", "ingredient": "Cornmeal", "quantity": "200", "unit": "g"},
+        {"name": "kajmak", "ingredient": "Kaymak", "quantity": "200", "unit": "g", "note": "or clotted cream with a little feta"},
+        {"name": "young white cheese", "ingredient": "Cheese", "quantity": "150", "unit": "g", "note": "crumbled, or mild feta"},
+        {"name": "cold plain yogurt", "ingredient": "Yogurt", "quantity": "500", "unit": "ml", "note": "to serve"}
+      ],
+      "steps": [
+        {"instruction": "Boil the potatoes in the water with the salt until they fall apart. Do not drain them.", "duration_seconds": 1200},
+        {"instruction": "Pour the cornmeal in a heap on the potatoes, make a hole in the middle with the spoon handle and simmer gently without stirring.", "duration_seconds": 900},
+        {"instruction": "Pour off a cup of the liquid and keep it. Mash and beat the potatoes and cornmeal hard with a wooden spoon, until there are no lumps."},
+        {"instruction": "Add the liquid back little by little. Cook over low heat, stirring, until the mash is smooth and stretchy.", "duration_seconds": 600},
+        {"instruction": "Melt the kajmak in a small pan and beat most of it into the mash with the cheese."},
+        {"instruction": "Pour the rest of the kajmak on top and serve at once, with glasses of the cold yogurt."}
+      ]
+    },
+    {
+      "title": "Raštan, collard greens with smoked ribs",
+      "wikipedia": "Montenegrin cuisine", "pictured": false,
+      "description": "Dark coastal greens simmered with smoked pork, potatoes and garlic. Boil the leaves once first, to take away the bitterness.",
+      "servings": 4,
+      "prep_minutes": 20,
+      "cook_minutes": 100,
+      "total_minutes": 120,
+      "difficulty": "easy",
+      "countries": ["ME", "HR", "BA"],
+      "terms": [{"kind": "specialty", "name": "Stew"}],
+      "ingredients": [
+        {"name": "smoked pork ribs", "ingredient": "Pork", "quantity": "600", "unit": "g", "note": "cut between the bones"},
+        {"name": "raštan", "ingredient": "Collard greens", "quantity": "1", "unit": "kg", "note": "or cavolo nero or kale"},
+        {"name": "water", "ingredient": "Water", "quantity": "2", "unit": "l"},
+        {"name": "potatoes", "ingredient": "Potato", "quantity": "500", "unit": "g", "note": "in large pieces"},
+        {"name": "onion", "ingredient": "Onion", "quantity": "1", "note": "chopped"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "4", "unit": "clove", "note": "sliced"},
+        {"name": "olive oil", "ingredient": "Olive oil", "quantity": "4", "unit": "tbsp"},
+        {"name": "black pepper", "ingredient": "Black pepper", "quantity": "0.5", "unit": "tsp"},
+        {"name": "salt", "ingredient": "Salt", "text": "Salt, to taste"}
+      ],
+      "steps": [
+        {"instruction": "Put the smoked ribs in a pot with the water and simmer until the meat is almost tender.", "duration_seconds": 3000},
+        {"instruction": "Strip the raštan leaves from the hard stems and cut them into wide ribbons."},
+        {"instruction": "Boil the leaves in another pot of water for 5 minutes, then drain them.", "duration_seconds": 300},
+        {"instruction": "Cook the onion in half of the olive oil until soft, add the garlic and stir for 1 minute."},
+        {"instruction": "Add the onion, garlic, leaves and potatoes to the ribs. The liquid should just cover them, so pour off what is too much."},
+        {"instruction": "Simmer until the potatoes are soft and the meat comes off the bone.", "duration_seconds": 1800},
+        {"instruction": "Season with the black pepper, and with salt only if needed. Pour the rest of the olive oil on top."}
+      ]
+    },
+    {
+      "title": "Priganice, fritters with honey and cheese",
+      "wikipedia": "Montenegrin cuisine", "pictured": false,
+      "description": "Light yeast fritters offered to guests with honey and white cheese. A loose, sticky dough gives the best bubbles.",
+      "servings": 6,
+      "prep_minutes": 15,
+      "cook_minutes": 20,
+      "total_minutes": 95,
+      "difficulty": "easy",
+      "countries": ["ME"],
+      "terms": [{"kind": "specialty", "name": "Fritter"}, {"kind": "specialty", "name": "Dessert"}],
+      "ingredients": [
+        {"name": "plain flour", "ingredient": "Wheat flour", "quantity": "400", "unit": "g"},
+        {"name": "instant yeast", "ingredient": "Yeast", "quantity": "7", "unit": "g"},
+        {"name": "sugar", "ingredient": "Sugar", "quantity": "1", "unit": "tbsp"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1", "unit": "tsp"},
+        {"name": "lukewarm water", "ingredient": "Water", "quantity": "330", "unit": "ml"},
+        {"name": "sunflower oil", "ingredient": "Sunflower oil", "quantity": "800", "unit": "ml", "note": "for frying"},
+        {"name": "honey", "ingredient": "Honey", "quantity": "100", "unit": "g"},
+        {"name": "white cheese", "ingredient": "Cheese", "quantity": "150", "unit": "g", "note": "such as feta, in pieces"}
+      ],
+      "steps": [
+        {"instruction": "Mix the flour, yeast, sugar and salt in a large bowl."},
+        {"instruction": "Add the lukewarm water and beat with a wooden spoon for 3 minutes, until the dough is sticky and stretchy."},
+        {"instruction": "Cover and let the dough rise until doubled and full of bubbles.", "duration_seconds": 3600},
+        {"instruction": "Heat the sunflower oil in a deep pot to 175 °C. Do not fill the pot more than half."},
+        {"instruction": "Drop spoonfuls of dough into the oil with an oiled spoon, a few at a time."},
+        {"instruction": "Fry for about 4 minutes, turning them, until golden on all sides and cooked in the middle."},
+        {"instruction": "Drain on paper and serve hot with the honey and cheese."}
+      ]
+    }
+  ]
+}

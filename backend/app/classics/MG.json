@@ -1,0 +1,119 @@
+{
+  "country": "MG",
+  "imports": [],
+  "recipes": [
+    {
+      "title": "Romazava, beef and greens broth",
+      "wikipedia": "Romazava",
+      "description": "Beef simmered in a clear ginger broth, then filled with leafy greens at the last moment. Paracress gives the tingle; watercress and arugula bring a peppery bite instead.",
+      "servings": 6, "prep_minutes": 20, "cook_minutes": 115, "total_minutes": 135,
+      "difficulty": "easy",
+      "countries": ["MG"],
+      "terms": [{"kind": "specialty", "name": "Stew"}],
+      "ingredients": [
+        {"name": "beef chuck", "ingredient": "Beef", "quantity": "1", "unit": "kg", "note": "in 4 cm cubes"},
+        {"name": "vegetable oil", "ingredient": "Vegetable oil", "quantity": "2", "unit": "tbsp"},
+        {"name": "onion", "ingredient": "Onion", "quantity": "1", "note": "chopped"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "3", "unit": "clove", "note": "crushed"},
+        {"name": "fresh ginger", "ingredient": "Ginger", "quantity": "25", "unit": "g", "note": "grated"},
+        {"name": "tomatoes", "ingredient": "Tomato", "quantity": "3", "note": "chopped"},
+        {"name": "water", "ingredient": "Water", "quantity": "1.5", "unit": "l"},
+        {"name": "mustard greens", "ingredient": "Mustard greens", "quantity": "250", "unit": "g", "note": "coarsely chopped"},
+        {"name": "spinach", "ingredient": "Spinach", "quantity": "250", "unit": "g"},
+        {"name": "paracress", "ingredient": "Paracress", "quantity": "150", "unit": "g", "note": "sold as brèdes mafana; or watercress mixed with arugula"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "2", "unit": "tsp"}
+      ],
+      "steps": [
+        {"instruction": "Heat the vegetable oil in a large pot and brown the beef on all sides."},
+        {"instruction": "Add the onion, garlic, ginger and tomatoes and cook until the tomatoes soften.", "duration_seconds": 480},
+        {"instruction": "Pour in the water, add the salt and bring to a boil. Skim, cover and simmer gently until the beef is tender.", "duration_seconds": 5400},
+        {"instruction": "Add the mustard greens and cook until they wilt.", "duration_seconds": 300},
+        {"instruction": "Add the spinach and the paracress and simmer uncovered until all the greens are soft but still green.", "duration_seconds": 300},
+        {"instruction": "Taste for salt and serve the beef and greens with plenty of broth."}
+      ]
+    },
+    {
+      "title": "Ravitoto, cassava leaves with pork",
+      "wikipedia": "Ravitoto",
+      "description": "Pounded cassava leaves cooked with fatty pork and garlic until dark and rich. Use frozen pounded leaves, and boil them long and uncovered before the pork goes in.",
+      "servings": 6, "prep_minutes": 15, "cook_minutes": 135, "total_minutes": 150,
+      "difficulty": "medium",
+      "countries": ["MG"],
+      "terms": [{"kind": "specialty", "name": "Stew"}],
+      "ingredients": [
+        {"name": "pounded cassava leaves", "ingredient": "Cassava leaves", "quantity": "700", "unit": "g", "note": "frozen, thawed; from African or Asian shops"},
+        {"name": "water", "ingredient": "Water", "quantity": "2", "unit": "l"},
+        {"name": "pork belly", "ingredient": "Pork", "quantity": "900", "unit": "g", "note": "in 3 cm cubes"},
+        {"name": "onion", "ingredient": "Onion", "quantity": "1", "note": "chopped"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "6", "unit": "clove", "note": "crushed"},
+        {"name": "fresh ginger", "ingredient": "Ginger", "quantity": "15", "unit": "g", "note": "grated"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "2", "unit": "tsp"}
+      ],
+      "steps": [
+        {"instruction": "Boil the cassava leaves in 1.5 liters of the water in a wide pot without a lid, with the window open. The steam has to escape.", "duration_seconds": 3600},
+        {"instruction": "Meanwhile put the pork in a second pot with the rest of the water and half of the salt. Simmer until the water is gone and the fat starts to melt.", "duration_seconds": 2700},
+        {"instruction": "Let the pork brown in its own fat, turning it often.", "duration_seconds": 600},
+        {"instruction": "Add the onion, garlic and ginger to the pork and cook until soft.", "duration_seconds": 300},
+        {"instruction": "Drain the cassava leaves, stir them into the pork with a ladle of fresh water and the rest of the salt, and cook on low heat until dark, soft and glossy with fat.", "duration_seconds": 3000},
+        {"instruction": "Check that the pork cuts with a spoon, taste for salt and serve hot."}
+      ]
+    },
+    {
+      "title": "Lasary, green bean and cabbage salad",
+      "wikipedia": "Lasary",
+      "description": "Crisp green beans, carrot and cabbage in a warm turmeric and vinegar dressing. It keeps 3 days in the fridge and is very good in a baguette sandwich.",
+      "servings": 6, "prep_minutes": 25, "cook_minutes": 10, "total_minutes": 95,
+      "difficulty": "easy",
+      "countries": ["MG"],
+      "terms": [{"kind": "specialty", "name": "Salad"}],
+      "ingredients": [
+        {"name": "green beans", "ingredient": "Green bean", "quantity": "250", "unit": "g", "note": "cut into thin strips"},
+        {"name": "carrots", "ingredient": "Carrot", "quantity": "3", "note": "cut into matchsticks"},
+        {"name": "white cabbage", "ingredient": "Cabbage", "quantity": "400", "unit": "g", "note": "finely shredded"},
+        {"name": "onion", "ingredient": "Onion", "quantity": "1", "note": "thinly sliced"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "2", "unit": "clove", "note": "crushed"},
+        {"name": "fresh ginger", "ingredient": "Ginger", "quantity": "10", "unit": "g", "note": "grated"},
+        {"name": "ground turmeric", "ingredient": "Turmeric", "quantity": "1", "unit": "tsp"},
+        {"name": "vegetable oil", "ingredient": "Vegetable oil", "quantity": "5", "unit": "tbsp"},
+        {"name": "white vinegar", "ingredient": "Vinegar", "quantity": "4", "unit": "tbsp"},
+        {"name": "sugar", "ingredient": "Sugar", "quantity": "1", "unit": "tsp"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1.5", "unit": "tsp"}
+      ],
+      "steps": [
+        {"instruction": "Boil the green beans and carrots in salted water until barely tender.", "duration_seconds": 180},
+        {"instruction": "Add the cabbage for the last moment, then drain everything and cool it under cold water. Press out the water well.", "duration_seconds": 60},
+        {"instruction": "Warm the vegetable oil in a large pan and soften the onion without browning it. Stir in the garlic, ginger and turmeric for the last minute.", "duration_seconds": 300},
+        {"instruction": "Take the pan off the heat and add the vinegar, sugar and salt."},
+        {"instruction": "Toss the vegetables in the warm dressing until they are evenly yellow."},
+        {"instruction": "Chill in the fridge so that the flavors blend, and serve cold.", "duration_seconds": 3600}
+      ]
+    },
+    {
+      "title": "Mofo gasy, rice flour breakfast cakes",
+      "wikipedia": "Mofo gasy",
+      "description": "Small round cakes of sweet rice batter, crisp at the edge and springy inside, eaten with coffee in the morning. A pan for round pancakes or takoyaki replaces the special mold.",
+      "servings": 4, "prep_minutes": 15, "cook_minutes": 25, "total_minutes": 100,
+      "difficulty": "medium",
+      "countries": ["MG"],
+      "terms": [{"kind": "specialty", "name": "Fritter"}],
+      "ingredients": [
+        {"name": "fine rice flour", "ingredient": "Rice flour", "quantity": "300", "unit": "g"},
+        {"name": "water", "ingredient": "Water", "quantity": "380", "unit": "ml"},
+        {"name": "sugar", "ingredient": "Sugar", "quantity": "70", "unit": "g"},
+        {"name": "instant yeast", "ingredient": "Yeast", "quantity": "1", "unit": "tsp"},
+        {"name": "vanilla extract", "ingredient": "Vanilla", "quantity": "1", "unit": "tsp"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "0.25", "unit": "tsp"},
+        {"name": "vegetable oil", "ingredient": "Vegetable oil", "quantity": "3", "unit": "tbsp", "note": "for the mold"}
+      ],
+      "steps": [
+        {"instruction": "Whisk 2 tablespoons of the rice flour with 150 ml of the water in a small pan. Stir over medium heat until it turns into a thick paste, then let it cool until just warm."},
+        {"instruction": "Mix the rest of the rice flour with the sugar, yeast and salt. Whisk in the paste, the rest of the water and the vanilla extract until the batter is smooth and pours like cream."},
+        {"instruction": "Cover and leave in a warm place until the surface is full of bubbles.", "duration_seconds": 3600},
+        {"instruction": "Set the mold over medium-low heat and brush each hollow with vegetable oil. Stir the batter and fill the hollows almost to the top."},
+        {"instruction": "Cover and cook until the tops are nearly set and the bottoms are golden.", "duration_seconds": 240},
+        {"instruction": "Turn the cakes with a skewer and cook the other side until golden and springy.", "duration_seconds": 180},
+        {"instruction": "Repeat with the rest of the batter and eat the cakes warm."}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "country": "FR",
+  "imports": ["Cookbook:Pot-au-feu (Boiled Meat and Vegetables)"],
+  "recipes": [
+    {
+      "title": "Quiche Lorraine",
+      "wikipedia": "Quiche Lorraine",
+      "description": "A crisp shortcrust case with smoked bacon in a trembling custard of eggs and cream. The version from Lorraine has no cheese. Take it out while the center still wobbles.",
+      "servings": 6, "prep_minutes": 25, "cook_minutes": 55, "total_minutes": 140,
+      "difficulty": "easy",
+      "countries": ["FR"],
+      "terms": [{"kind": "region", "name": "Lorraine", "country": "FR"}, {"kind": "specialty", "name": "Pie"}],
+      "ingredients": [
+        {"name": "plain flour", "ingredient": "Flour", "quantity": "200", "unit": "g"},
+        {"name": "cold butter", "ingredient": "Butter", "quantity": "100", "unit": "g", "note": "in cubes"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "0.5", "unit": "tsp"},
+        {"name": "egg yolk", "ingredient": "Egg", "quantity": "1"},
+        {"name": "cold water", "ingredient": "Water", "quantity": "3", "unit": "tbsp"},
+        {"name": "smoked bacon", "ingredient": "Bacon", "quantity": "200", "unit": "g", "note": "in small strips", "section": "For the filling"},
+        {"name": "eggs", "ingredient": "Egg", "quantity": "4", "section": "For the filling"},
+        {"name": "crème fraîche", "ingredient": "Crème fraîche", "quantity": "400", "unit": "ml", "note": "or whipping cream", "section": "For the filling"},
+        {"name": "black pepper", "ingredient": "Black pepper", "quantity": "0.25", "unit": "tsp", "section": "For the filling"},
+        {"name": "ground nutmeg", "ingredient": "Nutmeg", "quantity": "0.25", "unit": "tsp", "section": "For the filling"}
+      ],
+      "steps": [
+        {"instruction": "Rub the flour, butter and salt to crumbs. Mix in the egg yolk and water, press to a ball, wrap and chill.", "duration_seconds": 2700},
+        {"instruction": "Heat the oven to 190 °C. Roll out the dough, line a 26 cm tart tin with it and prick the bottom."},
+        {"instruction": "Cover the dough with baking paper and baking beans and bake for 15 minutes. Take off the paper and beans and bake for 5 minutes more, until dry.", "duration_seconds": 1200},
+        {"instruction": "Fry the bacon in a dry pan until the fat runs and the edges are golden. Drain it.", "duration_seconds": 360},
+        {"instruction": "Whisk the eggs with the crème fraîche, pepper and nutmeg. The bacon is salty, so add no salt."},
+        {"instruction": "Scatter the bacon in the case, pour in the cream and bake until golden and just set in the center.", "duration_seconds": 1800},
+        {"instruction": "Rest for 10 minutes before cutting. Serve hot or warm."}
+      ]
+    },
+    {
+      "title": "Tarte Tatin",
+      "wikipedia": "Tarte Tatin",
+      "description": "Apples cooked in butter caramel under a lid of pastry, then turned upside down. Choose firm apples that hold their shape, and turn the tart out while it is warm.",
+      "servings": 8, "prep_minutes": 30, "cook_minutes": 60, "total_minutes": 100,
+      "difficulty": "medium",
+      "countries": ["FR"],
+      "terms": [{"kind": "specialty", "name": "Pie"}, {"kind": "specialty", "name": "Dessert"}],
+      "ingredients": [
+        {"name": "firm apples", "ingredient": "Apple", "quantity": "8", "note": "such as Golden Delicious or Braeburn, about 1.5 kg"},
+        {"name": "sugar", "ingredient": "Sugar", "quantity": "150", "unit": "g"},
+        {"name": "butter", "ingredient": "Butter", "quantity": "80", "unit": "g", "note": "in cubes"},
+        {"name": "pinch of salt", "ingredient": "Salt", "quantity": "1"},
+        {"name": "puff pastry", "ingredient": "Puff pastry", "quantity": "250", "unit": "g", "note": "all butter"},
+        {"name": "crème fraîche", "ingredient": "Crème fraîche", "quantity": "200", "unit": "g", "note": "to serve"}
+      ],
+      "steps": [
+        {"instruction": "Peel, core and quarter the apples. Heat the oven to 190 °C."},
+        {"instruction": "Melt the sugar in a 24 cm ovenproof pan over medium heat, without stirring, until it is a clear amber caramel. Take it off the heat and stir in the butter and salt."},
+        {"instruction": "Pack the apples tightly in the pan, rounded side down. Cook over medium heat until the caramel is thick and the apples begin to soften.", "duration_seconds": 1200},
+        {"instruction": "Roll the puff pastry into a round a little larger than the pan. Lay it over the apples, tuck the edge down inside the pan and prick it."},
+        {"instruction": "Bake until the pastry is dark golden and crisp.", "duration_seconds": 2100},
+        {"instruction": "Let it stand. Put a large plate over the pan and turn both over in one quick move, with oven gloves, because the caramel is hot.", "duration_seconds": 600},
+        {"instruction": "Serve warm with the crème fraîche."}
+      ]
+    }
+  ]
+}

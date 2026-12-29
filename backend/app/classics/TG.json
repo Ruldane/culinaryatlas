@@ -1,0 +1,125 @@
+{
+  "country": "TG",
+  "imports": [],
+  "recipes": [
+    {
+      "title": "Fétri dessi, okra sauce with shrimp and smoked fish",
+      "wikipedia": "Togolese cuisine", "pictured": false,
+      "description": "A silky okra stew with palm oil, shrimp and smoked fish, eaten with corn dough. Okra cut very small gives the long threads that people look for.",
+      "servings": 4, "prep_minutes": 25, "cook_minutes": 35, "total_minutes": 60,
+      "difficulty": "easy",
+      "countries": ["TG"],
+      "terms": [{"kind": "specialty", "name": "Stew"}],
+      "ingredients": [
+        {"name": "okra", "ingredient": "Okra", "quantity": "500", "unit": "g", "note": "trimmed and chopped very small"},
+        {"name": "red palm oil", "ingredient": "Palm oil", "quantity": "80", "unit": "ml"},
+        {"name": "onions", "ingredient": "Onion", "quantity": "2", "note": "finely chopped"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "3", "unit": "clove", "note": "crushed"},
+        {"name": "fresh ginger", "ingredient": "Ginger", "quantity": "1", "unit": "tbsp", "note": "grated"},
+        {"name": "tomatoes", "ingredient": "Tomato", "quantity": "3", "note": "blended"},
+        {"name": "Scotch bonnet chili", "ingredient": "Scotch bonnet chili", "quantity": "1", "note": "whole"},
+        {"name": "smoked mackerel", "ingredient": "Mackerel", "quantity": "250", "unit": "g", "note": "skin and bones removed, in large flakes"},
+        {"name": "shrimp", "ingredient": "Shrimp", "quantity": "300", "unit": "g", "note": "peeled and deveined"},
+        {"name": "fish stock", "ingredient": "Fish stock", "quantity": "600", "unit": "ml"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "0.5", "unit": "tsp"}
+      ],
+      "steps": [
+        {"instruction": "Heat the palm oil gently in a pot and cook the onions for 6 minutes until soft. Add the garlic and ginger for 1 minute."},
+        {"instruction": "Add the tomatoes and the whole chili and cook for 8 minutes, until the red oil rises.", "duration_seconds": 480},
+        {"instruction": "Pour in the fish stock, bring it to a boil and stir in the okra. Cook uncovered for 10 minutes, stirring often.", "duration_seconds": 600},
+        {"instruction": "Add the shrimp and cook for 3 to 4 minutes, until they are pink and firm all through.", "duration_seconds": 240},
+        {"instruction": "Fold in the smoked mackerel and heat it for 3 minutes. Take out the chili and add the salt if the sauce needs it.", "duration_seconds": 180},
+        {"instruction": "Serve hot with corn dough (akoumé) or rice."}
+      ]
+    },
+    {
+      "title": "Gboma dessi, spinach stew with beef",
+      "wikipedia": "Togolese cuisine", "pictured": false,
+      "description": "Gboma is the leaf of an African eggplant, cooked down with tomato, ginger and beef into a thick, dark green sauce. Spinach does the job well once it is squeezed very dry.",
+      "servings": 5, "prep_minutes": 25, "cook_minutes": 100, "total_minutes": 125,
+      "difficulty": "easy",
+      "countries": ["TG", "BJ"],
+      "terms": [{"kind": "specialty", "name": "Stew"}],
+      "ingredients": [
+        {"name": "stewing beef", "ingredient": "Beef", "quantity": "700", "unit": "g", "note": "cut into cubes"},
+        {"name": "onions", "ingredient": "Onion", "quantity": "3", "note": "chopped"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "4", "unit": "clove", "note": "crushed"},
+        {"name": "fresh ginger", "ingredient": "Ginger", "quantity": "1", "unit": "tbsp", "note": "grated"},
+        {"name": "aniseed", "ingredient": "Aniseed", "quantity": "0.5", "unit": "tsp", "note": "crushed"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1.5", "unit": "tsp"},
+        {"name": "spinach", "ingredient": "Spinach", "quantity": "1", "unit": "kg", "note": "in place of gboma leaves"},
+        {"name": "peanut oil", "ingredient": "Peanut oil", "quantity": "80", "unit": "ml"},
+        {"name": "tomato paste", "ingredient": "Tomato paste", "quantity": "2", "unit": "tbsp"},
+        {"name": "tomatoes", "ingredient": "Tomato", "quantity": "4", "note": "blended"},
+        {"name": "hot chili", "ingredient": "Chili", "quantity": "1", "note": "whole"},
+        {"name": "smoked fish", "ingredient": "Smoked fish", "quantity": "150", "unit": "g", "note": "boned and flaked"}
+      ],
+      "steps": [
+        {"instruction": "Put the beef in a pot with one third of the onions, half of the garlic, the ginger, aniseed, salt and 1 liter of water. Simmer, covered, for 60 minutes, until almost tender.", "duration_seconds": 3600},
+        {"instruction": "Meanwhile plunge the spinach into boiling water for 2 minutes. Cool it under cold water, squeeze out all the liquid and chop it.", "duration_seconds": 120},
+        {"instruction": "Lift the beef from its broth. Heat the peanut oil in a wide pot and brown the beef for 5 minutes, then take it out.", "duration_seconds": 300},
+        {"instruction": "Fry the rest of the onions in the oil until golden. Stir in the rest of the garlic and the tomato paste for 3 minutes, then add the tomatoes and cook for 10 minutes, until the oil rises.", "duration_seconds": 780},
+        {"instruction": "Add the beef, the whole chili and 400 ml of its broth and simmer for 10 minutes.", "duration_seconds": 600},
+        {"instruction": "Stir in the spinach and smoked fish. Cook uncovered for 10 minutes, until the sauce is thick and no water runs from it. Take out the chili and serve with corn dough or rice.", "duration_seconds": 600}
+      ]
+    },
+    {
+      "title": "Koklo meme, grilled chicken with chili sauce",
+      "wikipedia": "Togolese cuisine", "pictured": false,
+      "description": "A flattened chicken soaked in ginger, garlic and lemon, grilled slowly and served with a hot tomato sauce. Start it skin side up: the bones protect the meat.",
+      "servings": 4, "prep_minutes": 25, "cook_minutes": 50, "total_minutes": 200,
+      "difficulty": "easy",
+      "countries": ["TG"],
+      "terms": [{"kind": "specialty", "name": "Grill"}],
+      "ingredients": [
+        {"name": "chicken", "ingredient": "Chicken", "quantity": "1.5", "unit": "kg", "note": "one whole bird, backbone cut out, flattened", "section": "For the chicken"},
+        {"name": "fresh ginger", "ingredient": "Ginger", "quantity": "40", "unit": "g", "note": "grated", "section": "For the chicken"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "5", "unit": "clove", "note": "crushed", "section": "For the chicken"},
+        {"name": "lemon", "ingredient": "Lemon", "quantity": "1", "note": "juice only", "section": "For the chicken"},
+        {"name": "peanut oil", "ingredient": "Peanut oil", "quantity": "4", "unit": "tbsp", "section": "For the chicken"},
+        {"name": "black pepper", "ingredient": "Black pepper", "quantity": "1", "unit": "tsp", "section": "For the chicken"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "2", "unit": "tsp", "section": "For the chicken"},
+        {"name": "tomatoes", "ingredient": "Tomato", "quantity": "4", "note": "halved", "section": "For the chili sauce"},
+        {"name": "red chilies", "ingredient": "Chili", "quantity": "2", "quantity_max": "3", "note": "seeded for less heat", "section": "For the chili sauce"},
+        {"name": "onion", "ingredient": "Onion", "quantity": "1", "note": "in thick slices", "section": "For the chili sauce"}
+      ],
+      "steps": [
+        {"instruction": "Mix the ginger, garlic, lemon juice, 2 tablespoons of the peanut oil, the black pepper and 1.5 teaspoons of the salt. Rub this all over the chicken, also under the skin of the breast."},
+        {"instruction": "Cover the chicken and leave it in the fridge for 2 hours.", "duration_seconds": 7200},
+        {"instruction": "Heat a grill with a hot and a cooler side, or the oven to 200 °C. Put the chicken on the cooler side, skin up, close the lid and cook for 35 minutes.", "duration_seconds": 2100},
+        {"instruction": "Turn it skin down over the hot side for 8 to 10 minutes, until the skin is crisp and a thermometer shows 74 °C in the center of the thigh and the breast. Rest it for 10 minutes on a clean board.", "duration_seconds": 600},
+        {"instruction": "While the chicken rests, char the tomatoes, chilies and onion on the grill or in a hot dry pan for 8 minutes.", "duration_seconds": 480},
+        {"instruction": "Crush or blend them coarsely with the last 2 tablespoons of oil and the rest of the salt. Cut up the chicken and serve it with the sauce."}
+      ]
+    },
+    {
+      "title": "Ewa aganyin, mashed beans with dark pepper sauce",
+      "wikipedia": "Ewa Agoyin",
+      "description": "Beans cooked until they collapse, under a nearly black sauce of peppers and onion fried slowly in palm oil. Patience makes it: the sauce must darken without burning. Eat it with soft bread.",
+      "servings": 6, "prep_minutes": 20, "cook_minutes": 100, "total_minutes": 360,
+      "difficulty": "medium",
+      "countries": ["TG", "BJ", "NG"],
+      "terms": [{"kind": "specialty", "name": "Sauce"}],
+      "ingredients": [
+        {"name": "dried black-eyed peas or brown beans", "ingredient": "Black-eyed pea", "quantity": "500", "unit": "g", "section": "For the beans"},
+        {"name": "onion", "ingredient": "Onion", "quantity": "1", "note": "halved", "section": "For the beans"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1.5", "unit": "tsp", "section": "For the beans"},
+        {"name": "red bell peppers", "ingredient": "Bell pepper", "quantity": "4", "note": "seeded", "section": "For the sauce"},
+        {"name": "dried red chilies", "ingredient": "Chili", "quantity": "4", "note": "mild to medium, soaked in hot water for 20 minutes", "section": "For the sauce"},
+        {"name": "onions", "ingredient": "Onion", "quantity": "2", "note": "finely chopped", "section": "For the sauce"},
+        {"name": "fresh ginger", "ingredient": "Ginger", "quantity": "1", "unit": "tbsp", "note": "grated", "section": "For the sauce"},
+        {"name": "red palm oil", "ingredient": "Palm oil", "quantity": "150", "unit": "ml", "section": "For the sauce"},
+        {"name": "ground dried crayfish", "ingredient": "Crayfish", "quantity": "1", "unit": "tbsp", "note": "or ground dried shrimp", "section": "For the sauce"}
+      ],
+      "steps": [
+        {"instruction": "Cover the beans with plenty of cold water and soak them for 4 hours, then drain.", "duration_seconds": 14400},
+        {"instruction": "Put the beans in a pot with the halved onion and fresh water 5 cm above them. Boil hard for 10 minutes.", "duration_seconds": 600},
+        {"instruction": "Lower the heat and simmer for 60 to 75 minutes, until a bean crushes to cream between two fingers. Drain off extra water, add 1 teaspoon of the salt and mash roughly.", "duration_seconds": 4500},
+        {"instruction": "Meanwhile blend the bell peppers with the drained chilies. Boil this puree in a small pan until nearly all the water is gone, about 15 minutes.", "duration_seconds": 900},
+        {"instruction": "Warm the palm oil in a heavy pan on medium-low heat, without letting it smoke, and fry the chopped onions for 12 minutes, until dark brown.", "duration_seconds": 720},
+        {"instruction": "Add the pepper puree and ginger. Fry on low heat for 20 to 25 minutes, stirring often, until the sauce is dark, grainy and swims in its oil. Stir in the crayfish and the rest of the salt for the last 2 minutes.", "duration_seconds": 1500},
+        {"instruction": "Put the hot beans in bowls and spoon the sauce with its oil on top."}
+      ]
+    }
+  ]
+}

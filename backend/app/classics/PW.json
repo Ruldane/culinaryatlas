@@ -1,0 +1,66 @@
+{
+  "country": "PW",
+  "imports": [],
+  "recipes": [
+    {
+      "title": "Demok, taro leaf and coconut soup",
+      "wikipedia": "Palau", "pictured": false,
+      "description": "A deep green soup of taro leaves and coconut milk, here with crab meat. Spinach is the easy choice abroad: true taro leaves need long boiling before you can eat them.",
+      "servings": 4,
+      "prep_minutes": 20,
+      "cook_minutes": 30,
+      "total_minutes": 50,
+      "difficulty": "easy",
+      "countries": ["PW"],
+      "terms": [{"kind": "specialty", "name": "Soup"}],
+      "ingredients": [
+        {"name": "spinach", "ingredient": "Spinach", "quantity": "700", "unit": "g", "note": "in place of taro leaves, which must first boil for 45 minutes in plenty of water"},
+        {"name": "vegetable oil", "ingredient": "Vegetable oil", "quantity": "1", "unit": "tbsp"},
+        {"name": "onion", "ingredient": "Onion", "quantity": "1", "note": "chopped"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "2", "unit": "clove", "note": "crushed"},
+        {"name": "fresh ginger", "ingredient": "Ginger", "quantity": "1", "unit": "tbsp", "note": "grated"},
+        {"name": "water", "ingredient": "Water", "quantity": "600", "unit": "ml"},
+        {"name": "coconut milk", "ingredient": "Coconut milk", "quantity": "400", "unit": "ml"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1", "unit": "tsp"},
+        {"name": "cooked crab meat", "ingredient": "Crab", "quantity": "250", "unit": "g", "note": "from the shop; leave it out for a meatless soup"}
+      ],
+      "steps": [
+        {"instruction": "Cook the onion in the oil in a wide pot until soft, then add the garlic and ginger for 1 minute.", "duration_seconds": 420},
+        {"instruction": "Add the spinach by handfuls and stir until it has wilted.", "duration_seconds": 240},
+        {"instruction": "Pour in the water, add the salt and simmer until the spinach is very soft. Blend it if you like it smooth.", "duration_seconds": 600},
+        {"instruction": "Stir in the coconut milk and heat gently, without boiling hard.", "duration_seconds": 240},
+        {"instruction": "Add the crab meat and heat until steaming hot. Serve in bowls.", "duration_seconds": 180}
+      ]
+    },
+    {
+      "title": "Tama tuu, banana doughnut balls",
+      "wikipedia": "Palau", "pictured": false,
+      "description": "Small round doughnuts with mashed banana in the dough, brown outside and soft inside. Keep them the size of a walnut, or the middle stays wet.",
+      "servings": 6,
+      "prep_minutes": 15,
+      "cook_minutes": 20,
+      "total_minutes": 35,
+      "difficulty": "easy",
+      "countries": ["PW"],
+      "terms": [{"kind": "specialty", "name": "Fritter"}, {"kind": "specialty", "name": "Dessert"}],
+      "ingredients": [
+        {"name": "very ripe bananas", "ingredient": "Banana", "quantity": "300", "unit": "g", "note": "weighed after peeling"},
+        {"name": "egg", "ingredient": "Egg", "quantity": "1"},
+        {"name": "sugar", "ingredient": "Sugar", "quantity": "80", "unit": "g"},
+        {"name": "milk", "ingredient": "Milk", "quantity": "80", "unit": "ml"},
+        {"name": "all-purpose flour", "ingredient": "Flour", "quantity": "280", "unit": "g"},
+        {"name": "baking powder", "ingredient": "Baking powder", "quantity": "2.5", "unit": "tsp"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "0.25", "unit": "tsp"},
+        {"name": "vegetable oil", "ingredient": "Vegetable oil", "quantity": "1", "unit": "l", "note": "for frying"}
+      ],
+      "steps": [
+        {"instruction": "Mash the bananas until smooth and beat in the egg, sugar and milk."},
+        {"instruction": "Mix the flour, baking powder and salt, and stir them in just until no dry flour is left. The batter should be thick and sticky."},
+        {"instruction": "Heat the oil to 170 °C in a deep pot, no more than half full."},
+        {"instruction": "Drop in balls the size of a walnut from two oiled spoons, 6 or 7 at a time. Fry, turning, until deep brown on all sides.", "duration_seconds": 300},
+        {"instruction": "Break one open to check that the middle is dry, then fry the rest."},
+        {"instruction": "Drain on paper and eat warm."}
+      ]
+    }
+  ]
+}

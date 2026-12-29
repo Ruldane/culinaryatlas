@@ -1,0 +1,101 @@
+{
+  "country": "SE",
+  "imports": ["Cookbook:Kroppkakor (Swedish Potato and Pork Dumplings)"],
+  "recipes": [
+    {
+      "title": "Köttbullar, meatballs with cream sauce",
+      "wikipedia": "Meatball",
+      "description": "Small beef and pork meatballs with allspice, served with mashed potatoes, brown cream sauce and lingonberry jam. Soaked breadcrumbs keep them tender.",
+      "servings": 4, "prep_minutes": 30, "cook_minutes": 25, "total_minutes": 55,
+      "difficulty": "easy",
+      "countries": ["SE"],
+      "terms": [],
+      "ingredients": [
+        {"name": "dry breadcrumbs", "ingredient": "Breadcrumbs", "quantity": "60", "unit": "g"},
+        {"name": "milk", "ingredient": "Milk", "quantity": "150", "unit": "ml"},
+        {"name": "onion", "ingredient": "Onion", "quantity": "1", "note": "finely grated"},
+        {"name": "ground beef", "ingredient": "Beef", "quantity": "300", "unit": "g"},
+        {"name": "ground pork", "ingredient": "Pork", "quantity": "200", "unit": "g"},
+        {"name": "egg", "ingredient": "Egg", "quantity": "1"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1.25", "unit": "tsp"},
+        {"name": "ground allspice", "ingredient": "Allspice", "quantity": "0.5", "unit": "tsp"},
+        {"name": "white pepper", "ingredient": "Pepper", "quantity": "0.25", "unit": "tsp"},
+        {"name": "butter", "ingredient": "Butter", "quantity": "40", "unit": "g"},
+        {"name": "plain flour", "ingredient": "Flour", "quantity": "1.5", "unit": "tbsp"},
+        {"name": "beef stock", "ingredient": "Beef stock", "quantity": "300", "unit": "ml"},
+        {"name": "whipping cream", "ingredient": "Cream", "quantity": "150", "unit": "ml"},
+        {"name": "soy sauce", "ingredient": "Soy sauce", "quantity": "1", "unit": "tbsp"},
+        {"name": "mashed potatoes", "ingredient": "Potato", "quantity": "800", "unit": "g", "note": "hot, to serve"},
+        {"name": "lingonberry jam", "ingredient": "Lingonberry", "quantity": "100", "unit": "g", "note": "or cranberry sauce"}
+      ],
+      "steps": [
+        {"instruction": "Stir the breadcrumbs into the milk and let them swell.", "duration_seconds": 600},
+        {"instruction": "Mix in the onion, ground beef, ground pork, egg, salt, allspice and white pepper until smooth. Shape balls of 3 cm with wet hands."},
+        {"instruction": "Melt the butter in a wide pan and fry the meatballs in two batches, shaking the pan often, until brown all over and 71 °C in the center. Keep them on a warm plate.", "duration_seconds": 600},
+        {"instruction": "Stir the flour into the fat in the pan for 1 minute. Whisk in the stock little by little."},
+        {"instruction": "Add the cream and soy sauce and simmer until the sauce coats a spoon.", "duration_seconds": 300},
+        {"instruction": "Return the meatballs to the sauce until hot. Serve with the mashed potatoes and lingonberry jam."}
+      ]
+    },
+    {
+      "title": "Janssons frestelse, potato gratin with sprats",
+      "wikipedia": "Jansson's temptation",
+      "description": "Potato sticks baked in cream with onion and sweet-spiced pickled sprats, which melt into the sauce. Swedish shops call the sprats ansjovis: they are not anchovies.",
+      "servings": 6, "prep_minutes": 30, "cook_minutes": 65, "total_minutes": 95,
+      "difficulty": "easy",
+      "countries": ["SE"],
+      "terms": [],
+      "ingredients": [
+        {"name": "waxy potatoes", "ingredient": "Potato", "quantity": "1", "unit": "kg", "note": "in thin sticks"},
+        {"name": "onions", "ingredient": "Onion", "quantity": "2", "note": "thinly sliced"},
+        {"name": "butter", "ingredient": "Butter", "quantity": "40", "unit": "g"},
+        {"name": "Swedish pickled sprats", "ingredient": "Sprat", "quantity": "125", "unit": "g", "note": "sold as ansjovis"},
+        {"name": "whipping cream", "ingredient": "Cream", "quantity": "300", "unit": "ml"},
+        {"name": "milk", "ingredient": "Milk", "quantity": "150", "unit": "ml"},
+        {"name": "white pepper", "ingredient": "Pepper", "quantity": "0.25", "unit": "tsp"},
+        {"name": "dry breadcrumbs", "ingredient": "Breadcrumbs", "quantity": "3", "unit": "tbsp"}
+      ],
+      "steps": [
+        {"instruction": "Heat the oven to 200 °C. Butter a 2 liter baking dish with a little of the butter."},
+        {"instruction": "Cook the onions in half of the remaining butter until soft and golden.", "duration_seconds": 600},
+        {"instruction": "Layer half of the potatoes, all the onions and the sprats in the dish, and cover with the rest of the potatoes. Do not rinse the potatoes: their starch thickens the cream."},
+        {"instruction": "Mix the cream and milk with 2 tablespoons of the liquid from the sprats and the white pepper, and pour it over. Salt is not needed."},
+        {"instruction": "Scatter the breadcrumbs on top and dot with the rest of the butter."},
+        {"instruction": "Bake until the top is golden brown and a knife slides through the potatoes. Rest for 5 minutes before serving.", "duration_seconds": 3300}
+      ]
+    },
+    {
+      "title": "Semlor, cardamom buns with almond paste and cream",
+      "wikipedia": "Semla",
+      "description": "Soft cardamom buns filled with almond paste and a thick layer of whipped cream, eaten before Lent. Some people serve them in a bowl of hot milk.",
+      "servings": 10, "prep_minutes": 45, "cook_minutes": 12, "total_minutes": 175,
+      "difficulty": "medium",
+      "countries": ["SE", "FI", "DK", "NO"],
+      "terms": [{"kind": "specialty", "name": "Bread"}, {"kind": "specialty", "name": "Dessert"}],
+      "ingredients": [
+        {"name": "lukewarm milk", "ingredient": "Milk", "quantity": "250", "unit": "ml"},
+        {"name": "dried yeast", "ingredient": "Yeast", "quantity": "7", "unit": "g"},
+        {"name": "sugar", "ingredient": "Sugar", "quantity": "70", "unit": "g"},
+        {"name": "ground cardamom", "ingredient": "Cardamom", "quantity": "1.5", "unit": "tsp"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "0.5", "unit": "tsp"},
+        {"name": "egg", "ingredient": "Egg", "quantity": "1"},
+        {"name": "bread flour", "ingredient": "Flour", "quantity": "430", "unit": "g"},
+        {"name": "soft butter", "ingredient": "Butter", "quantity": "80", "unit": "g"},
+        {"name": "egg", "ingredient": "Egg", "quantity": "1", "note": "beaten, to brush"},
+        {"name": "almond paste", "ingredient": "Almond", "quantity": "200", "unit": "g", "note": "with 50 % almonds, grated", "section": "For the filling"},
+        {"name": "milk", "ingredient": "Milk", "quantity": "80", "unit": "ml", "section": "For the filling"},
+        {"name": "cold whipping cream", "ingredient": "Cream", "quantity": "400", "unit": "ml", "section": "For the filling"},
+        {"name": "icing sugar", "ingredient": "Sugar", "quantity": "2", "unit": "tbsp", "section": "For the filling"}
+      ],
+      "steps": [
+        {"instruction": "Stir the yeast into the 250 ml of milk. Add the sugar, cardamom, salt, one egg and the flour, and knead for 5 minutes. Knead in the butter until the dough is smooth and elastic."},
+        {"instruction": "Cover and let it rise until doubled.", "duration_seconds": 3600},
+        {"instruction": "Shape 10 smooth balls, set them on a lined tray, cover and let them rise until puffy.", "duration_seconds": 2400},
+        {"instruction": "Heat the oven to 210 °C. Brush the buns with the beaten egg and bake until golden brown. Cool under a towel.", "duration_seconds": 720},
+        {"instruction": "Cut a lid off each bun and scoop out some of the crumb. Mash the crumb with the almond paste and the 80 ml of milk to a soft filling, and spoon it back into the buns."},
+        {"instruction": "Whip the cream until firm and pipe a thick ring on each bun. Set the lids on top and dust with the icing sugar."},
+        {"instruction": "Eat on the same day and keep the filled buns in the fridge."}
+      ]
+    }
+  ]
+}

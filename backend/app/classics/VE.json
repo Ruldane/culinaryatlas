@@ -1,0 +1,141 @@
+{
+  "country": "VE",
+  "imports": [],
+  "recipes": [
+    {
+      "title": "Pabellón criollo",
+      "wikipedia": "Pabellón criollo",
+      "description": "Shredded beef in a tomato and pepper sauce beside black beans, white rice and fried sweet plantain, the national plate. The beef tastes even better when it is cooked a day ahead.",
+      "servings": 6, "prep_minutes": 45, "cook_minutes": 160, "total_minutes": 685,
+      "difficulty": "medium",
+      "countries": ["VE"],
+      "terms": [],
+      "ingredients": [
+        {"name": "dried black beans", "ingredient": "Black bean", "quantity": "400", "unit": "g", "section": "For the black beans"},
+        {"name": "onion", "ingredient": "Onion", "quantity": "1", "note": "chopped", "section": "For the black beans"},
+        {"name": "green bell pepper", "ingredient": "Bell pepper", "quantity": "1", "note": "chopped", "section": "For the black beans"},
+        {"name": "ground cumin", "ingredient": "Cumin", "quantity": "1", "unit": "tsp", "section": "For the black beans"},
+        {"name": "brown sugar", "ingredient": "Sugar", "quantity": "1", "unit": "tbsp", "note": "or papelón", "section": "For the black beans"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1.5", "unit": "tsp", "section": "For the black beans"},
+        {"name": "beef flank", "ingredient": "Beef", "quantity": "1", "unit": "kg", "section": "For the beef"},
+        {"name": "vegetable oil", "ingredient": "Vegetable oil", "quantity": "3", "unit": "tbsp", "section": "For the beef"},
+        {"name": "ground annatto", "ingredient": "Annatto", "quantity": "1", "unit": "tsp", "note": "or sweet paprika", "section": "For the beef"},
+        {"name": "onions", "ingredient": "Onion", "quantity": "2", "note": "sliced", "section": "For the beef"},
+        {"name": "red bell peppers", "ingredient": "Bell pepper", "quantity": "2", "note": "in strips", "section": "For the beef"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "4", "unit": "clove", "note": "chopped", "section": "For the beef"},
+        {"name": "chopped tomatoes", "ingredient": "Tomato", "quantity": "1", "unit": "can", "note": "400 g", "section": "For the beef"},
+        {"name": "Worcestershire sauce", "ingredient": "Worcestershire sauce", "quantity": "2", "unit": "tbsp", "section": "For the beef"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "2", "unit": "tsp", "section": "For the beef"},
+        {"name": "long-grain rice", "ingredient": "Rice", "quantity": "400", "unit": "g", "section": "To serve"},
+        {"name": "ripe plantains", "ingredient": "Plantain", "quantity": "3", "note": "skin almost black, in long slices", "section": "To serve"},
+        {"name": "vegetable oil", "ingredient": "Vegetable oil", "quantity": "100", "unit": "ml", "note": "for frying", "section": "To serve"},
+        {"name": "fresh white cheese", "ingredient": "Cheese", "quantity": "100", "unit": "g", "note": "grated", "section": "To serve"}
+      ],
+      "steps": [
+        {"instruction": "Soak the black beans in cold water overnight, then drain them.", "duration_seconds": 28800},
+        {"instruction": "Cover the beans with 2 liters of fresh water and boil hard for 10 minutes. Add the chopped onion, green pepper and cumin and simmer until creamy. Stir in the brown sugar and salt at the end.", "duration_seconds": 6000},
+        {"instruction": "At the same time, cover the beef with water, add 1 teaspoon of the salt and simmer until it pulls apart. Keep 250 ml of the broth and shred the beef along the grain.", "duration_seconds": 7200},
+        {"instruction": "Warm the 3 tablespoons of oil with the annatto. Cook the sliced onions and red peppers until soft, then add the garlic.", "duration_seconds": 600},
+        {"instruction": "Add the beef, tomatoes, Worcestershire sauce, broth and the rest of the salt. Simmer until the sauce clings to the meat.", "duration_seconds": 1500},
+        {"instruction": "Cook the rice in 800 ml of salted water, covered, until dry and fluffy.", "duration_seconds": 1080},
+        {"instruction": "Fry the plantains in the oil over medium heat until deep gold on both sides.", "duration_seconds": 480},
+        {"instruction": "Serve the beef, rice and beans in three bands on each plate, with the plantains beside them and the cheese over the beans."}
+      ]
+    },
+    {
+      "title": "Reina pepiada, arepas with chicken and avocado",
+      "wikipedia": "Arepa",
+      "pictured": false,
+      "description": "Crisp corn cakes split and filled with a creamy chicken and avocado salad, the best-loved arepa of Caracas. Use precooked corn flour: ordinary cornmeal does not hold together.",
+      "servings": 4, "prep_minutes": 35, "cook_minutes": 50, "total_minutes": 85,
+      "difficulty": "easy",
+      "countries": ["VE"],
+      "terms": [{"kind": "region", "name": "Caracas", "country": "VE"}, {"kind": "specialty", "name": "Bread"}],
+      "ingredients": [
+        {"name": "warm water", "ingredient": "Water", "quantity": "480", "unit": "ml", "section": "For the arepas"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1", "unit": "tsp", "section": "For the arepas"},
+        {"name": "precooked white corn flour", "ingredient": "Corn flour", "quantity": "350", "unit": "g", "note": "masarepa, such as the kind sold for arepas", "section": "For the arepas"},
+        {"name": "vegetable oil", "ingredient": "Vegetable oil", "quantity": "2", "unit": "tbsp", "section": "For the arepas"},
+        {"name": "boneless chicken breasts", "ingredient": "Chicken", "quantity": "500", "unit": "g", "section": "For the filling"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1", "unit": "tsp", "section": "For the filling"},
+        {"name": "avocados", "ingredient": "Avocado", "quantity": "2", "note": "ripe", "section": "For the filling"},
+        {"name": "mayonnaise", "ingredient": "Mayonnaise", "quantity": "4", "unit": "tbsp", "section": "For the filling"},
+        {"name": "lime juice", "ingredient": "Lime", "quantity": "2", "unit": "tbsp", "section": "For the filling"},
+        {"name": "spring onions", "ingredient": "Spring onion", "quantity": "2", "note": "finely sliced", "section": "For the filling"},
+        {"name": "cilantro", "ingredient": "Cilantro", "quantity": "3", "unit": "tbsp", "note": "chopped", "section": "For the filling"}
+      ],
+      "steps": [
+        {"instruction": "Cover the chicken with water, add its salt and simmer gently until it reads 74 °C in the center. Cool it in the fridge and shred it finely.", "duration_seconds": 1200},
+        {"instruction": "Dissolve the salt for the arepas in the warm water. Rain in the corn flour while you stir with your hand, then knead until no lumps are left. Let it rest.", "duration_seconds": 420},
+        {"instruction": "Shape 8 balls and flatten them to discs 1.5 cm thick. Smooth any cracks with wet fingers."},
+        {"instruction": "Heat a pan with a film of the vegetable oil and brown the arepas over medium heat, about 6 minutes on each side.", "duration_seconds": 720},
+        {"instruction": "Finish them in the oven at 180 °C until they sound hollow when you tap them.", "duration_seconds": 900},
+        {"instruction": "Mash one avocado with the mayonnaise and lime juice. Stir in the chicken, spring onions and cilantro. Dice the second avocado and fold it in."},
+        {"instruction": "Split the arepas, take out a little of the soft inside, fill them well and serve at once."}
+      ]
+    },
+    {
+      "title": "Cachapas with queso de mano",
+      "wikipedia": "Cachapa",
+      "description": "Thick, sweet pancakes of ground fresh corn, folded over soft white cheese, from roadside stands. Keep the heat low: the sugar of the corn burns before the middle is set.",
+      "servings": 4, "prep_minutes": 20, "cook_minutes": 35, "total_minutes": 55,
+      "difficulty": "easy",
+      "countries": ["VE"],
+      "terms": [{"kind": "specialty", "name": "Bread"}],
+      "ingredients": [
+        {"name": "corn kernels", "ingredient": "Corn", "quantity": "800", "unit": "g", "note": "fresh from about 6 cobs, or frozen and thawed"},
+        {"name": "milk", "ingredient": "Milk", "quantity": "60", "unit": "ml"},
+        {"name": "egg", "ingredient": "Egg", "quantity": "1"},
+        {"name": "sugar", "ingredient": "Sugar", "quantity": "2", "unit": "tbsp"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1", "unit": "tsp"},
+        {"name": "precooked corn flour", "ingredient": "Corn flour", "quantity": "80", "unit": "g", "note": "masarepa, or fine cornmeal"},
+        {"name": "butter", "ingredient": "Butter", "quantity": "60", "unit": "g"},
+        {"name": "queso de mano", "ingredient": "Cheese", "quantity": "300", "unit": "g", "note": "or fresh mozzarella, sliced"}
+      ],
+      "steps": [
+        {"instruction": "Blend the corn with the milk, egg, sugar and salt in short pulses. Small pieces of corn should remain."},
+        {"instruction": "Stir in the corn flour and let the batter thicken. It should drop from the spoon in lumps.", "duration_seconds": 600},
+        {"instruction": "Heat a nonstick or cast-iron pan over medium-low heat and rub it with a little of the butter."},
+        {"instruction": "Spread a ladle of batter to a round 1 cm thick and 15 cm wide. Cook until holes open on top and the bottom is dark gold.", "duration_seconds": 240},
+        {"instruction": "Turn it carefully with a wide spatula and cook the other side until the middle feels firm. Make 8 in this way.", "duration_seconds": 180},
+        {"instruction": "Spread each hot cachapa with butter, lay the queso de mano on one half, fold it and serve at once."}
+      ]
+    },
+    {
+      "title": "Golfeados, sticky buns with cane sugar and cheese",
+      "wikipedia": "Venezuelan cuisine",
+      "pictured": false,
+      "description": "Soft spiral buns with raw cane sugar, salty white cheese and anise, glazed with syrup and eaten with a slice of fresh cheese. Roll the dough thin, so that there are many layers.",
+      "servings": 12, "prep_minutes": 45, "cook_minutes": 35, "total_minutes": 210,
+      "difficulty": "medium",
+      "countries": ["VE"],
+      "terms": [{"kind": "specialty", "name": "Bread"}, {"kind": "specialty", "name": "Dessert"}],
+      "ingredients": [
+        {"name": "wheat flour", "ingredient": "Flour", "quantity": "550", "unit": "g", "section": "For the dough"},
+        {"name": "instant yeast", "ingredient": "Yeast", "quantity": "7", "unit": "g", "section": "For the dough"},
+        {"name": "sugar", "ingredient": "Sugar", "quantity": "80", "unit": "g", "section": "For the dough"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1", "unit": "tsp", "section": "For the dough"},
+        {"name": "warm milk", "ingredient": "Milk", "quantity": "240", "unit": "ml", "section": "For the dough"},
+        {"name": "egg", "ingredient": "Egg", "quantity": "1", "section": "For the dough"},
+        {"name": "soft butter", "ingredient": "Butter", "quantity": "80", "unit": "g", "section": "For the dough"},
+        {"name": "soft butter", "ingredient": "Butter", "quantity": "50", "unit": "g", "section": "For the filling"},
+        {"name": "papelón", "ingredient": "Panela", "quantity": "300", "unit": "g", "note": "grated, also sold as panela, or dark brown sugar", "section": "For the filling"},
+        {"name": "salty white cheese", "ingredient": "Cheese", "quantity": "200", "unit": "g", "note": "queso llanero or feta, finely crumbled", "section": "For the filling"},
+        {"name": "anise seeds", "ingredient": "Anise", "quantity": "1", "unit": "tbsp", "section": "For the filling"},
+        {"name": "papelón", "ingredient": "Panela", "quantity": "150", "unit": "g", "section": "For the glaze"},
+        {"name": "water", "ingredient": "Water", "quantity": "150", "unit": "ml", "section": "For the glaze"},
+        {"name": "fresh mozzarella", "ingredient": "Mozzarella", "quantity": "250", "unit": "g", "note": "or queso de mano, sliced, to serve", "section": "For the glaze"}
+      ],
+      "steps": [
+        {"instruction": "Mix the flour, yeast, sugar and salt. Add the warm milk, egg and soft butter and knead for 10 minutes, until smooth and elastic.", "duration_seconds": 600},
+        {"instruction": "Cover the dough and leave it in a warm place until doubled.", "duration_seconds": 4500},
+        {"instruction": "Roll it out to a rectangle of 50 by 35 cm. Spread it with the butter for the filling and scatter the grated papelón, salty cheese and anise over it."},
+        {"instruction": "Roll it up tightly from the long side and cut it into 12 pieces. Set them in a lined tray, close but not touching, and let them rise again.", "duration_seconds": 2400},
+        {"instruction": "Heat the oven to 180 °C. Boil the papelón for the glaze with the water until it is a light syrup.", "duration_seconds": 480},
+        {"instruction": "Bake the buns until they begin to brown.", "duration_seconds": 1080},
+        {"instruction": "Brush them generously with the syrup and bake until deep brown and sticky.", "duration_seconds": 600},
+        {"instruction": "Cool for 10 minutes and serve warm with a slice of the mozzarella on top.", "duration_seconds": 600}
+      ]
+    }
+  ]
+}

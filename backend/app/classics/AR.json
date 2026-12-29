@@ -1,0 +1,144 @@
+{
+  "country": "AR",
+  "imports": [],
+  "recipes": [
+    {
+      "title": "Asado with chimichurri",
+      "wikipedia": "Asado",
+      "description": "Beef ribs, flank and chorizo grilled slowly over embers, never over flames, with a sharp parsley and garlic sauce. Salt and patience do the work: start with the bone side down.",
+      "servings": 8, "prep_minutes": 40, "cook_minutes": 90, "total_minutes": 160,
+      "difficulty": "medium",
+      "countries": ["AR", "UY", "PY", "CL"],
+      "terms": [{"kind": "specialty", "name": "Grill"}],
+      "ingredients": [
+        {"name": "parsley", "ingredient": "Parsley", "quantity": "1", "unit": "bunch", "note": "finely chopped", "section": "For the chimichurri"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "4", "unit": "clove", "note": "finely chopped", "section": "For the chimichurri"},
+        {"name": "dried oregano", "ingredient": "Oregano", "quantity": "2", "unit": "tsp", "section": "For the chimichurri"},
+        {"name": "chili flakes", "ingredient": "Chili flakes", "quantity": "1", "unit": "tsp", "section": "For the chimichurri"},
+        {"name": "red wine vinegar", "ingredient": "Vinegar", "quantity": "60", "unit": "ml", "section": "For the chimichurri"},
+        {"name": "warm water", "ingredient": "Water", "quantity": "2", "unit": "tbsp", "section": "For the chimichurri"},
+        {"name": "sunflower oil", "ingredient": "Sunflower oil", "quantity": "120", "unit": "ml", "section": "For the chimichurri"},
+        {"name": "fine salt", "ingredient": "Salt", "quantity": "1", "unit": "tsp", "section": "For the chimichurri"},
+        {"name": "beef short ribs, cut across the bone", "ingredient": "Beef", "quantity": "2", "unit": "kg", "note": "tira de asado, in strips 5 cm wide", "section": "For the grill"},
+        {"name": "beef flank in one piece", "ingredient": "Beef", "quantity": "1.2", "unit": "kg", "note": "vacío, with its fat", "section": "For the grill"},
+        {"name": "fresh pork chorizos", "ingredient": "Sausage", "quantity": "8", "section": "For the grill"},
+        {"name": "coarse salt", "ingredient": "Salt", "quantity": "2", "unit": "tbsp", "section": "For the grill"},
+        {"name": "crusty rolls", "ingredient": "Bread", "quantity": "8", "section": "For the grill"}
+      ],
+      "steps": [
+        {"instruction": "Dissolve the fine salt in the warm water with the vinegar. Stir in the parsley, garlic, oregano, chili flakes and sunflower oil. Let the chimichurri stand while you cook, and keep any that is left in the fridge for up to 3 days."},
+        {"instruction": "Light a charcoal or wood fire and wait until the embers are covered with white ash. You should be able to hold your hand at grill height for 5 to 6 seconds.", "duration_seconds": 2400},
+        {"instruction": "Rub the ribs and the flank with the coarse salt. Lay the ribs bone side down and the flank fat side down on the grill."},
+        {"instruction": "Cook without hurry, and add a few fresh embers when the heat drops, until the lower side is deep brown.", "duration_seconds": 2700},
+        {"instruction": "Put the chorizos at the cooler edge at the same time and turn them now and then until they read 71 °C in the center.", "duration_seconds": 2100},
+        {"instruction": "Turn the ribs and the flank and finish them on the other side. The flank must reach at least 63 °C in the center, and the ribs should be well done and tender.", "duration_seconds": 1500},
+        {"instruction": "Rest the meat for 10 minutes.", "duration_seconds": 600},
+        {"instruction": "Serve the chorizos first, split in the rolls with chimichurri. Then slice the flank against the grain and carry it to the table with the ribs."}
+      ]
+    },
+    {
+      "title": "Empanadas tucumanas, baked beef empanadas",
+      "wikipedia": "Empanada",
+      "pictured": false,
+      "description": "Small baked turnovers from Tucumán with hand-cut beef, spring onion, egg and cumin, very juicy inside. Chill the filling until it sets, so that the juice stays in the pastry.",
+      "servings": 6, "prep_minutes": 70, "cook_minutes": 75, "total_minutes": 270,
+      "difficulty": "medium",
+      "countries": ["AR", "CL", "BO", "PY", "UY", "CO", "VE"],
+      "terms": [{"kind": "region", "name": "Tucumán", "country": "AR"}, {"kind": "specialty", "name": "Pastry"}],
+      "ingredients": [
+        {"name": "beef flank", "ingredient": "Beef", "quantity": "700", "unit": "g", "note": "in one piece", "section": "For the filling"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "2", "unit": "tsp", "section": "For the filling"},
+        {"name": "lard", "ingredient": "Lard", "quantity": "60", "unit": "g", "note": "or beef dripping", "section": "For the filling"},
+        {"name": "onions", "ingredient": "Onion", "quantity": "2", "note": "finely chopped", "section": "For the filling"},
+        {"name": "sweet paprika", "ingredient": "Paprika", "quantity": "1", "unit": "tbsp", "section": "For the filling"},
+        {"name": "ground cumin", "ingredient": "Cumin", "quantity": "2", "unit": "tsp", "section": "For the filling"},
+        {"name": "chili flakes", "ingredient": "Chili flakes", "quantity": "1", "unit": "tsp", "section": "For the filling"},
+        {"name": "white wine vinegar", "ingredient": "Vinegar", "quantity": "1", "unit": "tbsp", "section": "For the filling"},
+        {"name": "spring onions", "ingredient": "Spring onion", "quantity": "5", "note": "sliced", "section": "For the filling"},
+        {"name": "eggs", "ingredient": "Egg", "quantity": "2", "note": "hard-boiled and chopped", "section": "For the filling"},
+        {"name": "wheat flour", "ingredient": "Flour", "quantity": "500", "unit": "g", "section": "For the dough"},
+        {"name": "fine salt", "ingredient": "Salt", "quantity": "1.5", "unit": "tsp", "section": "For the dough"},
+        {"name": "melted lard", "ingredient": "Lard", "quantity": "100", "unit": "g", "section": "For the dough"},
+        {"name": "warm water", "ingredient": "Water", "quantity": "190", "unit": "ml", "section": "For the dough"},
+        {"name": "lemons", "ingredient": "Lemon", "quantity": "2", "note": "in wedges", "section": "To serve"}
+      ],
+      "steps": [
+        {"instruction": "Cover the beef with water, add the 2 teaspoons of salt and simmer until just tender. Let it cool in its broth.", "duration_seconds": 2700},
+        {"instruction": "Cut the beef by hand into cubes of 5 mm. Keep 200 ml of the broth."},
+        {"instruction": "Melt the lard and soften the onions. Take the pan off the heat and stir in the paprika, cumin and chili flakes, then the beef, the broth and the vinegar. Simmer for 5 minutes.", "duration_seconds": 900},
+        {"instruction": "Spread the filling in a shallow dish, let it cool a little and chill it until the fat has set.", "duration_seconds": 5400},
+        {"instruction": "For the dough, mix the flour with the fine salt, the melted lard and the warm water. Knead until smooth and firm, wrap it and let it rest.", "duration_seconds": 1800},
+        {"instruction": "Roll the dough 2 mm thick and cut out 24 discs of 12 cm. Stir the spring onions and eggs into the cold filling."},
+        {"instruction": "Put a full spoonful on each disc, wet the edge, fold it over and close it with small overlapping pleats."},
+        {"instruction": "Bake at 230 °C on a hot tray until the pastry has brown spots and the filling bubbles.", "duration_seconds": 960},
+        {"instruction": "Eat them hot with a few drops of lemon."}
+      ]
+    },
+    {
+      "title": "Locro, hominy and squash stew",
+      "wikipedia": "Locro",
+      "description": "A thick stew of white corn, beans, squash and pork that Argentina eats on national holidays, topped with a red paprika oil. Stir it often at the end, when it begins to stick.",
+      "servings": 10, "prep_minutes": 40, "cook_minutes": 210, "total_minutes": 730,
+      "difficulty": "medium",
+      "countries": ["AR", "BO", "EC", "PE", "CL", "PY"],
+      "terms": [{"kind": "specialty", "name": "Stew"}],
+      "ingredients": [
+        {"name": "dried white hominy corn", "ingredient": "Hominy", "quantity": "500", "unit": "g", "note": "cracked if you can find it"},
+        {"name": "dried white beans", "ingredient": "White bean", "quantity": "250", "unit": "g", "note": "large ones such as butter beans"},
+        {"name": "pork ribs", "ingredient": "Pork", "quantity": "700", "unit": "g", "note": "cut apart"},
+        {"name": "beef shank", "ingredient": "Beef", "quantity": "500", "unit": "g", "note": "in 3 cm cubes"},
+        {"name": "unsmoked bacon in one piece", "ingredient": "Bacon", "quantity": "200", "unit": "g", "note": "diced"},
+        {"name": "cooking chorizo", "ingredient": "Sausage", "quantity": "300", "unit": "g", "note": "sliced"},
+        {"name": "onions", "ingredient": "Onion", "quantity": "2", "note": "chopped"},
+        {"name": "winter squash", "ingredient": "Winter squash", "quantity": "1.2", "unit": "kg", "note": "peeled and diced"},
+        {"name": "ground cumin", "ingredient": "Cumin", "quantity": "2", "unit": "tsp"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "2.5", "unit": "tsp"},
+        {"name": "sunflower oil", "ingredient": "Sunflower oil", "quantity": "100", "unit": "ml", "section": "For the red sauce"},
+        {"name": "spring onions", "ingredient": "Spring onion", "quantity": "5", "note": "sliced", "section": "For the red sauce"},
+        {"name": "sweet paprika", "ingredient": "Paprika", "quantity": "2", "unit": "tbsp", "section": "For the red sauce"},
+        {"name": "chili flakes", "ingredient": "Chili flakes", "quantity": "2", "unit": "tsp", "section": "For the red sauce"},
+        {"name": "water", "ingredient": "Water", "quantity": "4", "unit": "tbsp", "section": "For the red sauce"}
+      ],
+      "steps": [
+        {"instruction": "Soak the hominy and the beans in separate bowls of cold water overnight.", "duration_seconds": 28800},
+        {"instruction": "Drain both and put them in a very large pot with 4 liters of fresh water. Boil hard for 10 minutes and skim.", "duration_seconds": 600},
+        {"instruction": "Add the pork ribs, beef and bacon. Simmer over low heat, half covered, and top up with hot water when the corn shows above the liquid.", "duration_seconds": 6300},
+        {"instruction": "Add the chorizo, onions, squash, cumin and salt. Cook until the squash has melted, the corn is soft and the pork leaves the bone, stirring often.", "duration_seconds": 4800},
+        {"instruction": "Crush some of the squash and beans against the pot to thicken the stew. Check that the chorizo has reached 71 °C in the center, and take out the loose bones."},
+        {"instruction": "For the red sauce, warm the sunflower oil with the spring onions until they wilt. Off the heat, add the paprika, chili flakes and water and stir.", "duration_seconds": 240},
+        {"instruction": "Serve the locro in deep bowls with a spoonful of the red sauce. Cool what is left quickly in shallow boxes and keep it in the fridge."}
+      ]
+    },
+    {
+      "title": "Alfajores de maicena",
+      "wikipedia": "Alfajor",
+      "pictured": false,
+      "description": "Crumbly cornstarch biscuits held together with a thick layer of dulce de leche and rolled in coconut. Take them out of the oven while they are still pale: color makes them hard.",
+      "servings": 12, "prep_minutes": 45, "cook_minutes": 24, "total_minutes": 150,
+      "difficulty": "medium",
+      "countries": ["AR", "UY", "PY", "CL", "PE"],
+      "terms": [{"kind": "specialty", "name": "Dessert"}],
+      "ingredients": [
+        {"name": "soft butter", "ingredient": "Butter", "quantity": "200", "unit": "g"},
+        {"name": "sugar", "ingredient": "Sugar", "quantity": "150", "unit": "g"},
+        {"name": "egg yolks", "ingredient": "Egg", "quantity": "3"},
+        {"name": "vanilla extract", "ingredient": "Vanilla", "quantity": "2", "unit": "tsp"},
+        {"name": "lemon zest", "ingredient": "Lemon", "quantity": "1", "unit": "tsp", "note": "finely grated"},
+        {"name": "cornstarch", "ingredient": "Cornstarch", "quantity": "300", "unit": "g"},
+        {"name": "wheat flour", "ingredient": "Flour", "quantity": "200", "unit": "g"},
+        {"name": "baking powder", "ingredient": "Baking powder", "quantity": "2", "unit": "tsp"},
+        {"name": "thick dulce de leche", "ingredient": "Dulce de leche", "quantity": "450", "unit": "g"},
+        {"name": "desiccated coconut", "ingredient": "Coconut", "quantity": "80", "unit": "g"}
+      ],
+      "steps": [
+        {"instruction": "Beat the butter with the sugar until creamy. Beat in the egg yolks one at a time, then the vanilla and lemon zest."},
+        {"instruction": "Sift the cornstarch, flour and baking powder over the butter and bring everything together with your fingertips. Do not knead. Wrap the dough and chill it.", "duration_seconds": 2700},
+        {"instruction": "Heat the oven to 170 °C. Roll out the dough 6 mm thick on a floured surface and cut out 48 rounds of 5 cm. Gather the scraps gently."},
+        {"instruction": "Bake in two batches until the biscuits are dry and firm at the edge but still white on top.", "duration_seconds": 720},
+        {"instruction": "Cool them completely on the tray, because they break when they are warm.", "duration_seconds": 1800},
+        {"instruction": "Sandwich them in pairs with the dulce de leche and press lightly, so that it comes to the edge."},
+        {"instruction": "Roll the sides in the coconut. They are softest the next day, from a closed tin."}
+      ]
+    }
+  ]
+}

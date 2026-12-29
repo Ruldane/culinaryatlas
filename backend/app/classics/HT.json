@@ -1,0 +1,141 @@
+{
+  "country": "HT",
+  "imports": [],
+  "recipes": [
+    {
+      "title": "Soup joumou",
+      "wikipedia": "Soup joumou",
+      "description": "The pumpkin soup that Haitians share on 1 January, the day of their independence: golden squash broth with beef, cabbage, root vegetables and pasta. Kabocha comes closest to the Haitian squash.",
+      "servings": 8, "prep_minutes": 45, "cook_minutes": 120, "total_minutes": 165,
+      "difficulty": "medium",
+      "countries": ["HT"],
+      "terms": [{"kind": "specialty", "name": "Soup"}],
+      "ingredients": [
+        {"name": "beef shank or chuck", "ingredient": "Beef", "quantity": "800", "unit": "g", "note": "in 3 cm cubes"},
+        {"name": "limes", "ingredient": "Lime", "quantity": "2", "note": "juiced"},
+        {"name": "spring onions", "ingredient": "Spring onion", "quantity": "4", "note": "chopped"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "6", "unit": "clove", "note": "crushed"},
+        {"name": "flat-leaf parsley", "ingredient": "Parsley", "quantity": "0.5", "unit": "bunch", "note": "chopped"},
+        {"name": "fresh thyme", "ingredient": "Thyme", "quantity": "5", "unit": "sprig"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1", "unit": "tbsp"},
+        {"name": "olive oil", "ingredient": "Olive oil", "quantity": "3", "unit": "tbsp"},
+        {"name": "kabocha or calabaza squash", "ingredient": "Pumpkin", "quantity": "1.2", "unit": "kg", "note": "peeled, in chunks"},
+        {"name": "onion", "ingredient": "Onion", "quantity": "1", "note": "sliced"},
+        {"name": "celery stalks", "ingredient": "Celery", "quantity": "2", "note": "sliced"},
+        {"name": "carrots", "ingredient": "Carrot", "quantity": "3", "note": "sliced"},
+        {"name": "potatoes", "ingredient": "Potato", "quantity": "400", "unit": "g", "note": "in 3 cm cubes"},
+        {"name": "turnip", "ingredient": "Turnip", "quantity": "1", "note": "in 2 cm cubes"},
+        {"name": "white cabbage", "ingredient": "Cabbage", "quantity": "300", "unit": "g", "note": "in wide strips"},
+        {"name": "Scotch bonnet chili", "ingredient": "Scotch bonnet chili", "quantity": "1", "note": "whole"},
+        {"name": "rigatoni or penne", "ingredient": "Pasta", "quantity": "150", "unit": "g"},
+        {"name": "butter", "ingredient": "Butter", "quantity": "20", "unit": "g"}
+      ],
+      "steps": [
+        {"instruction": "Rub the beef with half of the lime juice, the spring onions, garlic, half of the parsley, the thyme leaves and 2 teaspoons of the salt. Leave it in the fridge for at least 30 minutes.", "duration_seconds": 1800},
+        {"instruction": "Brown the beef in the olive oil in a large pot. Add 2.5 liters of water and simmer until nearly tender.", "duration_seconds": 4500},
+        {"instruction": "Meanwhile boil the squash in 1 liter of water until soft and blend it with its water.", "duration_seconds": 1200},
+        {"instruction": "Stir the squash into the pot with the onion, celery, carrots, potatoes, turnip, cabbage and the whole chili. Simmer until the vegetables are almost tender.", "duration_seconds": 1200},
+        {"instruction": "Add the pasta and the last teaspoon of salt and cook until the pasta is soft. Add water if the soup gets too thick.", "duration_seconds": 780},
+        {"instruction": "Lift out the chili without breaking it. Stir in the butter, the rest of the lime juice and the other half of the parsley, and serve."}
+      ]
+    },
+    {
+      "title": "Griot with pikliz",
+      "wikipedia": "Griot (food)",
+      "description": "Pork shoulder braised in citrus until tender, then crisped, with a fiery cabbage pickle beside it. This is party food in Haiti. The braising juices, boiled down, make the sauce.",
+      "servings": 6, "prep_minutes": 40, "cook_minutes": 120, "total_minutes": 400,
+      "difficulty": "medium",
+      "countries": ["HT"],
+      "terms": [],
+      "ingredients": [
+        {"name": "white cabbage", "ingredient": "Cabbage", "quantity": "300", "unit": "g", "note": "finely shredded", "section": "For the pikliz"},
+        {"name": "carrot", "ingredient": "Carrot", "quantity": "1", "note": "grated", "section": "For the pikliz"},
+        {"name": "shallots", "ingredient": "Shallot", "quantity": "2", "note": "thinly sliced", "section": "For the pikliz"},
+        {"name": "Scotch bonnet chilies", "ingredient": "Scotch bonnet chili", "quantity": "2", "note": "seeded and thinly sliced", "section": "For the pikliz"},
+        {"name": "white vinegar", "ingredient": "Vinegar", "quantity": "250", "unit": "ml", "section": "For the pikliz"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1", "unit": "tsp", "section": "For the pikliz"},
+        {"name": "pork shoulder", "ingredient": "Pork", "quantity": "1.5", "unit": "kg", "note": "in 4 cm cubes", "section": "For the pork"},
+        {"name": "sour orange juice", "ingredient": "Orange", "quantity": "150", "unit": "ml", "note": "or half orange juice, half lime juice", "section": "For the pork"},
+        {"name": "onion", "ingredient": "Onion", "quantity": "1", "note": "chopped", "section": "For the pork"},
+        {"name": "spring onions", "ingredient": "Spring onion", "quantity": "4", "note": "chopped", "section": "For the pork"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "6", "unit": "clove", "note": "crushed", "section": "For the pork"},
+        {"name": "flat-leaf parsley", "ingredient": "Parsley", "quantity": "0.5", "unit": "bunch", "note": "chopped", "section": "For the pork"},
+        {"name": "fresh thyme", "ingredient": "Thyme", "quantity": "5", "unit": "sprig", "section": "For the pork"},
+        {"name": "Scotch bonnet chili", "ingredient": "Scotch bonnet chili", "quantity": "1", "note": "whole", "section": "For the pork"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "2", "unit": "tsp", "section": "For the pork"},
+        {"name": "vegetable oil", "ingredient": "Vegetable oil", "quantity": "4", "unit": "tbsp", "section": "For the pork"}
+      ],
+      "steps": [
+        {"instruction": "Mix the cabbage, carrot, shallots and sliced chilies with the vinegar and 1 teaspoon of salt. Press them down in a clean jar, close it, and keep it in the fridge until you serve."},
+        {"instruction": "Mix the pork with the orange juice, onion, spring onions, garlic, parsley, thyme, whole chili and 2 teaspoons of salt. Cover and leave it in the fridge.", "duration_seconds": 14400},
+        {"instruction": "Tip the pork and its marinade into a heavy pot, add 250 ml of water, cover, and simmer until the pork is tender but still in one piece.", "duration_seconds": 4800},
+        {"instruction": "Lift out the pork and let it dry on a rack. Strain the liquid and boil it down to a thin, glossy sauce.", "duration_seconds": 900},
+        {"instruction": "Heat the oil in a wide pan and fry the pork in two batches until dark and crisp on all sides.", "duration_seconds": 900},
+        {"instruction": "Moisten the pork with a few spoons of the sauce and serve it with the cold pikliz."}
+      ]
+    },
+    {
+      "title": "Diri ak djondjon, black mushroom rice",
+      "wikipedia": "Diri djondjon",
+      "description": "Rice cooked in the black water of djondjon, small dried mushrooms sold in Haitian shops, with green peas, thyme and a little clove. Only their water goes in the pot: the mushrooms are too tough to eat.",
+      "servings": 6, "prep_minutes": 20, "cook_minutes": 45, "total_minutes": 95,
+      "difficulty": "medium",
+      "countries": ["HT"],
+      "terms": [{"kind": "specialty", "name": "Rice"}],
+      "ingredients": [
+        {"name": "dried djondjon mushrooms", "ingredient": "Dried mushrooms", "quantity": "60", "unit": "g", "note": "bought dried; or dried shiitake, which give a paler rice"},
+        {"name": "olive oil", "ingredient": "Olive oil", "quantity": "3", "unit": "tbsp"},
+        {"name": "onion", "ingredient": "Onion", "quantity": "1", "note": "finely chopped"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "4", "unit": "clove", "note": "minced"},
+        {"name": "spring onions", "ingredient": "Spring onion", "quantity": "3", "note": "chopped"},
+        {"name": "fresh thyme", "ingredient": "Thyme", "quantity": "4", "unit": "sprig"},
+        {"name": "ground cloves", "ingredient": "Clove", "quantity": "0.25", "unit": "tsp"},
+        {"name": "long-grain rice", "ingredient": "Rice", "quantity": "400", "unit": "g", "note": "rinsed and drained"},
+        {"name": "green peas or lima beans", "ingredient": "Peas", "quantity": "200", "unit": "g", "note": "frozen"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1.5", "unit": "tsp"},
+        {"name": "Scotch bonnet chili", "ingredient": "Scotch bonnet chili", "quantity": "1", "note": "whole"},
+        {"name": "butter", "ingredient": "Butter", "quantity": "30", "unit": "g"}
+      ],
+      "steps": [
+        {"instruction": "Rinse the mushrooms quickly and soak them in 1 liter of hot water.", "duration_seconds": 1800},
+        {"instruction": "Boil the mushrooms in their water for 10 minutes. Strain through a fine sieve, pressing hard, and discard the mushrooms. You need 750 ml of black liquid; add water if there is less.", "duration_seconds": 600},
+        {"instruction": "Heat the olive oil in a heavy pot and soften the onion. Add the garlic, spring onions, thyme and cloves for 1 minute.", "duration_seconds": 300},
+        {"instruction": "Stir in the rice until every grain shines. Add the mushroom liquid, peas, salt and whole chili and bring to a boil."},
+        {"instruction": "Boil without a lid until the liquid is level with the rice. Cover tightly and cook over very low heat until tender.", "duration_seconds": 1200},
+        {"instruction": "Take the pot off the heat for 5 minutes. Remove the chili and thyme, add the butter and fluff the rice with a fork.", "duration_seconds": 300}
+      ]
+    },
+    {
+      "title": "Pen patat, sweet potato pudding cake",
+      "wikipedia": "Haitian cuisine",
+      "pictured": false,
+      "description": "A dense, spiced cake of grated sweet potato, banana and coconut milk, closer to a pudding than to bread. It slices cleanly only when cold, and it is better on the second day.",
+      "servings": 10, "prep_minutes": 30, "cook_minutes": 85, "total_minutes": 235,
+      "difficulty": "easy",
+      "countries": ["HT"],
+      "terms": [{"kind": "specialty", "name": "Dessert"}],
+      "ingredients": [
+        {"name": "white or orange sweet potatoes", "ingredient": "Sweet potato", "quantity": "1", "unit": "kg", "note": "peeled and finely grated"},
+        {"name": "ripe bananas", "ingredient": "Banana", "quantity": "2", "note": "mashed"},
+        {"name": "coconut milk", "ingredient": "Coconut milk", "quantity": "400", "unit": "ml"},
+        {"name": "evaporated milk", "ingredient": "Evaporated milk", "quantity": "200", "unit": "ml"},
+        {"name": "brown sugar", "ingredient": "Brown sugar", "quantity": "200", "unit": "g"},
+        {"name": "melted butter", "ingredient": "Butter", "quantity": "80", "unit": "g", "note": "plus a little for the pan"},
+        {"name": "fresh ginger", "ingredient": "Ginger", "quantity": "1", "unit": "tbsp", "note": "grated"},
+        {"name": "ground cinnamon", "ingredient": "Cinnamon", "quantity": "1", "unit": "tsp"},
+        {"name": "grated nutmeg", "ingredient": "Nutmeg", "quantity": "0.5", "unit": "tsp"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "0.5", "unit": "tsp"},
+        {"name": "vanilla extract", "ingredient": "Vanilla", "quantity": "2", "unit": "tsp"},
+        {"name": "raisins", "ingredient": "Raisin", "quantity": "80", "unit": "g"}
+      ],
+      "steps": [
+        {"instruction": "Heat the oven to 180 °C and butter a deep tin of 23 cm."},
+        {"instruction": "Mix the sweet potatoes and bananas in a heavy pot with the coconut milk, evaporated milk, sugar, butter, ginger, cinnamon, nutmeg and salt."},
+        {"instruction": "Cook over medium heat, stirring all the time, until the mixture is thick and heavy on the spoon.", "duration_seconds": 1200},
+        {"instruction": "Take it off the heat and stir in the vanilla and raisins."},
+        {"instruction": "Pour it into the tin, smooth the top, and bake until the top is dark brown and a knife comes out moist but clean.", "duration_seconds": 3900},
+        {"instruction": "Let it cool in the tin for 2 hours before you slice it. Keep the rest in the fridge.", "duration_seconds": 7200}
+      ]
+    }
+  ]
+}

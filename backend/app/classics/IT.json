@@ -1,0 +1,63 @@
+{
+  "country": "IT",
+  "imports": ["Cookbook:Spaghetti alla Carbonara"],
+  "recipes": [
+    {
+      "title": "Pizza Margherita",
+      "wikipedia": "Pizza Margherita",
+      "description": "A thin base with a puffy rim, crushed tomatoes, mozzarella and basil. A home oven needs its highest heat and a very hot tray or stone to come close to a pizzeria.",
+      "servings": 4, "prep_minutes": 40, "cook_minutes": 32, "total_minutes": 600,
+      "difficulty": "medium",
+      "countries": ["IT"],
+      "terms": [{"kind": "region", "name": "Naples", "country": "IT"}, {"kind": "specialty", "name": "Bread"}],
+      "ingredients": [
+        {"name": "bread flour", "ingredient": "Flour", "quantity": "600", "unit": "g", "note": "Italian 00 for pizza if possible"},
+        {"name": "cool water", "ingredient": "Water", "quantity": "390", "unit": "ml"},
+        {"name": "dried yeast", "ingredient": "Yeast", "quantity": "2", "unit": "g"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "15", "unit": "g"},
+        {"name": "canned whole tomatoes", "ingredient": "Tomato", "quantity": "400", "unit": "g", "note": "San Marzano type, drained"},
+        {"name": "mozzarella", "ingredient": "Mozzarella", "quantity": "400", "unit": "g", "note": "in strips and drained for 1 hour"},
+        {"name": "basil leaves", "ingredient": "Basil", "quantity": "12"},
+        {"name": "extra virgin olive oil", "ingredient": "Olive oil", "quantity": "3", "unit": "tbsp"}
+      ],
+      "steps": [
+        {"instruction": "Stir the yeast into the water. Mix in the flour, then 12 g of the salt, and knead for 10 minutes until smooth and elastic."},
+        {"instruction": "Cover and let the dough rise at room temperature.", "duration_seconds": 7200},
+        {"instruction": "Divide it into 4 tight balls. Cover them in a floured box and let them rise until soft and full of air.", "duration_seconds": 21600},
+        {"instruction": "Heat the oven to its highest setting, 250 °C or more, with a pizza stone or an upturned heavy tray inside.", "duration_seconds": 2700},
+        {"instruction": "Crush the tomatoes by hand with the rest of the salt."},
+        {"instruction": "Press one ball flat from the center outwards, leave a rim of 1 cm, and stretch it to 28 cm. Lay it on floured baking paper, spread a quarter of the tomatoes and dot with a quarter of the mozzarella."},
+        {"instruction": "Slide it onto the hot stone and bake until the rim is brown in spots and the cheese bubbles.", "duration_seconds": 480},
+        {"instruction": "Finish each pizza with basil leaves and a little olive oil. Eat it at once while the next one bakes."}
+      ]
+    },
+    {
+      "title": "Tiramisù",
+      "wikipedia": "Tiramisu",
+      "description": "Sponge fingers dipped in coffee between layers of mascarpone cream, under a coat of cocoa. Here the yolks are warmed with the sugar, so that no raw egg goes into the cream.",
+      "servings": 8, "prep_minutes": 35, "cook_minutes": 10, "total_minutes": 405,
+      "difficulty": "easy",
+      "countries": ["IT"],
+      "terms": [{"kind": "region", "name": "Veneto", "country": "IT"}, {"kind": "specialty", "name": "Dessert"}],
+      "ingredients": [
+        {"name": "strong espresso", "ingredient": "Coffee", "quantity": "350", "unit": "ml", "note": "cooled"},
+        {"name": "Marsala wine", "ingredient": "Marsala", "quantity": "2", "unit": "tbsp", "note": "optional"},
+        {"name": "egg yolks", "ingredient": "Egg", "quantity": "5"},
+        {"name": "sugar", "ingredient": "Sugar", "quantity": "120", "unit": "g"},
+        {"name": "cold mascarpone", "ingredient": "Mascarpone", "quantity": "500", "unit": "g"},
+        {"name": "cold whipping cream", "ingredient": "Cream", "quantity": "250", "unit": "ml"},
+        {"name": "ladyfingers", "ingredient": "Ladyfinger", "quantity": "300", "unit": "g"},
+        {"name": "unsweetened cocoa powder", "ingredient": "Cocoa", "quantity": "3", "unit": "tbsp"}
+      ],
+      "steps": [
+        {"instruction": "Mix the espresso with the Marsala in a shallow dish."},
+        {"instruction": "Whisk the egg yolks and sugar in a bowl over simmering water, until thick, pale and 71 °C on a thermometer. Take the bowl off the heat and whisk until cool.", "duration_seconds": 480},
+        {"instruction": "Beat the mascarpone into the yolks until smooth. Whip the cream to soft peaks and fold it in."},
+        {"instruction": "Dip half of the ladyfingers in the espresso, one second on each side, and line a 20 by 30 cm dish with them. Spread half of the cream on top."},
+        {"instruction": "Repeat with the rest of the ladyfingers and cream."},
+        {"instruction": "Cover and chill, better overnight, until the layers are firm.", "duration_seconds": 21600},
+        {"instruction": "Sift the cocoa over the top just before serving."}
+      ]
+    }
+  ]
+}

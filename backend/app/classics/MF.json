@@ -1,0 +1,73 @@
+{
+  "country": "MF",
+  "imports": [],
+  "recipes": [
+    {
+      "title": "Dombrés aux crevettes, little dumplings with shrimp",
+      "wikipedia": "Collectivity of Saint Martin",
+      "pictured": false,
+      "description": "Marble-size flour dumplings simmered in a tomato and shrimp sauce until they turn silky and thicken it. Shrimp shells give the broth its strength, so do not throw them away.",
+      "servings": 4, "prep_minutes": 35, "cook_minutes": 45, "total_minutes": 80,
+      "difficulty": "medium",
+      "countries": ["MF", "GP", "MQ"],
+      "terms": [{"kind": "specialty", "name": "Stew"}, {"kind": "specialty", "name": "Dumpling"}],
+      "ingredients": [
+        {"name": "large raw shrimp", "ingredient": "Shrimp", "quantity": "700", "unit": "g", "note": "in the shell"},
+        {"name": "water", "ingredient": "Water", "quantity": "900", "unit": "ml"},
+        {"name": "plain flour", "ingredient": "Flour", "quantity": "250", "unit": "g"},
+        {"name": "butter", "ingredient": "Butter", "quantity": "20", "unit": "g"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1.5", "unit": "tsp"},
+        {"name": "sunflower oil", "ingredient": "Sunflower oil", "quantity": "3", "unit": "tbsp"},
+        {"name": "smoked bacon", "ingredient": "Bacon", "quantity": "100", "unit": "g", "note": "diced"},
+        {"name": "onion", "ingredient": "Onion", "quantity": "1", "note": "chopped"},
+        {"name": "spring onions", "ingredient": "Spring onion", "quantity": "4", "note": "chopped"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "4", "unit": "clove", "note": "minced"},
+        {"name": "tomatoes", "ingredient": "Tomato", "quantity": "3", "note": "chopped"},
+        {"name": "tomato paste", "ingredient": "Tomato paste", "quantity": "1", "unit": "tbsp"},
+        {"name": "fresh thyme", "ingredient": "Thyme", "quantity": "4", "unit": "sprig"},
+        {"name": "Scotch bonnet chili", "ingredient": "Scotch bonnet chili", "quantity": "1", "note": "whole"},
+        {"name": "lime", "ingredient": "Lime", "quantity": "1", "note": "juiced"},
+        {"name": "flat-leaf parsley", "ingredient": "Parsley", "quantity": "3", "unit": "tbsp", "note": "chopped"}
+      ],
+      "steps": [
+        {"instruction": "Peel and devein the shrimp and keep them in the fridge. Simmer the shells in the water for 15 minutes, then strain this broth.", "duration_seconds": 900},
+        {"instruction": "Rub the butter into the flour with half a teaspoon of the salt. Add about 130 ml of cold water and knead to a firm dough. Roll it into balls the size of a large marble."},
+        {"instruction": "Heat the oil in a wide pot and brown the bacon. Add the onion, spring onions and garlic and cook until soft.", "duration_seconds": 480},
+        {"instruction": "Add the tomatoes, tomato paste, thyme, whole chili and the last teaspoon of salt and cook for 5 minutes. Pour in the shrimp broth and bring to a boil.", "duration_seconds": 300},
+        {"instruction": "Drop in the dumplings one by one. Simmer, stirring gently so that they do not stick, until they are tender all through and the sauce is thick.", "duration_seconds": 1200},
+        {"instruction": "Add the shrimp and cook just until they are pink and firm.", "duration_seconds": 240},
+        {"instruction": "Take out the chili and thyme. Stir in the lime juice and parsley and serve at once."}
+      ]
+    },
+    {
+      "title": "Flan coco, coconut custard",
+      "wikipedia": "Collectivity of Saint Martin",
+      "pictured": false,
+      "description": "A Sunday dessert of the French Antilles that separates in the oven by itself: a chewy layer of coconut rises to the top, and smooth custard stays below, under dark caramel.",
+      "servings": 8, "prep_minutes": 15, "cook_minutes": 55, "total_minutes": 310,
+      "difficulty": "easy",
+      "countries": ["MF", "GP", "MQ", "BL"],
+      "terms": [{"kind": "specialty", "name": "Dessert"}],
+      "ingredients": [
+        {"name": "sugar", "ingredient": "Sugar", "quantity": "100", "unit": "g"},
+        {"name": "water", "ingredient": "Water", "quantity": "40", "unit": "ml"},
+        {"name": "eggs", "ingredient": "Egg", "quantity": "4"},
+        {"name": "sweetened condensed milk", "ingredient": "Condensed milk", "quantity": "390", "unit": "g", "note": "one can"},
+        {"name": "coconut milk", "ingredient": "Coconut milk", "quantity": "400", "unit": "ml"},
+        {"name": "milk", "ingredient": "Milk", "quantity": "100", "unit": "ml"},
+        {"name": "grated coconut", "ingredient": "Coconut", "quantity": "80", "unit": "g", "note": "dried"},
+        {"name": "lime zest", "ingredient": "Lime", "quantity": "1", "unit": "tsp", "note": "finely grated"},
+        {"name": "vanilla extract", "ingredient": "Vanilla", "quantity": "1", "unit": "tsp"},
+        {"name": "ground cinnamon", "ingredient": "Cinnamon", "quantity": "0.25", "unit": "tsp"}
+      ],
+      "steps": [
+        {"instruction": "Heat the oven to 170 °C. Boil the sugar and water in a small pan without stirring until dark amber. Pour the caramel at once into a loaf tin of 1.5 liters and tilt it to coat the bottom.", "duration_seconds": 420},
+        {"instruction": "Whisk the eggs in a bowl without making foam. Whisk in the condensed milk, coconut milk and milk."},
+        {"instruction": "Stir in the grated coconut, lime zest, vanilla and cinnamon, and pour the mixture over the hard caramel."},
+        {"instruction": "Set the tin in a deep pan and pour in hot water to half its height. Bake until the edge is set and the middle still trembles.", "duration_seconds": 3000},
+        {"instruction": "Let it cool on a rack, then chill it in the fridge for at least 3 hours.", "duration_seconds": 10800},
+        {"instruction": "Run a knife around the edge, dip the tin in hot water for a few seconds, and turn the flan out on a plate with a rim."}
+      ]
+    }
+  ]
+}

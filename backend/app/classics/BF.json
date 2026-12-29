@@ -1,0 +1,129 @@
+{
+  "country": "BF",
+  "imports": [],
+  "recipes": [
+    {
+      "title": "Tô with sauce gombo",
+      "wikipedia": "Burkinabe cuisine", "pictured": false,
+      "description": "A firm millet or corn dough, eaten by hand with a green okra sauce scented with soumbala. A little lemon juice keeps the dough smooth and white.",
+      "servings": 4, "prep_minutes": 20, "cook_minutes": 50, "total_minutes": 70,
+      "difficulty": "medium",
+      "countries": ["BF"],
+      "terms": [{"kind": "specialty", "name": "Porridge"}, {"kind": "specialty", "name": "Sauce"}],
+      "ingredients": [
+        {"name": "okra", "ingredient": "Okra", "quantity": "400", "unit": "g", "note": "trimmed and chopped very small", "section": "For the sauce"},
+        {"name": "onion", "ingredient": "Onion", "quantity": "1", "note": "chopped", "section": "For the sauce"},
+        {"name": "tomato", "ingredient": "Tomato", "quantity": "2", "note": "chopped", "section": "For the sauce"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "2", "unit": "clove", "note": "crushed", "section": "For the sauce"},
+        {"name": "peanut oil", "ingredient": "Peanut oil", "quantity": "3", "unit": "tbsp", "section": "For the sauce"},
+        {"name": "smoked mackerel", "ingredient": "Mackerel", "quantity": "200", "unit": "g", "note": "skin and bones removed, flaked", "section": "For the sauce"},
+        {"name": "soumbala", "ingredient": "Soumbala", "quantity": "1", "unit": "tbsp", "note": "fermented locust bean seasoning; or 2 tsp dark miso", "section": "For the sauce"},
+        {"name": "hot chili", "ingredient": "Chili", "quantity": "1", "note": "whole", "section": "For the sauce"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "0.5", "unit": "tsp", "section": "For the sauce"},
+        {"name": "fine white cornmeal or millet flour", "ingredient": "Cornmeal", "quantity": "350", "unit": "g", "section": "For the tô"},
+        {"name": "lemon juice", "ingredient": "Lemon", "quantity": "2", "unit": "tbsp", "section": "For the tô"}
+      ],
+      "steps": [
+        {"instruction": "Heat the peanut oil in a pot and fry the onion for 5 minutes. Add the tomatoes and garlic and cook for 5 minutes, until they fall apart.", "duration_seconds": 600},
+        {"instruction": "Pour in 700 ml of water, crumble in the soumbala and add the whole chili and the salt. Simmer for 10 minutes.", "duration_seconds": 600},
+        {"instruction": "Stir in the okra and cook uncovered for 12 minutes, until it is soft and the sauce draws threads. Add the smoked mackerel for the last 3 minutes, take out the chili and keep the sauce hot over a low flame.", "duration_seconds": 720},
+        {"instruction": "For the tô, bring 1.1 liters of water to a boil. Whisk 80 g of the cornmeal with 250 ml of cold water and the lemon juice, pour it into the pot and stir until it thickens like a thin porridge. Simmer for 6 minutes.", "duration_seconds": 360},
+        {"instruction": "Lower the heat. Add the rest of the cornmeal by handfuls, beating hard against the side of the pot with a wooden spoon until there are no lumps."},
+        {"instruction": "Cover and steam on the lowest heat for 10 minutes, beating twice, until the dough is firm, shiny and no longer tastes of flour.", "duration_seconds": 600},
+        {"instruction": "Scoop the tô into wet bowls, let it set for 5 minutes and turn it out. Serve with the hot sauce."}
+      ]
+    },
+    {
+      "title": "Riz gras",
+      "wikipedia": "Riz gras",
+      "description": "Rice cooked in a rich tomato and beef broth, with big pieces of cabbage, carrot and eggplant on top. The dish of parties in the towns: fry the tomato paste well for a deep color.",
+      "servings": 6, "prep_minutes": 25, "cook_minutes": 105, "total_minutes": 130,
+      "difficulty": "medium",
+      "countries": ["BF", "BJ", "CI", "GN", "TG"],
+      "terms": [{"kind": "specialty", "name": "Rice"}],
+      "ingredients": [
+        {"name": "beef chuck", "ingredient": "Beef", "quantity": "700", "unit": "g", "note": "cut into large cubes"},
+        {"name": "vegetable oil", "ingredient": "Vegetable oil", "quantity": "100", "unit": "ml"},
+        {"name": "onions", "ingredient": "Onion", "quantity": "2", "note": "chopped"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "4", "unit": "clove", "note": "crushed"},
+        {"name": "tomato paste", "ingredient": "Tomato paste", "quantity": "3", "unit": "tbsp"},
+        {"name": "tomatoes", "ingredient": "Tomato", "quantity": "3", "note": "grated"},
+        {"name": "beef stock cube", "ingredient": "Stock cube", "quantity": "1"},
+        {"name": "bay leaf", "ingredient": "Bay leaf", "quantity": "1"},
+        {"name": "Scotch bonnet chili", "ingredient": "Scotch bonnet chili", "quantity": "1", "note": "whole"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1.5", "unit": "tsp"},
+        {"name": "carrots", "ingredient": "Carrot", "quantity": "3", "note": "halved"},
+        {"name": "eggplant", "ingredient": "Eggplant", "quantity": "1", "note": "cut into 6 pieces"},
+        {"name": "white cabbage", "ingredient": "Cabbage", "quantity": "0.5", "note": "cut into 6 wedges"},
+        {"name": "long-grain rice", "ingredient": "Rice", "quantity": "500", "unit": "g", "note": "rinsed and drained"}
+      ],
+      "steps": [
+        {"instruction": "Heat the vegetable oil in a large heavy pot and brown the beef on all sides, about 10 minutes. Take it out."},
+        {"instruction": "Fry the onions in the same oil until golden. Add the garlic and tomato paste and stir for 4 minutes, until the paste turns brick red."},
+        {"instruction": "Add the tomatoes and cook for 8 minutes, until the oil rises. Return the beef with the stock cube, bay leaf, chili, salt and 1.6 liters of water.", "duration_seconds": 480},
+        {"instruction": "Cover and simmer for 40 minutes.", "duration_seconds": 2400},
+        {"instruction": "Add the carrots, eggplant and cabbage and simmer for 15 to 20 minutes, until all the vegetables are tender. Lift out the vegetables, the chili and the bay leaf and keep the vegetables hot, covered, in a low oven.", "duration_seconds": 1200},
+        {"instruction": "Measure the broth in the pot: you need about 900 ml. Add water or boil it down. Stir in the rice and bring it to a boil."},
+        {"instruction": "Cover tightly and cook on the lowest heat for 20 minutes, stirring once, until the rice is tender and the beef soft.", "duration_seconds": 1200},
+        {"instruction": "Heap the rice and beef on a dish, lay the vegetables on top and serve at once."}
+      ]
+    },
+    {
+      "title": "Ragoût d'igname, yam stew with beef",
+      "wikipedia": "Burkinabe cuisine", "pictured": false,
+      "description": "Big pieces of white yam that soften in a peppery tomato and beef sauce until their edges melt and thicken it. African yam is dry and mild, not the orange sweet potato.",
+      "servings": 5, "prep_minutes": 25, "cook_minutes": 85, "total_minutes": 110,
+      "difficulty": "easy",
+      "countries": ["BF"],
+      "terms": [{"kind": "specialty", "name": "Stew"}],
+      "ingredients": [
+        {"name": "stewing beef", "ingredient": "Beef", "quantity": "600", "unit": "g", "note": "cut into cubes"},
+        {"name": "peanut oil", "ingredient": "Peanut oil", "quantity": "4", "unit": "tbsp"},
+        {"name": "onions", "ingredient": "Onion", "quantity": "2", "note": "sliced"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "3", "unit": "clove", "note": "crushed"},
+        {"name": "tomato paste", "ingredient": "Tomato paste", "quantity": "2", "unit": "tbsp"},
+        {"name": "tomatoes", "ingredient": "Tomato", "quantity": "4", "note": "chopped"},
+        {"name": "green bell pepper", "ingredient": "Bell pepper", "quantity": "1", "note": "cut into strips"},
+        {"name": "bay leaf", "ingredient": "Bay leaf", "quantity": "1"},
+        {"name": "dried thyme", "ingredient": "Thyme", "quantity": "1", "unit": "tsp"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1.5", "unit": "tsp"},
+        {"name": "hot chili", "ingredient": "Chili", "quantity": "1", "note": "whole"},
+        {"name": "white yam", "ingredient": "Yam", "quantity": "1.2", "unit": "kg", "note": "or large floury potatoes, with a shorter cooking time"},
+        {"name": "parsley", "ingredient": "Parsley", "quantity": "2", "unit": "tbsp", "note": "chopped"}
+      ],
+      "steps": [
+        {"instruction": "Heat the peanut oil in a heavy pot and brown the beef well, about 8 minutes."},
+        {"instruction": "Add the onions and cook for 6 minutes until soft. Stir in the garlic and tomato paste for 2 minutes, then add the tomatoes and cook them down for 8 minutes.", "duration_seconds": 960},
+        {"instruction": "Add the bay leaf, thyme, salt, whole chili and 1 liter of water. Cover and simmer for 40 minutes, until the beef starts to give.", "duration_seconds": 2400},
+        {"instruction": "Meanwhile peel the white yam, cut it into 4 cm pieces and keep them in cold water."},
+        {"instruction": "Drain the yam and add it to the pot with the green pepper. The liquid should just reach the top of the pieces."},
+        {"instruction": "Cover and simmer for 25 minutes, until a knife slides into the yam and the sauce is thick. Crush two pieces to thicken it more.", "duration_seconds": 1500},
+        {"instruction": "Take out the chili and bay leaf, scatter with the parsley and serve hot."}
+      ]
+    },
+    {
+      "title": "Zoom-koom, ginger and millet drink",
+      "wikipedia": "Burkinabe cuisine", "pictured": false,
+      "description": "A cloudy, cold drink of millet flour with ginger, tamarind and lemon, sweet and sour with a hot finish. Here the flour is cooked first, which makes the drink smoother and safer.",
+      "servings": 6, "prep_minutes": 20, "cook_minutes": 6, "total_minutes": 150,
+      "difficulty": "easy",
+      "countries": ["BF"],
+      "terms": [],
+      "ingredients": [
+        {"name": "fine millet flour", "ingredient": "Millet", "quantity": "120", "unit": "g"},
+        {"name": "fresh ginger", "ingredient": "Ginger", "quantity": "50", "unit": "g", "note": "peeled and sliced"},
+        {"name": "tamarind paste", "ingredient": "Tamarind", "quantity": "2", "unit": "tbsp", "note": "seedless"},
+        {"name": "lemon", "ingredient": "Lemon", "quantity": "1", "note": "juice only"},
+        {"name": "sugar", "ingredient": "Sugar", "quantity": "110", "unit": "g"},
+        {"name": "mint", "ingredient": "Mint", "quantity": "6", "unit": "sprig", "note": "to serve"}
+      ],
+      "steps": [
+        {"instruction": "Whisk the millet flour with 500 ml of cold water in a saucepan. Heat while stirring until it thickens, then let it bubble gently for 5 minutes.", "duration_seconds": 300},
+        {"instruction": "Stir in the sugar and spread the mixture in a wide bowl so that it cools quickly."},
+        {"instruction": "Blend the ginger with 300 ml of cold water. Pass it through a fine sieve or a cloth and press out all the juice."},
+        {"instruction": "Blend the cooled millet with the ginger juice, tamarind, lemon juice and 700 ml of cold water until smooth. Strain it once more."},
+        {"instruction": "Chill for 2 hours and use it within 2 days. It settles, so shake or stir it. Serve in tall glasses with ice and the mint.", "duration_seconds": 7200}
+      ]
+    }
+  ]
+}

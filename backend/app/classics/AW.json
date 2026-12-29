@@ -1,0 +1,64 @@
+{
+  "country": "AW",
+  "imports": [],
+  "recipes": [
+    {
+      "title": "Pastechi with cheese",
+      "wikipedia": "Pastechi",
+      "description": "The Aruban breakfast on the go: half-moons of tender, slightly sweet dough around melted Gouda, fried until blistered. Seal the edge twice, because cheese finds every gap.",
+      "servings": 12, "prep_minutes": 40, "cook_minutes": 20, "total_minutes": 90,
+      "difficulty": "medium",
+      "countries": ["AW", "CW", "BQ"],
+      "terms": [{"kind": "specialty", "name": "Pastry"}, {"kind": "specialty", "name": "Fritter"}],
+      "ingredients": [
+        {"name": "plain flour", "ingredient": "Flour", "quantity": "500", "unit": "g"},
+        {"name": "sugar", "ingredient": "Sugar", "quantity": "2", "unit": "tbsp"},
+        {"name": "baking powder", "ingredient": "Baking powder", "quantity": "1", "unit": "tsp"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1", "unit": "tsp"},
+        {"name": "cold butter", "ingredient": "Butter", "quantity": "80", "unit": "g", "note": "diced"},
+        {"name": "egg", "ingredient": "Egg", "quantity": "1"},
+        {"name": "cold water", "ingredient": "Water", "quantity": "180", "unit": "ml"},
+        {"name": "young Gouda or Edam", "ingredient": "Gouda", "quantity": "350", "unit": "g", "note": "grated"},
+        {"name": "hot pepper sauce", "ingredient": "Hot sauce", "quantity": "1", "unit": "tsp"},
+        {"name": "vegetable oil", "ingredient": "Vegetable oil", "quantity": "1", "unit": "l", "note": "for frying"}
+      ],
+      "steps": [
+        {"instruction": "Mix the flour, sugar, baking powder and salt. Rub in the butter, add the egg and cold water, and knead for 3 minutes to a smooth dough.", "duration_seconds": 180},
+        {"instruction": "Cover the dough and let it rest.", "duration_seconds": 1800},
+        {"instruction": "Mix the Gouda with the pepper sauce."},
+        {"instruction": "Roll the dough 3 mm thick and cut 12 circles of 13 cm. Put 2 tablespoons of cheese on one half of each."},
+        {"instruction": "Wet the edge, fold the dough over the cheese and press out the air. Press the edge flat, then crimp it with a fork."},
+        {"instruction": "Heat the oil to 175 °C. Fry 3 at a time, turning them, until deep golden and blistered.", "duration_seconds": 300},
+        {"instruction": "Drain and wait 5 minutes before you bite: the cheese is very hot.", "duration_seconds": 300}
+      ]
+    },
+    {
+      "title": "Pan bati",
+      "wikipedia": "Pan bati",
+      "description": "The flat, slightly sweet griddle bread of Aruba, somewhere between a pancake and a corn bread, eaten with fish and stews. Sorghum flour gives the old taste; fine cornmeal is the usual choice now.",
+      "servings": 4, "prep_minutes": 10, "cook_minutes": 25, "total_minutes": 50,
+      "difficulty": "easy",
+      "countries": ["AW"],
+      "terms": [{"kind": "specialty", "name": "Bread"}],
+      "ingredients": [
+        {"name": "plain flour", "ingredient": "Flour", "quantity": "200", "unit": "g"},
+        {"name": "sorghum flour or fine cornmeal", "ingredient": "Sorghum flour", "quantity": "150", "unit": "g"},
+        {"name": "sugar", "ingredient": "Sugar", "quantity": "3", "unit": "tbsp"},
+        {"name": "baking powder", "ingredient": "Baking powder", "quantity": "2", "unit": "tsp"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "0.75", "unit": "tsp"},
+        {"name": "egg", "ingredient": "Egg", "quantity": "1"},
+        {"name": "milk", "ingredient": "Milk", "quantity": "420", "unit": "ml"},
+        {"name": "butter", "ingredient": "Butter", "quantity": "40", "unit": "g", "note": "melted"}
+      ],
+      "steps": [
+        {"instruction": "Mix the plain flour, sorghum flour, sugar, baking powder and salt in a bowl."},
+        {"instruction": "Beat the egg with the milk and half of the butter. Whisk it into the dry mix to a smooth, thick batter."},
+        {"instruction": "Let the batter stand for 15 minutes so that the coarse flour softens.", "duration_seconds": 900},
+        {"instruction": "Heat a heavy pan over medium-low heat and brush it with some of the remaining butter. Pour in a quarter of the batter and spread it to 1 cm."},
+        {"instruction": "Cover and cook until the top is full of holes and nearly dry.", "duration_seconds": 210},
+        {"instruction": "Turn it and cook the other side until golden. Repeat with the rest of the batter and butter.", "duration_seconds": 150},
+        {"instruction": "Cut into wedges and serve warm."}
+      ]
+    }
+  ]
+}

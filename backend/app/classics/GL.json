@@ -1,0 +1,56 @@
+{
+  "country": "GL",
+  "imports": [],
+  "recipes": [
+    {
+      "title": "Suaasat, meat soup with rice and potatoes",
+      "wikipedia": "Suaasat",
+      "description": "The national soup of Greenland, plain and warming: meat, onion, potatoes, a little rice, salt and bay leaf. This one uses lamb from the south of the island, or farmed reindeer.",
+      "servings": 6, "prep_minutes": 20, "cook_minutes": 105, "total_minutes": 125,
+      "difficulty": "easy",
+      "countries": ["GL"],
+      "terms": [{"kind": "specialty", "name": "Soup"}],
+      "ingredients": [
+        {"name": "lamb shoulder", "ingredient": "Lamb", "quantity": "1", "unit": "kg", "note": "or farmed reindeer, in 3 cm cubes"},
+        {"name": "water", "ingredient": "Water", "quantity": "2", "unit": "l"},
+        {"name": "onions", "ingredient": "Onion", "quantity": "2", "note": "chopped"},
+        {"name": "bay leaves", "ingredient": "Bay leaf", "quantity": "2"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "2", "unit": "tsp"},
+        {"name": "black pepper", "ingredient": "Black pepper", "quantity": "0.5", "unit": "tsp"},
+        {"name": "short-grain rice", "ingredient": "Rice", "quantity": "100", "unit": "g", "note": "or pearl barley soaked overnight"},
+        {"name": "potatoes", "ingredient": "Potato", "quantity": "700", "unit": "g", "note": "in 2 cm cubes"}
+      ],
+      "steps": [
+        {"instruction": "Put the lamb and water in a large pot, bring to the boil and skim the foam.", "duration_seconds": 600},
+        {"instruction": "Add the onions, bay leaves, salt and pepper. Cover and simmer gently.", "duration_seconds": 3600},
+        {"instruction": "Add the rice and potatoes and simmer, stirring now and then, until the lamb is tender under a fork and the soup has thickened.", "duration_seconds": 1800},
+        {"instruction": "Take out the bay leaves and taste for salt."},
+        {"instruction": "Serve hot. Cool leftovers fast and keep them in the fridge."}
+      ]
+    },
+    {
+      "title": "Greenlandic coffee with whiskey and cream",
+      "wikipedia": "Greenlandic cuisine", "pictured": false,
+      "description": "Strong coffee with whiskey, coffee liqueur and orange liqueur under softly whipped cream, for after dinner. In Greenland the orange liqueur is set alight at the table; this one is served without the flame.",
+      "servings": 2, "prep_minutes": 5, "cook_minutes": 5, "total_minutes": 10,
+      "difficulty": "easy",
+      "countries": ["GL"],
+      "terms": [{"kind": "specialty", "name": "Dessert"}],
+      "ingredients": [
+        {"name": "cold whipping cream", "ingredient": "Cream", "quantity": "100", "unit": "ml"},
+        {"name": "strong hot coffee", "ingredient": "Coffee", "quantity": "300", "unit": "ml"},
+        {"name": "whiskey", "ingredient": "Whiskey", "quantity": "60", "unit": "ml"},
+        {"name": "coffee liqueur", "ingredient": "Coffee liqueur", "quantity": "40", "unit": "ml", "note": "such as Kahlúa"},
+        {"name": "brown sugar", "ingredient": "Sugar", "quantity": "2", "unit": "tsp"},
+        {"name": "orange liqueur", "ingredient": "Orange liqueur", "quantity": "20", "unit": "ml", "note": "such as Grand Marnier"}
+      ],
+      "steps": [
+        {"instruction": "Whip the cream until it is thick but still runs slowly off a spoon."},
+        {"instruction": "Warm two stemmed heatproof glasses with hot water and pour the water out."},
+        {"instruction": "Put the whiskey, coffee liqueur and brown sugar in the glasses. Pour in the hot coffee and stir until the sugar melts."},
+        {"instruction": "Let the cream slide over the back of a spoon onto the coffee, so that it floats."},
+        {"instruction": "Pour the orange liqueur over the cream and serve at once. Drink the coffee through the cream without stirring."}
+      ]
+    }
+  ]
+}

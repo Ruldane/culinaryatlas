@@ -1,0 +1,99 @@
+{
+  "country": "AD",
+  "imports": [],
+  "recipes": [
+    {
+      "title": "Trinxat, cabbage and potato cake with bacon",
+      "wikipedia": "Trinxat",
+      "description": "Winter cabbage and potatoes boiled, chopped together and fried in bacon fat with garlic until a brown crust forms. Drain the cabbage very well, or it will not brown.",
+      "servings": 4, "prep_minutes": 15, "cook_minutes": 50, "total_minutes": 65,
+      "difficulty": "easy",
+      "countries": ["AD", "ES"],
+      "terms": [],
+      "ingredients": [
+        {"name": "small savoy cabbage", "ingredient": "Cabbage", "quantity": "1", "note": "about 800 g, sliced"},
+        {"name": "floury potatoes", "ingredient": "Potato", "quantity": "800", "unit": "g", "note": "in chunks"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1.5", "unit": "tsp"},
+        {"name": "thick-cut bacon", "ingredient": "Bacon", "quantity": "8", "unit": "slice", "note": "unsmoked if possible"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "3", "unit": "clove", "note": "sliced"},
+        {"name": "olive oil", "ingredient": "Olive oil", "quantity": "2", "unit": "tbsp"},
+        {"name": "black pepper", "ingredient": "Black pepper", "quantity": "0.25", "unit": "tsp"}
+      ],
+      "steps": [
+        {"instruction": "Boil the cabbage and potatoes together in water with the salt until both are very soft.", "duration_seconds": 1500},
+        {"instruction": "Drain them for several minutes in a colander and press out the water. Mash them coarsely with a fork."},
+        {"instruction": "Fry the bacon in a large nonstick pan until crisp, and set it aside. Fry the garlic in the fat until pale gold and mix it into the mash with the pepper.", "duration_seconds": 480},
+        {"instruction": "Add half of the olive oil to the pan, press the mash into a flat cake and cook over medium heat until the bottom is brown and crisp.", "duration_seconds": 420},
+        {"instruction": "Turn it over with the help of a plate, add the rest of the olive oil and brown the other side.", "duration_seconds": 360},
+        {"instruction": "Lay the bacon on top and cut into wedges."}
+      ]
+    },
+    {
+      "title": "Escudella, mountain soup with meatball, beans and noodles",
+      "wikipedia": "Escudella",
+      "description": "The big winter pot of the Pyrenees: beans, meats, cabbage and one large meatball called pilota, with rice and noodles cooked in the broth. A meal in one bowl.",
+      "servings": 8, "prep_minutes": 40, "cook_minutes": 170, "total_minutes": 930,
+      "difficulty": "medium",
+      "countries": ["AD", "ES"],
+      "terms": [{"kind": "specialty", "name": "Soup"}, {"kind": "specialty", "name": "Stew"}],
+      "ingredients": [
+        {"name": "dried white beans", "ingredient": "White bean", "quantity": "200", "unit": "g"},
+        {"name": "beef shank", "ingredient": "Beef", "quantity": "500", "unit": "g"},
+        {"name": "ham bone", "ingredient": "Ham", "quantity": "1", "note": "or 100 g of cured ham in one piece"},
+        {"name": "chicken legs", "ingredient": "Chicken", "quantity": "2"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "2.5", "unit": "tsp"},
+        {"name": "carrots", "ingredient": "Carrot", "quantity": "2", "note": "in pieces"},
+        {"name": "turnip", "ingredient": "Turnip", "quantity": "1", "note": "in pieces"},
+        {"name": "potatoes", "ingredient": "Potato", "quantity": "3", "note": "in pieces"},
+        {"name": "savoy cabbage", "ingredient": "Cabbage", "quantity": "0.5", "note": "sliced"},
+        {"name": "botifarra sausage", "ingredient": "Sausage", "quantity": "200", "unit": "g", "note": "or another plain pork sausage"},
+        {"name": "rice", "ingredient": "Rice", "quantity": "80", "unit": "g"},
+        {"name": "short thick noodles", "ingredient": "Noodles", "quantity": "100", "unit": "g"},
+        {"name": "ground pork and beef", "ingredient": "Ground meat", "quantity": "400", "unit": "g", "section": "For the pilota"},
+        {"name": "egg", "ingredient": "Egg", "quantity": "1", "section": "For the pilota"},
+        {"name": "dry breadcrumbs", "ingredient": "Breadcrumbs", "quantity": "40", "unit": "g", "section": "For the pilota"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "1", "unit": "clove", "note": "crushed", "section": "For the pilota"},
+        {"name": "parsley", "ingredient": "Parsley", "quantity": "1", "unit": "tbsp", "note": "chopped", "section": "For the pilota"},
+        {"name": "plain flour", "ingredient": "Flour", "quantity": "2", "unit": "tbsp", "section": "For the pilota"}
+      ],
+      "steps": [
+        {"instruction": "Soak the beans in cold water overnight, then drain them.", "duration_seconds": 43200},
+        {"instruction": "Put the beans, beef and ham bone in a very large pot with 4 liters of water. Boil hard for 10 minutes, skim, then simmer gently.", "duration_seconds": 5400},
+        {"instruction": "Mix the ground meat with the egg, breadcrumbs, garlic, parsley and half a teaspoon of the salt. Shape one or two long balls and roll them in the flour."},
+        {"instruction": "Add the chicken, the pilota and the rest of the salt to the pot. Simmer until the chicken reaches 74 °C and the pilota 71 °C in the center.", "duration_seconds": 2400},
+        {"instruction": "Add the carrots, turnip, potatoes, cabbage and sausage and simmer until the vegetables are soft and the sausage is 71 °C in the center.", "duration_seconds": 1200},
+        {"instruction": "Lift out the meats and keep them hot. Boil the rice in the broth for 5 minutes, add the noodles and cook until both are tender.", "duration_seconds": 840},
+        {"instruction": "Cut up the meats and the pilota. Serve them in the soup or on a dish beside it."}
+      ]
+    },
+    {
+      "title": "Truita de riu, river trout with ham and almonds",
+      "wikipedia": "Andorra", "pictured": false,
+      "description": "Trout with a slice of dry ham inside, fried in a pan and covered with toasted almonds, garlic and lemon. Dry the fish well for a crisp skin.",
+      "servings": 4, "prep_minutes": 15, "cook_minutes": 20, "total_minutes": 35,
+      "difficulty": "easy",
+      "countries": ["AD"],
+      "terms": [],
+      "ingredients": [
+        {"name": "whole trout", "ingredient": "Trout", "quantity": "4", "note": "about 300 g each, cleaned"},
+        {"name": "serrano ham", "ingredient": "Ham", "quantity": "4", "unit": "slice", "note": "or another dry ham"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1", "unit": "tsp"},
+        {"name": "black pepper", "ingredient": "Black pepper", "quantity": "0.25", "unit": "tsp"},
+        {"name": "plain flour", "ingredient": "Flour", "quantity": "4", "unit": "tbsp"},
+        {"name": "olive oil", "ingredient": "Olive oil", "quantity": "4", "unit": "tbsp"},
+        {"name": "butter", "ingredient": "Butter", "quantity": "40", "unit": "g"},
+        {"name": "flaked almonds", "ingredient": "Almond", "quantity": "60", "unit": "g"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "2", "unit": "clove", "note": "finely sliced"},
+        {"name": "lemon", "ingredient": "Lemon", "quantity": "1", "note": "juice"},
+        {"name": "parsley", "ingredient": "Parsley", "quantity": "2", "unit": "tbsp", "note": "chopped"}
+      ],
+      "steps": [
+        {"instruction": "Pat the trout dry inside and out. Season with the salt and pepper and put a slice of ham in the belly of each fish."},
+        {"instruction": "Turn the trout in the flour and shake off the excess."},
+        {"instruction": "Heat the olive oil in one or two wide pans over medium heat. Fry the trout for about 6 minutes on each side, until the skin is crisp and the thickest part reaches 63 °C. Keep them on a warm dish.", "duration_seconds": 720},
+        {"instruction": "Wipe the pan and melt the butter. Stir the almonds and garlic in it until golden.", "duration_seconds": 180},
+        {"instruction": "Take the pan off the heat, add the lemon juice and parsley and pour everything over the trout. Serve at once."}
+      ]
+    }
+  ]
+}

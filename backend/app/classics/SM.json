@@ -1,0 +1,94 @@
+{
+  "country": "SM",
+  "imports": [],
+  "recipes": [
+    {
+      "title": "Nidi di rondine, baked pasta rolls with ham and cheese",
+      "wikipedia": "Sammarinese cuisine", "pictured": false,
+      "description": "The name means swallow's nests: sheets of pasta rolled around smoked ham and cheese, cut into thick rings and baked upright in a meat and tomato sauce.",
+      "servings": 6, "prep_minutes": 45, "cook_minutes": 80, "total_minutes": 125,
+      "difficulty": "medium",
+      "countries": ["SM"],
+      "terms": [{"kind": "specialty", "name": "Noodles"}],
+      "ingredients": [
+        {"name": "fresh egg lasagne sheets", "ingredient": "Lasagne", "quantity": "12", "note": "about 400 g"},
+        {"name": "smoked cooked ham", "ingredient": "Ham", "quantity": "250", "unit": "g", "note": "thinly sliced"},
+        {"name": "fontina cheese", "ingredient": "Fontina", "quantity": "300", "unit": "g", "note": "thinly sliced, or Emmental"},
+        {"name": "Parmesan cheese", "ingredient": "Parmesan", "quantity": "80", "unit": "g", "note": "grated"},
+        {"name": "olive oil", "ingredient": "Olive oil", "quantity": "2", "unit": "tbsp", "section": "For the tomato sauce"},
+        {"name": "onion", "ingredient": "Onion", "quantity": "1", "note": "finely chopped", "section": "For the tomato sauce"},
+        {"name": "ground beef", "ingredient": "Beef", "quantity": "250", "unit": "g", "section": "For the tomato sauce"},
+        {"name": "tomato passata", "ingredient": "Tomato", "quantity": "700", "unit": "g", "section": "For the tomato sauce"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1", "unit": "tsp", "section": "For the tomato sauce"},
+        {"name": "butter", "ingredient": "Butter", "quantity": "50", "unit": "g", "section": "For the white sauce"},
+        {"name": "plain flour", "ingredient": "Flour", "quantity": "50", "unit": "g", "section": "For the white sauce"},
+        {"name": "milk", "ingredient": "Milk", "quantity": "600", "unit": "ml", "section": "For the white sauce"},
+        {"name": "ground nutmeg", "ingredient": "Nutmeg", "quantity": "0.25", "unit": "tsp", "section": "For the white sauce"}
+      ],
+      "steps": [
+        {"instruction": "Soften the onion in the olive oil. Brown the ground beef in the same pan until it is crumbly and 71 °C in the center, then add the passata and salt and simmer.", "duration_seconds": 2100},
+        {"instruction": "Melt the butter, stir in the flour for 1 minute, whisk in the milk and simmer until thick. Season with the nutmeg.", "duration_seconds": 480},
+        {"instruction": "Boil the lasagne sheets in salted water for 1 minute, two at a time. Cool them in cold water and dry them on a towel."},
+        {"instruction": "Spread each sheet with a thin layer of white sauce, cover with the ham and fontina and roll it up from the short side. Cut each roll into 3 thick rings."},
+        {"instruction": "Heat the oven to 190 °C. Spread the tomato sauce in a large baking dish and stand the rings in it, close together, cut side up."},
+        {"instruction": "Spoon the rest of the white sauce on top, sprinkle with the Parmesan and bake until bubbling and golden at the edges.", "duration_seconds": 1800},
+        {"instruction": "Let the dish rest before serving.", "duration_seconds": 480}
+      ]
+    },
+    {
+      "title": "Pasta e ceci, chickpea and noodle soup",
+      "wikipedia": "Sammarinese cuisine", "pictured": false,
+      "description": "A thick soup of chickpeas with short pasta, garlic and rosemary. Half of the chickpeas are blended, which makes it creamy without any cream.",
+      "servings": 4, "prep_minutes": 15, "cook_minutes": 110, "total_minutes": 845,
+      "difficulty": "easy",
+      "countries": ["SM", "IT"],
+      "terms": [{"kind": "specialty", "name": "Soup"}],
+      "ingredients": [
+        {"name": "dried chickpeas", "ingredient": "Chickpea", "quantity": "300", "unit": "g", "note": "or 2 cans, drained"},
+        {"name": "olive oil", "ingredient": "Olive oil", "quantity": "4", "unit": "tbsp"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "3", "unit": "clove", "note": "chopped"},
+        {"name": "rosemary", "ingredient": "Rosemary", "quantity": "2", "unit": "sprig"},
+        {"name": "tomato paste", "ingredient": "Tomato paste", "quantity": "2", "unit": "tbsp"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1.5", "unit": "tsp"},
+        {"name": "black pepper", "ingredient": "Black pepper", "quantity": "0.5", "unit": "tsp"},
+        {"name": "short pasta", "ingredient": "Pasta", "quantity": "180", "unit": "g", "note": "ditalini, or broken tagliatelle"},
+        {"name": "Parmesan cheese", "ingredient": "Parmesan", "quantity": "40", "unit": "g", "note": "grated"}
+      ],
+      "steps": [
+        {"instruction": "Soak the chickpeas in plenty of cold water overnight, then drain them.", "duration_seconds": 43200},
+        {"instruction": "Cover the chickpeas with 2 liters of fresh water, boil hard for 10 minutes, then simmer until they are creamy inside. Skip this step with canned ones.", "duration_seconds": 5400},
+        {"instruction": "Blend half of the chickpeas with some of their water and return them to the pot."},
+        {"instruction": "Warm the garlic and rosemary in 3 tablespoons of the olive oil until fragrant. Stir in the tomato paste, then scrape everything into the soup. Add the salt and pepper.", "duration_seconds": 180},
+        {"instruction": "Bring back to the boil, add the pasta and cook, stirring often, until it is just tender. Add hot water if the soup gets too thick. Take out the rosemary stems.", "duration_seconds": 600},
+        {"instruction": "Serve with the rest of the olive oil and the Parmesan."}
+      ]
+    },
+    {
+      "title": "Torta Tre Monti, wafer cake with hazelnut cream",
+      "wikipedia": "Torta Tre Monti",
+      "description": "Thin round wafers stacked with chocolate and hazelnut cream, with dark chocolate around the edge. It is named after the three towers of San Marino. No oven needed.",
+      "servings": 12, "prep_minutes": 35, "cook_minutes": 5, "total_minutes": 160,
+      "difficulty": "easy",
+      "countries": ["SM"],
+      "terms": [{"kind": "specialty", "name": "Dessert"}],
+      "ingredients": [
+        {"name": "large round wafer sheets", "ingredient": "Wafer", "quantity": "6", "note": "about 22 cm, sold as oblaten or cake wafers"},
+        {"name": "roasted hazelnuts", "ingredient": "Hazelnut", "quantity": "150", "unit": "g", "note": "without skins"},
+        {"name": "milk chocolate", "ingredient": "Chocolate", "quantity": "150", "unit": "g", "note": "chopped"},
+        {"name": "soft butter", "ingredient": "Butter", "quantity": "60", "unit": "g"},
+        {"name": "icing sugar", "ingredient": "Sugar", "quantity": "60", "unit": "g"},
+        {"name": "pinch of salt", "ingredient": "Salt", "quantity": "1"},
+        {"name": "dark chocolate", "ingredient": "Chocolate", "quantity": "150", "unit": "g", "note": "chopped"}
+      ],
+      "steps": [
+        {"instruction": "Blend the hazelnuts for several minutes until they turn into a runny paste."},
+        {"instruction": "Melt the milk chocolate gently in a bowl over hot water. Beat it with the hazelnut paste, butter, icing sugar and salt until smooth."},
+        {"instruction": "Let the cream cool until it is thick enough to spread and no longer runs.", "duration_seconds": 600},
+        {"instruction": "Spread five wafers thinly and evenly with the cream, right up to the edge, and stack them. Close with the last wafer."},
+        {"instruction": "Put a flat board and a light weight on top and chill until firm.", "duration_seconds": 3600},
+        {"instruction": "Melt the dark chocolate. Brush it around the side of the cake, and over the top if you like."},
+        {"instruction": "Let the chocolate set in a cool place. Cut with a sharp knife that has been warmed in hot water.", "duration_seconds": 2700}
+      ]
+    }
+  ]
+}

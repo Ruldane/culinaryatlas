@@ -1,0 +1,101 @@
+{
+  "country": "MT",
+  "imports": [],
+  "recipes": [
+    {
+      "title": "Pastizzi tal-irkotta, flaky ricotta pastries",
+      "wikipedia": "Pastizz",
+      "description": "Diamond-shaped pastries with crackling leaves around hot ricotta, sold on every street in Malta. The dough is stretched very thin, spread with fat and rolled up.",
+      "servings": 16, "prep_minutes": 75, "cook_minutes": 35, "total_minutes": 230,
+      "difficulty": "hard",
+      "countries": ["MT"],
+      "terms": [{"kind": "specialty", "name": "Pastry"}],
+      "ingredients": [
+        {"name": "bread flour", "ingredient": "Flour", "quantity": "500", "unit": "g"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1.5", "unit": "tsp"},
+        {"name": "water", "ingredient": "Water", "quantity": "290", "unit": "ml"},
+        {"name": "very soft lard", "ingredient": "Lard", "quantity": "180", "unit": "g", "note": "or butter"},
+        {"name": "olive oil", "ingredient": "Olive oil", "quantity": "1", "unit": "tbsp"},
+        {"name": "ricotta", "ingredient": "Ricotta", "quantity": "500", "unit": "g", "note": "well drained", "section": "For the filling"},
+        {"name": "egg", "ingredient": "Egg", "quantity": "1", "section": "For the filling"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "0.5", "unit": "tsp", "section": "For the filling"},
+        {"name": "black pepper", "ingredient": "Black pepper", "quantity": "0.25", "unit": "tsp", "section": "For the filling"}
+      ],
+      "steps": [
+        {"instruction": "Knead the flour, the 1.5 teaspoons of salt and the water for 10 minutes, until very smooth and elastic. Rub with the olive oil, cover and let the dough rest.", "duration_seconds": 3600},
+        {"instruction": "Roll and pull the dough on an oiled table into a strip about 100 cm long and 25 cm wide, as thin as you can."},
+        {"instruction": "Spread the strip with two thirds of the lard. Roll it up from the short end, stretching the dough as you go, into a tight fat roll."},
+        {"instruction": "Cover the roll and chill it.", "duration_seconds": 2400},
+        {"instruction": "Pull the roll out to twice its length, spread it with the rest of the lard, fold it in three and chill it again.", "duration_seconds": 1200},
+        {"instruction": "Mix the ricotta with the egg, the half teaspoon of salt and the pepper. Heat the oven to 210 °C."},
+        {"instruction": "Cut the roll into 16 slices. Press each slice from the middle with your thumbs into a thin oval cup, with the layers facing out."},
+        {"instruction": "Put a spoon of filling in each, bring the two long sides together and pinch them shut, with pointed ends."},
+        {"instruction": "Bake on lined trays until deep golden and crisp. Cool for 5 minutes, because the filling is very hot.", "duration_seconds": 1980}
+      ]
+    },
+    {
+      "title": "Stuffat tal-fenek, rabbit stewed in red wine",
+      "wikipedia": "Maltese cuisine", "pictured": false,
+      "description": "Rabbit marinated in red wine and garlic, then simmered with tomato and peas until it leaves the bone. It is often named as the national dish. The sauce goes over spaghetti first.",
+      "servings": 4, "prep_minutes": 25, "cook_minutes": 105, "total_minutes": 370,
+      "difficulty": "easy",
+      "countries": ["MT"],
+      "terms": [{"kind": "specialty", "name": "Stew"}],
+      "ingredients": [
+        {"name": "farmed rabbit", "ingredient": "Rabbit", "quantity": "1", "note": "about 1.4 kg, in 8 pieces"},
+        {"name": "dry red wine", "ingredient": "Red wine", "quantity": "500", "unit": "ml"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "8", "unit": "clove", "note": "crushed"},
+        {"name": "bay leaves", "ingredient": "Bay leaf", "quantity": "3"},
+        {"name": "olive oil", "ingredient": "Olive oil", "quantity": "4", "unit": "tbsp"},
+        {"name": "onions", "ingredient": "Onion", "quantity": "2", "note": "sliced"},
+        {"name": "carrots", "ingredient": "Carrot", "quantity": "2", "note": "sliced"},
+        {"name": "tomato paste", "ingredient": "Tomato paste", "quantity": "3", "unit": "tbsp"},
+        {"name": "canned chopped tomatoes", "ingredient": "Tomato", "quantity": "400", "unit": "g"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1.5", "unit": "tsp"},
+        {"name": "black pepper", "ingredient": "Black pepper", "quantity": "0.5", "unit": "tsp"},
+        {"name": "peas", "ingredient": "Pea", "quantity": "200", "unit": "g", "note": "fresh or frozen"}
+      ],
+      "steps": [
+        {"instruction": "Mix the rabbit with the wine, garlic and bay leaves. Cover and marinate in the fridge.", "duration_seconds": 14400},
+        {"instruction": "Lift out the rabbit and pat it dry. Keep the marinade."},
+        {"instruction": "Brown the rabbit in the olive oil in a wide pot, in two batches, and set it aside.", "duration_seconds": 720},
+        {"instruction": "Soften the onions and carrots in the same pot. Stir in the tomato paste for 1 minute.", "duration_seconds": 600},
+        {"instruction": "Pour in the marinade with its garlic and bay leaves and boil it for 5 minutes. Add the tomatoes, salt, pepper and rabbit."},
+        {"instruction": "Cover and simmer gently until the meat comes off the bone and is at least 71 °C in the center.", "duration_seconds": 4500},
+        {"instruction": "Add the peas and simmer without a lid until they are tender and the sauce is thick.", "duration_seconds": 480},
+        {"instruction": "Take out the bay leaves and serve hot."}
+      ]
+    },
+    {
+      "title": "Imqaret, fried date pastries",
+      "wikipedia": "Imqaret",
+      "description": "Pastry diamonds filled with dates, anise and orange, fried until crisp and sold hot at village feasts. Vanilla ice cream melts well over them.",
+      "servings": 20, "prep_minutes": 45, "cook_minutes": 20, "total_minutes": 110,
+      "difficulty": "medium",
+      "countries": ["MT"],
+      "terms": [{"kind": "specialty", "name": "Pastry"}, {"kind": "specialty", "name": "Dessert"}, {"kind": "specialty", "name": "Fritter"}],
+      "ingredients": [
+        {"name": "plain flour", "ingredient": "Flour", "quantity": "400", "unit": "g"},
+        {"name": "cold butter", "ingredient": "Butter", "quantity": "60", "unit": "g", "note": "in cubes"},
+        {"name": "sugar", "ingredient": "Sugar", "quantity": "40", "unit": "g"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "0.25", "unit": "tsp"},
+        {"name": "anisette", "ingredient": "Anisette", "quantity": "2", "unit": "tbsp", "note": "or water with a few drops of anise extract"},
+        {"name": "water", "ingredient": "Water", "quantity": "120", "unit": "ml"},
+        {"name": "pitted dates", "ingredient": "Date", "quantity": "400", "unit": "g", "note": "chopped", "section": "For the filling"},
+        {"name": "water", "ingredient": "Water", "quantity": "150", "unit": "ml", "section": "For the filling"},
+        {"name": "orange", "ingredient": "Orange", "quantity": "1", "note": "finely grated zest only", "section": "For the filling"},
+        {"name": "ground anise seeds", "ingredient": "Anise", "quantity": "1", "unit": "tsp", "section": "For the filling"},
+        {"name": "ground cloves", "ingredient": "Clove", "quantity": "0.25", "unit": "tsp", "section": "For the filling"},
+        {"name": "neutral oil", "ingredient": "Vegetable oil", "quantity": "1", "unit": "l", "note": "for frying", "section": "For the filling"}
+      ],
+      "steps": [
+        {"instruction": "Rub the flour, butter, sugar and salt to crumbs. Add the anisette and the 120 ml of water, knead briefly to a smooth dough, wrap and chill.", "duration_seconds": 2700},
+        {"instruction": "Simmer the dates in the 150 ml of water until they form a thick paste. Stir in the orange zest, ground anise and cloves and let the filling cool.", "duration_seconds": 480},
+        {"instruction": "Roll out the dough 3 mm thick and cut strips 10 cm wide. Lay a flat roll of filling along the middle of each strip."},
+        {"instruction": "Moisten one edge, fold the dough over the filling, press it shut and flatten it gently. Cut across at an angle into diamonds."},
+        {"instruction": "Heat the oil to 175 °C in a deep pan that is no more than half full. Fry the pastries in batches, turning once, until golden brown.", "duration_seconds": 240},
+        {"instruction": "Drain on kitchen paper. Let them cool for a few minutes, because the dates stay very hot."}
+      ]
+    }
+  ]
+}

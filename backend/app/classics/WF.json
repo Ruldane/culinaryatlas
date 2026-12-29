@@ -1,0 +1,62 @@
+{
+  "country": "WF",
+  "imports": [],
+  "recipes": [
+    {
+      "title": "Su ika, fish with greens in coconut milk",
+      "wikipedia": "Culture of Wallis and Futuna", "pictured": false,
+      "description": "A dish of Futuna: fish steamed slowly with greens and coconut milk in a closed parcel. The earth oven becomes a hot oven, and the juices stay inside.",
+      "servings": 4,
+      "prep_minutes": 20,
+      "cook_minutes": 30,
+      "total_minutes": 50,
+      "difficulty": "easy",
+      "countries": ["WF"],
+      "terms": [{"kind": "region", "name": "Futuna", "country": "WF"}],
+      "ingredients": [
+        {"name": "firm white fish fillets", "ingredient": "White fish", "quantity": "800", "unit": "g", "note": "snapper, mahi-mahi or cod"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1.5", "unit": "tsp"},
+        {"name": "lime", "ingredient": "Lime", "quantity": "1", "note": "juiced"},
+        {"name": "spinach", "ingredient": "Spinach", "quantity": "600", "unit": "g", "note": "in place of young taro leaves, which must boil 45 minutes first"},
+        {"name": "onion", "ingredient": "Onion", "quantity": "1", "note": "thinly sliced"},
+        {"name": "coconut milk", "ingredient": "Coconut milk", "quantity": "400", "unit": "ml"},
+        {"name": "banana leaves", "ingredient": "Banana leaf", "quantity": "2", "note": "thawed; or baking paper"}
+      ],
+      "steps": [
+        {"instruction": "Heat the oven to 200 °C. Sprinkle the fish with the lime juice and half of the salt."},
+        {"instruction": "Wilt the spinach in a hot dry pan, let it cool a little and press out the water."},
+        {"instruction": "Soften the banana leaves over a flame or in a hot pan and line a deep baking dish with them."},
+        {"instruction": "Spread the spinach and onion on the leaves, sprinkle with the rest of the salt and lay the fish on top. Pour the coconut milk over."},
+        {"instruction": "Fold the leaves over, cover with foil and bake until the fish flakes and reads 63 °C in the center.", "duration_seconds": 1620},
+        {"instruction": "Open the parcel at the table and serve with the coconut juices."}
+      ]
+    },
+    {
+      "title": "Hua, warm coconut porridge with banana",
+      "wikipedia": "Culture of Wallis and Futuna", "pictured": false,
+      "description": "Cassava starch and coconut milk stirred into a thick, glossy porridge with ripe bananas, made at dawn on feast days. Eat it while it is hot and soft.",
+      "servings": 4,
+      "prep_minutes": 10,
+      "cook_minutes": 15,
+      "total_minutes": 25,
+      "difficulty": "easy",
+      "countries": ["WF"],
+      "terms": [{"kind": "specialty", "name": "Porridge"}, {"kind": "specialty", "name": "Dessert"}],
+      "ingredients": [
+        {"name": "tapioca starch", "ingredient": "Tapioca starch", "quantity": "80", "unit": "g", "note": "cassava starch"},
+        {"name": "water", "ingredient": "Water", "quantity": "500", "unit": "ml"},
+        {"name": "coconut milk", "ingredient": "Coconut milk", "quantity": "400", "unit": "ml"},
+        {"name": "sugar", "ingredient": "Sugar", "quantity": "50", "unit": "g"},
+        {"name": "salt", "ingredient": "Salt", "text": "1 pinch"},
+        {"name": "ripe bananas", "ingredient": "Banana", "quantity": "4", "note": "in thick slices"}
+      ],
+      "steps": [
+        {"instruction": "Stir the tapioca starch into 150 ml of the cold water until smooth."},
+        {"instruction": "Simmer the bananas in the rest of the water with the sugar and salt until soft.", "duration_seconds": 360},
+        {"instruction": "Turn the heat to low and pour in the starch while stirring."},
+        {"instruction": "Stir without a break until the porridge is thick and clear.", "duration_seconds": 240},
+        {"instruction": "Add the coconut milk and stir until hot and glossy. Serve in bowls.", "duration_seconds": 180}
+      ]
+    }
+  ]
+}

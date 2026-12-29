@@ -1,0 +1,69 @@
+{
+  "country": "GU",
+  "imports": [],
+  "recipes": [
+    {
+      "title": "Kelaguen mannok, grilled chicken with lemon and coconut",
+      "wikipedia": "Kelaguen",
+      "description": "Smoky grilled chicken chopped small and dressed with lemon, chili, scallion and fresh coconut. Served cool, wrapped in a warm tortilla.",
+      "servings": 5,
+      "prep_minutes": 25,
+      "cook_minutes": 25,
+      "total_minutes": 80,
+      "difficulty": "easy",
+      "countries": ["GU", "MP"],
+      "terms": [{"kind": "specialty", "name": "Salad"}, {"kind": "specialty", "name": "Grill"}],
+      "ingredients": [
+        {"name": "boneless chicken thighs", "ingredient": "Chicken", "quantity": "900", "unit": "g", "note": "skin on"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "2", "unit": "tsp"},
+        {"name": "black pepper", "ingredient": "Black pepper", "quantity": "0.5", "unit": "tsp"},
+        {"name": "lemon juice", "ingredient": "Lemon", "quantity": "120", "unit": "ml", "note": "about 3 lemons"},
+        {"name": "scallions", "ingredient": "Scallion", "quantity": "6", "note": "thinly sliced"},
+        {"name": "small hot chilies", "ingredient": "Red chili", "quantity": "2", "note": "finely chopped"},
+        {"name": "grated coconut", "ingredient": "Coconut", "quantity": "100", "unit": "g", "note": "fresh or frozen; dried coconut soaked in a little hot water also works"},
+        {"name": "flour or corn tortillas", "ingredient": "Tortilla", "quantity": "8", "note": "in place of titiyas"}
+      ],
+      "steps": [
+        {"instruction": "Rub the chicken with half of the salt and the pepper."},
+        {"instruction": "Grill it over medium-high heat, turning often, until charred in spots and 74 °C in the center.", "duration_seconds": 1080},
+        {"instruction": "Let the chicken rest on a clean plate, then chop it finely with the skin.", "duration_seconds": 600},
+        {"instruction": "Mix the lemon juice, scallions, chilies and the rest of the salt in a bowl. Add the chicken and toss."},
+        {"instruction": "Fold in the grated coconut and taste: it should be sour, salty and hot."},
+        {"instruction": "Chill it in the fridge. Serve cold with the tortillas, warmed in a dry pan, and eat it within a day.", "duration_seconds": 1800}
+      ]
+    },
+    {
+      "title": "Latiya, sponge cake with custard and cinnamon",
+      "wikipedia": "Latiya (dessert)",
+      "description": "Slices of sponge cake under a thick layer of vanilla custard, dusted with a lot of cinnamon. Pour the custard while it is hot, so the cake drinks some of it.",
+      "servings": 12,
+      "prep_minutes": 20,
+      "cook_minutes": 15,
+      "total_minutes": 215,
+      "difficulty": "easy",
+      "countries": ["GU", "MP"],
+      "terms": [{"kind": "specialty", "name": "Dessert"}],
+      "ingredients": [
+        {"name": "plain sponge or pound cake", "ingredient": "Sponge cake", "quantity": "400", "unit": "g", "note": "in 1.5 cm slices"},
+        {"name": "evaporated milk", "ingredient": "Evaporated milk", "quantity": "1", "unit": "can", "note": "about 350 ml"},
+        {"name": "whole milk", "ingredient": "Milk", "quantity": "700", "unit": "ml"},
+        {"name": "sugar", "ingredient": "Sugar", "quantity": "120", "unit": "g"},
+        {"name": "cornstarch", "ingredient": "Cornstarch", "quantity": "70", "unit": "g"},
+        {"name": "egg yolks", "ingredient": "Egg yolk", "quantity": "3"},
+        {"name": "butter", "ingredient": "Butter", "quantity": "40", "unit": "g"},
+        {"name": "vanilla extract", "ingredient": "Vanilla", "quantity": "1", "unit": "tbsp"},
+        {"name": "salt", "ingredient": "Salt", "text": "1 pinch"},
+        {"name": "ground cinnamon", "ingredient": "Cinnamon", "quantity": "1", "unit": "tbsp"}
+      ],
+      "steps": [
+        {"instruction": "Cover the bottom of a 23 by 33 cm dish with the cake slices, close together."},
+        {"instruction": "Whisk the cornstarch, sugar, salt and egg yolks with 200 ml of the milk until smooth."},
+        {"instruction": "Heat the rest of the milk and the evaporated milk in a heavy pan until steaming. Pour a cup of it into the egg mix while whisking, then pour everything back."},
+        {"instruction": "Cook on medium heat, whisking all the time, until the custard is thick and has bubbled for a full minute.", "duration_seconds": 300},
+        {"instruction": "Take off the heat and beat in the butter and vanilla."},
+        {"instruction": "Pour the hot custard over the cake, spread it and dust it evenly with the cinnamon."},
+        {"instruction": "Cool for 20 minutes, then chill until firm. Cut into squares and keep them in the fridge.", "duration_seconds": 10800}
+      ]
+    }
+  ]
+}

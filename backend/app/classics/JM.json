@@ -1,0 +1,137 @@
+{
+  "country": "JM",
+  "imports": [],
+  "recipes": [
+    {
+      "title": "Ackee and saltfish",
+      "wikipedia": "Ackee and saltfish",
+      "description": "Jamaica's national dish: buttery yellow ackee folded into flaked salt cod with peppers, tomato and thyme. Use canned ackee. Fruit that is not fully open and ripe is poisonous.",
+      "servings": 4, "prep_minutes": 20, "cook_minutes": 35, "total_minutes": 535,
+      "difficulty": "easy",
+      "countries": ["JM"],
+      "terms": [],
+      "ingredients": [
+        {"name": "boneless salt cod", "ingredient": "Salt cod", "quantity": "300", "unit": "g"},
+        {"name": "canned ackee", "ingredient": "Ackee", "quantity": "540", "unit": "g", "note": "one large can, drained; never unripe or unopened fruit"},
+        {"name": "vegetable oil", "ingredient": "Vegetable oil", "quantity": "3", "unit": "tbsp"},
+        {"name": "onion", "ingredient": "Onion", "quantity": "1", "note": "sliced"},
+        {"name": "bell pepper", "ingredient": "Bell pepper", "quantity": "1", "note": "sliced"},
+        {"name": "Scotch bonnet chili", "ingredient": "Scotch bonnet chili", "quantity": "0.5", "note": "seeded and minced"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "2", "unit": "clove", "note": "minced"},
+        {"name": "fresh thyme", "ingredient": "Thyme", "quantity": "3", "unit": "sprig"},
+        {"name": "tomatoes", "ingredient": "Tomato", "quantity": "2", "note": "chopped"},
+        {"name": "spring onions", "ingredient": "Spring onion", "quantity": "3", "note": "sliced"},
+        {"name": "black pepper", "ingredient": "Black pepper", "quantity": "0.5", "unit": "tsp"}
+      ],
+      "steps": [
+        {"instruction": "Soak the salt cod in cold water in the fridge overnight, and change the water twice.", "duration_seconds": 28800},
+        {"instruction": "Cover the cod with fresh water, bring to a boil and simmer until it flakes. Taste a flake: if it is still very salty, simmer again in fresh water.", "duration_seconds": 900},
+        {"instruction": "Drain the cod, pull it into flakes and remove any skin and bones. Drain the canned ackee gently in a sieve."},
+        {"instruction": "Heat the oil in a wide pan. Soften the onion and bell pepper, then add the chili, garlic and thyme for 1 minute.", "duration_seconds": 360},
+        {"instruction": "Add the tomatoes and the cod and cook until the tomatoes soften.", "duration_seconds": 300},
+        {"instruction": "Add the ackee, spring onions and black pepper. Fold with a wide spatula and heat through without stirring hard, because ackee breaks easily.", "duration_seconds": 240},
+        {"instruction": "Take out the thyme stalks and serve hot. Eat only canned ackee, or fruit that opened by itself on the tree and was cleaned by someone who knows it."}
+      ]
+    },
+    {
+      "title": "Jerk chicken",
+      "wikipedia": "Jerk (cooking)",
+      "description": "Chicken marinated overnight in allspice, Scotch bonnet, thyme and spring onion, then grilled slowly over smoke. Keep one side of the grill cool, so that the skin chars without burning.",
+      "servings": 4, "prep_minutes": 25, "cook_minutes": 50, "total_minutes": 795,
+      "difficulty": "medium",
+      "countries": ["JM"],
+      "terms": [{"kind": "specialty", "name": "Grill"}],
+      "ingredients": [
+        {"name": "chicken legs", "ingredient": "Chicken", "quantity": "1.6", "unit": "kg", "note": "thighs and drumsticks, slashed to the bone"},
+        {"name": "spring onions", "ingredient": "Spring onion", "quantity": "6", "note": "chopped"},
+        {"name": "Scotch bonnet chilies", "ingredient": "Scotch bonnet chili", "quantity": "2", "note": "seeded for less heat"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "5", "unit": "clove"},
+        {"name": "fresh ginger", "ingredient": "Ginger", "quantity": "20", "unit": "g"},
+        {"name": "fresh thyme", "ingredient": "Thyme", "quantity": "8", "unit": "sprig", "note": "leaves only"},
+        {"name": "ground allspice", "ingredient": "Allspice", "quantity": "2", "unit": "tbsp"},
+        {"name": "black pepper", "ingredient": "Black pepper", "quantity": "2", "unit": "tsp"},
+        {"name": "ground cinnamon", "ingredient": "Cinnamon", "quantity": "0.5", "unit": "tsp"},
+        {"name": "grated nutmeg", "ingredient": "Nutmeg", "quantity": "0.5", "unit": "tsp"},
+        {"name": "brown sugar", "ingredient": "Brown sugar", "quantity": "2", "unit": "tbsp"},
+        {"name": "soy sauce", "ingredient": "Soy sauce", "quantity": "4", "unit": "tbsp"},
+        {"name": "limes", "ingredient": "Lime", "quantity": "2", "note": "juiced"},
+        {"name": "vegetable oil", "ingredient": "Vegetable oil", "quantity": "3", "unit": "tbsp"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1.5", "unit": "tsp"}
+      ],
+      "steps": [
+        {"instruction": "Blend the spring onions, chilies, garlic, ginger, thyme, allspice, black pepper, cinnamon, nutmeg, sugar, soy sauce, lime juice, oil and salt to a rough paste."},
+        {"instruction": "Put on gloves and rub the paste into the chicken and its cuts. Cover and leave it in the fridge overnight.", "duration_seconds": 43200},
+        {"instruction": "Light a grill with hot coals on one side only, or heat the oven to 200 °C. Take the chicken out of the marinade and discard the marinade."},
+        {"instruction": "Lay the chicken on the cool side with the skin up, close the lid, and cook until nearly done, turning it once.", "duration_seconds": 2100},
+        {"instruction": "Move it over the coals and turn it often until the skin is dark and crisp in places and the meat reaches 74 °C in the center. In the oven, finish under the grill.", "duration_seconds": 600},
+        {"instruction": "Let it rest for 5 minutes, then chop each piece in two through the joint.", "duration_seconds": 300}
+      ]
+    },
+    {
+      "title": "Jamaican beef patties",
+      "wikipedia": "Jamaican patty",
+      "description": "Half-moons of flaky golden pastry around a moist, peppery beef filling. Breadcrumbs hold the juices. The yellow color comes from turmeric.",
+      "servings": 8, "prep_minutes": 50, "cook_minutes": 50, "total_minutes": 160,
+      "difficulty": "medium",
+      "countries": ["JM"],
+      "terms": [{"kind": "specialty", "name": "Pastry"}],
+      "ingredients": [
+        {"name": "plain flour", "ingredient": "Flour", "quantity": "450", "unit": "g", "section": "For the pastry"},
+        {"name": "ground turmeric", "ingredient": "Turmeric", "quantity": "2", "unit": "tsp", "section": "For the pastry"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1", "unit": "tsp", "section": "For the pastry"},
+        {"name": "cold butter", "ingredient": "Butter", "quantity": "220", "unit": "g", "note": "diced", "section": "For the pastry"},
+        {"name": "iced water", "ingredient": "Water", "quantity": "130", "unit": "ml", "section": "For the pastry"},
+        {"name": "vegetable oil", "ingredient": "Vegetable oil", "quantity": "1", "unit": "tbsp", "section": "For the filling"},
+        {"name": "onion", "ingredient": "Onion", "quantity": "1", "note": "finely chopped", "section": "For the filling"},
+        {"name": "spring onions", "ingredient": "Spring onion", "quantity": "3", "note": "finely chopped", "section": "For the filling"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "3", "unit": "clove", "note": "minced", "section": "For the filling"},
+        {"name": "Scotch bonnet chili", "ingredient": "Scotch bonnet chili", "quantity": "1", "note": "seeded and minced", "section": "For the filling"},
+        {"name": "ground beef", "ingredient": "Beef", "quantity": "500", "unit": "g", "section": "For the filling"},
+        {"name": "curry powder", "ingredient": "Curry powder", "quantity": "2", "unit": "tsp", "section": "For the filling"},
+        {"name": "ground allspice", "ingredient": "Allspice", "quantity": "0.5", "unit": "tsp", "section": "For the filling"},
+        {"name": "dried thyme", "ingredient": "Thyme", "quantity": "1", "unit": "tsp", "section": "For the filling"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1.5", "unit": "tsp", "section": "For the filling"},
+        {"name": "beef stock", "ingredient": "Beef stock", "quantity": "250", "unit": "ml", "section": "For the filling"},
+        {"name": "dry breadcrumbs", "ingredient": "Breadcrumbs", "quantity": "60", "unit": "g", "section": "For the filling"},
+        {"name": "egg", "ingredient": "Egg", "quantity": "1", "note": "beaten", "section": "To finish"}
+      ],
+      "steps": [
+        {"instruction": "Mix the flour, turmeric and salt. Rub in the butter until the largest pieces are the size of peas, then add the iced water and press into a dough. Wrap it and chill it.", "duration_seconds": 3600},
+        {"instruction": "Heat the oil and soften the onion, spring onions, garlic and chili.", "duration_seconds": 300},
+        {"instruction": "Add the beef and break it up over high heat until no pink is left and it reaches 71 °C in the center. Stir in the curry powder, allspice, thyme and salt.", "duration_seconds": 480},
+        {"instruction": "Pour in the stock and simmer for 8 minutes. Stir in the breadcrumbs; the filling must be moist but not runny. Let it cool completely.", "duration_seconds": 480},
+        {"instruction": "Heat the oven to 200 °C. Roll the dough 3 mm thick and cut 8 circles of 16 cm."},
+        {"instruction": "Put the filling on one half of each circle, wet the edge, fold, and press shut with a fork. Brush with the egg and make a small slit on top."},
+        {"instruction": "Bake until the pastry is crisp and golden and the filling is steaming hot. Cool for 5 minutes.", "duration_seconds": 1800}
+      ]
+    },
+    {
+      "title": "Rice and peas",
+      "wikipedia": "Rice and peas",
+      "description": "The Sunday rice of Jamaica: red kidney beans, called peas here, cooked with coconut milk, thyme and allspice until the grains turn pale pink. Leave the chili whole for scent and not for heat.",
+      "servings": 6, "prep_minutes": 15, "cook_minutes": 100, "total_minutes": 595,
+      "difficulty": "easy",
+      "countries": ["JM"],
+      "terms": [{"kind": "specialty", "name": "Rice"}],
+      "ingredients": [
+        {"name": "dried red kidney beans", "ingredient": "Kidney bean", "quantity": "200", "unit": "g"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "3", "unit": "clove", "note": "crushed"},
+        {"name": "coconut milk", "ingredient": "Coconut milk", "quantity": "400", "unit": "ml"},
+        {"name": "spring onions", "ingredient": "Spring onion", "quantity": "3", "note": "bruised"},
+        {"name": "fresh thyme", "ingredient": "Thyme", "quantity": "5", "unit": "sprig"},
+        {"name": "allspice berries", "ingredient": "Allspice", "quantity": "8"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1.5", "unit": "tsp"},
+        {"name": "Scotch bonnet chili", "ingredient": "Scotch bonnet chili", "quantity": "1", "note": "whole"},
+        {"name": "long-grain rice", "ingredient": "Rice", "quantity": "400", "unit": "g", "note": "rinsed"}
+      ],
+      "steps": [
+        {"instruction": "Soak the beans in plenty of cold water overnight.", "duration_seconds": 28800},
+        {"instruction": "Drain them, cover with 1.5 liters of fresh water, and boil hard for 10 minutes. Add the garlic, lower the heat and simmer until tender.", "duration_seconds": 3900},
+        {"instruction": "Measure the bean liquid with the beans still in the pot. Keep about 450 ml, or top it up with water."},
+        {"instruction": "Add the coconut milk, spring onions, thyme, allspice, salt and whole chili and simmer for 5 minutes.", "duration_seconds": 300},
+        {"instruction": "Stir in the rice, bring to a boil, cover tightly, and cook over very low heat until the liquid is gone. Do not stir.", "duration_seconds": 1320},
+        {"instruction": "Leave the pot closed for 10 minutes. Take out the chili, spring onions and thyme and fluff with a fork.", "duration_seconds": 600}
+      ]
+    }
+  ]
+}

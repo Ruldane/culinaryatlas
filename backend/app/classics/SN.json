@@ -1,0 +1,76 @@
+{
+  "country": "SN",
+  "imports": [
+    "Cookbook:Yassa Poulet (Senegalese Chicken)"
+  ],
+  "recipes": [
+    {
+      "title": "Thiéboudienne",
+      "wikipedia": "Thieboudienne",
+      "description": "The national dish: fish stuffed with parsley and garlic, vegetables and broken rice, all cooked in the same tomato broth. The crust at the bottom of the pot, the xoon, is the best part.",
+      "servings": 6, "prep_minutes": 45, "cook_minutes": 105, "total_minutes": 150,
+      "difficulty": "hard",
+      "countries": ["SN", "GM", "MR"],
+      "terms": [{"kind": "specialty", "name": "Rice"}],
+      "ingredients": [
+        {"name": "parsley", "ingredient": "Parsley", "quantity": "1", "unit": "bunch", "section": "For the parsley stuffing"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "5", "unit": "clove", "section": "For the parsley stuffing"},
+        {"name": "hot chili", "ingredient": "Chili", "quantity": "1", "note": "seeded", "section": "For the parsley stuffing"},
+        {"name": "black pepper", "ingredient": "Black pepper", "quantity": "1", "unit": "tsp", "section": "For the parsley stuffing"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "2", "unit": "tsp", "section": "For the parsley stuffing"},
+        {"name": "grouper or sea bass steaks", "ingredient": "Fish", "quantity": "1.2", "unit": "kg", "note": "4 cm thick", "section": "For the fish and rice"},
+        {"name": "peanut oil", "ingredient": "Peanut oil", "quantity": "150", "unit": "ml", "section": "For the fish and rice"},
+        {"name": "onions", "ingredient": "Onion", "quantity": "2", "note": "chopped", "section": "For the fish and rice"},
+        {"name": "tomato paste", "ingredient": "Tomato paste", "quantity": "150", "unit": "g", "section": "For the fish and rice"},
+        {"name": "smoked fish", "ingredient": "Smoked fish", "quantity": "80", "unit": "g", "note": "boned; in place of the dried fish used in Senegal", "section": "For the fish and rice"},
+        {"name": "tamarind paste", "ingredient": "Tamarind", "quantity": "1", "unit": "tbsp", "section": "For the fish and rice"},
+        {"name": "cassava", "ingredient": "Cassava", "quantity": "400", "unit": "g", "section": "For the fish and rice"},
+        {"name": "carrots", "ingredient": "Carrot", "quantity": "4", "note": "halved", "section": "For the fish and rice"},
+        {"name": "white cabbage", "ingredient": "Cabbage", "quantity": "0.5", "note": "in 6 wedges", "section": "For the fish and rice"},
+        {"name": "eggplant", "ingredient": "Eggplant", "quantity": "1", "note": "in 6 pieces", "section": "For the fish and rice"},
+        {"name": "Scotch bonnet chili", "ingredient": "Scotch bonnet chili", "quantity": "1", "note": "whole", "section": "For the fish and rice"},
+        {"name": "broken jasmine rice", "ingredient": "Rice", "quantity": "600", "unit": "g", "note": "rinsed until the water is clear", "section": "For the fish and rice"},
+        {"name": "limes", "ingredient": "Lime", "quantity": "2", "note": "in wedges", "section": "For the fish and rice"}
+      ],
+      "steps": [
+        {"instruction": "Pound or blend the parsley, garlic, seeded chili, black pepper and half of the salt to a paste. Cut two deep slits in each piece of fish and push the paste into them. Keep the fish in the fridge."},
+        {"instruction": "Heat the peanut oil in a very large pot and brown the fish for 2 minutes on each side. Take it out.", "duration_seconds": 240},
+        {"instruction": "Cook the onions in this oil for 6 minutes. Add the tomato paste and stir on medium heat for 8 minutes, until it is dark red and the oil comes out.", "duration_seconds": 840},
+        {"instruction": "Pour in 2.5 liters of water, add the smoked fish and the rest of the salt and bring to a boil. Peel the cassava down to the white flesh, remove the core and cut it into pieces."},
+        {"instruction": "Add the cassava, carrots, cabbage, eggplant and whole Scotch bonnet. Simmer for 30 to 35 minutes and lift out each vegetable when it is tender. The cassava must be completely soft.", "duration_seconds": 2100},
+        {"instruction": "Put the grouper in the broth and poach it gently for 10 minutes, until it flakes and reaches 63 °C. Keep the fish and vegetables covered in an oven at 80 °C, with a ladle of broth.", "duration_seconds": 600},
+        {"instruction": "Mix a ladle of broth with the tamarind paste and keep it as a sauce. Measure the broth in the pot: you need about 850 ml."},
+        {"instruction": "Stir in the rice, bring to a boil, cover tightly and cook on low heat for 20 minutes, stirring once after 10 minutes. Raise the heat for the last 3 minutes to make the crust.", "duration_seconds": 1380},
+        {"instruction": "Spread the rice on a large dish, scrape the crust over it and arrange the fish and vegetables on top. Serve at once with the lime wedges and the tamarind sauce."}
+      ]
+    },
+    {
+      "title": "Cinq centimes, peanut cookies",
+      "wikipedia": "Senegalese cuisine", "pictured": false,
+      "description": "The five-cent cookie of the markets: a round butter biscuit with peanut butter and crushed peanuts on top. Take them out while still pale, because they harden as they cool.",
+      "servings": 12, "prep_minutes": 20, "cook_minutes": 14, "total_minutes": 65,
+      "difficulty": "easy",
+      "countries": ["SN"],
+      "terms": [{"kind": "specialty", "name": "Pastry"}, {"kind": "specialty", "name": "Dessert"}],
+      "ingredients": [
+        {"name": "soft butter", "ingredient": "Butter", "quantity": "125", "unit": "g"},
+        {"name": "sugar", "ingredient": "Sugar", "quantity": "110", "unit": "g"},
+        {"name": "egg", "ingredient": "Egg", "quantity": "1"},
+        {"name": "vanilla extract", "ingredient": "Vanilla", "quantity": "1", "unit": "tsp"},
+        {"name": "wheat flour", "ingredient": "Flour", "quantity": "220", "unit": "g"},
+        {"name": "baking powder", "ingredient": "Baking powder", "quantity": "1", "unit": "tsp"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "0.25", "unit": "tsp"},
+        {"name": "smooth peanut butter", "ingredient": "Peanut butter", "quantity": "120", "unit": "g"},
+        {"name": "unsalted roasted peanuts", "ingredient": "Peanut", "quantity": "80", "unit": "g", "note": "crushed"}
+      ],
+      "steps": [
+        {"instruction": "Beat the butter and sugar for 3 minutes until pale. Beat in the egg and vanilla."},
+        {"instruction": "Stir in the flour, baking powder and salt to a soft dough. Shape it into a roll 5 cm thick, wrap it and chill for 30 minutes.", "duration_seconds": 1800},
+        {"instruction": "Heat the oven to 180 °C. Cut the roll into 24 slices and lay them on two lined trays, with space between them."},
+        {"instruction": "Bake for 9 minutes, until the edges just begin to color.", "duration_seconds": 540},
+        {"instruction": "Spread each cookie with a little peanut butter, press the crushed peanuts on top and bake for 4 to 5 minutes more, until the peanuts smell toasted.", "duration_seconds": 300},
+        {"instruction": "Leave the cookies on the tray for 10 minutes to become firm, then let them cool on a rack.", "duration_seconds": 600}
+      ]
+    }
+  ]
+}

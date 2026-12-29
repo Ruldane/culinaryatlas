@@ -1,0 +1,147 @@
+{
+  "country": "BA",
+  "imports": [],
+  "recipes": [
+    {
+      "title": "Ćevapi, small grilled meat rolls with flatbread",
+      "wikipedia": "Ćevapi",
+      "description": "Finger-size rolls of beef and lamb without casing, grilled and tucked into warm flatbread with raw onion. A night in the fridge gives them their springy bite.",
+      "servings": 4,
+      "prep_minutes": 30,
+      "cook_minutes": 12,
+      "total_minutes": 525,
+      "difficulty": "easy",
+      "countries": ["BA", "RS", "HR", "ME", "MK", "SI", "XK"],
+      "terms": [{"kind": "specialty", "name": "Grill"}],
+      "ingredients": [
+        {"name": "ground beef", "ingredient": "Beef", "quantity": "500", "unit": "g", "note": "about 20 percent fat"},
+        {"name": "ground lamb", "ingredient": "Lamb", "quantity": "250", "unit": "g"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "3", "unit": "clove", "note": "grated"},
+        {"name": "baking soda", "ingredient": "Baking soda", "quantity": "1", "unit": "tsp"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1.5", "unit": "tsp"},
+        {"name": "black pepper", "ingredient": "Black pepper", "quantity": "1", "unit": "tsp"},
+        {"name": "sparkling water", "ingredient": "Sparkling water", "quantity": "80", "unit": "ml", "note": "cold"},
+        {"name": "sunflower oil", "ingredient": "Sunflower oil", "quantity": "1", "unit": "tbsp", "note": "for the grill"},
+        {"name": "somun flatbreads", "ingredient": "Flatbread", "quantity": "4", "note": "or thick pita"},
+        {"name": "onions", "ingredient": "Onion", "quantity": "2", "note": "finely chopped"},
+        {"name": "kajmak", "ingredient": "Kaymak", "quantity": "120", "unit": "g", "note": "or thick sour cream mixed with feta"}
+      ],
+      "steps": [
+        {"instruction": "Knead the ground beef and ground lamb with the garlic, baking soda, salt, black pepper and sparkling water for 5 minutes, until the meat is sticky."},
+        {"instruction": "Cover and leave in the fridge overnight, or for at least 8 hours.", "duration_seconds": 28800},
+        {"instruction": "With wet hands, roll the meat into fingers 7 cm long and 2 cm thick."},
+        {"instruction": "Heat a grill or a heavy pan until very hot and brush it with the sunflower oil."},
+        {"instruction": "Grill the rolls for 8 to 10 minutes, turning them, until they are browned on all sides and reach 71 °C in the center."},
+        {"instruction": "Warm the flatbreads for a minute on the grill, so that they take up some of the juices."},
+        {"instruction": "Fill the bread with the ćevapi and serve with the raw onions and the kajmak."}
+      ]
+    },
+    {
+      "title": "Bosanski lonac, layered meat and vegetable pot",
+      "wikipedia": "Bosnian pot",
+      "description": "Big pieces of beef and lamb steam slowly between layers of cabbage, potatoes and roots. Do not stir: the layers make their own broth.",
+      "servings": 6,
+      "prep_minutes": 35,
+      "cook_minutes": 210,
+      "total_minutes": 245,
+      "difficulty": "easy",
+      "countries": ["BA"],
+      "terms": [{"kind": "specialty", "name": "Stew"}],
+      "ingredients": [
+        {"name": "beef chuck", "ingredient": "Beef", "quantity": "600", "unit": "g", "note": "in 5 cm pieces"},
+        {"name": "lamb shoulder", "ingredient": "Lamb", "quantity": "400", "unit": "g", "note": "in 5 cm pieces"},
+        {"name": "white cabbage", "ingredient": "Cabbage", "quantity": "500", "unit": "g", "note": "in thick wedges"},
+        {"name": "potatoes", "ingredient": "Potato", "quantity": "600", "unit": "g", "note": "halved"},
+        {"name": "carrots", "ingredient": "Carrot", "quantity": "3", "note": "in large pieces"},
+        {"name": "onions", "ingredient": "Onion", "quantity": "2", "note": "quartered"},
+        {"name": "tomatoes", "ingredient": "Tomato", "quantity": "3", "note": "quartered"},
+        {"name": "green bell pepper", "ingredient": "Bell pepper", "quantity": "1", "note": "in wide strips"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "8", "unit": "clove", "note": "whole, peeled"},
+        {"name": "parsley", "ingredient": "Parsley", "quantity": "1", "unit": "bunch", "note": "chopped"},
+        {"name": "bay leaves", "ingredient": "Bay leaf", "quantity": "2"},
+        {"name": "black peppercorns", "ingredient": "Black pepper", "quantity": "10"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "2", "unit": "tsp"},
+        {"name": "dry white wine", "ingredient": "White wine", "quantity": "200", "unit": "ml", "note": "or more stock"},
+        {"name": "beef stock", "ingredient": "Beef stock", "quantity": "500", "unit": "ml"}
+      ],
+      "steps": [
+        {"instruction": "Heat the oven to 160 °C. Season the beef and lamb with the salt."},
+        {"instruction": "Cover the bottom of a heavy pot with a third of the cabbage, onions, carrots and potatoes."},
+        {"instruction": "Add half of the meat, some garlic, tomatoes, bell pepper and parsley. Repeat the layers and finish with cabbage."},
+        {"instruction": "Tuck in the bay leaves and peppercorns. Pour in the white wine and beef stock, which should reach about halfway up."},
+        {"instruction": "Bring to a simmer on the stove. Lay a sheet of baking paper on top and close with a tight lid."},
+        {"instruction": "Cook in the oven without stirring until the meat falls apart under a fork.", "duration_seconds": 12000},
+        {"instruction": "Taste the broth for salt and serve in deep plates with bread."}
+      ]
+    },
+    {
+      "title": "Begova čorba, chicken and okra soup",
+      "wikipedia": "Begova čorba",
+      "description": "A thick, pale chicken soup with small okra and root vegetables, finished with sour cream and egg yolk. A last squeeze of lemon wakes it up.",
+      "servings": 6,
+      "prep_minutes": 25,
+      "cook_minutes": 80,
+      "total_minutes": 105,
+      "difficulty": "medium",
+      "countries": ["BA"],
+      "terms": [{"kind": "region", "name": "Sarajevo", "country": "BA"}, {"kind": "specialty", "name": "Soup"}],
+      "ingredients": [
+        {"name": "chicken thighs", "ingredient": "Chicken", "quantity": "700", "unit": "g", "note": "bone in"},
+        {"name": "water", "ingredient": "Water", "quantity": "2", "unit": "l"},
+        {"name": "carrots", "ingredient": "Carrot", "quantity": "2", "note": "finely diced"},
+        {"name": "celeriac", "ingredient": "Celeriac", "quantity": "100", "unit": "g", "note": "finely diced"},
+        {"name": "parsnip", "ingredient": "Parsnip", "quantity": "1", "note": "finely diced"},
+        {"name": "small okra", "ingredient": "Okra", "quantity": "150", "unit": "g", "note": "fresh or frozen, sliced if large"},
+        {"name": "butter", "ingredient": "Butter", "quantity": "40", "unit": "g"},
+        {"name": "plain flour", "ingredient": "Wheat flour", "quantity": "40", "unit": "g"},
+        {"name": "sour cream", "ingredient": "Sour cream", "quantity": "150", "unit": "g"},
+        {"name": "egg yolks", "ingredient": "Egg", "quantity": "2"},
+        {"name": "lemon", "ingredient": "Lemon", "quantity": "0.5", "note": "juice only"},
+        {"name": "parsley", "ingredient": "Parsley", "quantity": "2", "unit": "tbsp", "note": "chopped"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1.5", "unit": "tsp"},
+        {"name": "black pepper", "ingredient": "Black pepper", "quantity": "0.5", "unit": "tsp"}
+      ],
+      "steps": [
+        {"instruction": "Put the chicken in a pot with the water and salt. Bring to a boil, skim, and simmer until the meat comes off the bone.", "duration_seconds": 2700},
+        {"instruction": "Lift out the chicken, check that it is 74 °C in the center, and cut the meat into small cubes. Strain the broth."},
+        {"instruction": "Melt the butter in the pot, stir in the flour and cook for 2 minutes without browning. Whisk in the hot broth little by little."},
+        {"instruction": "Add the carrots, celeriac and parsnip and simmer for 10 minutes."},
+        {"instruction": "Add the okra and simmer until all the vegetables are soft. Return the chicken to the pot.", "duration_seconds": 720},
+        {"instruction": "Whisk the sour cream with the egg yolks and a ladle of hot soup, then stir this into the pot over low heat. Heat until it thickens slightly, at about 75 °C, but do not boil."},
+        {"instruction": "Season with lemon juice and black pepper, sprinkle with parsley and serve at once."}
+      ]
+    },
+    {
+      "title": "Tufahije, poached apples with walnuts",
+      "wikipedia": "Tufahije",
+      "description": "Whole apples poached in lemon syrup, filled with sweet walnuts and topped with whipped cream. Choose firm apples that keep their shape.",
+      "servings": 6,
+      "prep_minutes": 30,
+      "cook_minutes": 25,
+      "total_minutes": 175,
+      "difficulty": "easy",
+      "countries": ["BA", "HR", "RS", "MK"],
+      "terms": [{"kind": "specialty", "name": "Dessert"}],
+      "ingredients": [
+        {"name": "firm apples", "ingredient": "Apple", "quantity": "6", "note": "such as Golden Delicious"},
+        {"name": "lemon", "ingredient": "Lemon", "quantity": "1", "note": "juice only"},
+        {"name": "sugar", "ingredient": "Sugar", "quantity": "300", "unit": "g"},
+        {"name": "water", "ingredient": "Water", "quantity": "1", "unit": "l"},
+        {"name": "walnuts", "ingredient": "Walnut", "quantity": "150", "unit": "g", "note": "finely ground"},
+        {"name": "milk", "ingredient": "Milk", "quantity": "60", "unit": "ml", "note": "hot"},
+        {"name": "sugar for the filling", "ingredient": "Sugar", "quantity": "2", "unit": "tbsp"},
+        {"name": "cinnamon", "ingredient": "Cinnamon", "quantity": "0.5", "unit": "tsp"},
+        {"name": "whipping cream", "ingredient": "Cream", "quantity": "200", "unit": "ml", "note": "cold"}
+      ],
+      "steps": [
+        {"instruction": "Peel the apples and core them without cutting through the bottom. Rub them with half of the lemon juice."},
+        {"instruction": "Bring the water, the 300 g of sugar and the rest of the lemon juice to a boil in a wide pan."},
+        {"instruction": "Lower the apples into the syrup. Simmer gently, turning them once, until a knife goes in with little resistance.", "duration_seconds": 900},
+        {"instruction": "Lift out the apples and boil the syrup for 10 minutes until it thickens slightly. Let everything cool."},
+        {"instruction": "Mix the walnuts with the hot milk, the sugar for the filling and the cinnamon to a thick paste."},
+        {"instruction": "Fill the apples with the walnut paste, spoon syrup over them and chill.", "duration_seconds": 7200},
+        {"instruction": "Whip the cream to soft peaks and put a spoonful on each apple before serving."}
+      ]
+    }
+  ]
+}

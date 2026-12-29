@@ -1,0 +1,145 @@
+{
+  "country": "BB",
+  "imports": [],
+  "recipes": [
+    {
+      "title": "Cou-cou and flying fish",
+      "wikipedia": "Cou-cou",
+      "description": "The national dish of Barbados: smooth cornmeal and okra, turned out in a mound beside rolled fish steamed in a lime, tomato and thyme gravy. Keep stirring and the cornmeal stays free of lumps.",
+      "servings": 4, "prep_minutes": 35, "cook_minutes": 45, "total_minutes": 80,
+      "difficulty": "medium",
+      "countries": ["BB"],
+      "terms": [{"kind": "specialty", "name": "Porridge"}],
+      "ingredients": [
+        {"name": "flying fish fillets", "ingredient": "Fish", "quantity": "8", "note": "about 600 g; or thin fillets of sea bass or sole", "section": "For the fish"},
+        {"name": "limes", "ingredient": "Lime", "quantity": "2", "note": "juiced", "section": "For the fish"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1", "unit": "tsp", "section": "For the fish"},
+        {"name": "spring onions", "ingredient": "Spring onion", "quantity": "3", "note": "finely chopped", "section": "For the fish"},
+        {"name": "fresh thyme", "ingredient": "Thyme", "quantity": "4", "unit": "sprig", "note": "leaves only", "section": "For the fish"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "3", "unit": "clove", "note": "crushed", "section": "For the fish"},
+        {"name": "butter", "ingredient": "Butter", "quantity": "30", "unit": "g", "section": "For the fish"},
+        {"name": "onion", "ingredient": "Onion", "quantity": "1", "note": "sliced", "section": "For the fish"},
+        {"name": "bell pepper", "ingredient": "Bell pepper", "quantity": "1", "note": "sliced", "section": "For the fish"},
+        {"name": "tomatoes", "ingredient": "Tomato", "quantity": "4", "note": "chopped", "section": "For the fish"},
+        {"name": "curry powder", "ingredient": "Curry powder", "quantity": "0.5", "unit": "tsp", "section": "For the fish"},
+        {"name": "hot pepper sauce", "ingredient": "Hot sauce", "quantity": "1", "unit": "tsp", "section": "For the fish"},
+        {"name": "water", "ingredient": "Water", "quantity": "200", "unit": "ml", "section": "For the fish"},
+        {"name": "okra", "ingredient": "Okra", "quantity": "150", "unit": "g", "note": "in thin rounds", "section": "For the cou-cou"},
+        {"name": "water", "ingredient": "Water", "quantity": "1.2", "unit": "l", "section": "For the cou-cou"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1", "unit": "tsp", "section": "For the cou-cou"},
+        {"name": "fine yellow cornmeal", "ingredient": "Cornmeal", "quantity": "250", "unit": "g", "section": "For the cou-cou"},
+        {"name": "butter", "ingredient": "Butter", "quantity": "40", "unit": "g", "section": "For the cou-cou"}
+      ],
+      "steps": [
+        {"instruction": "Rub the fish with half of the lime juice and the salt. Mix the spring onions, thyme and garlic, spread them on the fillets, roll them up and close them with toothpicks. Keep them in the fridge."},
+        {"instruction": "Melt 30 g of butter in a wide pan and soften the onion and bell pepper. Add the tomatoes, curry powder, pepper sauce and 200 ml of water and simmer to a loose gravy.", "duration_seconds": 900},
+        {"instruction": "For the cou-cou, boil the okra in 1.2 liters of water with the salt until soft. Strain and keep both the okra and its water.", "duration_seconds": 600},
+        {"instruction": "Stir half of the okra water, cooled a little with 200 ml of cold water, into the cornmeal in a heavy pot. Cook over low heat, stirring with a wooden spoon and adding the rest of the okra water little by little, until thick and no longer grainy.", "duration_seconds": 1200},
+        {"instruction": "Stir in the okra and 40 g of butter. The cou-cou is ready when it pulls away from the side of the pot. Press it into a buttered bowl."},
+        {"instruction": "Set the fish rolls in the gravy, cover, and simmer until they are opaque and reach 63 °C in the center. Add the rest of the lime juice.", "duration_seconds": 480},
+        {"instruction": "Turn the cou-cou out onto a plate, make a dent in the top and pour the gravy and fish over it. Take out the toothpicks."}
+      ]
+    },
+    {
+      "title": "Bajan macaroni pie",
+      "wikipedia": "Macaroni pie",
+      "description": "Long macaroni baked firm in a sharp cheese and mustard sauce, then cut into squares. On Sundays it stands on the table in nearly every Barbadian home. Let it rest so that it cuts cleanly.",
+      "servings": 8, "prep_minutes": 20, "cook_minutes": 50, "total_minutes": 80,
+      "difficulty": "easy",
+      "countries": ["BB", "TT"],
+      "terms": [{"kind": "specialty", "name": "Pie"}],
+      "ingredients": [
+        {"name": "macaroni", "ingredient": "Macaroni", "quantity": "400", "unit": "g", "note": "long tubes if you find them"},
+        {"name": "butter", "ingredient": "Butter", "quantity": "30", "unit": "g"},
+        {"name": "onion", "ingredient": "Onion", "quantity": "1", "note": "grated"},
+        {"name": "eggs", "ingredient": "Egg", "quantity": "2"},
+        {"name": "evaporated milk", "ingredient": "Evaporated milk", "quantity": "400", "unit": "ml"},
+        {"name": "yellow mustard", "ingredient": "Mustard", "quantity": "1", "unit": "tbsp"},
+        {"name": "ketchup", "ingredient": "Ketchup", "quantity": "2", "unit": "tbsp"},
+        {"name": "hot pepper sauce", "ingredient": "Hot sauce", "quantity": "1", "unit": "tsp"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1", "unit": "tsp"},
+        {"name": "white pepper", "ingredient": "White pepper", "quantity": "0.5", "unit": "tsp"},
+        {"name": "sharp cheddar", "ingredient": "Cheddar", "quantity": "400", "unit": "g", "note": "grated"},
+        {"name": "dry breadcrumbs", "ingredient": "Breadcrumbs", "quantity": "3", "unit": "tbsp"}
+      ],
+      "steps": [
+        {"instruction": "Heat the oven to 180 °C and butter a dish of 20 by 30 cm with a little of the butter."},
+        {"instruction": "Boil the macaroni in salted water until just tender, then drain.", "duration_seconds": 600},
+        {"instruction": "Melt the rest of the butter in the empty pot, soften the onion for 3 minutes, and take the pot off the heat.", "duration_seconds": 180},
+        {"instruction": "Beat the eggs with the evaporated milk, mustard, ketchup, pepper sauce, salt and white pepper."},
+        {"instruction": "Return the macaroni to the pot and stir in the egg mixture and three quarters of the cheddar."},
+        {"instruction": "Fill the dish, press the top flat, and cover it with the rest of the cheddar and the breadcrumbs."},
+        {"instruction": "Bake until the center is set and the top is brown.", "duration_seconds": 2100},
+        {"instruction": "Let the pie rest for 15 minutes and cut it into squares.", "duration_seconds": 900}
+      ]
+    },
+    {
+      "title": "Conkies",
+      "wikipedia": "Conkies",
+      "description": "Sweet parcels of cornmeal, pumpkin, sweet potato and coconut, steamed in banana leaves. Bajans make them in November. The leaf gives a light scent of tea; foil works, but without that taste.",
+      "servings": 12, "prep_minutes": 40, "cook_minutes": 60, "total_minutes": 100,
+      "difficulty": "medium",
+      "countries": ["BB"],
+      "terms": [{"kind": "specialty", "name": "Dumpling"}, {"kind": "specialty", "name": "Dessert"}],
+      "ingredients": [
+        {"name": "banana leaves", "ingredient": "Banana leaf", "text": "3 large banana leaves, fresh or frozen, or baking paper and foil"},
+        {"name": "fine cornmeal", "ingredient": "Cornmeal", "quantity": "250", "unit": "g"},
+        {"name": "plain flour", "ingredient": "Flour", "quantity": "60", "unit": "g"},
+        {"name": "brown sugar", "ingredient": "Brown sugar", "quantity": "180", "unit": "g"},
+        {"name": "ground cinnamon", "ingredient": "Cinnamon", "quantity": "1", "unit": "tsp"},
+        {"name": "grated nutmeg", "ingredient": "Nutmeg", "quantity": "0.5", "unit": "tsp"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "0.5", "unit": "tsp"},
+        {"name": "pumpkin", "ingredient": "Pumpkin", "quantity": "300", "unit": "g", "note": "peeled and finely grated"},
+        {"name": "sweet potato", "ingredient": "Sweet potato", "quantity": "200", "unit": "g", "note": "peeled and finely grated"},
+        {"name": "grated coconut", "ingredient": "Coconut", "quantity": "150", "unit": "g", "note": "fresh or frozen; or 100 g dried and soaked in the milk"},
+        {"name": "raisins", "ingredient": "Raisin", "quantity": "80", "unit": "g"},
+        {"name": "melted butter", "ingredient": "Butter", "quantity": "120", "unit": "g"},
+        {"name": "milk", "ingredient": "Milk", "quantity": "150", "unit": "ml"},
+        {"name": "egg", "ingredient": "Egg", "quantity": "1"}
+      ],
+      "steps": [
+        {"instruction": "Cut the banana leaves into 12 squares of 20 cm. Pass them over a flame or pour boiling water on them until they turn glossy and bend without tearing."},
+        {"instruction": "Mix the cornmeal, flour, sugar, cinnamon, nutmeg and salt in a large bowl."},
+        {"instruction": "Stir in the pumpkin, sweet potato, coconut and raisins, then the butter, milk and egg. The batter must drop slowly from the spoon. Add a little more milk if it is stiff."},
+        {"instruction": "Put 3 heaped tablespoons of batter in the middle of each leaf. Fold the sides over it like a parcel and lay it with the seam down."},
+        {"instruction": "Stand the parcels in a steamer in two layers, cover, and steam over simmering water until firm to the touch.", "duration_seconds": 3600},
+        {"instruction": "Open one to check: the conkie must hold its shape and leave the leaf clean. Eat warm or cold, and discard the leaf."}
+      ]
+    },
+    {
+      "title": "Pudding and souse",
+      "wikipedia": "Barbadian cuisine",
+      "pictured": false,
+      "description": "Saturday food in Barbados: tender pork in a cold pickle of lime, cucumber and chili, with a soft steamed sweet potato pudding. Here the pudding steams in a bowl and not in a casing.",
+      "servings": 6, "prep_minutes": 45, "cook_minutes": 180, "total_minutes": 380,
+      "difficulty": "medium",
+      "countries": ["BB"],
+      "terms": [],
+      "ingredients": [
+        {"name": "pork shoulder", "ingredient": "Pork", "quantity": "1", "unit": "kg", "note": "in large pieces", "section": "For the souse"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1", "unit": "tbsp", "section": "For the souse"},
+        {"name": "cucumber", "ingredient": "Cucumber", "quantity": "1", "note": "grated", "section": "For the souse"},
+        {"name": "onion", "ingredient": "Onion", "quantity": "1", "note": "finely chopped", "section": "For the souse"},
+        {"name": "flat-leaf parsley", "ingredient": "Parsley", "quantity": "0.5", "unit": "bunch", "note": "chopped", "section": "For the souse"},
+        {"name": "Scotch bonnet chili", "ingredient": "Scotch bonnet chili", "quantity": "1", "note": "seeded and minced", "section": "For the souse"},
+        {"name": "limes", "ingredient": "Lime", "quantity": "5", "note": "juiced", "section": "For the souse"},
+        {"name": "cold water", "ingredient": "Water", "quantity": "300", "unit": "ml", "section": "For the souse"},
+        {"name": "orange sweet potatoes", "ingredient": "Sweet potato", "quantity": "1", "unit": "kg", "note": "peeled and finely grated", "section": "For the pudding"},
+        {"name": "brown sugar", "ingredient": "Brown sugar", "quantity": "2", "unit": "tbsp", "section": "For the pudding"},
+        {"name": "spring onions", "ingredient": "Spring onion", "quantity": "3", "note": "minced", "section": "For the pudding"},
+        {"name": "fresh thyme", "ingredient": "Thyme", "quantity": "4", "unit": "sprig", "note": "leaves only", "section": "For the pudding"},
+        {"name": "ground cloves", "ingredient": "Clove", "quantity": "0.25", "unit": "tsp", "section": "For the pudding"},
+        {"name": "hot pepper sauce", "ingredient": "Hot sauce", "quantity": "1", "unit": "tsp", "section": "For the pudding"},
+        {"name": "melted butter", "ingredient": "Butter", "quantity": "60", "unit": "g", "section": "For the pudding"}
+      ],
+      "steps": [
+        {"instruction": "Cover the pork with water in a pot, add 2 teaspoons of the salt and simmer until a fork goes in easily.", "duration_seconds": 5400},
+        {"instruction": "Drain the pork, let it cool for 20 minutes, and cut it into bite-size slices.", "duration_seconds": 1200},
+        {"instruction": "Mix the cucumber, onion, parsley, chili, lime juice, cold water and half a teaspoon of salt. Lay the pork in this pickle, cover, and leave it in the fridge.", "duration_seconds": 10800},
+        {"instruction": "For the pudding, mix the sweet potatoes with the sugar, spring onions, thyme, cloves, pepper sauce, butter and half a teaspoon of salt."},
+        {"instruction": "Press the mixture into a buttered bowl of 1.5 liters and cover it with baking paper and foil. Steam it over simmering water until firm and dark orange.", "duration_seconds": 5400},
+        {"instruction": "Slice the hot pudding and serve it with the cold pork and plenty of its pickle."}
+      ]
+    }
+  ]
+}

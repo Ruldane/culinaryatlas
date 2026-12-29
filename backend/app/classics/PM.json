@@ -1,0 +1,70 @@
+{
+  "country": "PM",
+  "imports": [],
+  "recipes": [
+    {
+      "title": "Tiaude de morue, cod and potato stew",
+      "wikipedia": "Saint Pierre and Miquelon",
+      "pictured": false,
+      "description": "Layers of cod, potato and onion stewed slowly over salt pork, a fishermen's dish of the North Atlantic. Shake the pot and do not stir, so that the fish stays in large pieces.",
+      "servings": 5, "prep_minutes": 25, "cook_minutes": 60, "total_minutes": 85,
+      "difficulty": "easy",
+      "countries": ["PM", "CA"],
+      "terms": [{"kind": "specialty", "name": "Stew"}],
+      "ingredients": [
+        {"name": "salt pork", "ingredient": "Pork", "quantity": "150", "unit": "g", "note": "diced, or unsmoked bacon"},
+        {"name": "onions", "ingredient": "Onion", "quantity": "3", "note": "sliced"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "2", "unit": "clove", "note": "chopped"},
+        {"name": "floury potatoes", "ingredient": "Potato", "quantity": "1", "unit": "kg", "note": "peeled, in slices 5 mm thick"},
+        {"name": "cod fillets", "ingredient": "Cod", "quantity": "900", "unit": "g", "note": "thick, in large pieces"},
+        {"name": "dried savory", "ingredient": "Savory", "quantity": "1.5", "unit": "tsp", "note": "or thyme"},
+        {"name": "ground cloves", "ingredient": "Clove", "quantity": "0.25", "unit": "tsp"},
+        {"name": "black pepper", "ingredient": "Black pepper", "quantity": "0.5", "unit": "tsp"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "0.5", "unit": "tsp"},
+        {"name": "bay leaves", "ingredient": "Bay leaf", "quantity": "2"},
+        {"name": "water", "ingredient": "Water", "quantity": "600", "unit": "ml"},
+        {"name": "butter", "ingredient": "Butter", "quantity": "30", "unit": "g"},
+        {"name": "parsley", "ingredient": "Parsley", "quantity": "3", "unit": "tbsp", "note": "chopped"}
+      ],
+      "steps": [
+        {"instruction": "Fry the salt pork slowly in a wide, heavy pot until the pieces are golden and the fat has melted.", "duration_seconds": 480},
+        {"instruction": "Add the onions and cook until soft, then stir in the garlic. Lift out half of this mixture.", "duration_seconds": 600},
+        {"instruction": "Layer half of the potatoes over the onions left in the pot. Season with half of the savory, cloves, pepper and salt. Repeat with the rest of the onions, potatoes and seasoning, and tuck in the bay leaves."},
+        {"instruction": "Pour in the water, which should just reach the top layer. Cover and simmer until the potatoes are almost tender.", "duration_seconds": 1500},
+        {"instruction": "Lay the cod on top, dot with the butter, cover and cook gently until the cod is opaque, flakes easily and reads 63 °C.", "duration_seconds": 720},
+        {"instruction": "Rest for 5 minutes off the heat, take out the bay leaves and serve in deep plates with the juices and the parsley.", "duration_seconds": 300}
+      ]
+    },
+    {
+      "title": "Boulettes de morue, salt cod and potato cakes",
+      "wikipedia": "Saint Pierre and Miquelon",
+      "pictured": false,
+      "description": "Small golden cakes of salt cod, mashed potato and parsley, crisp outside and soft inside. Dry the potatoes well over the heat, so that the cakes hold their shape.",
+      "servings": 4, "prep_minutes": 35, "cook_minutes": 45, "total_minutes": 1520,
+      "difficulty": "easy",
+      "countries": ["PM"],
+      "terms": [{"kind": "specialty", "name": "Fritter"}],
+      "ingredients": [
+        {"name": "salt cod", "ingredient": "Cod", "quantity": "500", "unit": "g"},
+        {"name": "floury potatoes", "ingredient": "Potato", "quantity": "600", "unit": "g", "note": "peeled, in pieces"},
+        {"name": "butter", "ingredient": "Butter", "quantity": "20", "unit": "g"},
+        {"name": "onion", "ingredient": "Onion", "quantity": "1", "note": "finely chopped"},
+        {"name": "egg", "ingredient": "Egg", "quantity": "1", "note": "beaten"},
+        {"name": "parsley", "ingredient": "Parsley", "quantity": "4", "unit": "tbsp", "note": "chopped"},
+        {"name": "black pepper", "ingredient": "Black pepper", "quantity": "0.5", "unit": "tsp"},
+        {"name": "wheat flour", "ingredient": "Flour", "quantity": "60", "unit": "g"},
+        {"name": "vegetable oil", "ingredient": "Vegetable oil", "quantity": "100", "unit": "ml", "note": "for the pan"},
+        {"name": "lemon", "ingredient": "Lemon", "quantity": "1", "note": "in wedges"}
+      ],
+      "steps": [
+        {"instruction": "Rinse the salt cod and soak it in cold water in the fridge for a day. Change the water three times.", "duration_seconds": 86400},
+        {"instruction": "Cover the cod with fresh cold water, heat to a gentle simmer and cook until it flakes. Drain, then take out every bone and the skin.", "duration_seconds": 720},
+        {"instruction": "Boil the potatoes until soft, drain them and shake them over low heat for a minute until dry. Mash without milk.", "duration_seconds": 1200},
+        {"instruction": "Soften the onion in the butter. Mix it with the fish, mashed potatoes, egg, parsley and pepper. Taste: the cod usually brings enough salt.", "duration_seconds": 360},
+        {"instruction": "Shape 12 cakes the size of a small egg, flatten them and turn them in the flour. Chill them if they feel soft.", "duration_seconds": 900},
+        {"instruction": "Heat the vegetable oil in a wide pan and fry the cakes in two batches until deep golden and very hot inside, 3 to 4 minutes on each side.", "duration_seconds": 840},
+        {"instruction": "Drain on kitchen paper and serve with the lemon."}
+      ]
+    }
+  ]
+}

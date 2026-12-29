@@ -1,0 +1,144 @@
+{
+  "country": "AM",
+  "imports": [],
+  "recipes": [
+    {
+      "title": "Khorovats, grilled pork with vegetables",
+      "wikipedia": "Khorovats",
+      "description": "Large pieces of pork on the bone, grilled on skewers next to whole eggplants, peppers and tomatoes. The smoky vegetables become the salad.",
+      "servings": 6,
+      "prep_minutes": 30,
+      "cook_minutes": 35,
+      "total_minutes": 310,
+      "difficulty": "easy",
+      "countries": ["AM"],
+      "terms": [{"kind": "specialty", "name": "Grill"}],
+      "ingredients": [
+        {"name": "pork neck or ribs", "ingredient": "Pork", "quantity": "1.5", "unit": "kg", "note": "in large pieces"},
+        {"name": "onions", "ingredient": "Onion", "quantity": "2", "note": "in rings"},
+        {"name": "sweet paprika", "ingredient": "Paprika", "quantity": "1", "unit": "tbsp"},
+        {"name": "dried basil", "ingredient": "Basil", "quantity": "1", "unit": "tsp"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "2", "unit": "tsp"},
+        {"name": "black pepper", "ingredient": "Black pepper", "quantity": "1", "unit": "tsp"},
+        {"name": "eggplants", "ingredient": "Eggplant", "quantity": "3"},
+        {"name": "green peppers", "ingredient": "Bell pepper", "quantity": "4"},
+        {"name": "tomatoes", "ingredient": "Tomato", "quantity": "6"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "2", "unit": "clove", "note": "crushed"},
+        {"name": "cilantro", "ingredient": "Cilantro", "quantity": "1", "unit": "bunch", "note": "chopped"},
+        {"name": "lavash", "ingredient": "Lavash", "quantity": "6", "note": "or other thin flatbread"}
+      ],
+      "steps": [
+        {"instruction": "Rub the pork with the salt, black pepper, paprika, basil and half of the onions. Cover and leave in the fridge.", "duration_seconds": 14400},
+        {"instruction": "Light the charcoal and wait until it is covered with grey ash. Prick the eggplants with a knife."},
+        {"instruction": "Grill the eggplants, green peppers and tomatoes on skewers until the skin is black and the flesh is soft.", "duration_seconds": 900},
+        {"instruction": "Peel the vegetables, chop them roughly and mix them with the garlic, half of the cilantro and a pinch of salt."},
+        {"instruction": "Thread the pork on wide metal skewers and shake off the onions."},
+        {"instruction": "Grill over medium coals, turning often, until well browned and at least 63 °C in the center.", "duration_seconds": 1200},
+        {"instruction": "Rest the meat for 5 minutes between two lavash, so that the bread takes the juice."},
+        {"instruction": "Serve with the vegetables, the rest of the raw onions and the cilantro."}
+      ]
+    },
+    {
+      "title": "Spas, warm yogurt soup with wheat",
+      "wikipedia": "Spas (soup)",
+      "description": "A silky, gently sour soup of yogurt and wheat grains with butter, onion and herbs. Stir without a break until it simmers, or the yogurt splits.",
+      "servings": 4,
+      "prep_minutes": 15,
+      "cook_minutes": 60,
+      "total_minutes": 75,
+      "difficulty": "easy",
+      "countries": ["AM"],
+      "terms": [{"kind": "specialty", "name": "Soup"}],
+      "ingredients": [
+        {"name": "hulled wheat", "ingredient": "Wheat", "quantity": "120", "unit": "g", "note": "or pearl barley"},
+        {"name": "water", "ingredient": "Water", "quantity": "700", "unit": "ml"},
+        {"name": "matzoon", "ingredient": "Yogurt", "quantity": "1", "unit": "kg", "note": "or whole plain yogurt"},
+        {"name": "egg", "ingredient": "Egg", "quantity": "1"},
+        {"name": "plain flour", "ingredient": "Wheat flour", "quantity": "2", "unit": "tbsp"},
+        {"name": "butter", "ingredient": "Butter", "quantity": "50", "unit": "g"},
+        {"name": "onion", "ingredient": "Onion", "quantity": "1", "note": "finely chopped"},
+        {"name": "cilantro", "ingredient": "Cilantro", "quantity": "1", "unit": "bunch", "note": "chopped"},
+        {"name": "dried mint", "ingredient": "Mint", "quantity": "1", "unit": "tsp"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1.5", "unit": "tsp"}
+      ],
+      "steps": [
+        {"instruction": "Simmer the wheat in the water until soft. Do not drain it.", "duration_seconds": 2400},
+        {"instruction": "Whisk the egg with the flour until there are no lumps, then whisk in the matzoon."},
+        {"instruction": "Put the matzoon in a pot over medium-low heat and stir all the time in one direction until it just starts to simmer.", "duration_seconds": 600},
+        {"instruction": "Stir in the wheat with its liquid and the salt and simmer gently until slightly thick.", "duration_seconds": 300},
+        {"instruction": "Cook the onion in the butter until golden and stir in the dried mint."},
+        {"instruction": "Pour the onion and butter into the soup, add the cilantro and serve warm. In summer, chill it quickly and eat it cold."}
+      ]
+    },
+    {
+      "title": "Ghapama, stuffed pumpkin with rice and dried fruit",
+      "wikipedia": "Ghapama",
+      "description": "A whole pumpkin baked with rice, dried fruit, nuts, butter and honey, cut open like a star at the table. Choose a sweet pumpkin with a thin skin.",
+      "servings": 6,
+      "prep_minutes": 30,
+      "cook_minutes": 100,
+      "total_minutes": 140,
+      "difficulty": "easy",
+      "countries": ["AM"],
+      "terms": [{"kind": "specialty", "name": "Rice"}, {"kind": "specialty", "name": "Dessert"}],
+      "ingredients": [
+        {"name": "pumpkin", "ingredient": "Pumpkin", "quantity": "1", "note": "about 2.5 kg, such as Hokkaido or sugar pumpkin"},
+        {"name": "long-grain rice", "ingredient": "Rice", "quantity": "200", "unit": "g"},
+        {"name": "dried apricots", "ingredient": "Apricot", "quantity": "80", "unit": "g", "note": "chopped"},
+        {"name": "raisins", "ingredient": "Raisin", "quantity": "80", "unit": "g"},
+        {"name": "dried plums", "ingredient": "Prune", "quantity": "60", "unit": "g", "note": "chopped"},
+        {"name": "walnuts", "ingredient": "Walnut", "quantity": "80", "unit": "g", "note": "chopped"},
+        {"name": "butter", "ingredient": "Butter", "quantity": "80", "unit": "g", "note": "melted"},
+        {"name": "honey", "ingredient": "Honey", "quantity": "4", "unit": "tbsp"},
+        {"name": "cinnamon", "ingredient": "Cinnamon", "quantity": "1", "unit": "tsp"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "0.5", "unit": "tsp"},
+        {"name": "hot water", "ingredient": "Water", "quantity": "100", "unit": "ml"}
+      ],
+      "steps": [
+        {"instruction": "Heat the oven to 180 °C. Boil the rice in plenty of water with the salt until almost done, then drain it.", "duration_seconds": 540},
+        {"instruction": "Cut a lid from the pumpkin and scoop out the seeds and threads."},
+        {"instruction": "Rub the inside with a spoon of the butter and a spoon of the honey."},
+        {"instruction": "Mix the rice with the apricots, raisins, dried plums, walnuts, cinnamon and the rest of the butter and honey."},
+        {"instruction": "Fill the pumpkin loosely, pour in the hot water and put the lid on."},
+        {"instruction": "Bake on a tray until a knife goes through the skin with ease.", "duration_seconds": 5100},
+        {"instruction": "Rest for 10 minutes. Cut into wedges from the top and serve each one with its rice.", "duration_seconds": 600}
+      ]
+    },
+    {
+      "title": "Gata, flaky sweet bread with butter filling",
+      "wikipedia": "Gata (food)",
+      "description": "A round, golden bread with thin layers around a sandy filling of butter, flour and sugar. The filling must be crumbly like wet sand, not creamy.",
+      "servings": 10,
+      "prep_minutes": 45,
+      "cook_minutes": 30,
+      "total_minutes": 195,
+      "difficulty": "medium",
+      "countries": ["AM"],
+      "terms": [{"kind": "specialty", "name": "Bread"}, {"kind": "specialty", "name": "Dessert"}],
+      "ingredients": [
+        {"name": "plain flour", "ingredient": "Wheat flour", "quantity": "400", "unit": "g", "section": "For the dough"},
+        {"name": "instant yeast", "ingredient": "Yeast", "quantity": "5", "unit": "g", "section": "For the dough"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "0.5", "unit": "tsp", "section": "For the dough"},
+        {"name": "sour cream", "ingredient": "Sour cream", "quantity": "200", "unit": "g", "section": "For the dough"},
+        {"name": "egg", "ingredient": "Egg", "quantity": "1", "section": "For the dough"},
+        {"name": "soft butter", "ingredient": "Butter", "quantity": "120", "unit": "g", "section": "For the dough"},
+        {"name": "flour for the filling", "ingredient": "Wheat flour", "quantity": "150", "unit": "g", "section": "For the filling"},
+        {"name": "sugar", "ingredient": "Sugar", "quantity": "120", "unit": "g", "section": "For the filling"},
+        {"name": "melted butter", "ingredient": "Butter", "quantity": "100", "unit": "g", "section": "For the filling"},
+        {"name": "vanilla extract", "ingredient": "Vanilla", "quantity": "1", "unit": "tsp", "section": "For the filling"},
+        {"name": "walnuts", "ingredient": "Walnut", "quantity": "60", "unit": "g", "note": "finely chopped", "section": "For the filling"},
+        {"name": "egg yolk", "ingredient": "Egg", "quantity": "1", "section": "For the top"}
+      ],
+      "steps": [
+        {"instruction": "Mix the plain flour, yeast and salt. Rub in the soft butter, add the sour cream and egg and knead briefly to a soft dough."},
+        {"instruction": "Wrap the dough and leave it in the fridge.", "duration_seconds": 5400},
+        {"instruction": "Rub the flour for the filling, sugar, melted butter, vanilla and walnuts together until you have moist crumbs."},
+        {"instruction": "Divide the dough in 2. Roll each piece to a thin 35 cm circle, spread half of the crumbs on it, and roll it up."},
+        {"instruction": "Coil each roll like a snail, flatten it with the rolling pin to a round of 20 cm, and lay it on a lined tray."},
+        {"instruction": "Heat the oven to 180 °C and let the rounds rest while it heats.", "duration_seconds": 1200},
+        {"instruction": "Brush with the egg yolk, draw a pattern with a fork and prick a few holes."},
+        {"instruction": "Bake until deep golden. Cool before cutting into wedges.", "duration_seconds": 1680}
+      ]
+    }
+  ]
+}

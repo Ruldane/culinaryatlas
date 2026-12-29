@@ -1,0 +1,69 @@
+{
+  "country": "AL",
+  "imports": ["Cookbook:Baked Lamb and Yogurt", "Cookbook:Tirana Fërgesë with Peppers"],
+  "recipes": [
+    {
+      "title": "Byrek me spinaq, spinach and cheese pie",
+      "wikipedia": "Byrek",
+      "description": "Thin sheets of pastry baked around spinach and salty white cheese until crisp. Squeeze the spinach very dry, or the bottom stays soft.",
+      "servings": 6,
+      "prep_minutes": 35,
+      "cook_minutes": 45,
+      "total_minutes": 95,
+      "difficulty": "medium",
+      "countries": ["AL", "XK"],
+      "terms": [{"kind": "specialty", "name": "Pie"}, {"kind": "specialty", "name": "Pastry"}],
+      "ingredients": [
+        {"name": "fresh spinach", "ingredient": "Spinach", "quantity": "700", "unit": "g", "note": "or 450 g frozen, thawed"},
+        {"name": "spring onions", "ingredient": "Spring onion", "quantity": "1", "unit": "bunch", "note": "sliced"},
+        {"name": "feta", "ingredient": "Feta cheese", "quantity": "250", "unit": "g", "note": "crumbled"},
+        {"name": "eggs", "ingredient": "Egg", "quantity": "2"},
+        {"name": "plain yogurt", "ingredient": "Yogurt", "quantity": "100", "unit": "g"},
+        {"name": "olive oil", "ingredient": "Olive oil", "quantity": "90", "unit": "ml"},
+        {"name": "filo pastry", "ingredient": "Filo pastry", "quantity": "400", "unit": "g", "note": "thawed if frozen"},
+        {"name": "black pepper", "ingredient": "Black pepper", "quantity": "0.5", "unit": "tsp"},
+        {"name": "salt", "ingredient": "Salt", "text": "Salt, a small pinch"}
+      ],
+      "steps": [
+        {"instruction": "Heat the oven to 190 °C. Wash the spinach, chop it and cook it in a dry pan until it wilts."},
+        {"instruction": "Let the spinach cool in a colander, then squeeze out all the water with your hands."},
+        {"instruction": "Mix the spinach with the spring onions, feta, eggs, yogurt, black pepper and a small pinch of salt."},
+        {"instruction": "Brush a 25 x 35 cm baking pan with olive oil. Lay in half of the filo pastry, one sheet at a time, brushing each sheet with olive oil."},
+        {"instruction": "Spread the filling to the edges. Cover with the rest of the filo, oiling each sheet, and fold the edges in."},
+        {"instruction": "Cut the top layers into squares and sprinkle them with a spoon of water."},
+        {"instruction": "Bake until the top is deep golden and the pie slides in the pan.", "duration_seconds": 2700},
+        {"instruction": "Rest before serving, so that the filling firms up.", "duration_seconds": 900}
+      ]
+    },
+    {
+      "title": "Ballokume, corn flour butter cookies",
+      "wikipedia": "Ballokume",
+      "description": "Large, crumbly yellow cookies from Elbasan, made with fine corn flour and plenty of butter. The butter must be hot when it meets the sugar, for a smooth dough.",
+      "servings": 12,
+      "prep_minutes": 30,
+      "cook_minutes": 25,
+      "total_minutes": 85,
+      "difficulty": "medium",
+      "countries": ["AL"],
+      "terms": [{"kind": "region", "name": "Elbasan", "country": "AL"}, {"kind": "specialty", "name": "Dessert"}],
+      "ingredients": [
+        {"name": "butter", "ingredient": "Butter", "quantity": "200", "unit": "g"},
+        {"name": "sugar", "ingredient": "Sugar", "quantity": "300", "unit": "g"},
+        {"name": "eggs", "ingredient": "Egg", "quantity": "4", "note": "at room temperature"},
+        {"name": "vanilla extract", "ingredient": "Vanilla", "quantity": "1", "unit": "tsp"},
+        {"name": "very fine corn flour", "ingredient": "Corn flour", "quantity": "450", "unit": "g", "note": "yellow, finely milled whole corn, not cornstarch"},
+        {"name": "egg yolk", "ingredient": "Egg", "quantity": "1", "note": "for the tops"}
+      ],
+      "steps": [
+        {"instruction": "Melt the butter and heat it until it foams."},
+        {"instruction": "Pour the hot butter over the sugar in a large bowl and beat for 3 minutes. Leave until just warm."},
+        {"instruction": "Beat in the eggs one at a time, then the vanilla, until the mixture is pale and thick."},
+        {"instruction": "Stir in the corn flour little by little until you have a soft dough that holds its shape. Knead it for 5 minutes."},
+        {"instruction": "Cover the dough and let it rest, so that the corn flour drinks the liquid.", "duration_seconds": 1800},
+        {"instruction": "Heat the oven to 170 °C. Shape 12 balls, flatten them to 2 cm on a tray lined with baking paper, and leave space between them."},
+        {"instruction": "Brush the tops with the egg yolk."},
+        {"instruction": "Bake until the edges are golden and the tops have small cracks. Cool on the tray, because they break easily while hot.", "duration_seconds": 1500}
+      ]
+    }
+  ]
+}

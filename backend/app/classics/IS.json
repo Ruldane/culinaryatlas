@@ -1,0 +1,123 @@
+{
+  "country": "IS",
+  "imports": [],
+  "recipes": [
+    {
+      "title": "Kjötsúpa, Icelandic lamb soup",
+      "wikipedia": "Köttsoppa",
+      "description": "Lamb on the bone simmered with rutabaga, carrots, potatoes and dried herbs. A clear, honest soup for cold days, better still when it is reheated on the next one.",
+      "servings": 6, "prep_minutes": 25, "cook_minutes": 95, "total_minutes": 120,
+      "difficulty": "easy",
+      "countries": ["IS"],
+      "terms": [{"kind": "specialty", "name": "Soup"}],
+      "ingredients": [
+        {"name": "lamb shoulder or neck", "ingredient": "Lamb", "quantity": "1.3", "unit": "kg", "note": "on the bone, in large pieces"},
+        {"name": "water", "ingredient": "Water", "quantity": "2", "unit": "l"},
+        {"name": "onion", "ingredient": "Onion", "quantity": "1", "note": "chopped"},
+        {"name": "dried thyme", "ingredient": "Thyme", "quantity": "1", "unit": "tbsp", "note": "with a little dried oregano if you like"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "2.5", "unit": "tsp"},
+        {"name": "black pepper", "ingredient": "Black pepper", "quantity": "0.5", "unit": "tsp"},
+        {"name": "rolled oats", "ingredient": "Oats", "quantity": "60", "unit": "g", "note": "or rice"},
+        {"name": "rutabaga", "ingredient": "Rutabaga", "quantity": "400", "unit": "g", "note": "in 2 cm cubes"},
+        {"name": "carrots", "ingredient": "Carrot", "quantity": "4", "note": "sliced"},
+        {"name": "potatoes", "ingredient": "Potato", "quantity": "600", "unit": "g", "note": "in 2 cm cubes"},
+        {"name": "white cabbage", "ingredient": "Cabbage", "quantity": "250", "unit": "g", "note": "in strips"},
+        {"name": "small leek", "ingredient": "Leek", "quantity": "1", "note": "sliced"}
+      ],
+      "steps": [
+        {"instruction": "Put the lamb and water in a large pot, bring to the boil and skim the foam.", "duration_seconds": 600},
+        {"instruction": "Add the onion, thyme, salt and pepper. Cover and simmer gently.", "duration_seconds": 2700},
+        {"instruction": "Add the oats, rutabaga, carrots and potatoes and simmer until the vegetables are almost soft.", "duration_seconds": 1500},
+        {"instruction": "Add the cabbage and leek and simmer until the lamb comes off the bone without effort.", "duration_seconds": 720},
+        {"instruction": "Lift out the lamb, take the meat off the bones, cut it up and return it to the pot. Taste for salt."},
+        {"instruction": "Serve very hot. Cool leftovers fast, keep them in the fridge and boil them again before eating."}
+      ]
+    },
+    {
+      "title": "Rúgbrauð, slow-baked dark rye bread",
+      "wikipedia": "Rúgbrauð",
+      "description": "A dense, moist and slightly sweet rye loaf without a crust, once baked in the warm ground near hot springs. A covered tin and a low oven do the same job overnight. Eat it with butter and smoked fish.",
+      "servings": 16, "prep_minutes": 15, "cook_minutes": 420, "total_minutes": 675,
+      "difficulty": "easy",
+      "countries": ["IS"],
+      "terms": [{"kind": "specialty", "name": "Bread"}],
+      "ingredients": [
+        {"name": "dark rye flour", "ingredient": "Rye flour", "quantity": "500", "unit": "g"},
+        {"name": "whole wheat flour", "ingredient": "Whole wheat flour", "quantity": "150", "unit": "g"},
+        {"name": "baking soda", "ingredient": "Baking soda", "quantity": "2", "unit": "tsp"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "2", "unit": "tsp"},
+        {"name": "buttermilk", "ingredient": "Buttermilk", "quantity": "750", "unit": "ml"},
+        {"name": "golden syrup", "ingredient": "Golden syrup", "quantity": "250", "unit": "g", "note": "or half honey and half molasses"},
+        {"name": "butter", "ingredient": "Butter", "quantity": "15", "unit": "g", "note": "for the tin"}
+      ],
+      "steps": [
+        {"instruction": "Heat the oven to 120 °C. Grease a deep loaf tin of 2 liters, or a tall ovenproof pot, with the butter."},
+        {"instruction": "Mix the rye flour, whole wheat flour, baking soda and salt in a large bowl."},
+        {"instruction": "Warm the syrup until it runs, stir it into the buttermilk and pour this over the flours. Stir to a thick, even batter without dry spots."},
+        {"instruction": "Fill the tin no more than three quarters. Cover it tightly with buttered baking paper and two layers of foil."},
+        {"instruction": "Bake for 7 hours, until the bread is dark brown, firm and a skewer comes out without wet batter.", "duration_seconds": 25200},
+        {"instruction": "Cool in the tin, still covered, then turn out. Slice it thinly.", "duration_seconds": 14400}
+      ]
+    },
+    {
+      "title": "Laufabrauð, crisp leaf bread",
+      "wikipedia": "Laufabrauð",
+      "description": "Paper-thin rounds of wheat dough, cut with leaf patterns and fried for a few seconds. Families make them together before Christmas and eat them with butter and smoked lamb.",
+      "servings": 16, "prep_minutes": 60, "cook_minutes": 15, "total_minutes": 105,
+      "difficulty": "medium",
+      "countries": ["IS"],
+      "terms": [{"kind": "specialty", "name": "Bread"}],
+      "ingredients": [
+        {"name": "milk", "ingredient": "Milk", "quantity": "300", "unit": "ml"},
+        {"name": "butter", "ingredient": "Butter", "quantity": "30", "unit": "g"},
+        {"name": "plain flour", "ingredient": "Flour", "quantity": "500", "unit": "g"},
+        {"name": "sugar", "ingredient": "Sugar", "quantity": "1", "unit": "tsp"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1", "unit": "tsp"},
+        {"name": "baking powder", "ingredient": "Baking powder", "quantity": "0.5", "unit": "tsp"},
+        {"name": "neutral oil", "ingredient": "Vegetable oil", "quantity": "1", "unit": "l", "note": "or lard, for frying"}
+      ],
+      "steps": [
+        {"instruction": "Heat the milk and butter until the butter melts and the milk steams."},
+        {"instruction": "Mix the flour, sugar, salt and baking powder. Pour in the hot milk, stir, and knead for 5 minutes to a firm, smooth dough."},
+        {"instruction": "Wrap the dough and let it rest while it is still warm.", "duration_seconds": 1800},
+        {"instruction": "Divide it into 16 balls and keep them covered. Roll each one so thin that you could read through it, and trim it to a circle of 18 cm."},
+        {"instruction": "Fold each circle lightly and cut rows of small V-shaped slits with a sharp knife. Open it and bend every second tip back to make leaves. Prick the rest with a fork."},
+        {"instruction": "Heat the oil to 190 °C in a wide pan that is no more than half full. Fry one round at a time, about 15 seconds on each side, until pale gold.", "duration_seconds": 60},
+        {"instruction": "Drain on kitchen paper and press each one flat at once with a plate. Cool until crisp."}
+      ]
+    },
+    {
+      "title": "Vínarterta, layered prune cake",
+      "wikipedia": "Vínarterta",
+      "description": "Thin cardamom biscuit layers with prune filling between them, cut into small slices for coffee. Wait at least one day before cutting: the layers must soften.",
+      "servings": 20, "prep_minutes": 70, "cook_minutes": 40, "total_minutes": 1620,
+      "difficulty": "medium",
+      "countries": ["IS", "CA"],
+      "terms": [{"kind": "specialty", "name": "Dessert"}],
+      "ingredients": [
+        {"name": "soft butter", "ingredient": "Butter", "quantity": "225", "unit": "g"},
+        {"name": "sugar", "ingredient": "Sugar", "quantity": "250", "unit": "g"},
+        {"name": "eggs", "ingredient": "Egg", "quantity": "2"},
+        {"name": "milk", "ingredient": "Milk", "quantity": "3", "unit": "tbsp"},
+        {"name": "plain flour", "ingredient": "Flour", "quantity": "550", "unit": "g"},
+        {"name": "baking powder", "ingredient": "Baking powder", "quantity": "2", "unit": "tsp"},
+        {"name": "ground cardamom", "ingredient": "Cardamom", "quantity": "1.5", "unit": "tsp"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "0.5", "unit": "tsp"},
+        {"name": "pitted prunes", "ingredient": "Prune", "quantity": "700", "unit": "g", "section": "For the filling"},
+        {"name": "water", "ingredient": "Water", "quantity": "400", "unit": "ml", "section": "For the filling"},
+        {"name": "sugar", "ingredient": "Sugar", "quantity": "120", "unit": "g", "section": "For the filling"},
+        {"name": "vanilla extract", "ingredient": "Vanilla", "quantity": "1", "unit": "tsp", "section": "For the filling"},
+        {"name": "lemon juice", "ingredient": "Lemon", "quantity": "1", "unit": "tbsp", "section": "For the filling"}
+      ],
+      "steps": [
+        {"instruction": "Simmer the prunes in the water until very soft and almost dry. Blend them smooth with the 120 g of sugar, the vanilla and the lemon juice, and let the filling cool.", "duration_seconds": 1500},
+        {"instruction": "Beat the butter with the 250 g of sugar until pale. Beat in the eggs and milk, then stir in the flour, baking powder, cardamom and salt to a soft dough."},
+        {"instruction": "Divide the dough into 6 equal parts, flatten them, wrap and chill.", "duration_seconds": 2700},
+        {"instruction": "Heat the oven to 190 °C. Roll each part on baking paper into a rectangle of 20 by 28 cm."},
+        {"instruction": "Bake the layers one or two at a time until just golden at the edges. Cool them flat.", "duration_seconds": 660},
+        {"instruction": "Spread five layers evenly with the filling, stack them and set the last layer on top."},
+        {"instruction": "Wrap the cake tightly and leave it in a cool place for a day. Trim the edges and cut into small rectangles.", "duration_seconds": 86400}
+      ]
+    }
+  ]
+}

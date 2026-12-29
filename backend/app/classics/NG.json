@@ -1,0 +1,93 @@
+{
+  "country": "NG",
+  "imports": [],
+  "recipes": [
+    {
+      "title": "Suya",
+      "wikipedia": "Suya",
+      "description": "Thin beef skewers in a rub of ground peanuts, ginger and chili, grilled fast and eaten with raw onion and tomato. Half frozen beef is much easier to slice thinly.",
+      "servings": 4, "prep_minutes": 40, "cook_minutes": 10, "total_minutes": 110,
+      "difficulty": "easy",
+      "countries": ["NG"],
+      "terms": [{"kind": "region", "name": "Northern Nigeria", "country": "NG"}, {"kind": "specialty", "name": "Grill"}],
+      "ingredients": [
+        {"name": "unsalted roasted peanuts", "ingredient": "Peanut", "quantity": "80", "unit": "g", "section": "For the spice rub (yaji)"},
+        {"name": "sweet paprika", "ingredient": "Paprika", "quantity": "2", "unit": "tsp", "section": "For the spice rub (yaji)"},
+        {"name": "ground ginger", "ingredient": "Ginger", "quantity": "2", "unit": "tsp", "section": "For the spice rub (yaji)"},
+        {"name": "onion powder", "ingredient": "Onion powder", "quantity": "2", "unit": "tsp", "section": "For the spice rub (yaji)"},
+        {"name": "cayenne pepper", "ingredient": "Cayenne pepper", "quantity": "1", "quantity_max": "2", "unit": "tsp", "note": "to taste", "section": "For the spice rub (yaji)"},
+        {"name": "beef stock cube", "ingredient": "Stock cube", "quantity": "1", "note": "crumbled", "section": "For the spice rub (yaji)"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "0.5", "unit": "tsp", "section": "For the spice rub (yaji)"},
+        {"name": "beef sirloin", "ingredient": "Beef", "quantity": "600", "unit": "g", "note": "sliced 3 mm thin against the grain", "section": "For the skewers"},
+        {"name": "peanut oil", "ingredient": "Peanut oil", "quantity": "3", "unit": "tbsp", "section": "For the skewers"},
+        {"name": "red onion", "ingredient": "Onion", "quantity": "1", "note": "sliced into rings", "section": "To serve"},
+        {"name": "tomatoes", "ingredient": "Tomato", "quantity": "2", "note": "sliced", "section": "To serve"},
+        {"name": "white cabbage", "ingredient": "Cabbage", "quantity": "100", "unit": "g", "note": "shredded very thin", "section": "To serve"}
+      ],
+      "steps": [
+        {"instruction": "Soak 12 wooden skewers in water. Grind the peanuts in short pulses and stop while they are still a dry powder. Press the powder between sheets of kitchen paper to take out some of the oil."},
+        {"instruction": "Mix the peanut powder with the paprika, ginger, onion powder, cayenne, crumbled stock cube and salt. Set 2 tablespoons of this rub aside for serving."},
+        {"instruction": "Rub the beef with 2 tablespoons of the oil, then press it into the rest of the rub until every slice is coated. Thread the slices flat on the skewers."},
+        {"instruction": "Cover the skewers and leave them in the fridge.", "duration_seconds": 3600},
+        {"instruction": "Heat a grill or a ridged pan until very hot. Drizzle the skewers with the last tablespoon of oil and grill them for 2 to 3 minutes on each side, until the edges char and the center reaches 63 °C.", "duration_seconds": 360},
+        {"instruction": "Dust with the rub that you set aside and serve at once with the onion, tomatoes and cabbage."}
+      ]
+    },
+    {
+      "title": "Moin moin, steamed bean pudding",
+      "wikipedia": "Moin moin",
+      "description": "A soft savory pudding of peeled black-eyed peas, red pepper and onion, steamed in small molds with a piece of boiled egg inside. Beat the batter well: the air makes it light.",
+      "servings": 6, "prep_minutes": 40, "cook_minutes": 60, "total_minutes": 170,
+      "difficulty": "medium",
+      "countries": ["NG"],
+      "terms": [{"kind": "specialty", "name": "Dumpling"}],
+      "ingredients": [
+        {"name": "dried black-eyed peas", "ingredient": "Black-eyed pea", "quantity": "400", "unit": "g"},
+        {"name": "red bell peppers", "ingredient": "Bell pepper", "quantity": "2", "note": "cut into pieces"},
+        {"name": "onion", "ingredient": "Onion", "quantity": "1", "note": "cut into pieces"},
+        {"name": "Scotch bonnet chili", "ingredient": "Scotch bonnet chili", "quantity": "1", "note": "seeded, or half for less heat"},
+        {"name": "vegetable stock", "ingredient": "Vegetable stock", "quantity": "300", "unit": "ml", "note": "lukewarm"},
+        {"name": "vegetable oil", "ingredient": "Vegetable oil", "quantity": "100", "unit": "ml", "note": "plus a little for the molds"},
+        {"name": "ground dried crayfish", "ingredient": "Crayfish", "quantity": "2", "unit": "tbsp", "note": "or ground dried shrimp"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1.5", "unit": "tsp"},
+        {"name": "eggs", "ingredient": "Egg", "quantity": "3", "note": "hard-boiled, peeled and quartered"}
+      ],
+      "steps": [
+        {"instruction": "Cover the peas with cold water and let them soak until the skins feel loose.", "duration_seconds": 3600},
+        {"instruction": "Rub the peas between your hands, let the skins float up and pour them off. Repeat with fresh water until most of the peas are white, then drain."},
+        {"instruction": "Blend the peas with the peppers, onion, chili and stock until completely smooth, with no grains between your fingers."},
+        {"instruction": "Pour into a bowl and add the vegetable oil, crayfish and salt. Beat with a whisk for 3 minutes, until the batter looks lighter."},
+        {"instruction": "Oil 6 ramekins or heatproof cups and fill them two thirds full. Push 2 pieces of egg into each one and cover them tightly with foil."},
+        {"instruction": "Set the cups in a steamer over boiling water, put the lid on and steam for 60 minutes. Top up with boiling water when needed.", "duration_seconds": 3600},
+        {"instruction": "Test with a knife: it must come out clean and the center must be firm, with no liquid batter left. Let the puddings rest for 10 minutes, then turn them out and serve warm.", "duration_seconds": 600}
+      ]
+    },
+    {
+      "title": "Puff-puff",
+      "wikipedia": "Puff-puff",
+      "description": "Round yeast fritters with a crisp skin and a stretchy, sweet inside, sold on the street and served at every party. The batter must be loose enough to drop from the hand.",
+      "servings": 6, "prep_minutes": 15, "cook_minutes": 25, "total_minutes": 85,
+      "difficulty": "easy",
+      "countries": ["NG"],
+      "terms": [{"kind": "specialty", "name": "Fritter"}, {"kind": "specialty", "name": "Dessert"}],
+      "ingredients": [
+        {"name": "wheat flour", "ingredient": "Flour", "quantity": "400", "unit": "g"},
+        {"name": "sugar", "ingredient": "Sugar", "quantity": "90", "unit": "g"},
+        {"name": "instant yeast", "ingredient": "Yeast", "quantity": "7", "unit": "g"},
+        {"name": "ground nutmeg", "ingredient": "Nutmeg", "quantity": "0.5", "unit": "tsp"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "0.5", "unit": "tsp"},
+        {"name": "warm water", "ingredient": "Water", "quantity": "340", "unit": "ml"},
+        {"name": "vegetable oil", "ingredient": "Vegetable oil", "quantity": "1", "unit": "l", "note": "for deep frying"},
+        {"name": "icing sugar", "ingredient": "Icing sugar", "quantity": "2", "unit": "tbsp", "note": "to dust"}
+      ],
+      "steps": [
+        {"instruction": "Mix the flour, sugar, yeast, nutmeg and salt in a large bowl. Pour in the warm water and beat with your hand for 3 minutes, until the batter is smooth, thick and sticky."},
+        {"instruction": "Cover and leave in a warm place until it has doubled and is full of bubbles.", "duration_seconds": 2700},
+        {"instruction": "Pour the vegetable oil into a deep pot, no more than half full, and heat it to 175 °C. A drop of batter must rise at once and brown slowly."},
+        {"instruction": "Scoop up some batter with a wet hand and squeeze walnut-size balls into the oil, or use two spoons. Fry 6 to 8 at a time, so that the oil stays hot."},
+        {"instruction": "Fry for 4 to 5 minutes, turning the balls, until they are deep golden all over. Break one open: the inside must be dry and stringy.", "duration_seconds": 270},
+        {"instruction": "Drain on kitchen paper, dust with the icing sugar and eat warm."}
+      ]
+    }
+  ]
+}

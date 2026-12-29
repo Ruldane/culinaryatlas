@@ -1,0 +1,95 @@
+{
+  "country": "NL",
+  "imports": ["Cookbook:Stroopwafels"],
+  "recipes": [
+    {
+      "title": "Boerenkoolstamppot, kale mash with smoked sausage",
+      "wikipedia": "Stamppot",
+      "description": "Potatoes and kale boiled in one pot and mashed together, with a smoked sausage and a hollow full of gravy. The winter supper of the Netherlands.",
+      "servings": 4, "prep_minutes": 20, "cook_minutes": 30, "total_minutes": 50,
+      "difficulty": "easy",
+      "countries": ["NL"],
+      "terms": [],
+      "ingredients": [
+        {"name": "floury potatoes", "ingredient": "Potato", "quantity": "1.2", "unit": "kg", "note": "in chunks"},
+        {"name": "kale", "ingredient": "Kale", "quantity": "500", "unit": "g", "note": "without stems, finely chopped"},
+        {"name": "onion", "ingredient": "Onion", "quantity": "1", "note": "chopped"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1.5", "unit": "tsp"},
+        {"name": "smoked sausage", "ingredient": "Smoked sausage", "quantity": "1", "note": "Dutch rookworst, about 350 g, or kielbasa"},
+        {"name": "hot milk", "ingredient": "Milk", "quantity": "120", "unit": "ml"},
+        {"name": "butter", "ingredient": "Butter", "quantity": "50", "unit": "g"},
+        {"name": "mustard", "ingredient": "Mustard", "quantity": "1", "unit": "tbsp"},
+        {"name": "ground nutmeg", "ingredient": "Nutmeg", "quantity": "0.25", "unit": "tsp"},
+        {"name": "black pepper", "ingredient": "Black pepper", "quantity": "0.5", "unit": "tsp"},
+        {"name": "beef gravy", "ingredient": "Gravy", "quantity": "200", "unit": "ml", "note": "hot, to serve"}
+      ],
+      "steps": [
+        {"instruction": "Put the potatoes and onion in a large pot with the salt and just enough water to cover them. Pile the kale on top."},
+        {"instruction": "Bring to the boil, cover and cook until the potatoes fall apart and the kale is soft.", "duration_seconds": 1500},
+        {"instruction": "Meanwhile heat the sausage in a pan of water that steams but does not boil, until it reaches 71 °C in the center.", "duration_seconds": 1200},
+        {"instruction": "Drain the vegetables and keep a cup of the water. Return them to the pot and steam them dry for 1 minute."},
+        {"instruction": "Mash with the hot milk, butter, mustard, nutmeg and pepper. Add a little cooking water if the mash is stiff."},
+        {"instruction": "Slice the sausage. Serve the mash with a hollow in the middle for the gravy and the sausage on top."}
+      ]
+    },
+    {
+      "title": "Erwtensoep or snert, thick split pea soup",
+      "wikipedia": "Pea soup", "pictured": false,
+      "description": "Green split peas, pork, celeriac and smoked sausage cooked down until a spoon can stand in the pot. It thickens in the fridge, and many people prefer it on the second day, with rye bread.",
+      "servings": 6, "prep_minutes": 25, "cook_minutes": 130, "total_minutes": 155,
+      "difficulty": "easy",
+      "countries": ["NL"],
+      "terms": [{"kind": "specialty", "name": "Soup"}],
+      "ingredients": [
+        {"name": "green split peas", "ingredient": "Split pea", "quantity": "500", "unit": "g"},
+        {"name": "pork spare ribs", "ingredient": "Pork", "quantity": "500", "unit": "g", "note": "or a pork chop on the bone"},
+        {"name": "smoked bacon", "ingredient": "Bacon", "quantity": "100", "unit": "g", "note": "in one piece"},
+        {"name": "bay leaves", "ingredient": "Bay leaf", "quantity": "2"},
+        {"name": "celeriac", "ingredient": "Celeriac", "quantity": "300", "unit": "g", "note": "in small cubes"},
+        {"name": "carrots", "ingredient": "Carrot", "quantity": "2", "note": "sliced"},
+        {"name": "potatoes", "ingredient": "Potato", "quantity": "2", "note": "in small cubes"},
+        {"name": "large leek", "ingredient": "Leek", "quantity": "1", "note": "sliced"},
+        {"name": "onion", "ingredient": "Onion", "quantity": "1", "note": "chopped"},
+        {"name": "smoked sausage", "ingredient": "Smoked sausage", "quantity": "1", "note": "Dutch rookworst, about 300 g, sliced"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1", "unit": "tsp"},
+        {"name": "black pepper", "ingredient": "Black pepper", "quantity": "0.5", "unit": "tsp"},
+        {"name": "celery leaves", "ingredient": "Celery", "quantity": "1", "unit": "tbsp", "note": "chopped"}
+      ],
+      "steps": [
+        {"instruction": "Rinse the split peas. Put them in a large pot with the spare ribs, bacon, bay leaves and 2.5 liters of water, bring to the boil and skim."},
+        {"instruction": "Boil for 10 minutes, then simmer, stirring now and then, until the peas fall apart and the meat is tender.", "duration_seconds": 4500},
+        {"instruction": "Lift out the meat, take it off the bones and cut it up. Discard the bay leaves."},
+        {"instruction": "Add the celeriac, carrots, potatoes, leek and onion and simmer until very soft. Stir often, because the soup sticks easily.", "duration_seconds": 2400},
+        {"instruction": "Return the meat and add the sausage. Simmer until the sausage reaches 71 °C in the center.", "duration_seconds": 600},
+        {"instruction": "Season with the salt and pepper, scatter the celery leaves on top and serve. Cool leftovers fast and keep them in the fridge."}
+      ]
+    },
+    {
+      "title": "Poffertjes, small puffed pancakes",
+      "wikipedia": "Poffertjes",
+      "description": "Tiny yeast pancakes with buckwheat flour, soft in the middle, under a lump of butter and a cloud of icing sugar. A cast iron pan with small hollows gives the best crust.",
+      "servings": 4, "prep_minutes": 15, "cook_minutes": 20, "total_minutes": 80,
+      "difficulty": "easy",
+      "countries": ["NL"],
+      "terms": [{"kind": "specialty", "name": "Dessert"}],
+      "ingredients": [
+        {"name": "plain flour", "ingredient": "Flour", "quantity": "150", "unit": "g"},
+        {"name": "buckwheat flour", "ingredient": "Buckwheat", "quantity": "100", "unit": "g"},
+        {"name": "dried yeast", "ingredient": "Yeast", "quantity": "5", "unit": "g"},
+        {"name": "sugar", "ingredient": "Sugar", "quantity": "1", "unit": "tsp"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "0.5", "unit": "tsp"},
+        {"name": "lukewarm milk", "ingredient": "Milk", "quantity": "375", "unit": "ml"},
+        {"name": "egg", "ingredient": "Egg", "quantity": "1"},
+        {"name": "butter", "ingredient": "Butter", "quantity": "80", "unit": "g"},
+        {"name": "icing sugar", "ingredient": "Sugar", "quantity": "4", "unit": "tbsp"}
+      ],
+      "steps": [
+        {"instruction": "Mix both flours with the yeast, sugar and salt. Whisk in half of the milk until smooth, then the egg and the rest of the milk."},
+        {"instruction": "Cover the batter and let it stand until full of bubbles. Pour it into a squeeze bottle or a jug.", "duration_seconds": 2700},
+        {"instruction": "Melt half of the butter. Heat a poffertjes pan over medium heat and brush the hollows with it. A normal pan works too: make drops of 4 cm."},
+        {"instruction": "Fill the hollows almost to the top. When the surface is dry at the edge, turn each one with a skewer and cook until golden and set inside.", "duration_seconds": 180},
+        {"instruction": "Pile them on warm plates, put a piece of the rest of the butter on top and dust thickly with the icing sugar."}
+      ]
+    }
+  ]
+}

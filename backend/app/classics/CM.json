@@ -1,0 +1,76 @@
+{
+  "country": "CM",
+  "imports": [
+    "Cookbook:Mbongo Tchobi (Cameroonian Black Stew)",
+    "Cookbook:Accra Cassava (Cameroonian Cassava Fritters)"
+  ],
+  "recipes": [
+    {
+      "title": "Ndolé, bitterleaf stew with peanuts",
+      "wikipedia": "Ndolé",
+      "description": "Bitterleaf in a creamy peanut sauce with beef, finished with onions and shrimp fried in oil. The leaves must be boiled and squeezed well, or the stew stays harsh.",
+      "servings": 6, "prep_minutes": 40, "cook_minutes": 105, "total_minutes": 145,
+      "difficulty": "medium",
+      "countries": ["CM"],
+      "terms": [{"kind": "specialty", "name": "Stew"}],
+      "ingredients": [
+        {"name": "beef chuck", "ingredient": "Beef", "quantity": "600", "unit": "g", "note": "in cubes"},
+        {"name": "onions", "ingredient": "Onion", "quantity": "3"},
+        {"name": "water", "ingredient": "Water", "quantity": "1.2", "unit": "l"},
+        {"name": "raw skinned peanuts", "ingredient": "Peanut", "quantity": "250", "unit": "g"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "6", "unit": "clove"},
+        {"name": "fresh ginger", "ingredient": "Ginger", "quantity": "20", "unit": "g", "note": "peeled"},
+        {"name": "washed bitterleaf", "ingredient": "Bitterleaf", "quantity": "500", "unit": "g", "note": "frozen and thawed; or 700 g spinach mixed with a little kale"},
+        {"name": "ground dried crayfish", "ingredient": "Dried shrimp", "quantity": "2", "unit": "tbsp", "note": "or ground dried shrimp"},
+        {"name": "hot chile", "ingredient": "Chile pepper", "quantity": "1", "note": "left whole"},
+        {"name": "vegetable oil", "ingredient": "Vegetable oil", "quantity": "80", "unit": "ml"},
+        {"name": "raw shrimp", "ingredient": "Shrimp", "quantity": "300", "unit": "g", "note": "peeled"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "2", "unit": "tsp"}
+      ],
+      "steps": [
+        {"instruction": "Chop one onion. Put it in a pot with the beef, the water and the salt, and simmer until the beef is tender.", "duration_seconds": 3600},
+        {"instruction": "Meanwhile boil the peanuts in plain water, then drain them.", "duration_seconds": 600},
+        {"instruction": "Blend the peanuts with the second onion, the garlic, the ginger and a ladle of beef broth until very smooth."},
+        {"instruction": "Boil the bitterleaf in fresh water, drain it, rinse it and squeeze it hard with your hands. Taste a leaf and repeat if it is still too bitter.", "duration_seconds": 600},
+        {"instruction": "Stir the peanut paste into the beef and its broth. Add the ground crayfish and the whole chile and simmer on low heat, stirring often because it sticks.", "duration_seconds": 900},
+        {"instruction": "Add the bitterleaf and cook until the sauce is thick and the oil starts to show at the edges. Take out the chile.", "duration_seconds": 600},
+        {"instruction": "Slice the last onion. Fry it in the vegetable oil until soft, add the shrimp and cook until they are pink and opaque all the way through.", "duration_seconds": 300},
+        {"instruction": "Pour the shrimp, onion and oil over the stew and serve at once."}
+      ]
+    },
+    {
+      "title": "Kondreh, green plantain and goat stew",
+      "wikipedia": "Cameroonian cuisine", "pictured": false,
+      "description": "Unripe plantains simmered with goat, palm oil, ginger and fresh herbs until the sauce thickens by itself. Use hard green plantains, which hold their shape.",
+      "servings": 6, "prep_minutes": 35, "cook_minutes": 110, "total_minutes": 145,
+      "difficulty": "medium",
+      "countries": ["CM"],
+      "terms": [{"kind": "specialty", "name": "Stew"}],
+      "ingredients": [
+        {"name": "goat shoulder", "ingredient": "Goat", "quantity": "1", "unit": "kg", "note": "in cubes; lamb also works"},
+        {"name": "green plantains", "ingredient": "Plantain", "quantity": "6", "note": "hard and unripe"},
+        {"name": "red palm oil", "ingredient": "Palm oil", "quantity": "5", "unit": "tbsp"},
+        {"name": "onions", "ingredient": "Onion", "quantity": "2", "note": "chopped"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "5", "unit": "clove"},
+        {"name": "fresh ginger", "ingredient": "Ginger", "quantity": "25", "unit": "g", "note": "peeled"},
+        {"name": "leek", "ingredient": "Leek", "quantity": "1", "note": "white part, chopped"},
+        {"name": "celery", "ingredient": "Celery", "quantity": "2", "note": "stalks, chopped"},
+        {"name": "parsley", "ingredient": "Parsley", "quantity": "1", "unit": "bunch"},
+        {"name": "basil", "ingredient": "Basil", "quantity": "1", "unit": "bunch", "note": "small"},
+        {"name": "ground white pepper", "ingredient": "White pepper", "quantity": "1", "unit": "tsp"},
+        {"name": "hot chile", "ingredient": "Chile pepper", "quantity": "1", "note": "left whole"},
+        {"name": "water", "ingredient": "Water", "quantity": "1.5", "unit": "l"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "2", "unit": "tsp"}
+      ],
+      "steps": [
+        {"instruction": "Put the goat in a large pot with the water, half of the onions and the salt. Cover and simmer until nearly tender.", "duration_seconds": 3600},
+        {"instruction": "Blend the garlic, ginger, leek, celery, parsley and basil with a ladle of the broth to a green paste."},
+        {"instruction": "Oil your hands, cut the ends off the plantains, slit the skin and peel them. Cut each one into 3 pieces."},
+        {"instruction": "In a second pot, heat the palm oil on medium heat until it is runny but not smoking. Fry the rest of the onions until soft.", "duration_seconds": 300},
+        {"instruction": "Add the goat with its broth, the green paste, the plantains, the white pepper and the whole chile. The liquid should just reach the top of the plantains."},
+        {"instruction": "Cover and simmer. Move the pot from side to side instead of stirring hard, until the plantains are soft and the sauce coats them.", "duration_seconds": 2400},
+        {"instruction": "Remove the chile, taste for salt and leave off the heat for 5 minutes before serving."}
+      ]
+    }
+  ]
+}

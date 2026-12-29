@@ -1,0 +1,94 @@
+{
+  "country": "LR",
+  "imports": [
+    "Cookbook:Liberian Pepper Soup"
+  ],
+  "recipes": [
+    {
+      "title": "Potato greens with chicken and shrimp",
+      "wikipedia": "Liberian cuisine", "pictured": false,
+      "description": "Sweet potato leaves cut into fine ribbons and fried with onion and chili before they simmer with chicken, for a soft dark stew over rice. Never use the leaves of the white potato, which are toxic.",
+      "servings": 5, "prep_minutes": 25, "cook_minutes": 50, "total_minutes": 75,
+      "difficulty": "easy",
+      "countries": ["LR"],
+      "terms": [{"kind": "specialty", "name": "Stew"}],
+      "ingredients": [
+        {"name": "boneless chicken thighs", "ingredient": "Chicken", "quantity": "700", "unit": "g", "note": "in large pieces"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1.5", "unit": "tsp"},
+        {"name": "black pepper", "ingredient": "Black pepper", "quantity": "0.5", "unit": "tsp"},
+        {"name": "vegetable oil", "ingredient": "Vegetable oil", "quantity": "100", "unit": "ml"},
+        {"name": "onions", "ingredient": "Onion", "quantity": "2", "note": "chopped"},
+        {"name": "habanero chili", "ingredient": "Habanero chili", "quantity": "1", "note": "finely chopped"},
+        {"name": "sweet potato leaves", "ingredient": "Sweet potato leaves", "quantity": "800", "unit": "g", "note": "without stems, in fine ribbons; or spinach mixed with kale"},
+        {"name": "chicken stock", "ingredient": "Chicken stock", "quantity": "500", "unit": "ml"},
+        {"name": "shrimp", "ingredient": "Shrimp", "quantity": "250", "unit": "g", "note": "peeled and deveined"},
+        {"name": "white rice", "ingredient": "Rice", "quantity": "400", "unit": "g", "note": "cooked, to serve"}
+      ],
+      "steps": [
+        {"instruction": "Season the chicken with the salt and black pepper. Heat half of the vegetable oil in a wide pot and brown the chicken for 8 minutes. Take it out.", "duration_seconds": 480},
+        {"instruction": "Add the rest of the oil and fry the onions and habanero for 6 minutes.", "duration_seconds": 360},
+        {"instruction": "Add the sweet potato leaves by handfuls. Fry them for 10 minutes, stirring often, until they are dark and their water is gone.", "duration_seconds": 600},
+        {"instruction": "Return the chicken, pour in the stock and simmer for 20 minutes, half covered, until a piece of chicken shows 74 °C in the center.", "duration_seconds": 1200},
+        {"instruction": "Add the shrimp and cook uncovered for 4 to 5 minutes, until they are pink and firm and the oil shines around the greens.", "duration_seconds": 300},
+        {"instruction": "Serve hot over the rice."}
+      ]
+    },
+    {
+      "title": "Liberian rice bread",
+      "wikipedia": "Liberian cuisine", "pictured": false,
+      "description": "A moist loaf of rice flour and very ripe banana with nutmeg and ginger, halfway between bread and cake. It cuts cleanly only when it is cold.",
+      "servings": 10, "prep_minutes": 15, "cook_minutes": 50, "total_minutes": 75,
+      "difficulty": "easy",
+      "countries": ["LR"],
+      "terms": [{"kind": "specialty", "name": "Bread"}],
+      "ingredients": [
+        {"name": "rice flour", "ingredient": "Rice flour", "quantity": "320", "unit": "g", "note": "fine, not glutinous"},
+        {"name": "sugar", "ingredient": "Sugar", "quantity": "120", "unit": "g"},
+        {"name": "baking powder", "ingredient": "Baking powder", "quantity": "1", "unit": "tbsp"},
+        {"name": "ground nutmeg", "ingredient": "Nutmeg", "quantity": "1", "unit": "tsp"},
+        {"name": "ground ginger", "ingredient": "Ginger", "quantity": "1", "unit": "tsp"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "0.5", "unit": "tsp"},
+        {"name": "very ripe bananas", "ingredient": "Banana", "quantity": "450", "unit": "g", "note": "weighed without the peel"},
+        {"name": "eggs", "ingredient": "Egg", "quantity": "3"},
+        {"name": "vegetable oil", "ingredient": "Vegetable oil", "quantity": "120", "unit": "ml", "note": "plus a little for the tin"},
+        {"name": "milk", "ingredient": "Milk", "quantity": "150", "unit": "ml"}
+      ],
+      "steps": [
+        {"instruction": "Heat the oven to 180 °C. Oil a loaf tin of 1.5 liters and line it with baking paper."},
+        {"instruction": "Mix the rice flour, sugar, baking powder, nutmeg, ginger and salt in a bowl."},
+        {"instruction": "Mash the bananas until almost liquid. Whisk in the eggs, vegetable oil and milk."},
+        {"instruction": "Stir the banana mixture into the flour until smooth. Leave it for 10 minutes, so that the rice flour takes up the liquid, and pour it into the tin.", "duration_seconds": 600},
+        {"instruction": "Bake for 50 minutes, until the top is brown and a skewer comes out clean from the center. Cover with foil if it browns too early.", "duration_seconds": 3000},
+        {"instruction": "Cool in the tin for 15 minutes, turn it out and let it get completely cold before you slice it.", "duration_seconds": 900}
+      ]
+    },
+    {
+      "title": "Toborghee, eggplant and palm oil stew",
+      "wikipedia": "Liberian cuisine", "pictured": false,
+      "description": "A slightly bitter stew of the Lorma people of Lofa: crushed eggplant, beef and smoked fish in palm oil. A pinch of baking soda gives it its soft, velvety texture.",
+      "servings": 5, "prep_minutes": 20, "cook_minutes": 80, "total_minutes": 100,
+      "difficulty": "easy",
+      "countries": ["LR"],
+      "terms": [{"kind": "region", "name": "Lofa County", "country": "LR"}, {"kind": "specialty", "name": "Stew"}],
+      "ingredients": [
+        {"name": "stewing beef", "ingredient": "Beef", "quantity": "600", "unit": "g", "note": "in small cubes"},
+        {"name": "onions", "ingredient": "Onion", "quantity": "2", "note": "chopped"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1.5", "unit": "tsp"},
+        {"name": "African eggplants or bitterballs", "ingredient": "Eggplant", "quantity": "900", "unit": "g", "note": "or ordinary eggplants, peeled in stripes"},
+        {"name": "habanero chilies", "ingredient": "Habanero chili", "quantity": "1", "quantity_max": "2", "note": "finely chopped"},
+        {"name": "baking soda", "ingredient": "Baking soda", "quantity": "0.25", "unit": "tsp"},
+        {"name": "red palm oil", "ingredient": "Palm oil", "quantity": "120", "unit": "ml"},
+        {"name": "smoked fish", "ingredient": "Smoked fish", "quantity": "200", "unit": "g", "note": "boned and flaked"},
+        {"name": "white rice", "ingredient": "Rice", "quantity": "400", "unit": "g", "note": "cooked, to serve"}
+      ],
+      "steps": [
+        {"instruction": "Put the beef in a pot with half of the onions, the salt and 1.2 liters of water. Cover and simmer for 45 minutes.", "duration_seconds": 2700},
+        {"instruction": "Cut the eggplants into pieces and add them to the pot. Cook for 15 minutes, until they are very soft.", "duration_seconds": 900},
+        {"instruction": "Lift out the eggplants, crush them with a fork and stir them back into the broth with the rest of the onions and the habanero."},
+        {"instruction": "Dissolve the baking soda in 2 tablespoons of warm water and stir it in. The stew foams for a moment."},
+        {"instruction": "Pour in the palm oil, add the smoked fish and simmer uncovered for 20 minutes, stirring often, until the beef is tender and the stew is thick and dark.", "duration_seconds": 1200},
+        {"instruction": "Serve hot over the rice."}
+      ]
+    }
+  ]
+}

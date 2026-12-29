@@ -1,0 +1,102 @@
+{
+  "country": "LU",
+  "imports": [],
+  "recipes": [
+    {
+      "title": "Judd mat Gaardebounen, smoked pork with broad beans",
+      "wikipedia": "Judd mat Gaardebounen",
+      "description": "Smoked pork collar simmered until tender, with broad beans in a cream sauce scented with savory. Many call it the national dish of Luxembourg. Boiled potatoes catch the sauce.",
+      "servings": 6, "prep_minutes": 30, "cook_minutes": 130, "total_minutes": 880,
+      "difficulty": "medium",
+      "countries": ["LU"],
+      "terms": [{"kind": "specialty", "name": "Stew"}],
+      "ingredients": [
+        {"name": "smoked pork collar", "ingredient": "Pork", "quantity": "1.5", "unit": "kg", "note": "or smoked gammon"},
+        {"name": "leek", "ingredient": "Leek", "quantity": "1", "note": "in pieces"},
+        {"name": "carrots", "ingredient": "Carrot", "quantity": "2", "note": "in pieces"},
+        {"name": "onion", "ingredient": "Onion", "quantity": "1", "note": "studded with the cloves"},
+        {"name": "cloves", "ingredient": "Clove", "quantity": "3"},
+        {"name": "bay leaves", "ingredient": "Bay leaf", "quantity": "2"},
+        {"name": "black peppercorns", "ingredient": "Black pepper", "quantity": "8"},
+        {"name": "dry Moselle white wine", "ingredient": "White wine", "quantity": "250", "unit": "ml"},
+        {"name": "small potatoes", "ingredient": "Potato", "quantity": "1.2", "unit": "kg"},
+        {"name": "shelled broad beans", "ingredient": "Broad bean", "quantity": "1", "unit": "kg", "note": "fresh or frozen", "section": "For the beans"},
+        {"name": "smoked bacon", "ingredient": "Bacon", "quantity": "100", "unit": "g", "note": "in strips", "section": "For the beans"},
+        {"name": "butter", "ingredient": "Butter", "quantity": "40", "unit": "g", "section": "For the beans"},
+        {"name": "plain flour", "ingredient": "Flour", "quantity": "40", "unit": "g", "section": "For the beans"},
+        {"name": "whipping cream", "ingredient": "Cream", "quantity": "100", "unit": "ml", "section": "For the beans"},
+        {"name": "summer savory", "ingredient": "Savory", "quantity": "1", "unit": "tbsp", "note": "chopped", "section": "For the beans"}
+      ],
+      "steps": [
+        {"instruction": "Soak the pork collar in cold water in the fridge overnight, to draw out some of the salt. Drain it.", "duration_seconds": 43200},
+        {"instruction": "Put the pork in a pot with the leek, carrots, onion with its cloves, bay leaves, peppercorns and wine. Cover with cold water, bring to the boil and simmer gently until a skewer slides in without resistance.", "duration_seconds": 7200},
+        {"instruction": "Boil the potatoes until tender.", "duration_seconds": 1200},
+        {"instruction": "Boil the broad beans until tender, drain them and slip off the skins if they are thick.", "duration_seconds": 360},
+        {"instruction": "Fry the bacon in the butter until golden. Stir in the flour and cook for 2 minutes, then whisk in 500 ml of the hot pork broth and simmer until thick.", "duration_seconds": 480},
+        {"instruction": "Stir in the cream, savory and beans and heat until steaming. Taste before adding salt, because the broth is salty."},
+        {"instruction": "Slice the pork and serve it with the beans and potatoes."}
+      ]
+    },
+    {
+      "title": "Bouneschlupp, green bean soup with bacon",
+      "wikipedia": "Bouneschlupp",
+      "description": "A thick everyday soup of green beans, potatoes and smoked bacon, finished with a spoon of cream. Smoked sausage often goes in as well.",
+      "servings": 4, "prep_minutes": 20, "cook_minutes": 40, "total_minutes": 60,
+      "difficulty": "easy",
+      "countries": ["LU", "BE", "DE", "FR"],
+      "terms": [{"kind": "specialty", "name": "Soup"}],
+      "ingredients": [
+        {"name": "smoked bacon", "ingredient": "Bacon", "quantity": "150", "unit": "g", "note": "in strips"},
+        {"name": "butter", "ingredient": "Butter", "quantity": "30", "unit": "g"},
+        {"name": "onion", "ingredient": "Onion", "quantity": "1", "note": "chopped"},
+        {"name": "small leek", "ingredient": "Leek", "quantity": "1", "note": "sliced"},
+        {"name": "plain flour", "ingredient": "Flour", "quantity": "2", "unit": "tbsp"},
+        {"name": "vegetable stock", "ingredient": "Vegetable stock", "quantity": "1.5", "unit": "l"},
+        {"name": "green beans", "ingredient": "Green bean", "quantity": "500", "unit": "g", "note": "in 1 cm pieces"},
+        {"name": "potatoes", "ingredient": "Potato", "quantity": "500", "unit": "g", "note": "in small cubes"},
+        {"name": "summer savory", "ingredient": "Savory", "quantity": "2", "unit": "sprig", "note": "or thyme"},
+        {"name": "sour cream", "ingredient": "Sour cream", "quantity": "150", "unit": "ml"},
+        {"name": "black pepper", "ingredient": "Black pepper", "quantity": "0.5", "unit": "tsp"}
+      ],
+      "steps": [
+        {"instruction": "Cook the bacon in the butter until lightly golden. Add the onion and leek and soften them.", "duration_seconds": 480},
+        {"instruction": "Stir in the flour for 1 minute, then pour in the stock little by little, stirring."},
+        {"instruction": "Add the green beans, potatoes and savory. Simmer until the potatoes begin to fall apart and the beans are soft.", "duration_seconds": 1500},
+        {"instruction": "Crush some of the potatoes against the pot to thicken the soup. Take out the savory."},
+        {"instruction": "Take the pot off the heat, stir a ladle of soup into the sour cream and stir this back in. Season with the pepper, and with salt only if needed."},
+        {"instruction": "Serve hot."}
+      ]
+    },
+    {
+      "title": "Quetschentaart, plum tart",
+      "wikipedia": "Quetschentaart",
+      "description": "An open tart of late summer plums standing close together on a thin yeast dough. The plums stay a little sour. Sugar goes on after baking, so that they give less juice.",
+      "servings": 10, "prep_minutes": 30, "cook_minutes": 40, "total_minutes": 145,
+      "difficulty": "easy",
+      "countries": ["LU", "DE"],
+      "terms": [{"kind": "specialty", "name": "Pie"}, {"kind": "specialty", "name": "Dessert"}],
+      "ingredients": [
+        {"name": "plain flour", "ingredient": "Flour", "quantity": "250", "unit": "g"},
+        {"name": "dried yeast", "ingredient": "Yeast", "quantity": "5", "unit": "g"},
+        {"name": "lukewarm milk", "ingredient": "Milk", "quantity": "100", "unit": "ml"},
+        {"name": "sugar", "ingredient": "Sugar", "quantity": "40", "unit": "g"},
+        {"name": "egg", "ingredient": "Egg", "quantity": "1"},
+        {"name": "soft butter", "ingredient": "Butter", "quantity": "50", "unit": "g"},
+        {"name": "pinch of salt", "ingredient": "Salt", "quantity": "1"},
+        {"name": "zwetschgen plums", "ingredient": "Plum", "quantity": "1.2", "unit": "kg", "note": "firm, or other small oval plums"},
+        {"name": "fine dry breadcrumbs", "ingredient": "Breadcrumbs", "quantity": "2", "unit": "tbsp"},
+        {"name": "sugar", "ingredient": "Sugar", "quantity": "3", "unit": "tbsp", "note": "mixed with the cinnamon"},
+        {"name": "ground cinnamon", "ingredient": "Cinnamon", "quantity": "0.5", "unit": "tsp"}
+      ],
+      "steps": [
+        {"instruction": "Knead the flour, yeast, milk, the 40 g of sugar, the egg, butter and salt for 8 minutes, until the dough is smooth."},
+        {"instruction": "Cover and let it rise until doubled.", "duration_seconds": 3600},
+        {"instruction": "Halve the plums, take out the stones and cut each half once from the tip, so that it opens."},
+        {"instruction": "Heat the oven to 190 °C. Roll out the dough and line a buttered 30 cm tart tin with it. Scatter the breadcrumbs over the bottom to catch the juice."},
+        {"instruction": "Stand the plums in tight, overlapping circles, cut side up."},
+        {"instruction": "Bake until the rim is golden and the plums are soft and dark at the tips.", "duration_seconds": 2400},
+        {"instruction": "Sprinkle the hot tart with the 3 tablespoons of sugar mixed with the cinnamon. Serve lukewarm."}
+      ]
+    }
+  ]
+}

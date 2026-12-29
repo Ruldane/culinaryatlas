@@ -1,0 +1,103 @@
+{
+  "country": "KM",
+  "imports": [],
+  "recipes": [
+    {
+      "title": "Langouste à la vanille, lobster in vanilla sauce",
+      "wikipedia": "Comorian cuisine", "pictured": false,
+      "description": "Spiny lobster in a butter sauce scented with the vanilla that the Comoros grow. The sauce is delicate: keep it below a boil, and add only a little lemon.",
+      "servings": 4,
+      "prep_minutes": 20,
+      "cook_minutes": 25,
+      "total_minutes": 45,
+      "difficulty": "medium",
+      "countries": ["KM", "YT"],
+      "terms": [{"kind": "specialty", "name": "Sauce"}],
+      "ingredients": [
+        {"name": "spiny lobster tails", "ingredient": "Lobster", "quantity": "4", "note": "raw, about 200 g each, thawed if frozen"},
+        {"name": "butter", "ingredient": "Butter", "quantity": "70", "unit": "g"},
+        {"name": "shallots", "ingredient": "Shallot", "quantity": "2", "note": "very finely chopped"},
+        {"name": "vanilla pod", "ingredient": "Vanilla", "quantity": "1"},
+        {"name": "fish stock", "ingredient": "Fish stock", "quantity": "150", "unit": "ml"},
+        {"name": "heavy cream", "ingredient": "Cream", "quantity": "200", "unit": "ml"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "0.75", "unit": "tsp"},
+        {"name": "ground white pepper", "ingredient": "White pepper", "quantity": "0.25", "unit": "tsp"},
+        {"name": "lemon", "ingredient": "Lemon", "quantity": "1", "note": "juiced"}
+      ],
+      "steps": [
+        {"instruction": "Cut the spiny lobster tails in half lengthwise with strong scissors and a knife. Remove the dark vein, and season the flesh with half of the salt."},
+        {"instruction": "Split the vanilla pod and scrape out the seeds. Keep the pod."},
+        {"instruction": "Melt 20 g of the butter in a small pan and soften the shallots without color. Add the fish stock and the vanilla pod, and boil down by half.", "duration_seconds": 480},
+        {"instruction": "Pour in the cream and simmer until the sauce coats a spoon.", "duration_seconds": 300},
+        {"instruction": "Meanwhile, heat 20 g of butter in a wide pan. Cook the tails flesh side down for 3 minutes, turn them, cover and cook until the flesh is white all through and reads 63 °C.", "duration_seconds": 480},
+        {"instruction": "Take the sauce off the heat and remove the pod. Whisk in the vanilla seeds, the rest of the butter in pieces, the white pepper, the rest of the salt and 2 tsp of the lemon juice."},
+        {"instruction": "Taste, add more lemon if you like, and spoon the sauce over the lobster. Serve at once."}
+      ]
+    },
+    {
+      "title": "Roti ya houma pampa, salt cod in tomato rougail",
+      "wikipedia": "Comorian cuisine", "pictured": false,
+      "description": "Salt cod, soaked and flaked, then simmered in a sauce of onions, tomatoes and chili. Rice is its usual partner. Change the soaking water often, and salt only at the end, if at all.",
+      "servings": 4,
+      "prep_minutes": 20,
+      "cook_minutes": 45,
+      "total_minutes": 1505,
+      "difficulty": "easy",
+      "countries": ["KM"],
+      "terms": [{"kind": "specialty", "name": "Stew"}],
+      "ingredients": [
+        {"name": "salt cod", "ingredient": "Salt cod", "quantity": "600", "unit": "g", "note": "store-bought, without bones"},
+        {"name": "neutral oil", "ingredient": "Vegetable oil", "quantity": "4", "unit": "tbsp"},
+        {"name": "onions", "ingredient": "Onion", "quantity": "3", "note": "sliced"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "4", "unit": "clove", "note": "crushed"},
+        {"name": "fresh ginger", "ingredient": "Ginger", "quantity": "1", "unit": "tbsp", "note": "grated"},
+        {"name": "ripe tomatoes", "ingredient": "Tomato", "quantity": "6", "note": "chopped"},
+        {"name": "red chili", "ingredient": "Chili", "quantity": "1", "note": "slit"},
+        {"name": "ground turmeric", "ingredient": "Turmeric", "quantity": "0.5", "unit": "tsp"},
+        {"name": "ground black pepper", "ingredient": "Black pepper", "quantity": "0.5", "unit": "tsp"},
+        {"name": "water", "ingredient": "Water", "quantity": "150", "unit": "ml"},
+        {"name": "lemon", "ingredient": "Lemon", "quantity": "0.5", "note": "juiced"}
+      ],
+      "steps": [
+        {"instruction": "Cover the salt cod with cold water and soak it in the fridge for 24 hours. Change the water 4 times.", "duration_seconds": 86400},
+        {"instruction": "Drain the cod and put it in a pot of fresh water. Heat it to a bare simmer until it flakes.", "duration_seconds": 600},
+        {"instruction": "Drain it again, let it cool a little, and break it into large flakes. Remove any skin and bones."},
+        {"instruction": "Heat the oil in a wide pan and brown the flakes lightly, then lift them out.", "duration_seconds": 240},
+        {"instruction": "Cook the onions in the same oil until golden. Add the garlic, ginger, red chili, turmeric and pepper for 1 minute.", "duration_seconds": 540},
+        {"instruction": "Add the tomatoes and the water, and cook until the sauce is thick and the oil rises.", "duration_seconds": 900},
+        {"instruction": "Return the cod to the pan and simmer on low heat. Stir in the lemon juice, taste, and serve hot.", "duration_seconds": 480}
+      ]
+    },
+    {
+      "title": "Mkatra siniya, coconut rice cake with cardamom",
+      "wikipedia": "Comorian cuisine", "pictured": false,
+      "description": "A moist cake of rice flour, coconut milk and cardamom, raised with yeast and baked in a round tray. The batter must be pourable and full of bubbles before it goes into the oven.",
+      "servings": 8,
+      "prep_minutes": 20,
+      "cook_minutes": 40,
+      "total_minutes": 150,
+      "difficulty": "easy",
+      "countries": ["KM", "TZ"],
+      "terms": [{"kind": "specialty", "name": "Dessert"}],
+      "ingredients": [
+        {"name": "rice flour", "ingredient": "Rice flour", "quantity": "300", "unit": "g"},
+        {"name": "sugar", "ingredient": "Sugar", "quantity": "130", "unit": "g"},
+        {"name": "instant yeast", "ingredient": "Yeast", "quantity": "1.5", "unit": "tsp"},
+        {"name": "ground cardamom", "ingredient": "Cardamom", "quantity": "1.5", "unit": "tsp"},
+        {"name": "ground nutmeg", "ingredient": "Nutmeg", "quantity": "0.25", "unit": "tsp"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "0.25", "unit": "tsp"},
+        {"name": "coconut milk", "ingredient": "Coconut milk", "quantity": "400", "unit": "ml", "note": "lukewarm"},
+        {"name": "eggs", "ingredient": "Egg", "quantity": "2"},
+        {"name": "ghee", "ingredient": "Ghee", "quantity": "2", "unit": "tbsp", "note": "melted, or butter"}
+      ],
+      "steps": [
+        {"instruction": "Mix the rice flour, sugar, yeast, cardamom, nutmeg and salt. Whisk in the coconut milk until there are no lumps."},
+        {"instruction": "Cover the bowl and leave it in a warm place until the batter is full of bubbles.", "duration_seconds": 3600},
+        {"instruction": "Heat the oven to 180 °C. Pour half of the ghee into a round pan of 22 cm and put it in the oven for 3 minutes.", "duration_seconds": 180},
+        {"instruction": "Beat the eggs and fold them into the batter. Pour it into the hot pan."},
+        {"instruction": "Bake until the top is golden and a skewer comes out clean.", "duration_seconds": 2100},
+        {"instruction": "Brush the cake with the rest of the ghee. Let it cool before you cut it, because it is fragile while warm.", "duration_seconds": 1800}
+      ]
+    }
+  ]
+}

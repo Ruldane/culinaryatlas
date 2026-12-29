@@ -1,0 +1,134 @@
+{
+  "country": "MN",
+  "imports": [],
+  "recipes": [
+    {
+      "title": "Buuz, steamed mutton dumplings",
+      "wikipedia": "Buuz",
+      "description": "Juicy dumplings with a small open top, made by the hundred for the Lunar New Year. The meat is chopped with onion and a little water, which turns into broth inside.",
+      "servings": 6,
+      "prep_minutes": 70,
+      "cook_minutes": 20,
+      "total_minutes": 130,
+      "difficulty": "medium",
+      "countries": ["MN"],
+      "terms": [{"kind": "specialty", "name": "Dumpling"}],
+      "ingredients": [
+        {"name": "plain flour", "ingredient": "Wheat flour", "quantity": "500", "unit": "g", "section": "For the dough"},
+        {"name": "warm water", "ingredient": "Water", "quantity": "250", "unit": "ml", "section": "For the dough"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "0.5", "unit": "tsp", "section": "For the dough"},
+        {"name": "ground mutton", "ingredient": "Mutton", "quantity": "700", "unit": "g", "note": "or lamb or beef, with some fat", "section": "For the filling"},
+        {"name": "onions", "ingredient": "Onion", "quantity": "2", "note": "very finely chopped", "section": "For the filling"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "3", "unit": "clove", "note": "crushed", "section": "For the filling"},
+        {"name": "salt for the filling", "ingredient": "Salt", "quantity": "1.5", "unit": "tsp", "section": "For the filling"},
+        {"name": "black pepper", "ingredient": "Black pepper", "quantity": "0.5", "unit": "tsp", "section": "For the filling"},
+        {"name": "ground caraway", "ingredient": "Caraway", "quantity": "0.5", "unit": "tsp", "section": "For the filling"},
+        {"name": "water for the filling", "ingredient": "Water", "quantity": "80", "unit": "ml", "section": "For the filling"},
+        {"name": "vegetable oil", "ingredient": "Vegetable oil", "quantity": "1", "unit": "tbsp", "note": "for the steamer", "section": "For the filling"}
+      ],
+      "steps": [
+        {"instruction": "Mix the flour, salt and warm water and knead for 10 minutes to a smooth dough. Wrap it and let it rest.", "duration_seconds": 1800},
+        {"instruction": "Mix the mutton with the onions, garlic, the salt for the filling, pepper, caraway and the 80 ml of water until loose and sticky. Keep it in the fridge."},
+        {"instruction": "Roll the dough into ropes, cut 36 pieces and roll each one to a 9 cm circle, thicker in the middle."},
+        {"instruction": "Put a tablespoon of filling in each circle. Pleat the edge around it with your fingers and leave a small hole at the top."},
+        {"instruction": "Brush the steamer with the oil, set the dumplings in it without touching, and steam over strong boiling water.", "duration_seconds": 1080},
+        {"instruction": "Cut one open: the meat must be 71 °C in the center, with no pink."},
+        {"instruction": "Fan them for a moment, so the dough shines, and serve at once. Take a small bite first and drink the juice."}
+      ]
+    },
+    {
+      "title": "Khuushuur, fried meat turnovers",
+      "wikipedia": "Khuushuur",
+      "description": "Flat half-moons of thin dough with mutton and onion, fried until blistered and gold, the snack of the summer festival Naadam. Press out the air before you seal them.",
+      "servings": 5,
+      "prep_minutes": 50,
+      "cook_minutes": 25,
+      "total_minutes": 105,
+      "difficulty": "medium",
+      "countries": ["MN"],
+      "terms": [{"kind": "specialty", "name": "Pastry"}],
+      "ingredients": [
+        {"name": "plain flour", "ingredient": "Wheat flour", "quantity": "500", "unit": "g"},
+        {"name": "warm water", "ingredient": "Water", "quantity": "260", "unit": "ml"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "2", "unit": "tsp"},
+        {"name": "ground mutton", "ingredient": "Mutton", "quantity": "550", "unit": "g", "note": "or beef"},
+        {"name": "onion", "ingredient": "Onion", "quantity": "1", "note": "very finely chopped"},
+        {"name": "scallions", "ingredient": "Scallion", "quantity": "2", "note": "finely chopped"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "2", "unit": "clove", "note": "crushed"},
+        {"name": "black pepper", "ingredient": "Black pepper", "quantity": "0.5", "unit": "tsp"},
+        {"name": "vegetable oil", "ingredient": "Vegetable oil", "quantity": "700", "unit": "ml", "note": "for frying"}
+      ],
+      "steps": [
+        {"instruction": "Mix the flour with half a teaspoon of the salt and the warm water. Knead until smooth, wrap it and let it rest.", "duration_seconds": 1800},
+        {"instruction": "Mix the mutton with the onion, scallions, garlic, pepper, the rest of the salt and 4 tablespoons of water."},
+        {"instruction": "Cut the dough in 15 pieces and roll each one to a thin 14 cm circle."},
+        {"instruction": "Spread a thin layer of filling on one half and leave the edge free. Fold over, press out the air and pinch the edge tightly in small folds."},
+        {"instruction": "Heat the oil to 175 °C in a wide pan. Fry 3 at a time, turning once, until deep golden and the meat is 71 °C in the center.", "duration_seconds": 1440},
+        {"instruction": "Drain them standing up, so they stay crisp, and eat them hot with your hands."}
+      ]
+    },
+    {
+      "title": "Tsuivan, steamed noodles with mutton and vegetables",
+      "wikipedia": "Tsuivan",
+      "description": "Homemade noodles steamed on top of the meat and vegetables, then stirred in, so they drink up all the juice. Do not lift the lid while they steam.",
+      "servings": 4,
+      "prep_minutes": 45,
+      "cook_minutes": 40,
+      "total_minutes": 110,
+      "difficulty": "medium",
+      "countries": ["MN"],
+      "terms": [{"kind": "specialty", "name": "Noodles"}],
+      "ingredients": [
+        {"name": "plain flour", "ingredient": "Wheat flour", "quantity": "350", "unit": "g"},
+        {"name": "water", "ingredient": "Water", "quantity": "170", "unit": "ml"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1.5", "unit": "tsp"},
+        {"name": "vegetable oil", "ingredient": "Vegetable oil", "quantity": "3", "unit": "tbsp"},
+        {"name": "boneless mutton", "ingredient": "Mutton", "quantity": "500", "unit": "g", "note": "or beef, in thin strips"},
+        {"name": "onion", "ingredient": "Onion", "quantity": "1", "note": "sliced"},
+        {"name": "carrots", "ingredient": "Carrot", "quantity": "2", "note": "in thin sticks"},
+        {"name": "potatoes", "ingredient": "Potato", "quantity": "2", "note": "in thin sticks"},
+        {"name": "white cabbage", "ingredient": "Cabbage", "quantity": "0.25", "note": "shredded"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "2", "unit": "clove", "note": "chopped"},
+        {"name": "beef stock", "ingredient": "Beef stock", "quantity": "250", "unit": "ml"},
+        {"name": "black pepper", "ingredient": "Black pepper", "quantity": "0.5", "unit": "tsp"},
+        {"name": "scallions", "ingredient": "Scallion", "quantity": "2", "note": "sliced"}
+      ],
+      "steps": [
+        {"instruction": "Mix the flour, half a teaspoon of the salt and the water. Knead to a firm dough, cover it and let it rest.", "duration_seconds": 1500},
+        {"instruction": "Roll the dough into thin sheets, brush them with 1 tablespoon of the oil, fold them loosely and cut noodles as wide as a pencil. Shake them apart."},
+        {"instruction": "Fry the mutton in the rest of the oil in a wide, heavy pot until brown.", "duration_seconds": 480},
+        {"instruction": "Add the onion, garlic, carrots and potatoes and fry. Stir in the pepper and the rest of the salt.", "duration_seconds": 300},
+        {"instruction": "Add the cabbage, pour in the stock and bring it to a boil."},
+        {"instruction": "Lay the noodles loosely on top, cover tightly and steam over low heat until the noodles are cooked and the mutton is tender.", "duration_seconds": 1320},
+        {"instruction": "Take the pot off the heat, wait 3 minutes, then loosen the noodles with two forks and mix everything. Finish with the scallions."}
+      ]
+    },
+    {
+      "title": "Suutei tsai, salty milk tea with millet",
+      "wikipedia": "Suutei tsai",
+      "description": "Milk tea with salt in place of sugar, drunk from bowls all day long and offered first to every guest. Toasted millet and butter make it nearly a meal.",
+      "servings": 4,
+      "prep_minutes": 5,
+      "cook_minutes": 20,
+      "total_minutes": 25,
+      "difficulty": "easy",
+      "countries": ["MN"],
+      "terms": [],
+      "ingredients": [
+        {"name": "millet", "ingredient": "Millet", "quantity": "3", "unit": "tbsp"},
+        {"name": "butter", "ingredient": "Butter", "quantity": "2", "unit": "tsp"},
+        {"name": "water", "ingredient": "Water", "quantity": "600", "unit": "ml"},
+        {"name": "loose green tea", "ingredient": "Tea", "quantity": "2", "unit": "tbsp", "note": "or a piece of brick tea, crushed"},
+        {"name": "whole milk", "ingredient": "Milk", "quantity": "600", "unit": "ml", "note": "pasteurized"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "0.75", "unit": "tsp"}
+      ],
+      "steps": [
+        {"instruction": "Rinse the millet and drain it well. Toast it in the butter in a pot until it is golden and smells nutty.", "duration_seconds": 240},
+        {"instruction": "Pour in the water, bring it to a boil and simmer until the millet is soft.", "duration_seconds": 600},
+        {"instruction": "Add the tea, tied in a piece of cloth or a paper filter, and let it boil gently.", "duration_seconds": 180},
+        {"instruction": "Pour in the milk and salt and bring it just to a boil. Lift ladles of tea high and pour them back several times, to mix it and give it foam.", "duration_seconds": 180},
+        {"instruction": "Take out the tea leaves and pour the hot tea into 4 bowls, with some millet in each one."}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,153 @@
+{
+  "country": "AF",
+  "imports": [],
+  "recipes": [
+    {
+      "title": "Kabuli palaw, rice with lamb, carrots and raisins",
+      "wikipedia": "Kabuli palaw",
+      "description": "The national dish: long rice steamed in lamb broth under a sweet crown of carrots, raisins and almonds. Browned onions and a little sugar give the rice its color.",
+      "servings": 6,
+      "prep_minutes": 35,
+      "cook_minutes": 145,
+      "total_minutes": 210,
+      "difficulty": "medium",
+      "countries": ["AF"],
+      "terms": [{"kind": "specialty", "name": "Rice"}],
+      "ingredients": [
+        {"name": "basmati rice", "ingredient": "Basmati rice", "quantity": "500", "unit": "g", "note": "or sella rice"},
+        {"name": "vegetable oil", "ingredient": "Vegetable oil", "quantity": "4", "unit": "tbsp"},
+        {"name": "lamb shoulder on the bone", "ingredient": "Lamb", "quantity": "1.2", "unit": "kg", "note": "in large pieces"},
+        {"name": "onions", "ingredient": "Onion", "quantity": "3", "note": "sliced"},
+        {"name": "water", "ingredient": "Water", "quantity": "1.3", "unit": "l"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "2.5", "unit": "tsp"},
+        {"name": "carrots", "ingredient": "Carrot", "quantity": "3", "note": "in thin matchsticks"},
+        {"name": "raisins", "ingredient": "Raisin", "quantity": "100", "unit": "g"},
+        {"name": "sugar", "ingredient": "Sugar", "quantity": "2", "unit": "tbsp"},
+        {"name": "blanched almonds", "ingredient": "Almond", "quantity": "60", "unit": "g", "note": "in slivers"},
+        {"name": "pistachios", "ingredient": "Pistachio", "quantity": "30", "unit": "g", "note": "in slivers"},
+        {"name": "ground cumin", "ingredient": "Cumin", "quantity": "2", "unit": "tsp", "section": "For the spice mix"},
+        {"name": "ground cardamom", "ingredient": "Cardamom", "quantity": "1.5", "unit": "tsp", "section": "For the spice mix"},
+        {"name": "black pepper", "ingredient": "Black pepper", "quantity": "1", "unit": "tsp", "section": "For the spice mix"},
+        {"name": "ground cinnamon", "ingredient": "Cinnamon", "quantity": "0.5", "unit": "tsp", "section": "For the spice mix"},
+        {"name": "ground cloves", "ingredient": "Clove", "quantity": "0.25", "unit": "tsp", "section": "For the spice mix"}
+      ],
+      "steps": [
+        {"instruction": "Brown the lamb in 2 tablespoons of the oil and lift it out. Fry the onions in the same fat until dark brown.", "duration_seconds": 1200},
+        {"instruction": "Put back the lamb with the water, 2 teaspoons of the salt and half of the cumin, cardamom, pepper, cinnamon and cloves. Cover and simmer until the meat is very tender.", "duration_seconds": 5400},
+        {"instruction": "Rinse the rice until the water is clear and soak it in cold water while the lamb cooks.", "duration_seconds": 1800},
+        {"instruction": "Cook the carrots in the rest of the oil until they bend. Add the sugar and raisins and stir until glossy. Mix in the almonds and pistachios.", "duration_seconds": 360},
+        {"instruction": "Lift out the lamb. Strain the broth, press the onions through the sieve and measure 600 ml."},
+        {"instruction": "Boil the drained rice in plenty of water with the rest of the salt until it is soft outside and firm inside. Drain it.", "duration_seconds": 240},
+        {"instruction": "Put the rice in an ovenproof pot with the lamb in the middle. Pour over the broth, add the rest of the spice mix, and lay the carrots on one side in a piece of foil."},
+        {"instruction": "Cover tightly and steam in the oven at 160 °C until the rice is fluffy.", "duration_seconds": 1800},
+        {"instruction": "Heap the rice over the lamb on a platter and cover it with the carrots, raisins and nuts."}
+      ]
+    },
+    {
+      "title": "Aushak, leek dumplings with yogurt and meat sauce",
+      "wikipedia": "Aushak",
+      "description": "Thin dumplings filled with leek, laid on garlic yogurt under a spoon of meat sauce and dried mint. Ready wonton wrappers save an hour of rolling.",
+      "servings": 5,
+      "prep_minutes": 60,
+      "cook_minutes": 45,
+      "total_minutes": 105,
+      "difficulty": "medium",
+      "countries": ["AF"],
+      "terms": [{"kind": "specialty", "name": "Dumpling"}],
+      "ingredients": [
+        {"name": "leeks", "ingredient": "Leek", "quantity": "500", "unit": "g", "note": "the green parts too, very finely chopped, or garlic chives"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1", "unit": "tsp"},
+        {"name": "chili flakes", "ingredient": "Chili", "quantity": "0.5", "unit": "tsp"},
+        {"name": "vegetable oil", "ingredient": "Vegetable oil", "quantity": "1", "unit": "tbsp"},
+        {"name": "round wonton wrappers", "ingredient": "Wonton wrapper", "quantity": "45"},
+        {"name": "dried mint", "ingredient": "Mint", "quantity": "2", "unit": "tsp"},
+        {"name": "vegetable oil for the sauce", "ingredient": "Vegetable oil", "quantity": "2", "unit": "tbsp", "section": "For the meat sauce"},
+        {"name": "onion", "ingredient": "Onion", "quantity": "1", "note": "finely chopped", "section": "For the meat sauce"},
+        {"name": "ground beef", "ingredient": "Beef", "quantity": "400", "unit": "g", "section": "For the meat sauce"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "2", "unit": "clove", "note": "chopped", "section": "For the meat sauce"},
+        {"name": "ground coriander", "ingredient": "Coriander seed", "quantity": "2", "unit": "tsp", "section": "For the meat sauce"},
+        {"name": "black pepper", "ingredient": "Black pepper", "quantity": "0.5", "unit": "tsp", "section": "For the meat sauce"},
+        {"name": "tomato paste", "ingredient": "Tomato paste", "quantity": "2", "unit": "tbsp", "section": "For the meat sauce"},
+        {"name": "cooked yellow split peas", "ingredient": "Split pea", "quantity": "200", "unit": "g", "note": "or canned lentils, drained", "section": "For the meat sauce"},
+        {"name": "water", "ingredient": "Water", "quantity": "300", "unit": "ml", "section": "For the meat sauce"},
+        {"name": "salt for the sauce", "ingredient": "Salt", "quantity": "1", "unit": "tsp", "section": "For the meat sauce"},
+        {"name": "thick plain yogurt", "ingredient": "Yogurt", "quantity": "400", "unit": "g", "section": "For the yogurt"},
+        {"name": "garlic for the yogurt", "ingredient": "Garlic", "quantity": "1", "unit": "clove", "note": "crushed", "section": "For the yogurt"},
+        {"name": "salt for the yogurt", "ingredient": "Salt", "quantity": "0.5", "unit": "tsp", "section": "For the yogurt"}
+      ],
+      "steps": [
+        {"instruction": "Rub the leeks with the salt until they are limp, squeeze them dry and mix in the chili flakes and the tablespoon of oil."},
+        {"instruction": "Cook the onion in the oil for the sauce until golden. Add the beef and fry until no pink is left and it is 71 °C in the center.", "duration_seconds": 720},
+        {"instruction": "Stir in the garlic, coriander, pepper and tomato paste for 2 minutes. Add the water, the split peas and the salt for the sauce and simmer until thick.", "duration_seconds": 1320},
+        {"instruction": "Whisk the yogurt with its garlic and salt, and spread half of it on a wide platter."},
+        {"instruction": "Put a teaspoon of leek on each wrapper, wet the edge, fold it in half and press it well shut."},
+        {"instruction": "Boil the dumplings in batches in salted water until the dough is clear and tender. Lift them out with a slotted spoon.", "duration_seconds": 540},
+        {"instruction": "Lay them on the yogurt and spoon over the rest of the yogurt and the meat sauce. Rub the dried mint between your fingers over the top."}
+      ]
+    },
+    {
+      "title": "Bolani, thin flatbread filled with potato",
+      "wikipedia": "Bolani",
+      "description": "Crisp, paper-thin bread folded over spiced potato and scallion, eaten hot with yogurt. Roll the dough as thin as you can, and spread the filling right to the edge.",
+      "servings": 4,
+      "prep_minutes": 45,
+      "cook_minutes": 25,
+      "total_minutes": 110,
+      "difficulty": "easy",
+      "countries": ["AF"],
+      "terms": [{"kind": "specialty", "name": "Bread"}],
+      "ingredients": [
+        {"name": "plain flour", "ingredient": "Wheat flour", "quantity": "400", "unit": "g"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "0.75", "unit": "tsp"},
+        {"name": "warm water", "ingredient": "Water", "quantity": "230", "unit": "ml"},
+        {"name": "vegetable oil", "ingredient": "Vegetable oil", "quantity": "120", "unit": "ml"},
+        {"name": "plain yogurt", "ingredient": "Yogurt", "quantity": "200", "unit": "g", "note": "to serve"},
+        {"name": "floury potatoes", "ingredient": "Potato", "quantity": "600", "unit": "g", "section": "For the filling"},
+        {"name": "scallions", "ingredient": "Scallion", "quantity": "5", "note": "finely sliced", "section": "For the filling"},
+        {"name": "cilantro", "ingredient": "Cilantro", "quantity": "1", "unit": "bunch", "note": "chopped", "section": "For the filling"},
+        {"name": "green chile", "ingredient": "Chili", "quantity": "1", "note": "finely chopped", "section": "For the filling"},
+        {"name": "ground coriander", "ingredient": "Coriander seed", "quantity": "1", "unit": "tsp", "section": "For the filling"},
+        {"name": "salt for the filling", "ingredient": "Salt", "quantity": "1", "unit": "tsp", "section": "For the filling"},
+        {"name": "black pepper", "ingredient": "Black pepper", "quantity": "0.5", "unit": "tsp", "section": "For the filling"}
+      ],
+      "steps": [
+        {"instruction": "Mix the flour, salt, warm water and 1 tablespoon of the oil. Knead for 8 minutes, cover and let it rest.", "duration_seconds": 2400},
+        {"instruction": "Boil the potatoes until soft, drain, peel and mash them.", "duration_seconds": 1200},
+        {"instruction": "Mix the potatoes with the scallions, cilantro, chile, coriander, pepper, the salt for the filling and 1 tablespoon of the oil. Let the filling cool."},
+        {"instruction": "Divide the dough in 8 balls and roll each one to a very thin 24 cm circle."},
+        {"instruction": "Spread filling over one half, leave 1 cm free, fold over and press the edge shut. Press out the air."},
+        {"instruction": "Fry the breads one or two at a time in a little oil over medium heat, until golden and crisp on both sides.", "duration_seconds": 1440},
+        {"instruction": "Cut them in half and serve at once with the yogurt."}
+      ]
+    },
+    {
+      "title": "Firni, cardamom milk pudding",
+      "wikipedia": "Phirni",
+      "description": "A cool, silky milk pudding scented with cardamom and rose water, served in flat dishes at Eid and at weddings. Stir all the time at the end, so it stays smooth.",
+      "servings": 6,
+      "prep_minutes": 10,
+      "cook_minutes": 20,
+      "total_minutes": 210,
+      "difficulty": "easy",
+      "countries": ["AF", "IN", "PK", "BD"],
+      "terms": [{"kind": "specialty", "name": "Dessert"}],
+      "ingredients": [
+        {"name": "whole milk", "ingredient": "Milk", "quantity": "1", "unit": "l"},
+        {"name": "cornstarch", "ingredient": "Cornstarch", "quantity": "60", "unit": "g"},
+        {"name": "sugar", "ingredient": "Sugar", "quantity": "130", "unit": "g"},
+        {"name": "ground cardamom", "ingredient": "Cardamom", "quantity": "1", "unit": "tsp"},
+        {"name": "rose water", "ingredient": "Rose water", "quantity": "1", "unit": "tbsp"},
+        {"name": "pistachios", "ingredient": "Pistachio", "quantity": "30", "unit": "g", "note": "finely chopped"},
+        {"name": "almonds", "ingredient": "Almond", "quantity": "20", "unit": "g", "note": "in slivers"}
+      ],
+      "steps": [
+        {"instruction": "Whisk the cornstarch with 200 ml of the cold milk until there are no lumps."},
+        {"instruction": "Bring the rest of the milk to a simmer with the sugar and cardamom, stirring now and then.", "duration_seconds": 480},
+        {"instruction": "Whisk in the cornstarch mixture and stir over low heat until the pudding bubbles and is as thick as custard.", "duration_seconds": 360},
+        {"instruction": "Take it off the heat and stir in the rose water and half of the almonds."},
+        {"instruction": "Pour it into a wide shallow dish or 6 small bowls, let the steam go and chill until set.", "duration_seconds": 10800},
+        {"instruction": "Scatter over the pistachios and the rest of the almonds and serve cold."}
+      ]
+    }
+  ]
+}

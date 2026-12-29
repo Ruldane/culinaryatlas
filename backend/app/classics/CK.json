@@ -1,0 +1,68 @@
+{
+  "country": "CK",
+  "imports": [],
+  "recipes": [
+    {
+      "title": "Rukau, creamed taro leaves",
+      "wikipedia": "Lūʻau (food)", "pictured": false,
+      "description": "Taro leaves cooked down with onion and coconut cream until dark, soft and almost sweet. A side for fish, pork and boiled taro at every island table.",
+      "servings": 6,
+      "prep_minutes": 20,
+      "cook_minutes": 75,
+      "total_minutes": 95,
+      "difficulty": "easy",
+      "countries": ["CK"],
+      "terms": [],
+      "ingredients": [
+        {"name": "young taro leaves", "ingredient": "Taro leaf", "quantity": "800", "unit": "g", "note": "stems and thick veins cut out; or spinach or Swiss chard"},
+        {"name": "water", "ingredient": "Water", "quantity": "2", "unit": "l"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1.5", "unit": "tsp"},
+        {"name": "onions", "ingredient": "Onion", "quantity": "2", "note": "finely chopped"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "2", "unit": "clove", "note": "crushed"},
+        {"name": "butter", "ingredient": "Butter", "quantity": "30", "unit": "g"},
+        {"name": "coconut cream", "ingredient": "Coconut cream", "quantity": "400", "unit": "ml"}
+      ],
+      "steps": [
+        {"instruction": "Wear gloves to cut the raw taro leaves into strips, as the juice itches."},
+        {"instruction": "Boil the leaves in the water with 1 teaspoon of the salt until they fall apart. Spinach needs only 3 minutes and chard 10.", "duration_seconds": 2700},
+        {"instruction": "Drain the leaves and press out the water with a spoon."},
+        {"instruction": "Cook the onions and garlic in the butter in a wide pot until soft.", "duration_seconds": 480},
+        {"instruction": "Add the leaves, coconut cream and the rest of the salt and simmer on low heat, stirring often, until thick and creamy. Taro leaves are ready only when they no longer sting the tongue.", "duration_seconds": 1200},
+        {"instruction": "Taste for salt and serve hot."}
+      ]
+    },
+    {
+      "title": "Eke, octopus with coconut, ginger and lime",
+      "wikipedia": "Culture of the Cook Islands", "pictured": false,
+      "description": "Octopus simmered until tender, then warmed in coconut cream with ginger, basil and lime. Octopus that was frozen turns soft faster than fresh.",
+      "servings": 4,
+      "prep_minutes": 20,
+      "cook_minutes": 85,
+      "total_minutes": 105,
+      "difficulty": "medium",
+      "countries": ["CK"],
+      "terms": [{"kind": "specialty", "name": "Stew"}],
+      "ingredients": [
+        {"name": "octopus", "ingredient": "Octopus", "quantity": "1.2", "unit": "kg", "note": "cleaned, frozen and thawed in the fridge"},
+        {"name": "bay leaf", "ingredient": "Bay leaf", "quantity": "1"},
+        {"name": "coconut oil", "ingredient": "Coconut oil", "quantity": "2", "unit": "tbsp"},
+        {"name": "onion", "ingredient": "Onion", "quantity": "1", "note": "sliced"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "4", "unit": "clove", "note": "sliced"},
+        {"name": "fresh ginger", "ingredient": "Ginger", "quantity": "2", "unit": "tbsp", "note": "cut in thin strips"},
+        {"name": "red chili", "ingredient": "Red chili", "quantity": "1", "note": "sliced"},
+        {"name": "coconut cream", "ingredient": "Coconut cream", "quantity": "400", "unit": "ml"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1", "unit": "tsp"},
+        {"name": "lime", "ingredient": "Lime", "quantity": "1"},
+        {"name": "basil", "ingredient": "Basil", "quantity": "0.5", "unit": "bunch"}
+      ],
+      "steps": [
+        {"instruction": "Put the octopus and bay leaf in a pot, cover with water, bring to a boil and simmer gently until a knife goes into the thickest part without effort.", "duration_seconds": 3600},
+        {"instruction": "Let the octopus cool a little in the water, then drain and cut it into bite-size pieces.", "duration_seconds": 600},
+        {"instruction": "Cook the onion in the coconut oil until soft, then add the garlic, ginger and chili for 1 minute.", "duration_seconds": 420},
+        {"instruction": "Add the octopus and stir for 2 minutes on high heat."},
+        {"instruction": "Pour in the coconut cream, add the salt and simmer until the sauce coats the octopus.", "duration_seconds": 600},
+        {"instruction": "Take off the heat, squeeze in the lime juice, tear in the basil and serve hot."}
+      ]
+    }
+  ]
+}

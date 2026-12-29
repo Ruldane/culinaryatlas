@@ -1,0 +1,145 @@
+{
+  "country": "JO",
+  "imports": [],
+  "recipes": [
+    {
+      "title": "Mansaf, lamb in yogurt sauce over rice",
+      "wikipedia": "Mansaf",
+      "description": "Lamb simmered in a sour yogurt sauce and served on one big platter of flatbread and yellow rice. The national dish, shared from the same plate.",
+      "servings": 8,
+      "prep_minutes": 30,
+      "cook_minutes": 150,
+      "total_minutes": 185,
+      "difficulty": "medium",
+      "countries": ["JO", "PS", "SY", "IQ", "SA"],
+      "terms": [{"kind": "specialty", "name": "Rice"}, {"kind": "specialty", "name": "Stew"}],
+      "ingredients": [
+        {"name": "lamb shoulder on the bone", "ingredient": "Lamb", "quantity": "1.8", "unit": "kg", "note": "in large pieces"},
+        {"name": "water", "ingredient": "Water", "quantity": "2", "unit": "l"},
+        {"name": "onion", "ingredient": "Onion", "quantity": "1", "note": "halved"},
+        {"name": "cardamom pods", "ingredient": "Cardamom", "quantity": "6", "note": "cracked"},
+        {"name": "bay leaves", "ingredient": "Bay leaf", "quantity": "2"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "2", "unit": "tsp"},
+        {"name": "thick sour goat or sheep yogurt", "ingredient": "Yogurt", "quantity": "1", "unit": "kg", "note": "it replaces jameed; with 250 g jameed, soak it overnight and blend it with 1 l water"},
+        {"name": "cornstarch", "ingredient": "Cornstarch", "quantity": "2", "unit": "tbsp"},
+        {"name": "egg", "ingredient": "Egg", "quantity": "1"},
+        {"name": "medium-grain rice", "ingredient": "Rice", "quantity": "500", "unit": "g"},
+        {"name": "ghee", "ingredient": "Ghee", "quantity": "80", "unit": "g"},
+        {"name": "ground turmeric", "ingredient": "Turmeric", "quantity": "1", "unit": "tsp"},
+        {"name": "blanched almonds", "ingredient": "Almond", "quantity": "80", "unit": "g"},
+        {"name": "pine nuts", "ingredient": "Pine nut", "quantity": "50", "unit": "g"},
+        {"name": "large thin flatbreads", "ingredient": "Flatbread", "quantity": "2", "note": "shrak, markook or lavash"},
+        {"name": "parsley", "ingredient": "Parsley", "quantity": "0.5", "unit": "bunch", "note": "chopped"}
+      ],
+      "steps": [
+        {"instruction": "Put the lamb, water, onion, cardamom, bay leaves and salt in a large pot, bring to a boil, skim and simmer covered until the meat is almost tender. Strain and keep the broth.", "duration_seconds": 5400},
+        {"instruction": "Whisk the yogurt, cornstarch and egg until smooth and pass through a sieve into a clean wide pot."},
+        {"instruction": "Heat the yogurt on medium heat, stirring all the time, until it thickens and starts to bubble. Whisk in 700 ml of the hot broth.", "duration_seconds": 720},
+        {"instruction": "Add the lamb and simmer gently without a lid, stirring often, until it comes off the bone. Taste for salt.", "duration_seconds": 1800},
+        {"instruction": "Meanwhile rinse the rice, stir it with 40 g of the ghee and the turmeric in a pot, add 850 ml of broth or water, cover and cook on low heat until tender.", "duration_seconds": 1080},
+        {"instruction": "Leave the rice covered off the heat. Fry the almonds and pine nuts in the rest of the ghee until golden.", "duration_seconds": 600},
+        {"instruction": "Tear the flatbreads over a large platter and wet them with a ladle of the yogurt sauce."},
+        {"instruction": "Spread the rice on top, then the lamb, more sauce, the nuts and the parsley. Serve the rest of the sauce in a bowl."}
+      ]
+    },
+    {
+      "title": "Qalayet bandora, pan of tomatoes and chili",
+      "wikipedia": "Qalayet bandora",
+      "description": "Ripe tomatoes cooked down with olive oil, garlic and green chili until thick and jammy, scooped straight from the pan with bread. Good tomatoes are the whole recipe.",
+      "servings": 4,
+      "prep_minutes": 10,
+      "cook_minutes": 30,
+      "total_minutes": 40,
+      "difficulty": "easy",
+      "countries": ["JO", "PS"],
+      "terms": [],
+      "ingredients": [
+        {"name": "ripe tomatoes", "ingredient": "Tomato", "quantity": "1", "unit": "kg"},
+        {"name": "olive oil", "ingredient": "Olive oil", "quantity": "80", "unit": "ml"},
+        {"name": "onion", "ingredient": "Onion", "quantity": "1", "note": "finely chopped"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "4", "unit": "clove", "note": "sliced"},
+        {"name": "green chilies", "ingredient": "Green chili", "quantity": "2", "note": "sliced"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1", "unit": "tsp"},
+        {"name": "pine nuts", "ingredient": "Pine nut", "quantity": "30", "unit": "g"},
+        {"name": "flatbreads", "ingredient": "Flatbread", "quantity": "4", "note": "to serve"}
+      ],
+      "steps": [
+        {"instruction": "Pour boiling water over the tomatoes, wait 1 minute, peel them and cut them into chunks."},
+        {"instruction": "Cook the onion in 60 ml of the olive oil in a wide pan until soft and clear.", "duration_seconds": 480},
+        {"instruction": "Add the garlic and chilies and stir for 1 minute, until you smell them."},
+        {"instruction": "Add the tomatoes and salt and simmer without a lid, stirring now and then, until thick and the oil shows at the edges.", "duration_seconds": 1200},
+        {"instruction": "Fry the pine nuts in the rest of the oil until golden and pour them with the oil over the tomatoes."},
+        {"instruction": "Serve hot or warm from the pan with the flatbreads."}
+      ]
+    },
+    {
+      "title": "Hummus",
+      "wikipedia": "Hummus",
+      "description": "Chickpeas blended with tahini, lemon and ice water until pale and airy, with olive oil in the hollow. Overcook the chickpeas: soft ones make it smooth.",
+      "servings": 6,
+      "prep_minutes": 15,
+      "cook_minutes": 95,
+      "total_minutes": 830,
+      "difficulty": "easy",
+      "countries": ["JO", "LB", "SY", "PS", "IL"],
+      "terms": [],
+      "ingredients": [
+        {"name": "dried chickpeas", "ingredient": "Chickpea", "quantity": "250", "unit": "g"},
+        {"name": "baking soda", "ingredient": "Baking soda", "quantity": "1", "unit": "tsp"},
+        {"name": "tahini", "ingredient": "Tahini", "quantity": "150", "unit": "g"},
+        {"name": "lemon juice", "ingredient": "Lemon", "quantity": "4", "unit": "tbsp"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "1", "unit": "clove"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1.25", "unit": "tsp"},
+        {"name": "ice water", "ingredient": "Water", "quantity": "80", "unit": "ml"},
+        {"name": "olive oil", "ingredient": "Olive oil", "quantity": "3", "unit": "tbsp"},
+        {"name": "ground cumin", "ingredient": "Cumin", "quantity": "0.5", "unit": "tsp"},
+        {"name": "pita breads", "ingredient": "Pita", "quantity": "4", "note": "to serve"}
+      ],
+      "steps": [
+        {"instruction": "Soak the chickpeas overnight in plenty of cold water with half of the baking soda. Drain and rinse.", "duration_seconds": 43200},
+        {"instruction": "Cover the chickpeas with fresh water by 5 cm, add the rest of the baking soda and boil hard, skimming the foam.", "duration_seconds": 600},
+        {"instruction": "Simmer until the chickpeas crush between two fingers without effort. Drain, and keep a spoonful for the top.", "duration_seconds": 4500},
+        {"instruction": "Blend the hot chickpeas in a food processor for 3 minutes to a thick paste."},
+        {"instruction": "Add the tahini, lemon juice, garlic and salt. With the machine running pour in the ice water and blend for 4 minutes until pale and smooth."},
+        {"instruction": "Let it cool to lukewarm, spread it on a plate and make a hollow with a spoon. Add the olive oil, cumin and whole chickpeas and serve with the pita breads. Leftovers go in the fridge."}
+      ]
+    },
+    {
+      "title": "Qatayef with walnuts",
+      "wikipedia": "Qatayef",
+      "description": "Small yeast pancakes cooked on one side, folded over sweet walnuts, baked crisp and dipped in syrup. The sweet of Ramadan evenings.",
+      "servings": 18,
+      "prep_minutes": 45,
+      "cook_minutes": 40,
+      "total_minutes": 130,
+      "difficulty": "medium",
+      "countries": ["JO", "EG", "PS", "SY", "LB"],
+      "terms": [{"kind": "specialty", "name": "Pastry"}, {"kind": "specialty", "name": "Dessert"}],
+      "ingredients": [
+        {"name": "all-purpose flour", "ingredient": "Flour", "quantity": "250", "unit": "g", "section": "For the pancakes"},
+        {"name": "fine semolina", "ingredient": "Semolina", "quantity": "60", "unit": "g", "section": "For the pancakes"},
+        {"name": "instant yeast", "ingredient": "Yeast", "quantity": "1", "unit": "tsp", "section": "For the pancakes"},
+        {"name": "baking powder", "ingredient": "Baking powder", "quantity": "1", "unit": "tsp", "section": "For the pancakes"},
+        {"name": "sugar", "ingredient": "Sugar", "quantity": "1", "unit": "tbsp", "section": "For the pancakes"},
+        {"name": "lukewarm water", "ingredient": "Water", "quantity": "500", "unit": "ml", "section": "For the pancakes"},
+        {"name": "walnuts", "ingredient": "Walnut", "quantity": "200", "unit": "g", "note": "finely chopped", "section": "For the filling"},
+        {"name": "sugar", "ingredient": "Sugar", "quantity": "3", "unit": "tbsp", "section": "For the filling"},
+        {"name": "ground cinnamon", "ingredient": "Cinnamon", "quantity": "1", "unit": "tsp", "section": "For the filling"},
+        {"name": "butter", "ingredient": "Butter", "quantity": "70", "unit": "g", "note": "melted", "section": "For the filling"},
+        {"name": "sugar", "ingredient": "Sugar", "quantity": "300", "unit": "g", "section": "For the syrup"},
+        {"name": "water", "ingredient": "Water", "quantity": "180", "unit": "ml", "section": "For the syrup"},
+        {"name": "lemon juice", "ingredient": "Lemon", "quantity": "1", "unit": "tsp", "section": "For the syrup"},
+        {"name": "orange blossom water", "ingredient": "Orange blossom water", "quantity": "1", "unit": "tbsp", "section": "For the syrup"}
+      ],
+      "steps": [
+        {"instruction": "Blend the flour, semolina, yeast, baking powder, sugar and lukewarm water to a thin batter. Cover and leave until bubbly.", "duration_seconds": 2700},
+        {"instruction": "Boil the sugar, water and lemon juice of the syrup until slightly thick. Stir in the orange blossom water and let it cool.", "duration_seconds": 600},
+        {"instruction": "Heat a non-stick pan on medium heat without fat. Pour in small rounds of batter, 10 cm wide, and cook on one side only, until the top is full of holes and dry, about 2 minutes."},
+        {"instruction": "Lay the pancakes on a cloth, cooked side down, and cover them so they stay soft."},
+        {"instruction": "Mix the walnuts, sugar and cinnamon. Put a spoonful on the bubbly side of each pancake, fold it in half and pinch the edge firmly closed."},
+        {"instruction": "Brush with the melted butter on both sides and bake at 200 °C, turning once, until golden and crisp.", "duration_seconds": 1080},
+        {"instruction": "Dip the hot qatayef in the cool syrup for a few seconds and serve the same day."}
+      ]
+    }
+  ]
+}

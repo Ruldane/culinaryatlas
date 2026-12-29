@@ -1,0 +1,33 @@
+{
+  "country": "VA",
+  "imports": [],
+  "recipes": [
+    {
+      "title": "Fettuccine alla papalina",
+      "wikipedia": "National dish", "pictured": false,
+      "description": "Egg pasta in a soft sauce of cream, egg yolk, ham and Parmesan. The name means \"in the pope's style\", and it is quoted as the unofficial national dish of Vatican City.",
+      "servings": 4, "prep_minutes": 10, "cook_minutes": 20, "total_minutes": 30,
+      "difficulty": "easy",
+      "countries": ["VA", "IT"],
+      "terms": [{"kind": "specialty", "name": "Noodles"}],
+      "ingredients": [
+        {"name": "fresh egg fettuccine", "ingredient": "Fettuccine", "quantity": "400", "unit": "g", "note": "or 320 g dried"},
+        {"name": "butter", "ingredient": "Butter", "quantity": "50", "unit": "g"},
+        {"name": "small onion", "ingredient": "Onion", "quantity": "1", "note": "finely chopped"},
+        {"name": "cooked ham", "ingredient": "Ham", "quantity": "150", "unit": "g", "note": "in thin strips, or prosciutto"},
+        {"name": "egg yolks", "ingredient": "Egg", "quantity": "3"},
+        {"name": "whipping cream", "ingredient": "Cream", "quantity": "150", "unit": "ml"},
+        {"name": "Parmesan cheese", "ingredient": "Parmesan", "quantity": "80", "unit": "g", "note": "grated"},
+        {"name": "black pepper", "ingredient": "Black pepper", "quantity": "0.5", "unit": "tsp"}
+      ],
+      "steps": [
+        {"instruction": "Melt the butter in a wide pan over low heat and soften the onion without browning it.", "duration_seconds": 480},
+        {"instruction": "Add the ham and warm it through.", "duration_seconds": 180},
+        {"instruction": "Whisk the egg yolks with the cream, the Parmesan and the pepper."},
+        {"instruction": "Boil the fettuccine in salted water until just tender. Keep a cup of the cooking water and drain the pasta.", "duration_seconds": 240},
+        {"instruction": "Toss the pasta with the ham and onion. Pour in the egg cream and turn everything over very low heat for 2 minutes, until the sauce steams, thickens and coats the pasta, but does not scramble."},
+        {"instruction": "Loosen with a little of the cooking water and serve at once."}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "country": "NA",
+  "imports": [],
+  "recipes": [
+    {
+      "title": "Kapana, street-grilled beef with tomato salsa",
+      "wikipedia": "Kapana (grilled meat)",
+      "description": "Strips of beef grilled over open fire and eaten hot off the grate with chile salt and a raw tomato and onion salsa. The meat stalls of Katutura in Windhoek are famous for it.",
+      "servings": 4, "prep_minutes": 25, "cook_minutes": 12, "total_minutes": 37,
+      "difficulty": "easy",
+      "countries": ["NA"],
+      "terms": [{"kind": "region", "name": "Windhoek", "country": "NA"}, {"kind": "specialty", "name": "Grill"}],
+      "ingredients": [
+        {"name": "beef rump", "ingredient": "Beef", "quantity": "800", "unit": "g", "note": "with some fat, in long strips 2 cm thick", "section": "For the beef"},
+        {"name": "vegetable oil", "ingredient": "Vegetable oil", "quantity": "1", "unit": "tbsp", "section": "For the beef"},
+        {"name": "coarse salt", "ingredient": "Salt", "quantity": "2", "unit": "tsp", "section": "For the beef"},
+        {"name": "ground chile", "ingredient": "Chile powder", "quantity": "1", "unit": "tsp", "section": "For the beef"},
+        {"name": "paprika", "ingredient": "Paprika", "quantity": "1", "unit": "tsp", "section": "For the beef"},
+        {"name": "tomatoes", "ingredient": "Tomato", "quantity": "4", "note": "finely diced", "section": "For the salsa"},
+        {"name": "onion", "ingredient": "Onion", "quantity": "1", "note": "finely diced", "section": "For the salsa"},
+        {"name": "green chile", "ingredient": "Chile pepper", "quantity": "1", "note": "chopped", "section": "For the salsa"},
+        {"name": "lemon", "ingredient": "Lemon", "quantity": "1", "note": "juiced", "section": "For the salsa"}
+      ],
+      "steps": [
+        {"instruction": "Mix the coarse salt, ground chile and paprika for dipping."},
+        {"instruction": "Mix the tomatoes, onion, green chile and lemon juice with a pinch of the chile salt."},
+        {"instruction": "Light a wood or charcoal fire and let it burn down to very hot coals, or heat a grill pan until it smokes."},
+        {"instruction": "Rub the beef with the vegetable oil and grill it, turning often, until charred at the edges and at least 63 °C in the center.", "duration_seconds": 480},
+        {"instruction": "Cut the strips into bite-size pieces with a clean knife on a clean board. Put any piece that is still too red back on the fire."},
+        {"instruction": "Eat at once, dipping the beef in the chile salt and then in the salsa."}
+      ]
+    },
+    {
+      "title": "Vetkoek, fried bread",
+      "wikipedia": "Vetkoek",
+      "description": "Yeast dough fried into golden balls, crisp outside and fluffy inside, split and filled with jam, cheese or curried meat. Oil that is not too hot lets the middle cook through.",
+      "servings": 6, "prep_minutes": 25, "cook_minutes": 25, "total_minutes": 110,
+      "difficulty": "medium",
+      "countries": ["NA", "ZA", "BW", "ZW"],
+      "terms": [{"kind": "specialty", "name": "Bread"}, {"kind": "specialty", "name": "Fritter"}],
+      "ingredients": [
+        {"name": "all-purpose flour", "ingredient": "Flour", "quantity": "500", "unit": "g"},
+        {"name": "instant yeast", "ingredient": "Yeast", "quantity": "7", "unit": "g"},
+        {"name": "sugar", "ingredient": "Sugar", "quantity": "2", "unit": "tbsp"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1.5", "unit": "tsp"},
+        {"name": "lukewarm water", "ingredient": "Water", "quantity": "330", "unit": "ml"},
+        {"name": "vegetable oil", "ingredient": "Vegetable oil", "quantity": "1", "unit": "l", "note": "for frying"}
+      ],
+      "steps": [
+        {"instruction": "Mix the flour, yeast, sugar and salt. Add the lukewarm water and knead for 8 minutes to a soft, slightly sticky dough."},
+        {"instruction": "Cover and let the dough rise in a warm place until doubled.", "duration_seconds": 3600},
+        {"instruction": "With oiled hands, shape 12 balls and flatten them a little."},
+        {"instruction": "Heat the vegetable oil to 170 °C in a deep pot filled no more than halfway."},
+        {"instruction": "Fry 3 or 4 at a time, turning them once, until deep golden, about 6 minutes for each batch.", "duration_seconds": 1440},
+        {"instruction": "Drain on a rack. Break one open: there should be no raw dough inside."},
+        {"instruction": "Split them while warm and fill them as you like."}
+      ]
+    },
+    {
+      "title": "Braaibroodjie, grilled cheese, tomato and onion sandwich",
+      "wikipedia": "Braaibroodjie",
+      "description": "Buttered bread with cheese, tomato, onion and chutney, toasted slowly over the last coals of a barbecue. Butter goes on the outside, so the bread turns crisp and does not stick.",
+      "servings": 4, "prep_minutes": 15, "cook_minutes": 10, "total_minutes": 25,
+      "difficulty": "easy",
+      "countries": ["NA", "ZA"],
+      "terms": [{"kind": "specialty", "name": "Grill"}],
+      "ingredients": [
+        {"name": "white bread", "ingredient": "Bread", "quantity": "8", "unit": "slice"},
+        {"name": "soft butter", "ingredient": "Butter", "quantity": "60", "unit": "g"},
+        {"name": "fruit chutney", "ingredient": "Chutney", "quantity": "4", "unit": "tbsp"},
+        {"name": "cheddar cheese", "ingredient": "Cheddar cheese", "quantity": "200", "unit": "g", "note": "grated"},
+        {"name": "tomatoes", "ingredient": "Tomato", "quantity": "2", "note": "thinly sliced"},
+        {"name": "onion", "ingredient": "Onion", "quantity": "1", "note": "cut into thin rings"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "0.25", "unit": "tsp"},
+        {"name": "ground black pepper", "ingredient": "Black pepper", "quantity": "0.25", "unit": "tsp"}
+      ],
+      "steps": [
+        {"instruction": "Butter one side of each slice of bread. Turn 4 slices butter side down and spread them with the chutney."},
+        {"instruction": "Cover with half of the cheddar cheese, then the tomatoes and the onion. Season with the salt and black pepper and add the rest of the cheese."},
+        {"instruction": "Close with the other slices, butter side up, and press gently."},
+        {"instruction": "Close the sandwiches in a hinged grill basket and toast them over low coals, turning often, until the bread is golden and the cheese has melted. A pan on low heat works too.", "duration_seconds": 540},
+        {"instruction": "Cut in half and eat at once."}
+      ]
+    }
+  ]
+}

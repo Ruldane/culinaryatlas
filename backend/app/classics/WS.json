@@ -1,0 +1,98 @@
+{
+  "country": "WS",
+  "imports": [],
+  "recipes": [
+    {
+      "title": "Palusami, taro leaves with coconut cream",
+      "wikipedia": "Lūʻau (food)", "pictured": false,
+      "description": "Parcels of taro leaves around coconut cream, onion and corned beef, steamed in the oven until they melt. Very rich: serve it with plain taro or rice.",
+      "servings": 6,
+      "prep_minutes": 30,
+      "cook_minutes": 90,
+      "total_minutes": 125,
+      "difficulty": "easy",
+      "countries": ["WS", "AS", "FJ", "TV"],
+      "terms": [],
+      "ingredients": [
+        {"name": "young taro leaves", "ingredient": "Taro leaf", "quantity": "24", "note": "stems and thick veins cut out; or 800 g Swiss chard or spinach"},
+        {"name": "thick coconut cream", "ingredient": "Coconut cream", "quantity": "400", "unit": "ml"},
+        {"name": "onions", "ingredient": "Onion", "quantity": "2", "note": "finely chopped"},
+        {"name": "corned beef", "ingredient": "Corned beef", "quantity": "1", "unit": "can", "note": "about 340 g; leave it out for a meatless dish"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "0.5", "unit": "tsp"},
+        {"name": "lime", "ingredient": "Lime", "quantity": "1", "note": "in wedges"}
+      ],
+      "steps": [
+        {"instruction": "Heat the oven to 180 °C. Handle raw taro leaves with gloves, as their juice itches."},
+        {"instruction": "Mix the coconut cream, onions, corned beef and salt."},
+        {"instruction": "Stack 4 leaves on a square of foil, the largest at the bottom, and hold them like a bowl."},
+        {"instruction": "Spoon a sixth of the filling into the middle, fold the leaves over it and close the foil tightly. Make 6 parcels."},
+        {"instruction": "Bake on a tray until the leaves are dark, very soft and fall apart. Taro leaves must be fully cooked, or they sting the throat. Chard needs only 40 minutes.", "duration_seconds": 5400},
+        {"instruction": "Leave the parcels closed for a moment, open them with care and serve with the lime.", "duration_seconds": 300}
+      ]
+    },
+    {
+      "title": "Sapasui, glass noodles with beef and soy",
+      "wikipedia": "Culture of Samoa", "pictured": false,
+      "description": "The Samoan chop suey: glass noodles that soak up a dark, gingery soy broth with beef and vegetables. It should be moist and sticky, never dry.",
+      "servings": 6,
+      "prep_minutes": 25,
+      "cook_minutes": 30,
+      "total_minutes": 55,
+      "difficulty": "easy",
+      "countries": ["WS", "AS"],
+      "terms": [{"kind": "specialty", "name": "Noodles"}],
+      "ingredients": [
+        {"name": "mung bean vermicelli", "ingredient": "Glass noodles", "quantity": "250", "unit": "g"},
+        {"name": "beef sirloin", "ingredient": "Beef", "quantity": "500", "unit": "g", "note": "in thin strips"},
+        {"name": "vegetable oil", "ingredient": "Vegetable oil", "quantity": "3", "unit": "tbsp"},
+        {"name": "onion", "ingredient": "Onion", "quantity": "1", "note": "sliced"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "5", "unit": "clove", "note": "crushed"},
+        {"name": "fresh ginger", "ingredient": "Ginger", "quantity": "2", "unit": "tbsp", "note": "grated"},
+        {"name": "soy sauce", "ingredient": "Soy sauce", "quantity": "100", "unit": "ml"},
+        {"name": "beef stock", "ingredient": "Beef stock", "quantity": "500", "unit": "ml", "note": "low in salt"},
+        {"name": "carrots", "ingredient": "Carrot", "quantity": "2", "note": "in thin strips"},
+        {"name": "cabbage", "ingredient": "Cabbage", "quantity": "300", "unit": "g", "note": "shredded"},
+        {"name": "peas", "ingredient": "Pea", "quantity": "100", "unit": "g", "note": "frozen"},
+        {"name": "scallions", "ingredient": "Scallion", "quantity": "3", "note": "sliced"},
+        {"name": "black pepper", "ingredient": "Black pepper", "quantity": "0.5", "unit": "tsp"}
+      ],
+      "steps": [
+        {"instruction": "Soak the vermicelli in hot water until soft. Drain and cut it a few times with scissors.", "duration_seconds": 900},
+        {"instruction": "Heat 2 tablespoons of the oil in a wok or wide pot and brown the beef on high heat in two batches. Take it out."},
+        {"instruction": "Cook the onion in the rest of the oil until soft, then add the garlic and ginger for 1 minute.", "duration_seconds": 300},
+        {"instruction": "Add the soy sauce, stock and carrots and boil.", "duration_seconds": 300},
+        {"instruction": "Add the cabbage and peas and cook until just tender.", "duration_seconds": 180},
+        {"instruction": "Add the vermicelli, beef and pepper and toss on medium heat until the noodles are brown and have drunk most of the broth.", "duration_seconds": 360},
+        {"instruction": "Scatter the scallions on top and serve hot."}
+      ]
+    },
+    {
+      "title": "Koko alaisa, cocoa rice",
+      "wikipedia": "Culture of Samoa", "pictured": false,
+      "description": "Soft rice in thick, dark cocoa with coconut milk and orange peel, for breakfast or a cold evening. Samoan cocoa paste is strong, so sweeten to taste.",
+      "servings": 6,
+      "prep_minutes": 5,
+      "cook_minutes": 40,
+      "total_minutes": 45,
+      "difficulty": "easy",
+      "countries": ["WS", "AS"],
+      "terms": [{"kind": "specialty", "name": "Porridge"}, {"kind": "specialty", "name": "Dessert"}],
+      "ingredients": [
+        {"name": "short-grain rice", "ingredient": "Short-grain rice", "quantity": "200", "unit": "g"},
+        {"name": "water", "ingredient": "Water", "quantity": "1.3", "unit": "l"},
+        {"name": "koko Samoa", "ingredient": "Cocoa paste", "quantity": "100", "unit": "g", "note": "grated; or dark chocolate with 85 percent cocoa or more"},
+        {"name": "sugar", "ingredient": "Sugar", "quantity": "100", "unit": "g"},
+        {"name": "strips of orange peel", "ingredient": "Orange", "quantity": "2"},
+        {"name": "coconut milk", "ingredient": "Coconut milk", "quantity": "400", "unit": "ml"},
+        {"name": "salt", "ingredient": "Salt", "text": "1 pinch"}
+      ],
+      "steps": [
+        {"instruction": "Rinse the rice and put it in a heavy pot with the water, orange peel and salt."},
+        {"instruction": "Bring to a boil and simmer on low heat, stirring now and then, until the rice is very soft.", "duration_seconds": 1500},
+        {"instruction": "Stir in the koko Samoa and sugar until they melt."},
+        {"instruction": "Add the coconut milk and simmer gently, stirring, until thick and glossy. It gets thicker as it cools.", "duration_seconds": 600},
+        {"instruction": "Take out the orange peel and serve warm in bowls."}
+      ]
+    }
+  ]
+}

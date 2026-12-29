@@ -1,0 +1,135 @@
+{
+  "country": "NI",
+  "imports": [],
+  "recipes": [
+    {
+      "title": "Nacatamal",
+      "wikipedia": "Nacatamal",
+      "description": "The big weekend tamal of Nicaragua: corn dough with sour orange, wrapped around pork, rice, potato and tomato in a banana leaf. Make many at once; they freeze well after cooking.",
+      "servings": 8, "prep_minutes": 80, "cook_minutes": 240, "total_minutes": 440,
+      "difficulty": "hard",
+      "countries": ["NI"],
+      "terms": [{"kind": "specialty", "name": "Dumpling"}],
+      "ingredients": [
+        {"name": "pork shoulder", "ingredient": "Pork", "quantity": "1", "unit": "kg", "note": "in 8 equal pieces, plus trimmings", "section": "For the filling"},
+        {"name": "sour orange juice", "ingredient": "Orange", "quantity": "150", "unit": "ml", "note": "or half orange juice, half lime juice", "section": "For the filling"},
+        {"name": "achiote paste", "ingredient": "Achiote paste", "quantity": "2", "unit": "tbsp", "section": "For the filling"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "5", "unit": "clove", "note": "crushed", "section": "For the filling"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "4", "unit": "tsp", "section": "For the filling"},
+        {"name": "long-grain rice", "ingredient": "Rice", "quantity": "150", "unit": "g", "section": "For the filling"},
+        {"name": "potatoes", "ingredient": "Potato", "quantity": "2", "note": "in 1 cm slices", "section": "For the filling"},
+        {"name": "tomatoes", "ingredient": "Tomato", "quantity": "2", "note": "sliced", "section": "For the filling"},
+        {"name": "onion", "ingredient": "Onion", "quantity": "1", "note": "in rings", "section": "For the filling"},
+        {"name": "green bell pepper", "ingredient": "Bell pepper", "quantity": "1", "note": "in rings", "section": "For the filling"},
+        {"name": "fresh mint", "ingredient": "Mint", "quantity": "8", "unit": "sprig", "section": "For the filling"},
+        {"name": "masa harina", "ingredient": "Masa harina", "quantity": "700", "unit": "g", "section": "For the dough"},
+        {"name": "lard", "ingredient": "Lard", "quantity": "200", "unit": "g", "note": "soft; or butter", "section": "For the dough"},
+        {"name": "pork or chicken stock", "ingredient": "Chicken stock", "quantity": "1.2", "unit": "l", "note": "warm", "section": "For the dough"},
+        {"name": "banana leaves", "ingredient": "Banana leaf", "text": "8 pieces of 30 by 40 cm, passed over a flame, or baking paper", "section": "For wrapping"}
+      ],
+      "steps": [
+        {"instruction": "Mix the pork with 100 ml of the orange juice, the achiote paste, garlic and 2 teaspoons of the salt. Leave it in the fridge. Soak the rice in cold water at the same time.", "duration_seconds": 7200},
+        {"instruction": "Beat the masa harina with the lard, the stock, the rest of the orange juice and 2 teaspoons of salt. Cook it in a wide pot over medium heat, stirring, until it is thick and shiny.", "duration_seconds": 900},
+        {"instruction": "Lay each banana leaf on a sheet of foil, shiny side up. Put a large scoop of dough in the middle and press a hollow in it."},
+        {"instruction": "Drain the rice. Fill each hollow with a piece of pork, a spoon of rice, and slices of potato, tomato, onion and bell pepper. Finish with a sprig of mint and a spoon of the marinade."},
+        {"instruction": "Bring the long sides of the leaf together, fold them down tight, fold in the ends, and close the foil around it. Tie the parcels with string."},
+        {"instruction": "Stand them in a large pot on a rack. Add 5 cm of water, cover, and steam over low heat. Add boiling water every 40 minutes so that the pot never runs dry.", "duration_seconds": 14400},
+        {"instruction": "Open one to check: the pork must fall apart, the rice must be soft and the dough must leave the leaf. Rest for 15 minutes before serving.", "duration_seconds": 900}
+      ]
+    },
+    {
+      "title": "Vigorón",
+      "wikipedia": "Vigorón",
+      "description": "A street plate from Granada: boiled cassava, sour cabbage and tomato salad, and crackling pork, served on a banana leaf and eaten by hand. The salad juice is the dressing for everything.",
+      "servings": 4, "prep_minutes": 30, "cook_minutes": 40, "total_minutes": 70,
+      "difficulty": "easy",
+      "countries": ["NI"],
+      "terms": [{"kind": "specialty", "name": "Salad"}],
+      "ingredients": [
+        {"name": "cassava", "ingredient": "Cassava", "quantity": "1", "unit": "kg", "note": "or 800 g of frozen peeled cassava"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "2.5", "unit": "tsp"},
+        {"name": "white cabbage", "ingredient": "Cabbage", "quantity": "400", "unit": "g", "note": "finely shredded"},
+        {"name": "tomatoes", "ingredient": "Tomato", "quantity": "3", "note": "diced"},
+        {"name": "onion", "ingredient": "Onion", "quantity": "1", "note": "finely sliced"},
+        {"name": "jalapeño chili", "ingredient": "Jalapeño", "quantity": "1", "note": "minced"},
+        {"name": "white vinegar", "ingredient": "Vinegar", "quantity": "80", "unit": "ml"},
+        {"name": "lime", "ingredient": "Lime", "quantity": "1", "note": "juiced"},
+        {"name": "pork crackling", "ingredient": "Pork rinds", "quantity": "150", "unit": "g", "note": "ready-made chicharrón"},
+        {"name": "banana leaves", "ingredient": "Banana leaf", "text": "4 pieces of banana leaf to line the plates, if you like"}
+      ],
+      "steps": [
+        {"instruction": "Slit the bark of the cassava, peel it with the pink layer below it, and cut it into pieces of 8 cm."},
+        {"instruction": "Cover it with cold water, add 1.5 teaspoons of the salt, and boil until it splits and a knife goes through without any resistance.", "duration_seconds": 1800},
+        {"instruction": "Mix the cabbage, tomatoes, onion and jalapeño with the vinegar, lime juice and 1 teaspoon of salt. Squeeze it a few times with your hands and let it stand for 20 minutes.", "duration_seconds": 1200},
+        {"instruction": "Drain the cassava, open the pieces and pull out the woody core."},
+        {"instruction": "Line the plates with banana leaves. Put the hot cassava on them, then the pork crackling, broken in pieces."},
+        {"instruction": "Cover with the salad and all its juice and eat at once, while the crackling is crisp."}
+      ]
+    },
+    {
+      "title": "Indio viejo",
+      "wikipedia": "Indio viejo",
+      "description": "Shredded beef in a thick, brick-red corn stew with sour orange and fresh mint, a very old dish of the Nicarao people. Stir until the corn no longer tastes of flour.",
+      "servings": 6, "prep_minutes": 35, "cook_minutes": 130, "total_minutes": 165,
+      "difficulty": "medium",
+      "countries": ["NI"],
+      "terms": [{"kind": "specialty", "name": "Stew"}, {"kind": "specialty", "name": "Porridge"}],
+      "ingredients": [
+        {"name": "beef brisket or skirt", "ingredient": "Beef", "quantity": "900", "unit": "g", "note": "in 3 pieces"},
+        {"name": "onions", "ingredient": "Onion", "quantity": "2"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "5", "unit": "clove"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "2.5", "unit": "tsp"},
+        {"name": "masa harina", "ingredient": "Masa harina", "quantity": "200", "unit": "g"},
+        {"name": "achiote paste", "ingredient": "Achiote paste", "quantity": "1.5", "unit": "tbsp"},
+        {"name": "sour orange juice", "ingredient": "Orange", "quantity": "120", "unit": "ml", "note": "or half orange juice, half lime juice"},
+        {"name": "lard or oil", "ingredient": "Lard", "quantity": "3", "unit": "tbsp"},
+        {"name": "green bell pepper", "ingredient": "Bell pepper", "quantity": "1", "note": "finely chopped"},
+        {"name": "tomatoes", "ingredient": "Tomato", "quantity": "3", "note": "chopped"},
+        {"name": "fresh mint", "ingredient": "Mint", "quantity": "1", "unit": "bunch", "note": "leaves chopped"}
+      ],
+      "steps": [
+        {"instruction": "Put the beef in a pot with 1 onion, 2 cloves of garlic, 2 teaspoons of the salt and 2.2 liters of water. Simmer until it shreds easily.", "duration_seconds": 5700},
+        {"instruction": "Lift out the beef and shred it finely. Strain the broth; you need about 1.5 liters."},
+        {"instruction": "Whisk the masa harina and achiote paste into 700 ml of the broth, warm but not hot, until there are no lumps."},
+        {"instruction": "Chop the other onion and the rest of the garlic. Fry them in the lard with the bell pepper until soft, then add the tomatoes and cook for 5 minutes.", "duration_seconds": 600},
+        {"instruction": "Add the shredded beef and fry it for 5 minutes. Pour in the corn mixture and 600 ml more broth.", "duration_seconds": 300},
+        {"instruction": "Simmer over low heat, stirring all the time, until thick like a loose polenta. Thin it with the last of the broth if you need to.", "duration_seconds": 1200},
+        {"instruction": "Stir in the orange juice, most of the mint and the last half teaspoon of salt. Cook for 2 minutes and serve with the rest of the mint on top.", "duration_seconds": 120}
+      ]
+    },
+    {
+      "title": "Pastel de tres leches",
+      "wikipedia": "Tres leches cake",
+      "description": "A light sponge that drinks three kinds of milk and stays airy under whipped cream. Pour the milk on slowly and chill the cake well: it must be cold to the center.",
+      "servings": 12, "prep_minutes": 35, "cook_minutes": 30, "total_minutes": 305,
+      "difficulty": "medium",
+      "countries": ["NI", "MX"],
+      "terms": [{"kind": "specialty", "name": "Dessert"}],
+      "ingredients": [
+        {"name": "eggs", "ingredient": "Egg", "quantity": "5", "note": "separated"},
+        {"name": "sugar", "ingredient": "Sugar", "quantity": "200", "unit": "g"},
+        {"name": "vanilla extract", "ingredient": "Vanilla", "quantity": "2", "unit": "tsp"},
+        {"name": "whole milk", "ingredient": "Milk", "quantity": "80", "unit": "ml"},
+        {"name": "plain flour", "ingredient": "Flour", "quantity": "150", "unit": "g"},
+        {"name": "baking powder", "ingredient": "Baking powder", "quantity": "1.5", "unit": "tsp"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "0.25", "unit": "tsp"},
+        {"name": "butter", "ingredient": "Butter", "text": "A little butter for the dish"},
+        {"name": "evaporated milk", "ingredient": "Evaporated milk", "quantity": "350", "unit": "ml"},
+        {"name": "sweetened condensed milk", "ingredient": "Condensed milk", "quantity": "390", "unit": "g", "note": "one can"},
+        {"name": "cream", "ingredient": "Cream", "quantity": "500", "unit": "ml", "note": "cold, at least 30% fat"},
+        {"name": "icing sugar", "ingredient": "Icing sugar", "quantity": "2", "unit": "tbsp"},
+        {"name": "ground cinnamon", "ingredient": "Cinnamon", "quantity": "0.5", "unit": "tsp"}
+      ],
+      "steps": [
+        {"instruction": "Heat the oven to 175 °C and butter a dish of 23 by 33 cm."},
+        {"instruction": "Whisk the egg yolks with 150 g of the sugar until pale and thick. Stir in the vanilla and whole milk."},
+        {"instruction": "Whisk the egg whites to soft peaks, add the other 50 g of sugar, and whisk until glossy."},
+        {"instruction": "Mix the flour, baking powder and salt and fold them into the yolks. Fold in the egg whites in three parts, keeping the air in."},
+        {"instruction": "Spread the batter in the dish and bake until golden, when a skewer comes out clean. Cool for 30 minutes.", "duration_seconds": 1560},
+        {"instruction": "Mix the evaporated milk, condensed milk and 150 ml of the cream. Prick the cake all over with a fork and pour the milk over it slowly, edges first."},
+        {"instruction": "Cover and chill in the fridge until all the milk is absorbed.", "duration_seconds": 10800},
+        {"instruction": "Whip the rest of the cream with the icing sugar, spread it on the cake, and dust with the cinnamon. Keep it in the fridge."}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,135 @@
+{
+  "country": "UY",
+  "imports": [],
+  "recipes": [
+    {
+      "title": "Chivito, steak sandwich with ham, bacon and egg",
+      "wikipedia": "Chivito (sandwich)",
+      "description": "The national sandwich of Uruguay: thin steak with ham, bacon, melted mozzarella, egg, tomato and olives in a soft roll. Have everything sliced before the steak goes in the pan.",
+      "servings": 4, "prep_minutes": 25, "cook_minutes": 20, "total_minutes": 45,
+      "difficulty": "easy",
+      "countries": ["UY"],
+      "terms": [],
+      "ingredients": [
+        {"name": "beef sirloin steaks", "ingredient": "Beef", "quantity": "4", "note": "about 120 g each, pounded 1 cm thin"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "0.5", "unit": "tsp"},
+        {"name": "black pepper", "ingredient": "Black pepper", "quantity": "0.25", "unit": "tsp"},
+        {"name": "bacon", "ingredient": "Bacon", "quantity": "8", "unit": "slice"},
+        {"name": "olive oil", "ingredient": "Olive oil", "quantity": "2", "unit": "tbsp"},
+        {"name": "cooked ham", "ingredient": "Ham", "quantity": "4", "unit": "slice"},
+        {"name": "mozzarella", "ingredient": "Mozzarella", "quantity": "200", "unit": "g", "note": "sliced"},
+        {"name": "eggs", "ingredient": "Egg", "quantity": "4"},
+        {"name": "soft round rolls", "ingredient": "Bread", "quantity": "4", "note": "large, split"},
+        {"name": "mayonnaise", "ingredient": "Mayonnaise", "quantity": "5", "unit": "tbsp"},
+        {"name": "lettuce leaves", "ingredient": "Lettuce", "quantity": "4"},
+        {"name": "tomatoes", "ingredient": "Tomato", "quantity": "2", "note": "sliced"},
+        {"name": "roasted red pepper", "ingredient": "Bell pepper", "quantity": "1", "note": "from a jar, in strips"},
+        {"name": "green olives", "ingredient": "Olive", "quantity": "12", "note": "pitted and sliced"}
+      ],
+      "steps": [
+        {"instruction": "Fry the bacon in a wide pan until crisp and set it aside.", "duration_seconds": 360},
+        {"instruction": "Toast the cut sides of the rolls in the bacon fat and spread them with the mayonnaise."},
+        {"instruction": "Season the steaks with the salt and pepper. Heat the pan well with half of the olive oil and sear the steaks on the first side.", "duration_seconds": 120},
+        {"instruction": "Turn the steaks and lay the cooked ham and mozzarella on top. Cover the pan until the cheese melts and the meat reads 63 °C.", "duration_seconds": 120},
+        {"instruction": "Fry the eggs in the rest of the olive oil until the whites are set and the yolks have thickened.", "duration_seconds": 240},
+        {"instruction": "Fill the rolls with the lettuce, tomatoes, steak, bacon, egg, red pepper and olives. Press gently and pin with a toothpick."}
+      ]
+    },
+    {
+      "title": "Torta pascualina, chard and egg pie",
+      "wikipedia": "Uruguayan cuisine",
+      "pictured": false,
+      "description": "A tall pie of chard and ricotta with whole eggs baked inside, brought by Italian families and now sold in every bakery. Squeeze the chard until no more water comes out.",
+      "servings": 8, "prep_minutes": 50, "cook_minutes": 75, "total_minutes": 165,
+      "difficulty": "medium",
+      "countries": ["UY", "AR"],
+      "terms": [{"kind": "specialty", "name": "Pie"}],
+      "ingredients": [
+        {"name": "wheat flour", "ingredient": "Flour", "quantity": "400", "unit": "g", "section": "For the dough"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1", "unit": "tsp", "section": "For the dough"},
+        {"name": "olive oil", "ingredient": "Olive oil", "quantity": "70", "unit": "ml", "section": "For the dough"},
+        {"name": "warm water", "ingredient": "Water", "quantity": "180", "unit": "ml", "section": "For the dough"},
+        {"name": "chard", "ingredient": "Chard", "quantity": "1.2", "unit": "kg", "note": "or spinach", "section": "For the filling"},
+        {"name": "olive oil", "ingredient": "Olive oil", "quantity": "2", "unit": "tbsp", "section": "For the filling"},
+        {"name": "onions", "ingredient": "Onion", "quantity": "2", "note": "chopped", "section": "For the filling"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "2", "unit": "clove", "note": "chopped", "section": "For the filling"},
+        {"name": "ricotta", "ingredient": "Ricotta", "quantity": "350", "unit": "g", "note": "drained", "section": "For the filling"},
+        {"name": "Parmesan", "ingredient": "Parmesan", "quantity": "80", "unit": "g", "note": "grated", "section": "For the filling"},
+        {"name": "eggs", "ingredient": "Egg", "quantity": "8", "section": "For the filling"},
+        {"name": "ground nutmeg", "ingredient": "Nutmeg", "quantity": "0.25", "unit": "tsp", "section": "For the filling"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1", "unit": "tsp", "section": "For the filling"},
+        {"name": "black pepper", "ingredient": "Black pepper", "quantity": "0.5", "unit": "tsp", "section": "For the filling"}
+      ],
+      "steps": [
+        {"instruction": "Mix the flour, salt, olive oil and warm water to a dough and knead it until smooth. Cover and let it rest.", "duration_seconds": 2400},
+        {"instruction": "Boil the chard until limp, cool it under cold water, squeeze it very dry and chop it.", "duration_seconds": 240},
+        {"instruction": "Soften the onions and garlic in the 2 tablespoons of oil. Let them cool a little and mix with the chard, ricotta, Parmesan, 2 of the eggs, the nutmeg, salt and pepper.", "duration_seconds": 600},
+        {"instruction": "Heat the oven to 190 °C. Oil a deep 24 cm cake tin. Roll two thirds of the dough thin and line the tin, with some hanging over the edge."},
+        {"instruction": "Spread the filling in it and press 5 hollows with a spoon. Break one egg into each hollow."},
+        {"instruction": "Roll out the rest of the dough, lay it on top and fold the edges in. Beat the last egg and brush the pie with it. Prick the lid a few times, away from the whole eggs."},
+        {"instruction": "Bake until deep golden, with the eggs inside fully set.", "duration_seconds": 3300},
+        {"instruction": "Let it stand before you cut it. It is just as good cold.", "duration_seconds": 1200}
+      ]
+    },
+    {
+      "title": "Tortas fritas, fried bread for rainy days",
+      "wikipedia": "Sopaipilla",
+      "pictured": false,
+      "description": "Flat rounds of fried dough with a small hole in the middle, eaten with mate when it rains. Roll them thin and keep the fat hot, so that they puff and do not turn greasy.",
+      "servings": 6, "prep_minutes": 25, "cook_minutes": 25, "total_minutes": 80,
+      "difficulty": "easy",
+      "countries": ["UY", "AR", "PY"],
+      "terms": [{"kind": "specialty", "name": "Fritter"}, {"kind": "specialty", "name": "Bread"}],
+      "ingredients": [
+        {"name": "wheat flour", "ingredient": "Flour", "quantity": "500", "unit": "g"},
+        {"name": "baking powder", "ingredient": "Baking powder", "quantity": "2", "unit": "tsp"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1.5", "unit": "tsp"},
+        {"name": "beef dripping", "ingredient": "Beef fat", "quantity": "50", "unit": "g", "note": "melted, or lard or butter"},
+        {"name": "warm water", "ingredient": "Water", "quantity": "260", "unit": "ml"},
+        {"name": "sunflower oil", "ingredient": "Sunflower oil", "quantity": "1", "unit": "l", "note": "for frying, or beef dripping"},
+        {"name": "sugar", "ingredient": "Sugar", "quantity": "3", "unit": "tbsp", "note": "to sprinkle"}
+      ],
+      "steps": [
+        {"instruction": "Mix the flour, baking powder and salt. Add the melted dripping and the warm water and knead until smooth and soft.", "duration_seconds": 300},
+        {"instruction": "Cover the dough and let it rest, so that it rolls out easily.", "duration_seconds": 1800},
+        {"instruction": "Divide it into 14 balls. Roll each one to a round 4 mm thick and cut a small hole in the center with your finger or a bottle cap."},
+        {"instruction": "Heat the sunflower oil in a wide pot, no more than half full, to 180 °C. A scrap of dough must rise at once."},
+        {"instruction": "Fry one or two at a time until they are golden with bubbles, about 45 seconds on each side.", "duration_seconds": 1200},
+        {"instruction": "Drain on kitchen paper, sprinkle with the sugar and eat them hot."}
+      ]
+    },
+    {
+      "title": "Chajá, peach and meringue cake",
+      "wikipedia": "Chajá",
+      "pictured": false,
+      "description": "A cake from Paysandú with sponge, whipped cream, peaches and a coat of crushed meringue. Add the meringue just before serving, because it softens in the fridge.",
+      "servings": 10, "prep_minutes": 45, "cook_minutes": 25, "total_minutes": 250,
+      "difficulty": "medium",
+      "countries": ["UY"],
+      "terms": [{"kind": "region", "name": "Paysandú", "country": "UY"}, {"kind": "specialty", "name": "Dessert"}],
+      "ingredients": [
+        {"name": "eggs", "ingredient": "Egg", "quantity": "4", "note": "at room temperature"},
+        {"name": "sugar", "ingredient": "Sugar", "quantity": "120", "unit": "g"},
+        {"name": "vanilla extract", "ingredient": "Vanilla", "quantity": "1", "unit": "tsp"},
+        {"name": "wheat flour", "ingredient": "Flour", "quantity": "120", "unit": "g"},
+        {"name": "butter", "ingredient": "Butter", "quantity": "10", "unit": "g", "note": "for the tin"},
+        {"name": "peach halves in syrup", "ingredient": "Peach", "quantity": "1", "unit": "can", "note": "820 g"},
+        {"name": "whipping cream", "ingredient": "Cream", "quantity": "500", "unit": "ml", "note": "very cold"},
+        {"name": "icing sugar", "ingredient": "Icing sugar", "quantity": "3", "unit": "tbsp"},
+        {"name": "dulce de leche", "ingredient": "Dulce de leche", "quantity": "200", "unit": "g"},
+        {"name": "dry meringues", "ingredient": "Meringue", "quantity": "120", "unit": "g", "note": "bought, or baked until dry"}
+      ],
+      "steps": [
+        {"instruction": "Heat the oven to 180 °C. Butter a 22 cm tin and line it with baking paper."},
+        {"instruction": "Beat the eggs with the sugar and vanilla for 8 to 10 minutes, until the foam is thick and a ribbon stays on the surface.", "duration_seconds": 540},
+        {"instruction": "Sift the flour over it in two parts and fold it in gently with a spatula."},
+        {"instruction": "Bake until the sponge springs back and a skewer comes out clean. Turn it out and cool it completely.", "duration_seconds": 1500},
+        {"instruction": "Drain the peaches and keep the syrup. Dice half of them and slice the rest. Whip the cream with the icing sugar to firm peaks."},
+        {"instruction": "Cut the sponge in two. Moisten both halves with about 120 ml of the syrup."},
+        {"instruction": "Spread the dulce de leche on the bottom half, then a third of the cream and the diced peaches. Put the other half on top and cover the whole cake with the rest of the cream."},
+        {"instruction": "Chill the cake until it is firm.", "duration_seconds": 7200},
+        {"instruction": "Crush the meringues coarsely, press them on the top and sides, and finish with the sliced peaches."}
+      ]
+    }
+  ]
+}

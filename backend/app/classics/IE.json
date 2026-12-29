@@ -1,0 +1,59 @@
+{
+  "country": "IE",
+  "imports": ["Cookbook:Irish Stew", "Cookbook:Boxty (Irish Potato Cakes)"],
+  "recipes": [
+    {
+      "title": "Brown soda bread",
+      "wikipedia": "Soda bread",
+      "description": "A quick loaf of wholemeal flour and buttermilk, risen with baking soda and with no yeast at all. Work fast and handle the dough as little as you can.",
+      "servings": 10, "prep_minutes": 10, "cook_minutes": 45, "total_minutes": 85,
+      "difficulty": "easy",
+      "countries": ["IE"],
+      "terms": [{"kind": "specialty", "name": "Bread"}],
+      "ingredients": [
+        {"name": "wholemeal flour", "ingredient": "Whole wheat flour", "quantity": "300", "unit": "g", "note": "coarse if possible"},
+        {"name": "plain flour", "ingredient": "Flour", "quantity": "150", "unit": "g"},
+        {"name": "rolled oats", "ingredient": "Oats", "quantity": "40", "unit": "g"},
+        {"name": "baking soda", "ingredient": "Baking soda", "quantity": "1", "unit": "tsp"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1.25", "unit": "tsp"},
+        {"name": "buttermilk", "ingredient": "Buttermilk", "quantity": "420", "unit": "ml", "note": "or milk with 1.5 tablespoons of lemon juice"}
+      ],
+      "steps": [
+        {"instruction": "Heat the oven to 210 °C. Dust a baking tray with a little of the plain flour."},
+        {"instruction": "Mix the wholemeal flour, the rest of the plain flour, the oats, baking soda and salt in a wide bowl."},
+        {"instruction": "Pour in the buttermilk and stir with your open hand, in circles, until you have a soft, sticky dough. Do not knead."},
+        {"instruction": "Pat the dough into a round 4 cm high on the tray. Cut a deep cross almost through to the bottom."},
+        {"instruction": "Bake for 15 minutes, lower the oven to 190 °C and bake for about 30 minutes more, until the bread sounds hollow when you tap the bottom.", "duration_seconds": 2700},
+        {"instruction": "Cool on a rack, under a towel for a soft crust. It is best on the same day.", "duration_seconds": 1800}
+      ]
+    },
+    {
+      "title": "Barmbrack, tea bread with fruit",
+      "wikipedia": "Barmbrack",
+      "description": "A dark, moist fruit loaf baked for Halloween, full of raisins that have soaked in black tea. Slice it and spread it thickly with butter.",
+      "servings": 10, "prep_minutes": 15, "cook_minutes": 60, "total_minutes": 840,
+      "difficulty": "easy",
+      "countries": ["IE"],
+      "terms": [{"kind": "specialty", "name": "Bread"}, {"kind": "specialty", "name": "Dessert"}],
+      "ingredients": [
+        {"name": "raisins", "ingredient": "Raisin", "quantity": "200", "unit": "g"},
+        {"name": "sultanas", "ingredient": "Raisin", "quantity": "200", "unit": "g"},
+        {"name": "strong hot tea", "ingredient": "Black tea", "quantity": "300", "unit": "ml", "note": "black tea without milk"},
+        {"name": "brown sugar", "ingredient": "Sugar", "quantity": "120", "unit": "g"},
+        {"name": "egg", "ingredient": "Egg", "quantity": "1", "note": "beaten"},
+        {"name": "plain flour", "ingredient": "Flour", "quantity": "250", "unit": "g"},
+        {"name": "baking powder", "ingredient": "Baking powder", "quantity": "2", "unit": "tsp"},
+        {"name": "mixed spice", "ingredient": "Mixed spice", "quantity": "1", "unit": "tsp", "note": "or cinnamon with a little nutmeg and clove"},
+        {"name": "pinch of salt", "ingredient": "Salt", "quantity": "1"},
+        {"name": "honey", "ingredient": "Honey", "quantity": "1", "unit": "tbsp"}
+      ],
+      "steps": [
+        {"instruction": "Put the raisins, sultanas and brown sugar in a bowl, pour the hot tea over them, cover and leave overnight.", "duration_seconds": 43200},
+        {"instruction": "Heat the oven to 170 °C. Butter a 900 g loaf tin and line it with baking paper."},
+        {"instruction": "Stir the egg into the fruit and its tea. Add the flour, baking powder, mixed spice and salt and stir until no dry flour is left."},
+        {"instruction": "Spoon into the tin and bake until a skewer comes out clean. Cover with foil if the top browns too fast.", "duration_seconds": 3600},
+        {"instruction": "Brush the hot loaf with the honey. Cool completely before you slice it."}
+      ]
+    }
+  ]
+}

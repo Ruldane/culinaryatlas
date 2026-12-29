@@ -1,0 +1,118 @@
+{
+  "country": "QA",
+  "imports": [],
+  "recipes": [
+    {
+      "title": "Madrouba, beaten chicken and rice porridge",
+      "wikipedia": "Qatari cuisine", "pictured": false,
+      "description": "Rice cooked far past tender with chicken, tomato and warm spices, then beaten to a thick porridge. Lime at the end wakes it up.",
+      "servings": 6,
+      "prep_minutes": 25,
+      "cook_minutes": 110,
+      "total_minutes": 140,
+      "difficulty": "easy",
+      "countries": ["QA", "BH", "OM", "AE"],
+      "terms": [{"kind": "specialty", "name": "Porridge"}],
+      "ingredients": [
+        {"name": "chicken thighs on the bone", "ingredient": "Chicken", "quantity": "1", "unit": "kg", "note": "skin removed"},
+        {"name": "short-grain or jasmine rice", "ingredient": "Rice", "quantity": "350", "unit": "g"},
+        {"name": "ghee", "ingredient": "Ghee", "quantity": "4", "unit": "tbsp"},
+        {"name": "onions", "ingredient": "Onion", "quantity": "2", "note": "chopped"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "4", "unit": "clove", "note": "crushed"},
+        {"name": "fresh ginger", "ingredient": "Ginger", "quantity": "1", "unit": "tbsp", "note": "grated"},
+        {"name": "green chili", "ingredient": "Green chili", "quantity": "1", "note": "chopped"},
+        {"name": "tomatoes", "ingredient": "Tomato", "quantity": "2", "note": "chopped"},
+        {"name": "ground turmeric", "ingredient": "Turmeric", "quantity": "1.5", "unit": "tsp"},
+        {"name": "ground cumin", "ingredient": "Cumin", "quantity": "2", "unit": "tsp"},
+        {"name": "ground cardamom", "ingredient": "Cardamom", "quantity": "1", "unit": "tsp"},
+        {"name": "ground cinnamon", "ingredient": "Cinnamon", "quantity": "0.5", "unit": "tsp"},
+        {"name": "ground cloves", "ingredient": "Clove", "quantity": "0.25", "unit": "tsp"},
+        {"name": "black pepper", "ingredient": "Black pepper", "quantity": "1", "unit": "tsp"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "2.5", "unit": "tsp"},
+        {"name": "water", "ingredient": "Water", "quantity": "2.2", "unit": "l"},
+        {"name": "limes", "ingredient": "Lime", "quantity": "2"}
+      ],
+      "steps": [
+        {"instruction": "Cook the onions in 2 tablespoons of the ghee in a large pot until golden. Add the garlic, ginger, chili, turmeric, cumin, cardamom, cinnamon, cloves and pepper for 1 minute."},
+        {"instruction": "Add the chicken and tomatoes and turn them in the spices for 5 minutes."},
+        {"instruction": "Add the water and salt, bring to a boil and simmer until the chicken falls off the bone and reads 74 °C in the center.", "duration_seconds": 2400},
+        {"instruction": "Take out the chicken, shred it and throw away the bones."},
+        {"instruction": "Rinse the rice, add it to the broth and simmer on low heat, stirring often, until the grains break up.", "duration_seconds": 2700},
+        {"instruction": "Put the chicken back and beat hard with a wooden spoon or a potato masher until thick and smooth. Add hot water if it is stiff.", "duration_seconds": 600},
+        {"instruction": "Serve hot with the rest of the ghee melted on top, grated zest of 1 lime, and lime wedges."}
+      ]
+    },
+    {
+      "title": "Saloona, lamb and vegetable stew",
+      "wikipedia": "Qatari cuisine", "pictured": false,
+      "description": "The everyday stew of the Gulf: lamb, okra, potato and eggplant in a thin tomato broth with dried lime. Pour it over white rice.",
+      "servings": 6,
+      "prep_minutes": 25,
+      "cook_minutes": 110,
+      "total_minutes": 135,
+      "difficulty": "easy",
+      "countries": ["QA", "AE", "BH", "KW", "OM"],
+      "terms": [{"kind": "specialty", "name": "Stew"}],
+      "ingredients": [
+        {"name": "lamb shoulder", "ingredient": "Lamb", "quantity": "900", "unit": "g", "note": "in 4 cm pieces"},
+        {"name": "vegetable oil", "ingredient": "Vegetable oil", "quantity": "3", "unit": "tbsp"},
+        {"name": "onions", "ingredient": "Onion", "quantity": "2", "note": "chopped"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "4", "unit": "clove", "note": "crushed"},
+        {"name": "fresh ginger", "ingredient": "Ginger", "quantity": "1", "unit": "tbsp", "note": "grated"},
+        {"name": "tomato paste", "ingredient": "Tomato paste", "quantity": "2", "unit": "tbsp"},
+        {"name": "tomatoes", "ingredient": "Tomato", "quantity": "3", "note": "chopped"},
+        {"name": "ground coriander", "ingredient": "Coriander seed", "quantity": "2", "unit": "tsp"},
+        {"name": "ground cumin", "ingredient": "Cumin", "quantity": "1.5", "unit": "tsp"},
+        {"name": "ground turmeric", "ingredient": "Turmeric", "quantity": "1", "unit": "tsp"},
+        {"name": "ground cinnamon", "ingredient": "Cinnamon", "quantity": "0.5", "unit": "tsp"},
+        {"name": "black pepper", "ingredient": "Black pepper", "quantity": "1", "unit": "tsp"},
+        {"name": "dried limes", "ingredient": "Dried lime", "quantity": "2", "note": "pierced; or 3 strips of lemon zest"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "2", "unit": "tsp"},
+        {"name": "water", "ingredient": "Water", "quantity": "1.3", "unit": "l"},
+        {"name": "potatoes", "ingredient": "Potato", "quantity": "3", "note": "in large pieces"},
+        {"name": "eggplant", "ingredient": "Eggplant", "quantity": "1", "note": "in large pieces"},
+        {"name": "okra", "ingredient": "Okra", "quantity": "200", "unit": "g", "note": "trimmed"},
+        {"name": "rice", "ingredient": "Rice", "quantity": "350", "unit": "g", "note": "cooked, to serve"}
+      ],
+      "steps": [
+        {"instruction": "Brown the lamb in the oil in two batches. Take it out."},
+        {"instruction": "Cook the onions in the same pot until golden, then add the garlic, ginger, tomato paste, coriander, cumin, turmeric, cinnamon and pepper for 1 minute."},
+        {"instruction": "Put the lamb back with the tomatoes, dried limes, salt and water, bring to a boil, cover and simmer until almost tender.", "duration_seconds": 3900},
+        {"instruction": "Add the potatoes and eggplant and simmer.", "duration_seconds": 900},
+        {"instruction": "Add the okra and simmer without a lid until the vegetables are soft and the lamb breaks with a spoon.", "duration_seconds": 720},
+        {"instruction": "Take out the limes, taste for salt and serve hot with the rice."}
+      ]
+    },
+    {
+      "title": "Khabees, toasted flour with dates and saffron",
+      "wikipedia": "Qatari cuisine", "pictured": false,
+      "description": "Flour toasted to a nutty brown and cooked with date water, butter, saffron and cardamom until it crumbles. A small spoonful goes with black coffee.",
+      "servings": 8,
+      "prep_minutes": 15,
+      "cook_minutes": 25,
+      "total_minutes": 70,
+      "difficulty": "medium",
+      "countries": ["QA", "AE", "BH", "KW"],
+      "terms": [{"kind": "specialty", "name": "Dessert"}],
+      "ingredients": [
+        {"name": "soft dates", "ingredient": "Date", "quantity": "200", "unit": "g", "note": "pitted"},
+        {"name": "hot water", "ingredient": "Water", "quantity": "350", "unit": "ml"},
+        {"name": "all-purpose flour", "ingredient": "Flour", "quantity": "250", "unit": "g"},
+        {"name": "butter", "ingredient": "Butter", "quantity": "100", "unit": "g"},
+        {"name": "vegetable oil", "ingredient": "Vegetable oil", "quantity": "2", "unit": "tbsp"},
+        {"name": "sugar", "ingredient": "Sugar", "quantity": "50", "unit": "g"},
+        {"name": "ground cardamom", "ingredient": "Cardamom", "quantity": "1", "unit": "tsp"},
+        {"name": "saffron", "ingredient": "Saffron", "text": "1 pinch"},
+        {"name": "rose water", "ingredient": "Rose water", "quantity": "1", "unit": "tbsp"}
+      ],
+      "steps": [
+        {"instruction": "Soak the dates in the hot water, then mash them and press through a sieve to get a thick date water.", "duration_seconds": 1800},
+        {"instruction": "Leave the saffron in the rose water."},
+        {"instruction": "Toast the flour in a dry wide pan on medium heat, stirring all the time, until light brown and nutty. Sift it.", "duration_seconds": 720},
+        {"instruction": "Melt the butter with the oil in the same pan. Stir in the flour, sugar and cardamom."},
+        {"instruction": "Pour in the date water little by little on low heat, stirring and breaking up the lumps, until you have moist crumbs that hold together when pressed.", "duration_seconds": 480},
+        {"instruction": "Stir in the saffron rose water, cover for 2 minutes and serve warm."}
+      ]
+    }
+  ]
+}

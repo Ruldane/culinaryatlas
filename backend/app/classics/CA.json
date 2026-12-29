@@ -1,0 +1,79 @@
+{
+  "country": "CA",
+  "imports": [
+    "Cookbook:Poutine",
+    "Cookbook:Maple Butter Tart"
+  ],
+  "recipes": [
+    {
+      "title": "Tourtière, spiced meat pie",
+      "wikipedia": "Tourtière",
+      "description": "The double-crust pork and beef pie of Christmas Eve in Quebec, scented with cinnamon and clove. Cool the filling before it goes into the pastry, or the bottom crust will be soggy.",
+      "servings": 8, "prep_minutes": 50, "cook_minutes": 100, "total_minutes": 210,
+      "difficulty": "medium",
+      "countries": ["CA"],
+      "terms": [{"kind": "region", "name": "Quebec", "country": "CA"}, {"kind": "specialty", "name": "Pie"}],
+      "ingredients": [
+        {"name": "wheat flour", "ingredient": "Flour", "quantity": "375", "unit": "g", "section": "For the pastry"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1", "unit": "tsp", "section": "For the pastry"},
+        {"name": "cold butter", "ingredient": "Butter", "quantity": "225", "unit": "g", "note": "in cubes", "section": "For the pastry"},
+        {"name": "ice-cold water", "ingredient": "Water", "quantity": "100", "unit": "ml", "section": "For the pastry"},
+        {"name": "butter", "ingredient": "Butter", "quantity": "20", "unit": "g", "section": "For the filling"},
+        {"name": "onion", "ingredient": "Onion", "quantity": "1", "note": "finely chopped", "section": "For the filling"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "2", "unit": "clove", "note": "chopped", "section": "For the filling"},
+        {"name": "ground pork", "ingredient": "Pork", "quantity": "600", "unit": "g", "section": "For the filling"},
+        {"name": "ground beef", "ingredient": "Beef", "quantity": "300", "unit": "g", "section": "For the filling"},
+        {"name": "potato", "ingredient": "Potato", "quantity": "250", "unit": "g", "note": "peeled and finely grated", "section": "For the filling"},
+        {"name": "beef stock", "ingredient": "Beef stock", "quantity": "250", "unit": "ml", "section": "For the filling"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1.5", "unit": "tsp", "section": "For the filling"},
+        {"name": "black pepper", "ingredient": "Black pepper", "quantity": "0.5", "unit": "tsp", "section": "For the filling"},
+        {"name": "ground cinnamon", "ingredient": "Cinnamon", "quantity": "0.5", "unit": "tsp", "section": "For the filling"},
+        {"name": "ground cloves", "ingredient": "Clove", "quantity": "0.25", "unit": "tsp", "section": "For the filling"},
+        {"name": "dried savory", "ingredient": "Savory", "quantity": "1", "unit": "tsp", "note": "or thyme", "section": "For the filling"},
+        {"name": "egg", "ingredient": "Egg", "quantity": "1", "note": "beaten", "section": "For the filling"}
+      ],
+      "steps": [
+        {"instruction": "Rub the cold butter into the flour and salt until the largest pieces are like peas. Add the water and press together quickly. Shape two discs, wrap them and chill.", "duration_seconds": 3600},
+        {"instruction": "Melt the butter for the filling in a wide pan and soften the onion and garlic. Add the pork and beef and break them up until no pink is left.", "duration_seconds": 720},
+        {"instruction": "Stir in the potato, beef stock, salt, pepper, cinnamon, cloves and savory. Simmer, stirring often, until the potato has melted into the meat and hardly any liquid is left.", "duration_seconds": 1500},
+        {"instruction": "Spread the filling on a tray to cool quickly, then put it in the fridge until cold.", "duration_seconds": 1800},
+        {"instruction": "Heat the oven to 200 °C. Roll out one disc of pastry and line a deep 23 cm pie dish. Fill it, brush the rim with egg, cover with the second disc and pinch the edges shut."},
+        {"instruction": "Brush the top with egg and cut a few slits for the steam."},
+        {"instruction": "Bake on the lowest shelf until deep golden and 71 °C in the center.", "duration_seconds": 3000},
+        {"instruction": "Rest the pie before you cut it.", "duration_seconds": 900}
+      ]
+    },
+    {
+      "title": "Soupe aux pois, yellow pea soup with ham",
+      "wikipedia": "Pea soup",
+      "pictured": false,
+      "description": "Whole yellow peas simmered with a smoked ham hock until they fall apart into a thick golden soup. It is even better the next day, thinned with a little water.",
+      "servings": 8, "prep_minutes": 20, "cook_minutes": 170, "total_minutes": 670,
+      "difficulty": "easy",
+      "countries": ["CA"],
+      "terms": [{"kind": "region", "name": "Quebec", "country": "CA"}, {"kind": "specialty", "name": "Soup"}],
+      "ingredients": [
+        {"name": "dried whole yellow peas", "ingredient": "Pea", "quantity": "450", "unit": "g", "note": "or yellow split peas, which cook in half the time"},
+        {"name": "smoked ham hock", "ingredient": "Ham", "quantity": "800", "unit": "g"},
+        {"name": "onions", "ingredient": "Onion", "quantity": "2", "note": "chopped"},
+        {"name": "carrots", "ingredient": "Carrot", "quantity": "2", "note": "diced small"},
+        {"name": "celery stalks", "ingredient": "Celery", "quantity": "2", "note": "diced small"},
+        {"name": "bay leaves", "ingredient": "Bay leaf", "quantity": "2"},
+        {"name": "dried savory", "ingredient": "Savory", "quantity": "1", "unit": "tsp", "note": "or thyme"},
+        {"name": "water", "ingredient": "Water", "quantity": "2.5", "unit": "l"},
+        {"name": "black pepper", "ingredient": "Black pepper", "quantity": "0.5", "unit": "tsp"},
+        {"name": "salt", "ingredient": "Salt", "text": "Salt, to taste at the end"},
+        {"name": "parsley", "ingredient": "Parsley", "quantity": "3", "unit": "tbsp", "note": "chopped"}
+      ],
+      "steps": [
+        {"instruction": "Rinse the peas, cover them with plenty of cold water and soak them overnight.", "duration_seconds": 28800},
+        {"instruction": "Drain the peas and put them in a large pot with the ham hock and the measured water. Boil hard for 10 minutes and skim off the foam.", "duration_seconds": 600},
+        {"instruction": "Add the onions, carrots, celery, bay leaves and savory. Cover and simmer gently, stirring now and then, until the peas collapse and the ham comes away from the bone.", "duration_seconds": 9000},
+        {"instruction": "Lift out the ham hock. Throw away the skin and bone, shred the meat and put it back. Take out the bay leaves."},
+        {"instruction": "Crush some of the peas against the side of the pot if you want a thicker soup, and add water if it is too thick.", "duration_seconds": 600},
+        {"instruction": "Season with the pepper. Taste first and add salt only if needed, because the ham is salty. Serve with the parsley."},
+        {"instruction": "Cool what is left within 2 hours in shallow boxes and keep it in the fridge for up to 3 days."}
+      ]
+    }
+  ]
+}

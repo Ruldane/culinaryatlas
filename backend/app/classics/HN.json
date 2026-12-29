@@ -1,0 +1,135 @@
+{
+  "country": "HN",
+  "imports": [],
+  "recipes": [
+    {
+      "title": "Baleadas",
+      "wikipedia": "Baleada",
+      "description": "Thick, soft flour tortillas folded over red beans, cream and salty white cheese. Rest the dough well and the tortillas stretch thin by hand without springing back.",
+      "servings": 4, "prep_minutes": 40, "cook_minutes": 20, "total_minutes": 90,
+      "difficulty": "easy",
+      "countries": ["HN"],
+      "terms": [{"kind": "specialty", "name": "Bread"}],
+      "ingredients": [
+        {"name": "plain flour", "ingredient": "Flour", "quantity": "400", "unit": "g", "section": "For the tortillas"},
+        {"name": "baking powder", "ingredient": "Baking powder", "quantity": "1", "unit": "tsp", "section": "For the tortillas"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1", "unit": "tsp", "section": "For the tortillas"},
+        {"name": "soft butter or lard", "ingredient": "Butter", "quantity": "60", "unit": "g", "section": "For the tortillas"},
+        {"name": "warm water", "ingredient": "Water", "quantity": "220", "unit": "ml", "section": "For the tortillas"},
+        {"name": "vegetable oil", "ingredient": "Vegetable oil", "quantity": "2", "unit": "tbsp", "section": "For the filling"},
+        {"name": "onion", "ingredient": "Onion", "quantity": "0.5", "note": "finely chopped", "section": "For the filling"},
+        {"name": "cooked red beans", "ingredient": "Kidney bean", "quantity": "500", "unit": "g", "note": "from cans, with some of their liquid", "section": "For the filling"},
+        {"name": "ground cumin", "ingredient": "Cumin", "quantity": "0.5", "unit": "tsp", "section": "For the filling"},
+        {"name": "Honduran crema", "ingredient": "Sour cream", "quantity": "150", "unit": "g", "note": "or sour cream thinned with a little milk", "section": "For the filling"},
+        {"name": "queso duro", "ingredient": "Cheese", "quantity": "120", "unit": "g", "note": "crumbled; or feta", "section": "For the filling"}
+      ],
+      "steps": [
+        {"instruction": "Mix the flour, baking powder and salt. Rub in the butter, add the warm water and knead until smooth and elastic.", "duration_seconds": 480},
+        {"instruction": "Divide the dough into 8 balls, oil them lightly with a little of the oil, cover, and let them rest.", "duration_seconds": 1800},
+        {"instruction": "Heat the rest of the oil in a pan and soften the onion. Add the beans, their liquid and the cumin, mash them, and cook to a soft paste.", "duration_seconds": 600},
+        {"instruction": "Press and stretch each ball by hand, or roll it, to a round of 20 cm."},
+        {"instruction": "Cook the tortillas in a dry heavy pan over medium-high heat until they puff and have brown spots, about a minute on each side. Keep them warm in a cloth.", "duration_seconds": 120},
+        {"instruction": "Spread the beans on one half of each tortilla, add crema and cheese, fold, and serve hot."}
+      ]
+    },
+    {
+      "title": "Tapado, coconut seafood soup",
+      "wikipedia": "Tapado",
+      "description": "The Garifuna soup of the Caribbean coast: fish, shrimp and crab in coconut milk with green banana, plantain and coriander. Fry the fish first and it will stay in one piece in the broth.",
+      "servings": 6, "prep_minutes": 35, "cook_minutes": 40, "total_minutes": 75,
+      "difficulty": "medium",
+      "countries": ["HN", "GT"],
+      "terms": [{"kind": "specialty", "name": "Soup"}],
+      "ingredients": [
+        {"name": "firm white fish steaks", "ingredient": "Fish", "quantity": "800", "unit": "g", "note": "snapper or sea bass"},
+        {"name": "large shrimp", "ingredient": "Shrimp", "quantity": "400", "unit": "g", "note": "in the shell"},
+        {"name": "cooked crabs or crab claws", "ingredient": "Crab", "quantity": "500", "unit": "g", "note": "cracked"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "2", "unit": "tsp"},
+        {"name": "lime", "ingredient": "Lime", "quantity": "1", "note": "juiced"},
+        {"name": "coconut oil", "ingredient": "Coconut oil", "quantity": "4", "unit": "tbsp"},
+        {"name": "onion", "ingredient": "Onion", "quantity": "1", "note": "sliced"},
+        {"name": "red bell pepper", "ingredient": "Bell pepper", "quantity": "1", "note": "sliced"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "4", "unit": "clove", "note": "sliced"},
+        {"name": "tomatoes", "ingredient": "Tomato", "quantity": "2", "note": "chopped"},
+        {"name": "achiote paste", "ingredient": "Achiote paste", "quantity": "1", "unit": "tsp"},
+        {"name": "coconut milk", "ingredient": "Coconut milk", "quantity": "800", "unit": "ml"},
+        {"name": "fish stock or water", "ingredient": "Fish stock", "quantity": "700", "unit": "ml"},
+        {"name": "green bananas", "ingredient": "Green banana", "quantity": "2", "note": "peeled, in thick slices"},
+        {"name": "ripe plantain", "ingredient": "Plantain", "quantity": "1", "note": "in thick slices"},
+        {"name": "fresh coriander", "ingredient": "Coriander", "quantity": "0.5", "unit": "bunch", "note": "chopped"}
+      ],
+      "steps": [
+        {"instruction": "Rub the fish with 1 teaspoon of the salt and the lime juice. Fry it in half of the coconut oil for 2 minutes on each side and set it aside in the fridge.", "duration_seconds": 240},
+        {"instruction": "Heat the rest of the oil in a wide pot and soften the onion, bell pepper and garlic. Add the tomatoes and achiote paste and cook until they collapse.", "duration_seconds": 480},
+        {"instruction": "Pour in the coconut milk and stock, add the other teaspoon of salt, and bring to a gentle simmer. Do not let it boil hard, or the coconut milk splits."},
+        {"instruction": "Add the green bananas and cook for 12 minutes. Add the ripe plantain and cook until both are tender.", "duration_seconds": 1200},
+        {"instruction": "Add the shrimp and the fish and simmer until the shrimp are pink and firm and the fish reaches 63 °C in the center. Add the crab for the last 3 minutes.", "duration_seconds": 420},
+        {"instruction": "Stir in the coriander and serve at once in deep bowls."}
+      ]
+    },
+    {
+      "title": "Pollo con tajadas",
+      "wikipedia": "Honduran cuisine",
+      "pictured": false,
+      "description": "Fried chicken on a bed of crisp green banana slices, with cabbage, pink sauce and a tomato relish on top. Slice the bananas lengthwise and thin, and fry them just before serving.",
+      "servings": 4, "prep_minutes": 40, "cook_minutes": 45, "total_minutes": 205,
+      "difficulty": "medium",
+      "countries": ["HN"],
+      "terms": [],
+      "ingredients": [
+        {"name": "chicken drumsticks and thighs", "ingredient": "Chicken", "quantity": "1.2", "unit": "kg", "note": "bone in", "section": "For the chicken"},
+        {"name": "yellow mustard", "ingredient": "Mustard", "quantity": "2", "unit": "tbsp", "section": "For the chicken"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "4", "unit": "clove", "note": "crushed", "section": "For the chicken"},
+        {"name": "ground cumin", "ingredient": "Cumin", "quantity": "1", "unit": "tsp", "section": "For the chicken"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "2", "unit": "tsp", "section": "For the chicken"},
+        {"name": "plain flour", "ingredient": "Flour", "quantity": "150", "unit": "g", "section": "For the chicken"},
+        {"name": "vegetable oil", "ingredient": "Vegetable oil", "quantity": "1", "unit": "l", "note": "for frying", "section": "For the chicken"},
+        {"name": "green bananas", "ingredient": "Green banana", "quantity": "6", "note": "or 3 green plantains", "section": "For the bananas"},
+        {"name": "white cabbage", "ingredient": "Cabbage", "quantity": "300", "unit": "g", "note": "finely shredded", "section": "For the toppings"},
+        {"name": "tomatoes", "ingredient": "Tomato", "quantity": "3", "note": "diced", "section": "For the toppings"},
+        {"name": "onion", "ingredient": "Onion", "quantity": "0.5", "note": "finely chopped", "section": "For the toppings"},
+        {"name": "fresh coriander", "ingredient": "Coriander", "quantity": "0.25", "unit": "bunch", "note": "chopped", "section": "For the toppings"},
+        {"name": "lime", "ingredient": "Lime", "quantity": "1", "note": "juiced", "section": "For the toppings"},
+        {"name": "mayonnaise", "ingredient": "Mayonnaise", "quantity": "100", "unit": "g", "section": "For the toppings"},
+        {"name": "ketchup", "ingredient": "Ketchup", "quantity": "3", "unit": "tbsp", "section": "For the toppings"}
+      ],
+      "steps": [
+        {"instruction": "Rub the chicken with the mustard, garlic, cumin and 1.5 teaspoons of the salt. Leave it in the fridge.", "duration_seconds": 7200},
+        {"instruction": "Mix the tomatoes, onion, coriander, lime juice and the rest of the salt for the relish. Stir the mayonnaise and ketchup together for the sauce."},
+        {"instruction": "Heat the oil to 165 °C in a deep pan. Turn the chicken in the flour and shake off what does not stick."},
+        {"instruction": "Fry the chicken in batches, turning it, until deep golden and 74 °C in the center next to the bone. Drain it on a rack.", "duration_seconds": 1080},
+        {"instruction": "Peel the green bananas under cold water and cut them lengthwise into slices 3 mm thick. Dry them."},
+        {"instruction": "Bring the oil to 180 °C and fry the banana slices in small batches until crisp and yellow.", "duration_seconds": 240},
+        {"instruction": "Put the bananas on the plates, then the chicken, the cabbage, the sauce and the relish. Serve at once."}
+      ]
+    },
+    {
+      "title": "Pan de coco, Garifuna coconut rolls",
+      "wikipedia": "Honduran cuisine",
+      "pictured": false,
+      "description": "Soft white rolls with coconut milk in the dough, baked on the north coast and eaten with fish soup or beans. There is no filling: the coconut is all in the crumb.",
+      "servings": 12, "prep_minutes": 30, "cook_minutes": 25, "total_minutes": 160,
+      "difficulty": "easy",
+      "countries": ["HN", "BZ", "GT"],
+      "terms": [{"kind": "specialty", "name": "Bread"}],
+      "ingredients": [
+        {"name": "plain flour", "ingredient": "Flour", "quantity": "600", "unit": "g"},
+        {"name": "instant yeast", "ingredient": "Yeast", "quantity": "7", "unit": "g"},
+        {"name": "sugar", "ingredient": "Sugar", "quantity": "40", "unit": "g"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "2", "unit": "tsp"},
+        {"name": "coconut milk", "ingredient": "Coconut milk", "quantity": "300", "unit": "ml", "note": "lukewarm"},
+        {"name": "water", "ingredient": "Water", "quantity": "60", "unit": "ml", "note": "lukewarm"},
+        {"name": "coconut oil", "ingredient": "Coconut oil", "quantity": "50", "unit": "g", "note": "melted, plus a little for the tray"}
+      ],
+      "steps": [
+        {"instruction": "Mix the flour, yeast, sugar and salt. Add the coconut milk, water and coconut oil."},
+        {"instruction": "Knead until the dough is smooth and only just sticky. Add a spoon of water if it feels dry.", "duration_seconds": 600},
+        {"instruction": "Cover the bowl and let the dough rise in a warm place until double in size.", "duration_seconds": 4500},
+        {"instruction": "Divide the dough into 12 pieces, roll them into tight balls and set them close together on a tray greased with coconut oil."},
+        {"instruction": "Cover and let them rise until puffy. Heat the oven to 190 °C.", "duration_seconds": 2100},
+        {"instruction": "Bake until golden on top. The bottom must sound hollow when you tap it.", "duration_seconds": 1380},
+        {"instruction": "Cool for 10 minutes before you pull the rolls apart.", "duration_seconds": 600}
+      ]
+    }
+  ]
+}

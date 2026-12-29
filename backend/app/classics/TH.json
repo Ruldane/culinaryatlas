@@ -1,0 +1,116 @@
+{
+  "country": "TH",
+  "imports": [],
+  "recipes": [
+    {
+      "title": "Tom yum goong, hot and sour shrimp soup",
+      "wikipedia": "Tom yum",
+      "description": "Shrimp in a broth that is sour, hot and salty all at once, scented with lemongrass, galangal and lime leaves. Add the lime juice off the heat, so it stays fresh.",
+      "servings": 4,
+      "prep_minutes": 20,
+      "cook_minutes": 20,
+      "total_minutes": 40,
+      "difficulty": "easy",
+      "countries": ["TH"],
+      "terms": [{"kind": "specialty", "name": "Soup"}],
+      "ingredients": [
+        {"name": "large shrimp in their shells", "ingredient": "Shrimp", "quantity": "500", "unit": "g"},
+        {"name": "water", "ingredient": "Water", "quantity": "1.2", "unit": "l"},
+        {"name": "stalks of lemongrass", "ingredient": "Lemongrass", "quantity": "3", "note": "bruised, in 5 cm pieces"},
+        {"name": "galangal", "ingredient": "Galangal", "quantity": "30", "unit": "g", "note": "sliced, or ginger"},
+        {"name": "makrut lime leaves", "ingredient": "Makrut lime leaf", "quantity": "6", "note": "torn"},
+        {"name": "oyster mushrooms", "ingredient": "Oyster mushroom", "quantity": "250", "unit": "g", "note": "or straw mushrooms from a can"},
+        {"name": "tomatoes", "ingredient": "Tomato", "quantity": "2", "note": "in wedges"},
+        {"name": "bird's eye chiles", "ingredient": "Chili", "quantity": "4", "note": "crushed"},
+        {"name": "nam prik pao", "ingredient": "Chili paste", "quantity": "1.5", "unit": "tbsp", "note": "Thai roasted chili paste"},
+        {"name": "fish sauce", "ingredient": "Fish sauce", "quantity": "3", "unit": "tbsp"},
+        {"name": "sugar", "ingredient": "Sugar", "quantity": "1", "unit": "tsp"},
+        {"name": "lime juice", "ingredient": "Lime", "quantity": "4", "unit": "tbsp"},
+        {"name": "cilantro", "ingredient": "Cilantro", "quantity": "1", "unit": "bunch", "note": "chopped"},
+        {"name": "jasmine rice", "ingredient": "Rice", "quantity": "300", "unit": "g", "note": "cooked, to serve"}
+      ],
+      "steps": [
+        {"instruction": "Peel the shrimp, leave the tails on and keep them in the fridge. Simmer the shells and heads in the water, then strain.", "duration_seconds": 720},
+        {"instruction": "Bring the broth back to a boil with the lemongrass, galangal and lime leaves.", "duration_seconds": 300},
+        {"instruction": "Add the mushrooms and tomatoes and simmer.", "duration_seconds": 180},
+        {"instruction": "Stir in the chili paste, fish sauce, sugar and chiles."},
+        {"instruction": "Add the shrimp and cook until they are pink and firm.", "duration_seconds": 120},
+        {"instruction": "Take the pot off the heat and stir in the lime juice. Taste: it must be sour first, then salty and hot."},
+        {"instruction": "Scatter over the cilantro and serve with rice. The lemongrass, galangal and lime leaves are not eaten."}
+      ]
+    },
+    {
+      "title": "Kaeng khiao wan, green curry with chicken",
+      "wikipedia": "Green curry",
+      "description": "A thin, fragrant curry of green chiles, coconut milk and Thai basil, hot with a sweet edge. Fry the paste in the coconut cream until green oil shows: that is where the taste comes from.",
+      "servings": 4,
+      "prep_minutes": 35,
+      "cook_minutes": 25,
+      "total_minutes": 60,
+      "difficulty": "medium",
+      "countries": ["TH"],
+      "terms": [{"kind": "region", "name": "Central Thailand", "country": "TH"}, {"kind": "specialty", "name": "Curry"}],
+      "ingredients": [
+        {"name": "chicken thigh fillet", "ingredient": "Chicken", "quantity": "700", "unit": "g", "note": "in strips"},
+        {"name": "coconut milk", "ingredient": "Coconut milk", "quantity": "800", "unit": "ml", "note": "from cans that were not shaken"},
+        {"name": "Thai eggplants", "ingredient": "Eggplant", "quantity": "300", "unit": "g", "note": "quartered, or 1 ordinary eggplant in cubes"},
+        {"name": "fish sauce", "ingredient": "Fish sauce", "quantity": "2", "unit": "tbsp"},
+        {"name": "palm sugar", "ingredient": "Palm sugar", "quantity": "1", "unit": "tbsp", "note": "or brown sugar"},
+        {"name": "makrut lime leaves", "ingredient": "Makrut lime leaf", "quantity": "5", "note": "torn"},
+        {"name": "red chiles", "ingredient": "Chili", "quantity": "2", "note": "sliced"},
+        {"name": "Thai basil", "ingredient": "Thai basil", "quantity": "1", "unit": "bunch"},
+        {"name": "jasmine rice", "ingredient": "Rice", "quantity": "300", "unit": "g", "note": "cooked, to serve"},
+        {"name": "green chiles", "ingredient": "Chili", "quantity": "10", "note": "fewer for a mild curry", "section": "For the curry paste"},
+        {"name": "shallots", "ingredient": "Shallot", "quantity": "4", "section": "For the curry paste"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "5", "unit": "clove", "section": "For the curry paste"},
+        {"name": "stalks of lemongrass", "ingredient": "Lemongrass", "quantity": "2", "note": "the soft white part, sliced", "section": "For the curry paste"},
+        {"name": "galangal", "ingredient": "Galangal", "quantity": "15", "unit": "g", "note": "or ginger", "section": "For the curry paste"},
+        {"name": "cilantro", "ingredient": "Cilantro", "quantity": "1", "unit": "bunch", "note": "stems for the paste, leaves to serve", "section": "For the curry paste"},
+        {"name": "lime zest", "ingredient": "Lime", "quantity": "1", "unit": "tsp", "note": "makrut lime if you can find it", "section": "For the curry paste"},
+        {"name": "ground coriander", "ingredient": "Coriander seed", "quantity": "1", "unit": "tsp", "section": "For the curry paste"},
+        {"name": "ground cumin", "ingredient": "Cumin", "quantity": "0.5", "unit": "tsp", "section": "For the curry paste"},
+        {"name": "ground white pepper", "ingredient": "White pepper", "quantity": "0.5", "unit": "tsp", "section": "For the curry paste"},
+        {"name": "shrimp paste", "ingredient": "Shrimp paste", "quantity": "1", "unit": "tsp", "section": "For the curry paste"}
+      ],
+      "steps": [
+        {"instruction": "Pound or blend the green chiles, shallots, garlic, lemongrass, galangal, cilantro stems, lime zest, coriander, cumin, white pepper and shrimp paste to a fine paste."},
+        {"instruction": "Spoon the thick cream from the top of the coconut milk into a wok, about 200 ml, and boil it until it splits and looks oily.", "duration_seconds": 300},
+        {"instruction": "Add the paste and fry, stirring, until it is fragrant and green oil shows at the edge.", "duration_seconds": 240},
+        {"instruction": "Add the chicken and turn it until it is white outside.", "duration_seconds": 180},
+        {"instruction": "Pour in the rest of the coconut milk, bring it to a simmer and add the fish sauce, palm sugar and lime leaves."},
+        {"instruction": "Add the eggplants and simmer until they are tender and the chicken is 74 °C in the center.", "duration_seconds": 540},
+        {"instruction": "Stir in the red chiles and Thai basil, take the wok off the heat, and serve with the cilantro leaves and rice."}
+      ]
+    },
+    {
+      "title": "Khao niao mamuang, mango with sticky rice",
+      "wikipedia": "Mango sticky rice",
+      "description": "Warm sticky rice that has drunk sweet coconut milk, beside slices of ripe mango. The sauce on top is a little salty, and that is what makes the mango shine.",
+      "servings": 4,
+      "prep_minutes": 15,
+      "cook_minutes": 30,
+      "total_minutes": 210,
+      "difficulty": "easy",
+      "countries": ["TH", "LA", "KH", "MM"],
+      "terms": [{"kind": "specialty", "name": "Dessert"}],
+      "ingredients": [
+        {"name": "glutinous rice", "ingredient": "Glutinous rice", "quantity": "300", "unit": "g", "note": "Thai sticky rice"},
+        {"name": "coconut milk", "ingredient": "Coconut milk", "quantity": "400", "unit": "ml"},
+        {"name": "sugar", "ingredient": "Sugar", "quantity": "90", "unit": "g"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "0.75", "unit": "tsp"},
+        {"name": "rice flour", "ingredient": "Rice flour", "quantity": "1", "unit": "tsp", "note": "mixed with 1 tablespoon of water"},
+        {"name": "ripe mangoes", "ingredient": "Mango", "quantity": "3"},
+        {"name": "roasted mung beans", "ingredient": "Mung bean", "quantity": "1", "unit": "tbsp", "note": "yellow split ones, or toasted sesame seeds"}
+      ],
+      "steps": [
+        {"instruction": "Rinse the rice until the water is clear and soak it in cold water.", "duration_seconds": 7200},
+        {"instruction": "Drain it, put it in a steamer lined with a cloth and steam until the grains are tender and shiny. Turn it over once.", "duration_seconds": 1500},
+        {"instruction": "Warm 250 ml of the coconut milk with the sugar and half a teaspoon of the salt until they melt. Do not boil it."},
+        {"instruction": "Put the hot rice in a bowl, pour the sweet coconut milk over it, stir, cover and wait until the rice has taken it all.", "duration_seconds": 1500},
+        {"instruction": "Heat the rest of the coconut milk with the rest of the salt and the rice flour mixture, stirring, until slightly thick.", "duration_seconds": 120},
+        {"instruction": "Peel the mangoes and slice the flesh from the stone."},
+        {"instruction": "Serve the rice with the mango, spoon the salty coconut sauce on top and finish with the mung beans. Eat it the same day."}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,120 @@
+{
+  "country": "DK",
+  "imports": [],
+  "recipes": [
+    {
+      "title": "Stegt flæsk med persillesovs, crisp pork belly with parsley sauce",
+      "wikipedia": "Stegt flæsk",
+      "description": "Thick slices of pork belly roasted until crackling crisp, with boiled potatoes and a white sauce full of parsley. Danes voted it their national dish in 2014.",
+      "servings": 4, "prep_minutes": 15, "cook_minutes": 45, "total_minutes": 60,
+      "difficulty": "easy",
+      "countries": ["DK"],
+      "terms": [],
+      "ingredients": [
+        {"name": "pork belly", "ingredient": "Pork", "quantity": "800", "unit": "g", "note": "rind on, in slices 5 mm thick"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "2", "unit": "tsp"},
+        {"name": "small potatoes", "ingredient": "Potato", "quantity": "1", "unit": "kg"},
+        {"name": "butter", "ingredient": "Butter", "quantity": "40", "unit": "g"},
+        {"name": "plain flour", "ingredient": "Flour", "quantity": "40", "unit": "g"},
+        {"name": "milk", "ingredient": "Milk", "quantity": "600", "unit": "ml"},
+        {"name": "curly parsley", "ingredient": "Parsley", "quantity": "1", "unit": "bunch", "note": "finely chopped"},
+        {"name": "ground nutmeg", "ingredient": "Nutmeg", "quantity": "0.25", "unit": "tsp"},
+        {"name": "white pepper", "ingredient": "Pepper", "quantity": "0.5", "unit": "tsp"}
+      ],
+      "steps": [
+        {"instruction": "Heat the oven to 200 °C. Lay the pork belly on a rack over a deep tray, sprinkle with half of the salt and roast, turning once, until golden brown and crisp all over.", "duration_seconds": 2400},
+        {"instruction": "Meanwhile boil the potatoes in water until a knife slides in. Drain and peel them.", "duration_seconds": 1200},
+        {"instruction": "Melt the butter in a saucepan, stir in the flour and cook without browning.", "duration_seconds": 120},
+        {"instruction": "Whisk in the milk little by little and simmer, stirring, until the sauce is thick and no longer tastes of flour.", "duration_seconds": 360},
+        {"instruction": "Take the sauce off the heat and stir in the parsley, nutmeg, white pepper and the rest of the salt."},
+        {"instruction": "Drain the pork on kitchen paper and serve it at once with the potatoes and the sauce."}
+      ]
+    },
+    {
+      "title": "Frikadeller, Danish pan-fried meatballs",
+      "wikipedia": "Frikadelle",
+      "description": "Oval meatballs of pork and veal, soft inside and brown from butter. Sparkling water keeps the mixture light. Eat them hot with potatoes, or cold on rye bread.",
+      "servings": 4, "prep_minutes": 20, "cook_minutes": 25, "total_minutes": 75,
+      "difficulty": "easy",
+      "countries": ["DK"],
+      "terms": [],
+      "ingredients": [
+        {"name": "ground pork", "ingredient": "Pork", "quantity": "300", "unit": "g"},
+        {"name": "ground veal", "ingredient": "Veal", "quantity": "300", "unit": "g", "note": "or beef"},
+        {"name": "onion", "ingredient": "Onion", "quantity": "1", "note": "finely grated"},
+        {"name": "egg", "ingredient": "Egg", "quantity": "1"},
+        {"name": "plain flour", "ingredient": "Flour", "quantity": "5", "unit": "tbsp"},
+        {"name": "milk", "ingredient": "Milk", "quantity": "100", "unit": "ml"},
+        {"name": "sparkling water", "ingredient": "Water", "quantity": "75", "unit": "ml"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1.5", "unit": "tsp"},
+        {"name": "black pepper", "ingredient": "Black pepper", "quantity": "0.5", "unit": "tsp"},
+        {"name": "butter", "ingredient": "Butter", "quantity": "40", "unit": "g"},
+        {"name": "neutral oil", "ingredient": "Vegetable oil", "quantity": "1", "unit": "tbsp"}
+      ],
+      "steps": [
+        {"instruction": "Stir the ground pork and veal with the salt for 2 minutes, until the mixture is sticky."},
+        {"instruction": "Stir in the onion, egg, flour and pepper, then the milk and the sparkling water little by little. The mixture should be soft but hold its shape on a spoon."},
+        {"instruction": "Cover and chill, so that the flour swells.", "duration_seconds": 1800},
+        {"instruction": "Melt the butter with the oil in a wide pan over medium heat. Shape 12 oval balls with a wet spoon against your palm and set them in the pan."},
+        {"instruction": "Fry for about 7 minutes on each side, in two batches, until deep brown and 71 °C in the center.", "duration_seconds": 840},
+        {"instruction": "Serve the frikadeller hot."}
+      ]
+    },
+    {
+      "title": "Smørrebrød with egg and shrimp",
+      "wikipedia": "Smørrebrød",
+      "description": "An open sandwich on buttered rye bread, piled with egg, cold shrimp, mayonnaise and dill. It is eaten with a knife and fork. Butter the bread to the edge, so that it stays dry.",
+      "servings": 4, "prep_minutes": 20, "cook_minutes": 9, "total_minutes": 30,
+      "difficulty": "easy",
+      "countries": ["DK"],
+      "terms": [],
+      "ingredients": [
+        {"name": "eggs", "ingredient": "Egg", "quantity": "4"},
+        {"name": "dark rye bread", "ingredient": "Rye bread", "quantity": "4", "unit": "slice"},
+        {"name": "soft salted butter", "ingredient": "Butter", "quantity": "40", "unit": "g"},
+        {"name": "lettuce leaves", "ingredient": "Lettuce", "quantity": "4"},
+        {"name": "cooked peeled shrimp", "ingredient": "Shrimp", "quantity": "250", "unit": "g", "note": "cold and well drained"},
+        {"name": "mayonnaise", "ingredient": "Mayonnaise", "quantity": "4", "unit": "tbsp"},
+        {"name": "lemon", "ingredient": "Lemon", "quantity": "1", "note": "in slices"},
+        {"name": "dill", "ingredient": "Dill", "quantity": "4", "unit": "sprig"},
+        {"name": "black pepper", "ingredient": "Black pepper", "quantity": "0.25", "unit": "tsp"}
+      ],
+      "steps": [
+        {"instruction": "Boil the eggs, cool them under cold water and peel them. The yolks should be set.", "duration_seconds": 540},
+        {"instruction": "Spread the rye bread with the butter right up to the edge. Lay a lettuce leaf on each slice."},
+        {"instruction": "Slice the eggs and lay them over the lettuce in a row."},
+        {"instruction": "Pat the shrimp dry and pile them on top. Add a spoonful of mayonnaise to each sandwich."},
+        {"instruction": "Finish with the lemon, dill and pepper. Serve at once, or keep in the fridge for no more than 2 hours."}
+      ]
+    },
+    {
+      "title": "Æbleskiver, round pancakes with jam",
+      "wikipedia": "Æbleskiver",
+      "description": "Little pancake balls baked in a pan with round hollows and eaten in December with jam and icing sugar. Turn them early, by a quarter at a time, to get a full ball.",
+      "servings": 5, "prep_minutes": 20, "cook_minutes": 25, "total_minutes": 45,
+      "difficulty": "medium",
+      "countries": ["DK"],
+      "terms": [{"kind": "specialty", "name": "Dessert"}],
+      "ingredients": [
+        {"name": "plain flour", "ingredient": "Flour", "quantity": "250", "unit": "g"},
+        {"name": "baking soda", "ingredient": "Baking soda", "quantity": "1", "unit": "tsp"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "0.5", "unit": "tsp"},
+        {"name": "sugar", "ingredient": "Sugar", "quantity": "1", "unit": "tbsp"},
+        {"name": "ground cardamom", "ingredient": "Cardamom", "quantity": "0.5", "unit": "tsp"},
+        {"name": "eggs", "ingredient": "Egg", "quantity": "3", "note": "separated"},
+        {"name": "buttermilk", "ingredient": "Buttermilk", "quantity": "400", "unit": "ml"},
+        {"name": "butter", "ingredient": "Butter", "quantity": "100", "unit": "g", "note": "melted"},
+        {"name": "icing sugar", "ingredient": "Sugar", "quantity": "3", "unit": "tbsp"},
+        {"name": "raspberry or strawberry jam", "ingredient": "Jam", "quantity": "150", "unit": "g"}
+      ],
+      "steps": [
+        {"instruction": "Mix the flour, baking soda, salt, sugar and cardamom. Whisk in the egg yolks, buttermilk and half of the melted butter until smooth."},
+        {"instruction": "Beat the egg whites until stiff and fold them into the batter."},
+        {"instruction": "Heat an æbleskiver pan over medium heat and put half a teaspoon of the melted butter in each hollow. A takoyaki pan works too, for smaller balls."},
+        {"instruction": "Fill the hollows almost to the top. After 1 minute, when the edge has set, turn each one by a quarter with a skewer, so that the raw batter runs down."},
+        {"instruction": "Keep turning by a quarter until the balls are closed, evenly brown, and a skewer comes out dry.", "duration_seconds": 300},
+        {"instruction": "Repeat with the rest of the butter and batter. Dust with the icing sugar and serve hot with the jam."}
+      ]
+    }
+  ]
+}

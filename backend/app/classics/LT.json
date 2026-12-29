@@ -1,0 +1,101 @@
+{
+  "country": "LT",
+  "imports": ["Cookbook:Kugelis (Lithuanian Baked Potato Pudding)"],
+  "recipes": [
+    {
+      "title": "Cepelinai, big potato dumplings with meat",
+      "wikipedia": "Cepelinai",
+      "description": "Heavy oval dumplings of raw and cooked potato around juicy pork, under bacon and sour cream. The starch from the potato water holds them together.",
+      "servings": 4,
+      "prep_minutes": 70,
+      "cook_minutes": 40,
+      "total_minutes": 110,
+      "difficulty": "hard",
+      "countries": ["LT"],
+      "terms": [{"kind": "specialty", "name": "Dumpling"}],
+      "ingredients": [
+        {"name": "floury potatoes", "ingredient": "Potato", "quantity": "1.8", "unit": "kg", "section": "For the dough"},
+        {"name": "potato starch", "ingredient": "Potato starch", "quantity": "2", "unit": "tbsp", "note": "plus more for the water", "section": "For the dough"},
+        {"name": "salt for the dough", "ingredient": "Salt", "quantity": "1", "unit": "tsp", "section": "For the dough"},
+        {"name": "ground pork", "ingredient": "Pork", "quantity": "400", "unit": "g", "section": "For the filling"},
+        {"name": "onion", "ingredient": "Onion", "quantity": "1", "note": "finely chopped", "section": "For the filling"},
+        {"name": "dried marjoram", "ingredient": "Marjoram", "quantity": "1", "unit": "tsp", "section": "For the filling"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1", "unit": "tsp", "section": "For the filling"},
+        {"name": "black pepper", "ingredient": "Black pepper", "quantity": "0.5", "unit": "tsp", "section": "For the filling"},
+        {"name": "smoked bacon", "ingredient": "Bacon", "quantity": "200", "unit": "g", "note": "diced", "section": "For the sauce"},
+        {"name": "onion for the sauce", "ingredient": "Onion", "quantity": "1", "note": "chopped", "section": "For the sauce"},
+        {"name": "sour cream", "ingredient": "Sour cream", "quantity": "200", "unit": "g", "section": "For the sauce"}
+      ],
+      "steps": [
+        {"instruction": "Boil 400 g of the potatoes in their skins until soft, then peel and mash them.", "duration_seconds": 1500},
+        {"instruction": "Mix the ground pork with the onion, marjoram, salt and black pepper."},
+        {"instruction": "Peel the other potatoes and grate them very finely. Squeeze them hard in a cloth over a bowl and keep the liquid."},
+        {"instruction": "Let the liquid stand for 5 minutes, pour off the water and keep the white starch at the bottom.", "duration_seconds": 300},
+        {"instruction": "Knead the grated potatoes with the mash, their starch, the potato starch and the salt for the dough."},
+        {"instruction": "Divide into 8 pieces. Flatten each piece in your hand, put filling in the middle, close it and shape a smooth oval without cracks."},
+        {"instruction": "Stir 1 tablespoon of potato starch with cold water into a wide pot of boiling salted water. Lower in the dumplings and simmer gently, until the filling reaches 71 °C in the center.", "duration_seconds": 1800},
+        {"instruction": "Fry the bacon until crisp, add the onion for the sauce and cook until golden."},
+        {"instruction": "Lift out the dumplings with a slotted spoon and serve with the bacon, onion and sour cream."}
+      ]
+    },
+    {
+      "title": "Šaltibarščiai, cold pink beet soup",
+      "wikipedia": "Šaltibarščiai",
+      "description": "A bright pink summer soup of kefir, beets, cucumber and dill, served very cold with hot potatoes on the side. The mix of hot and cold is the point.",
+      "servings": 4,
+      "prep_minutes": 20,
+      "cook_minutes": 25,
+      "total_minutes": 105,
+      "difficulty": "easy",
+      "countries": ["LT", "LV", "BY", "PL"],
+      "terms": [{"kind": "specialty", "name": "Soup"}],
+      "ingredients": [
+        {"name": "cooked beets", "ingredient": "Beet", "quantity": "500", "unit": "g", "note": "peeled and coarsely grated"},
+        {"name": "kefir", "ingredient": "Kefir", "quantity": "1", "unit": "l"},
+        {"name": "cold water", "ingredient": "Water", "quantity": "200", "unit": "ml"},
+        {"name": "large cucumber", "ingredient": "Cucumber", "quantity": "1", "note": "in thin sticks"},
+        {"name": "spring onions", "ingredient": "Spring onion", "quantity": "4", "note": "sliced"},
+        {"name": "dill", "ingredient": "Dill", "quantity": "1", "unit": "bunch", "note": "chopped"},
+        {"name": "eggs", "ingredient": "Egg", "quantity": "4"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1", "unit": "tsp"},
+        {"name": "sour cream", "ingredient": "Sour cream", "quantity": "100", "unit": "g"},
+        {"name": "potatoes", "ingredient": "Potato", "quantity": "800", "unit": "g", "note": "peeled"}
+      ],
+      "steps": [
+        {"instruction": "Boil the eggs for 9 minutes, cool and peel them.", "duration_seconds": 540},
+        {"instruction": "Crush the spring onions with the salt and half of the dill, so that they release their juice."},
+        {"instruction": "Whisk the kefir with the cold water and sour cream. Stir in the onions, beets and cucumber."},
+        {"instruction": "Chill the soup until very cold.", "duration_seconds": 3600},
+        {"instruction": "Boil the potatoes in salted water until tender, drain them and toss them with the rest of the dill.", "duration_seconds": 1200},
+        {"instruction": "Halve the eggs. Serve the soup with egg in each bowl and the hot potatoes on a separate plate."}
+      ]
+    },
+    {
+      "title": "Tinginys, no-bake cocoa biscuit log",
+      "wikipedia": "Tinginys",
+      "description": "Broken biscuits held together by cocoa, butter and condensed milk, rolled into a log and sliced cold. Children make it, and nobody needs an oven.",
+      "servings": 12,
+      "prep_minutes": 15,
+      "cook_minutes": 5,
+      "total_minutes": 260,
+      "difficulty": "easy",
+      "countries": ["LT"],
+      "terms": [{"kind": "specialty", "name": "Dessert"}],
+      "ingredients": [
+        {"name": "plain butter biscuits", "ingredient": "Biscuit", "quantity": "400", "unit": "g"},
+        {"name": "butter", "ingredient": "Butter", "quantity": "200", "unit": "g"},
+        {"name": "sweetened condensed milk", "ingredient": "Condensed milk", "quantity": "400", "unit": "g"},
+        {"name": "cocoa powder", "ingredient": "Cocoa", "quantity": "50", "unit": "g"},
+        {"name": "walnuts", "ingredient": "Walnut", "quantity": "60", "unit": "g", "note": "chopped, if you like them"}
+      ],
+      "steps": [
+        {"instruction": "Break the biscuits into pieces of 1 to 2 cm in a large bowl. Add the walnuts."},
+        {"instruction": "Melt the butter over low heat, whisk in the cocoa powder until smooth, then the condensed milk. Heat gently for 2 minutes without boiling."},
+        {"instruction": "Pour the warm sauce over the biscuits and stir until every piece is covered."},
+        {"instruction": "Spoon the mixture onto baking paper, press it firmly into a log and twist the ends of the paper."},
+        {"instruction": "Chill in the fridge until hard.", "duration_seconds": 14400},
+        {"instruction": "Cut into slices with a sharp knife and keep the rest in the fridge."}
+      ]
+    }
+  ]
+}

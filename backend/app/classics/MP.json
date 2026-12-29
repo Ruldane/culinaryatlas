@@ -1,0 +1,69 @@
+{
+  "country": "MP",
+  "imports": [],
+  "recipes": [
+    {
+      "title": "Tinaktak, beef and green beans in coconut milk",
+      "wikipedia": "Tinaktak",
+      "description": "Ground beef simmered with green beans, tomatoes and coconut milk, bright with lemon. A quick weeknight dish over white rice.",
+      "servings": 4,
+      "prep_minutes": 15,
+      "cook_minutes": 30,
+      "total_minutes": 45,
+      "difficulty": "easy",
+      "countries": ["MP", "GU"],
+      "terms": [{"kind": "specialty", "name": "Stew"}],
+      "ingredients": [
+        {"name": "ground beef", "ingredient": "Beef", "quantity": "600", "unit": "g"},
+        {"name": "vegetable oil", "ingredient": "Vegetable oil", "quantity": "1", "unit": "tbsp"},
+        {"name": "onion", "ingredient": "Onion", "quantity": "1", "note": "chopped"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "4", "unit": "clove", "note": "crushed"},
+        {"name": "hot chili", "ingredient": "Red chili", "quantity": "1", "note": "chopped"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1.5", "unit": "tsp"},
+        {"name": "black pepper", "ingredient": "Black pepper", "quantity": "0.5", "unit": "tsp"},
+        {"name": "green beans", "ingredient": "Green bean", "quantity": "250", "unit": "g", "note": "in 3 cm pieces"},
+        {"name": "cherry tomatoes", "ingredient": "Cherry tomato", "quantity": "250", "unit": "g", "note": "halved"},
+        {"name": "coconut milk", "ingredient": "Coconut milk", "quantity": "400", "unit": "ml"},
+        {"name": "lemon juice", "ingredient": "Lemon", "quantity": "1", "unit": "tbsp"},
+        {"name": "rice", "ingredient": "Rice", "quantity": "300", "unit": "g", "note": "weighed dry, cooked, to serve"}
+      ],
+      "steps": [
+        {"instruction": "Cook the onion in the oil in a wide pan until soft, then add the garlic and chili for 1 minute.", "duration_seconds": 360},
+        {"instruction": "Add the beef, salt and pepper, break it up and fry until no pink is left and it reads 71 °C in the center of the thickest lumps.", "duration_seconds": 480},
+        {"instruction": "Add the green beans and 3 tablespoons of water, cover and cook until almost tender.", "duration_seconds": 420},
+        {"instruction": "Pour in the coconut milk, add the tomatoes and simmer gently. Do not let it boil hard.", "duration_seconds": 360},
+        {"instruction": "Take off the heat, stir in the lemon juice and taste for salt."},
+        {"instruction": "Serve over the hot rice."}
+      ]
+    },
+    {
+      "title": "Apigigi', grilled cassava and coconut in banana leaf",
+      "wikipedia": "Apigigi'",
+      "description": "Sticky strips of grated cassava, young coconut and sugar, wrapped in banana leaf and grilled until they smell of smoke. Keep them thin, so they cook through.",
+      "servings": 12,
+      "prep_minutes": 40,
+      "cook_minutes": 40,
+      "total_minutes": 85,
+      "difficulty": "medium",
+      "countries": ["MP", "GU"],
+      "terms": [{"kind": "specialty", "name": "Dessert"}],
+      "ingredients": [
+        {"name": "grated cassava", "ingredient": "Cassava", "quantity": "900", "unit": "g", "note": "frozen and thawed, or fresh, peeled and finely grated"},
+        {"name": "young coconut meat", "ingredient": "Coconut", "quantity": "200", "unit": "g", "note": "chopped; or frozen grated coconut"},
+        {"name": "coconut milk", "ingredient": "Coconut milk", "quantity": "200", "unit": "ml"},
+        {"name": "sugar", "ingredient": "Sugar", "quantity": "150", "unit": "g"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "0.25", "unit": "tsp"},
+        {"name": "banana leaves", "ingredient": "Banana leaf", "quantity": "3", "note": "thawed"}
+      ],
+      "steps": [
+        {"instruction": "Squeeze the cassava hard in a cloth and throw the liquid away."},
+        {"instruction": "Mix the cassava with the coconut meat, coconut milk, sugar and salt to a thick paste."},
+        {"instruction": "Pass the banana leaves over a flame or a hot pan until soft and cut them into 12 pieces of 20 by 25 cm."},
+        {"instruction": "Spread 3 tablespoons of paste in a strip on each piece, 15 cm long and 1.5 cm thick. Fold the leaf over it and close the ends with toothpicks soaked in water."},
+        {"instruction": "Steam the parcels until the paste is firm and clear all the way through. No white, floury part may be left.", "duration_seconds": 1500},
+        {"instruction": "Grill them on medium heat, turning, until the leaves are charred and the cassava is golden in places.", "duration_seconds": 600},
+        {"instruction": "Let them cool a little and eat them from the leaf, warm or cold."}
+      ]
+    }
+  ]
+}

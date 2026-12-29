@@ -1,0 +1,80 @@
+{
+  "country": "SO",
+  "imports": [
+    "Cookbook:Canjeero (Somali Pancake)",
+    "Cookbook:Suqaar (Somali Spiced Meat Stir-fry)"
+  ],
+  "recipes": [
+    {
+      "title": "Bariis iskukaris, one-pot rice with lamb",
+      "wikipedia": "Bariis iskukaris",
+      "description": "Basmati rice cooked in lamb broth with the warm Somali spice mix xawaash, raisins and peppers. A banana on the side is not a joke: its sweetness belongs to the plate.",
+      "servings": 5,
+      "prep_minutes": 25,
+      "cook_minutes": 105,
+      "total_minutes": 130,
+      "difficulty": "medium",
+      "countries": ["SO"],
+      "terms": [{"kind": "specialty", "name": "Rice"}],
+      "ingredients": [
+        {"name": "lamb shoulder", "ingredient": "Lamb", "quantity": "800", "unit": "g", "note": "bone in, in large pieces"},
+        {"name": "water", "ingredient": "Water", "quantity": "1.6", "unit": "l"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "2.5", "unit": "tsp"},
+        {"name": "ghee", "ingredient": "Ghee", "quantity": "4", "unit": "tbsp", "note": "or neutral oil"},
+        {"name": "onions", "ingredient": "Onion", "quantity": "2", "note": "sliced"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "3", "unit": "clove", "note": "crushed"},
+        {"name": "cinnamon stick", "ingredient": "Cinnamon", "quantity": "1"},
+        {"name": "cardamom pods", "ingredient": "Cardamom", "quantity": "5", "note": "cracked"},
+        {"name": "whole cloves", "ingredient": "Cloves", "quantity": "4"},
+        {"name": "ground cumin", "ingredient": "Cumin", "quantity": "1.5", "unit": "tsp"},
+        {"name": "ground coriander", "ingredient": "Coriander seed", "quantity": "1", "unit": "tsp"},
+        {"name": "ground turmeric", "ingredient": "Turmeric", "quantity": "1", "unit": "tsp"},
+        {"name": "tomatoes", "ingredient": "Tomato", "quantity": "2", "note": "chopped"},
+        {"name": "basmati rice", "ingredient": "Rice", "quantity": "400", "unit": "g", "note": "rinsed and soaked for 20 minutes"},
+        {"name": "red bell pepper", "ingredient": "Bell pepper", "quantity": "1", "note": "in strips"},
+        {"name": "raisins", "ingredient": "Raisins", "quantity": "80", "unit": "g"},
+        {"name": "bananas", "ingredient": "Banana", "quantity": "4"}
+      ],
+      "steps": [
+        {"instruction": "Simmer the lamb in the water with 1.5 tsp of the salt, covered, until tender. Lift it out and keep the broth.", "duration_seconds": 4200},
+        {"instruction": "Heat half of the ghee in a heavy pot and cook the onions until brown. Take out a few spoonfuls for the top.", "duration_seconds": 720},
+        {"instruction": "Add the garlic, cinnamon stick, cardamom, cloves, cumin, coriander and turmeric, and stir for 1 minute. Add the tomatoes and cook until soft.", "duration_seconds": 300},
+        {"instruction": "Drain the rice and stir it into the pot. Add 750 ml of the hot broth and the rest of the salt, and bring to a boil."},
+        {"instruction": "Cover tightly and cook on the lowest heat until the broth is gone. Then rest the rice off the heat for 10 minutes.", "duration_seconds": 900},
+        {"instruction": "Meanwhile, brown the lamb in the rest of the ghee. Add the bell pepper and the raisins, and fry until the raisins swell.", "duration_seconds": 420},
+        {"instruction": "Pile the rice on a wide dish. Top it with the lamb, bell pepper, raisins and fried onions, and serve with the bananas."}
+      ]
+    },
+    {
+      "title": "Xalwo, cardamom and nutmeg sweet",
+      "wikipedia": "Halva",
+      "description": "The shiny, jelly-like sweet of Somali weddings and Eid, full of cardamom, nutmeg and ghee. It asks for patience and a strong arm: stir without stopping until it comes away from the pot.",
+      "servings": 16,
+      "prep_minutes": 10,
+      "cook_minutes": 50,
+      "total_minutes": 240,
+      "difficulty": "medium",
+      "countries": ["SO", "DJ"],
+      "terms": [{"kind": "specialty", "name": "Dessert"}],
+      "ingredients": [
+        {"name": "cornstarch", "ingredient": "Cornstarch", "quantity": "120", "unit": "g"},
+        {"name": "water", "ingredient": "Water", "quantity": "750", "unit": "ml"},
+        {"name": "sugar", "ingredient": "Sugar", "quantity": "450", "unit": "g"},
+        {"name": "saffron threads", "ingredient": "Saffron", "quantity": "0.25", "unit": "tsp", "note": "or a drop of orange food color"},
+        {"name": "ghee", "ingredient": "Ghee", "quantity": "130", "unit": "g", "note": "melted"},
+        {"name": "ground cardamom", "ingredient": "Cardamom", "quantity": "1.5", "unit": "tsp"},
+        {"name": "ground nutmeg", "ingredient": "Nutmeg", "quantity": "0.5", "unit": "tsp"},
+        {"name": "roasted unsalted peanuts", "ingredient": "Peanut", "quantity": "80", "unit": "g", "note": "optional"}
+      ],
+      "steps": [
+        {"instruction": "Whisk the cornstarch with 250 ml of the water until smooth."},
+        {"instruction": "Boil the other 500 ml of water with the sugar and saffron in a heavy, deep pot until the sugar melts.", "duration_seconds": 300},
+        {"instruction": "Lower the heat. Stir the cornstarch again and pour it in slowly while you whisk, until the mixture turns thick and clear."},
+        {"instruction": "Add the ghee a few spoonfuls at a time, and wait until each one is absorbed. Keep stirring with a wooden spoon. The mixture is very hot and it spits."},
+        {"instruction": "Cook on low heat, always stirring, until it is dark and glossy, leaves the sides of the pot and lets out a little ghee.", "duration_seconds": 2100},
+        {"instruction": "Stir in the cardamom, nutmeg and peanuts for 2 minutes.", "duration_seconds": 120},
+        {"instruction": "Spread it in an oiled dish of 20 cm. Let it set at room temperature, then cut it into small pieces.", "duration_seconds": 10800}
+      ]
+    }
+  ]
+}

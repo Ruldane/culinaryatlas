@@ -1,0 +1,100 @@
+{
+  "country": "CF",
+  "imports": [
+    "Cookbook:M'batata (Sweet Potato And Peanut Soup)"
+  ],
+  "recipes": [
+    {
+      "title": "Maboké, spiced fish in banana leaves",
+      "wikipedia": "Maboké",
+      "description": "River fish with tomato, onion and chile, closed in a leaf parcel and cooked in its own steam. Without banana leaves, use baking paper with foil around it.",
+      "servings": 4, "prep_minutes": 25, "cook_minutes": 30, "total_minutes": 55,
+      "difficulty": "easy",
+      "countries": ["CF", "CD", "CG"],
+      "terms": [],
+      "ingredients": [
+        {"name": "white fish fillets", "ingredient": "White fish", "quantity": "800", "unit": "g", "note": "Nile perch, catfish or tilapia"},
+        {"name": "lemon", "ingredient": "Lemon", "quantity": "1", "note": "juiced"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "3", "unit": "clove"},
+        {"name": "fresh ginger", "ingredient": "Ginger", "quantity": "15", "unit": "g", "note": "peeled"},
+        {"name": "hot chile", "ingredient": "Chile pepper", "quantity": "1", "note": "seeds removed for less heat"},
+        {"name": "vegetable oil", "ingredient": "Vegetable oil", "quantity": "3", "unit": "tbsp"},
+        {"name": "onions", "ingredient": "Onion", "quantity": "2", "note": "thinly sliced"},
+        {"name": "tomatoes", "ingredient": "Tomato", "quantity": "3", "note": "sliced"},
+        {"name": "scallions", "ingredient": "Scallion", "quantity": "4", "note": "chopped"},
+        {"name": "banana leaves", "ingredient": "Banana leaf", "quantity": "4", "note": "large pieces, thawed if frozen; or baking paper and foil"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1.5", "unit": "tsp"}
+      ],
+      "steps": [
+        {"instruction": "Heat the oven to 200 °C, or light a grill and let the coals turn grey."},
+        {"instruction": "Pound the garlic, ginger, chile and salt to a paste. Mix in the lemon juice and the vegetable oil and rub it over the fish."},
+        {"instruction": "Wipe the banana leaves and pass them over a flame or a hot pan for a few seconds, until they are shiny and bend without breaking."},
+        {"instruction": "Divide half of the onions, tomatoes and scallions between the leaves. Lay the fish on top and cover with the rest and any paste left in the bowl."},
+        {"instruction": "Fold the leaves into tight parcels and tie them with kitchen string."},
+        {"instruction": "Bake the parcels on a tray, or grill them away from the flames, until the fish flakes and reaches 63 °C in the center.", "duration_seconds": 1800},
+        {"instruction": "Open the parcels at the table: the steam is very hot. Eat the fish with its juice and leave the leaves."}
+      ]
+    },
+    {
+      "title": "Kanda ti nyma, spicy beef meatballs in peanut sauce",
+      "wikipedia": "Cuisine of the Central African Republic", "pictured": false,
+      "description": "Beef meatballs with onion and chile, simmered in a tomato and peanut sauce. Chilling them first keeps them round in the pot.",
+      "servings": 4, "prep_minutes": 30, "cook_minutes": 40, "total_minutes": 85,
+      "difficulty": "medium",
+      "countries": ["CF"],
+      "terms": [{"kind": "specialty", "name": "Stew"}],
+      "ingredients": [
+        {"name": "ground beef", "ingredient": "Beef", "quantity": "600", "unit": "g", "section": "For the meatballs"},
+        {"name": "onion", "ingredient": "Onion", "quantity": "1", "note": "grated", "section": "For the meatballs"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "2", "unit": "clove", "note": "crushed", "section": "For the meatballs"},
+        {"name": "hot chile", "ingredient": "Chile pepper", "quantity": "1", "note": "finely chopped", "section": "For the meatballs"},
+        {"name": "egg", "ingredient": "Egg", "quantity": "1", "section": "For the meatballs"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1", "unit": "tsp", "section": "For the meatballs"},
+        {"name": "peanut oil", "ingredient": "Peanut oil", "quantity": "3", "unit": "tbsp", "section": "For the sauce"},
+        {"name": "onion", "ingredient": "Onion", "quantity": "1", "note": "chopped", "section": "For the sauce"},
+        {"name": "tomatoes", "ingredient": "Tomato", "quantity": "4", "note": "chopped", "section": "For the sauce"},
+        {"name": "peanut butter", "ingredient": "Peanut butter", "quantity": "120", "unit": "g", "note": "unsweetened", "section": "For the sauce"},
+        {"name": "water", "ingredient": "Water", "quantity": "500", "unit": "ml", "section": "For the sauce"},
+        {"name": "salt", "ingredient": "Salt", "section": "For the sauce", "text": "Salt, to taste"}
+      ],
+      "steps": [
+        {"instruction": "Mix the ground beef with the grated onion, garlic, chile, egg and salt until it holds together. Shape about 20 small balls."},
+        {"instruction": "Chill the meatballs in the fridge so that they firm up.", "duration_seconds": 900},
+        {"instruction": "Heat the peanut oil in a wide pot, brown the meatballs on all sides and set them aside. They finish cooking in the sauce."},
+        {"instruction": "Cook the chopped onion in the same oil until golden, add the tomatoes and cook until they form a thick sauce.", "duration_seconds": 600},
+        {"instruction": "Whisk the peanut butter with the water and pour it into the pot. Bring to a simmer, stirring."},
+        {"instruction": "Return the meatballs, cover halfway and simmer on low heat until they reach 71 °C in the center and the oil rises to the top of the sauce.", "duration_seconds": 1200},
+        {"instruction": "Taste the sauce, add salt if needed and serve hot."}
+      ]
+    },
+    {
+      "title": "Shrimp with boiled yam",
+      "wikipedia": "Cuisine of the Central African Republic", "pictured": false,
+      "description": "Shrimp in a quick tomato, ginger and chile sauce, spooned over thick slices of plain yam. Add the shrimp last: they need only a few minutes.",
+      "servings": 4, "prep_minutes": 25, "cook_minutes": 35, "total_minutes": 60,
+      "difficulty": "easy",
+      "countries": ["CF"],
+      "terms": [],
+      "ingredients": [
+        {"name": "white yam", "ingredient": "Yam", "quantity": "1", "unit": "kg", "note": "sold in African shops; sweet potato also works"},
+        {"name": "raw shrimp", "ingredient": "Shrimp", "quantity": "600", "unit": "g", "note": "peeled"},
+        {"name": "vegetable oil", "ingredient": "Vegetable oil", "quantity": "3", "unit": "tbsp"},
+        {"name": "onion", "ingredient": "Onion", "quantity": "1", "note": "chopped"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "3", "unit": "clove", "note": "chopped"},
+        {"name": "fresh ginger", "ingredient": "Ginger", "quantity": "15", "unit": "g", "note": "grated"},
+        {"name": "tomatoes", "ingredient": "Tomato", "quantity": "4", "note": "chopped"},
+        {"name": "hot chile", "ingredient": "Chile pepper", "quantity": "1", "note": "chopped"},
+        {"name": "lime", "ingredient": "Lime", "quantity": "1", "note": "juiced"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1.5", "unit": "tsp"}
+      ],
+      "steps": [
+        {"instruction": "Peel the white yam thickly, cut it into 2 cm slices and rinse them."},
+        {"instruction": "Cover the white yam with water, add 1 teaspoon of the salt and boil until a knife slides in easily. Drain.", "duration_seconds": 1200},
+        {"instruction": "While the yam boils, fry the onion in the vegetable oil until soft. Stir in the garlic, ginger and chile for the last minute.", "duration_seconds": 360},
+        {"instruction": "Add the tomatoes and the rest of the salt and cook until the sauce is thick and the oil separates.", "duration_seconds": 600},
+        {"instruction": "Stir in the shrimp and cook until they are pink and opaque all the way through.", "duration_seconds": 240},
+        {"instruction": "Add the lime juice and spoon the shrimp and sauce over the hot yam."}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,145 @@
+{
+  "country": "SV",
+  "imports": [],
+  "recipes": [
+    {
+      "title": "Pupusas revueltas with curtido",
+      "wikipedia": "Pupusa",
+      "description": "Thick corn cakes with cheese, beans and pork sealed inside, griddled until the cheese leaks out and crisps. The sharp cabbage curtido and tomato sauce belong with them.",
+      "servings": 4, "prep_minutes": 50, "cook_minutes": 30, "total_minutes": 140,
+      "difficulty": "medium",
+      "countries": ["SV", "HN"],
+      "terms": [{"kind": "specialty", "name": "Bread"}],
+      "ingredients": [
+        {"name": "white cabbage", "ingredient": "Cabbage", "quantity": "350", "unit": "g", "note": "finely shredded", "section": "For the curtido"},
+        {"name": "carrot", "ingredient": "Carrot", "quantity": "1", "note": "grated", "section": "For the curtido"},
+        {"name": "onion", "ingredient": "Onion", "quantity": "0.5", "note": "thinly sliced", "section": "For the curtido"},
+        {"name": "white vinegar", "ingredient": "Vinegar", "quantity": "120", "unit": "ml", "section": "For the curtido"},
+        {"name": "dried oregano", "ingredient": "Oregano", "quantity": "1", "unit": "tsp", "section": "For the curtido"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1", "unit": "tsp", "section": "For the curtido"},
+        {"name": "pork shoulder", "ingredient": "Pork", "quantity": "250", "unit": "g", "note": "in 1 cm cubes", "section": "For the filling"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "0.5", "unit": "tsp", "section": "For the filling"},
+        {"name": "tomato", "ingredient": "Tomato", "quantity": "1", "note": "chopped", "section": "For the filling"},
+        {"name": "thick refried red beans", "ingredient": "Refried beans", "quantity": "200", "unit": "g", "section": "For the filling"},
+        {"name": "mozzarella", "ingredient": "Mozzarella", "quantity": "250", "unit": "g", "note": "finely grated; in place of quesillo", "section": "For the filling"},
+        {"name": "masa harina", "ingredient": "Masa harina", "quantity": "400", "unit": "g", "section": "For the dough"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1", "unit": "tsp", "section": "For the dough"},
+        {"name": "warm water", "ingredient": "Water", "quantity": "560", "unit": "ml", "section": "For the dough"},
+        {"name": "vegetable oil", "ingredient": "Vegetable oil", "quantity": "2", "unit": "tbsp", "section": "For the dough"},
+        {"name": "tomato sauce", "ingredient": "Tomato sauce", "quantity": "250", "unit": "ml", "note": "warm", "section": "To serve"}
+      ],
+      "steps": [
+        {"instruction": "Pour boiling water over the cabbage, drain it after 1 minute, and mix it with the carrot, onion, vinegar, 100 ml of water, the oregano and 1 teaspoon of salt. Chill it for at least 1 hour.", "duration_seconds": 3600},
+        {"instruction": "Cook the pork with half a teaspoon of salt and 150 ml of water in a covered pan until tender. Take off the lid and let it brown in its own fat.", "duration_seconds": 1500},
+        {"instruction": "Blend the pork with the chopped tomato to a coarse paste. Mix it with the beans and mozzarella."},
+        {"instruction": "Knead the masa harina, 1 teaspoon of salt and the warm water to a soft dough that does not crack. Cover it for 10 minutes.", "duration_seconds": 600},
+        {"instruction": "With oiled hands, roll a ball of dough a little larger than a golf ball, press a hollow in it and fill it with a heaped tablespoon of filling. Close it and pat it to a disk of 1 cm. Make 12."},
+        {"instruction": "Cook the pupusas on a lightly oiled griddle over medium heat until brown spots form and they no longer stick, 4 minutes on each side.", "duration_seconds": 480},
+        {"instruction": "Serve hot with the curtido and the tomato sauce."}
+      ]
+    },
+    {
+      "title": "Panes con pollo",
+      "wikipedia": "Salvadoran cuisine",
+      "pictured": false,
+      "description": "Long rolls that overflow with stewed chicken, watercress and pickled vegetables, soaked in a sauce of toasted seeds and tomato. Have napkins ready. Turkey replaces the chicken at Christmas.",
+      "servings": 6, "prep_minutes": 35, "cook_minutes": 75, "total_minutes": 110,
+      "difficulty": "medium",
+      "countries": ["SV"],
+      "terms": [],
+      "ingredients": [
+        {"name": "chicken legs", "ingredient": "Chicken", "quantity": "1.3", "unit": "kg", "note": "cut into thighs and drumsticks"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "2", "unit": "tsp"},
+        {"name": "vegetable oil", "ingredient": "Vegetable oil", "quantity": "2", "unit": "tbsp"},
+        {"name": "pumpkin seeds", "ingredient": "Pumpkin seed", "quantity": "40", "unit": "g"},
+        {"name": "sesame seeds", "ingredient": "Sesame seed", "quantity": "40", "unit": "g"},
+        {"name": "dried guajillo chilies", "ingredient": "Guajillo chili", "quantity": "2", "note": "seeded"},
+        {"name": "bay leaves", "ingredient": "Bay leaf", "quantity": "2"},
+        {"name": "dried oregano", "ingredient": "Oregano", "quantity": "1", "unit": "tsp"},
+        {"name": "tomatoes", "ingredient": "Tomato", "quantity": "8", "note": "halved"},
+        {"name": "onion", "ingredient": "Onion", "quantity": "1", "note": "quartered"},
+        {"name": "green bell pepper", "ingredient": "Bell pepper", "quantity": "1", "note": "quartered"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "4", "unit": "clove"},
+        {"name": "bolillo rolls or short baguettes", "ingredient": "Bread", "quantity": "6"},
+        {"name": "mayonnaise", "ingredient": "Mayonnaise", "quantity": "80", "unit": "g"},
+        {"name": "watercress", "ingredient": "Watercress", "quantity": "100", "unit": "g"},
+        {"name": "cucumber", "ingredient": "Cucumber", "quantity": "1", "note": "sliced"},
+        {"name": "radishes", "ingredient": "Radish", "quantity": "6", "note": "sliced"}
+      ],
+      "steps": [
+        {"instruction": "Salt the chicken and brown it in the oil in a wide pot. Take it out.", "duration_seconds": 600},
+        {"instruction": "Toast the pumpkin seeds, sesame seeds, guajillo chilies, bay leaves and oregano in a dry pan until the sesame is golden.", "duration_seconds": 180},
+        {"instruction": "Blend the toasted spices with the tomatoes, onion, bell pepper, garlic and 300 ml of water until smooth. Strain it into the pot."},
+        {"instruction": "Bring the sauce to a simmer, return the chicken, cover, and cook until it is very tender and at least 74 °C in the center.", "duration_seconds": 2700},
+        {"instruction": "Take the chicken off the bone in large pieces. Boil the sauce for a few minutes if it is thin.", "duration_seconds": 300},
+        {"instruction": "Split the rolls and spread them with the mayonnaise. Fill them with watercress, chicken, cucumber and radishes."},
+        {"instruction": "Spoon plenty of hot sauce over the filling and serve at once."}
+      ]
+    },
+    {
+      "title": "Quesadilla salvadoreña",
+      "wikipedia": "Quesadilla salvadoreña",
+      "description": "Not the Mexican one: this is a sweet, buttery cake with rice flour and salty cheese, topped with sesame seeds. Salvadorans have it with coffee. The cheese makes the edges chewy.",
+      "servings": 12, "prep_minutes": 20, "cook_minutes": 40, "total_minutes": 60,
+      "difficulty": "easy",
+      "countries": ["SV", "GT", "HN"],
+      "terms": [{"kind": "specialty", "name": "Dessert"}],
+      "ingredients": [
+        {"name": "soft butter", "ingredient": "Butter", "quantity": "200", "unit": "g", "note": "plus a little for the tin"},
+        {"name": "sugar", "ingredient": "Sugar", "quantity": "250", "unit": "g"},
+        {"name": "eggs", "ingredient": "Egg", "quantity": "4"},
+        {"name": "sour cream", "ingredient": "Sour cream", "quantity": "240", "unit": "g"},
+        {"name": "milk", "ingredient": "Milk", "quantity": "60", "unit": "ml"},
+        {"name": "Parmesan or queso duro blando", "ingredient": "Parmesan", "quantity": "150", "unit": "g", "note": "finely grated"},
+        {"name": "rice flour", "ingredient": "Rice flour", "quantity": "250", "unit": "g"},
+        {"name": "baking powder", "ingredient": "Baking powder", "quantity": "2", "unit": "tsp"},
+        {"name": "sesame seeds", "ingredient": "Sesame seed", "quantity": "3", "unit": "tbsp"}
+      ],
+      "steps": [
+        {"instruction": "Heat the oven to 175 °C. Butter a tin of 23 by 33 cm and line the bottom with baking paper."},
+        {"instruction": "Beat the butter and sugar until pale and fluffy. Beat in the eggs one at a time.", "duration_seconds": 300},
+        {"instruction": "Stir in the sour cream, milk and Parmesan."},
+        {"instruction": "Mix the rice flour with the baking powder and fold it in until the batter is smooth."},
+        {"instruction": "Pour the batter into the tin and cover the top evenly with the sesame seeds."},
+        {"instruction": "Bake until deep golden, when a skewer comes out clean. Cover with foil if the top browns too soon.", "duration_seconds": 2400},
+        {"instruction": "Let it cool in the tin, then cut squares. It firms up as it cools."}
+      ]
+    },
+    {
+      "title": "Sopa de pata",
+      "wikipedia": "Sopa de pata",
+      "description": "A rich weekend soup of cow's foot and tripe with cassava, corn, plantain and chayote. Long simmering turns the broth silky, and lime at the table cuts the fat.",
+      "servings": 8, "prep_minutes": 40, "cook_minutes": 240, "total_minutes": 280,
+      "difficulty": "medium",
+      "countries": ["SV"],
+      "terms": [{"kind": "specialty", "name": "Soup"}],
+      "ingredients": [
+        {"name": "cow's foot", "ingredient": "Beef foot", "quantity": "1.2", "unit": "kg", "note": "cleaned and sawn in pieces by the butcher"},
+        {"name": "honeycomb tripe", "ingredient": "Tripe", "quantity": "700", "unit": "g", "note": "cleaned"},
+        {"name": "limes", "ingredient": "Lime", "quantity": "4"},
+        {"name": "onion", "ingredient": "Onion", "quantity": "1", "note": "halved"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "6", "unit": "clove"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1.5", "unit": "tbsp"},
+        {"name": "tomatoes", "ingredient": "Tomato", "quantity": "4"},
+        {"name": "achiote paste", "ingredient": "Achiote paste", "quantity": "1", "unit": "tbsp"},
+        {"name": "ground cumin", "ingredient": "Cumin", "quantity": "1", "unit": "tsp"},
+        {"name": "cassava", "ingredient": "Cassava", "quantity": "500", "unit": "g", "note": "peeled thickly, in 5 cm pieces"},
+        {"name": "corn cobs", "ingredient": "Corn", "quantity": "2", "note": "each cut in 4"},
+        {"name": "green plantain", "ingredient": "Plantain", "quantity": "1", "note": "peeled, in thick slices"},
+        {"name": "chayotes", "ingredient": "Chayote", "quantity": "2", "note": "in wedges; or zucchini"},
+        {"name": "green beans", "ingredient": "Green beans", "quantity": "200", "unit": "g", "note": "trimmed"},
+        {"name": "white cabbage", "ingredient": "Cabbage", "quantity": "300", "unit": "g", "note": "in wedges"},
+        {"name": "fresh coriander", "ingredient": "Coriander", "quantity": "1", "unit": "bunch", "note": "chopped"}
+      ],
+      "steps": [
+        {"instruction": "Rub the cow's foot and tripe with the juice of 1 lime and rinse them. Cover with cold water, boil for 10 minutes, and throw that water away.", "duration_seconds": 600},
+        {"instruction": "Cover the cow's foot and tripe with 4.5 liters of fresh water. Add the onion, garlic and salt and simmer until both are very tender. Top up with hot water when needed.", "duration_seconds": 10800},
+        {"instruction": "Lift out the meat. Cut the tripe into strips, take the meat and jelly off the bones, and skim the fat from the broth."},
+        {"instruction": "Blend the tomatoes, the achiote paste, the cumin and a ladle of broth and stir this into the pot."},
+        {"instruction": "Add the cassava, corn and green plantain and simmer for 20 minutes.", "duration_seconds": 1200},
+        {"instruction": "Add the chayotes, green beans and cabbage and cook until all is tender and the cassava has no hard part.", "duration_seconds": 1080},
+        {"instruction": "Return the meat to the soup, heat it through, and stir in the coriander. Serve with the other limes in wedges."}
+      ]
+    }
+  ]
+}

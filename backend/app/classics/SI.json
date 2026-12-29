@@ -1,0 +1,120 @@
+{
+  "country": "SI",
+  "imports": ["Cookbook:Prekmurska Gibanica (Slovenian Layered Strudel Cake)"],
+  "recipes": [
+    {
+      "title": "Idrijski žlikrofi, potato dumplings from Idrija",
+      "wikipedia": "Idrijski žlikrofi",
+      "description": "Hat-shaped little dumplings with potato, bacon and chives, served in crumbs or with a meat sauce. The dent in the top holds the butter.",
+      "servings": 4,
+      "prep_minutes": 75,
+      "cook_minutes": 12,
+      "total_minutes": 115,
+      "difficulty": "hard",
+      "countries": ["SI"],
+      "terms": [{"kind": "region", "name": "Idrija", "country": "SI"}, {"kind": "specialty", "name": "Dumpling"}],
+      "ingredients": [
+        {"name": "plain flour", "ingredient": "Wheat flour", "quantity": "300", "unit": "g", "section": "For the dough"},
+        {"name": "eggs", "ingredient": "Egg", "quantity": "2", "section": "For the dough"},
+        {"name": "lukewarm water", "ingredient": "Water", "quantity": "50", "unit": "ml", "section": "For the dough"},
+        {"name": "sunflower oil", "ingredient": "Sunflower oil", "quantity": "1", "unit": "tbsp", "section": "For the dough"},
+        {"name": "salt for the dough", "ingredient": "Salt", "quantity": "0.5", "unit": "tsp", "section": "For the dough"},
+        {"name": "floury potatoes", "ingredient": "Potato", "quantity": "500", "unit": "g", "section": "For the filling"},
+        {"name": "smoked bacon", "ingredient": "Bacon", "quantity": "60", "unit": "g", "note": "very finely chopped", "section": "For the filling"},
+        {"name": "small onion", "ingredient": "Onion", "quantity": "1", "note": "finely chopped", "section": "For the filling"},
+        {"name": "chives", "ingredient": "Chives", "quantity": "2", "unit": "tbsp", "note": "chopped", "section": "For the filling"},
+        {"name": "dried marjoram", "ingredient": "Marjoram", "quantity": "0.5", "unit": "tsp", "section": "For the filling"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1", "unit": "tsp", "section": "For the filling"},
+        {"name": "black pepper", "ingredient": "Black pepper", "quantity": "0.5", "unit": "tsp", "section": "For the filling"},
+        {"name": "butter", "ingredient": "Butter", "quantity": "60", "unit": "g", "section": "To serve"},
+        {"name": "dry breadcrumbs", "ingredient": "Breadcrumbs", "quantity": "50", "unit": "g", "section": "To serve"}
+      ],
+      "steps": [
+        {"instruction": "Mix the flour, eggs, lukewarm water, sunflower oil and the salt for the dough. Knead for 10 minutes, cover and let it rest.", "duration_seconds": 1800},
+        {"instruction": "Boil the potatoes until soft, drain and mash them.", "duration_seconds": 1500},
+        {"instruction": "Cook the bacon in a pan until it is done, add the onion and cook until golden. Mix into the potatoes with the chives, marjoram, salt and black pepper."},
+        {"instruction": "Roll hazelnut-size balls of the filling, about 2 teaspoons each."},
+        {"instruction": "Roll the dough to 2 mm in long strips. Set the balls in a line, 3 cm apart, fold the dough over them and press between them."},
+        {"instruction": "Cut between the balls. Pinch the ends into ears and press a small dent in the top with your finger."},
+        {"instruction": "Boil in batches in salted water. They are done 2 minutes after they float."},
+        {"instruction": "Toast the breadcrumbs in the butter until golden and toss the drained dumplings in them."}
+      ]
+    },
+    {
+      "title": "Jota, bean and sauerkraut soup",
+      "wikipedia": "Jota (food)",
+      "description": "A thick, sour winter soup of beans, sauerkraut, potatoes and smoked pork. Mash some of the beans and potatoes to give it body.",
+      "servings": 6,
+      "prep_minutes": 20,
+      "cook_minutes": 125,
+      "total_minutes": 645,
+      "difficulty": "easy",
+      "countries": ["SI", "IT", "HR"],
+      "terms": [{"kind": "specialty", "name": "Soup"}],
+      "ingredients": [
+        {"name": "dried borlotti beans", "ingredient": "Borlotti beans", "quantity": "300", "unit": "g"},
+        {"name": "smoked pork ribs", "ingredient": "Pork", "quantity": "500", "unit": "g"},
+        {"name": "sauerkraut", "ingredient": "Sauerkraut", "quantity": "500", "unit": "g"},
+        {"name": "potatoes", "ingredient": "Potato", "quantity": "400", "unit": "g", "note": "in cubes"},
+        {"name": "onion", "ingredient": "Onion", "quantity": "1", "note": "chopped"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "3", "unit": "clove", "note": "chopped"},
+        {"name": "olive oil", "ingredient": "Olive oil", "quantity": "3", "unit": "tbsp"},
+        {"name": "plain flour", "ingredient": "Wheat flour", "quantity": "1", "unit": "tbsp"},
+        {"name": "bay leaves", "ingredient": "Bay leaf", "quantity": "2"},
+        {"name": "black pepper", "ingredient": "Black pepper", "quantity": "0.5", "unit": "tsp"},
+        {"name": "water", "ingredient": "Water", "quantity": "2", "unit": "l"},
+        {"name": "salt", "ingredient": "Salt", "text": "Salt, to taste"}
+      ],
+      "steps": [
+        {"instruction": "Soak the beans overnight in plenty of cold water in the fridge, then drain them.", "duration_seconds": 28800},
+        {"instruction": "Cover the beans with fresh water, boil them hard for 10 minutes and drain.", "duration_seconds": 600},
+        {"instruction": "Put the beans in a pot with half of the water and simmer until soft.", "duration_seconds": 4200},
+        {"instruction": "In a second pot, simmer the smoked ribs, sauerkraut and bay leaves in the rest of the water until the meat is tender.", "duration_seconds": 3600},
+        {"instruction": "Add the potatoes to the beans for the last 20 minutes, then mash a third of the beans and potatoes in the pot."},
+        {"instruction": "Cook the onion in the olive oil until golden, stir in the garlic and flour and cook for 1 minute."},
+        {"instruction": "Join both pots, stir in the onion mixture and black pepper and simmer until thick.", "duration_seconds": 1200},
+        {"instruction": "Take the meat off the bones and return it. Remove the bay leaves, taste, add salt if needed and serve hot."}
+      ]
+    },
+    {
+      "title": "Potica, walnut roll for the feast days",
+      "wikipedia": "Potica",
+      "description": "A tall ring of fine yeast dough rolled around walnuts, honey and cream. Roll it tightly and prick it, so that no air gaps open inside.",
+      "servings": 16,
+      "prep_minutes": 60,
+      "cook_minutes": 60,
+      "total_minutes": 300,
+      "difficulty": "hard",
+      "countries": ["SI"],
+      "terms": [{"kind": "specialty", "name": "Pastry"}, {"kind": "specialty", "name": "Dessert"}],
+      "ingredients": [
+        {"name": "plain flour", "ingredient": "Wheat flour", "quantity": "500", "unit": "g", "section": "For the dough"},
+        {"name": "instant yeast", "ingredient": "Yeast", "quantity": "7", "unit": "g", "section": "For the dough"},
+        {"name": "sugar", "ingredient": "Sugar", "quantity": "60", "unit": "g", "section": "For the dough"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1", "unit": "tsp", "section": "For the dough"},
+        {"name": "warm milk", "ingredient": "Milk", "quantity": "230", "unit": "ml", "section": "For the dough"},
+        {"name": "egg yolks", "ingredient": "Egg", "quantity": "3", "section": "For the dough"},
+        {"name": "soft butter", "ingredient": "Butter", "quantity": "90", "unit": "g", "section": "For the dough"},
+        {"name": "dark rum", "ingredient": "Rum", "quantity": "2", "unit": "tbsp", "note": "or milk", "section": "For the dough"},
+        {"name": "walnuts", "ingredient": "Walnut", "quantity": "500", "unit": "g", "note": "finely ground", "section": "For the filling"},
+        {"name": "cream", "ingredient": "Cream", "quantity": "180", "unit": "ml", "note": "hot", "section": "For the filling"},
+        {"name": "honey", "ingredient": "Honey", "quantity": "120", "unit": "g", "section": "For the filling"},
+        {"name": "sugar for the filling", "ingredient": "Sugar", "quantity": "80", "unit": "g", "section": "For the filling"},
+        {"name": "cinnamon", "ingredient": "Cinnamon", "quantity": "1", "unit": "tsp", "section": "For the filling"},
+        {"name": "lemon", "ingredient": "Lemon", "quantity": "1", "note": "zest only", "section": "For the filling"},
+        {"name": "egg whites", "ingredient": "Egg", "quantity": "2", "section": "For the filling"},
+        {"name": "butter for the mold", "ingredient": "Butter", "quantity": "20", "unit": "g", "section": "For the mold"}
+      ],
+      "steps": [
+        {"instruction": "Mix the flour, yeast, sugar and salt. Add the warm milk, egg yolks, soft butter and rum and knead for 10 minutes until silky. Let the dough rise until doubled.", "duration_seconds": 4500},
+        {"instruction": "Pour the hot cream and honey over the walnuts. Stir in the sugar for the filling, cinnamon and lemon zest and let it cool."},
+        {"instruction": "Beat the egg whites to soft peaks and fold them into the filling."},
+        {"instruction": "Roll the dough on a floured cloth to a 40 x 55 cm rectangle, 4 mm thick. Spread the filling to the edges, but leave 2 cm free at one long side."},
+        {"instruction": "Roll it up tightly from the other side. Set the roll, seam up, in a buttered 26 cm ring mold and join the ends."},
+        {"instruction": "Prick the roll all over with a thin skewer. Let it rise until it nearly fills the mold.", "duration_seconds": 3600},
+        {"instruction": "Heat the oven to 170 °C and bake until dark golden. Cover with foil if it browns too fast.", "duration_seconds": 3480},
+        {"instruction": "Cool in the mold for 20 minutes, turn out and let it cool completely before slicing.", "duration_seconds": 1200}
+      ]
+    }
+  ]
+}

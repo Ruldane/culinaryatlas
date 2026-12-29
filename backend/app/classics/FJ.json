@@ -1,0 +1,116 @@
+{
+  "country": "FJ",
+  "imports": [],
+  "recipes": [
+    {
+      "title": "Fish suruwa, coconut fish curry",
+      "wikipedia": "Fijian cuisine", "pictured": false,
+      "description": "White fish in a thin, fragrant curry of coconut milk, curry leaves and lime, from the Indo-Fijian kitchen. Add the fish last and do not stir it much.",
+      "servings": 4,
+      "prep_minutes": 20,
+      "cook_minutes": 30,
+      "total_minutes": 50,
+      "difficulty": "easy",
+      "countries": ["FJ"],
+      "terms": [{"kind": "specialty", "name": "Curry"}],
+      "ingredients": [
+        {"name": "firm white fish fillets", "ingredient": "White fish", "quantity": "700", "unit": "g", "note": "snapper, mahi-mahi or cod, in large pieces"},
+        {"name": "ground turmeric", "ingredient": "Turmeric", "quantity": "1", "unit": "tsp"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1.5", "unit": "tsp"},
+        {"name": "vegetable oil", "ingredient": "Vegetable oil", "quantity": "2", "unit": "tbsp"},
+        {"name": "mustard seeds", "ingredient": "Mustard seed", "quantity": "1", "unit": "tsp"},
+        {"name": "cumin seeds", "ingredient": "Cumin", "quantity": "1", "unit": "tsp"},
+        {"name": "curry leaves", "ingredient": "Curry leaf", "quantity": "12", "note": "or 1 bay leaf"},
+        {"name": "onion", "ingredient": "Onion", "quantity": "1", "note": "sliced"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "4", "unit": "clove", "note": "crushed"},
+        {"name": "fresh ginger", "ingredient": "Ginger", "quantity": "1", "unit": "tbsp", "note": "grated"},
+        {"name": "green chilies", "ingredient": "Green chili", "quantity": "2", "note": "slit"},
+        {"name": "garam masala", "ingredient": "Garam masala", "quantity": "1", "unit": "tbsp"},
+        {"name": "tomatoes", "ingredient": "Tomato", "quantity": "2", "note": "chopped"},
+        {"name": "coconut milk", "ingredient": "Coconut milk", "quantity": "400", "unit": "ml"},
+        {"name": "water", "ingredient": "Water", "quantity": "150", "unit": "ml"},
+        {"name": "lime", "ingredient": "Lime", "quantity": "1"},
+        {"name": "cilantro", "ingredient": "Cilantro", "quantity": "0.5", "unit": "bunch", "note": "chopped"}
+      ],
+      "steps": [
+        {"instruction": "Rub the fish with half of the turmeric and half of the salt and keep it in the fridge."},
+        {"instruction": "Heat the oil in a wide pan. Add the mustard seeds, cumin seeds and curry leaves and cover until the popping stops."},
+        {"instruction": "Add the onion and cook until golden, then stir in the garlic, ginger, chilies, garam masala and the rest of the turmeric for 1 minute.", "duration_seconds": 480},
+        {"instruction": "Add the tomatoes and the rest of the salt and cook until soft.", "duration_seconds": 420},
+        {"instruction": "Pour in the coconut milk and water and simmer gently.", "duration_seconds": 300},
+        {"instruction": "Slide in the fish and poach on low heat until it flakes and reads 63 °C in the center.", "duration_seconds": 480},
+        {"instruction": "Take off the heat, squeeze in the lime juice and add the cilantro. Serve hot."}
+      ]
+    },
+    {
+      "title": "Lovo-style chicken and root vegetables",
+      "wikipedia": "Fijian cuisine", "pictured": false,
+      "description": "The feast of the earth oven, made in a home oven: chicken with soy, garlic, ginger and chili steaming over taro and sweet potato in banana leaves.",
+      "servings": 6,
+      "prep_minutes": 35,
+      "cook_minutes": 130,
+      "total_minutes": 285,
+      "difficulty": "medium",
+      "countries": ["FJ"],
+      "terms": [],
+      "ingredients": [
+        {"name": "chicken legs", "ingredient": "Chicken", "quantity": "1.5", "unit": "kg", "note": "thighs and drumsticks"},
+        {"name": "soy sauce", "ingredient": "Soy sauce", "quantity": "4", "unit": "tbsp"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "6", "unit": "clove", "note": "crushed"},
+        {"name": "fresh ginger", "ingredient": "Ginger", "quantity": "2", "unit": "tbsp", "note": "grated"},
+        {"name": "red chili", "ingredient": "Red chili", "quantity": "1", "note": "chopped"},
+        {"name": "vegetable oil", "ingredient": "Vegetable oil", "quantity": "2", "unit": "tbsp"},
+        {"name": "lime", "ingredient": "Lime", "quantity": "1", "note": "juiced"},
+        {"name": "taro", "ingredient": "Taro", "quantity": "700", "unit": "g", "note": "peeled, in 3 cm pieces; or waxy potatoes"},
+        {"name": "sweet potatoes", "ingredient": "Sweet potato", "quantity": "700", "unit": "g", "note": "peeled, in 5 cm pieces"},
+        {"name": "onions", "ingredient": "Onion", "quantity": "2", "note": "in wedges"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1.5", "unit": "tsp"},
+        {"name": "banana leaves", "ingredient": "Banana leaf", "quantity": "3", "note": "thawed; or baking paper"},
+        {"name": "water", "ingredient": "Water", "quantity": "150", "unit": "ml"}
+      ],
+      "steps": [
+        {"instruction": "Mix the soy sauce, garlic, ginger, chili, oil and lime juice. Rub it into the chicken and leave it in the fridge.", "duration_seconds": 7200},
+        {"instruction": "Heat the oven to 180 °C. Wear gloves to peel the taro, as the raw juice itches."},
+        {"instruction": "Hold the banana leaves over a flame or a hot pan until they bend without breaking. Line a deep roasting tin with them, with the ends hanging over."},
+        {"instruction": "Put in the taro, then the sweet potatoes and onions. Sprinkle with the salt and add the water."},
+        {"instruction": "Lay the chicken on top with all of its marinade and fold the leaves over. Cover the tin tightly with foil."},
+        {"instruction": "Bake until a knife slides through the taro and the chicken reads 74 °C in the center. Taro is never eaten underdone.", "duration_seconds": 6600},
+        {"instruction": "Open the parcel, raise the heat to 220 °C and brown the chicken.", "duration_seconds": 900},
+        {"instruction": "Serve at the table from the leaves, with the juices."}
+      ]
+    },
+    {
+      "title": "Purini, steamed caramel coconut pudding",
+      "wikipedia": "Fijian cuisine", "pictured": false,
+      "description": "A dark, springy pudding colored with burnt sugar and moist with coconut milk, sliced with tea. Take the caramel to deep brown, but stop before it smokes.",
+      "servings": 10,
+      "prep_minutes": 25,
+      "cook_minutes": 105,
+      "total_minutes": 145,
+      "difficulty": "medium",
+      "countries": ["FJ"],
+      "terms": [{"kind": "specialty", "name": "Dessert"}],
+      "ingredients": [
+        {"name": "sugar", "ingredient": "Sugar", "quantity": "220", "unit": "g"},
+        {"name": "coconut milk", "ingredient": "Coconut milk", "quantity": "400", "unit": "ml"},
+        {"name": "butter", "ingredient": "Butter", "quantity": "50", "unit": "g", "note": "plus a little for the bowl"},
+        {"name": "all-purpose flour", "ingredient": "Flour", "quantity": "320", "unit": "g"},
+        {"name": "baking powder", "ingredient": "Baking powder", "quantity": "2", "unit": "tsp"},
+        {"name": "baking soda", "ingredient": "Baking soda", "quantity": "0.5", "unit": "tsp"},
+        {"name": "ground cinnamon", "ingredient": "Cinnamon", "quantity": "1", "unit": "tsp"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "0.25", "unit": "tsp"},
+        {"name": "raisins", "ingredient": "Raisin", "quantity": "80", "unit": "g"}
+      ],
+      "steps": [
+        {"instruction": "Melt the sugar in a heavy, tall pan on medium heat, swirling, until deep brown.", "duration_seconds": 480},
+        {"instruction": "Take the pan off the heat and pour in the coconut milk slowly. It spits, so stand back. Stir over low heat until the caramel melts again."},
+        {"instruction": "Stir in the butter and let the mixture cool to lukewarm.", "duration_seconds": 1200},
+        {"instruction": "Butter a 1.5 l heatproof bowl. Mix the flour, baking powder, baking soda, cinnamon, salt and raisins."},
+        {"instruction": "Stir the caramel milk into the dry mix until there are no lumps, and pour it into the bowl. It must be no more than two thirds full."},
+        {"instruction": "Cover with buttered baking paper and foil, folded once in the middle, and tie with string."},
+        {"instruction": "Set the bowl in a pot with boiling water halfway up its side, cover and steam, adding boiling water when needed, until a skewer comes out clean.", "duration_seconds": 5400},
+        {"instruction": "Let it stand, turn it out and serve warm or cold in slices.", "duration_seconds": 600}
+      ]
+    }
+  ]
+}

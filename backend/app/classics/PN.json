@@ -1,0 +1,35 @@
+{
+  "country": "PN",
+  "imports": [],
+  "recipes": [
+    {
+      "title": "Kumara pilhi, baked sweet potato in banana leaves",
+      "wikipedia": "Pitcairn Islands", "pictured": false,
+      "description": "Grated sweet potato and banana with coconut milk, baked in banana leaves until dense and golden. Pilhi has its place on the table at public dinners on the island.",
+      "servings": 8,
+      "prep_minutes": 25,
+      "cook_minutes": 75,
+      "total_minutes": 125,
+      "difficulty": "easy",
+      "countries": ["PN", "NF"],
+      "terms": [],
+      "ingredients": [
+        {"name": "sweet potatoes", "ingredient": "Sweet potato", "quantity": "1", "unit": "kg", "note": "kumara, peeled and grated"},
+        {"name": "ripe bananas", "ingredient": "Banana", "quantity": "2", "note": "mashed"},
+        {"name": "coconut milk", "ingredient": "Coconut milk", "quantity": "200", "unit": "ml"},
+        {"name": "all-purpose flour", "ingredient": "Flour", "quantity": "80", "unit": "g"},
+        {"name": "sugar", "ingredient": "Sugar", "quantity": "50", "unit": "g"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "0.75", "unit": "tsp"},
+        {"name": "banana leaves", "ingredient": "Banana leaf", "quantity": "2", "note": "thawed; or baking paper"}
+      ],
+      "steps": [
+        {"instruction": "Heat the oven to 180 °C. Soften the banana leaves over a flame or in a hot pan and line a 20 by 30 cm tin with them, with the ends hanging over."},
+        {"instruction": "Mix the sweet potatoes, bananas, coconut milk, flour, sugar and salt to a thick batter."},
+        {"instruction": "Spread it in the tin, no more than 3 cm deep, and fold the leaves over the top."},
+        {"instruction": "Bake until firm and a knife comes out clean.", "duration_seconds": 3600},
+        {"instruction": "Open the leaves and bake until the top is golden brown.", "duration_seconds": 900},
+        {"instruction": "Let it cool until it holds together, then cut it in squares. Eat it warm or cold.", "duration_seconds": 1200}
+      ]
+    }
+  ]
+}

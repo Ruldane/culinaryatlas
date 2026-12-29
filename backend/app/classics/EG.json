@@ -1,0 +1,43 @@
+{
+  "country": "EG",
+  "imports": [
+    "Cookbook:Koshari (Egyptian Rice with Pasta and Lentils)",
+    "Cookbook:Molokhia (Egyptian Jute Mallow Soup)",
+    "Cookbook:Puff Pastry with Nuts and Whipped Cream (Om Ali)"
+  ],
+  "recipes": [
+    {
+      "title": "Ful medames, stewed fava beans",
+      "wikipedia": "Ful medames",
+      "description": "The breakfast of Egypt: small fava beans cooked until creamy, then dressed with garlic, cumin, lemon and olive oil. Crush only a third of the beans, so that the sauce thickens and some stay whole.",
+      "servings": 4,
+      "prep_minutes": 20,
+      "cook_minutes": 150,
+      "total_minutes": 890,
+      "difficulty": "easy",
+      "countries": ["EG", "SD"],
+      "terms": [{"kind": "specialty", "name": "Stew"}],
+      "ingredients": [
+        {"name": "dried small fava beans", "ingredient": "Fava beans", "quantity": "400", "unit": "g", "note": "with their skins"},
+        {"name": "red lentils", "ingredient": "Lentils", "quantity": "2", "unit": "tbsp", "note": "to thicken the sauce"},
+        {"name": "water", "ingredient": "Water", "quantity": "2", "unit": "l", "note": "plus more for soaking"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "3", "unit": "clove", "note": "crushed"},
+        {"name": "ground cumin", "ingredient": "Cumin", "quantity": "1.5", "unit": "tsp"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1.5", "unit": "tsp"},
+        {"name": "lemon", "ingredient": "Lemon", "quantity": "1", "note": "juiced"},
+        {"name": "olive oil", "ingredient": "Olive oil", "quantity": "80", "unit": "ml"},
+        {"name": "tomatoes", "ingredient": "Tomato", "quantity": "2", "note": "diced"},
+        {"name": "parsley", "ingredient": "Parsley", "quantity": "0.5", "unit": "bunch", "note": "chopped"},
+        {"name": "flatbreads", "ingredient": "Flatbread", "quantity": "4", "note": "warm"}
+      ],
+      "steps": [
+        {"instruction": "Cover the fava beans with plenty of cold water and soak them in the fridge overnight. Drain and rinse them.", "duration_seconds": 43200},
+        {"instruction": "Put the beans in a heavy pot with the lentils and the fresh water. Boil hard for 10 minutes and skim the foam.", "duration_seconds": 600},
+        {"instruction": "Cover and simmer very gently until a bean melts between two fingers, 2 hours or more. Add hot water when the beans show above the liquid.", "duration_seconds": 7800},
+        {"instruction": "Pour off the extra liquid until it only just covers the beans, and keep it. Stir in the garlic, cumin and salt, and simmer for 5 minutes.", "duration_seconds": 300},
+        {"instruction": "Crush about a third of the beans against the side of the pot. Loosen with the kept liquid until creamy, then add the lemon juice."},
+        {"instruction": "Serve hot, with the olive oil, tomatoes and parsley on top, and the flatbreads to scoop it up."}
+      ]
+    }
+  ]
+}

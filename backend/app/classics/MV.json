@@ -1,0 +1,104 @@
+{
+  "country": "MV",
+  "imports": [],
+  "recipes": [
+    {
+      "title": "Garudhiya, clear tuna broth with rice",
+      "wikipedia": "Garudhiya",
+      "description": "The daily dish of the islands: fresh tuna simmered in salted water, eaten with rice, lime, chili and raw onion. With so few ingredients, only very fresh fish will do.",
+      "servings": 4,
+      "prep_minutes": 15,
+      "cook_minutes": 25,
+      "total_minutes": 40,
+      "difficulty": "easy",
+      "countries": ["MV"],
+      "terms": [{"kind": "specialty", "name": "Soup"}],
+      "ingredients": [
+        {"name": "basmati rice", "ingredient": "Rice", "quantity": "300", "unit": "g"},
+        {"name": "fresh tuna", "ingredient": "Tuna", "quantity": "800", "unit": "g", "note": "skipjack or yellowfin, in 5 cm pieces"},
+        {"name": "water", "ingredient": "Water", "quantity": "1.5", "unit": "l"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "2.5", "unit": "tsp"},
+        {"name": "curry leaves", "ingredient": "Curry leaf", "quantity": "6", "note": "if you can find them"},
+        {"name": "black peppercorns", "ingredient": "Black pepper", "quantity": "0.5", "unit": "tsp"},
+        {"name": "limes", "ingredient": "Lime", "quantity": "2", "note": "halved"},
+        {"name": "onion", "ingredient": "Onion", "quantity": "1", "note": "thinly sliced"},
+        {"name": "red chiles", "ingredient": "Chili", "quantity": "2", "note": "sliced"}
+      ],
+      "steps": [
+        {"instruction": "Rinse the rice, cook it and keep it covered.", "duration_seconds": 1080},
+        {"instruction": "Rinse the tuna in cold water until no blood is left."},
+        {"instruction": "Bring the water to a boil with the salt, curry leaves and peppercorns. Add the tuna and skim off all the foam, so the broth stays clear.", "duration_seconds": 300},
+        {"instruction": "Simmer gently without a lid until the fish is firm and 63 °C in the center.", "duration_seconds": 720},
+        {"instruction": "Taste the broth and add salt if it needs it."},
+        {"instruction": "Put rice in deep bowls, break the fish over it and pour in the broth. Squeeze over the lime and add onion and chile as you like."}
+      ]
+    },
+    {
+      "title": "Mas huni with roshi, tuna and coconut breakfast",
+      "wikipedia": "Mas huni",
+      "description": "Tuna mashed with grated coconut, onion, lime and chili, scooped up with warm soft flatbread and sweet tea. Rub the onion with the salt and lime first, to soften its bite.",
+      "servings": 4,
+      "prep_minutes": 35,
+      "cook_minutes": 20,
+      "total_minutes": 55,
+      "difficulty": "easy",
+      "countries": ["MV"],
+      "terms": [{"kind": "specialty", "name": "Bread"}],
+      "ingredients": [
+        {"name": "plain flour", "ingredient": "Wheat flour", "quantity": "300", "unit": "g", "section": "For the roshi"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "0.5", "unit": "tsp", "section": "For the roshi"},
+        {"name": "coconut oil", "ingredient": "Coconut oil", "quantity": "3", "unit": "tbsp", "section": "For the roshi"},
+        {"name": "hot water", "ingredient": "Water", "quantity": "160", "unit": "ml", "section": "For the roshi"},
+        {"name": "red onion", "ingredient": "Red onion", "quantity": "1", "note": "very finely chopped", "section": "For the mas huni"},
+        {"name": "green chile", "ingredient": "Chili", "quantity": "1", "note": "finely chopped", "section": "For the mas huni"},
+        {"name": "lime juice", "ingredient": "Lime", "quantity": "3", "unit": "tbsp", "section": "For the mas huni"},
+        {"name": "salt for the tuna", "ingredient": "Salt", "quantity": "0.5", "unit": "tsp", "section": "For the mas huni"},
+        {"name": "canned tuna", "ingredient": "Tuna", "quantity": "300", "unit": "g", "note": "drained weight, or smoked tuna", "section": "For the mas huni"},
+        {"name": "grated coconut", "ingredient": "Coconut", "quantity": "150", "unit": "g", "note": "fresh or frozen, or 100 g desiccated coconut softened in warm water", "section": "For the mas huni"},
+        {"name": "curry leaves", "ingredient": "Curry leaf", "quantity": "4", "note": "finely cut, if you can find them", "section": "For the mas huni"}
+      ],
+      "steps": [
+        {"instruction": "Mix the flour and salt, rub in the coconut oil and stir in the hot water. Knead for 5 minutes, cover and let the dough rest.", "duration_seconds": 900},
+        {"instruction": "Rub the onion, chile and curry leaves with the lime juice and the salt for the tuna, until the onion is limp."},
+        {"instruction": "Add the tuna and break it into fine flakes. Mix in the coconut with your fingers. Taste for lime and salt, and keep it in the fridge."},
+        {"instruction": "Divide the dough in 8 balls and roll each one to a thin 18 cm circle."},
+        {"instruction": "Cook the breads one by one in a hot dry pan until they puff and have brown spots on both sides. Stack them in a cloth.", "duration_seconds": 960},
+        {"instruction": "Serve the warm roshi with the mas huni."}
+      ]
+    },
+    {
+      "title": "Gulha, fried tuna and coconut balls",
+      "wikipedia": "Gulha",
+      "description": "Small round dumplings with a filling of smoked tuna, coconut, ginger and chili, eaten in the afternoon with tea. Roll them smooth and without cracks, so no oil gets in.",
+      "servings": 6,
+      "prep_minutes": 45,
+      "cook_minutes": 20,
+      "total_minutes": 85,
+      "difficulty": "medium",
+      "countries": ["MV"],
+      "terms": [{"kind": "specialty", "name": "Fritter"}],
+      "ingredients": [
+        {"name": "plain flour", "ingredient": "Wheat flour", "quantity": "300", "unit": "g", "section": "For the dough"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "0.5", "unit": "tsp", "section": "For the dough"},
+        {"name": "vegetable oil", "ingredient": "Vegetable oil", "quantity": "3", "unit": "tbsp", "section": "For the dough"},
+        {"name": "warm water", "ingredient": "Water", "quantity": "150", "unit": "ml", "section": "For the dough"},
+        {"name": "smoked tuna", "ingredient": "Tuna", "quantity": "200", "unit": "g", "note": "or drained canned tuna", "section": "For the filling"},
+        {"name": "grated coconut", "ingredient": "Coconut", "quantity": "100", "unit": "g", "note": "fresh or frozen, or softened desiccated coconut", "section": "For the filling"},
+        {"name": "small onion", "ingredient": "Onion", "quantity": "1", "note": "very finely chopped", "section": "For the filling"},
+        {"name": "ginger", "ingredient": "Ginger", "quantity": "15", "unit": "g", "note": "grated", "section": "For the filling"},
+        {"name": "red chile", "ingredient": "Chili", "quantity": "1", "note": "finely chopped", "section": "For the filling"},
+        {"name": "lime juice", "ingredient": "Lime", "quantity": "2", "unit": "tbsp", "section": "For the filling"},
+        {"name": "ground turmeric", "ingredient": "Turmeric", "quantity": "0.5", "unit": "tsp", "section": "For the filling"},
+        {"name": "vegetable oil for frying", "ingredient": "Vegetable oil", "quantity": "700", "unit": "ml", "section": "For frying"}
+      ],
+      "steps": [
+        {"instruction": "Mix the flour, salt, oil and warm water, knead until smooth and let the dough rest under a cloth.", "duration_seconds": 1200},
+        {"instruction": "Mash the onion, ginger and chile with the lime juice. Work in the tuna, coconut and turmeric until it holds together. Taste for salt."},
+        {"instruction": "Cut the dough in 30 pieces and flatten each one to a thin 6 cm circle."},
+        {"instruction": "Put a teaspoon of filling in each circle, gather the edge, pinch off what is too much and roll it to a smooth ball."},
+        {"instruction": "Heat the oil for frying to 170 °C in a deep pan, filled no more than halfway."},
+        {"instruction": "Fry the balls in 3 batches, turning them, until golden brown all over. Drain and serve warm.", "duration_seconds": 1080}
+      ]
+    }
+  ]
+}

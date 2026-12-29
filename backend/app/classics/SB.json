@@ -1,0 +1,99 @@
+{
+  "country": "SB",
+  "imports": [],
+  "recipes": [
+    {
+      "title": "Fish and sweet potato in coconut milk",
+      "wikipedia": "Cuisine of Solomon Islands", "pictured": false,
+      "description": "Reef fish simmered with sweet potato, ginger and greens in coconut milk, eaten with rice or cassava. Lime on the table keeps it fresh.",
+      "servings": 4,
+      "prep_minutes": 20,
+      "cook_minutes": 30,
+      "total_minutes": 50,
+      "difficulty": "easy",
+      "countries": ["SB"],
+      "terms": [{"kind": "specialty", "name": "Stew"}],
+      "ingredients": [
+        {"name": "firm white fish fillets", "ingredient": "White fish", "quantity": "700", "unit": "g", "note": "snapper, grouper or cod, in large pieces"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1.5", "unit": "tsp"},
+        {"name": "vegetable oil", "ingredient": "Vegetable oil", "quantity": "1", "unit": "tbsp"},
+        {"name": "onion", "ingredient": "Onion", "quantity": "1", "note": "sliced"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "3", "unit": "clove", "note": "sliced"},
+        {"name": "fresh ginger", "ingredient": "Ginger", "quantity": "1", "unit": "tbsp", "note": "grated"},
+        {"name": "sweet potatoes", "ingredient": "Sweet potato", "quantity": "600", "unit": "g", "note": "in 2 cm pieces"},
+        {"name": "coconut milk", "ingredient": "Coconut milk", "quantity": "400", "unit": "ml"},
+        {"name": "water", "ingredient": "Water", "quantity": "300", "unit": "ml"},
+        {"name": "tomatoes", "ingredient": "Tomato", "quantity": "2", "note": "in wedges"},
+        {"name": "spinach", "ingredient": "Spinach", "quantity": "250", "unit": "g", "note": "in place of taro leaves, which need 45 minutes of boiling"},
+        {"name": "limes", "ingredient": "Lime", "quantity": "2"}
+      ],
+      "steps": [
+        {"instruction": "Sprinkle the fish with half of the salt and the juice of 1 lime and keep it in the fridge."},
+        {"instruction": "Cook the onion in the oil in a wide pot until soft. Add the garlic and ginger for 1 minute.", "duration_seconds": 360},
+        {"instruction": "Add the sweet potatoes, coconut milk, water and the rest of the salt and simmer until almost soft.", "duration_seconds": 780},
+        {"instruction": "Stir in the tomatoes and spinach until the leaves wilt."},
+        {"instruction": "Lay the fish on top, cover and simmer gently until it flakes and reads 63 °C in the center.", "duration_seconds": 480},
+        {"instruction": "Serve in deep plates with the other lime in wedges."}
+      ]
+    },
+    {
+      "title": "Cassava pudding with coconut",
+      "wikipedia": "Cuisine of Solomon Islands", "pictured": false,
+      "description": "Grated cassava baked with coconut milk into a dense, chewy slab with brown edges, cut in squares for feasts. Cassava must be peeled and cooked through.",
+      "servings": 10,
+      "prep_minutes": 25,
+      "cook_minutes": 80,
+      "total_minutes": 135,
+      "difficulty": "easy",
+      "countries": ["SB", "VU", "FJ"],
+      "terms": [{"kind": "specialty", "name": "Dessert"}],
+      "ingredients": [
+        {"name": "cassava", "ingredient": "Cassava", "quantity": "1.2", "unit": "kg", "note": "peeled and finely grated; frozen grated cassava is easiest"},
+        {"name": "coconut milk", "ingredient": "Coconut milk", "quantity": "400", "unit": "ml"},
+        {"name": "brown sugar", "ingredient": "Brown sugar", "quantity": "120", "unit": "g"},
+        {"name": "grated coconut", "ingredient": "Coconut", "quantity": "80", "unit": "g", "note": "fresh or frozen, or unsweetened dried"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "0.5", "unit": "tsp"},
+        {"name": "coconut oil", "ingredient": "Coconut oil", "quantity": "1", "unit": "tbsp", "note": "for the tin"},
+        {"name": "coconut cream", "ingredient": "Coconut cream", "quantity": "150", "unit": "ml", "note": "to finish"}
+      ],
+      "steps": [
+        {"instruction": "Heat the oven to 180 °C and oil a 20 by 30 cm tin with the coconut oil."},
+        {"instruction": "Squeeze the grated cassava in a cloth and throw the liquid away."},
+        {"instruction": "Mix the cassava, coconut milk, brown sugar, grated coconut and salt to a wet batter and spread it in the tin."},
+        {"instruction": "Cover with foil and bake for 35 minutes, then uncover and bake until firm and clear, not white, in the middle.", "duration_seconds": 3900},
+        {"instruction": "Pour the coconut cream over the top and bake until it is set and brown in spots.", "duration_seconds": 900},
+        {"instruction": "Let it cool until it cuts cleanly. Serve warm or cold and keep it in the fridge.", "duration_seconds": 1800}
+      ]
+    },
+    {
+      "title": "Bananas in tapioca with caramel",
+      "wikipedia": "Cuisine of Solomon Islands", "pictured": false,
+      "description": "Warm bananas under soft tapioca pearls, with a quick caramel and a spoon of cream. Rinse the cooked pearls, so they stay separate and shiny.",
+      "servings": 6,
+      "prep_minutes": 15,
+      "cook_minutes": 35,
+      "total_minutes": 60,
+      "difficulty": "easy",
+      "countries": ["SB"],
+      "terms": [{"kind": "specialty", "name": "Dessert"}],
+      "ingredients": [
+        {"name": "small tapioca pearls", "ingredient": "Tapioca", "quantity": "120", "unit": "g", "note": "also sold as pearl cassava"},
+        {"name": "water", "ingredient": "Water", "quantity": "1.5", "unit": "l"},
+        {"name": "coconut milk", "ingredient": "Coconut milk", "quantity": "200", "unit": "ml"},
+        {"name": "salt", "ingredient": "Salt", "text": "1 pinch"},
+        {"name": "sugar", "ingredient": "Sugar", "quantity": "150", "unit": "g"},
+        {"name": "cream", "ingredient": "Cream", "quantity": "200", "unit": "ml"},
+        {"name": "butter", "ingredient": "Butter", "quantity": "30", "unit": "g"},
+        {"name": "ripe bananas", "ingredient": "Banana", "quantity": "5", "note": "halved lengthwise"}
+      ],
+      "steps": [
+        {"instruction": "Boil the tapioca pearls in the water, stirring often, until only a tiny white dot is left in the center.", "duration_seconds": 900},
+        {"instruction": "Take off the heat and cover until clear. Drain and rinse, then stir in the coconut milk and salt.", "duration_seconds": 600},
+        {"instruction": "Melt the sugar in a dry pan until amber. Take it off the heat, stir in half of the cream and half of the butter with care, and heat again until smooth.", "duration_seconds": 420},
+        {"instruction": "Fry the bananas in the rest of the butter until golden on both sides.", "duration_seconds": 240},
+        {"instruction": "Whip the rest of the cream until soft."},
+        {"instruction": "Put the bananas in bowls, cover them with the tapioca, pour the caramel over and finish with the whipped cream."}
+      ]
+    }
+  ]
+}

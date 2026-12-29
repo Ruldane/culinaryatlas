@@ -1,0 +1,109 @@
+{
+  "country": "SZ",
+  "imports": [],
+  "recipes": [
+    {
+      "title": "Sidvudvu, pumpkin and maize porridge",
+      "wikipedia": "Cuisine of Eswatini", "pictured": false,
+      "description": "Soft pumpkin thickened with maize meal to a sweet, bright orange porridge. Dry, dense pumpkin gives the best flavor; watery ones need a little more meal.",
+      "servings": 4, "prep_minutes": 15, "cook_minutes": 45, "total_minutes": 60,
+      "difficulty": "easy",
+      "countries": ["SZ"],
+      "terms": [{"kind": "specialty", "name": "Porridge"}],
+      "ingredients": [
+        {"name": "pumpkin", "ingredient": "Pumpkin", "quantity": "1", "unit": "kg", "note": "peeled and cubed; or butternut squash"},
+        {"name": "water", "ingredient": "Water", "quantity": "600", "unit": "ml"},
+        {"name": "white maize meal", "ingredient": "Cornmeal", "quantity": "150", "unit": "g", "note": "or fine white cornmeal"},
+        {"name": "sugar", "ingredient": "Sugar", "quantity": "1", "unit": "tbsp"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "0.5", "unit": "tsp"},
+        {"name": "butter", "ingredient": "Butter", "quantity": "30", "unit": "g"}
+      ],
+      "steps": [
+        {"instruction": "Boil the pumpkin in the water with the salt, covered, until it is very soft.", "duration_seconds": 1080},
+        {"instruction": "Mash the pumpkin in its water until smooth."},
+        {"instruction": "Sprinkle in the maize meal little by little, stirring all the time so that no lumps form."},
+        {"instruction": "Cover and cook on the lowest heat, stirring every few minutes, until thick and no longer grainy. Take care: it spits.", "duration_seconds": 1500},
+        {"instruction": "Stir in the sugar and the butter and serve warm."}
+      ]
+    },
+    {
+      "title": "Emasi etinkhobe temmbila, maize with sour milk",
+      "wikipedia": "Cuisine of Eswatini", "pictured": false,
+      "description": "Crumbly maize meal, cooked and cooled, under cold thick sour milk. It is a refreshing meal for hot days; shop-bought amasi or plain kefir is all you need.",
+      "servings": 4, "prep_minutes": 5, "cook_minutes": 30, "total_minutes": 95,
+      "difficulty": "easy",
+      "countries": ["SZ"],
+      "terms": [{"kind": "specialty", "name": "Porridge"}],
+      "ingredients": [
+        {"name": "coarse white maize meal", "ingredient": "Cornmeal", "quantity": "300", "unit": "g", "note": "or coarse white cornmeal"},
+        {"name": "water", "ingredient": "Water", "quantity": "350", "unit": "ml"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "0.5", "unit": "tsp"},
+        {"name": "cold amasi", "ingredient": "Sour milk", "quantity": "800", "unit": "ml", "note": "pasteurized, from a shop; or plain kefir or thick buttermilk"},
+        {"name": "sugar", "ingredient": "Sugar", "text": "Sugar, to taste"}
+      ],
+      "steps": [
+        {"instruction": "Bring the water to a boil with the salt in a heavy pot."},
+        {"instruction": "Pour the maize meal into the middle in one heap, do not stir, cover and cook on low heat.", "duration_seconds": 300},
+        {"instruction": "Stir with a fork until the meal breaks into moist crumbs."},
+        {"instruction": "Cover and steam on the lowest heat, loosening it with the fork every 5 minutes, until the crumbs are soft and taste cooked.", "duration_seconds": 1500},
+        {"instruction": "Spread the crumbs on a tray to let the steam go, then chill them in the fridge.", "duration_seconds": 3600},
+        {"instruction": "Divide the crumbs between bowls, pour the cold amasi over them and add sugar to taste."}
+      ]
+    },
+    {
+      "title": "Siphuphe semabhontjisi, thick mashed bean porridge",
+      "wikipedia": "Cuisine of Eswatini", "pictured": false,
+      "description": "Beans boiled soft, mashed and thickened with a little maize meal until they stand up on the spoon. A fried onion on top is a good addition to this very plain dish.",
+      "servings": 4, "prep_minutes": 15, "cook_minutes": 110, "total_minutes": 605,
+      "difficulty": "easy",
+      "countries": ["SZ"],
+      "terms": [{"kind": "specialty", "name": "Porridge"}],
+      "ingredients": [
+        {"name": "dried sugar beans", "ingredient": "Bean", "quantity": "400", "unit": "g", "note": "or borlotti or pinto beans"},
+        {"name": "water", "ingredient": "Water", "quantity": "2", "unit": "l"},
+        {"name": "white maize meal", "ingredient": "Cornmeal", "quantity": "60", "unit": "g", "note": "or fine white cornmeal"},
+        {"name": "vegetable oil", "ingredient": "Vegetable oil", "quantity": "3", "unit": "tbsp"},
+        {"name": "onion", "ingredient": "Onion", "quantity": "1", "note": "sliced"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1.5", "unit": "tsp"}
+      ],
+      "steps": [
+        {"instruction": "Cover the beans with plenty of cold water and soak them overnight in the fridge.", "duration_seconds": 28800},
+        {"instruction": "Drain the beans, add the measured water and boil hard.", "duration_seconds": 600},
+        {"instruction": "Lower the heat, cover halfway and simmer until the beans crush easily.", "duration_seconds": 4500},
+        {"instruction": "Pour off the liquid into a jug. Mash the beans with the salt, adding back enough liquid to make a loose purée."},
+        {"instruction": "Sprinkle in the maize meal, stirring, and cook on low heat until the porridge is thick and the meal is soft.", "duration_seconds": 1200},
+        {"instruction": "Meanwhile fry the onion in the vegetable oil until brown.", "duration_seconds": 480},
+        {"instruction": "Serve the porridge hot with the onion and its oil on top."}
+      ]
+    },
+    {
+      "title": "Swazi goat stew",
+      "wikipedia": "Cuisine of Eswatini", "pictured": false,
+      "description": "A plain market-stall stew of goat with onion, tomato, carrot and potato. Bones and slow heat do the work, so give the goat its full time before the potatoes go in.",
+      "servings": 6, "prep_minutes": 25, "cook_minutes": 140, "total_minutes": 165,
+      "difficulty": "easy",
+      "countries": ["SZ"],
+      "terms": [{"kind": "specialty", "name": "Stew"}],
+      "ingredients": [
+        {"name": "goat shoulder", "ingredient": "Goat", "quantity": "1.4", "unit": "kg", "note": "on the bone, in pieces; lamb or mutton also works"},
+        {"name": "vegetable oil", "ingredient": "Vegetable oil", "quantity": "3", "unit": "tbsp"},
+        {"name": "onions", "ingredient": "Onion", "quantity": "2", "note": "chopped"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "3", "unit": "clove", "note": "crushed"},
+        {"name": "mild curry powder", "ingredient": "Curry powder", "quantity": "1", "unit": "tbsp"},
+        {"name": "tomatoes", "ingredient": "Tomato", "quantity": "4", "note": "chopped"},
+        {"name": "water", "ingredient": "Water", "quantity": "1", "unit": "l"},
+        {"name": "carrots", "ingredient": "Carrot", "quantity": "3", "note": "sliced"},
+        {"name": "potatoes", "ingredient": "Potato", "quantity": "600", "unit": "g", "note": "cubed"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "2", "unit": "tsp"}
+      ],
+      "steps": [
+        {"instruction": "Heat the vegetable oil in a heavy pot and brown the goat in batches. Set it aside."},
+        {"instruction": "Soften the onions in the same pot. Add the garlic and curry powder for the last minute.", "duration_seconds": 480},
+        {"instruction": "Add the tomatoes and cook to a thick sauce.", "duration_seconds": 480},
+        {"instruction": "Return the goat with the water and the salt. Cover and simmer until the meat is tender.", "duration_seconds": 5400},
+        {"instruction": "Add the carrots and potatoes and cook until they are soft and the sauce is thick.", "duration_seconds": 1500},
+        {"instruction": "Taste for salt and serve hot."}
+      ]
+    }
+  ]
+}

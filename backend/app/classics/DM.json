@@ -1,0 +1,107 @@
+{
+  "country": "DM",
+  "imports": [],
+  "recipes": [
+    {
+      "title": "Callaloo, creamy greens soup with crab",
+      "wikipedia": "Callaloo",
+      "description": "A velvety green soup of dasheen leaves, okra, coconut milk and crab, chosen as the national dish of Dominica. Young spinach replaces the leaves and needs far less time.",
+      "servings": 6, "prep_minutes": 25, "cook_minutes": 65, "total_minutes": 90,
+      "difficulty": "easy",
+      "countries": ["DM", "TT", "GD"],
+      "terms": [{"kind": "specialty", "name": "Soup"}],
+      "ingredients": [
+        {"name": "dasheen (taro) leaves", "ingredient": "Taro leaves", "quantity": "500", "unit": "g", "note": "stalks removed; or 700 g of spinach"},
+        {"name": "coconut oil", "ingredient": "Coconut oil", "quantity": "2", "unit": "tbsp"},
+        {"name": "onion", "ingredient": "Onion", "quantity": "1", "note": "chopped"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "4", "unit": "clove", "note": "minced"},
+        {"name": "celery stalk", "ingredient": "Celery", "quantity": "1", "note": "chopped"},
+        {"name": "spring onions", "ingredient": "Spring onion", "quantity": "3", "note": "chopped"},
+        {"name": "fresh thyme", "ingredient": "Thyme", "quantity": "4", "unit": "sprig"},
+        {"name": "okra", "ingredient": "Okra", "quantity": "150", "unit": "g", "note": "sliced"},
+        {"name": "pumpkin", "ingredient": "Pumpkin", "quantity": "200", "unit": "g", "note": "diced"},
+        {"name": "vegetable stock", "ingredient": "Vegetable stock", "quantity": "800", "unit": "ml"},
+        {"name": "coconut milk", "ingredient": "Coconut milk", "quantity": "400", "unit": "ml"},
+        {"name": "Scotch bonnet chili", "ingredient": "Scotch bonnet chili", "quantity": "1", "note": "whole"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1.5", "unit": "tsp"},
+        {"name": "cooked crab meat", "ingredient": "Crab", "quantity": "300", "unit": "g", "note": "or cooked crab claws"}
+      ],
+      "steps": [
+        {"instruction": "Wear gloves to wash and chop the dasheen leaves, because their raw juice can itch."},
+        {"instruction": "Heat the coconut oil in a large pot and soften the onion, garlic, celery, spring onions and thyme.", "duration_seconds": 360},
+        {"instruction": "Add the dasheen leaves, okra, pumpkin and stock. Cover and simmer until the leaves are completely soft. Dasheen leaves must never be eaten half cooked: they burn the throat. Spinach needs only 15 minutes.", "duration_seconds": 2700},
+        {"instruction": "Add the coconut milk, whole chili and salt and simmer for 10 minutes more.", "duration_seconds": 600},
+        {"instruction": "Take out the chili and thyme. Blend the soup, or beat it with a whisk if you like it rougher."},
+        {"instruction": "Stir in the crab, heat until it is steaming hot, and serve.", "duration_seconds": 180}
+      ]
+    },
+    {
+      "title": "Bouyon, one-pot beef soup with dumplings",
+      "wikipedia": "Dominica cuisine",
+      "pictured": false,
+      "description": "Everything goes in one pot: beef, green banana, yam, carrots, greens and small flour dumplings. The dish gave its name to a style of Dominican music. It should be nearly too thick to call soup.",
+      "servings": 6, "prep_minutes": 35, "cook_minutes": 110, "total_minutes": 145,
+      "difficulty": "easy",
+      "countries": ["DM", "LC"],
+      "terms": [{"kind": "specialty", "name": "Soup"}],
+      "ingredients": [
+        {"name": "beef chuck or shank", "ingredient": "Beef", "quantity": "900", "unit": "g", "note": "in 3 cm cubes"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "2.5", "unit": "tsp"},
+        {"name": "vegetable oil", "ingredient": "Vegetable oil", "quantity": "2", "unit": "tbsp"},
+        {"name": "onion", "ingredient": "Onion", "quantity": "1", "note": "chopped"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "4", "unit": "clove", "note": "crushed"},
+        {"name": "celery stalks", "ingredient": "Celery", "quantity": "2", "note": "sliced"},
+        {"name": "fresh thyme", "ingredient": "Thyme", "quantity": "5", "unit": "sprig"},
+        {"name": "yam or potatoes", "ingredient": "Yam", "quantity": "500", "unit": "g", "note": "peeled, in 4 cm pieces"},
+        {"name": "green bananas", "ingredient": "Green banana", "quantity": "3", "note": "peeled and halved"},
+        {"name": "carrots", "ingredient": "Carrot", "quantity": "2", "note": "in thick slices"},
+        {"name": "plain flour", "ingredient": "Flour", "quantity": "200", "unit": "g"},
+        {"name": "water", "ingredient": "Water", "quantity": "110", "unit": "ml", "note": "for the dumplings"},
+        {"name": "Scotch bonnet chili", "ingredient": "Scotch bonnet chili", "quantity": "1", "note": "whole"},
+        {"name": "spinach", "ingredient": "Spinach", "quantity": "250", "unit": "g", "note": "chopped"}
+      ],
+      "steps": [
+        {"instruction": "Season the beef with 1.5 teaspoons of the salt and brown it in the oil in a large pot.", "duration_seconds": 600},
+        {"instruction": "Add the onion, garlic, celery and thyme, then 2.2 liters of water. Cover and simmer until the beef is almost tender.", "duration_seconds": 3900},
+        {"instruction": "Mix the flour with half a teaspoon of salt and 110 ml of water and knead to a firm dough. Cover it for 10 minutes.", "duration_seconds": 600},
+        {"instruction": "Add the yam or potatoes, green bananas, carrots, whole chili and the last half teaspoon of salt. Simmer for 10 minutes.", "duration_seconds": 600},
+        {"instruction": "Pinch off pieces of dough, roll them into small fingers, and drop them into the soup. Cook until they float and are firm all through.", "duration_seconds": 1080},
+        {"instruction": "Take out the chili. Stir in the spinach and cook until it wilts and the soup is thick.", "duration_seconds": 240},
+        {"instruction": "Taste for salt and serve in deep bowls."}
+      ]
+    },
+    {
+      "title": "Crab backs",
+      "wikipedia": "Dominica cuisine",
+      "pictured": false,
+      "description": "Spiced crab meat with lime, garlic and breadcrumbs, baked in its own shell until the top is crisp. Bought crab meat and small dishes work as well as whole crabs.",
+      "servings": 4, "prep_minutes": 30, "cook_minutes": 30, "total_minutes": 60,
+      "difficulty": "easy",
+      "countries": ["DM", "GD", "LC"],
+      "terms": [],
+      "ingredients": [
+        {"name": "cooked crab meat", "ingredient": "Crab", "quantity": "500", "unit": "g", "note": "picked over for bits of shell"},
+        {"name": "cleaned crab shells", "ingredient": "Crab", "text": "4 to 8 cleaned crab shells, or 4 small baking dishes"},
+        {"name": "butter", "ingredient": "Butter", "quantity": "60", "unit": "g"},
+        {"name": "onion", "ingredient": "Onion", "quantity": "1", "note": "finely chopped"},
+        {"name": "celery stalk", "ingredient": "Celery", "quantity": "1", "note": "finely chopped"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "3", "unit": "clove", "note": "minced"},
+        {"name": "Scotch bonnet chili", "ingredient": "Scotch bonnet chili", "quantity": "0.5", "note": "seeded and minced"},
+        {"name": "fresh thyme", "ingredient": "Thyme", "quantity": "3", "unit": "sprig", "note": "leaves only"},
+        {"name": "fresh chives", "ingredient": "Chives", "quantity": "3", "unit": "tbsp", "note": "chopped"},
+        {"name": "flat-leaf parsley", "ingredient": "Parsley", "quantity": "3", "unit": "tbsp", "note": "chopped"},
+        {"name": "lime", "ingredient": "Lime", "quantity": "1"},
+        {"name": "fresh breadcrumbs", "ingredient": "Breadcrumbs", "quantity": "100", "unit": "g"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "0.5", "unit": "tsp"}
+      ],
+      "steps": [
+        {"instruction": "Heat the oven to 200 °C. If you use shells, boil them for 10 minutes and dry them.", "duration_seconds": 600},
+        {"instruction": "Melt 40 g of the butter in a pan. Soften the onion, celery, garlic, chili and thyme without letting them brown.", "duration_seconds": 420},
+        {"instruction": "Take the pan off the heat. Fold in the crab meat, chives, parsley, the grated zest and juice of the lime, two thirds of the breadcrumbs, and the salt."},
+        {"instruction": "Pile the filling loosely into the shells or dishes."},
+        {"instruction": "Melt the rest of the butter, mix it with the rest of the breadcrumbs, and scatter this on top."},
+        {"instruction": "Bake until the crumbs are golden and the filling is steaming hot, at least 63 °C in the center.", "duration_seconds": 1080}
+      ]
+    }
+  ]
+}

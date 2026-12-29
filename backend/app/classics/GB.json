@@ -1,0 +1,64 @@
+{
+  "country": "GB",
+  "imports": ["Cookbook:Fish and Chips", "Cookbook:Welsh Rarebit"],
+  "recipes": [
+    {
+      "title": "Cullen skink, smoked haddock soup",
+      "wikipedia": "Cullen skink",
+      "description": "A thick, creamy soup of smoked haddock, potatoes and onion from the fishing town of Cullen. Poach the fish in the milk, which then carries all the smoky taste.",
+      "servings": 4, "prep_minutes": 15, "cook_minutes": 35, "total_minutes": 50,
+      "difficulty": "easy",
+      "countries": ["GB"],
+      "terms": [{"kind": "region", "name": "Scotland", "country": "GB"}, {"kind": "specialty", "name": "Soup"}],
+      "ingredients": [
+        {"name": "undyed smoked haddock", "ingredient": "Haddock", "quantity": "500", "unit": "g"},
+        {"name": "whole milk", "ingredient": "Milk", "quantity": "600", "unit": "ml"},
+        {"name": "bay leaf", "ingredient": "Bay leaf", "quantity": "1"},
+        {"name": "butter", "ingredient": "Butter", "quantity": "40", "unit": "g"},
+        {"name": "onion", "ingredient": "Onion", "quantity": "1", "note": "finely chopped"},
+        {"name": "floury potatoes", "ingredient": "Potato", "quantity": "500", "unit": "g", "note": "in small cubes"},
+        {"name": "water", "ingredient": "Water", "quantity": "300", "unit": "ml"},
+        {"name": "black pepper", "ingredient": "Black pepper", "quantity": "0.25", "unit": "tsp"},
+        {"name": "chives", "ingredient": "Chives", "quantity": "0.5", "unit": "bunch", "note": "chopped"}
+      ],
+      "steps": [
+        {"instruction": "Put the haddock in a wide pan with the milk and bay leaf. Heat gently, without boiling, until the fish flakes. Lift it out and keep the milk.", "duration_seconds": 480},
+        {"instruction": "Melt the butter in a pot and soften the onion without browning it.", "duration_seconds": 480},
+        {"instruction": "Add the potatoes and water, cover and simmer until the potatoes are very soft.", "duration_seconds": 900},
+        {"instruction": "Crush about half of the potatoes in the pot to thicken the soup."},
+        {"instruction": "Take the skin and bones off the haddock and break it into large flakes."},
+        {"instruction": "Strain the milk into the pot, add the haddock and pepper and heat until steaming hot, but not boiling. Taste before adding salt, because the fish is salty.", "duration_seconds": 240},
+        {"instruction": "Serve with the chives on top."}
+      ]
+    },
+    {
+      "title": "Victoria sponge",
+      "wikipedia": "Sponge cake",
+      "description": "Two light butter sponges with raspberry jam and whipped cream between them, named after Queen Victoria. Have the butter and eggs at room temperature, so that the batter does not split.",
+      "servings": 8, "prep_minutes": 25, "cook_minutes": 25, "total_minutes": 110,
+      "difficulty": "easy",
+      "countries": ["GB"],
+      "terms": [{"kind": "specialty", "name": "Dessert"}],
+      "ingredients": [
+        {"name": "soft butter", "ingredient": "Butter", "quantity": "200", "unit": "g"},
+        {"name": "caster sugar", "ingredient": "Sugar", "quantity": "200", "unit": "g"},
+        {"name": "eggs", "ingredient": "Egg", "quantity": "4"},
+        {"name": "self-raising flour", "ingredient": "Flour", "quantity": "200", "unit": "g", "note": "or plain flour with 2 teaspoons of baking powder"},
+        {"name": "vanilla extract", "ingredient": "Vanilla", "quantity": "1", "unit": "tsp"},
+        {"name": "milk", "ingredient": "Milk", "quantity": "2", "unit": "tbsp"},
+        {"name": "whipping cream", "ingredient": "Cream", "quantity": "150", "unit": "ml"},
+        {"name": "raspberry jam", "ingredient": "Raspberry jam", "quantity": "120", "unit": "g"},
+        {"name": "icing sugar", "ingredient": "Sugar", "quantity": "1", "unit": "tbsp"}
+      ],
+      "steps": [
+        {"instruction": "Heat the oven to 180 °C. Butter two 20 cm cake tins and line them with baking paper."},
+        {"instruction": "Beat the soft butter with the caster sugar for 5 minutes, until pale and fluffy. Beat in the eggs one at a time, with a spoonful of the flour if the batter splits."},
+        {"instruction": "Fold in the rest of the flour, the vanilla and the milk. The batter should drop slowly from the spoon."},
+        {"instruction": "Divide it between the tins and bake until golden and springy in the middle.", "duration_seconds": 1440},
+        {"instruction": "Turn out after 5 minutes and cool completely on a rack.", "duration_seconds": 3600},
+        {"instruction": "Whip the cream until it just holds. Spread one sponge with the jam and the cream, and set the other one on top."},
+        {"instruction": "Dust with the icing sugar. Keep it in the fridge if you do not eat it within 2 hours."}
+      ]
+    }
+  ]
+}

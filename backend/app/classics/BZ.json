@@ -1,0 +1,137 @@
+{
+  "country": "BZ",
+  "imports": [],
+  "recipes": [
+    {
+      "title": "Rice and beans with stew chicken",
+      "wikipedia": "Belizean cuisine",
+      "pictured": false,
+      "description": "The Sunday plate of Belize: rice cooked with red beans and coconut milk, beside chicken browned with red achiote paste. Potato salad and fried plantain are the usual company.",
+      "servings": 6, "prep_minutes": 30, "cook_minutes": 105, "total_minutes": 615,
+      "difficulty": "medium",
+      "countries": ["BZ"],
+      "terms": [{"kind": "specialty", "name": "Rice"}, {"kind": "specialty", "name": "Stew"}],
+      "ingredients": [
+        {"name": "dried red kidney beans", "ingredient": "Kidney bean", "quantity": "250", "unit": "g", "section": "For the rice and beans"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "3", "unit": "clove", "note": "crushed", "section": "For the rice and beans"},
+        {"name": "coconut milk", "ingredient": "Coconut milk", "quantity": "400", "unit": "ml", "section": "For the rice and beans"},
+        {"name": "long-grain rice", "ingredient": "Rice", "quantity": "400", "unit": "g", "note": "rinsed", "section": "For the rice and beans"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1.5", "unit": "tsp", "section": "For the rice and beans"},
+        {"name": "chicken thighs and drumsticks", "ingredient": "Chicken", "quantity": "1.5", "unit": "kg", "note": "skin removed", "section": "For the chicken"},
+        {"name": "red recado paste", "ingredient": "Achiote paste", "quantity": "2", "unit": "tbsp", "note": "sold as achiote paste", "section": "For the chicken"},
+        {"name": "white vinegar", "ingredient": "Vinegar", "quantity": "2", "unit": "tbsp", "section": "For the chicken"},
+        {"name": "ground cumin", "ingredient": "Cumin", "quantity": "1", "unit": "tsp", "section": "For the chicken"},
+        {"name": "dried thyme", "ingredient": "Thyme", "quantity": "1", "unit": "tsp", "section": "For the chicken"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1.5", "unit": "tsp", "section": "For the chicken"},
+        {"name": "coconut oil", "ingredient": "Coconut oil", "quantity": "3", "unit": "tbsp", "section": "For the chicken"},
+        {"name": "brown sugar", "ingredient": "Brown sugar", "quantity": "1", "unit": "tbsp", "section": "For the chicken"},
+        {"name": "onion", "ingredient": "Onion", "quantity": "1", "note": "sliced", "section": "For the chicken"},
+        {"name": "green bell pepper", "ingredient": "Bell pepper", "quantity": "1", "note": "sliced", "section": "For the chicken"}
+      ],
+      "steps": [
+        {"instruction": "Soak the beans overnight in plenty of cold water.", "duration_seconds": 28800},
+        {"instruction": "Loosen the recado in the vinegar and rub it into the chicken with the cumin, thyme and 1.5 teaspoons of salt. Leave it in the fridge while the beans cook."},
+        {"instruction": "Drain the beans, cover them with fresh water and boil them hard for 10 minutes. Add the garlic, lower the heat and simmer until soft but whole.", "duration_seconds": 3600},
+        {"instruction": "Drain the beans and keep the liquid. Put the beans in a pot with the coconut milk, the rice, 1.5 teaspoons of salt and 400 ml of the bean liquid."},
+        {"instruction": "Bring to a boil, cover, and cook over very low heat until the liquid is gone. Leave it closed for 10 minutes, then fluff with a fork.", "duration_seconds": 1200},
+        {"instruction": "Meanwhile heat the coconut oil with the sugar in a heavy pot until the sugar turns dark brown. Add the chicken and turn it until it is well colored on all sides.", "duration_seconds": 600},
+        {"instruction": "Add the onion, bell pepper and 400 ml of water. Cover and simmer until the sauce is thick and the chicken reaches 74 °C in the center.", "duration_seconds": 2400},
+        {"instruction": "Serve the chicken and its gravy beside the rice and beans."}
+      ]
+    },
+    {
+      "title": "Fry jacks",
+      "wikipedia": "Fry jack",
+      "description": "Puffed triangles of fried dough, crisp outside and hollow inside, for a Belizean breakfast with beans, eggs and cheese. The oil must be hot, or they stay flat.",
+      "servings": 4, "prep_minutes": 15, "cook_minutes": 15, "total_minutes": 60,
+      "difficulty": "easy",
+      "countries": ["BZ"],
+      "terms": [{"kind": "specialty", "name": "Bread"}, {"kind": "specialty", "name": "Fritter"}],
+      "ingredients": [
+        {"name": "plain flour", "ingredient": "Flour", "quantity": "300", "unit": "g"},
+        {"name": "baking powder", "ingredient": "Baking powder", "quantity": "2", "unit": "tsp"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "0.75", "unit": "tsp"},
+        {"name": "cold butter", "ingredient": "Butter", "quantity": "30", "unit": "g", "note": "or coconut oil"},
+        {"name": "warm water", "ingredient": "Water", "quantity": "170", "unit": "ml"},
+        {"name": "vegetable oil", "ingredient": "Vegetable oil", "quantity": "500", "unit": "ml", "note": "for frying"},
+        {"name": "refried beans", "ingredient": "Beans", "quantity": "300", "unit": "g", "note": "to serve"},
+        {"name": "mild white cheese", "ingredient": "Cheese", "quantity": "100", "unit": "g", "note": "crumbled, to serve"}
+      ],
+      "steps": [
+        {"instruction": "Mix the flour, baking powder and salt, and rub in the butter. Add the warm water and knead for 3 minutes to a soft dough.", "duration_seconds": 180},
+        {"instruction": "Divide it into 4 balls, cover them, and let them rest.", "duration_seconds": 1800},
+        {"instruction": "Roll each ball on a floured surface to a circle 4 mm thick. Cut the circles into quarters and make a short slit in the middle of each piece."},
+        {"instruction": "Heat the oil in a deep pan to 185 °C. A scrap of dough must rise at once."},
+        {"instruction": "Fry 3 or 4 pieces at a time, spooning hot oil over them until they puff, about 1 minute on each side. Drain on kitchen paper.", "duration_seconds": 120},
+        {"instruction": "Heat the refried beans and serve the fry jacks at once with the beans and cheese."}
+      ]
+    },
+    {
+      "title": "Escabeche, chicken and onion soup",
+      "wikipedia": "Belizean cuisine",
+      "pictured": false,
+      "description": "Belize gives this name to a clear, sour broth with a heap of white onions, oregano and jalapeño, and a piece of browned chicken. Scald the onions first: it takes away their bite.",
+      "servings": 6, "prep_minutes": 30, "cook_minutes": 65, "total_minutes": 95,
+      "difficulty": "easy",
+      "countries": ["BZ"],
+      "terms": [{"kind": "specialty", "name": "Soup"}],
+      "ingredients": [
+        {"name": "chicken legs", "ingredient": "Chicken", "quantity": "1.5", "unit": "kg", "note": "cut into thighs and drumsticks"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "2", "unit": "tsp"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "6", "unit": "clove", "note": "crushed"},
+        {"name": "allspice berries", "ingredient": "Allspice", "quantity": "8"},
+        {"name": "black peppercorns", "ingredient": "Black pepper", "quantity": "1", "unit": "tsp"},
+        {"name": "cloves", "ingredient": "Clove", "quantity": "4"},
+        {"name": "dried oregano", "ingredient": "Oregano", "quantity": "2", "unit": "tsp"},
+        {"name": "bay leaves", "ingredient": "Bay leaf", "quantity": "2"},
+        {"name": "white onions", "ingredient": "Onion", "quantity": "1", "unit": "kg", "note": "in thin rings"},
+        {"name": "white vinegar", "ingredient": "Vinegar", "quantity": "120", "unit": "ml"},
+        {"name": "jalapeño chilies", "ingredient": "Jalapeño", "quantity": "2", "note": "whole"},
+        {"name": "vegetable oil", "ingredient": "Vegetable oil", "quantity": "2", "unit": "tbsp"},
+        {"name": "corn tortillas", "ingredient": "Tortilla", "quantity": "12", "note": "to serve"}
+      ],
+      "steps": [
+        {"instruction": "Put the chicken in a pot with the salt, garlic, allspice, peppercorns, cloves, oregano, bay leaves and 2 liters of water. Bring to a boil, skim the foam, and simmer until the meat is tender and 74 °C in the center.", "duration_seconds": 2400},
+        {"instruction": "Pour boiling water over the onions, leave them for 2 minutes, and drain them well.", "duration_seconds": 120},
+        {"instruction": "Lift the chicken out of the broth and pat it dry. Strain the broth back into the pot."},
+        {"instruction": "Add the onions, vinegar and whole jalapeños to the broth and simmer until the onions are soft but still have some bite.", "duration_seconds": 600},
+        {"instruction": "Heat the oil in a pan and brown the chicken on all sides until the skin is crisp.", "duration_seconds": 480},
+        {"instruction": "Taste the soup for salt and vinegar. Put a piece of chicken in each bowl, ladle the onions and broth over it, and serve with hot tortillas."}
+      ]
+    },
+    {
+      "title": "Salbutes",
+      "wikipedia": "Salbute",
+      "description": "Small corn tortillas that puff in hot oil, topped with chicken, cabbage, avocado and quick pickled onion. Eat them within minutes, while the edge is crisp and the middle is still soft.",
+      "servings": 4, "prep_minutes": 35, "cook_minutes": 25, "total_minutes": 60,
+      "difficulty": "medium",
+      "countries": ["BZ", "MX"],
+      "terms": [{"kind": "specialty", "name": "Fritter"}],
+      "ingredients": [
+        {"name": "red onion", "ingredient": "Onion", "quantity": "1", "note": "thinly sliced", "section": "For the pickled onion"},
+        {"name": "limes", "ingredient": "Lime", "quantity": "2", "note": "juiced", "section": "For the pickled onion"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "0.5", "unit": "tsp", "section": "For the pickled onion"},
+        {"name": "skinless chicken breasts", "ingredient": "Chicken", "quantity": "400", "unit": "g", "section": "For the topping"},
+        {"name": "achiote paste", "ingredient": "Achiote paste", "quantity": "1", "unit": "tbsp", "section": "For the topping"},
+        {"name": "white cabbage", "ingredient": "Cabbage", "quantity": "150", "unit": "g", "note": "finely shredded", "section": "For the topping"},
+        {"name": "tomatoes", "ingredient": "Tomato", "quantity": "2", "note": "sliced", "section": "For the topping"},
+        {"name": "avocado", "ingredient": "Avocado", "quantity": "1", "note": "sliced", "section": "For the topping"},
+        {"name": "habanero sauce", "ingredient": "Hot sauce", "text": "Habanero sauce, to serve", "section": "For the topping"},
+        {"name": "masa harina", "ingredient": "Masa harina", "quantity": "250", "unit": "g", "section": "For the tortillas"},
+        {"name": "plain flour", "ingredient": "Flour", "quantity": "40", "unit": "g", "section": "For the tortillas"},
+        {"name": "baking powder", "ingredient": "Baking powder", "quantity": "1", "unit": "tsp", "section": "For the tortillas"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "0.5", "unit": "tsp", "section": "For the tortillas"},
+        {"name": "warm water", "ingredient": "Water", "quantity": "330", "unit": "ml", "section": "For the tortillas"},
+        {"name": "vegetable oil", "ingredient": "Vegetable oil", "quantity": "500", "unit": "ml", "note": "for frying", "section": "For the tortillas"}
+      ],
+      "steps": [
+        {"instruction": "Mix the onion with the lime juice and half a teaspoon of salt and set it aside until pink."},
+        {"instruction": "Dissolve the achiote paste in 700 ml of water in a pan. Add the chicken and simmer gently until it reaches 74 °C in the center. Let it cool a little and shred it.", "duration_seconds": 1200},
+        {"instruction": "Mix the masa harina, flour, baking powder and salt with the warm water and knead to a soft dough that does not crack. Cover it for 10 minutes.", "duration_seconds": 600},
+        {"instruction": "Roll 12 balls and press them between two sheets of plastic to rounds of 10 cm, a little thicker than a tortilla."},
+        {"instruction": "Heat the oil to 185 °C. Fry the rounds one or two at a time, spooning oil on top until they puff, about 45 seconds on each side. Drain on kitchen paper.", "duration_seconds": 90},
+        {"instruction": "Top with the cabbage, chicken, tomatoes, avocado and pickled onion, add a little habanero sauce, and serve at once."}
+      ]
+    }
+  ]
+}

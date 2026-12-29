@@ -1,0 +1,117 @@
+{
+  "country": "MZ",
+  "imports": [],
+  "recipes": [
+    {
+      "title": "Matapa, cassava leaves with peanuts, coconut and shrimp",
+      "wikipedia": "Matapa",
+      "description": "Cassava leaves stewed with ground peanuts and coconut milk, with shrimp stirred in at the end. Buy the leaves frozen and pounded; spinach works and needs only 15 minutes of boiling.",
+      "servings": 6, "prep_minutes": 20, "cook_minutes": 100, "total_minutes": 120,
+      "difficulty": "medium",
+      "countries": ["MZ"],
+      "terms": [{"kind": "specialty", "name": "Stew"}],
+      "ingredients": [
+        {"name": "pounded cassava leaves", "ingredient": "Cassava leaves", "quantity": "600", "unit": "g", "note": "frozen, thawed"},
+        {"name": "water", "ingredient": "Water", "quantity": "1.5", "unit": "l"},
+        {"name": "raw skinned peanuts", "ingredient": "Peanut", "quantity": "250", "unit": "g"},
+        {"name": "coconut milk", "ingredient": "Coconut milk", "quantity": "600", "unit": "ml"},
+        {"name": "onion", "ingredient": "Onion", "quantity": "1", "note": "finely chopped"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "5", "unit": "clove", "note": "crushed"},
+        {"name": "hot chile", "ingredient": "Chile pepper", "quantity": "1", "note": "left whole"},
+        {"name": "raw shrimp", "ingredient": "Shrimp", "quantity": "400", "unit": "g", "note": "peeled"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1.5", "unit": "tsp"}
+      ],
+      "steps": [
+        {"instruction": "Boil the cassava leaves in the water in a wide pot without a lid, with the window open, until very soft. The steam has to escape.", "duration_seconds": 3600},
+        {"instruction": "Grind the peanuts in a food processor to a fine powder. Stop before they turn to butter."},
+        {"instruction": "Pour off most of the cooking water. Stir in the peanuts, coconut milk, onion, garlic, chile and salt."},
+        {"instruction": "Simmer on low heat, stirring often so that the peanuts do not stick, until thick and creamy.", "duration_seconds": 2100},
+        {"instruction": "Add the shrimp and cook until they are pink and opaque all the way through.", "duration_seconds": 300},
+        {"instruction": "Take out the chile, taste for salt and serve hot."}
+      ]
+    },
+    {
+      "title": "Frango à zambeziana, grilled coconut chicken",
+      "wikipedia": "Mozambican cuisine", "pictured": false,
+      "description": "Chicken marinated in coconut milk, garlic, lemon and piri-piri, then grilled until the skin is dark gold. Keep some clean marinade aside: warmed, it becomes the sauce.",
+      "servings": 4, "prep_minutes": 20, "cook_minutes": 50, "total_minutes": 310,
+      "difficulty": "medium",
+      "countries": ["MZ"],
+      "terms": [{"kind": "region", "name": "Zambezia", "country": "MZ"}, {"kind": "specialty", "name": "Grill"}],
+      "ingredients": [
+        {"name": "chicken legs", "ingredient": "Chicken", "quantity": "1.5", "unit": "kg", "note": "thighs and drumsticks, with skin"},
+        {"name": "coconut milk", "ingredient": "Coconut milk", "quantity": "400", "unit": "ml"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "6", "unit": "clove"},
+        {"name": "piri-piri chiles", "ingredient": "Chile pepper", "quantity": "3", "note": "or other small hot red chiles"},
+        {"name": "lemon", "ingredient": "Lemon", "quantity": "1", "note": "juiced"},
+        {"name": "paprika", "ingredient": "Paprika", "quantity": "2", "unit": "tsp"},
+        {"name": "vegetable oil", "ingredient": "Vegetable oil", "quantity": "2", "unit": "tbsp"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "2.5", "unit": "tsp"}
+      ],
+      "steps": [
+        {"instruction": "Blend the garlic, chiles, lemon juice, paprika, vegetable oil and salt with the coconut milk. Put a third of it in a jar in the fridge for the sauce."},
+        {"instruction": "Cut 2 slashes in each piece of chicken. Turn the chicken in the rest of the marinade, cover and leave in the fridge.", "duration_seconds": 14400},
+        {"instruction": "Heat the oven to 200 °C, or set up a grill with the coals on one side."},
+        {"instruction": "Lift the chicken out and throw away its marinade. Cook the chicken skin up on a rack, turning it once, until browned.", "duration_seconds": 2400},
+        {"instruction": "Finish under the broiler or right over the coals until the skin is crisp and the thickest part reads 74 °C in the center.", "duration_seconds": 360},
+        {"instruction": "Warm the sauce from the jar in a small pan, stirring, without a hard boil.", "duration_seconds": 180},
+        {"instruction": "Spoon the sauce over the chicken and serve."}
+      ]
+    },
+    {
+      "title": "Mucapata, rice with mung beans and coconut",
+      "wikipedia": "Mozambican cuisine", "pictured": false,
+      "description": "Rice and split mung beans cooked together in coconut milk to a thick, creamy side for grilled chicken or fish. Stir gently near the end, when it likes to stick.",
+      "servings": 6, "prep_minutes": 10, "cook_minutes": 45, "total_minutes": 115,
+      "difficulty": "easy",
+      "countries": ["MZ"],
+      "terms": [{"kind": "region", "name": "Zambezia", "country": "MZ"}, {"kind": "specialty", "name": "Rice"}],
+      "ingredients": [
+        {"name": "split hulled mung beans", "ingredient": "Mung bean", "quantity": "200", "unit": "g", "note": "sold as moong dal"},
+        {"name": "water", "ingredient": "Water", "quantity": "900", "unit": "ml"},
+        {"name": "white rice", "ingredient": "Rice", "quantity": "250", "unit": "g"},
+        {"name": "coconut milk", "ingredient": "Coconut milk", "quantity": "400", "unit": "ml"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1.5", "unit": "tsp"}
+      ],
+      "steps": [
+        {"instruction": "Rinse the mung beans and soak them in plenty of cold water, then drain.", "duration_seconds": 3600},
+        {"instruction": "Boil the mung beans in the measured water until they start to break up. Skim off the foam.", "duration_seconds": 900},
+        {"instruction": "Rinse the rice and stir it into the pot with the coconut milk and the salt."},
+        {"instruction": "Cover and cook on low heat, stirring now and then, until the rice is soft and the liquid is almost gone. Add a splash of water if it sticks early.", "duration_seconds": 1500},
+        {"instruction": "Take off the heat and leave covered so that it firms up.", "duration_seconds": 300},
+        {"instruction": "Stir once and serve hot in a mound. Put leftovers in the fridge within an hour."}
+      ]
+    },
+    {
+      "title": "Bolo polana, cashew and potato cake",
+      "wikipedia": "Mozambican cuisine", "pictured": false,
+      "description": "A dense, moist cake of ground cashews and mashed potato with lemon and orange zest. The potato keeps it soft for days, so it is a good cake to bake ahead.",
+      "servings": 10, "prep_minutes": 35, "cook_minutes": 80, "total_minutes": 175,
+      "difficulty": "medium",
+      "countries": ["MZ"],
+      "terms": [{"kind": "specialty", "name": "Dessert"}],
+      "ingredients": [
+        {"name": "floury potatoes", "ingredient": "Potato", "quantity": "400", "unit": "g"},
+        {"name": "unsalted cashews", "ingredient": "Cashew", "quantity": "250", "unit": "g"},
+        {"name": "soft butter", "ingredient": "Butter", "quantity": "200", "unit": "g", "note": "plus a little for the pan"},
+        {"name": "sugar", "ingredient": "Sugar", "quantity": "280", "unit": "g"},
+        {"name": "eggs", "ingredient": "Egg", "quantity": "6", "note": "separated"},
+        {"name": "lemon", "ingredient": "Lemon", "quantity": "1", "note": "zest only"},
+        {"name": "orange", "ingredient": "Orange", "quantity": "1", "note": "zest only"},
+        {"name": "vanilla extract", "ingredient": "Vanilla", "quantity": "1", "unit": "tsp"},
+        {"name": "all-purpose flour", "ingredient": "Flour", "quantity": "60", "unit": "g"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "0.25", "unit": "tsp"}
+      ],
+      "steps": [
+        {"instruction": "Peel the potatoes, cut them up and boil them until tender. Drain, mash until smooth and let the mash cool.", "duration_seconds": 1200},
+        {"instruction": "Heat the oven to 170 °C. Butter a 24 cm springform pan and line the bottom with baking paper."},
+        {"instruction": "Grind the cashews in short pulses to a fine meal."},
+        {"instruction": "Beat the butter with the sugar until pale. Beat in the egg yolks one by one, then the lemon zest, orange zest and vanilla extract."},
+        {"instruction": "Mix in the mashed potato, the cashews, the flour and the salt."},
+        {"instruction": "Whisk the egg whites to soft peaks and fold them into the batter in three parts."},
+        {"instruction": "Pour the batter into the pan and bake until the cake is golden and a skewer comes out clean. Cover it with foil if it browns too fast.", "duration_seconds": 3300},
+        {"instruction": "Cool the cake in the pan before you slice it.", "duration_seconds": 3600}
+      ]
+    }
+  ]
+}

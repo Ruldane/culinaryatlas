@@ -1,0 +1,133 @@
+{
+  "country": "MU",
+  "imports": [],
+  "recipes": [
+    {
+      "title": "Dholl puri, flatbread filled with split peas",
+      "wikipedia": "Mauritian cuisine", "pictured": false,
+      "description": "Thin soft flatbreads with a layer of ground yellow split peas and cumin inside, rolled around tomato sauce, bean curry or pickles. The peas must be cooked but dry, or the dough tears.",
+      "servings": 5, "prep_minutes": 60, "cook_minutes": 60, "total_minutes": 240,
+      "difficulty": "hard",
+      "countries": ["MU"],
+      "terms": [{"kind": "specialty", "name": "Bread"}],
+      "ingredients": [
+        {"name": "yellow split peas", "ingredient": "Split pea", "quantity": "250", "unit": "g"},
+        {"name": "ground turmeric", "ingredient": "Turmeric", "quantity": "1", "unit": "tsp"},
+        {"name": "cumin seeds", "ingredient": "Cumin", "quantity": "2", "unit": "tsp"},
+        {"name": "all-purpose flour", "ingredient": "Flour", "quantity": "500", "unit": "g", "note": "plus a little for rolling"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "2", "unit": "tsp"},
+        {"name": "vegetable oil", "ingredient": "Vegetable oil", "quantity": "6", "unit": "tbsp"}
+      ],
+      "steps": [
+        {"instruction": "Rinse the split peas and soak them in cold water.", "duration_seconds": 7200},
+        {"instruction": "Drain the peas, cover them with fresh water, add the turmeric and boil until a pea crushes between two fingers but keeps its shape. Drain well and keep 300 ml of the yellow water.", "duration_seconds": 1500},
+        {"instruction": "Toast the cumin seeds in a dry pan until they smell nutty. Grind them with the peas and half of the salt to a fine dry crumb."},
+        {"instruction": "Mix the flour with the rest of the salt and 3 tablespoons of the vegetable oil. Add the warm yellow water little by little, about 280 ml, and knead to a very soft dough."},
+        {"instruction": "Cover the dough and let it rest.", "duration_seconds": 1800},
+        {"instruction": "Divide the dough into 10 balls. Flatten each one in your palm, fill it with 2 heaped tablespoons of the peas, pinch it shut and set it seam down."},
+        {"instruction": "Flour the counter and roll each ball gently into a disc about 20 cm wide."},
+        {"instruction": "Cook each bread on a hot griddle, about 1 minute on each side, brushing it with the rest of the oil. It should puff and stay soft and pale, with a few brown spots.", "duration_seconds": 1200},
+        {"instruction": "Stack the breads in a clean cloth so that they stay soft, and serve them warm in pairs."}
+      ]
+    },
+    {
+      "title": "Vindaye de poisson, fish with mustard and turmeric",
+      "wikipedia": "Mauritian cuisine", "pictured": false,
+      "description": "Fried fish coated in crushed mustard seeds, turmeric, garlic and vinegar, with whole small onions. It is better the next day, eaten cold from the fridge with bread or rice.",
+      "servings": 4, "prep_minutes": 25, "cook_minutes": 25, "total_minutes": 170,
+      "difficulty": "medium",
+      "countries": ["MU"],
+      "terms": [],
+      "ingredients": [
+        {"name": "firm fish steaks", "ingredient": "White fish", "quantity": "800", "unit": "g", "note": "mahi-mahi, tuna or swordfish"},
+        {"name": "ground turmeric", "ingredient": "Turmeric", "quantity": "1", "unit": "tbsp"},
+        {"name": "vegetable oil", "ingredient": "Vegetable oil", "quantity": "120", "unit": "ml"},
+        {"name": "small onions", "ingredient": "Onion", "quantity": "250", "unit": "g", "note": "peeled, halved"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "10", "unit": "clove", "note": "halved"},
+        {"name": "green chiles", "ingredient": "Chile pepper", "quantity": "4", "note": "slit"},
+        {"name": "fresh ginger", "ingredient": "Ginger", "quantity": "15", "unit": "g", "note": "grated"},
+        {"name": "mustard seeds", "ingredient": "Mustard seed", "quantity": "3", "unit": "tbsp"},
+        {"name": "white vinegar", "ingredient": "Vinegar", "quantity": "100", "unit": "ml"},
+        {"name": "sugar", "ingredient": "Sugar", "quantity": "1", "unit": "tsp"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1.5", "unit": "tsp"}
+      ],
+      "steps": [
+        {"instruction": "Dry the fish, cut it into large pieces and rub it with half of the salt and a third of the turmeric."},
+        {"instruction": "Heat the vegetable oil in a wide pan and fry the fish until golden on both sides and 63 °C in the center. Lift it into a dish.", "duration_seconds": 480},
+        {"instruction": "Crush the mustard seeds coarsely and mix them to a paste with 2 tablespoons of the vinegar."},
+        {"instruction": "Fry the onions, garlic and chiles in the same oil on medium heat until they start to soften but keep their bite.", "duration_seconds": 300},
+        {"instruction": "Add the ginger, the rest of the turmeric and the mustard paste and stir until fragrant.", "duration_seconds": 60},
+        {"instruction": "Pour in the rest of the vinegar with the sugar and the rest of the salt. Let it bubble for 1 minute."},
+        {"instruction": "Turn the fish gently in the sauce until it is yellow all over."},
+        {"instruction": "Cool for no more than 30 minutes, cover and chill for at least 2 hours. Keep it in the fridge and eat it within 3 days.", "duration_seconds": 7200}
+      ]
+    },
+    {
+      "title": "Bol renversé, upside-down rice bowl",
+      "wikipedia": "Mauritian cuisine", "pictured": false,
+      "description": "A fried egg, saucy chicken, shrimp and vegetables packed under rice, then turned over like a sandcastle. Fill the bowl tightly and serve it straight away.",
+      "servings": 4, "prep_minutes": 30, "cook_minutes": 35, "total_minutes": 65,
+      "difficulty": "medium",
+      "countries": ["MU"],
+      "terms": [{"kind": "specialty", "name": "Rice"}],
+      "ingredients": [
+        {"name": "jasmine rice", "ingredient": "Rice", "quantity": "350", "unit": "g"},
+        {"name": "water", "ingredient": "Water", "quantity": "700", "unit": "ml"},
+        {"name": "boneless chicken thighs", "ingredient": "Chicken", "quantity": "450", "unit": "g", "note": "in thin strips"},
+        {"name": "soy sauce", "ingredient": "Soy sauce", "quantity": "2", "unit": "tbsp"},
+        {"name": "cornstarch", "ingredient": "Cornstarch", "quantity": "2", "unit": "tbsp"},
+        {"name": "vegetable oil", "ingredient": "Vegetable oil", "quantity": "5", "unit": "tbsp"},
+        {"name": "eggs", "ingredient": "Egg", "quantity": "4"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "3", "unit": "clove", "note": "chopped"},
+        {"name": "fresh ginger", "ingredient": "Ginger", "quantity": "15", "unit": "g", "note": "grated"},
+        {"name": "carrot", "ingredient": "Carrot", "quantity": "1", "note": "thinly sliced"},
+        {"name": "button mushrooms", "ingredient": "Mushroom", "quantity": "150", "unit": "g", "note": "sliced"},
+        {"name": "bok choy", "ingredient": "Bok choy", "quantity": "300", "unit": "g", "note": "cut into pieces"},
+        {"name": "raw shrimp", "ingredient": "Shrimp", "quantity": "200", "unit": "g", "note": "peeled"},
+        {"name": "oyster sauce", "ingredient": "Oyster sauce", "quantity": "3", "unit": "tbsp"},
+        {"name": "chicken stock", "ingredient": "Chicken stock", "quantity": "300", "unit": "ml"}
+      ],
+      "steps": [
+        {"instruction": "Rinse the rice. Cook it in the water, covered, on low heat until the water is absorbed.", "duration_seconds": 900},
+        {"instruction": "Mix the chicken with the soy sauce and half of the cornstarch. Stir the rest of the cornstarch into the cold chicken stock."},
+        {"instruction": "Heat 2 tablespoons of the vegetable oil in a wok and fry the eggs until the whites and yolks are set. Lift them out."},
+        {"instruction": "Add the rest of the oil and stir-fry the chicken on high heat until browned.", "duration_seconds": 300},
+        {"instruction": "Add the garlic, ginger, carrot and mushrooms and toss for 2 minutes, then add the bok choy and shrimp.", "duration_seconds": 240},
+        {"instruction": "Pour in the stock and the oyster sauce and boil, stirring, until the sauce is thick and glossy, the shrimp are opaque and the chicken reaches 74 °C in the center.", "duration_seconds": 180},
+        {"instruction": "Put a fried egg, yolk down, in each of 4 deep bowls. Add the chicken, shrimp and vegetables with their sauce, then press the hot rice on top."},
+        {"instruction": "Cover each bowl with a plate, turn both over in one move and lift the bowl off at the table."}
+      ]
+    },
+    {
+      "title": "Boulettes chouchou, chayote dumplings in broth",
+      "wikipedia": "Mauritian cuisine", "pictured": false,
+      "description": "Soft steamed dumplings of grated chayote and shrimp, served in a clear hot broth. Squeeze the chayote hard: too much water makes them fall apart.",
+      "servings": 4, "prep_minutes": 40, "cook_minutes": 35, "total_minutes": 75,
+      "difficulty": "medium",
+      "countries": ["MU"],
+      "terms": [{"kind": "specialty", "name": "Dumpling"}, {"kind": "specialty", "name": "Soup"}],
+      "ingredients": [
+        {"name": "chayotes", "ingredient": "Chayote", "quantity": "4", "note": "about 1 kg, sold as chouchou or christophine"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1", "unit": "tsp"},
+        {"name": "raw shrimp", "ingredient": "Shrimp", "quantity": "250", "unit": "g", "note": "peeled, finely chopped"},
+        {"name": "tapioca starch", "ingredient": "Tapioca starch", "quantity": "100", "unit": "g", "note": "or cornstarch"},
+        {"name": "scallions", "ingredient": "Scallion", "quantity": "4", "note": "finely chopped"},
+        {"name": "ground white pepper", "ingredient": "White pepper", "quantity": "0.5", "unit": "tsp"},
+        {"name": "vegetable oil", "ingredient": "Vegetable oil", "quantity": "1", "unit": "tbsp", "note": "for the steamer"},
+        {"name": "fish stock", "ingredient": "Fish stock", "quantity": "1.2", "unit": "l"},
+        {"name": "fresh ginger", "ingredient": "Ginger", "quantity": "15", "unit": "g", "note": "sliced"},
+        {"name": "soy sauce", "ingredient": "Soy sauce", "quantity": "2", "unit": "tbsp"},
+        {"name": "chile sauce", "ingredient": "Chili sauce", "text": "Chile sauce, to serve"}
+      ],
+      "steps": [
+        {"instruction": "Peel the chayotes under running water, because their sap sticks to the skin. Remove the core and grate the flesh."},
+        {"instruction": "Mix the grated chayote with the salt and leave it to release its water.", "duration_seconds": 600},
+        {"instruction": "Squeeze the chayote in a cloth until almost dry. Mix it with the shrimp, tapioca starch, white pepper and half of the scallions until the mixture sticks together."},
+        {"instruction": "Shape about 24 balls with wet hands and set them, not touching, in a steamer brushed with the vegetable oil."},
+        {"instruction": "Steam over boiling water until the dumplings are firm and translucent and the shrimp is opaque in the middle.", "duration_seconds": 1200},
+        {"instruction": "Meanwhile simmer the fish stock with the ginger and soy sauce.", "duration_seconds": 600},
+        {"instruction": "Put the dumplings in bowls, pour the hot stock over them and add the rest of the scallions. Serve with the chile sauce."}
+      ]
+    }
+  ]
+}

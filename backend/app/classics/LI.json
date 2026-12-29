@@ -1,0 +1,92 @@
+{
+  "country": "LI",
+  "imports": [],
+  "recipes": [
+    {
+      "title": "Käsknöpfle, cheese dumplings with fried onions",
+      "wikipedia": "Käsespätzle",
+      "description": "Small egg dumplings layered with strong melting cheese and topped with crisp brown onions. Apple sauce on the side balances the cheese.",
+      "servings": 4, "prep_minutes": 25, "cook_minutes": 30, "total_minutes": 55,
+      "difficulty": "medium",
+      "countries": ["LI", "AT", "DE", "CH"],
+      "terms": [{"kind": "specialty", "name": "Dumpling"}],
+      "ingredients": [
+        {"name": "plain flour", "ingredient": "Flour", "quantity": "400", "unit": "g"},
+        {"name": "eggs", "ingredient": "Egg", "quantity": "4"},
+        {"name": "water", "ingredient": "Water", "quantity": "180", "unit": "ml"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1.5", "unit": "tsp"},
+        {"name": "ground nutmeg", "ingredient": "Nutmeg", "quantity": "0.25", "unit": "tsp"},
+        {"name": "onions", "ingredient": "Onion", "quantity": "3", "note": "in thin rings"},
+        {"name": "butter", "ingredient": "Butter", "quantity": "60", "unit": "g"},
+        {"name": "mountain cheese", "ingredient": "Mountain cheese", "quantity": "300", "unit": "g", "note": "grated"},
+        {"name": "black pepper", "ingredient": "Black pepper", "quantity": "0.5", "unit": "tsp"},
+        {"name": "chives", "ingredient": "Chives", "quantity": "1", "unit": "tbsp", "note": "chopped"},
+        {"name": "apple sauce", "ingredient": "Apple sauce", "quantity": "300", "unit": "g", "note": "to serve"}
+      ],
+      "steps": [
+        {"instruction": "Beat the flour with the eggs, water, salt and nutmeg until the batter is smooth, thick and makes bubbles."},
+        {"instruction": "Let the batter rest. Meanwhile fry the onions slowly in the butter, stirring often, until deep brown and crisp at the edges.", "duration_seconds": 900},
+        {"instruction": "Heat the oven to 100 °C with a deep dish inside. Bring a large pot of salted water to the boil."},
+        {"instruction": "Press the batter through a spätzle press or a colander with large holes into the boiling water, in three batches. The dumplings are done about a minute after they float.", "duration_seconds": 180},
+        {"instruction": "Lift out each batch with a slotted spoon, drain it well and layer it hot in the warm dish with a third of the cheese and pepper."},
+        {"instruction": "Put the dish in the oven until the cheese pulls into long threads.", "duration_seconds": 300},
+        {"instruction": "Pour the onions and their butter on top, scatter with the chives and serve at once with the apple sauce."}
+      ]
+    },
+    {
+      "title": "Hafalaab, ham broth with cornmeal dumplings",
+      "wikipedia": "Liechtenstein cuisine", "pictured": false,
+      "description": "A filling soup: oval dumplings of cornmeal and wheat flour cooked in a smoky ham broth. Leftover dumplings are good sliced and fried in butter.",
+      "servings": 4, "prep_minutes": 25, "cook_minutes": 95, "total_minutes": 135,
+      "difficulty": "medium",
+      "countries": ["LI"],
+      "terms": [{"kind": "specialty", "name": "Soup"}, {"kind": "specialty", "name": "Dumpling"}],
+      "ingredients": [
+        {"name": "smoked ham hock", "ingredient": "Ham", "quantity": "500", "unit": "g", "note": "or smoked bacon in one piece"},
+        {"name": "onion", "ingredient": "Onion", "quantity": "1", "note": "halved"},
+        {"name": "carrots", "ingredient": "Carrot", "quantity": "2", "note": "sliced"},
+        {"name": "small leek", "ingredient": "Leek", "quantity": "1", "note": "sliced"},
+        {"name": "bay leaf", "ingredient": "Bay leaf", "quantity": "1"},
+        {"name": "fine cornmeal", "ingredient": "Cornmeal", "quantity": "200", "unit": "g"},
+        {"name": "plain flour", "ingredient": "Flour", "quantity": "150", "unit": "g"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "0.5", "unit": "tsp"},
+        {"name": "egg", "ingredient": "Egg", "quantity": "1"},
+        {"name": "milk", "ingredient": "Milk", "quantity": "150", "unit": "ml"},
+        {"name": "parsley", "ingredient": "Parsley", "quantity": "2", "unit": "tbsp", "note": "chopped"}
+      ],
+      "steps": [
+        {"instruction": "Put the ham hock, onion and bay leaf in a wide pot with 2 liters of water. Bring to the boil, skim and simmer gently.", "duration_seconds": 3600},
+        {"instruction": "Meanwhile mix the cornmeal, flour and salt. Heat the milk until steaming, stir it in, then beat in the egg to make a firm dough."},
+        {"instruction": "Let the dough rest until the cornmeal has softened. Shape 8 smooth ovals with wet hands and press them well, so that they do not fall apart.", "duration_seconds": 900},
+        {"instruction": "Take the ham out when it is tender and pull the meat from the bone. Discard the onion and bay leaf."},
+        {"instruction": "Add the carrots and leek to the broth, lower in the dumplings and simmer, without a hard boil, until they are firm and no longer floury in the middle.", "duration_seconds": 1500},
+        {"instruction": "Return the ham to the pot and heat it until steaming. Taste for salt, and serve with the parsley."}
+      ]
+    },
+    {
+      "title": "Törkarebl, crumbled cornmeal with elderberry sauce",
+      "wikipedia": "Liechtenstein cuisine", "pictured": false,
+      "description": "Cornmeal cooked stiff in milk and water, then turned in butter until it breaks into golden crumbs. It is eaten with fruit sauce or dipped in milky coffee.",
+      "servings": 4, "prep_minutes": 10, "cook_minutes": 45, "total_minutes": 85,
+      "difficulty": "easy",
+      "countries": ["LI", "AT", "CH"],
+      "terms": [{"kind": "specialty", "name": "Porridge"}],
+      "ingredients": [
+        {"name": "milk", "ingredient": "Milk", "quantity": "500", "unit": "ml"},
+        {"name": "water", "ingredient": "Water", "quantity": "400", "unit": "ml"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1.25", "unit": "tsp"},
+        {"name": "coarse cornmeal", "ingredient": "Cornmeal", "quantity": "300", "unit": "g", "note": "white or yellow"},
+        {"name": "butter", "ingredient": "Butter", "quantity": "80", "unit": "g"},
+        {"name": "elderberry sauce", "ingredient": "Elderberry", "quantity": "300", "unit": "g", "note": "cooked, from a jar"}
+      ],
+      "steps": [
+        {"instruction": "Bring the milk, water and salt to the boil in a heavy pan."},
+        {"instruction": "Pour in the cornmeal while stirring, and stir over low heat until it is a stiff mass.", "duration_seconds": 300},
+        {"instruction": "Take the pan off the heat, cover it and let the cornmeal swell and cool a little.", "duration_seconds": 1800},
+        {"instruction": "Melt half of the butter in a wide pan over medium heat. Add the cornmeal and turn and cut it with a flat spatula, again and again, until it breaks into small crumbs with crisp golden edges.", "duration_seconds": 1800},
+        {"instruction": "Add the rest of the butter bit by bit as you turn."},
+        {"instruction": "Serve hot in deep plates with the elderberry sauce."}
+      ]
+    }
+  ]
+}

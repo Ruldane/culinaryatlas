@@ -1,0 +1,70 @@
+{
+  "country": "VG",
+  "imports": [],
+  "recipes": [
+    {
+      "title": "Fish and fungi",
+      "wikipedia": "British Virgin Islands",
+      "pictured": false,
+      "description": "The national dish of the British Virgin Islands: fish in a buttery onion, tomato and lime gravy, beside a smooth ball of cornmeal with okra. Say foon-gee. No mushrooms are involved.",
+      "servings": 4, "prep_minutes": 25, "cook_minutes": 40, "total_minutes": 65,
+      "difficulty": "easy",
+      "countries": ["VG", "VI"],
+      "terms": [{"kind": "specialty", "name": "Porridge"}],
+      "ingredients": [
+        {"name": "snapper or other white fish", "ingredient": "Fish", "quantity": "4", "note": "thick fillets, about 700 g in all", "section": "For the fish"},
+        {"name": "lime", "ingredient": "Lime", "quantity": "1", "note": "juiced", "section": "For the fish"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1", "unit": "tsp", "section": "For the fish"},
+        {"name": "butter", "ingredient": "Butter", "quantity": "60", "unit": "g", "section": "For the fish"},
+        {"name": "onions", "ingredient": "Onion", "quantity": "2", "note": "sliced", "section": "For the fish"},
+        {"name": "bell pepper", "ingredient": "Bell pepper", "quantity": "1", "note": "sliced", "section": "For the fish"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "3", "unit": "clove", "note": "minced", "section": "For the fish"},
+        {"name": "tomatoes", "ingredient": "Tomato", "quantity": "3", "note": "chopped", "section": "For the fish"},
+        {"name": "fresh thyme", "ingredient": "Thyme", "quantity": "4", "unit": "sprig", "section": "For the fish"},
+        {"name": "hot pepper sauce", "ingredient": "Hot sauce", "quantity": "1", "unit": "tsp", "section": "For the fish"},
+        {"name": "water", "ingredient": "Water", "quantity": "200", "unit": "ml", "section": "For the fish"},
+        {"name": "okra", "ingredient": "Okra", "quantity": "100", "unit": "g", "note": "thinly sliced; or frozen", "section": "For the fungi"},
+        {"name": "water", "ingredient": "Water", "quantity": "900", "unit": "ml", "section": "For the fungi"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1", "unit": "tsp", "section": "For the fungi"},
+        {"name": "fine yellow cornmeal", "ingredient": "Cornmeal", "quantity": "220", "unit": "g", "section": "For the fungi"},
+        {"name": "butter", "ingredient": "Butter", "quantity": "30", "unit": "g", "section": "For the fungi"}
+      ],
+      "steps": [
+        {"instruction": "Rub the fish with half of the lime juice and 1 teaspoon of salt and keep it in the fridge."},
+        {"instruction": "Melt 60 g of butter in a wide pan and cook the onions and bell pepper slowly until very soft.", "duration_seconds": 600},
+        {"instruction": "Add the garlic, tomatoes, thyme, pepper sauce and 200 ml of water. Simmer to a light gravy.", "duration_seconds": 480},
+        {"instruction": "Boil the okra in 900 ml of water with 1 teaspoon of salt until tender. Take out a third of the water.", "duration_seconds": 420},
+        {"instruction": "Pour the cornmeal into the pot in a thin stream, beating hard with a wooden spoon. Lower the heat and cook, stirring often and adding back the okra water, until stiff and smooth. Beat in 30 g of butter.", "duration_seconds": 900},
+        {"instruction": "Lay the fish in the gravy, cover, and simmer until it flakes and reaches 63 °C in the center. Add the rest of the lime juice.", "duration_seconds": 480},
+        {"instruction": "Roll the hot fungi in a buttered bowl until it forms a ball, and serve it with the fish and gravy."}
+      ]
+    },
+    {
+      "title": "Dumb bread",
+      "wikipedia": "Culture of the Virgin Islands",
+      "pictured": false,
+      "description": "A round, dense, slightly sweet coconut loaf without yeast. It once baked in a covered iron pot with coals above and below. The next day it toasts very well.",
+      "servings": 10, "prep_minutes": 20, "cook_minutes": 45, "total_minutes": 95,
+      "difficulty": "easy",
+      "countries": ["VG", "VI"],
+      "terms": [{"kind": "specialty", "name": "Bread"}],
+      "ingredients": [
+        {"name": "plain flour", "ingredient": "Flour", "quantity": "500", "unit": "g"},
+        {"name": "sugar", "ingredient": "Sugar", "quantity": "80", "unit": "g"},
+        {"name": "baking powder", "ingredient": "Baking powder", "quantity": "4", "unit": "tsp"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1", "unit": "tsp"},
+        {"name": "cold butter", "ingredient": "Butter", "quantity": "90", "unit": "g", "note": "diced"},
+        {"name": "grated coconut", "ingredient": "Coconut", "quantity": "100", "unit": "g", "note": "dried, unsweetened"},
+        {"name": "coconut milk", "ingredient": "Coconut milk", "quantity": "300", "unit": "ml"}
+      ],
+      "steps": [
+        {"instruction": "Mix the flour, sugar, baking powder and salt. Rub in the butter until the mixture looks like crumbs, then stir in the grated coconut."},
+        {"instruction": "Add the coconut milk and knead for 2 minutes to a firm, smooth dough. Add a spoon of water if dry flour is left.", "duration_seconds": 120},
+        {"instruction": "Shape a round loaf 4 cm high, cover it, and let it rest.", "duration_seconds": 1200},
+        {"instruction": "Heat the oven to 180 °C. Put the loaf in a buttered round pan or a small iron pot, prick the top with a fork, and cover it with a lid or foil."},
+        {"instruction": "Bake for 30 minutes covered, then uncover and bake until golden and hollow when tapped underneath.", "duration_seconds": 2700},
+        {"instruction": "Cool for 10 minutes, cut into wedges, and eat warm.", "duration_seconds": 600}
+      ]
+    }
+  ]
+}

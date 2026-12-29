@@ -1,0 +1,148 @@
+{
+  "country": "DJ",
+  "imports": [],
+  "recipes": [
+    {
+      "title": "Skoudehkaris, spiced lamb and rice",
+      "wikipedia": "National dish", "pictured": false,
+      "description": "The national dish of Djibouti: lamb stewed with cardamom, cloves and tomato, and rice cooked in the same pot. Do not lift the lid while the rice cooks: the steam finishes the grains.",
+      "servings": 4,
+      "prep_minutes": 20,
+      "cook_minutes": 100,
+      "total_minutes": 120,
+      "difficulty": "medium",
+      "countries": ["DJ"],
+      "terms": [{"kind": "specialty", "name": "Rice"}, {"kind": "specialty", "name": "Stew"}],
+      "ingredients": [
+        {"name": "ghee", "ingredient": "Ghee", "quantity": "3", "unit": "tbsp", "note": "or neutral oil"},
+        {"name": "lamb shoulder", "ingredient": "Lamb", "quantity": "700", "unit": "g", "note": "boneless, in 3 cm cubes"},
+        {"name": "onions", "ingredient": "Onion", "quantity": "2", "note": "chopped"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "4", "unit": "clove", "note": "crushed"},
+        {"name": "ground cumin", "ingredient": "Cumin", "quantity": "1", "unit": "tsp"},
+        {"name": "ground cardamom", "ingredient": "Cardamom", "quantity": "1", "unit": "tsp"},
+        {"name": "ground cinnamon", "ingredient": "Cinnamon", "quantity": "0.5", "unit": "tsp"},
+        {"name": "ground cloves", "ingredient": "Cloves", "quantity": "0.25", "unit": "tsp"},
+        {"name": "cayenne pepper", "ingredient": "Chili", "quantity": "0.5", "unit": "tsp"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "2", "unit": "tsp"},
+        {"name": "chopped tomatoes", "ingredient": "Tomato", "quantity": "400", "unit": "g", "note": "canned"},
+        {"name": "water", "ingredient": "Water", "quantity": "900", "unit": "ml", "note": "hot"},
+        {"name": "basmati rice", "ingredient": "Rice", "quantity": "320", "unit": "g", "note": "rinsed"},
+        {"name": "fresh coriander", "ingredient": "Coriander", "quantity": "0.5", "unit": "bunch", "note": "chopped"}
+      ],
+      "steps": [
+        {"instruction": "Heat the ghee in a heavy pot and brown the lamb on all sides.", "duration_seconds": 600},
+        {"instruction": "Add the onions and cook until soft. Stir in the garlic, cumin, cardamom, cinnamon, cloves, cayenne pepper and salt for 1 minute.", "duration_seconds": 480},
+        {"instruction": "Add the tomatoes and the hot water. Cover and simmer until the lamb is tender.", "duration_seconds": 3600},
+        {"instruction": "Check the liquid: you need about 650 ml in the pot. Add hot water if there is less, or boil it down if there is more."},
+        {"instruction": "Stir in the rice, bring back to a boil and cover tightly. Cook on the lowest heat until the rice has drunk the broth.", "duration_seconds": 1080},
+        {"instruction": "Turn off the heat and leave the lid on for 10 minutes.", "duration_seconds": 600},
+        {"instruction": "Loosen the rice with a fork, sprinkle with the coriander and serve at once."}
+      ]
+    },
+    {
+      "title": "Fah-fah, goat soup with green chili",
+      "wikipedia": "Fah-fah",
+      "description": "A clear, peppery soup of goat on the bone with potatoes, cabbage and green chilies, eaten with bread at any hour. The bones make the broth, so give them time.",
+      "servings": 6,
+      "prep_minutes": 20,
+      "cook_minutes": 130,
+      "total_minutes": 150,
+      "difficulty": "easy",
+      "countries": ["DJ", "SO"],
+      "terms": [{"kind": "specialty", "name": "Soup"}],
+      "ingredients": [
+        {"name": "goat meat", "ingredient": "Goat", "quantity": "1", "unit": "kg", "note": "bone in, in pieces; or lamb"},
+        {"name": "water", "ingredient": "Water", "quantity": "2.2", "unit": "l"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "2", "unit": "tsp"},
+        {"name": "onion", "ingredient": "Onion", "quantity": "1", "note": "chopped"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "4", "unit": "clove", "note": "crushed"},
+        {"name": "ground coriander", "ingredient": "Coriander seed", "quantity": "1", "unit": "tsp"},
+        {"name": "ground black pepper", "ingredient": "Black pepper", "quantity": "0.5", "unit": "tsp"},
+        {"name": "potatoes", "ingredient": "Potato", "quantity": "3", "note": "peeled, in large cubes"},
+        {"name": "leek", "ingredient": "Leek", "quantity": "1", "note": "sliced"},
+        {"name": "white cabbage", "ingredient": "Cabbage", "quantity": "250", "unit": "g", "note": "in wide strips"},
+        {"name": "tomatoes", "ingredient": "Tomato", "quantity": "2", "note": "chopped"},
+        {"name": "green chilies", "ingredient": "Chili", "quantity": "2", "note": "slit"},
+        {"name": "fresh coriander", "ingredient": "Coriander", "quantity": "0.5", "unit": "bunch", "note": "chopped"},
+        {"name": "lime", "ingredient": "Lime", "quantity": "1", "note": "in wedges"}
+      ],
+      "steps": [
+        {"instruction": "Put the goat meat in a large pot with the water and salt. Bring slowly to a boil and skim the foam."},
+        {"instruction": "Add the onion, garlic, ground coriander and pepper. Cover and simmer until the meat starts to leave the bone.", "duration_seconds": 5400},
+        {"instruction": "Add the potatoes, leek, cabbage, tomatoes and green chilies. Simmer until the potatoes are soft.", "duration_seconds": 1500},
+        {"instruction": "Taste the broth for salt, and take out the chilies if you want it milder."},
+        {"instruction": "Stir in the fresh coriander, and serve very hot with the lime wedges."}
+      ]
+    },
+    {
+      "title": "Yemeni-style grilled fish with chili paste",
+      "wikipedia": "Djiboutian cuisine", "pictured": false,
+      "description": "A whole fish opened flat, painted with a red spice paste and roasted very hot, as in the Yemeni ovens of Djibouti City. The edges must char. Ask the fishmonger to open it from the back.",
+      "servings": 4,
+      "prep_minutes": 20,
+      "cook_minutes": 20,
+      "total_minutes": 60,
+      "difficulty": "medium",
+      "countries": ["DJ"],
+      "terms": [{"kind": "region", "name": "Djibouti City", "country": "DJ"}, {"kind": "specialty", "name": "Grill"}],
+      "ingredients": [
+        {"name": "whole sea bream", "ingredient": "Sea bream", "quantity": "2", "note": "about 600 g each, scaled, cleaned and opened flat; or sea bass"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1", "unit": "tsp"},
+        {"name": "tomato paste", "ingredient": "Tomato paste", "quantity": "2", "unit": "tbsp", "section": "For the paste"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "3", "unit": "clove", "note": "crushed", "section": "For the paste"},
+        {"name": "chili powder", "ingredient": "Chili", "quantity": "2", "unit": "tsp", "note": "mild or hot", "section": "For the paste"},
+        {"name": "ground cumin", "ingredient": "Cumin", "quantity": "1", "unit": "tsp", "section": "For the paste"},
+        {"name": "ground coriander", "ingredient": "Coriander seed", "quantity": "1", "unit": "tsp", "section": "For the paste"},
+        {"name": "ground turmeric", "ingredient": "Turmeric", "quantity": "0.5", "unit": "tsp", "section": "For the paste"},
+        {"name": "neutral oil", "ingredient": "Vegetable oil", "quantity": "3", "unit": "tbsp", "section": "For the paste"},
+        {"name": "lemon", "ingredient": "Lemon", "quantity": "1", "note": "juiced", "section": "For the paste"},
+        {"name": "flatbreads", "ingredient": "Flatbread", "quantity": "4", "section": "To serve"},
+        {"name": "limes", "ingredient": "Lime", "quantity": "2", "note": "in wedges", "section": "To serve"}
+      ],
+      "steps": [
+        {"instruction": "Pat the sea bream dry and salt both sides."},
+        {"instruction": "Mix the tomato paste, garlic, chili powder, cumin, coriander, turmeric, oil and lemon juice into a thick paste."},
+        {"instruction": "Brush the paste over the flesh side, with a thin layer on the skin. Leave the fish in the fridge for 20 minutes.", "duration_seconds": 1200},
+        {"instruction": "Heat the oven to 250 °C with a heavy tray inside, on the highest shelf."},
+        {"instruction": "Lay the fish on the hot tray, skin down. Roast until the edges char and the flesh flakes and reads 63 °C at the thickest part.", "duration_seconds": 900},
+        {"instruction": "Warm the flatbreads in the oven for the last 2 minutes.", "duration_seconds": 120},
+        {"instruction": "Serve the fish whole, with the flatbreads to pick it up and the lime wedges."}
+      ]
+    },
+    {
+      "title": "Sambusa, fried triangles with meat and green chili",
+      "wikipedia": "Djiboutian cuisine", "pictured": false,
+      "description": "Crisp triangles filled with minced meat, onion and hot green chili, eaten at sunset during Ramadan. Let the filling cool and dry before you fold, or the pastry tears.",
+      "servings": 8,
+      "prep_minutes": 50,
+      "cook_minutes": 30,
+      "total_minutes": 90,
+      "difficulty": "medium",
+      "countries": ["DJ", "SO"],
+      "terms": [{"kind": "specialty", "name": "Fritter"}],
+      "ingredients": [
+        {"name": "ground beef", "ingredient": "Beef", "quantity": "500", "unit": "g", "note": "lean; goat is the usual choice"},
+        {"name": "onions", "ingredient": "Onion", "quantity": "2", "note": "finely chopped"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "3", "unit": "clove", "note": "crushed"},
+        {"name": "green chilies", "ingredient": "Chili", "quantity": "2", "note": "finely chopped"},
+        {"name": "ground cumin", "ingredient": "Cumin", "quantity": "1", "unit": "tsp"},
+        {"name": "ground cardamom", "ingredient": "Cardamom", "quantity": "0.5", "unit": "tsp"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1.25", "unit": "tsp"},
+        {"name": "fresh coriander", "ingredient": "Coriander", "quantity": "0.5", "unit": "bunch", "note": "chopped"},
+        {"name": "wheat flour", "ingredient": "Flour", "quantity": "2", "unit": "tbsp"},
+        {"name": "water", "ingredient": "Water", "quantity": "3", "unit": "tbsp"},
+        {"name": "spring roll wrappers", "ingredient": "Spring roll wrapper", "quantity": "12", "note": "about 21 cm, cut into 2 strips each"},
+        {"name": "neutral oil", "ingredient": "Vegetable oil", "quantity": "1", "unit": "l", "note": "for frying"}
+      ],
+      "steps": [
+        {"instruction": "Cook the ground beef in a dry pan, breaking it up, until no pink is left and it reads 71 °C in the center. Drain off the fat.", "duration_seconds": 480},
+        {"instruction": "Add the onions, garlic, green chilies, cumin, cardamom and salt. Cook until the mixture is dry.", "duration_seconds": 420},
+        {"instruction": "Stir in the coriander and spread the filling on a plate. Let it cool for 15 minutes.", "duration_seconds": 900},
+        {"instruction": "Mix the flour and water into a paste, to use as glue."},
+        {"instruction": "Fold the end of a wrapper strip into a triangle pocket. Fill it with a spoonful of meat, keep folding along the strip, and seal the end with the paste. Make 24."},
+        {"instruction": "Heat the oil to 175 °C in a deep pan, no more than half full."},
+        {"instruction": "Fry a few sambusas at a time until golden and crisp on both sides. Drain them on paper and serve hot.", "duration_seconds": 240}
+      ]
+    }
+  ]
+}

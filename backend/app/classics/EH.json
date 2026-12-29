@@ -1,0 +1,65 @@
+{
+  "country": "EH",
+  "imports": [],
+  "recipes": [
+    {
+      "title": "Mreifisa, lamb stew over flatbread",
+      "wikipedia": "Western Saharan cuisine", "pictured": false,
+      "description": "Lamb simmered with a lot of onion and garlic, poured over torn unleavened bread that soaks up the broth. In the desert the bread bakes in hot sand; a heavy pan does the job at home.",
+      "servings": 5, "prep_minutes": 35, "cook_minutes": 120, "total_minutes": 155,
+      "difficulty": "medium",
+      "countries": ["EH"],
+      "terms": [{"kind": "specialty", "name": "Stew"}, {"kind": "specialty", "name": "Bread"}],
+      "ingredients": [
+        {"name": "lamb shoulder", "ingredient": "Lamb", "quantity": "1", "unit": "kg", "note": "in large pieces, with bones", "section": "For the stew"},
+        {"name": "vegetable oil", "ingredient": "Vegetable oil", "quantity": "4", "unit": "tbsp", "section": "For the stew"},
+        {"name": "onions", "ingredient": "Onion", "quantity": "5", "note": "sliced", "section": "For the stew"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "8", "unit": "clove", "note": "whole, peeled", "section": "For the stew"},
+        {"name": "black pepper", "ingredient": "Black pepper", "quantity": "1", "unit": "tsp", "section": "For the stew"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1.5", "unit": "tsp", "section": "For the stew"},
+        {"name": "barley or whole wheat flour", "ingredient": "Flour", "quantity": "200", "unit": "g", "section": "For the bread"},
+        {"name": "white wheat flour", "ingredient": "Flour", "quantity": "200", "unit": "g", "section": "For the bread"},
+        {"name": "salt for the bread", "ingredient": "Salt", "quantity": "1", "unit": "tsp", "section": "For the bread"}
+      ],
+      "steps": [
+        {"instruction": "Heat the vegetable oil in a heavy pot and brown the lamb for 10 minutes. Add the onions and cook for 10 minutes, until soft and golden.", "duration_seconds": 1200},
+        {"instruction": "Add the garlic, black pepper, salt and 1.5 liters of water. Cover and simmer for 90 minutes, until the lamb falls off the bone. Leave the broth thin.", "duration_seconds": 5400},
+        {"instruction": "Meanwhile mix both flours with the salt for the bread and about 240 ml of warm water. Knead for 6 minutes to a firm dough, cover and rest for 20 minutes.", "duration_seconds": 1200},
+        {"instruction": "Cut the dough in two and roll each half into a round 1 cm thick. Heat a heavy pan on medium-low heat, without oil."},
+        {"instruction": "Bake each round for 7 to 8 minutes on each side, until it has brown spots and sounds hollow when you tap it. Let it cool a little.", "duration_seconds": 960},
+        {"instruction": "Tear the bread into small pieces in a wide dish. Ladle the hot broth and onions over it, wait 3 minutes, and put the lamb on top.", "duration_seconds": 180}
+      ]
+    },
+    {
+      "title": "Arroz con pescado, rice with fish",
+      "wikipedia": "Western Saharan cuisine", "pictured": false,
+      "description": "A dish of the Atlantic coast: rice cooked in a tomato and garlic fish broth, with pieces of white fish steamed on top. The Spanish name stayed from colonial times.",
+      "servings": 4, "prep_minutes": 20, "cook_minutes": 45, "total_minutes": 65,
+      "difficulty": "easy",
+      "countries": ["EH"],
+      "terms": [{"kind": "specialty", "name": "Rice"}],
+      "ingredients": [
+        {"name": "firm white fish fillets", "ingredient": "Fish", "quantity": "700", "unit": "g", "note": "sea bream, hake or corvina, in large pieces"},
+        {"name": "lemon", "ingredient": "Lemon", "quantity": "1", "note": "half for juice, half in wedges"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1.5", "unit": "tsp"},
+        {"name": "olive oil", "ingredient": "Olive oil", "quantity": "5", "unit": "tbsp"},
+        {"name": "onions", "ingredient": "Onion", "quantity": "2", "note": "finely chopped"},
+        {"name": "green bell pepper", "ingredient": "Bell pepper", "quantity": "1", "note": "diced"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "4", "unit": "clove", "note": "crushed"},
+        {"name": "tomatoes", "ingredient": "Tomato", "quantity": "3", "note": "grated"},
+        {"name": "sweet paprika", "ingredient": "Paprika", "quantity": "1", "unit": "tsp"},
+        {"name": "ground cumin", "ingredient": "Cumin", "quantity": "0.5", "unit": "tsp"},
+        {"name": "fish stock", "ingredient": "Fish stock", "quantity": "800", "unit": "ml", "note": "hot"},
+        {"name": "medium-grain rice", "ingredient": "Rice", "quantity": "320", "unit": "g"}
+      ],
+      "steps": [
+        {"instruction": "Rub the fish with the juice of half the lemon and half a teaspoon of the salt. Keep it in the fridge."},
+        {"instruction": "Heat the olive oil in a wide pan and cook the onions and green pepper for 10 minutes, until soft.", "duration_seconds": 600},
+        {"instruction": "Add the garlic, paprika and cumin for 1 minute, then the tomatoes. Cook for 8 minutes, until the oil separates.", "duration_seconds": 540},
+        {"instruction": "Pour in the hot stock and the rest of the salt and bring to a boil. Sprinkle in the rice, spread it evenly and cook on medium heat for 10 minutes.", "duration_seconds": 600},
+        {"instruction": "Lay the fish on the rice, cover, turn the heat to low and cook for 8 to 10 minutes, until the rice is tender and the fish flakes and reaches 63 °C in the center.", "duration_seconds": 600},
+        {"instruction": "Rest it for 3 minutes off the heat and serve with the lemon wedges.", "duration_seconds": 180}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "country": "TR",
+  "imports": ["Cookbook:Baklava II"],
+  "recipes": [
+    {
+      "title": "Kayseri mantısı, tiny dumplings with garlic yogurt",
+      "wikipedia": "Manti (food)",
+      "description": "Very small meat dumplings under cool garlic yogurt and hot red pepper butter. The smaller they are, the prouder the cook.",
+      "servings": 4,
+      "prep_minutes": 80,
+      "cook_minutes": 15,
+      "total_minutes": 130,
+      "difficulty": "hard",
+      "countries": ["TR"],
+      "terms": [{"kind": "region", "name": "Kayseri", "country": "TR"}, {"kind": "specialty", "name": "Dumpling"}],
+      "ingredients": [
+        {"name": "plain flour", "ingredient": "Wheat flour", "quantity": "400", "unit": "g", "section": "For the dough"},
+        {"name": "egg", "ingredient": "Egg", "quantity": "1", "section": "For the dough"},
+        {"name": "water", "ingredient": "Water", "quantity": "150", "unit": "ml", "section": "For the dough"},
+        {"name": "salt for the dough", "ingredient": "Salt", "quantity": "1", "unit": "tsp", "section": "For the dough"},
+        {"name": "ground beef", "ingredient": "Beef", "quantity": "250", "unit": "g", "note": "or lamb", "section": "For the filling"},
+        {"name": "onion", "ingredient": "Onion", "quantity": "1", "note": "grated and squeezed", "section": "For the filling"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "0.5", "unit": "tsp", "section": "For the filling"},
+        {"name": "black pepper", "ingredient": "Black pepper", "quantity": "0.5", "unit": "tsp", "section": "For the filling"},
+        {"name": "plain yogurt", "ingredient": "Yogurt", "quantity": "500", "unit": "g", "note": "at room temperature", "section": "For the sauces"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "2", "unit": "clove", "note": "crushed", "section": "For the sauces"},
+        {"name": "butter", "ingredient": "Butter", "quantity": "60", "unit": "g", "section": "For the sauces"},
+        {"name": "tomato paste", "ingredient": "Tomato paste", "quantity": "1", "unit": "tbsp", "section": "For the sauces"},
+        {"name": "pul biber", "ingredient": "Chili", "quantity": "2", "unit": "tsp", "note": "mild red pepper flakes, or paprika with a little chili", "section": "For the sauces"},
+        {"name": "dried mint", "ingredient": "Mint", "quantity": "1", "unit": "tsp", "section": "For the sauces"}
+      ],
+      "steps": [
+        {"instruction": "Mix the flour, egg, water and the salt for the dough. Knead for 10 minutes to a firm dough, cover and let it rest.", "duration_seconds": 1800},
+        {"instruction": "Mix the ground beef with the onion, salt and black pepper."},
+        {"instruction": "Roll out the dough to 1 mm in two parts and cut it into 3 cm squares."},
+        {"instruction": "Put a chickpea-size bit of filling on each square, bring the four corners together and pinch the seams."},
+        {"instruction": "Stir the garlic into the yogurt."},
+        {"instruction": "Boil the dumplings in plenty of salted water until tender, and the filling is 71 °C in the center. Lift them out and drain well.", "duration_seconds": 720},
+        {"instruction": "Melt the butter, fry the tomato paste in it for 1 minute, then stir in the pul biber and take it off the heat."},
+        {"instruction": "Serve the dumplings in deep plates with the yogurt, the red butter and the dried mint on top."}
+      ]
+    },
+    {
+      "title": "Yaprak sarma, vine leaves with rice in olive oil",
+      "wikipedia": "Dolma",
+      "description": "Thin vine leaf rolls with rice, currants, pine nuts and herbs, eaten cool with lemon. Do not roll them too tight, because the rice swells.",
+      "servings": 6,
+      "prep_minutes": 70,
+      "cook_minutes": 55,
+      "total_minutes": 245,
+      "difficulty": "medium",
+      "countries": ["TR", "GR", "AM", "AZ", "SY", "LB"],
+      "terms": [{"kind": "specialty", "name": "Rice"}],
+      "ingredients": [
+        {"name": "vine leaves in brine", "ingredient": "Vine leaf", "quantity": "300", "unit": "g"},
+        {"name": "short-grain rice", "ingredient": "Rice", "quantity": "250", "unit": "g", "note": "rinsed"},
+        {"name": "onions", "ingredient": "Onion", "quantity": "4", "note": "finely chopped"},
+        {"name": "olive oil", "ingredient": "Olive oil", "quantity": "150", "unit": "ml"},
+        {"name": "pine nuts", "ingredient": "Pine nut", "quantity": "3", "unit": "tbsp"},
+        {"name": "currants", "ingredient": "Currant", "quantity": "3", "unit": "tbsp", "note": "or raisins"},
+        {"name": "allspice", "ingredient": "Allspice", "quantity": "1", "unit": "tsp", "note": "ground"},
+        {"name": "cinnamon", "ingredient": "Cinnamon", "quantity": "0.5", "unit": "tsp"},
+        {"name": "dried mint", "ingredient": "Mint", "quantity": "1", "unit": "tsp"},
+        {"name": "sugar", "ingredient": "Sugar", "quantity": "1", "unit": "tsp"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1", "unit": "tsp"},
+        {"name": "dill", "ingredient": "Dill", "quantity": "0.5", "unit": "bunch", "note": "chopped"},
+        {"name": "lemons", "ingredient": "Lemon", "quantity": "2"},
+        {"name": "hot water", "ingredient": "Water", "quantity": "600", "unit": "ml"}
+      ],
+      "steps": [
+        {"instruction": "Soak the vine leaves in hot water for 20 minutes, then rinse them well to take out the salt. Cut off the stems.", "duration_seconds": 1200},
+        {"instruction": "Cook the onions slowly in half of the olive oil until soft. Add the pine nuts and stir until they are golden.", "duration_seconds": 900},
+        {"instruction": "Add the rice, currants, allspice, cinnamon, mint, sugar and salt. Pour in 150 ml of the hot water and cook until it is gone. Stir in the dill and let it cool."},
+        {"instruction": "Lay a leaf with the shiny side down, put a teaspoon of rice near the stem, fold in the sides and roll it up like a thin cigar."},
+        {"instruction": "Line a wide pot with torn leaves. Pack in the rolls, seam down, in tight rows."},
+        {"instruction": "Add the juice of 1 lemon, the rest of the olive oil and the rest of the hot water. Put a plate on top."},
+        {"instruction": "Cover and simmer over low heat until the rice is soft and the water is gone.", "duration_seconds": 2400},
+        {"instruction": "Let the pot cool a little, then chill the rolls in the fridge within two hours. Serve cool with the other lemon in wedges.", "duration_seconds": 6000}
+      ]
+    }
+  ]
+}

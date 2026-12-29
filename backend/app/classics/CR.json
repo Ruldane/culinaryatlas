@@ -1,0 +1,132 @@
+{
+  "country": "CR",
+  "imports": [],
+  "recipes": [
+    {
+      "title": "Gallo pinto",
+      "wikipedia": "Gallo pinto",
+      "description": "Rice and beans fried together with bell pepper, onion and coriander until every grain is speckled. It is breakfast in Costa Rica. Rice from the day before, straight from the fridge, fries best.",
+      "servings": 4, "prep_minutes": 10, "cook_minutes": 15, "total_minutes": 25,
+      "difficulty": "easy",
+      "countries": ["CR", "NI"],
+      "terms": [{"kind": "specialty", "name": "Rice"}],
+      "ingredients": [
+        {"name": "vegetable oil", "ingredient": "Vegetable oil", "quantity": "2", "unit": "tbsp"},
+        {"name": "onion", "ingredient": "Onion", "quantity": "1", "note": "finely chopped"},
+        {"name": "red bell pepper", "ingredient": "Bell pepper", "quantity": "1", "note": "finely diced"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "2", "unit": "clove", "note": "minced"},
+        {"name": "cooked black beans", "ingredient": "Black bean", "quantity": "400", "unit": "g", "note": "from a can or home-cooked"},
+        {"name": "bean cooking liquid", "ingredient": "Black bean", "quantity": "120", "unit": "ml", "note": "or vegetable stock"},
+        {"name": "Salsa Lizano", "ingredient": "Worcestershire sauce", "quantity": "2", "unit": "tbsp", "note": "or Worcestershire sauce with a pinch of cumin and sugar"},
+        {"name": "cold cooked rice", "ingredient": "Rice", "quantity": "600", "unit": "g", "note": "from about 200 g of raw rice"},
+        {"name": "salt", "ingredient": "Salt", "text": "Salt, to taste"},
+        {"name": "fresh coriander", "ingredient": "Coriander", "quantity": "0.5", "unit": "bunch", "note": "chopped"},
+        {"name": "eggs", "ingredient": "Egg", "quantity": "4", "note": "fried, to serve"},
+        {"name": "sour cream", "ingredient": "Sour cream", "quantity": "4", "unit": "tbsp", "note": "to serve"}
+      ],
+      "steps": [
+        {"instruction": "Heat the oil in a wide pan and soften the onion and bell pepper. Add the garlic for the last minute.", "duration_seconds": 360},
+        {"instruction": "Add the beans, their liquid and the Salsa Lizano. Simmer until about half of the liquid is gone.", "duration_seconds": 240},
+        {"instruction": "Break up the cold rice with your hands and add it to the pan. Stir and fry until the grains are dark, hot all through and nearly dry.", "duration_seconds": 300},
+        {"instruction": "Taste for salt, stir in the coriander and take the pan off the heat."},
+        {"instruction": "Serve with the fried eggs and a spoonful of sour cream."}
+      ]
+    },
+    {
+      "title": "Casado, the everyday lunch plate",
+      "wikipedia": "Casado",
+      "description": "One plate with grilled beef, white rice, black beans, fried ripe plantain and a crisp cabbage salad. The parts are simple; what counts is that they all come to the table together.",
+      "servings": 4, "prep_minutes": 35, "cook_minutes": 40, "total_minutes": 75,
+      "difficulty": "medium",
+      "countries": ["CR"],
+      "terms": [{"kind": "specialty", "name": "Rice"}],
+      "ingredients": [
+        {"name": "thin beef steaks", "ingredient": "Beef", "quantity": "4", "note": "about 600 g in all", "section": "For the beef"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "2", "unit": "clove", "note": "crushed", "section": "For the beef"},
+        {"name": "Worcestershire sauce", "ingredient": "Worcestershire sauce", "quantity": "1", "unit": "tbsp", "section": "For the beef"},
+        {"name": "onion", "ingredient": "Onion", "quantity": "1", "note": "sliced", "section": "For the beef"},
+        {"name": "white cabbage", "ingredient": "Cabbage", "quantity": "250", "unit": "g", "note": "finely shredded", "section": "For the salad"},
+        {"name": "tomatoes", "ingredient": "Tomato", "quantity": "2", "note": "diced", "section": "For the salad"},
+        {"name": "fresh coriander", "ingredient": "Coriander", "quantity": "0.25", "unit": "bunch", "note": "chopped", "section": "For the salad"},
+        {"name": "lime", "ingredient": "Lime", "quantity": "1", "note": "juiced", "section": "For the salad"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1.5", "unit": "tsp", "section": "For the salad"},
+        {"name": "long-grain rice", "ingredient": "Rice", "quantity": "300", "unit": "g", "note": "rinsed", "section": "For the plate"},
+        {"name": "vegetable oil", "ingredient": "Vegetable oil", "quantity": "6", "unit": "tbsp", "section": "For the plate"},
+        {"name": "cooked black beans", "ingredient": "Black bean", "quantity": "500", "unit": "g", "note": "with some of their liquid", "section": "For the plate"},
+        {"name": "ground cumin", "ingredient": "Cumin", "quantity": "0.5", "unit": "tsp", "section": "For the plate"},
+        {"name": "very ripe plantains", "ingredient": "Plantain", "quantity": "2", "note": "nearly black", "section": "For the plate"}
+      ],
+      "steps": [
+        {"instruction": "Rub the steaks with the garlic and Worcestershire sauce and keep them in the fridge."},
+        {"instruction": "Stir the rice in 1 tablespoon of oil in a pot for 2 minutes. Add 600 ml of water and half a teaspoon of salt, cover, and cook over low heat until dry and tender.", "duration_seconds": 1080},
+        {"instruction": "Mix the cabbage, tomatoes, coriander, lime juice and half a teaspoon of salt."},
+        {"instruction": "Warm the beans in a small pot with the cumin until their liquid thickens a little.", "duration_seconds": 480},
+        {"instruction": "Peel the plantains, slice them on the slant and fry them in 3 tablespoons of oil until deep golden on both sides.", "duration_seconds": 360},
+        {"instruction": "Heat the last 2 tablespoons of oil in a heavy pan until it shimmers. Salt the steaks and fry them with the onion, 1 to 2 minutes on each side, until brown and 63 °C in the center.", "duration_seconds": 240},
+        {"instruction": "Put rice, beans, plantains, salad and a steak with onion on each plate and serve at once."}
+      ]
+    },
+    {
+      "title": "Olla de carne",
+      "wikipedia": "Costa Rican cuisine",
+      "pictured": false,
+      "description": "A Sunday beef broth with big pieces of cassava, plantain, corn, chayote and squash. Add the vegetables by hardness, so that none falls apart. The broth goes in a bowl, the rest on a plate.",
+      "servings": 6, "prep_minutes": 30, "cook_minutes": 150, "total_minutes": 180,
+      "difficulty": "easy",
+      "countries": ["CR"],
+      "terms": [{"kind": "specialty", "name": "Soup"}],
+      "ingredients": [
+        {"name": "beef short ribs or shank", "ingredient": "Beef", "quantity": "1.2", "unit": "kg", "note": "in large pieces"},
+        {"name": "onion", "ingredient": "Onion", "quantity": "1", "note": "halved"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "4", "unit": "clove"},
+        {"name": "celery stalks", "ingredient": "Celery", "quantity": "2"},
+        {"name": "fresh coriander", "ingredient": "Coriander", "quantity": "0.5", "unit": "bunch"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1", "unit": "tbsp"},
+        {"name": "cassava", "ingredient": "Cassava", "quantity": "400", "unit": "g", "note": "or frozen peeled cassava"},
+        {"name": "green plantain", "ingredient": "Plantain", "quantity": "1", "note": "peeled, in 4 cm pieces"},
+        {"name": "corn cobs", "ingredient": "Corn", "quantity": "2", "note": "each cut in 3"},
+        {"name": "carrots", "ingredient": "Carrot", "quantity": "2", "note": "in thick pieces"},
+        {"name": "potatoes", "ingredient": "Potato", "quantity": "300", "unit": "g", "note": "halved"},
+        {"name": "chayote", "ingredient": "Chayote", "quantity": "1", "note": "in 6 wedges; or zucchini"},
+        {"name": "pumpkin or squash", "ingredient": "Pumpkin", "quantity": "300", "unit": "g", "note": "in large pieces, skin on"}
+      ],
+      "steps": [
+        {"instruction": "Put the beef in a large pot with 3 liters of cold water. Bring it slowly to a boil and skim off the foam."},
+        {"instruction": "Add the onion, garlic, celery, half of the coriander and the salt. Simmer with the lid ajar until the beef is nearly tender.", "duration_seconds": 5400},
+        {"instruction": "Take out the onion, celery and coriander stalks. Peel the cassava thickly, cut it into 5 cm pieces and pull out the woody core."},
+        {"instruction": "Add the cassava, green plantain and corn and simmer for 20 minutes.", "duration_seconds": 1200},
+        {"instruction": "Add the carrots, potatoes and chayote and simmer for 15 minutes.", "duration_seconds": 900},
+        {"instruction": "Add the pumpkin and cook until it is soft and the cassava is tender to the center, with no hard white part.", "duration_seconds": 900},
+        {"instruction": "Chop the rest of the coriander. Serve the broth in bowls with coriander on top, and the beef and vegetables on a plate beside it."}
+      ]
+    },
+    {
+      "title": "Chorreadas, fresh corn pancakes",
+      "wikipedia": "Costa Rican cuisine",
+      "pictured": false,
+      "description": "Thick, soft pancakes of ground fresh corn, a little sweet, eaten with sour cream for breakfast or coffee time. Low heat matters: the corn sugar burns before the middle is set.",
+      "servings": 4, "prep_minutes": 15, "cook_minutes": 20, "total_minutes": 35,
+      "difficulty": "easy",
+      "countries": ["CR"],
+      "terms": [{"kind": "specialty", "name": "Porridge"}],
+      "ingredients": [
+        {"name": "corn kernels", "ingredient": "Corn", "quantity": "500", "unit": "g", "note": "fresh from about 5 cobs, or frozen and thawed"},
+        {"name": "milk", "ingredient": "Milk", "quantity": "60", "unit": "ml"},
+        {"name": "egg", "ingredient": "Egg", "quantity": "1"},
+        {"name": "sugar", "ingredient": "Sugar", "quantity": "2", "unit": "tbsp"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "0.5", "unit": "tsp"},
+        {"name": "masa harina", "ingredient": "Masa harina", "quantity": "60", "unit": "g", "note": "or plain flour"},
+        {"name": "melted butter", "ingredient": "Butter", "quantity": "40", "unit": "g"},
+        {"name": "sour cream", "ingredient": "Sour cream", "quantity": "150", "unit": "g", "note": "to serve"}
+      ],
+      "steps": [
+        {"instruction": "Blend the corn with the milk, egg, sugar and salt to a thick cream that still has some grain."},
+        {"instruction": "Stir in the masa harina and half of the butter. Let the batter stand until it falls slowly from the spoon.", "duration_seconds": 600},
+        {"instruction": "Heat a heavy pan over medium-low heat and brush it with some of the remaining butter."},
+        {"instruction": "Pour in a ladle of batter and spread it to a round of 12 cm. Cook until the edge is dry and the bottom is golden.", "duration_seconds": 240},
+        {"instruction": "Turn it carefully and cook the other side until the middle springs back. Butter the pan again for each one.", "duration_seconds": 180},
+        {"instruction": "Serve warm with the sour cream."}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "country": "ZM",
+  "imports": [
+    "Cookbook:Ifisashi (Zambian Peanut and Spinach Stew)",
+    "Cookbook:Zambian Beef Stew"
+  ],
+  "recipes": [
+    {
+      "title": "Kapenta, small dried fish with tomato and onion",
+      "wikipedia": "Kapenta",
+      "description": "Tiny dried lake fish fried until crisp, then turned in tomato and onion. They are salty and strong, so a small amount seasons a whole plate of maize porridge.",
+      "servings": 4, "prep_minutes": 25, "cook_minutes": 25, "total_minutes": 50,
+      "difficulty": "easy",
+      "countries": ["ZM", "ZW"],
+      "terms": [],
+      "ingredients": [
+        {"name": "dried kapenta", "ingredient": "Dried fish", "quantity": "150", "unit": "g", "note": "or dried anchovies from an Asian shop, heads removed"},
+        {"name": "vegetable oil", "ingredient": "Vegetable oil", "quantity": "6", "unit": "tbsp"},
+        {"name": "onions", "ingredient": "Onion", "quantity": "2", "note": "sliced"},
+        {"name": "tomatoes", "ingredient": "Tomato", "quantity": "5", "note": "chopped"},
+        {"name": "hot chile", "ingredient": "Chile pepper", "quantity": "1", "note": "chopped"},
+        {"name": "water", "ingredient": "Water", "quantity": "100", "unit": "ml"},
+        {"name": "salt", "ingredient": "Salt", "text": "Salt, to taste"}
+      ],
+      "steps": [
+        {"instruction": "Pick over the kapenta and rinse it twice to remove sand."},
+        {"instruction": "Cover the kapenta with hot water and let it soak, then drain it and pat it very dry.", "duration_seconds": 600},
+        {"instruction": "Heat the vegetable oil in a wide pan and fry the kapenta, stirring, until golden and crisp. Lift it out with a slotted spoon.", "duration_seconds": 420},
+        {"instruction": "Pour off half of the oil. Cook the onions in the rest until soft and lightly brown.", "duration_seconds": 360},
+        {"instruction": "Add the tomatoes, the chile and the measured water and cook until thick.", "duration_seconds": 600},
+        {"instruction": "Return the kapenta and simmer just until it is hot and coated.", "duration_seconds": 120},
+        {"instruction": "Taste before you add salt, and serve at once while the fish has some crunch."}
+      ]
+    },
+    {
+      "title": "Tute ne mbalala, roasted cassava with peanuts",
+      "wikipedia": "Zambian cuisine", "pictured": false,
+      "description": "A street snack of cassava, boiled until tender and then roasted at the edges, eaten with a handful of roasted peanuts. Use sweet cassava from a shop and always peel and boil it first.",
+      "servings": 4, "prep_minutes": 15, "cook_minutes": 50, "total_minutes": 65,
+      "difficulty": "easy",
+      "countries": ["ZM"],
+      "terms": [],
+      "ingredients": [
+        {"name": "sweet cassava", "ingredient": "Cassava", "quantity": "1", "unit": "kg", "note": "fresh, or frozen and already peeled"},
+        {"name": "raw peanuts", "ingredient": "Peanut", "quantity": "200", "unit": "g", "note": "in their red skins"},
+        {"name": "vegetable oil", "ingredient": "Vegetable oil", "quantity": "2", "unit": "tbsp"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "2", "unit": "tsp"}
+      ],
+      "steps": [
+        {"instruction": "Peel the cassava with a knife, removing the brown skin and the pink layer under it. Cut it into 7 cm lengths and rinse."},
+        {"instruction": "Cover the cassava with fresh water, add half of the salt and boil without a lid until the pieces split and a fork goes through easily. Pour the water away.", "duration_seconds": 1500},
+        {"instruction": "Heat the oven to 220 °C. Split the cassava lengthwise and pull out the woody string in the middle."},
+        {"instruction": "Turn the cassava in the vegetable oil on a tray and roast until the edges are brown and crisp.", "duration_seconds": 1200},
+        {"instruction": "Meanwhile toast the peanuts with the rest of the salt and a spoonful of water in a dry pan on medium-low heat, stirring, until they smell roasted.", "duration_seconds": 600},
+        {"instruction": "Let the peanuts cool for a few minutes: they turn crunchy. Serve them with the hot cassava and eat both together."}
+      ]
+    }
+  ]
+}

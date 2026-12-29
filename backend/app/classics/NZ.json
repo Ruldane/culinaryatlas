@@ -1,0 +1,68 @@
+{
+  "country": "NZ",
+  "imports": ["Cookbook:Lolly Cake"],
+  "recipes": [
+    {
+      "title": "Boil up with pork, watercress and doughboys",
+      "wikipedia": "Boil up",
+      "description": "A Māori family pot of pork bones, kūmara, potatoes and watercress, with flour dumplings steamed on top. The broth is plain on purpose: good bones give the taste.",
+      "servings": 6,
+      "prep_minutes": 25,
+      "cook_minutes": 125,
+      "total_minutes": 150,
+      "difficulty": "easy",
+      "countries": ["NZ"],
+      "terms": [{"kind": "specialty", "name": "Soup"}, {"kind": "specialty", "name": "Dumpling"}],
+      "ingredients": [
+        {"name": "meaty pork bones", "ingredient": "Pork", "quantity": "1.8", "unit": "kg", "note": "neck or spare ribs"},
+        {"name": "water", "ingredient": "Water", "quantity": "3", "unit": "l"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "2.5", "unit": "tsp"},
+        {"name": "onion", "ingredient": "Onion", "quantity": "1", "note": "quartered"},
+        {"name": "potatoes", "ingredient": "Potato", "quantity": "500", "unit": "g", "note": "in large pieces"},
+        {"name": "kūmara", "ingredient": "Sweet potato", "quantity": "500", "unit": "g", "note": "orange or red sweet potato, in large pieces"},
+        {"name": "watercress", "ingredient": "Watercress", "quantity": "400", "unit": "g", "note": "from the shop, washed; or spinach or cabbage"},
+        {"name": "all-purpose flour", "ingredient": "Flour", "quantity": "200", "unit": "g", "section": "For the doughboys"},
+        {"name": "baking powder", "ingredient": "Baking powder", "quantity": "2", "unit": "tsp", "section": "For the doughboys"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "0.5", "unit": "tsp", "section": "For the doughboys"},
+        {"name": "water", "ingredient": "Water", "quantity": "130", "unit": "ml", "section": "For the doughboys"}
+      ],
+      "steps": [
+        {"instruction": "Put the pork bones, water, salt and onion in a very large pot, bring to a boil, skim and simmer half covered until the meat is almost falling off.", "duration_seconds": 5400},
+        {"instruction": "Add the potatoes and simmer.", "duration_seconds": 600},
+        {"instruction": "For the doughboys, mix the flour, baking powder and salt, stir in the water with a knife and shape 12 balls with floured hands."},
+        {"instruction": "Add the kūmara and push the watercress under the broth.", "duration_seconds": 300},
+        {"instruction": "Set the doughboys on top, cover tightly and simmer without lifting the lid, until they are puffed and dry inside.", "duration_seconds": 900},
+        {"instruction": "Lift everything into wide bowls, taste the broth for salt and pour it over."}
+      ]
+    },
+    {
+      "title": "Southland cheese rolls",
+      "wikipedia": "Cheese roll",
+      "description": "White bread rolled around a hot cheese and onion filling, toasted and buttered. In Otago and Southland they are made by the dozen for fundraisers and served with soup.",
+      "servings": 6,
+      "prep_minutes": 25,
+      "cook_minutes": 20,
+      "total_minutes": 50,
+      "difficulty": "easy",
+      "countries": ["NZ"],
+      "terms": [{"kind": "region", "name": "Southland", "country": "NZ"}],
+      "ingredients": [
+        {"name": "white sandwich bread", "ingredient": "White bread", "quantity": "12", "unit": "slice", "note": "very fresh"},
+        {"name": "sharp cheddar", "ingredient": "Cheddar", "quantity": "250", "unit": "g", "note": "grated"},
+        {"name": "evaporated milk", "ingredient": "Evaporated milk", "quantity": "170", "unit": "ml"},
+        {"name": "dry onion soup mix", "ingredient": "Onion soup mix", "quantity": "30", "unit": "g"},
+        {"name": "small onion", "ingredient": "Onion", "quantity": "1", "note": "grated"},
+        {"name": "mustard", "ingredient": "Mustard", "quantity": "1", "unit": "tsp"},
+        {"name": "butter", "ingredient": "Butter", "quantity": "50", "unit": "g", "note": "soft"}
+      ],
+      "steps": [
+        {"instruction": "Heat the evaporated milk, onion soup mix, onion and cheddar in a pan on low heat, stirring, until thick and smooth.", "duration_seconds": 360},
+        {"instruction": "Take off the heat, stir in the mustard and let it cool until spreadable.", "duration_seconds": 600},
+        {"instruction": "Heat the oven to 200 °C. Spread the filling over the bread slices, right to the edges."},
+        {"instruction": "Roll each slice up loosely, or fold the two sides over the middle, and set it on a baking sheet with the seam down."},
+        {"instruction": "Spread the tops with a little of the butter."},
+        {"instruction": "Bake until golden and crisp. Spread with the rest of the butter and serve hot. The filling burns, so wait a minute.", "duration_seconds": 780}
+      ]
+    }
+  ]
+}

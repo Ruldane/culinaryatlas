@@ -1,0 +1,114 @@
+{
+  "country": "JP",
+  "imports": [],
+  "recipes": [
+    {
+      "title": "Shoyu ramen, noodles in soy sauce broth",
+      "wikipedia": "Ramen",
+      "description": "Clear chicken broth with a splash of soy, springy noodles, soft braised pork and an egg that has sat in the sauce. Have everything ready before the noodles go into the water.",
+      "servings": 4,
+      "prep_minutes": 40,
+      "cook_minutes": 160,
+      "total_minutes": 230,
+      "difficulty": "hard",
+      "countries": ["JP"],
+      "terms": [{"kind": "specialty", "name": "Noodles"}, {"kind": "specialty", "name": "Soup"}],
+      "ingredients": [
+        {"name": "chicken wings", "ingredient": "Chicken", "quantity": "1", "unit": "kg", "section": "For the broth"},
+        {"name": "water", "ingredient": "Water", "quantity": "2.5", "unit": "l", "section": "For the broth"},
+        {"name": "kombu", "ingredient": "Kelp", "quantity": "10", "unit": "g", "note": "dried kelp", "section": "For the broth"},
+        {"name": "ginger", "ingredient": "Ginger", "quantity": "30", "unit": "g", "note": "sliced", "section": "For the broth"},
+        {"name": "scallions", "ingredient": "Scallion", "quantity": "4", "note": "the white parts whole, the green sliced thin", "section": "For the broth"},
+        {"name": "katsuobushi", "ingredient": "Bonito flakes", "quantity": "20", "unit": "g", "note": "dried bonito flakes", "section": "For the broth"},
+        {"name": "pork belly", "ingredient": "Pork", "quantity": "600", "unit": "g", "note": "skinless, in one piece", "section": "For the pork and the seasoning"},
+        {"name": "soy sauce", "ingredient": "Soy sauce", "quantity": "150", "unit": "ml", "section": "For the pork and the seasoning"},
+        {"name": "mirin", "ingredient": "Mirin", "quantity": "100", "unit": "ml", "section": "For the pork and the seasoning"},
+        {"name": "sake", "ingredient": "Sake", "quantity": "100", "unit": "ml", "section": "For the pork and the seasoning"},
+        {"name": "sugar", "ingredient": "Sugar", "quantity": "2", "unit": "tbsp", "section": "For the pork and the seasoning"},
+        {"name": "eggs", "ingredient": "Egg", "quantity": "4", "section": "For the pork and the seasoning"},
+        {"name": "fresh ramen noodles", "ingredient": "Ramen noodles", "quantity": "520", "unit": "g", "note": "or 360 g dried", "section": "To serve"},
+        {"name": "menma", "ingredient": "Bamboo shoot", "quantity": "80", "unit": "g", "note": "seasoned bamboo shoots, or canned ones", "section": "To serve"},
+        {"name": "sheets of nori", "ingredient": "Nori", "quantity": "2", "note": "cut in half", "section": "To serve"}
+      ],
+      "steps": [
+        {"instruction": "Bring the chicken wings and water to a boil and skim it. Add half of the ginger and the white scallion parts and simmer gently, until the meat falls from the bone, well past 74 °C in the center.", "duration_seconds": 7200},
+        {"instruction": "At the same time put the pork in a small pot with the soy sauce, mirin, sake, sugar, the rest of the ginger and 300 ml of water. Cover and simmer, turning it now and then, until a stick slides in.", "duration_seconds": 5400},
+        {"instruction": "Boil the eggs for 7 minutes, cool them in cold water and peel them.", "duration_seconds": 420},
+        {"instruction": "Take the pork out of its sauce, let the sauce cool a little and lay the eggs in it for 30 minutes, turning them once. Slice the pork thickly.", "duration_seconds": 1800},
+        {"instruction": "Take the broth off the heat, add the kombu and katsuobushi, wait 10 minutes and strain it.", "duration_seconds": 600},
+        {"instruction": "Bring the broth back to a boil. Put 3 tablespoons of the pork sauce in each of 4 hot bowls, pour in the broth and taste it."},
+        {"instruction": "Boil the noodles as the packet says, shake them dry and slide them into the bowls.", "duration_seconds": 180},
+        {"instruction": "Warm the pork slices in a hot pan. Top the bowls with pork, a halved egg, menma, nori and the green scallion and eat at once."}
+      ]
+    },
+    {
+      "title": "Tonkatsu, breaded pork cutlet with cabbage",
+      "wikipedia": "Tonkatsu",
+      "description": "Thick pork loin in a rough coat of breadcrumbs, fried until it crackles, with a mountain of raw cabbage and a dark, fruity sauce. Let it rest before you slice it.",
+      "servings": 4,
+      "prep_minutes": 25,
+      "cook_minutes": 15,
+      "total_minutes": 40,
+      "difficulty": "easy",
+      "countries": ["JP"],
+      "terms": [{"kind": "specialty", "name": "Fritter"}],
+      "ingredients": [
+        {"name": "pork loin cutlets", "ingredient": "Pork", "quantity": "4", "note": "2 cm thick, about 150 g each"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "0.75", "unit": "tsp"},
+        {"name": "black pepper", "ingredient": "Black pepper", "quantity": "0.5", "unit": "tsp"},
+        {"name": "plain flour", "ingredient": "Wheat flour", "quantity": "50", "unit": "g"},
+        {"name": "eggs", "ingredient": "Egg", "quantity": "2", "note": "beaten"},
+        {"name": "panko", "ingredient": "Breadcrumbs", "quantity": "120", "unit": "g", "note": "coarse Japanese breadcrumbs"},
+        {"name": "vegetable oil", "ingredient": "Vegetable oil", "quantity": "1", "unit": "l", "note": "for frying"},
+        {"name": "white cabbage", "ingredient": "Cabbage", "quantity": "0.5", "note": "shredded as fine as hair, in iced water"},
+        {"name": "lemon", "ingredient": "Lemon", "quantity": "1", "note": "in wedges"},
+        {"name": "short-grain rice", "ingredient": "Rice", "quantity": "300", "unit": "g", "note": "cooked, to serve"},
+        {"name": "ketchup", "ingredient": "Ketchup", "quantity": "5", "unit": "tbsp", "section": "For the sauce"},
+        {"name": "Worcestershire sauce", "ingredient": "Worcestershire sauce", "quantity": "3", "unit": "tbsp", "section": "For the sauce"},
+        {"name": "soy sauce", "ingredient": "Soy sauce", "quantity": "1.5", "unit": "tbsp", "section": "For the sauce"},
+        {"name": "sugar", "ingredient": "Sugar", "quantity": "1", "unit": "tbsp", "section": "For the sauce"}
+      ],
+      "steps": [
+        {"instruction": "Stir the ketchup, Worcestershire sauce, soy sauce and sugar until the sugar is gone."},
+        {"instruction": "Cut the strip of fat on each cutlet in a few places, so it does not curl. Pound the meat lightly and season it with the salt and pepper."},
+        {"instruction": "Turn the cutlets in the flour, then in the eggs, then press them into the panko. Let them stand for 5 minutes.", "duration_seconds": 300},
+        {"instruction": "Heat the oil to 170 °C in a deep pan, filled no more than halfway."},
+        {"instruction": "Fry two cutlets at a time, turning once, until golden brown and 63 °C in the center.", "duration_seconds": 720},
+        {"instruction": "Stand them on a rack for 4 minutes, then cut them in strips."},
+        {"instruction": "Serve with the drained cabbage, lemon and sauce, and rice beside."}
+      ]
+    },
+    {
+      "title": "Mitarashi dango, rice dumplings in sweet soy glaze",
+      "wikipedia": "Dango",
+      "description": "Chewy rice dumplings on a stick, toasted until they have brown spots and coated with a glossy sauce that is both sweet and salty. Eat them the day you make them.",
+      "servings": 4,
+      "prep_minutes": 25,
+      "cook_minutes": 15,
+      "total_minutes": 40,
+      "difficulty": "easy",
+      "countries": ["JP"],
+      "terms": [{"kind": "specialty", "name": "Dessert"}, {"kind": "specialty", "name": "Dumpling"}],
+      "ingredients": [
+        {"name": "rice flour", "ingredient": "Rice flour", "quantity": "120", "unit": "g", "note": "Japanese joshinko if you can find it"},
+        {"name": "glutinous rice flour", "ingredient": "Glutinous rice flour", "quantity": "120", "unit": "g"},
+        {"name": "warm water", "ingredient": "Water", "quantity": "200", "unit": "ml"},
+        {"name": "vegetable oil", "ingredient": "Vegetable oil", "quantity": "1", "unit": "tsp"},
+        {"name": "water for the glaze", "ingredient": "Water", "quantity": "150", "unit": "ml", "section": "For the glaze"},
+        {"name": "sugar", "ingredient": "Sugar", "quantity": "70", "unit": "g", "section": "For the glaze"},
+        {"name": "soy sauce", "ingredient": "Soy sauce", "quantity": "2.5", "unit": "tbsp", "section": "For the glaze"},
+        {"name": "mirin", "ingredient": "Mirin", "quantity": "1", "unit": "tbsp", "section": "For the glaze"},
+        {"name": "potato starch", "ingredient": "Potato starch", "quantity": "1.5", "unit": "tbsp", "note": "or cornstarch", "section": "For the glaze"}
+      ],
+      "steps": [
+        {"instruction": "Mix both flours and add the warm water little by little. Knead until the dough is smooth and as soft as an earlobe."},
+        {"instruction": "Roll it into 20 balls of the same size."},
+        {"instruction": "Drop the balls into boiling water and stir once. When they float, cook them for 2 minutes more, then move them to cold water.", "duration_seconds": 360},
+        {"instruction": "Dry the balls and push them on 5 wet wooden skewers, 4 on each."},
+        {"instruction": "Whisk the water for the glaze, sugar, soy sauce, mirin and potato starch in a small pan. Heat it, stirring all the time, until thick and clear.", "duration_seconds": 240},
+        {"instruction": "Toast the skewers in a lightly oiled pan or under the grill until they have brown spots.", "duration_seconds": 240},
+        {"instruction": "Spoon the warm glaze over them. Take small bites and chew well, because they are sticky."}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "country": "HU",
+  "imports": ["Cookbook:Goulash", "Cookbook:Paprika Chicken", "Cookbook:Potato Casserole (Rakott Krumpli)"],
+  "recipes": [
+    {
+      "title": "Dobos torte, layered cake with caramel top",
+      "wikipedia": "Dobos torte",
+      "description": "Six thin sponge layers with chocolate buttercream under a sheet of crisp caramel. Mark the slices in the caramel at once, because it hardens in a minute.",
+      "servings": 12,
+      "prep_minutes": 80,
+      "cook_minutes": 45,
+      "total_minutes": 245,
+      "difficulty": "hard",
+      "countries": ["HU"],
+      "terms": [{"kind": "region", "name": "Budapest", "country": "HU"}, {"kind": "specialty", "name": "Dessert"}],
+      "ingredients": [
+        {"name": "eggs", "ingredient": "Egg", "quantity": "6", "note": "separated", "section": "For the sponge"},
+        {"name": "sugar", "ingredient": "Sugar", "quantity": "130", "unit": "g", "section": "For the sponge"},
+        {"name": "plain flour", "ingredient": "Wheat flour", "quantity": "110", "unit": "g", "section": "For the sponge"},
+        {"name": "melted butter", "ingredient": "Butter", "quantity": "40", "unit": "g", "section": "For the sponge"},
+        {"name": "eggs for the cream", "ingredient": "Egg", "quantity": "4", "section": "For the buttercream"},
+        {"name": "sugar for the cream", "ingredient": "Sugar", "quantity": "180", "unit": "g", "section": "For the buttercream"},
+        {"name": "dark chocolate", "ingredient": "Dark chocolate", "quantity": "180", "unit": "g", "note": "melted and cooled", "section": "For the buttercream"},
+        {"name": "soft butter", "ingredient": "Butter", "quantity": "250", "unit": "g", "section": "For the buttercream"},
+        {"name": "vanilla extract", "ingredient": "Vanilla", "quantity": "1", "unit": "tsp", "section": "For the buttercream"},
+        {"name": "sugar for the caramel", "ingredient": "Sugar", "quantity": "150", "unit": "g", "section": "For the caramel"},
+        {"name": "butter for the caramel", "ingredient": "Butter", "quantity": "1", "unit": "tbsp", "section": "For the caramel"}
+      ],
+      "steps": [
+        {"instruction": "Heat the oven to 200 °C and draw six 22 cm circles on baking paper. Beat the egg yolks with half of the sugar until pale. Beat the egg whites with the other half to firm peaks."},
+        {"instruction": "Fold the whites into the yolks, then the flour, then the melted butter. Spread thinly over the circles and bake each layer until light golden.", "duration_seconds": 420},
+        {"instruction": "Whisk the eggs for the cream with their sugar over simmering water until thick and at 72 °C. Take off the heat and beat until cool."},
+        {"instruction": "Beat the soft butter until white, then beat in the egg mixture by spoonfuls, the chocolate and the vanilla."},
+        {"instruction": "Keep the best sponge layer for the top. Stack the other five with buttercream between them and around the cake. Chill.", "duration_seconds": 5400},
+        {"instruction": "Melt the sugar for the caramel in a dry pan until amber and stir in the butter. The caramel is very hot, so keep your fingers away."},
+        {"instruction": "Pour the caramel over the last layer on baking paper and spread it with an oiled knife. Mark 12 slices right away with an oiled blade, then cut through when it is firm."},
+        {"instruction": "Set the caramel slices on the cake at a slight angle. Keep in the fridge and take out 20 minutes before serving."}
+      ]
+    }
+  ]
+}

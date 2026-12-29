@@ -1,0 +1,131 @@
+{
+  "country": "PY",
+  "imports": [],
+  "recipes": [
+    {
+      "title": "Sopa paraguaya, corn and cheese bread",
+      "wikipedia": "Sopa paraguaya",
+      "description": "It is called a soup, but it is a moist, savory cornbread full of cheese and soft onion. Cook the onions gently in salted water, so that they turn sweet and leave no sharpness.",
+      "servings": 10, "prep_minutes": 25, "cook_minutes": 65, "total_minutes": 110,
+      "difficulty": "easy",
+      "countries": ["PY"],
+      "terms": [{"kind": "specialty", "name": "Bread"}],
+      "ingredients": [
+        {"name": "onions", "ingredient": "Onion", "quantity": "3", "note": "large, sliced thin"},
+        {"name": "water", "ingredient": "Water", "quantity": "200", "unit": "ml"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1.5", "unit": "tsp"},
+        {"name": "butter", "ingredient": "Butter", "quantity": "120", "unit": "g", "note": "or lard"},
+        {"name": "eggs", "ingredient": "Egg", "quantity": "5"},
+        {"name": "fresh white cheese", "ingredient": "Cheese", "quantity": "400", "unit": "g", "note": "queso Paraguay, or half mozzarella and half feta, crumbled"},
+        {"name": "cornmeal", "ingredient": "Cornmeal", "quantity": "450", "unit": "g", "note": "fine"},
+        {"name": "whole milk", "ingredient": "Milk", "quantity": "450", "unit": "ml"}
+      ],
+      "steps": [
+        {"instruction": "Simmer the onions with the water and salt until soft. Stir in the butter and let everything cool to lukewarm. Keep the liquid.", "duration_seconds": 900},
+        {"instruction": "Heat the oven to 190 °C and butter a dish of 30 by 20 cm."},
+        {"instruction": "Beat the eggs until foamy. Stir in the cheese, then the onions with all their liquid."},
+        {"instruction": "Add the cornmeal and the milk in turns. The batter should be thick but still easy to pour."},
+        {"instruction": "Pour it into the dish and bake until the top is well browned and a skewer comes out clean.", "duration_seconds": 2700},
+        {"instruction": "Let it stand before you cut it into squares. Serve it warm or cold, with grilled meat or a soup.", "duration_seconds": 900}
+      ]
+    },
+    {
+      "title": "Vorí vorí, chicken soup with corn and cheese dumplings",
+      "wikipedia": "Vori vori",
+      "description": "A golden chicken broth with small balls of cornmeal and fresh cheese, soft but still firm to the bite. Test one ball first: if it falls apart, knead in a little more cornmeal.",
+      "servings": 6, "prep_minutes": 40, "cook_minutes": 75, "total_minutes": 115,
+      "difficulty": "medium",
+      "countries": ["PY"],
+      "terms": [{"kind": "specialty", "name": "Soup"}, {"kind": "specialty", "name": "Dumpling"}],
+      "ingredients": [
+        {"name": "chicken legs and thighs", "ingredient": "Chicken", "quantity": "1.2", "unit": "kg", "note": "with bone, without skin"},
+        {"name": "vegetable oil", "ingredient": "Vegetable oil", "quantity": "2", "unit": "tbsp"},
+        {"name": "onion", "ingredient": "Onion", "quantity": "1", "note": "chopped"},
+        {"name": "red bell pepper", "ingredient": "Bell pepper", "quantity": "1", "note": "chopped"},
+        {"name": "carrot", "ingredient": "Carrot", "quantity": "1", "note": "diced"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "3", "unit": "clove", "note": "chopped"},
+        {"name": "winter squash", "ingredient": "Winter squash", "quantity": "250", "unit": "g", "note": "peeled and diced"},
+        {"name": "water", "ingredient": "Water", "quantity": "2.2", "unit": "l"},
+        {"name": "bay leaf", "ingredient": "Bay leaf", "quantity": "1"},
+        {"name": "dried oregano", "ingredient": "Oregano", "quantity": "1", "unit": "tsp"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "2", "unit": "tsp"},
+        {"name": "parsley", "ingredient": "Parsley", "quantity": "3", "unit": "tbsp", "note": "chopped"},
+        {"name": "cornmeal", "ingredient": "Cornmeal", "quantity": "250", "unit": "g", "note": "very fine", "section": "For the dumplings"},
+        {"name": "fresh white cheese", "ingredient": "Cheese", "quantity": "150", "unit": "g", "note": "queso fresco or drained feta, crumbled", "section": "For the dumplings"},
+        {"name": "egg", "ingredient": "Egg", "quantity": "1", "section": "For the dumplings"}
+      ],
+      "steps": [
+        {"instruction": "Heat the vegetable oil in a large pot and brown the chicken lightly. Add the onion, bell pepper, carrot and garlic and cook until soft.", "duration_seconds": 900},
+        {"instruction": "Add the squash, water, bay leaf, oregano and salt. Simmer until the chicken is tender.", "duration_seconds": 2400},
+        {"instruction": "Lift out the chicken, which must read 74 °C in the center. Take the meat off the bones in large pieces. Mash the squash into the broth."},
+        {"instruction": "Mix the cornmeal with the cheese and egg. Add about 120 ml of the hot broth, a little at a time, until you can press a dough that holds together."},
+        {"instruction": "Roll the dough into balls the size of a hazelnut with damp hands."},
+        {"instruction": "Bring the broth to a lively simmer and drop in the balls a few at a time. Cook them until they float and are cooked through, without stirring hard.", "duration_seconds": 900},
+        {"instruction": "Put the chicken back and heat it through. The soup should be thick. Finish with the parsley.", "duration_seconds": 180}
+      ]
+    },
+    {
+      "title": "Chipa, cheese rings with cassava starch",
+      "wikipedia": "Chipa",
+      "description": "Chewy rings of cassava starch, fresh cheese and anise, sold warm from baskets all over the country. Bake them in a very hot oven and eat them the same day.",
+      "servings": 8, "prep_minutes": 25, "cook_minutes": 20, "total_minutes": 65,
+      "difficulty": "easy",
+      "countries": ["PY", "BO", "AR"],
+      "terms": [{"kind": "specialty", "name": "Bread"}],
+      "ingredients": [
+        {"name": "soft butter", "ingredient": "Butter", "quantity": "100", "unit": "g", "note": "or lard"},
+        {"name": "eggs", "ingredient": "Egg", "quantity": "3"},
+        {"name": "fresh white cheese", "ingredient": "Cheese", "quantity": "350", "unit": "g", "note": "queso Paraguay, or half mozzarella and half feta, grated"},
+        {"name": "anise seeds", "ingredient": "Anise", "quantity": "1", "unit": "tbsp"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1", "unit": "tsp"},
+        {"name": "cassava starch", "ingredient": "Tapioca starch", "quantity": "500", "unit": "g", "note": "sold as tapioca starch"},
+        {"name": "cornmeal", "ingredient": "Cornmeal", "quantity": "80", "unit": "g", "note": "fine"},
+        {"name": "milk", "ingredient": "Milk", "quantity": "120", "unit": "ml"}
+      ],
+      "steps": [
+        {"instruction": "Beat the butter until pale, then beat in the eggs one at a time. Mix in the cheese, anise seeds and salt."},
+        {"instruction": "Work in the cassava starch, the cornmeal and as much of the milk as you need for a smooth dough that does not stick to your hands."},
+        {"instruction": "Cover the dough and let it rest in the fridge.", "duration_seconds": 1200},
+        {"instruction": "Heat the oven to 220 °C. Divide the dough into 16 pieces, roll each one to a rope as thick as a finger and join the ends to a ring."},
+        {"instruction": "Set the rings on a lined tray and bake until they are puffed, with golden patches.", "duration_seconds": 1200},
+        {"instruction": "Eat them warm, while the inside is still elastic."}
+      ]
+    },
+    {
+      "title": "Pirá caldo, milky fish soup",
+      "wikipedia": "Piracaldo",
+      "pictured": false,
+      "description": "A filling soup of river fish with peppers, tomato, milk and a little cheese, served with boiled cassava. Fry the vegetables slowly first, because the taste comes from them.",
+      "servings": 6, "prep_minutes": 30, "cook_minutes": 60, "total_minutes": 90,
+      "difficulty": "easy",
+      "countries": ["PY"],
+      "terms": [{"kind": "specialty", "name": "Soup"}],
+      "ingredients": [
+        {"name": "cassava", "ingredient": "Cassava", "quantity": "800", "unit": "g", "note": "peeled, in pieces, fresh or frozen"},
+        {"name": "beef dripping", "ingredient": "Beef fat", "quantity": "40", "unit": "g", "note": "or vegetable oil"},
+        {"name": "onions", "ingredient": "Onion", "quantity": "2", "note": "sliced"},
+        {"name": "green bell pepper", "ingredient": "Bell pepper", "quantity": "1", "note": "sliced"},
+        {"name": "red bell pepper", "ingredient": "Bell pepper", "quantity": "1", "note": "sliced"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "3", "unit": "clove", "note": "chopped"},
+        {"name": "tomatoes", "ingredient": "Tomato", "quantity": "3", "note": "chopped"},
+        {"name": "water", "ingredient": "Water", "quantity": "1.2", "unit": "l"},
+        {"name": "dried oregano", "ingredient": "Oregano", "quantity": "1", "unit": "tsp"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "2", "unit": "tsp"},
+        {"name": "farmed catfish fillets", "ingredient": "Catfish", "quantity": "900", "unit": "g", "note": "in large pieces, or hake"},
+        {"name": "whole milk", "ingredient": "Milk", "quantity": "250", "unit": "ml"},
+        {"name": "fresh white cheese", "ingredient": "Cheese", "quantity": "100", "unit": "g", "note": "queso fresco, diced"},
+        {"name": "spring onions", "ingredient": "Spring onion", "quantity": "3", "note": "sliced"},
+        {"name": "lime", "ingredient": "Lime", "quantity": "1", "note": "in wedges"}
+      ],
+      "steps": [
+        {"instruction": "Boil the cassava in plenty of salted water until a fork goes in without effort. Throw that water away and pull out the hard strings.", "duration_seconds": 2100},
+        {"instruction": "Meanwhile, melt the dripping in a wide pot and cook the onions and both bell peppers gently until soft.", "duration_seconds": 720},
+        {"instruction": "Add the garlic and tomatoes and cook to a thick paste.", "duration_seconds": 480},
+        {"instruction": "Pour in the water, add the oregano and salt, and simmer.", "duration_seconds": 900},
+        {"instruction": "Lay the catfish in the soup and poach it gently until it flakes and reads 63 °C.", "duration_seconds": 480},
+        {"instruction": "Lower the heat, stir in the milk and heat without boiling. Add the cheese and spring onions and take the pot off the heat when the cheese is soft.", "duration_seconds": 180},
+        {"instruction": "Serve with the boiled cassava and the lime."}
+      ]
+    }
+  ]
+}

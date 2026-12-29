@@ -1,0 +1,146 @@
+{
+  "country": "LK",
+  "imports": [],
+  "recipes": [
+    {
+      "title": "Kottu roti, chopped flatbread with chicken curry",
+      "wikipedia": "Kottu",
+      "description": "Flatbread chopped on a hot griddle with vegetables, egg and curry, to a rhythm you can hear down the street. Day-old bread is best, because it does not turn to paste.",
+      "servings": 4,
+      "prep_minutes": 35,
+      "cook_minutes": 35,
+      "total_minutes": 70,
+      "difficulty": "medium",
+      "countries": ["LK"],
+      "terms": [],
+      "ingredients": [
+        {"name": "chicken thigh fillet", "ingredient": "Chicken", "quantity": "500", "unit": "g", "note": "in small cubes"},
+        {"name": "vegetable oil", "ingredient": "Vegetable oil", "quantity": "5", "unit": "tbsp"},
+        {"name": "onions", "ingredient": "Onion", "quantity": "2", "note": "sliced"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "5", "unit": "clove", "note": "chopped"},
+        {"name": "ginger", "ingredient": "Ginger", "quantity": "25", "unit": "g", "note": "grated"},
+        {"name": "Sri Lankan curry powder", "ingredient": "Curry powder", "quantity": "2", "unit": "tbsp", "note": "roasted, or another dark curry powder"},
+        {"name": "chili powder", "ingredient": "Chili", "quantity": "1", "unit": "tsp"},
+        {"name": "coconut milk", "ingredient": "Coconut milk", "quantity": "200", "unit": "ml"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1.25", "unit": "tsp"},
+        {"name": "plain parathas", "ingredient": "Flatbread", "quantity": "6", "note": "or godamba roti or flour tortillas, about 500 g"},
+        {"name": "white cabbage", "ingredient": "Cabbage", "quantity": "0.25", "note": "shredded"},
+        {"name": "carrots", "ingredient": "Carrot", "quantity": "2", "note": "grated"},
+        {"name": "leek", "ingredient": "Leek", "quantity": "1", "note": "thinly sliced"},
+        {"name": "green chiles", "ingredient": "Chili", "quantity": "2", "note": "sliced"},
+        {"name": "curry leaves", "ingredient": "Curry leaf", "quantity": "1", "unit": "sprig", "note": "if you can find them"},
+        {"name": "eggs", "ingredient": "Egg", "quantity": "4", "note": "beaten"},
+        {"name": "lime", "ingredient": "Lime", "quantity": "1", "note": "in wedges"}
+      ],
+      "steps": [
+        {"instruction": "Fry half of the onions in 2 tablespoons of the oil until brown. Add half of the garlic and ginger, the curry powder and the chili powder and stir for 1 minute.", "duration_seconds": 420},
+        {"instruction": "Add the chicken, coconut milk and half of the salt and simmer until the sauce is thick and the chicken is 74 °C in the center.", "duration_seconds": 900},
+        {"instruction": "Warm the parathas in a dry pan and cut them into short strips."},
+        {"instruction": "Heat the rest of the oil in a very large pan. Fry the rest of the onions, garlic and ginger with the green chiles and curry leaves.", "duration_seconds": 180},
+        {"instruction": "Add the cabbage, carrots, leek and the rest of the salt and fry over high heat until just tender.", "duration_seconds": 240},
+        {"instruction": "Push the vegetables aside, pour in the eggs, scramble them until set and mix them in.", "duration_seconds": 60},
+        {"instruction": "Add the strips of bread and the chicken with its sauce. Chop and turn everything with two metal spatulas until it is hot and brown in spots.", "duration_seconds": 240},
+        {"instruction": "Serve at once with the lime."}
+      ]
+    },
+    {
+      "title": "Kiribath, milk rice with lunu miris",
+      "wikipedia": "Kiribath",
+      "description": "Rice cooked soft in coconut milk, pressed flat and cut in diamonds, for New Year and the first day of each month. The red onion and chili paste beside it bites back.",
+      "servings": 6,
+      "prep_minutes": 15,
+      "cook_minutes": 35,
+      "total_minutes": 65,
+      "difficulty": "easy",
+      "countries": ["LK"],
+      "terms": [{"kind": "specialty", "name": "Rice"}],
+      "ingredients": [
+        {"name": "short-grain white rice", "ingredient": "Rice", "quantity": "400", "unit": "g"},
+        {"name": "water", "ingredient": "Water", "quantity": "800", "unit": "ml"},
+        {"name": "thick coconut milk", "ingredient": "Coconut milk", "quantity": "400", "unit": "ml"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1.25", "unit": "tsp"},
+        {"name": "coconut oil", "ingredient": "Coconut oil", "quantity": "1", "unit": "tsp", "note": "for the paper"},
+        {"name": "shallots", "ingredient": "Shallot", "quantity": "8", "note": "roughly chopped", "section": "For the lunu miris"},
+        {"name": "chili flakes", "ingredient": "Chili", "quantity": "1", "unit": "tbsp", "section": "For the lunu miris"},
+        {"name": "salt for the paste", "ingredient": "Salt", "quantity": "0.5", "unit": "tsp", "section": "For the lunu miris"},
+        {"name": "Maldive fish flakes", "ingredient": "Dried tuna", "quantity": "1", "unit": "tbsp", "note": "or bonito flakes, or leave it out", "section": "For the lunu miris"},
+        {"name": "lime juice", "ingredient": "Lime", "quantity": "2", "unit": "tbsp", "section": "For the lunu miris"}
+      ],
+      "steps": [
+        {"instruction": "Rinse the rice. Bring it to a boil with the water, cover and cook over low heat until the water is gone and the grains are very soft.", "duration_seconds": 1080},
+        {"instruction": "Stir in the coconut milk and salt. Cook over low heat, stirring often, until it is thick and creamy like a stiff porridge.", "duration_seconds": 720},
+        {"instruction": "Spread the rice 3 cm thick on a flat plate and smooth it with a piece of oiled baking paper. Let it set.", "duration_seconds": 900},
+        {"instruction": "Meanwhile pound the shallots, chili flakes, salt for the paste and Maldive fish to a coarse paste, and stir in the lime juice."},
+        {"instruction": "Cut the rice in diamonds and serve it warm, with the lunu miris. Eat it the same day."}
+      ]
+    },
+    {
+      "title": "Ambul thiyal, sour peppery tuna",
+      "wikipedia": "Sri Lankan cuisine",
+      "pictured": false,
+      "description": "A dry fish curry from the south: cubes of tuna in a black, sour coat of goraka and pepper. There is no gravy, and the taste is better the next day, after a night in the fridge.",
+      "servings": 4,
+      "prep_minutes": 20,
+      "cook_minutes": 35,
+      "total_minutes": 85,
+      "difficulty": "easy",
+      "countries": ["LK"],
+      "terms": [{"kind": "specialty", "name": "Curry"}],
+      "ingredients": [
+        {"name": "firm tuna", "ingredient": "Tuna", "quantity": "700", "unit": "g", "note": "in 4 cm cubes"},
+        {"name": "goraka", "ingredient": "Garcinia", "quantity": "40", "unit": "g", "note": "dried garcinia, or 3 tbsp tamarind paste"},
+        {"name": "hot water", "ingredient": "Water", "quantity": "150", "unit": "ml"},
+        {"name": "black pepper", "ingredient": "Black pepper", "quantity": "1.5", "unit": "tbsp", "note": "freshly ground"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1.5", "unit": "tsp"},
+        {"name": "chili powder", "ingredient": "Chili", "quantity": "1", "unit": "tsp"},
+        {"name": "ground turmeric", "ingredient": "Turmeric", "quantity": "0.5", "unit": "tsp"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "4", "unit": "clove"},
+        {"name": "ginger", "ingredient": "Ginger", "quantity": "20", "unit": "g"},
+        {"name": "cinnamon stick", "ingredient": "Cinnamon", "quantity": "1", "note": "broken in pieces"},
+        {"name": "curry leaves", "ingredient": "Curry leaf", "quantity": "2", "unit": "sprig", "note": "if you can find them"},
+        {"name": "coconut oil", "ingredient": "Coconut oil", "quantity": "1", "unit": "tbsp"},
+        {"name": "jasmine rice", "ingredient": "Rice", "quantity": "300", "unit": "g", "note": "cooked, to serve"}
+      ],
+      "steps": [
+        {"instruction": "Soak the goraka in the hot water until soft.", "duration_seconds": 1500},
+        {"instruction": "Blend the goraka and its water with the garlic, ginger, pepper, salt, chili powder and turmeric to a smooth paste."},
+        {"instruction": "Dry the tuna and turn it in the paste until every side is coated."},
+        {"instruction": "Oil a wide heavy pan with the coconut oil, scatter in the cinnamon and curry leaves and set the fish on top in one layer. Add 100 ml of water."},
+        {"instruction": "Bring to a simmer, cover and cook over low heat.", "duration_seconds": 720},
+        {"instruction": "Take off the lid and cook until the water is gone, the coat is dark and the fish is firm and well above 63 °C in the center. Shake the pan instead of stirring.", "duration_seconds": 900},
+        {"instruction": "Let it cool for 10 minutes and serve with rice. Keep the rest in the fridge."}
+      ]
+    },
+    {
+      "title": "Watalappam, coconut custard with jaggery and cashews",
+      "wikipedia": "Watalappam",
+      "description": "A dark, wobbly custard of coconut milk and palm sugar with cardamom and nutmeg, served at Eid and at weddings. Small bubbles inside are right: they hold the syrup.",
+      "servings": 6,
+      "prep_minutes": 20,
+      "cook_minutes": 55,
+      "total_minutes": 255,
+      "difficulty": "easy",
+      "countries": ["LK"],
+      "terms": [{"kind": "specialty", "name": "Dessert"}],
+      "ingredients": [
+        {"name": "kithul jaggery", "ingredient": "Palm sugar", "quantity": "250", "unit": "g", "note": "dark palm sugar or dark brown sugar, chopped"},
+        {"name": "water", "ingredient": "Water", "quantity": "80", "unit": "ml"},
+        {"name": "thick coconut milk", "ingredient": "Coconut milk", "quantity": "400", "unit": "ml"},
+        {"name": "eggs", "ingredient": "Egg", "quantity": "6"},
+        {"name": "ground cardamom", "ingredient": "Cardamom", "quantity": "1", "unit": "tsp"},
+        {"name": "ground nutmeg", "ingredient": "Nutmeg", "quantity": "0.25", "unit": "tsp"},
+        {"name": "pinch of ground cloves", "ingredient": "Clove", "quantity": "1"},
+        {"name": "pinch of salt", "ingredient": "Salt", "quantity": "1"},
+        {"name": "cashews", "ingredient": "Cashew", "quantity": "50", "unit": "g", "note": "roughly chopped"}
+      ],
+      "steps": [
+        {"instruction": "Melt the jaggery in the water over low heat, strain it and let it cool until just warm.", "duration_seconds": 300},
+        {"instruction": "Beat the eggs lightly with a fork. Stir in the jaggery syrup, coconut milk, cardamom, nutmeg, cloves and salt."},
+        {"instruction": "Pour the mixture through a sieve into 6 small heatproof bowls and cover each one with foil."},
+        {"instruction": "Steam over gently simmering water until set, with a small wobble, and 80 °C in the center.", "duration_seconds": 2400},
+        {"instruction": "Let the bowls cool, then chill them.", "duration_seconds": 10800},
+        {"instruction": "Toast the cashews in a dry pan until golden and scatter them on top.", "duration_seconds": 240}
+      ]
+    }
+  ]
+}

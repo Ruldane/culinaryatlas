@@ -1,0 +1,105 @@
+{
+  "country": "AU",
+  "imports": [],
+  "recipes": [
+    {
+      "title": "Dim sims, steamed or fried",
+      "wikipedia": "Dim sim",
+      "description": "Chunky pork and cabbage dumplings from the fish and chip shop, bigger and rougher than the Cantonese ones. Steam them soft or fry them crisp, and dip in soy sauce.",
+      "servings": 6,
+      "prep_minutes": 45,
+      "cook_minutes": 20,
+      "total_minutes": 75,
+      "difficulty": "medium",
+      "countries": ["AU"],
+      "terms": [{"kind": "specialty", "name": "Dumpling"}],
+      "ingredients": [
+        {"name": "white cabbage", "ingredient": "Cabbage", "quantity": "300", "unit": "g", "note": "very finely chopped"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1.5", "unit": "tsp"},
+        {"name": "ground pork", "ingredient": "Pork", "quantity": "500", "unit": "g"},
+        {"name": "scallions", "ingredient": "Scallion", "quantity": "4", "note": "finely chopped"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "2", "unit": "clove", "note": "crushed"},
+        {"name": "soy sauce", "ingredient": "Soy sauce", "quantity": "2", "unit": "tbsp", "note": "plus more to serve"},
+        {"name": "sesame oil", "ingredient": "Sesame oil", "quantity": "1", "unit": "tbsp"},
+        {"name": "cornstarch", "ingredient": "Cornstarch", "quantity": "2", "unit": "tbsp"},
+        {"name": "sugar", "ingredient": "Sugar", "quantity": "1", "unit": "tsp"},
+        {"name": "ground white pepper", "ingredient": "White pepper", "quantity": "0.5", "unit": "tsp"},
+        {"name": "round wheat dumpling wrappers", "ingredient": "Dumpling wrapper", "quantity": "24", "note": "thick ones, thawed"},
+        {"name": "vegetable oil", "ingredient": "Vegetable oil", "quantity": "700", "unit": "ml", "note": "only for fried dim sims"}
+      ],
+      "steps": [
+        {"instruction": "Mix the cabbage with 1 teaspoon of the salt and leave it. Squeeze out all the water with your hands.", "duration_seconds": 600},
+        {"instruction": "Mix the pork, cabbage, scallions, garlic, soy sauce, sesame oil, cornstarch, sugar, white pepper and the rest of the salt, stirring in one direction until sticky."},
+        {"instruction": "Put a heaped tablespoon of filling on each wrapper, gather the edge around it like a short open cylinder and press the base flat."},
+        {"instruction": "Line a steamer with baking paper with a few holes in it and set the dim sims in it so they do not touch."},
+        {"instruction": "Steam over boiling water until the wrappers are clear and the filling reads 71 °C in the center.", "duration_seconds": 840},
+        {"instruction": "Serve with soy sauce. For fried dim sims, dry the steamed ones well and fry them in the oil at 180 °C for 3 minutes until brown."}
+      ]
+    },
+    {
+      "title": "Zucchini slice",
+      "wikipedia": "Zucchini slice",
+      "description": "A baked square of grated zucchini, egg, cheese and bacon, for lunch boxes and picnics, hot or cold. Squeeze the zucchini, or the slice turns wet.",
+      "servings": 6,
+      "prep_minutes": 20,
+      "cook_minutes": 50,
+      "total_minutes": 80,
+      "difficulty": "easy",
+      "countries": ["AU", "NZ"],
+      "terms": [],
+      "ingredients": [
+        {"name": "zucchini", "ingredient": "Zucchini", "quantity": "500", "unit": "g", "note": "grated"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "0.5", "unit": "tsp"},
+        {"name": "bacon", "ingredient": "Bacon", "quantity": "150", "unit": "g", "note": "diced; leave it out for a meatless slice"},
+        {"name": "onion", "ingredient": "Onion", "quantity": "1", "note": "finely chopped"},
+        {"name": "eggs", "ingredient": "Egg", "quantity": "5"},
+        {"name": "vegetable oil", "ingredient": "Vegetable oil", "quantity": "80", "unit": "ml"},
+        {"name": "cheddar", "ingredient": "Cheddar", "quantity": "120", "unit": "g", "note": "grated"},
+        {"name": "all-purpose flour", "ingredient": "Flour", "quantity": "150", "unit": "g"},
+        {"name": "baking powder", "ingredient": "Baking powder", "quantity": "2", "unit": "tsp"},
+        {"name": "black pepper", "ingredient": "Black pepper", "quantity": "0.5", "unit": "tsp"}
+      ],
+      "steps": [
+        {"instruction": "Heat the oven to 180 °C and line a 20 by 30 cm tin with baking paper."},
+        {"instruction": "Mix the zucchini with the salt and leave it in a sieve, then squeeze it well.", "duration_seconds": 600},
+        {"instruction": "Fry the bacon and onion in a dry pan until the bacon is cooked and the onion is soft.", "duration_seconds": 420},
+        {"instruction": "Beat the eggs with the oil in a large bowl. Stir in the flour, baking powder and pepper until smooth."},
+        {"instruction": "Fold in the zucchini, bacon, onion and most of the cheddar. Spread in the tin and scatter the rest of the cheddar on top."},
+        {"instruction": "Bake until golden and firm in the middle.", "duration_seconds": 2400},
+        {"instruction": "Let it stand, then cut into squares. Keep leftovers in the fridge for up to 3 days.", "duration_seconds": 600}
+      ]
+    },
+    {
+      "title": "Pumpkin scones",
+      "wikipedia": "Pumpkin scone",
+      "description": "Soft orange scones from Queensland with mashed pumpkin in the dough, split warm and buttered. Use dry, cold pumpkin and touch the dough as little as you can.",
+      "servings": 12,
+      "prep_minutes": 20,
+      "cook_minutes": 15,
+      "total_minutes": 60,
+      "difficulty": "easy",
+      "countries": ["AU"],
+      "terms": [{"kind": "region", "name": "Queensland", "country": "AU"}, {"kind": "specialty", "name": "Bread"}],
+      "ingredients": [
+        {"name": "peeled pumpkin", "ingredient": "Pumpkin", "quantity": "300", "unit": "g", "note": "in cubes; to give about 250 g mashed"},
+        {"name": "butter", "ingredient": "Butter", "quantity": "40", "unit": "g", "note": "soft, plus more to serve"},
+        {"name": "sugar", "ingredient": "Sugar", "quantity": "60", "unit": "g"},
+        {"name": "egg", "ingredient": "Egg", "quantity": "1"},
+        {"name": "all-purpose flour", "ingredient": "Flour", "quantity": "370", "unit": "g", "note": "plus a little for the board"},
+        {"name": "baking powder", "ingredient": "Baking powder", "quantity": "5", "unit": "tsp"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "0.5", "unit": "tsp"},
+        {"name": "ground nutmeg", "ingredient": "Nutmeg", "quantity": "0.25", "unit": "tsp"},
+        {"name": "milk", "ingredient": "Milk", "quantity": "2", "unit": "tbsp"}
+      ],
+      "steps": [
+        {"instruction": "Steam the pumpkin until very soft. Mash it, spread it on a plate to dry and let it get cold.", "duration_seconds": 900},
+        {"instruction": "Heat the oven to 220 °C and line a baking sheet."},
+        {"instruction": "Beat the butter and sugar until pale, then beat in the egg and the cold pumpkin."},
+        {"instruction": "Sift the flour, baking powder, salt and nutmeg over it and mix with a knife to a soft dough. Add a little of the milk if it is dry."},
+        {"instruction": "Pat the dough out 2.5 cm thick on a floured board and cut 12 rounds of 6 cm. Set them close together on the sheet and brush the tops with the rest of the milk."},
+        {"instruction": "Bake until risen and golden underneath.", "duration_seconds": 840},
+        {"instruction": "Wrap them in a clean cloth for 5 minutes, then split and serve with butter."}
+      ]
+    }
+  ]
+}

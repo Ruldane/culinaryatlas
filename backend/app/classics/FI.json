@@ -1,0 +1,96 @@
+{
+  "country": "FI",
+  "imports": ["Cookbook:Karelian Pasties (Karjalanpiirakat)"],
+  "recipes": [
+    {
+      "title": "Lohikeitto, salmon soup with potatoes and dill",
+      "wikipedia": "Lohikeitto",
+      "description": "Large pieces of salmon in a light, creamy broth with potatoes, leek and plenty of dill. Put the fish in at the very end, so that it stays juicy.",
+      "servings": 4, "prep_minutes": 20, "cook_minutes": 30, "total_minutes": 50,
+      "difficulty": "easy",
+      "countries": ["FI", "SE", "NO"],
+      "terms": [{"kind": "specialty", "name": "Soup"}],
+      "ingredients": [
+        {"name": "salmon fillet", "ingredient": "Salmon", "quantity": "600", "unit": "g", "note": "skinless, in 3 cm cubes"},
+        {"name": "butter", "ingredient": "Butter", "quantity": "40", "unit": "g"},
+        {"name": "leek", "ingredient": "Leek", "quantity": "1", "note": "sliced"},
+        {"name": "carrots", "ingredient": "Carrot", "quantity": "2", "note": "sliced"},
+        {"name": "waxy potatoes", "ingredient": "Potato", "quantity": "700", "unit": "g", "note": "in 2 cm cubes"},
+        {"name": "fish stock", "ingredient": "Fish stock", "quantity": "1", "unit": "l"},
+        {"name": "allspice berries", "ingredient": "Allspice", "quantity": "6"},
+        {"name": "bay leaf", "ingredient": "Bay leaf", "quantity": "1"},
+        {"name": "whipping cream", "ingredient": "Cream", "quantity": "200", "unit": "ml"},
+        {"name": "dill", "ingredient": "Dill", "quantity": "1", "unit": "bunch", "note": "chopped"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1", "unit": "tsp"},
+        {"name": "white pepper", "ingredient": "Pepper", "quantity": "0.25", "unit": "tsp"}
+      ],
+      "steps": [
+        {"instruction": "Melt the butter in a pot and soften the leek without browning it.", "duration_seconds": 300},
+        {"instruction": "Add the carrots, potatoes, stock, allspice and bay leaf. Bring to the boil and simmer until the potatoes are just tender.", "duration_seconds": 900},
+        {"instruction": "Pour in the cream, add the salt and bring back to a gentle simmer."},
+        {"instruction": "Lower the salmon into the soup and cook without boiling, until it flakes and reaches 63 °C.", "duration_seconds": 240},
+        {"instruction": "Take the pot off the heat and stir in the dill and white pepper with care. Serve hot."}
+      ]
+    },
+    {
+      "title": "Karjalanpaisti, Karelian hot pot",
+      "wikipedia": "Karelian hot pot",
+      "description": "Beef, pork and lamb baked for hours in a covered pot with nothing but onion, allspice and water. It takes ten minutes of work, and the oven does the rest. Serve it with mashed potatoes and lingonberry jam.",
+      "servings": 6, "prep_minutes": 15, "cook_minutes": 240, "total_minutes": 255,
+      "difficulty": "easy",
+      "countries": ["FI"],
+      "terms": [{"kind": "region", "name": "Karelia", "country": "FI"}, {"kind": "specialty", "name": "Stew"}],
+      "ingredients": [
+        {"name": "beef chuck", "ingredient": "Beef", "quantity": "500", "unit": "g", "note": "in 4 cm cubes"},
+        {"name": "pork shoulder", "ingredient": "Pork", "quantity": "500", "unit": "g", "note": "in 4 cm cubes"},
+        {"name": "lamb shoulder", "ingredient": "Lamb", "quantity": "300", "unit": "g", "note": "in 4 cm cubes"},
+        {"name": "onions", "ingredient": "Onion", "quantity": "2", "note": "in thick slices"},
+        {"name": "carrots", "ingredient": "Carrot", "quantity": "2", "note": "in chunks"},
+        {"name": "allspice berries", "ingredient": "Allspice", "quantity": "10"},
+        {"name": "black peppercorns", "ingredient": "Black pepper", "quantity": "6"},
+        {"name": "bay leaves", "ingredient": "Bay leaf", "quantity": "2"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "2.5", "unit": "tsp"},
+        {"name": "hot water", "ingredient": "Water", "quantity": "800", "unit": "ml"}
+      ],
+      "steps": [
+        {"instruction": "Heat the oven to 225 °C. Put the beef, pork and lamb in a heavy ovenproof pot and roast without the lid until browned on top.", "duration_seconds": 1800},
+        {"instruction": "Tuck the onions, carrots, allspice, peppercorns and bay leaves between the meat. Sprinkle with the salt."},
+        {"instruction": "Pour in the hot water until the meat is almost covered."},
+        {"instruction": "Cover, lower the oven to 150 °C and bake until the meat falls apart under a spoon.", "duration_seconds": 12600},
+        {"instruction": "Skim the fat from the top, taste for salt and serve hot."}
+      ]
+    },
+    {
+      "title": "Korvapuusti, cardamom and cinnamon buns",
+      "wikipedia": "Cinnamon roll",
+      "description": "Coffee buns with crushed cardamom in the dough and cinnamon butter in the folds. The name means a slap on the ear, after their squashed shape.",
+      "servings": 16, "prep_minutes": 40, "cook_minutes": 15, "total_minutes": 145,
+      "difficulty": "medium",
+      "countries": ["FI"],
+      "terms": [{"kind": "specialty", "name": "Bread"}, {"kind": "specialty", "name": "Dessert"}],
+      "ingredients": [
+        {"name": "lukewarm milk", "ingredient": "Milk", "quantity": "300", "unit": "ml"},
+        {"name": "dried yeast", "ingredient": "Yeast", "quantity": "8", "unit": "g"},
+        {"name": "sugar", "ingredient": "Sugar", "quantity": "100", "unit": "g"},
+        {"name": "crushed cardamom seeds", "ingredient": "Cardamom", "quantity": "2", "unit": "tsp"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1", "unit": "tsp"},
+        {"name": "egg", "ingredient": "Egg", "quantity": "1"},
+        {"name": "bread flour", "ingredient": "Flour", "quantity": "550", "unit": "g"},
+        {"name": "soft butter", "ingredient": "Butter", "quantity": "100", "unit": "g"},
+        {"name": "very soft butter", "ingredient": "Butter", "quantity": "100", "unit": "g", "section": "For the filling"},
+        {"name": "sugar", "ingredient": "Sugar", "quantity": "80", "unit": "g", "section": "For the filling"},
+        {"name": "ground cinnamon", "ingredient": "Cinnamon", "quantity": "1.5", "unit": "tbsp", "section": "For the filling"},
+        {"name": "egg", "ingredient": "Egg", "quantity": "1", "note": "beaten", "section": "To finish"},
+        {"name": "pearl sugar", "ingredient": "Sugar", "quantity": "3", "unit": "tbsp", "section": "To finish"}
+      ],
+      "steps": [
+        {"instruction": "Stir the yeast into the milk. Add the 100 g of sugar, the cardamom, salt, one egg and the flour and knead for 5 minutes. Knead in the 100 g of soft butter until the dough is smooth."},
+        {"instruction": "Cover and let it rise until doubled.", "duration_seconds": 3600},
+        {"instruction": "Roll the dough into a rectangle of 60 by 40 cm. Spread it with the butter for the filling and sprinkle with the 80 g of sugar and the cinnamon. Roll it up from the long side."},
+        {"instruction": "Cut the roll into 16 wedges, in zigzag, so that each piece has a narrow and a wide side. Stand each on its wide side and press the narrow top down hard with a finger or a spoon handle, until the spirals bulge out."},
+        {"instruction": "Set them on two lined trays, cover and let them rise until puffy. Heat the oven to 210 °C.", "duration_seconds": 1800},
+        {"instruction": "Brush with the beaten egg, sprinkle with the pearl sugar and bake until golden brown. Cool under a towel.", "duration_seconds": 780}
+      ]
+    }
+  ]
+}

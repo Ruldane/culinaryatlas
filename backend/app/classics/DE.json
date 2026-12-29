@@ -1,0 +1,106 @@
+{
+  "country": "DE",
+  "imports": ["Cookbook:Spaetzle"],
+  "recipes": [
+    {
+      "title": "Sauerbraten, beef marinated in vinegar and wine",
+      "wikipedia": "Sauerbraten",
+      "description": "A pot roast that rests for three days in vinegar and red wine, then braises until tender in a sweet and sour sauce with gingerbread and raisins. Serve it with red cabbage and dumplings.",
+      "servings": 6, "prep_minutes": 40, "cook_minutes": 180, "total_minutes": 4540,
+      "difficulty": "medium",
+      "countries": ["DE"],
+      "terms": [{"kind": "region", "name": "Rhineland", "country": "DE"}, {"kind": "specialty", "name": "Stew"}],
+      "ingredients": [
+        {"name": "beef bottom round", "ingredient": "Beef", "quantity": "1.5", "unit": "kg", "note": "in one piece"},
+        {"name": "red wine vinegar", "ingredient": "Vinegar", "quantity": "400", "unit": "ml"},
+        {"name": "dry red wine", "ingredient": "Red wine", "quantity": "500", "unit": "ml"},
+        {"name": "water", "ingredient": "Water", "quantity": "300", "unit": "ml"},
+        {"name": "onions", "ingredient": "Onion", "quantity": "2", "note": "sliced"},
+        {"name": "carrots", "ingredient": "Carrot", "quantity": "2", "note": "sliced"},
+        {"name": "celeriac", "ingredient": "Celeriac", "quantity": "100", "unit": "g", "note": "in cubes"},
+        {"name": "bay leaves", "ingredient": "Bay leaf", "quantity": "2"},
+        {"name": "juniper berries", "ingredient": "Juniper berry", "quantity": "6"},
+        {"name": "cloves", "ingredient": "Clove", "quantity": "4"},
+        {"name": "black peppercorns", "ingredient": "Black pepper", "quantity": "10"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "2", "unit": "tsp"},
+        {"name": "clarified butter", "ingredient": "Butter", "quantity": "2", "unit": "tbsp"},
+        {"name": "plain gingerbread", "ingredient": "Gingerbread", "quantity": "80", "unit": "g", "note": "crumbled"},
+        {"name": "raisins", "ingredient": "Raisin", "quantity": "60", "unit": "g"},
+        {"name": "sugar beet syrup", "ingredient": "Sugar beet syrup", "quantity": "1", "unit": "tbsp", "note": "or molasses"}
+      ],
+      "steps": [
+        {"instruction": "Boil the vinegar, wine and water with the onions, carrots, celeriac, bay leaves, juniper berries, cloves and peppercorns. Cool this marinade completely.", "duration_seconds": 900},
+        {"instruction": "Lay the beef in a glass or steel bowl and pour the cold marinade over it, so that it is covered. Cover and keep in the fridge for 3 days, turning it once a day."},
+        {"instruction": "Take out the beef and dry it well. Strain the marinade and keep both the liquid and the vegetables."},
+        {"instruction": "Rub the beef with the salt and brown it on all sides in the clarified butter in a heavy pot. Take it out and brown the vegetables for 5 minutes."},
+        {"instruction": "Return the beef and add 600 ml of the marinade. Bring to the boil, cover and simmer very gently until a fork slides in easily.", "duration_seconds": 9000},
+        {"instruction": "Keep the beef warm. Strain the sauce, bring it back to the boil and stir in the gingerbread, raisins and syrup."},
+        {"instruction": "Simmer until the sauce is glossy and thick. Balance it with a little sugar beet syrup or marinade, and boil it again if you add marinade.", "duration_seconds": 600},
+        {"instruction": "Slice the beef across the grain and serve it with the sauce."}
+      ]
+    },
+    {
+      "title": "Frankfurter Grüne Soße, herb sauce with eggs and potatoes",
+      "wikipedia": "Green sauce",
+      "description": "A cold sour cream sauce, green with a large bunch of fresh herbs, over boiled potatoes and hard-boiled eggs. Seven herbs are the rule in Frankfurt: use as many as you find.",
+      "servings": 4, "prep_minutes": 30, "cook_minutes": 25, "total_minutes": 90,
+      "difficulty": "easy",
+      "countries": ["DE"],
+      "terms": [{"kind": "region", "name": "Hesse", "country": "DE"}, {"kind": "specialty", "name": "Sauce"}],
+      "ingredients": [
+        {"name": "mixed fresh herbs", "ingredient": "Herbs", "quantity": "200", "unit": "g", "note": "parsley, chives, chervil, sorrel, cress, borage and salad burnet"},
+        {"name": "eggs", "ingredient": "Egg", "quantity": "8"},
+        {"name": "sour cream", "ingredient": "Sour cream", "quantity": "250", "unit": "g"},
+        {"name": "plain yogurt", "ingredient": "Yogurt", "quantity": "250", "unit": "g"},
+        {"name": "mustard", "ingredient": "Mustard", "quantity": "1", "unit": "tbsp"},
+        {"name": "sunflower oil", "ingredient": "Vegetable oil", "quantity": "2", "unit": "tbsp"},
+        {"name": "lemon juice", "ingredient": "Lemon", "quantity": "1", "unit": "tbsp"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1", "unit": "tsp"},
+        {"name": "black pepper", "ingredient": "Black pepper", "quantity": "0.5", "unit": "tsp"},
+        {"name": "small waxy potatoes", "ingredient": "Potato", "quantity": "1", "unit": "kg"}
+      ],
+      "steps": [
+        {"instruction": "Boil the eggs until hard, cool them under cold water and peel them.", "duration_seconds": 600},
+        {"instruction": "Wash the herbs, dry them very well and take off the thick stems. Chop them finely with a knife."},
+        {"instruction": "Chop two of the eggs finely. Stir them into the sour cream and yogurt with the mustard, oil, lemon juice, salt and pepper."},
+        {"instruction": "Stir in the herbs and chill the sauce, so that the taste develops.", "duration_seconds": 2700},
+        {"instruction": "Boil the potatoes in salted water until a knife slides in. Drain and peel them.", "duration_seconds": 1200},
+        {"instruction": "Halve the other eggs. Serve them with the hot potatoes under plenty of cold sauce."}
+      ]
+    },
+    {
+      "title": "Schwarzwälder Kirschtorte, Black Forest cake",
+      "wikipedia": "Black Forest gateau",
+      "description": "Chocolate sponge soaked with kirsch, sour cherries and a lot of whipped cream. Bake the sponge the day before: it is easier to cut into layers.",
+      "servings": 12, "prep_minutes": 60, "cook_minutes": 35, "total_minutes": 360,
+      "difficulty": "hard",
+      "countries": ["DE"],
+      "terms": [{"kind": "region", "name": "Baden-Württemberg", "country": "DE"}, {"kind": "specialty", "name": "Dessert"}],
+      "ingredients": [
+        {"name": "eggs", "ingredient": "Egg", "quantity": "6"},
+        {"name": "sugar", "ingredient": "Sugar", "quantity": "180", "unit": "g"},
+        {"name": "plain flour", "ingredient": "Flour", "quantity": "120", "unit": "g"},
+        {"name": "cocoa powder", "ingredient": "Cocoa", "quantity": "40", "unit": "g"},
+        {"name": "cornstarch", "ingredient": "Cornstarch", "quantity": "30", "unit": "g"},
+        {"name": "baking powder", "ingredient": "Baking powder", "quantity": "1", "unit": "tsp"},
+        {"name": "butter", "ingredient": "Butter", "quantity": "50", "unit": "g", "note": "melted"},
+        {"name": "sour cherries in juice", "ingredient": "Cherry", "quantity": "700", "unit": "g", "note": "pitted, from a jar", "section": "For the filling"},
+        {"name": "cornstarch", "ingredient": "Cornstarch", "quantity": "30", "unit": "g", "section": "For the filling"},
+        {"name": "sugar", "ingredient": "Sugar", "quantity": "40", "unit": "g", "section": "For the filling"},
+        {"name": "kirsch", "ingredient": "Kirsch", "quantity": "80", "unit": "ml", "note": "or cherry juice", "section": "For the filling"},
+        {"name": "cold whipping cream", "ingredient": "Cream", "quantity": "900", "unit": "ml", "section": "For the filling"},
+        {"name": "icing sugar", "ingredient": "Sugar", "quantity": "50", "unit": "g", "section": "For the filling"},
+        {"name": "dark chocolate", "ingredient": "Chocolate", "quantity": "100", "unit": "g", "note": "in shavings", "section": "For the filling"}
+      ],
+      "steps": [
+        {"instruction": "Heat the oven to 180 °C and line the bottom of a 26 cm springform tin. Beat the eggs with the 180 g of sugar for 10 minutes, until thick and pale."},
+        {"instruction": "Sift the flour, cocoa, 30 g of cornstarch and baking powder over the eggs and fold them in. Fold in the melted butter."},
+        {"instruction": "Bake until a skewer comes out clean. Cool completely, then cut the sponge into three layers.", "duration_seconds": 1980},
+        {"instruction": "Drain the cherries and keep the juice. Set 12 cherries aside. Stir 30 g of cornstarch and 40 g of sugar into 250 ml of the cold juice, and boil for 1 minute until thick. Fold in the cherries and let them cool."},
+        {"instruction": "Whip the cream with the icing sugar until firm."},
+        {"instruction": "Sprinkle the three layers with the kirsch. Spread the cherries on the first layer and cover them with a quarter of the cream. Lay the second layer on top, spread another quarter of the cream, and close with the third layer."},
+        {"instruction": "Cover the top and sides with the rest of the cream. Press the chocolate shavings all over, decorate with the 12 cherries and chill before cutting.", "duration_seconds": 10800}
+      ]
+    }
+  ]
+}

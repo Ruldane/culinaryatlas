@@ -1,0 +1,136 @@
+{
+  "country": "GT",
+  "imports": [],
+  "recipes": [
+    {
+      "title": "Pepián de pollo",
+      "wikipedia": "Pepián",
+      "description": "Chicken in a thick, dark sauce of toasted pumpkin seeds, sesame, chilies and charred tomatoes. Toast each ingredient until it smells nutty, but never black: burnt seeds make the sauce bitter.",
+      "servings": 6, "prep_minutes": 35, "cook_minutes": 70, "total_minutes": 105,
+      "difficulty": "medium",
+      "countries": ["GT"],
+      "terms": [{"kind": "specialty", "name": "Stew"}],
+      "ingredients": [
+        {"name": "chicken thighs and drumsticks", "ingredient": "Chicken", "quantity": "1.5", "unit": "kg", "note": "skin removed"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "2", "unit": "tsp"},
+        {"name": "bay leaves", "ingredient": "Bay leaf", "quantity": "2"},
+        {"name": "hulled pumpkin seeds", "ingredient": "Pumpkin seed", "quantity": "100", "unit": "g"},
+        {"name": "sesame seeds", "ingredient": "Sesame seed", "quantity": "60", "unit": "g"},
+        {"name": "dried guajillo chilies", "ingredient": "Guajillo chili", "quantity": "2", "note": "seeded"},
+        {"name": "dried pasilla chilies", "ingredient": "Pasilla chili", "quantity": "2", "note": "seeded; or ancho chilies"},
+        {"name": "cinnamon stick", "ingredient": "Cinnamon", "quantity": "1", "note": "3 cm long"},
+        {"name": "tomatoes", "ingredient": "Tomato", "quantity": "6"},
+        {"name": "tomatillos", "ingredient": "Tomatillo", "quantity": "4", "note": "husked; or 2 green tomatoes"},
+        {"name": "onion", "ingredient": "Onion", "quantity": "1", "note": "quartered"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "4", "unit": "clove", "note": "unpeeled"},
+        {"name": "corn tortilla", "ingredient": "Tortilla", "quantity": "1", "note": "torn"},
+        {"name": "potatoes", "ingredient": "Potato", "quantity": "400", "unit": "g", "note": "in 3 cm pieces"},
+        {"name": "chayote", "ingredient": "Chayote", "quantity": "1", "note": "in 3 cm pieces; or green beans"},
+        {"name": "cooked white rice", "ingredient": "Rice", "quantity": "900", "unit": "g", "note": "to serve"}
+      ],
+      "steps": [
+        {"instruction": "Put the chicken in a pot with the salt, bay leaves and 1.5 liters of water. Simmer for 25 minutes and keep the broth.", "duration_seconds": 1500},
+        {"instruction": "Toast the pumpkin seeds in a dry pan until they pop and turn gold. Take them out and toast the sesame seeds, then the chilies, cinnamon and tortilla, a minute or two each.", "duration_seconds": 480},
+        {"instruction": "Char the tomatoes, tomatillos, onion and garlic in the same pan or under the grill until they have black spots and are soft. Peel the garlic.", "duration_seconds": 720},
+        {"instruction": "Soak the chilies in 300 ml of the hot broth for 10 minutes.", "duration_seconds": 600},
+        {"instruction": "Blend the seeds, chilies with their liquid, cinnamon, tortilla, tomatoes, tomatillos, onion and garlic to a very smooth sauce. Add a little broth if the blade sticks."},
+        {"instruction": "Pour the sauce into a wide pot and cook it for 10 minutes, stirring, until it darkens. Loosen it with 700 ml of the broth.", "duration_seconds": 600},
+        {"instruction": "Add the potatoes, chayote and chicken. Simmer until the vegetables are tender and the chicken reaches 74 °C in the center.", "duration_seconds": 1500},
+        {"instruction": "Taste for salt and serve with the rice."}
+      ]
+    },
+    {
+      "title": "Kak'ik, red turkey soup",
+      "wikipedia": "Kak'ik",
+      "description": "A red, minty turkey soup of the Q'eqchi' people of Alta Verapaz, colored by achiote and dried chilies. Each bowl gets a whole piece of turkey, with rice beside it.",
+      "servings": 6, "prep_minutes": 30, "cook_minutes": 105, "total_minutes": 135,
+      "difficulty": "medium",
+      "countries": ["GT"],
+      "terms": [{"kind": "specialty", "name": "Soup"}],
+      "ingredients": [
+        {"name": "turkey legs and thighs", "ingredient": "Turkey", "quantity": "2", "unit": "kg", "note": "cut in 6 pieces by the butcher"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1", "unit": "tbsp"},
+        {"name": "onions", "ingredient": "Onion", "quantity": "2", "note": "halved"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "6", "unit": "clove", "note": "unpeeled"},
+        {"name": "tomatoes", "ingredient": "Tomato", "quantity": "8"},
+        {"name": "tomatillos", "ingredient": "Tomatillo", "quantity": "6", "note": "husked; or 3 green tomatoes"},
+        {"name": "red bell pepper", "ingredient": "Bell pepper", "quantity": "1", "note": "halved"},
+        {"name": "dried guajillo chilies", "ingredient": "Guajillo chili", "quantity": "3", "note": "seeded"},
+        {"name": "dried chile cobanero", "ingredient": "Chili flakes", "quantity": "1", "unit": "tsp", "note": "or smoked chili flakes"},
+        {"name": "achiote paste", "ingredient": "Achiote paste", "quantity": "1", "unit": "tbsp"},
+        {"name": "culantro leaves", "ingredient": "Culantro", "quantity": "6", "note": "or 0.5 bunch of coriander"},
+        {"name": "fresh mint", "ingredient": "Mint", "quantity": "5", "unit": "sprig"},
+        {"name": "cooked white rice", "ingredient": "Rice", "quantity": "900", "unit": "g", "note": "to serve"}
+      ],
+      "steps": [
+        {"instruction": "Cover the turkey with 3 liters of cold water, add the salt and one of the onions, and bring to a boil. Skim and simmer until the meat starts to give.", "duration_seconds": 3600},
+        {"instruction": "Meanwhile char the other onion, the garlic, tomatoes, tomatillos and bell pepper in a dry heavy pan until blackened in places and soft. Peel the garlic.", "duration_seconds": 900},
+        {"instruction": "Toast the guajillo chilies for 20 seconds on each side in the same pan, then soak them in 300 ml of the hot broth.", "duration_seconds": 600},
+        {"instruction": "Blend the charred vegetables, the chilies with their liquid, the chile cobanero and the achiote paste until smooth. Strain it into the soup."},
+        {"instruction": "Add the culantro and mint and simmer until the turkey is tender and reaches 74 °C in the center.", "duration_seconds": 2400},
+        {"instruction": "Take out the onion and the herb stalks and taste for salt. Serve a piece of turkey in each bowl of soup, with the rice."}
+      ]
+    },
+    {
+      "title": "Rellenitos de plátano",
+      "wikipedia": "Rellenitos de plátano",
+      "description": "Ovals of mashed ripe plantain with sweet black beans, chocolate and cinnamon inside, fried and dusted with sugar. Plantains with yellow skin and black spots hold their shape best.",
+      "servings": 4, "prep_minutes": 30, "cook_minutes": 35, "total_minutes": 85,
+      "difficulty": "medium",
+      "countries": ["GT", "SV"],
+      "terms": [{"kind": "specialty", "name": "Dessert"}, {"kind": "specialty", "name": "Fritter"}],
+      "ingredients": [
+        {"name": "ripe plantains", "ingredient": "Plantain", "quantity": "4", "note": "yellow with black spots"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "0.25", "unit": "tsp"},
+        {"name": "cooked black beans", "ingredient": "Black bean", "quantity": "250", "unit": "g", "note": "drained"},
+        {"name": "sugar", "ingredient": "Sugar", "quantity": "3", "unit": "tbsp"},
+        {"name": "dark chocolate", "ingredient": "Chocolate", "quantity": "40", "unit": "g", "note": "chopped"},
+        {"name": "ground cinnamon", "ingredient": "Cinnamon", "quantity": "1", "unit": "tsp"},
+        {"name": "plain flour", "ingredient": "Flour", "quantity": "2", "unit": "tbsp"},
+        {"name": "vegetable oil", "ingredient": "Vegetable oil", "quantity": "300", "unit": "ml", "note": "for frying"},
+        {"name": "icing sugar", "ingredient": "Icing sugar", "quantity": "2", "unit": "tbsp", "note": "to serve"}
+      ],
+      "steps": [
+        {"instruction": "Cut the plantains in three, skin on, cover with water, add the salt, and boil until soft.", "duration_seconds": 1200},
+        {"instruction": "Blend the beans with 4 tablespoons of water. Cook them in a small pan with the sugar until they leave the bottom clean, then stir in the chocolate and half of the cinnamon. Let the paste cool.", "duration_seconds": 600},
+        {"instruction": "Drain and peel the plantains, pull out the dark center thread, and mash them with the other half of the cinnamon until smooth. Cool for 20 minutes so that the mash firms up.", "duration_seconds": 1200},
+        {"instruction": "With floured hands, flatten 2 tablespoons of mash in your palm. Put a teaspoon of bean paste in the middle, close the mash over it, and shape an oval. Dust it with flour."},
+        {"instruction": "Heat 2 cm of oil in a pan to 175 °C. Fry the ovals in batches, turning them, until brown on all sides.", "duration_seconds": 300},
+        {"instruction": "Drain on kitchen paper, dust with the icing sugar and eat warm."}
+      ]
+    },
+    {
+      "title": "Hilachas",
+      "wikipedia": "Hilachas",
+      "description": "Beef pulled into rags in a mild red sauce of tomato, tomatillo and guajillo chili, with potatoes and carrots. Cook the beef slowly: only tender meat gives long threads.",
+      "servings": 6, "prep_minutes": 25, "cook_minutes": 135, "total_minutes": 160,
+      "difficulty": "easy",
+      "countries": ["GT"],
+      "terms": [{"kind": "specialty", "name": "Stew"}],
+      "ingredients": [
+        {"name": "flank or skirt steak", "ingredient": "Beef", "quantity": "1", "unit": "kg", "note": "in 3 pieces"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "2", "unit": "tsp"},
+        {"name": "bay leaves", "ingredient": "Bay leaf", "quantity": "2"},
+        {"name": "tomatoes", "ingredient": "Tomato", "quantity": "6", "note": "halved"},
+        {"name": "tomatillos", "ingredient": "Tomatillo", "quantity": "5", "note": "husked; or 2 green tomatoes"},
+        {"name": "onion", "ingredient": "Onion", "quantity": "1", "note": "quartered"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "3", "unit": "clove"},
+        {"name": "dried guajillo chilies", "ingredient": "Guajillo chili", "quantity": "3", "note": "seeded"},
+        {"name": "achiote paste", "ingredient": "Achiote paste", "quantity": "1", "unit": "tsp"},
+        {"name": "white bread", "ingredient": "Bread", "quantity": "1", "unit": "slice", "note": "to thicken"},
+        {"name": "vegetable oil", "ingredient": "Vegetable oil", "quantity": "2", "unit": "tbsp"},
+        {"name": "potatoes", "ingredient": "Potato", "quantity": "500", "unit": "g", "note": "in 2 cm cubes"},
+        {"name": "carrots", "ingredient": "Carrot", "quantity": "2", "note": "in 1 cm slices"}
+      ],
+      "steps": [
+        {"instruction": "Cover the beef with 2 liters of water, add the salt and bay leaves, and simmer until it pulls apart easily.", "duration_seconds": 5400},
+        {"instruction": "Lift out the beef and strain the broth. When you can touch the meat, shred it with your fingers."},
+        {"instruction": "Boil the tomatoes, tomatillos, onion, garlic and chilies in 500 ml of the broth until soft.", "duration_seconds": 720},
+        {"instruction": "Blend them with their liquid, the achiote paste and the bread until smooth."},
+        {"instruction": "Heat the oil in the pot, pour in the sauce and fry it for 5 minutes, stirring.", "duration_seconds": 300},
+        {"instruction": "Add the beef, potatoes, carrots and 400 ml of broth. Simmer until the potatoes are tender and the sauce coats the meat.", "duration_seconds": 1500},
+        {"instruction": "Taste for salt and serve hot."}
+      ]
+    }
+  ]
+}

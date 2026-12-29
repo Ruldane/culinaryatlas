@@ -1,0 +1,94 @@
+{
+  "country": "TD",
+  "imports": [
+    "Cookbook:Chadian Gilled Fish"
+  ],
+  "recipes": [
+    {
+      "title": "Daraba, okra and sweet potato stew with peanut",
+      "wikipedia": "Chadian cuisine", "pictured": false,
+      "description": "A thick vegetable stew of okra, sweet potato, tomato and greens bound with peanut butter. It is filling without meat, and good with rice or a stiff millet porridge.",
+      "servings": 4, "prep_minutes": 20, "cook_minutes": 40, "total_minutes": 60,
+      "difficulty": "easy",
+      "countries": ["TD"],
+      "terms": [{"kind": "specialty", "name": "Stew"}],
+      "ingredients": [
+        {"name": "okra", "ingredient": "Okra", "quantity": "400", "unit": "g", "note": "in thin rounds"},
+        {"name": "sweet potato", "ingredient": "Sweet potato", "quantity": "400", "unit": "g", "note": "peeled, in 2 cm cubes"},
+        {"name": "tomatoes", "ingredient": "Tomato", "quantity": "3", "note": "chopped"},
+        {"name": "eggplant", "ingredient": "Eggplant", "quantity": "1", "note": "cubed"},
+        {"name": "spinach", "ingredient": "Spinach", "quantity": "200", "unit": "g", "note": "chopped"},
+        {"name": "peanut butter", "ingredient": "Peanut butter", "quantity": "120", "unit": "g", "note": "unsweetened"},
+        {"name": "water", "ingredient": "Water", "quantity": "1", "unit": "l"},
+        {"name": "cayenne pepper", "ingredient": "Cayenne pepper", "quantity": "0.5", "unit": "tsp"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1.5", "unit": "tsp"}
+      ],
+      "steps": [
+        {"instruction": "Bring the water to a boil with the salt."},
+        {"instruction": "Add the okra, tomatoes and eggplant and simmer until the okra begins to thicken the liquid.", "duration_seconds": 600},
+        {"instruction": "Add the sweet potato and cook until a knife goes through it easily.", "duration_seconds": 900},
+        {"instruction": "Loosen the peanut butter in a bowl with a ladle of the hot liquid, then stir it into the pot with the cayenne pepper."},
+        {"instruction": "Add the spinach and simmer on low heat, stirring often, until the stew is thick enough to stay on a spoon.", "duration_seconds": 600},
+        {"instruction": "Taste for salt and serve hot."}
+      ]
+    },
+    {
+      "title": "Jarret de boeuf, slow beef shank and vegetable stew",
+      "wikipedia": "Chadian cuisine", "pictured": false,
+      "description": "Beef shank simmered for more than two hours with carrots, green beans and okra in a light tomato broth. The marrow bones make the sauce silky, so buy it on the bone.",
+      "servings": 6, "prep_minutes": 25, "cook_minutes": 170, "total_minutes": 195,
+      "difficulty": "easy",
+      "countries": ["TD"],
+      "terms": [{"kind": "specialty", "name": "Stew"}],
+      "ingredients": [
+        {"name": "beef shank", "ingredient": "Beef", "quantity": "1.5", "unit": "kg", "note": "on the bone, in thick slices"},
+        {"name": "vegetable oil", "ingredient": "Vegetable oil", "quantity": "3", "unit": "tbsp"},
+        {"name": "onions", "ingredient": "Onion", "quantity": "2", "note": "chopped"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "4", "unit": "clove", "note": "crushed"},
+        {"name": "tomatoes", "ingredient": "Tomato", "quantity": "4", "note": "chopped"},
+        {"name": "bay leaf", "ingredient": "Bay leaf", "quantity": "1"},
+        {"name": "ground coriander", "ingredient": "Coriander", "quantity": "1", "unit": "tsp"},
+        {"name": "water", "ingredient": "Water", "quantity": "1.5", "unit": "l"},
+        {"name": "carrots", "ingredient": "Carrot", "quantity": "4", "note": "in thick rounds"},
+        {"name": "green beans", "ingredient": "Green bean", "quantity": "250", "unit": "g", "note": "halved"},
+        {"name": "okra", "ingredient": "Okra", "quantity": "150", "unit": "g", "note": "ends trimmed"},
+        {"name": "hot chile", "ingredient": "Chile pepper", "quantity": "1", "note": "left whole"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "2", "unit": "tsp"}
+      ],
+      "steps": [
+        {"instruction": "Heat the vegetable oil in a heavy pot and brown the beef shank well on both sides. Set it aside."},
+        {"instruction": "Soften the onions in the same pot, then add the garlic, tomatoes and ground coriander and cook to a thick sauce.", "duration_seconds": 600},
+        {"instruction": "Return the beef with the water, bay leaf, chile and salt. Cover and simmer gently, skimming once or twice.", "duration_seconds": 7200},
+        {"instruction": "Add the carrots and cook until they start to soften.", "duration_seconds": 900},
+        {"instruction": "Add the green beans and okra and simmer uncovered until the vegetables are tender and the meat falls from the bone.", "duration_seconds": 1200},
+        {"instruction": "Remove the bay leaf and the chile, taste for salt and serve in deep plates."}
+      ]
+    },
+    {
+      "title": "La bouillie, warm rice and peanut porridge",
+      "wikipedia": "Chadian cuisine", "pictured": false,
+      "description": "A hot breakfast porridge of soft rice, milk and peanut butter, sharpened with a little lemon. It thickens as it cools, so keep some hot milk aside to loosen it.",
+      "servings": 4, "prep_minutes": 5, "cook_minutes": 35, "total_minutes": 40,
+      "difficulty": "easy",
+      "countries": ["TD"],
+      "terms": [{"kind": "specialty", "name": "Porridge"}],
+      "ingredients": [
+        {"name": "short-grain rice", "ingredient": "Rice", "quantity": "120", "unit": "g"},
+        {"name": "water", "ingredient": "Water", "quantity": "700", "unit": "ml"},
+        {"name": "milk", "ingredient": "Milk", "quantity": "500", "unit": "ml"},
+        {"name": "wheat flour", "ingredient": "Flour", "quantity": "1", "unit": "tbsp"},
+        {"name": "peanut butter", "ingredient": "Peanut butter", "quantity": "80", "unit": "g", "note": "smooth, unsweetened"},
+        {"name": "sugar", "ingredient": "Sugar", "quantity": "50", "unit": "g"},
+        {"name": "lemon juice", "ingredient": "Lemon", "quantity": "1", "unit": "tbsp"},
+        {"name": "salt", "ingredient": "Salt", "text": "1 pinch of salt"}
+      ],
+      "steps": [
+        {"instruction": "Rinse the rice. Simmer it in the water with the salt, stirring now and then, until the grains are very soft and most of the water is gone.", "duration_seconds": 1320},
+        {"instruction": "Mix the flour with 4 tablespoons of the cold milk until smooth."},
+        {"instruction": "Pour the rest of the milk and the flour mixture into the rice. Simmer on low heat, stirring, until it lightly coats the spoon.", "duration_seconds": 480},
+        {"instruction": "Loosen the peanut butter with a ladle of hot porridge and stir it back in with the sugar."},
+        {"instruction": "Take the pan off the heat, stir in the lemon juice and serve hot in bowls."}
+      ]
+    }
+  ]
+}

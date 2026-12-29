@@ -1,0 +1,141 @@
+{
+  "country": "TM",
+  "imports": [],
+  "recipes": [
+    {
+      "title": "Ichlekli, round meat pie",
+      "wikipedia": "Turkmen cuisine", "pictured": false,
+      "description": "A flat, round pie of plain dough with small cubes of lamb and a lot of onion. A hole in the lid lets the steam out.",
+      "servings": 6,
+      "prep_minutes": 45,
+      "cook_minutes": 50,
+      "total_minutes": 135,
+      "difficulty": "medium",
+      "countries": ["TM"],
+      "terms": [{"kind": "specialty", "name": "Pie"}],
+      "ingredients": [
+        {"name": "plain flour", "ingredient": "Wheat flour", "quantity": "500", "unit": "g", "section": "For the dough"},
+        {"name": "instant yeast", "ingredient": "Yeast", "quantity": "5", "unit": "g", "section": "For the dough"},
+        {"name": "salt for the dough", "ingredient": "Salt", "quantity": "1", "unit": "tsp", "section": "For the dough"},
+        {"name": "warm water", "ingredient": "Water", "quantity": "270", "unit": "ml", "section": "For the dough"},
+        {"name": "sunflower oil", "ingredient": "Sunflower oil", "quantity": "3", "unit": "tbsp", "section": "For the dough"},
+        {"name": "lamb shoulder", "ingredient": "Lamb", "quantity": "600", "unit": "g", "note": "boneless, in very small cubes", "section": "For the filling"},
+        {"name": "onions", "ingredient": "Onion", "quantity": "3", "note": "finely chopped", "section": "For the filling"},
+        {"name": "tomato", "ingredient": "Tomato", "quantity": "1", "note": "finely chopped", "section": "For the filling"},
+        {"name": "chili flakes", "ingredient": "Chili", "quantity": "0.5", "unit": "tsp", "section": "For the filling"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1.5", "unit": "tsp", "section": "For the filling"},
+        {"name": "black pepper", "ingredient": "Black pepper", "quantity": "1", "unit": "tsp", "section": "For the filling"},
+        {"name": "egg", "ingredient": "Egg", "quantity": "1", "note": "beaten", "section": "For the top"}
+      ],
+      "steps": [
+        {"instruction": "Mix the flour, yeast and the salt for the dough. Add the warm water and sunflower oil, knead for 8 minutes and let the dough rest.", "duration_seconds": 2400},
+        {"instruction": "Mix the lamb with the onions, tomato, chili flakes, salt and black pepper."},
+        {"instruction": "Heat the oven to 200 °C. Roll two thirds of the dough to a 34 cm circle and lay it on a lined tray."},
+        {"instruction": "Spread the filling on it and leave 3 cm free at the edge."},
+        {"instruction": "Roll the rest of the dough to a 28 cm circle, lay it on top and fold the lower edge over it. Pinch firmly."},
+        {"instruction": "Cut a small hole in the middle, prick the lid with a fork and brush with the egg."},
+        {"instruction": "Bake until dark golden, with tender lamb that is at least 71 °C in the center. Cover with foil if it browns too fast.", "duration_seconds": 3000},
+        {"instruction": "Brush the crust with water, cover with a cloth for 10 minutes and cut into wedges.", "duration_seconds": 600}
+      ]
+    },
+    {
+      "title": "Chekdirme, lamb braised with tomato",
+      "wikipedia": "Turkmen cuisine", "pictured": false,
+      "description": "Plain and strong: lamb fried in a cauldron with onions and tomatoes, then braised in very little water. Fresh flatbread takes up the sauce.",
+      "servings": 4,
+      "prep_minutes": 20,
+      "cook_minutes": 100,
+      "total_minutes": 120,
+      "difficulty": "easy",
+      "countries": ["TM"],
+      "terms": [{"kind": "specialty", "name": "Stew"}],
+      "ingredients": [
+        {"name": "lamb shoulder", "ingredient": "Lamb", "quantity": "1", "unit": "kg", "note": "on the bone, in pieces"},
+        {"name": "sunflower oil", "ingredient": "Sunflower oil", "quantity": "3", "unit": "tbsp", "note": "in place of cottonseed oil"},
+        {"name": "onions", "ingredient": "Onion", "quantity": "3", "note": "sliced"},
+        {"name": "ripe tomatoes", "ingredient": "Tomato", "quantity": "500", "unit": "g", "note": "chopped"},
+        {"name": "green peppers", "ingredient": "Bell pepper", "quantity": "2", "note": "in strips"},
+        {"name": "water", "ingredient": "Water", "quantity": "400", "unit": "ml"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "2", "unit": "tsp"},
+        {"name": "black pepper", "ingredient": "Black pepper", "quantity": "1", "unit": "tsp"},
+        {"name": "dried red chili", "ingredient": "Chili", "quantity": "1"},
+        {"name": "flatbreads", "ingredient": "Flatbread", "quantity": "4", "note": "to serve"}
+      ],
+      "steps": [
+        {"instruction": "Season the lamb with the salt and black pepper."},
+        {"instruction": "Heat the sunflower oil in a heavy pot until very hot and fry the lamb until brown on all sides.", "duration_seconds": 900},
+        {"instruction": "Add the onions and cook until golden.", "duration_seconds": 600},
+        {"instruction": "Add the tomatoes and fry until they fall apart and the fat shows at the edges.", "duration_seconds": 600},
+        {"instruction": "Pour in the water, add the dried chili, cover and simmer over low heat until the lamb is tender.", "duration_seconds": 3000},
+        {"instruction": "Add the green peppers and simmer without the lid until the sauce is short.", "duration_seconds": 720},
+        {"instruction": "Serve in deep plates with the flatbreads."}
+      ]
+    },
+    {
+      "title": "Unash, noodle and bean soup",
+      "wikipedia": "Turkmen cuisine", "pictured": false,
+      "description": "A thick soup of homemade noodles and beans with red pepper butter and cool yogurt, made when the weather turns cold.",
+      "servings": 4,
+      "prep_minutes": 40,
+      "cook_minutes": 85,
+      "total_minutes": 620,
+      "difficulty": "easy",
+      "countries": ["TM"],
+      "terms": [{"kind": "specialty", "name": "Soup"}, {"kind": "specialty", "name": "Noodles"}],
+      "ingredients": [
+        {"name": "dried pinto beans", "ingredient": "Pinto beans", "quantity": "200", "unit": "g"},
+        {"name": "water", "ingredient": "Water", "quantity": "1.8", "unit": "l"},
+        {"name": "sunflower oil", "ingredient": "Sunflower oil", "quantity": "2", "unit": "tbsp"},
+        {"name": "onion", "ingredient": "Onion", "quantity": "1", "note": "chopped"},
+        {"name": "tomato paste", "ingredient": "Tomato paste", "quantity": "1", "unit": "tbsp"},
+        {"name": "plain flour", "ingredient": "Wheat flour", "quantity": "200", "unit": "g"},
+        {"name": "cold water", "ingredient": "Water", "quantity": "90", "unit": "ml"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "2", "unit": "tsp"},
+        {"name": "butter", "ingredient": "Butter", "quantity": "30", "unit": "g"},
+        {"name": "mild chili flakes", "ingredient": "Chili", "quantity": "1", "unit": "tsp"},
+        {"name": "black pepper", "ingredient": "Black pepper", "quantity": "0.5", "unit": "tsp"},
+        {"name": "plain yogurt", "ingredient": "Yogurt", "quantity": "250", "unit": "g", "note": "to serve"}
+      ],
+      "steps": [
+        {"instruction": "Soak the beans overnight in plenty of cold water in the fridge, then drain them.", "duration_seconds": 28800},
+        {"instruction": "Boil the beans hard in fresh water for 10 minutes and drain. Cover them with the 1.8 liters of water and simmer until soft.", "duration_seconds": 3900},
+        {"instruction": "Mix the flour, cold water and a quarter of the salt. Knead to a firm dough, cover and let it rest.", "duration_seconds": 1800},
+        {"instruction": "Roll the dough thin, dust it with flour, fold it and cut it into narrow noodles."},
+        {"instruction": "Fry the onion in the sunflower oil until golden, stir in the tomato paste and add this to the beans with the rest of the salt and the black pepper."},
+        {"instruction": "Shake the noodles into the boiling soup, stir and cook until tender.", "duration_seconds": 360},
+        {"instruction": "Melt the butter with the chili flakes. Serve the soup with a spoon of yogurt and the red butter on top."}
+      ]
+    },
+    {
+      "title": "Pishme, sweet fried dough for guests",
+      "wikipedia": "Turkmen cuisine", "pictured": false,
+      "description": "Small diamonds of slightly sweet milk dough, fried until puffed and piled up to greet guests. They keep for days in a closed tin.",
+      "servings": 10,
+      "prep_minutes": 35,
+      "cook_minutes": 25,
+      "total_minutes": 150,
+      "difficulty": "easy",
+      "countries": ["TM"],
+      "terms": [{"kind": "specialty", "name": "Fritter"}, {"kind": "specialty", "name": "Dessert"}],
+      "ingredients": [
+        {"name": "plain flour", "ingredient": "Wheat flour", "quantity": "600", "unit": "g"},
+        {"name": "instant yeast", "ingredient": "Yeast", "quantity": "7", "unit": "g"},
+        {"name": "sugar", "ingredient": "Sugar", "quantity": "100", "unit": "g"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1", "unit": "tsp"},
+        {"name": "warm milk", "ingredient": "Milk", "quantity": "250", "unit": "ml"},
+        {"name": "egg", "ingredient": "Egg", "quantity": "1"},
+        {"name": "melted butter", "ingredient": "Butter", "quantity": "60", "unit": "g"},
+        {"name": "sunflower oil", "ingredient": "Sunflower oil", "quantity": "1", "unit": "l", "note": "for frying"}
+      ],
+      "steps": [
+        {"instruction": "Mix the flour, yeast, sugar and salt. Add the warm milk, egg and melted butter and knead for 10 minutes to a smooth, medium-firm dough."},
+        {"instruction": "Cover and let the dough rise until almost doubled.", "duration_seconds": 4500},
+        {"instruction": "Roll it out to 1 cm, cut it into strips of 3 cm, and cut the strips at an angle into diamonds."},
+        {"instruction": "Cover the pieces with a cloth and let them rest.", "duration_seconds": 900},
+        {"instruction": "Heat the sunflower oil in a deep pot to 170 °C. Do not fill the pot more than half."},
+        {"instruction": "Fry in small batches for about 3 minutes, turning them, until golden brown on both sides."},
+        {"instruction": "Drain on paper and serve warm or cold with green tea."}
+      ]
+    }
+  ]
+}

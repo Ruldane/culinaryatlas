@@ -1,0 +1,101 @@
+{
+  "country": "VC",
+  "imports": [],
+  "recipes": [
+    {
+      "title": "Roasted breadfruit and fried jackfish",
+      "wikipedia": "Breadfruit",
+      "pictured": false,
+      "description": "The national dish of Saint Vincent: breadfruit roasted black outside and creamy inside, with small crisp fish and a quick onion sauce. Wear old gloves to peel the burnt skin.",
+      "servings": 4, "prep_minutes": 30, "cook_minutes": 75, "total_minutes": 105,
+      "difficulty": "medium",
+      "countries": ["VC"],
+      "terms": [],
+      "ingredients": [
+        {"name": "breadfruit", "ingredient": "Breadfruit", "quantity": "1", "note": "mature but firm, about 1.5 kg"},
+        {"name": "jackfish", "ingredient": "Fish", "quantity": "8", "note": "small, scaled and gutted, about 1 kg; or mackerel"},
+        {"name": "lime", "ingredient": "Lime", "quantity": "1", "note": "juiced"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "3", "unit": "clove", "note": "crushed"},
+        {"name": "fresh thyme", "ingredient": "Thyme", "quantity": "3", "unit": "sprig", "note": "leaves only"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1.5", "unit": "tsp"},
+        {"name": "black pepper", "ingredient": "Black pepper", "quantity": "0.5", "unit": "tsp"},
+        {"name": "plain flour", "ingredient": "Flour", "quantity": "80", "unit": "g"},
+        {"name": "vegetable oil", "ingredient": "Vegetable oil", "quantity": "200", "unit": "ml"},
+        {"name": "onion", "ingredient": "Onion", "quantity": "1", "note": "sliced"},
+        {"name": "tomatoes", "ingredient": "Tomato", "quantity": "2", "note": "chopped"},
+        {"name": "bell pepper", "ingredient": "Bell pepper", "quantity": "1", "note": "sliced"},
+        {"name": "butter", "ingredient": "Butter", "quantity": "30", "unit": "g"}
+      ],
+      "steps": [
+        {"instruction": "Cut a deep cross in the bottom of the breadfruit. Roast it over charcoal, turning it often, until black all over, or bake it at 200 °C. It is done when steam comes out of the stem.", "duration_seconds": 3900},
+        {"instruction": "Slash the jackfish twice on each side. Rub them with the lime juice, garlic, thyme, salt and pepper and keep them in the fridge.", "duration_seconds": 1200},
+        {"instruction": "Dry the fish and turn them in the flour. Heat the oil in a wide pan and fry the fish in two batches until crisp and 63 °C in the center.", "duration_seconds": 600},
+        {"instruction": "Pour off all but 2 tablespoons of the oil. Soften the onion, bell pepper and tomatoes in it, then add 100 ml of water and simmer to a light sauce.", "duration_seconds": 480},
+        {"instruction": "Cut the breadfruit in four, remove the core, and peel off the burnt skin. Slice the flesh and rub it with the butter."},
+        {"instruction": "Serve the breadfruit hot with the fish and the sauce."}
+      ]
+    },
+    {
+      "title": "Tri-tri cakes, whitebait fritters",
+      "wikipedia": "Whitebait",
+      "pictured": false,
+      "description": "Tri-tri are tiny fish that swim up the rivers of Saint Vincent. Seasoned with lime and chili and bound with a little batter, they fry to lacy, crisp cakes. Whitebait is the closest match.",
+      "servings": 4, "prep_minutes": 20, "cook_minutes": 15, "total_minutes": 35,
+      "difficulty": "easy",
+      "countries": ["VC"],
+      "terms": [{"kind": "specialty", "name": "Fritter"}],
+      "ingredients": [
+        {"name": "whitebait", "ingredient": "Fish", "quantity": "400", "unit": "g", "note": "very small, fresh or thawed"},
+        {"name": "lime", "ingredient": "Lime", "quantity": "1"},
+        {"name": "plain flour", "ingredient": "Flour", "quantity": "100", "unit": "g"},
+        {"name": "baking powder", "ingredient": "Baking powder", "quantity": "0.5", "unit": "tsp"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1", "unit": "tsp"},
+        {"name": "curry powder", "ingredient": "Curry powder", "quantity": "1", "unit": "tsp"},
+        {"name": "egg", "ingredient": "Egg", "quantity": "1"},
+        {"name": "water", "ingredient": "Water", "quantity": "60", "unit": "ml"},
+        {"name": "onion", "ingredient": "Onion", "quantity": "1", "note": "finely chopped"},
+        {"name": "spring onions", "ingredient": "Spring onion", "quantity": "3", "note": "finely chopped"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "2", "unit": "clove", "note": "minced"},
+        {"name": "Scotch bonnet chili", "ingredient": "Scotch bonnet chili", "quantity": "0.5", "note": "seeded and minced"},
+        {"name": "flat-leaf parsley", "ingredient": "Parsley", "quantity": "3", "unit": "tbsp", "note": "chopped"},
+        {"name": "vegetable oil", "ingredient": "Vegetable oil", "quantity": "200", "unit": "ml", "note": "for frying"}
+      ],
+      "steps": [
+        {"instruction": "Rinse the whitebait in a sieve, squeeze the juice of half a lime over it, and dry it very well with kitchen paper."},
+        {"instruction": "Mix the flour, baking powder, salt and curry powder. Beat in the egg and water to a thick batter."},
+        {"instruction": "Fold in the onion, spring onions, garlic, chili, parsley and whitebait."},
+        {"instruction": "Heat 1 cm of oil in a wide pan to 180 °C. Drop in tablespoons of the mixture and flatten them to 1 cm."},
+        {"instruction": "Fry until brown and crisp, about 3 minutes on each side. No part of the center may look wet or glassy.", "duration_seconds": 360},
+        {"instruction": "Drain on kitchen paper and serve hot with the other half of the lime in wedges."}
+      ]
+    },
+    {
+      "title": "Arrowroot shortbread",
+      "wikipedia": "Arrowroot",
+      "pictured": false,
+      "description": "Pale, crumbly cookies that melt on the tongue. Saint Vincent was long the great arrowroot island, and this fine starch gives a shorter crumb than flour alone.",
+      "servings": 24, "prep_minutes": 20, "cook_minutes": 18, "total_minutes": 100,
+      "difficulty": "easy",
+      "countries": ["VC"],
+      "terms": [{"kind": "specialty", "name": "Dessert"}],
+      "ingredients": [
+        {"name": "soft butter", "ingredient": "Butter", "quantity": "200", "unit": "g"},
+        {"name": "icing sugar", "ingredient": "Icing sugar", "quantity": "90", "unit": "g"},
+        {"name": "vanilla extract", "ingredient": "Vanilla", "quantity": "1", "unit": "tsp"},
+        {"name": "lime zest", "ingredient": "Lime", "quantity": "1", "unit": "tsp", "note": "finely grated"},
+        {"name": "plain flour", "ingredient": "Flour", "quantity": "200", "unit": "g"},
+        {"name": "arrowroot starch", "ingredient": "Arrowroot", "quantity": "120", "unit": "g", "note": "or cornstarch"},
+        {"name": "grated nutmeg", "ingredient": "Nutmeg", "quantity": "0.25", "unit": "tsp"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "0.25", "unit": "tsp"}
+      ],
+      "steps": [
+        {"instruction": "Beat the butter with the icing sugar until creamy, then add the vanilla and lime zest."},
+        {"instruction": "Sift the flour, arrowroot, nutmeg and salt over it and stir just until a soft dough forms."},
+        {"instruction": "Shape the dough into a roll 5 cm thick, wrap it, and chill it until firm.", "duration_seconds": 3600},
+        {"instruction": "Heat the oven to 170 °C. Cut the roll into 24 slices of 1 cm and lay them on a tray lined with baking paper."},
+        {"instruction": "Bake until the edges are only just golden. The middle must stay pale.", "duration_seconds": 1080},
+        {"instruction": "Leave the cookies on the tray for 10 minutes: they are very fragile while hot.", "duration_seconds": 600}
+      ]
+    }
+  ]
+}

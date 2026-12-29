@@ -1,0 +1,67 @@
+{
+  "country": "GH",
+  "imports": [
+    "Cookbook:Ghanaian Peanut Soup (Nkatenkwan)"
+  ],
+  "recipes": [
+    {
+      "title": "Waakye, rice and beans with sorghum leaves",
+      "wikipedia": "Waakye",
+      "description": "Rice and black-eyed peas cooked in one pot with sorghum leaves, which turn the whole dish reddish brown. A street breakfast that comes with boiled egg, tomato stew or black pepper sauce.",
+      "servings": 6, "prep_minutes": 15, "cook_minutes": 65, "total_minutes": 200,
+      "difficulty": "easy",
+      "countries": ["GH"],
+      "terms": [{"kind": "specialty", "name": "Rice"}],
+      "ingredients": [
+        {"name": "dried black-eyed peas", "ingredient": "Black-eyed pea", "quantity": "200", "unit": "g"},
+        {"name": "dried sorghum leaf sheaths", "ingredient": "Sorghum leaves", "quantity": "8", "note": "sold as waakye leaves; without them the rice stays pale but tastes good"},
+        {"name": "baking soda", "ingredient": "Baking soda", "quantity": "0.25", "unit": "tsp"},
+        {"name": "long-grain rice", "ingredient": "Rice", "quantity": "400", "unit": "g", "note": "rinsed until the water is clear"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1.5", "unit": "tsp"},
+        {"name": "eggs", "ingredient": "Egg", "quantity": "6", "note": "hard-boiled and halved"},
+        {"name": "shito", "ingredient": "Shito", "text": "Shito (Ghanaian black pepper sauce with dried fish and shrimp), to serve", "note": "or any chili sauce"}
+      ],
+      "steps": [
+        {"instruction": "Cover the peas with plenty of cold water and let them soak, then drain.", "duration_seconds": 7200},
+        {"instruction": "Rinse the sorghum leaves and cut them into long pieces. Put them in a large pot with the peas, the baking soda and 1.8 liters of water."},
+        {"instruction": "Bring to a boil and boil hard for 10 minutes.", "duration_seconds": 600},
+        {"instruction": "Lower the heat and simmer for 20 to 25 minutes, until the peas are almost soft but still whole and the water is dark red.", "duration_seconds": 1500},
+        {"instruction": "Lift out the leaves. Stir in the rice and salt. The liquid should stand about 2 cm above the rice: add boiling water or pour some off."},
+        {"instruction": "Cook uncovered on medium heat until the water sinks to the level of the rice. Cover tightly, turn the heat to low and cook for 15 minutes, until the rice is tender and dry.", "duration_seconds": 900},
+        {"instruction": "Leave the pot off the heat for 5 minutes, loosen the waakye with a fork and serve it hot with the eggs and shito."}
+      ]
+    },
+    {
+      "title": "Red red, black-eyed pea stew with fried plantain",
+      "wikipedia": "Red red",
+      "description": "Black-eyed peas in a thick tomato and red palm oil sauce, with slices of sweet fried plantain. The plantains must be very ripe, with black patches on the skin.",
+      "servings": 4, "prep_minutes": 20, "cook_minutes": 75, "total_minutes": 215,
+      "difficulty": "easy",
+      "countries": ["GH"],
+      "terms": [{"kind": "specialty", "name": "Stew"}],
+      "ingredients": [
+        {"name": "dried black-eyed peas", "ingredient": "Black-eyed pea", "quantity": "300", "unit": "g"},
+        {"name": "red palm oil", "ingredient": "Palm oil", "quantity": "80", "unit": "ml", "note": "or peanut oil with 1 tsp paprika"},
+        {"name": "onions", "ingredient": "Onion", "quantity": "2", "note": "chopped"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "3", "unit": "clove", "note": "crushed"},
+        {"name": "fresh ginger", "ingredient": "Ginger", "quantity": "1", "unit": "tbsp", "note": "grated"},
+        {"name": "Scotch bonnet chili", "ingredient": "Scotch bonnet chili", "quantity": "1", "note": "seeded and chopped"},
+        {"name": "tomato paste", "ingredient": "Tomato paste", "quantity": "2", "unit": "tbsp"},
+        {"name": "chopped tomatoes", "ingredient": "Tomato", "quantity": "400", "unit": "g", "note": "canned or fresh"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1", "unit": "tsp"},
+        {"name": "very ripe plantains", "ingredient": "Plantain", "quantity": "3"},
+        {"name": "vegetable oil", "ingredient": "Vegetable oil", "quantity": "250", "unit": "ml", "note": "for frying"},
+        {"name": "gari", "ingredient": "Gari", "quantity": "4", "unit": "tbsp", "note": "toasted cassava granules, to sprinkle; optional"}
+      ],
+      "steps": [
+        {"instruction": "Cover the peas with cold water and let them soak, then drain.", "duration_seconds": 7200},
+        {"instruction": "Put the peas in a pot with fresh water, boil them hard for 10 minutes, then simmer for 30 to 35 minutes until soft. Drain and keep 300 ml of the cooking water.", "duration_seconds": 2700},
+        {"instruction": "Heat the palm oil in a wide pot on medium heat. Fry the onions for 8 minutes until golden, then add the garlic, ginger and chili for 1 minute."},
+        {"instruction": "Stir in the tomato paste and fry it for 2 minutes. Add the tomatoes and salt and cook for 12 minutes, until the red oil rises around the edges.", "duration_seconds": 720},
+        {"instruction": "Add the peas and the cooking water that you kept. Simmer for 10 minutes and crush a few peas with the spoon to thicken the sauce.", "duration_seconds": 600},
+        {"instruction": "Peel the plantains and cut them into slanted slices 1 cm thick. Fry them in the hot vegetable oil for 2 to 3 minutes on each side, until deep golden, and drain on kitchen paper."},
+        {"instruction": "Spoon the stew into bowls, put the plantain beside it and sprinkle with the gari."}
+      ]
+    }
+  ]
+}

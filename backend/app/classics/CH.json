@@ -1,0 +1,119 @@
+{
+  "country": "CH",
+  "imports": [],
+  "recipes": [
+    {
+      "title": "Fondue moitié-moitié, cheese fondue",
+      "wikipedia": "Fondue",
+      "description": "Gruyère and Vacherin melted with white wine and garlic, kept warm over a small flame and eaten with bread on long forks. Stir in a figure of eight, so that the cheese stays smooth.",
+      "servings": 4, "prep_minutes": 20, "cook_minutes": 15, "total_minutes": 35,
+      "difficulty": "easy",
+      "countries": ["CH"],
+      "terms": [{"kind": "region", "name": "Fribourg", "country": "CH"}],
+      "ingredients": [
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "1", "unit": "clove", "note": "halved"},
+        {"name": "dry white wine", "ingredient": "White wine", "quantity": "300", "unit": "ml"},
+        {"name": "lemon juice", "ingredient": "Lemon", "quantity": "1", "unit": "tbsp"},
+        {"name": "Gruyère cheese", "ingredient": "Gruyère", "quantity": "400", "unit": "g", "note": "grated"},
+        {"name": "Vacherin Fribourgeois cheese", "ingredient": "Vacherin Fribourgeois", "quantity": "400", "unit": "g", "note": "grated"},
+        {"name": "cornstarch", "ingredient": "Cornstarch", "quantity": "1", "unit": "tbsp"},
+        {"name": "kirsch", "ingredient": "Kirsch", "quantity": "2", "unit": "tbsp", "note": "or more wine"},
+        {"name": "black pepper", "ingredient": "Black pepper", "quantity": "0.25", "unit": "tsp"},
+        {"name": "ground nutmeg", "ingredient": "Nutmeg", "quantity": "0.25", "unit": "tsp"},
+        {"name": "crusty bread", "ingredient": "Bread", "quantity": "800", "unit": "g", "note": "in cubes, better one day old"}
+      ],
+      "steps": [
+        {"instruction": "Rub the inside of a fondue pot with the garlic and leave it in the pot."},
+        {"instruction": "Add the wine and lemon juice and heat until steaming, but not boiling."},
+        {"instruction": "Add the Gruyère by the handful over low heat, stirring all the time, until it is melted. Add the Vacherin in the same way. The fondue must never boil.", "duration_seconds": 480},
+        {"instruction": "Mix the cornstarch with the kirsch and stir it in. Keep stirring until the fondue is creamy and coats the spoon."},
+        {"instruction": "Season with the pepper and nutmeg. Set the pot over a small flame at the table."},
+        {"instruction": "Dip the bread cubes on long forks and stir down to the bottom each time."}
+      ]
+    },
+    {
+      "title": "Zürcher Geschnetzeltes, veal in cream sauce",
+      "wikipedia": "Zürcher Geschnetzeltes",
+      "description": "Thin strips of veal and mushrooms in a white wine and cream sauce, ready in half an hour and served over rösti. Sear the meat briefly, in small batches, or it turns tough.",
+      "servings": 4, "prep_minutes": 15, "cook_minutes": 20, "total_minutes": 35,
+      "difficulty": "easy",
+      "countries": ["CH"],
+      "terms": [{"kind": "region", "name": "Zurich", "country": "CH"}],
+      "ingredients": [
+        {"name": "veal topside", "ingredient": "Veal", "quantity": "600", "unit": "g", "note": "in thin strips"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1", "unit": "tsp"},
+        {"name": "black pepper", "ingredient": "Black pepper", "quantity": "0.5", "unit": "tsp"},
+        {"name": "plain flour", "ingredient": "Flour", "quantity": "1", "unit": "tbsp"},
+        {"name": "clarified butter", "ingredient": "Butter", "quantity": "40", "unit": "g"},
+        {"name": "onion", "ingredient": "Onion", "quantity": "1", "note": "finely chopped"},
+        {"name": "button mushrooms", "ingredient": "Mushroom", "quantity": "250", "unit": "g", "note": "sliced"},
+        {"name": "dry white wine", "ingredient": "White wine", "quantity": "150", "unit": "ml"},
+        {"name": "veal stock", "ingredient": "Veal stock", "quantity": "150", "unit": "ml", "note": "or beef stock"},
+        {"name": "whipping cream", "ingredient": "Cream", "quantity": "200", "unit": "ml"},
+        {"name": "lemon juice", "ingredient": "Lemon", "quantity": "1", "unit": "tsp"},
+        {"name": "parsley", "ingredient": "Parsley", "quantity": "2", "unit": "tbsp", "note": "chopped"}
+      ],
+      "steps": [
+        {"instruction": "Pat the veal dry. Season it with the salt and pepper and dust it with the flour just before cooking."},
+        {"instruction": "Heat half of the clarified butter in a wide pan until very hot. Sear the veal in two batches, about 90 seconds each, until lightly browned. Keep it on a plate.", "duration_seconds": 180},
+        {"instruction": "Add the rest of the butter and cook the onion and mushrooms until their liquid has gone.", "duration_seconds": 420},
+        {"instruction": "Pour in the wine and let it reduce by half. Add the stock and cream and simmer until the sauce coats a spoon.", "duration_seconds": 360},
+        {"instruction": "Return the veal with its juices and heat it for 1 minute without boiling, until steaming hot."},
+        {"instruction": "Finish with the lemon juice and parsley and serve at once."}
+      ]
+    },
+    {
+      "title": "Rösti",
+      "wikipedia": "Rösti",
+      "description": "A thick potato cake, crisp outside and soft inside, made with potatoes boiled on the day before. Give it time over medium heat before you turn it.",
+      "servings": 4, "prep_minutes": 15, "cook_minutes": 30, "total_minutes": 45,
+      "difficulty": "medium",
+      "countries": ["CH"],
+      "terms": [{"kind": "region", "name": "Bern", "country": "CH"}],
+      "ingredients": [
+        {"name": "waxy potatoes", "ingredient": "Potato", "quantity": "1", "unit": "kg", "note": "boiled in their skins the day before and chilled"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1.25", "unit": "tsp"},
+        {"name": "clarified butter", "ingredient": "Butter", "quantity": "60", "unit": "g", "note": "or lard"},
+        {"name": "milk", "ingredient": "Milk", "quantity": "1", "unit": "tbsp"}
+      ],
+      "steps": [
+        {"instruction": "Peel the cold potatoes and grate them coarsely. Mix them loosely with the salt."},
+        {"instruction": "Heat two thirds of the clarified butter in a 26 cm nonstick pan over medium heat. Add the potatoes and turn them for 3 minutes, until coated with fat."},
+        {"instruction": "Push the potatoes together into a flat cake and press lightly. Sprinkle with the milk and cook without stirring until the bottom is deep golden.", "duration_seconds": 900},
+        {"instruction": "Lay a plate over the pan and turn both together. Melt the rest of the butter in the pan and slide the cake back in."},
+        {"instruction": "Cook the other side until golden and crisp. Slide it onto a plate and cut it into wedges.", "duration_seconds": 720}
+      ]
+    },
+    {
+      "title": "Bündner Nusstorte, caramel walnut tart",
+      "wikipedia": "Bündner Nusstorte",
+      "description": "A closed shortcrust tart full of walnuts in soft cream caramel. It keeps for a week in a tin and is cut into thin slices, because it is very rich.",
+      "servings": 14, "prep_minutes": 45, "cook_minutes": 45, "total_minutes": 270,
+      "difficulty": "medium",
+      "countries": ["CH"],
+      "terms": [{"kind": "region", "name": "Graubünden", "country": "CH"}, {"kind": "specialty", "name": "Pie"}, {"kind": "specialty", "name": "Dessert"}],
+      "ingredients": [
+        {"name": "plain flour", "ingredient": "Flour", "quantity": "300", "unit": "g"},
+        {"name": "sugar", "ingredient": "Sugar", "quantity": "100", "unit": "g"},
+        {"name": "pinch of salt", "ingredient": "Salt", "quantity": "1"},
+        {"name": "cold butter", "ingredient": "Butter", "quantity": "175", "unit": "g", "note": "in cubes"},
+        {"name": "egg", "ingredient": "Egg", "quantity": "1"},
+        {"name": "sugar", "ingredient": "Sugar", "quantity": "250", "unit": "g", "section": "For the filling"},
+        {"name": "water", "ingredient": "Water", "quantity": "3", "unit": "tbsp", "section": "For the filling"},
+        {"name": "whipping cream", "ingredient": "Cream", "quantity": "200", "unit": "ml", "note": "warm", "section": "For the filling"},
+        {"name": "honey", "ingredient": "Honey", "quantity": "2", "unit": "tbsp", "section": "For the filling"},
+        {"name": "walnuts", "ingredient": "Walnut", "quantity": "300", "unit": "g", "note": "roughly chopped", "section": "For the filling"}
+      ],
+      "steps": [
+        {"instruction": "Rub the flour, the 100 g of sugar, the salt and the butter to crumbs. Add the egg, press together quickly to a dough, wrap and chill.", "duration_seconds": 3600},
+        {"instruction": "Heat the 250 g of sugar with the water in a heavy pan, without stirring, until it is an amber caramel."},
+        {"instruction": "Take the pan off the heat and pour in the warm cream slowly. It bubbles up fiercely, so stand back. Stir over low heat until smooth."},
+        {"instruction": "Stir in the honey and walnuts and let the filling cool until lukewarm.", "duration_seconds": 1200},
+        {"instruction": "Heat the oven to 180 °C. Roll out two thirds of the dough and line a buttered 24 cm springform tin, with a rim 3 cm high."},
+        {"instruction": "Spread the filling in the tin and fold the rim over it. Roll out the rest of the dough, lay it on top, press the edge with a fork and prick the lid."},
+        {"instruction": "Bake until golden brown.", "duration_seconds": 2700},
+        {"instruction": "Cool completely in the tin before cutting, so that the caramel sets.", "duration_seconds": 7200}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,146 @@
+{
+  "country": "KG",
+  "imports": [],
+  "recipes": [
+    {
+      "title": "Kuurdak, fried lamb with potatoes and onion",
+      "wikipedia": "Kuyrdak",
+      "description": "Lamb browned hard in its own fat, then finished with potatoes and onions in one heavy pot. Do not hurry the browning, because it gives most of the flavor.",
+      "servings": 4,
+      "prep_minutes": 20,
+      "cook_minutes": 70,
+      "total_minutes": 90,
+      "difficulty": "easy",
+      "countries": ["KG", "KZ", "TM", "UZ"],
+      "terms": [{"kind": "specialty", "name": "Stew"}],
+      "ingredients": [
+        {"name": "lamb shoulder", "ingredient": "Lamb", "quantity": "900", "unit": "g", "note": "boneless, with some fat, in 3 cm pieces"},
+        {"name": "sunflower oil", "ingredient": "Sunflower oil", "quantity": "2", "unit": "tbsp"},
+        {"name": "potatoes", "ingredient": "Potato", "quantity": "800", "unit": "g", "note": "in thick wedges"},
+        {"name": "onions", "ingredient": "Onion", "quantity": "3", "note": "in half rings"},
+        {"name": "cumin seeds", "ingredient": "Cumin", "quantity": "1", "unit": "tsp"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1.5", "unit": "tsp"},
+        {"name": "black pepper", "ingredient": "Black pepper", "quantity": "0.5", "unit": "tsp"},
+        {"name": "water", "ingredient": "Water", "quantity": "150", "unit": "ml"},
+        {"name": "cilantro", "ingredient": "Cilantro", "quantity": "0.5", "unit": "bunch", "note": "chopped"}
+      ],
+      "steps": [
+        {"instruction": "Heat the sunflower oil in a heavy pot. Add the lamb and fry over high heat, turning it now and then, until dark brown.", "duration_seconds": 900},
+        {"instruction": "Lower the heat, add half of the salt and the water, cover and cook until the lamb is nearly tender.", "duration_seconds": 1800},
+        {"instruction": "Take the lid off and let the water boil away, until only fat is left."},
+        {"instruction": "Push the lamb to one side, add the potatoes and fry them in the fat until golden.", "duration_seconds": 600},
+        {"instruction": "Add two thirds of the onions, the cumin seeds, black pepper and the rest of the salt. Cover and cook over low heat until everything is soft.", "duration_seconds": 720},
+        {"instruction": "Serve with the rest of the onions raw on top and the cilantro."}
+      ]
+    },
+    {
+      "title": "Laghman, noodles with beef and vegetables",
+      "wikipedia": "Laghman (food)",
+      "description": "Long, chewy noodles under a spicy sauce of beef, peppers and radish. Making the noodles by hand is a skill, but thick fresh ones from a shop work well.",
+      "servings": 4,
+      "prep_minutes": 35,
+      "cook_minutes": 45,
+      "total_minutes": 80,
+      "difficulty": "medium",
+      "countries": ["KG", "KZ", "UZ", "CN"],
+      "terms": [{"kind": "specialty", "name": "Noodles"}],
+      "ingredients": [
+        {"name": "beef sirloin", "ingredient": "Beef", "quantity": "600", "unit": "g", "note": "in thin strips"},
+        {"name": "fresh wheat noodles", "ingredient": "Wheat noodles", "quantity": "500", "unit": "g", "note": "thick, such as udon or hand-pulled noodles"},
+        {"name": "sunflower oil", "ingredient": "Sunflower oil", "quantity": "4", "unit": "tbsp"},
+        {"name": "onions", "ingredient": "Onion", "quantity": "2", "note": "sliced"},
+        {"name": "red bell peppers", "ingredient": "Bell pepper", "quantity": "2", "note": "in strips"},
+        {"name": "white radish", "ingredient": "Radish", "quantity": "200", "unit": "g", "note": "in thin sticks"},
+        {"name": "green beans", "ingredient": "Green beans", "quantity": "150", "unit": "g", "note": "in short pieces"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "4", "unit": "clove", "note": "sliced"},
+        {"name": "tomatoes", "ingredient": "Tomato", "quantity": "3", "note": "chopped"},
+        {"name": "tomato paste", "ingredient": "Tomato paste", "quantity": "1", "unit": "tbsp"},
+        {"name": "star anise", "ingredient": "Star anise", "quantity": "1"},
+        {"name": "ground cumin", "ingredient": "Cumin", "quantity": "1", "unit": "tsp"},
+        {"name": "chili flakes", "ingredient": "Chili", "quantity": "1", "unit": "tsp"},
+        {"name": "beef stock", "ingredient": "Beef stock", "quantity": "700", "unit": "ml"},
+        {"name": "rice vinegar", "ingredient": "Vinegar", "quantity": "1", "unit": "tbsp"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1.5", "unit": "tsp"},
+        {"name": "cilantro", "ingredient": "Cilantro", "quantity": "0.5", "unit": "bunch", "note": "chopped"}
+      ],
+      "steps": [
+        {"instruction": "Heat the sunflower oil in a wok or wide pot until very hot. Brown the beef in two batches and take it out."},
+        {"instruction": "Fry the onions in the same pot until golden at the edges. Add the garlic, star anise, cumin and chili flakes and stir for 30 seconds."},
+        {"instruction": "Add the radish, green beans and bell peppers and fry for 5 minutes over high heat."},
+        {"instruction": "Stir in the tomatoes and tomato paste and cook until they fall apart.", "duration_seconds": 300},
+        {"instruction": "Return the beef, add the stock and salt, cover and simmer until the vegetables are just soft.", "duration_seconds": 900},
+        {"instruction": "Boil the noodles until tender, rinse them with hot water and divide them among deep bowls."},
+        {"instruction": "Remove the star anise and stir the vinegar into the sauce. Pour it over the noodles and sprinkle with the cilantro."}
+      ]
+    },
+    {
+      "title": "Ashlyamfu, cold spicy noodles with starch jelly",
+      "wikipedia": "Kyrgyz cuisine", "pictured": false,
+      "description": "A cold, sour and hot bowl of noodles, starch jelly, egg and chili oil, loved in Karakol on hot days. Make the jelly first, because it needs time to set.",
+      "servings": 4,
+      "prep_minutes": 45,
+      "cook_minutes": 30,
+      "total_minutes": 195,
+      "difficulty": "medium",
+      "countries": ["KG"],
+      "terms": [{"kind": "region", "name": "Karakol", "country": "KG"}, {"kind": "specialty", "name": "Noodles"}],
+      "ingredients": [
+        {"name": "potato starch", "ingredient": "Potato starch", "quantity": "80", "unit": "g", "note": "or mung bean starch", "section": "For the jelly"},
+        {"name": "water for the jelly", "ingredient": "Water", "quantity": "600", "unit": "ml", "section": "For the jelly"},
+        {"name": "vegetable stock", "ingredient": "Vegetable stock", "quantity": "800", "unit": "ml", "section": "For the broth"},
+        {"name": "rice vinegar", "ingredient": "Vinegar", "quantity": "5", "unit": "tbsp", "section": "For the broth"},
+        {"name": "soy sauce", "ingredient": "Soy sauce", "quantity": "2", "unit": "tbsp", "section": "For the broth"},
+        {"name": "sugar", "ingredient": "Sugar", "quantity": "1", "unit": "tsp", "section": "For the broth"},
+        {"name": "sunflower oil", "ingredient": "Sunflower oil", "quantity": "3", "unit": "tbsp", "section": "For the topping"},
+        {"name": "onion", "ingredient": "Onion", "quantity": "1", "note": "finely chopped", "section": "For the topping"},
+        {"name": "red bell pepper", "ingredient": "Bell pepper", "quantity": "1", "note": "in small cubes", "section": "For the topping"},
+        {"name": "tomato", "ingredient": "Tomato", "quantity": "1", "note": "chopped", "section": "For the topping"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "3", "unit": "clove", "note": "crushed", "section": "For the topping"},
+        {"name": "chili flakes", "ingredient": "Chili", "quantity": "2", "unit": "tsp", "section": "For the topping"},
+        {"name": "fresh wheat noodles", "ingredient": "Wheat noodles", "quantity": "350", "unit": "g", "section": "For the bowl"},
+        {"name": "eggs", "ingredient": "Egg", "quantity": "3", "section": "For the bowl"},
+        {"name": "cilantro", "ingredient": "Cilantro", "quantity": "0.5", "unit": "bunch", "note": "chopped", "section": "For the bowl"},
+        {"name": "salt", "ingredient": "Salt", "section": "For the bowl", "text": "Salt, to taste"}
+      ],
+      "steps": [
+        {"instruction": "Stir the starch into 150 ml of the water for the jelly. Boil the rest of the water, pour in the starch, stirring fast, and cook until thick and clear.", "duration_seconds": 180},
+        {"instruction": "Pour the jelly into an oiled dish, cool it and chill it until firm. Cut it into thin strips.", "duration_seconds": 7200},
+        {"instruction": "Boil the stock with the vinegar, soy sauce and sugar for 2 minutes. Cool it quickly and chill it."},
+        {"instruction": "Fry the onion and bell pepper in the sunflower oil until soft. Add the tomato, garlic and chili flakes, cook for 5 minutes and let the topping cool."},
+        {"instruction": "Beat the eggs with a pinch of salt, fry them as thin omelets until fully set and cut them into strips."},
+        {"instruction": "Boil the noodles, rinse them in cold water and drain well."},
+        {"instruction": "Divide the noodles and jelly among bowls. Add the cold broth, the topping, the egg strips and the cilantro, and taste for salt and vinegar."}
+      ]
+    },
+    {
+      "title": "Kattama, flaky onion flatbread",
+      "wikipedia": "Kattama",
+      "description": "A round flatbread with thin layers of butter and onion, fried in a pan until crisp. Slice the onion very finely, so that it does not tear the dough.",
+      "servings": 6,
+      "prep_minutes": 40,
+      "cook_minutes": 30,
+      "total_minutes": 100,
+      "difficulty": "medium",
+      "countries": ["KG", "KZ", "UZ"],
+      "terms": [{"kind": "specialty", "name": "Bread"}],
+      "ingredients": [
+        {"name": "plain flour", "ingredient": "Wheat flour", "quantity": "500", "unit": "g"},
+        {"name": "warm water", "ingredient": "Water", "quantity": "280", "unit": "ml"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1.5", "unit": "tsp"},
+        {"name": "soft butter", "ingredient": "Butter", "quantity": "100", "unit": "g"},
+        {"name": "onions", "ingredient": "Onion", "quantity": "2", "note": "very thinly sliced"},
+        {"name": "black pepper", "ingredient": "Black pepper", "quantity": "0.5", "unit": "tsp"},
+        {"name": "sunflower oil", "ingredient": "Sunflower oil", "quantity": "4", "unit": "tbsp", "note": "for frying"}
+      ],
+      "steps": [
+        {"instruction": "Mix the flour, warm water and 1 teaspoon of the salt. Knead for 8 minutes until smooth, cover and let the dough rest.", "duration_seconds": 1800},
+        {"instruction": "Mix the onions with the rest of the salt and the black pepper, and pat them dry after 5 minutes."},
+        {"instruction": "Divide the dough in 6. Roll each piece to a very thin circle, spread it with the butter and scatter some onion on it."},
+        {"instruction": "Roll it up like a carpet, coil it like a snail and tuck the end under."},
+        {"instruction": "Let the coils rest for 10 minutes, then roll them gently to rounds 1 cm thick.", "duration_seconds": 600},
+        {"instruction": "Fry in a little sunflower oil over medium-low heat, about 3 minutes on each side, until golden and cooked inside."},
+        {"instruction": "Stack under a cloth and serve warm with tea or soup."}
+      ]
+    }
+  ]
+}

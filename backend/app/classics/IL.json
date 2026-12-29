@@ -1,0 +1,76 @@
+{
+  "country": "IL",
+  "imports": ["Cookbook:Sabich (Vegetable and Pita Sandwich)", "Cookbook:Yerushalmi Kugel (Sweet Noodle Casserole)"],
+  "recipes": [
+    {
+      "title": "Jerusalem mixed grill in pita",
+      "wikipedia": "Jerusalem mixed grill",
+      "description": "Chicken thighs, hearts and livers seared on a very hot pan with onions, cumin and turmeric, then stuffed in pita. Cook in small batches so it sears.",
+      "servings": 6,
+      "prep_minutes": 30,
+      "cook_minutes": 30,
+      "total_minutes": 60,
+      "difficulty": "easy",
+      "countries": ["IL"],
+      "terms": [{"kind": "region", "name": "Jerusalem", "country": "IL"}, {"kind": "specialty", "name": "Grill"}],
+      "ingredients": [
+        {"name": "boneless chicken thighs", "ingredient": "Chicken", "quantity": "600", "unit": "g", "note": "in thin strips"},
+        {"name": "chicken hearts", "ingredient": "Chicken heart", "quantity": "200", "unit": "g", "note": "trimmed and halved; or more thigh"},
+        {"name": "chicken livers", "ingredient": "Chicken liver", "quantity": "250", "unit": "g", "note": "trimmed, in pieces"},
+        {"name": "onions", "ingredient": "Onion", "quantity": "4", "note": "in thick slices"},
+        {"name": "olive oil", "ingredient": "Olive oil", "quantity": "80", "unit": "ml"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "3", "unit": "clove", "note": "crushed"},
+        {"name": "ground cumin", "ingredient": "Cumin", "quantity": "2", "unit": "tsp"},
+        {"name": "ground turmeric", "ingredient": "Turmeric", "quantity": "1.5", "unit": "tsp"},
+        {"name": "ground coriander", "ingredient": "Coriander seed", "quantity": "1", "unit": "tsp"},
+        {"name": "black pepper", "ingredient": "Black pepper", "quantity": "1", "unit": "tsp"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "2", "unit": "tsp"},
+        {"name": "pita breads", "ingredient": "Pita", "quantity": "6"},
+        {"name": "tahini", "ingredient": "Tahini", "quantity": "120", "unit": "g", "section": "For the tahini sauce"},
+        {"name": "lemon juice", "ingredient": "Lemon", "quantity": "2", "unit": "tbsp", "section": "For the tahini sauce"},
+        {"name": "cold water", "ingredient": "Water", "quantity": "120", "unit": "ml", "section": "For the tahini sauce"},
+        {"name": "pickled cucumbers", "ingredient": "Pickle", "quantity": "4", "note": "sliced, to serve", "section": "For the tahini sauce"}
+      ],
+      "steps": [
+        {"instruction": "Mix the cumin, turmeric, coriander, pepper and salt. Toss the chicken thighs, hearts and livers with the garlic, half of the spices and 2 tablespoons of the olive oil, keeping the livers in a separate bowl."},
+        {"instruction": "Whisk the tahini, lemon juice and cold water to a smooth, pourable sauce."},
+        {"instruction": "Cook the onions in 2 tablespoons of oil in a wide, heavy pan on high heat until brown at the edges. Take them out.", "duration_seconds": 720},
+        {"instruction": "In the same pan sear the thighs and hearts in two batches with the rest of the oil, without moving them much, until well browned.", "duration_seconds": 480},
+        {"instruction": "Push them aside and sear the livers until firm and no longer pink inside.", "duration_seconds": 300},
+        {"instruction": "Put everything back with the onions and the rest of the spices and stir for 2 minutes. Each kind of meat must read 74 °C in the center."},
+        {"instruction": "Warm the pita breads, fill them, and add the tahini sauce and pickled cucumbers."}
+      ]
+    },
+    {
+      "title": "Ptitim in tomato sauce",
+      "wikipedia": "Israeli couscous",
+      "description": "Small toasted pasta pearls simmered like a pilaf in tomato and sweet paprika, a weeknight dish that children love. Toast the pearls well for a nutty taste.",
+      "servings": 4,
+      "prep_minutes": 10,
+      "cook_minutes": 25,
+      "total_minutes": 35,
+      "difficulty": "easy",
+      "countries": ["IL"],
+      "terms": [],
+      "ingredients": [
+        {"name": "ptitim", "ingredient": "Pearl couscous", "quantity": "300", "unit": "g", "note": "also sold as pearl couscous"},
+        {"name": "olive oil", "ingredient": "Olive oil", "quantity": "3", "unit": "tbsp"},
+        {"name": "onion", "ingredient": "Onion", "quantity": "1", "note": "finely chopped"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "2", "unit": "clove", "note": "chopped"},
+        {"name": "tomato paste", "ingredient": "Tomato paste", "quantity": "2", "unit": "tbsp"},
+        {"name": "sweet paprika", "ingredient": "Paprika", "quantity": "1", "unit": "tsp"},
+        {"name": "tomatoes", "ingredient": "Tomato", "quantity": "2", "note": "grated"},
+        {"name": "hot vegetable stock", "ingredient": "Vegetable stock", "quantity": "550", "unit": "ml"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1", "unit": "tsp"},
+        {"name": "parsley", "ingredient": "Parsley", "quantity": "0.5", "unit": "bunch", "note": "chopped"}
+      ],
+      "steps": [
+        {"instruction": "Cook the onion in the olive oil in a wide pot until golden.", "duration_seconds": 480},
+        {"instruction": "Add the ptitim and stir until most of the pearls are light brown.", "duration_seconds": 240},
+        {"instruction": "Stir in the garlic, tomato paste and paprika for 1 minute."},
+        {"instruction": "Add the tomatoes, hot stock and salt, bring to a boil, cover and simmer on low heat until the liquid is absorbed. Stir once halfway.", "duration_seconds": 720},
+        {"instruction": "Take off the heat and leave covered. Fluff with a fork, stir in the parsley and serve.", "duration_seconds": 300}
+      ]
+    }
+  ]
+}

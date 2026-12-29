@@ -1,0 +1,139 @@
+{
+  "country": "MD",
+  "imports": [],
+  "recipes": [
+    {
+      "title": "Mămăligă cu brânză și smântână, polenta with cheese",
+      "wikipedia": "Mămăligă",
+      "description": "Firm yellow cornmeal turned out on a board, cut with a thread and dipped in salty cheese and sour cream. Stir in one direction until it leaves the pot clean.",
+      "servings": 4,
+      "prep_minutes": 5,
+      "cook_minutes": 40,
+      "total_minutes": 50,
+      "difficulty": "easy",
+      "countries": ["MD", "RO"],
+      "terms": [{"kind": "specialty", "name": "Porridge"}],
+      "ingredients": [
+        {"name": "coarse yellow cornmeal", "ingredient": "Cornmeal", "quantity": "350", "unit": "g"},
+        {"name": "water", "ingredient": "Water", "quantity": "1.3", "unit": "l"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1.5", "unit": "tsp"},
+        {"name": "butter", "ingredient": "Butter", "quantity": "50", "unit": "g"},
+        {"name": "brânză", "ingredient": "Brined sheep cheese", "quantity": "250", "unit": "g", "note": "or feta, crumbled"},
+        {"name": "sour cream", "ingredient": "Sour cream", "quantity": "250", "unit": "g"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "2", "unit": "clove", "note": "crushed"}
+      ],
+      "steps": [
+        {"instruction": "Boil the water with the salt in a heavy pot. Rain in a handful of the cornmeal and wait until it boils again."},
+        {"instruction": "Pour in the rest of the cornmeal slowly, whisking all the time, so that no lumps form."},
+        {"instruction": "Cook over low heat, stirring often with a wooden spoon, until the cornmeal is very thick and comes away from the sides.", "duration_seconds": 1800},
+        {"instruction": "Beat in the butter. Smooth the top and leave the pot on the lowest heat without stirring.", "duration_seconds": 300},
+        {"instruction": "Turn the mămăligă out on a wooden board and let it firm up for 5 minutes.", "duration_seconds": 300},
+        {"instruction": "Mix the garlic into the sour cream. Cut the mămăligă with a thread and serve with the brânză and the sour cream."}
+      ]
+    },
+    {
+      "title": "Zeamă, sour chicken noodle soup",
+      "wikipedia": "Moldovan cuisine", "pictured": false,
+      "description": "A clear chicken soup with fine egg noodles, sharpened with lemon and lovage. It is the soup for Sunday, and for the morning after a wedding.",
+      "servings": 6,
+      "prep_minutes": 25,
+      "cook_minutes": 95,
+      "total_minutes": 125,
+      "difficulty": "easy",
+      "countries": ["MD", "RO"],
+      "terms": [{"kind": "specialty", "name": "Soup"}],
+      "ingredients": [
+        {"name": "chicken legs", "ingredient": "Chicken", "quantity": "1.3", "unit": "kg", "note": "with bones"},
+        {"name": "water", "ingredient": "Water", "quantity": "2.5", "unit": "l"},
+        {"name": "carrots", "ingredient": "Carrot", "quantity": "2", "note": "in small cubes"},
+        {"name": "onion", "ingredient": "Onion", "quantity": "1", "note": "whole, peeled"},
+        {"name": "parsley root", "ingredient": "Parsley root", "quantity": "1", "note": "or parsnip, in small cubes"},
+        {"name": "red bell pepper", "ingredient": "Bell pepper", "quantity": "1", "note": "in small cubes"},
+        {"name": "fine egg noodles", "ingredient": "Egg noodles", "quantity": "150", "unit": "g"},
+        {"name": "lemon", "ingredient": "Lemon", "quantity": "1", "note": "juice only, in place of the sour bran liquid called borș"},
+        {"name": "lovage", "ingredient": "Lovage", "quantity": "2", "unit": "tbsp", "note": "chopped, or celery leaves"},
+        {"name": "parsley", "ingredient": "Parsley", "quantity": "2", "unit": "tbsp", "note": "chopped"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "2", "unit": "tsp"},
+        {"name": "black pepper", "ingredient": "Black pepper", "quantity": "0.5", "unit": "tsp"}
+      ],
+      "steps": [
+        {"instruction": "Put the chicken and onion in a large pot with the water and salt. Bring slowly to a boil and skim off the foam."},
+        {"instruction": "Simmer with the lid half open until the chicken is very tender and at least 74 °C in the center.", "duration_seconds": 4200},
+        {"instruction": "Lift out the chicken and the onion. Throw the onion away and pull the meat from the bones in large pieces."},
+        {"instruction": "Add the carrots, parsley root and bell pepper to the broth and simmer until soft.", "duration_seconds": 720},
+        {"instruction": "Add the noodles and cook them as long as the packet says."},
+        {"instruction": "Return the chicken to the pot. Season with the lemon juice and black pepper, until the soup is clearly sour."},
+        {"instruction": "Take off the heat, stir in the lovage and parsley, and serve."}
+      ]
+    },
+    {
+      "title": "Pârjoale, juicy fried meat patties",
+      "wikipedia": "Moldovan cuisine", "pictured": false,
+      "description": "Large, soft pork and beef patties with dill and garlic in a crisp crumb coat. Soaked bread keeps them tender, so do not leave it out.",
+      "servings": 4,
+      "prep_minutes": 25,
+      "cook_minutes": 25,
+      "total_minutes": 50,
+      "difficulty": "easy",
+      "countries": ["MD", "RO"],
+      "terms": [],
+      "ingredients": [
+        {"name": "ground pork", "ingredient": "Pork", "quantity": "300", "unit": "g"},
+        {"name": "ground beef", "ingredient": "Beef", "quantity": "300", "unit": "g"},
+        {"name": "white bread", "ingredient": "White bread", "quantity": "2", "unit": "slice", "note": "crusts removed"},
+        {"name": "milk", "ingredient": "Milk", "quantity": "100", "unit": "ml"},
+        {"name": "onion", "ingredient": "Onion", "quantity": "1", "note": "grated"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "3", "unit": "clove", "note": "crushed"},
+        {"name": "egg", "ingredient": "Egg", "quantity": "1"},
+        {"name": "dill", "ingredient": "Dill", "quantity": "2", "unit": "tbsp", "note": "chopped"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1.5", "unit": "tsp"},
+        {"name": "black pepper", "ingredient": "Black pepper", "quantity": "0.5", "unit": "tsp"},
+        {"name": "dry breadcrumbs", "ingredient": "Breadcrumbs", "quantity": "80", "unit": "g"},
+        {"name": "sunflower oil", "ingredient": "Sunflower oil", "quantity": "80", "unit": "ml", "note": "for frying"}
+      ],
+      "steps": [
+        {"instruction": "Soak the bread in the milk for 5 minutes, then squeeze it lightly."},
+        {"instruction": "Mix the ground pork and beef with the bread, onion, garlic, egg, dill, salt and black pepper. Knead for 3 minutes until the mixture sticks together."},
+        {"instruction": "Shape 8 oval patties, about 2 cm thick, with wet hands."},
+        {"instruction": "Turn the patties in the breadcrumbs and press the crumbs on."},
+        {"instruction": "Heat the sunflower oil in a wide pan over medium heat."},
+        {"instruction": "Fry the patties for 5 to 6 minutes on each side, until dark golden and 71 °C in the center."},
+        {"instruction": "Drain on paper and serve with mashed potatoes or a cabbage salad."}
+      ]
+    },
+    {
+      "title": "Plăcinte cu mere, thin apple pies from the pan",
+      "wikipedia": "Plăcintă",
+      "description": "Flat pies of thin stretched dough folded around grated apple, fried until blistered. Squeeze the apple, so that the pies turn crisp.",
+      "servings": 8,
+      "prep_minutes": 45,
+      "cook_minutes": 30,
+      "total_minutes": 105,
+      "difficulty": "medium",
+      "countries": ["MD", "RO", "UA"],
+      "terms": [{"kind": "specialty", "name": "Pie"}, {"kind": "specialty", "name": "Dessert"}],
+      "ingredients": [
+        {"name": "plain flour", "ingredient": "Wheat flour", "quantity": "500", "unit": "g", "section": "For the dough"},
+        {"name": "warm water", "ingredient": "Water", "quantity": "270", "unit": "ml", "section": "For the dough"},
+        {"name": "sunflower oil", "ingredient": "Sunflower oil", "quantity": "3", "unit": "tbsp", "section": "For the dough"},
+        {"name": "vinegar", "ingredient": "Vinegar", "quantity": "1", "unit": "tbsp", "section": "For the dough"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1", "unit": "tsp", "section": "For the dough"},
+        {"name": "tart apples", "ingredient": "Apple", "quantity": "1", "unit": "kg", "section": "For the filling"},
+        {"name": "sugar", "ingredient": "Sugar", "quantity": "80", "unit": "g", "section": "For the filling"},
+        {"name": "cinnamon", "ingredient": "Cinnamon", "quantity": "1", "unit": "tsp", "section": "For the filling"},
+        {"name": "dry breadcrumbs", "ingredient": "Breadcrumbs", "quantity": "2", "unit": "tbsp", "section": "For the filling"},
+        {"name": "sunflower oil for the pan", "ingredient": "Sunflower oil", "quantity": "60", "unit": "ml", "section": "To finish"},
+        {"name": "powdered sugar", "ingredient": "Powdered sugar", "quantity": "30", "unit": "g", "section": "To finish"}
+      ],
+      "steps": [
+        {"instruction": "Mix the flour, warm water, sunflower oil, vinegar and salt. Knead for 10 minutes to a soft, smooth dough."},
+        {"instruction": "Divide into 8 balls, brush them with a little oil, cover and let them rest.", "duration_seconds": 1800},
+        {"instruction": "Peel and grate the apples, squeeze out the juice, and mix them with the sugar, cinnamon and breadcrumbs."},
+        {"instruction": "On an oiled surface, press and stretch each ball to a very thin 25 cm circle."},
+        {"instruction": "Spread the filling in the middle, and fold the edges over it one after another to make a closed round. Press it flat to 1 cm."},
+        {"instruction": "Fry the pies in a thin layer of oil over medium heat, 3 to 4 minutes on each side, until brown spots appear and the apple is soft."},
+        {"instruction": "Dust with the powdered sugar and serve warm."}
+      ]
+    }
+  ]
+}

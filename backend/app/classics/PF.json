@@ -1,0 +1,70 @@
+{
+  "country": "PF",
+  "imports": [],
+  "recipes": [
+    {
+      "title": "Poulet fāfā, chicken with taro greens",
+      "wikipedia": "Lūʻau (food)", "pictured": false,
+      "description": "Chicken in a thick green sauce of taro leaves and coconut milk with garlic and ginger. Spinach does very well in place of the leaves, and cooks in minutes.",
+      "servings": 5,
+      "prep_minutes": 25,
+      "cook_minutes": 50,
+      "total_minutes": 75,
+      "difficulty": "easy",
+      "countries": ["PF"],
+      "terms": [{"kind": "specialty", "name": "Stew"}],
+      "ingredients": [
+        {"name": "boneless chicken thighs", "ingredient": "Chicken", "quantity": "1.1", "unit": "kg", "note": "in large pieces"},
+        {"name": "vegetable oil", "ingredient": "Vegetable oil", "quantity": "2", "unit": "tbsp"},
+        {"name": "onions", "ingredient": "Onion", "quantity": "2", "note": "chopped"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "4", "unit": "clove", "note": "crushed"},
+        {"name": "fresh ginger", "ingredient": "Ginger", "quantity": "1", "unit": "tbsp", "note": "grated"},
+        {"name": "water", "ingredient": "Water", "quantity": "200", "unit": "ml"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1.5", "unit": "tsp"},
+        {"name": "black pepper", "ingredient": "Black pepper", "quantity": "0.5", "unit": "tsp"},
+        {"name": "spinach", "ingredient": "Spinach", "quantity": "700", "unit": "g", "note": "in place of fāfā, the taro leaves, which must be boiled 45 minutes first"},
+        {"name": "coconut milk", "ingredient": "Coconut milk", "quantity": "400", "unit": "ml"},
+        {"name": "cornstarch", "ingredient": "Cornstarch", "quantity": "1", "unit": "tbsp"},
+        {"name": "lime", "ingredient": "Lime", "quantity": "1"}
+      ],
+      "steps": [
+        {"instruction": "Brown the chicken in the oil in a wide pot, in two batches. Take it out."},
+        {"instruction": "Cook the onions in the same pot until soft, then stir in the garlic and ginger for 1 minute.", "duration_seconds": 360},
+        {"instruction": "Put the chicken back with the water, salt and pepper, cover and simmer until it reads 74 °C in the center.", "duration_seconds": 1500},
+        {"instruction": "Meanwhile wilt the spinach in a dry pan, press out the water and chop it."},
+        {"instruction": "Stir the cornstarch into the coconut milk until smooth and pour it into the pot."},
+        {"instruction": "Add the spinach and simmer without a lid, stirring, until the sauce is thick.", "duration_seconds": 480},
+        {"instruction": "Squeeze in the lime juice and serve hot."}
+      ]
+    },
+    {
+      "title": "Poʻe, baked banana pudding with coconut cream",
+      "wikipedia": "Po'e",
+      "description": "Banana pulp set with starch, baked until springy, cut in cubes and covered with cold coconut cream. Papaya or pumpkin work the same way.",
+      "servings": 8,
+      "prep_minutes": 20,
+      "cook_minutes": 50,
+      "total_minutes": 250,
+      "difficulty": "easy",
+      "countries": ["PF", "CK"],
+      "terms": [{"kind": "specialty", "name": "Dessert"}],
+      "ingredients": [
+        {"name": "very ripe bananas", "ingredient": "Banana", "quantity": "1", "unit": "kg", "note": "weighed after peeling"},
+        {"name": "tapioca starch", "ingredient": "Tapioca starch", "quantity": "150", "unit": "g", "note": "or cornstarch"},
+        {"name": "brown sugar", "ingredient": "Brown sugar", "quantity": "80", "unit": "g"},
+        {"name": "vanilla bean", "ingredient": "Vanilla", "quantity": "1", "note": "or 1 teaspoon of extract"},
+        {"name": "salt", "ingredient": "Salt", "text": "1 pinch"},
+        {"name": "butter", "ingredient": "Butter", "quantity": "20", "unit": "g", "note": "for the dish"},
+        {"name": "coconut cream", "ingredient": "Coconut cream", "quantity": "300", "unit": "ml", "note": "cold"}
+      ],
+      "steps": [
+        {"instruction": "Heat the oven to 180 °C and butter a 20 cm square dish."},
+        {"instruction": "Mash the bananas until completely smooth, or blend them."},
+        {"instruction": "Stir in the tapioca starch, brown sugar, seeds of the vanilla bean and salt until there are no lumps. Pour into the dish."},
+        {"instruction": "Bake until the top is brown and the center is firm and clear, not floury.", "duration_seconds": 3000},
+        {"instruction": "Let it cool and then chill in the fridge until it cuts cleanly.", "duration_seconds": 10800},
+        {"instruction": "Cut into cubes, put them in a bowl and pour the cold coconut cream over them."}
+      ]
+    }
+  ]
+}

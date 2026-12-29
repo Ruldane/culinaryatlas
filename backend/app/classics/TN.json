@@ -1,0 +1,145 @@
+{
+  "country": "TN",
+  "imports": [],
+  "recipes": [
+    {
+      "title": "Brik with egg and tuna",
+      "wikipedia": "Brik",
+      "description": "A paper-thin pastry folded over tuna, capers and a whole egg, fried until it shatters. Eat it with your fingers, corner first. Fill and fry one at a time, because the sheet softens quickly.",
+      "servings": 4,
+      "prep_minutes": 20,
+      "cook_minutes": 20,
+      "total_minutes": 40,
+      "difficulty": "medium",
+      "countries": ["TN"],
+      "terms": [{"kind": "specialty", "name": "Fritter"}],
+      "ingredients": [
+        {"name": "tuna in oil", "ingredient": "Tuna", "quantity": "1", "unit": "can", "note": "about 160 g, drained"},
+        {"name": "small onion", "ingredient": "Onion", "quantity": "1", "note": "very finely chopped"},
+        {"name": "parsley", "ingredient": "Parsley", "quantity": "0.5", "unit": "bunch", "note": "chopped"},
+        {"name": "capers", "ingredient": "Capers", "quantity": "1", "unit": "tbsp", "note": "rinsed"},
+        {"name": "harissa", "ingredient": "Harissa", "quantity": "1", "unit": "tsp"},
+        {"name": "ground black pepper", "ingredient": "Black pepper", "quantity": "0.25", "unit": "tsp"},
+        {"name": "brik sheets (malsouka)", "ingredient": "Brik pastry", "quantity": "4", "note": "or large spring roll wrappers"},
+        {"name": "eggs", "ingredient": "Egg", "quantity": "4"},
+        {"name": "neutral oil", "ingredient": "Vegetable oil", "quantity": "500", "unit": "ml", "note": "for frying"},
+        {"name": "lemon", "ingredient": "Lemon", "quantity": "1", "note": "in wedges"}
+      ],
+      "steps": [
+        {"instruction": "Flake the tuna and mix it with the onion, parsley, capers, harissa and pepper. The capers bring enough salt."},
+        {"instruction": "Heat 2 cm of oil in a wide pan to 170 °C. A crumb of pastry must sizzle at once."},
+        {"instruction": "Lay a brik sheet on a flat plate. Make a ring with a quarter of the tuna on one half of the sheet, and break an egg into the ring."},
+        {"instruction": "Fold the sheet over the egg and press the edges together. Slide it from the plate into the oil straight away."},
+        {"instruction": "Fry until golden, about 2 minutes a side, while you spoon hot oil over the top. The white must be set. For children, pregnant women and frail people, fry until the yolk is firm too.", "duration_seconds": 240},
+        {"instruction": "Drain on paper and repeat with the other sheets. Serve at once with the lemon wedges."}
+      ]
+    },
+    {
+      "title": "Lablabi, chickpea soup over bread",
+      "wikipedia": "Lablabi",
+      "description": "A cheap and warming bowl: chickpeas in a broth full of garlic and cumin, poured over stale bread, with harissa and an egg. Everyone mixes and seasons their own bowl.",
+      "servings": 4,
+      "prep_minutes": 20,
+      "cook_minutes": 110,
+      "total_minutes": 850,
+      "difficulty": "easy",
+      "countries": ["TN"],
+      "terms": [{"kind": "specialty", "name": "Soup"}],
+      "ingredients": [
+        {"name": "dried chickpeas", "ingredient": "Chickpeas", "quantity": "400", "unit": "g"},
+        {"name": "water", "ingredient": "Water", "quantity": "2.2", "unit": "l", "note": "plus more for soaking"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "6", "unit": "clove", "note": "crushed"},
+        {"name": "ground cumin", "ingredient": "Cumin", "quantity": "1", "unit": "tbsp"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "2", "unit": "tsp"},
+        {"name": "harissa", "ingredient": "Harissa", "quantity": "2", "unit": "tbsp"},
+        {"name": "eggs", "ingredient": "Egg", "quantity": "4"},
+        {"name": "stale crusty bread", "ingredient": "Bread", "quantity": "300", "unit": "g", "note": "torn into pieces"},
+        {"name": "olive oil", "ingredient": "Olive oil", "quantity": "80", "unit": "ml"},
+        {"name": "lemons", "ingredient": "Lemon", "quantity": "2", "note": "juiced"},
+        {"name": "capers", "ingredient": "Capers", "quantity": "1", "unit": "tbsp", "note": "rinsed"}
+      ],
+      "steps": [
+        {"instruction": "Cover the chickpeas with plenty of cold water and soak them in the fridge overnight. Drain and rinse them.", "duration_seconds": 43200},
+        {"instruction": "Put the chickpeas in a pot with the fresh water. Boil hard for 10 minutes and skim the foam.", "duration_seconds": 600},
+        {"instruction": "Cover and simmer until the chickpeas crush easily between two fingers.", "duration_seconds": 4800},
+        {"instruction": "Add the garlic, cumin, salt and half of the harissa, and simmer until the broth smells of garlic but no longer stings.", "duration_seconds": 900},
+        {"instruction": "Meanwhile, boil the eggs for 9 minutes, cool them in cold water, peel and halve them.", "duration_seconds": 540},
+        {"instruction": "Divide the bread between 4 deep bowls. Ladle the chickpeas and plenty of boiling broth over it."},
+        {"instruction": "Finish each bowl with olive oil, lemon juice, capers, an egg and the rest of the harissa. Mix well before eating."}
+      ]
+    },
+    {
+      "title": "Slata mechouia, grilled pepper and tomato salad",
+      "wikipedia": "Mechouia salad",
+      "description": "Peppers, tomatoes, onion and garlic charred until soft, then chopped by hand with caraway and olive oil. Smoky and quite hot, it is best with warm bread. Let the vegetables drain, or it turns watery.",
+      "servings": 4,
+      "prep_minutes": 25,
+      "cook_minutes": 30,
+      "total_minutes": 75,
+      "difficulty": "easy",
+      "countries": ["TN"],
+      "terms": [{"kind": "specialty", "name": "Salad"}],
+      "ingredients": [
+        {"name": "long green peppers", "ingredient": "Green pepper", "quantity": "6", "note": "mild or hot, as you like"},
+        {"name": "red bell pepper", "ingredient": "Bell pepper", "quantity": "1"},
+        {"name": "firm tomatoes", "ingredient": "Tomato", "quantity": "5"},
+        {"name": "onion", "ingredient": "Onion", "quantity": "1", "note": "unpeeled, halved"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "5", "unit": "clove", "note": "unpeeled"},
+        {"name": "ground caraway", "ingredient": "Caraway", "quantity": "1", "unit": "tsp"},
+        {"name": "ground coriander", "ingredient": "Coriander seed", "quantity": "0.5", "unit": "tsp"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1", "unit": "tsp"},
+        {"name": "lemon", "ingredient": "Lemon", "quantity": "1", "note": "juiced"},
+        {"name": "olive oil", "ingredient": "Olive oil", "quantity": "4", "unit": "tbsp"},
+        {"name": "eggs", "ingredient": "Egg", "quantity": "2"},
+        {"name": "tuna in oil", "ingredient": "Tuna", "quantity": "1", "unit": "can", "note": "about 160 g, drained"},
+        {"name": "black olives", "ingredient": "Olives", "quantity": "50", "unit": "g"}
+      ],
+      "steps": [
+        {"instruction": "Heat the oven grill to its maximum. Spread the green peppers, bell pepper, tomatoes, onion and garlic on a tray."},
+        {"instruction": "Grill them close to the heat and turn them often, until the skins are black in places and the flesh is soft. Take out the garlic and the tomatoes first.", "duration_seconds": 1500},
+        {"instruction": "Put the peppers in a covered bowl for 15 minutes, so that the skins loosen.", "duration_seconds": 900},
+        {"instruction": "Boil the eggs for 10 minutes, cool them in cold water, peel them and cut them into quarters.", "duration_seconds": 600},
+        {"instruction": "Peel all the vegetables and remove the seeds. Chop them together with a knife, not a machine, and drain them in a sieve for 10 minutes.", "duration_seconds": 600},
+        {"instruction": "Season with the caraway, coriander, salt, lemon juice and half of the olive oil."},
+        {"instruction": "Spread the salad on a plate. Top it with the tuna, eggs, olives and the rest of the oil."}
+      ]
+    },
+    {
+      "title": "Makroudh, semolina and date pastries",
+      "wikipedia": "Makroudh",
+      "description": "Diamonds of semolina pastry filled with dates and dipped in honey syrup, the great sweet of Kairouan. These are baked instead of fried. Do not knead the semolina: just press it together.",
+      "servings": 15,
+      "prep_minutes": 50,
+      "cook_minutes": 30,
+      "total_minutes": 170,
+      "difficulty": "medium",
+      "countries": ["TN", "DZ", "LY", "MA"],
+      "terms": [{"kind": "region", "name": "Kairouan", "country": "TN"}, {"kind": "specialty", "name": "Pastry"}, {"kind": "specialty", "name": "Dessert"}],
+      "ingredients": [
+        {"name": "medium semolina", "ingredient": "Semolina", "quantity": "500", "unit": "g", "section": "For the dough"},
+        {"name": "olive oil", "ingredient": "Olive oil", "quantity": "150", "unit": "ml", "note": "warmed, plus a little for the tray", "section": "For the dough"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "0.5", "unit": "tsp", "section": "For the dough"},
+        {"name": "baking soda", "ingredient": "Baking soda", "quantity": "0.25", "unit": "tsp", "section": "For the dough"},
+        {"name": "water", "ingredient": "Water", "quantity": "180", "unit": "ml", "note": "warm", "section": "For the dough"},
+        {"name": "soft pitted dates", "ingredient": "Dates", "quantity": "350", "unit": "g", "note": "or date paste", "section": "For the filling"},
+        {"name": "ground cinnamon", "ingredient": "Cinnamon", "quantity": "1", "unit": "tsp", "section": "For the filling"},
+        {"name": "orange", "ingredient": "Orange", "quantity": "1", "note": "zest only", "section": "For the filling"},
+        {"name": "olive oil", "ingredient": "Olive oil", "quantity": "1", "unit": "tbsp", "section": "For the filling"},
+        {"name": "honey", "ingredient": "Honey", "quantity": "300", "unit": "g", "section": "For the syrup"},
+        {"name": "water", "ingredient": "Water", "quantity": "120", "unit": "ml", "section": "For the syrup"},
+        {"name": "orange blossom water", "ingredient": "Orange blossom water", "quantity": "1", "unit": "tbsp", "section": "For the syrup"},
+        {"name": "sesame seeds", "ingredient": "Sesame", "quantity": "2", "unit": "tbsp", "note": "toasted", "section": "For the syrup"}
+      ],
+      "steps": [
+        {"instruction": "Rub the semolina, salt and warm olive oil together until every grain is coated. Cover and let it rest.", "duration_seconds": 3600},
+        {"instruction": "Mash the dates with the cinnamon, orange zest and olive oil into a smooth paste. If the dates are hard, steam them for 5 minutes first. Roll the paste into ropes as thick as a finger."},
+        {"instruction": "Dissolve the baking soda in the warm water. Sprinkle it over the semolina and press the dough together, without kneading. Let it rest.", "duration_seconds": 900},
+        {"instruction": "Shape the dough into long logs and press a deep groove along each one. Lay a date rope inside, close the dough over it and flatten the log a little."},
+        {"instruction": "Mark the top with a fork and cut into diamonds, 4 cm wide. Set them on an oiled tray."},
+        {"instruction": "Bake at 200 °C until golden brown.", "duration_seconds": 1800},
+        {"instruction": "Warm the honey with the water and the orange blossom water until thin. Do not let it boil."},
+        {"instruction": "Turn the hot pastries in the warm syrup for 1 minute on each side. Drain them, sprinkle with the sesame seeds and let them cool.", "duration_seconds": 120}
+      ]
+    }
+  ]
+}

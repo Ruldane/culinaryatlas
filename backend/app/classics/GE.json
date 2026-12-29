@@ -1,0 +1,140 @@
+{
+  "country": "GE",
+  "imports": [],
+  "recipes": [
+    {
+      "title": "Adjaruli khachapuri, cheese bread boat with egg",
+      "wikipedia": "Khachapuri",
+      "description": "A boat of soft bread full of melted cheese, with an egg and butter stirred in at the table. Tear off the crust and dip it in the middle.",
+      "servings": 4,
+      "prep_minutes": 35,
+      "cook_minutes": 20,
+      "total_minutes": 130,
+      "difficulty": "medium",
+      "countries": ["GE"],
+      "terms": [{"kind": "region", "name": "Adjara", "country": "GE"}, {"kind": "specialty", "name": "Bread"}],
+      "ingredients": [
+        {"name": "strong white flour", "ingredient": "Wheat flour", "quantity": "500", "unit": "g", "section": "For the dough"},
+        {"name": "instant yeast", "ingredient": "Yeast", "quantity": "7", "unit": "g", "section": "For the dough"},
+        {"name": "sugar", "ingredient": "Sugar", "quantity": "1", "unit": "tsp", "section": "For the dough"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1", "unit": "tsp", "section": "For the dough"},
+        {"name": "warm milk", "ingredient": "Milk", "quantity": "150", "unit": "ml", "section": "For the dough"},
+        {"name": "warm water", "ingredient": "Water", "quantity": "170", "unit": "ml", "section": "For the dough"},
+        {"name": "sunflower oil", "ingredient": "Sunflower oil", "quantity": "2", "unit": "tbsp", "section": "For the dough"},
+        {"name": "low-moisture mozzarella", "ingredient": "Mozzarella", "quantity": "400", "unit": "g", "note": "grated, in place of sulguni", "section": "For the filling"},
+        {"name": "feta", "ingredient": "Feta cheese", "quantity": "250", "unit": "g", "note": "crumbled, in place of imeruli cheese", "section": "For the filling"},
+        {"name": "eggs", "ingredient": "Egg", "quantity": "5", "section": "For the filling"},
+        {"name": "butter", "ingredient": "Butter", "quantity": "60", "unit": "g", "note": "in 4 slices", "section": "For the filling"}
+      ],
+      "steps": [
+        {"instruction": "Mix the flour, yeast, sugar and salt. Add the warm milk, warm water and sunflower oil and knead for 10 minutes. Let the dough rise until doubled.", "duration_seconds": 4500},
+        {"instruction": "Heat the oven with a tray in it to 240 °C."},
+        {"instruction": "Mix the mozzarella and feta with one of the eggs."},
+        {"instruction": "Divide the dough in 4 and roll each piece to a 25 cm oval on baking paper. Roll the long edges inward and twist the ends into points."},
+        {"instruction": "Fill the boats with the cheese. Slide them on their paper onto the hot tray and bake until the crust is golden.", "duration_seconds": 780},
+        {"instruction": "Make a hollow in the cheese of each boat, break in one egg and bake until the white is set, or longer if you want a firm yolk.", "duration_seconds": 240},
+        {"instruction": "Put a slice of butter on each one and serve at once. Stir the egg and butter into the hot cheese as you eat."}
+      ]
+    },
+    {
+      "title": "Khinkali, twisted soup dumplings",
+      "wikipedia": "Khinkali",
+      "description": "Big pleated dumplings with spiced meat and a sip of broth inside. Hold them by the knot, bite, drink the juice first, and leave the knot.",
+      "servings": 5,
+      "prep_minutes": 75,
+      "cook_minutes": 12,
+      "total_minutes": 125,
+      "difficulty": "hard",
+      "countries": ["GE"],
+      "terms": [{"kind": "specialty", "name": "Dumpling"}],
+      "ingredients": [
+        {"name": "plain flour", "ingredient": "Wheat flour", "quantity": "600", "unit": "g", "section": "For the dough"},
+        {"name": "cold water", "ingredient": "Water", "quantity": "280", "unit": "ml", "section": "For the dough"},
+        {"name": "salt for the dough", "ingredient": "Salt", "quantity": "1", "unit": "tsp", "section": "For the dough"},
+        {"name": "ground beef", "ingredient": "Beef", "quantity": "350", "unit": "g", "section": "For the filling"},
+        {"name": "ground pork", "ingredient": "Pork", "quantity": "250", "unit": "g", "section": "For the filling"},
+        {"name": "onion", "ingredient": "Onion", "quantity": "1", "note": "grated", "section": "For the filling"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "2", "unit": "clove", "note": "crushed", "section": "For the filling"},
+        {"name": "cilantro", "ingredient": "Cilantro", "quantity": "3", "unit": "tbsp", "note": "finely chopped", "section": "For the filling"},
+        {"name": "ground caraway", "ingredient": "Caraway", "quantity": "0.5", "unit": "tsp", "section": "For the filling"},
+        {"name": "chili flakes", "ingredient": "Chili", "quantity": "0.5", "unit": "tsp", "section": "For the filling"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1.5", "unit": "tsp", "section": "For the filling"},
+        {"name": "beef stock", "ingredient": "Beef stock", "quantity": "220", "unit": "ml", "note": "cold", "section": "For the filling"},
+        {"name": "black pepper", "ingredient": "Black pepper", "quantity": "1", "unit": "tsp", "note": "coarse, to serve", "section": "For the filling"}
+      ],
+      "steps": [
+        {"instruction": "Mix the flour, cold water and the salt for the dough. Knead for 10 minutes to a firm dough, wrap it and let it rest.", "duration_seconds": 2400},
+        {"instruction": "Mix the ground beef and pork with the onion, garlic, cilantro, caraway, chili flakes and salt."},
+        {"instruction": "Stir in the cold stock little by little until the meat takes it all and looks loose. Keep it in the fridge."},
+        {"instruction": "Roll the dough to 1 cm, cut 25 circles of 5 cm, then roll each one to a thin 13 cm circle."},
+        {"instruction": "Put a tablespoon of filling in the middle. Gather the edge in small pleats, press them together and twist to a knot."},
+        {"instruction": "Lower the dumplings into a wide pot of boiling salted water, one by one, and stir once gently."},
+        {"instruction": "Boil until they have floated for some minutes and the filling is 71 °C in the center.", "duration_seconds": 660},
+        {"instruction": "Lift them out, sprinkle with the black pepper and serve at once."}
+      ]
+    },
+    {
+      "title": "Lobio, bean stew with walnuts and cilantro",
+      "wikipedia": "Lobio",
+      "description": "Thick red beans with fried onion, walnuts, garlic and plenty of cilantro, eaten with cornbread and pickles. A little vinegar at the end lifts it.",
+      "servings": 4,
+      "prep_minutes": 20,
+      "cook_minutes": 105,
+      "total_minutes": 605,
+      "difficulty": "easy",
+      "countries": ["GE"],
+      "terms": [{"kind": "specialty", "name": "Stew"}],
+      "ingredients": [
+        {"name": "dried red kidney beans", "ingredient": "Kidney beans", "quantity": "400", "unit": "g"},
+        {"name": "water", "ingredient": "Water", "quantity": "1.5", "unit": "l"},
+        {"name": "bay leaves", "ingredient": "Bay leaf", "quantity": "2"},
+        {"name": "sunflower oil", "ingredient": "Sunflower oil", "quantity": "4", "unit": "tbsp"},
+        {"name": "onions", "ingredient": "Onion", "quantity": "2", "note": "finely chopped"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "3", "unit": "clove", "note": "crushed"},
+        {"name": "walnuts", "ingredient": "Walnut", "quantity": "80", "unit": "g", "note": "finely ground"},
+        {"name": "ground coriander", "ingredient": "Coriander seed", "quantity": "1.5", "unit": "tsp"},
+        {"name": "ground fenugreek", "ingredient": "Fenugreek", "quantity": "0.5", "unit": "tsp", "note": "blue fenugreek if you can find it"},
+        {"name": "chili flakes", "ingredient": "Chili", "quantity": "0.5", "unit": "tsp"},
+        {"name": "cilantro", "ingredient": "Cilantro", "quantity": "1", "unit": "bunch", "note": "chopped"},
+        {"name": "red wine vinegar", "ingredient": "Vinegar", "quantity": "2", "unit": "tbsp"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1.5", "unit": "tsp"}
+      ],
+      "steps": [
+        {"instruction": "Soak the beans overnight in plenty of cold water in the fridge, then drain and rinse them.", "duration_seconds": 28800},
+        {"instruction": "Cover the beans with fresh water and boil them hard for 10 minutes. This makes them safe. Drain.", "duration_seconds": 600},
+        {"instruction": "Cover them with the 1.5 liters of water, add the bay leaves and simmer until very soft.", "duration_seconds": 4500},
+        {"instruction": "Cook the onions slowly in the sunflower oil until golden.", "duration_seconds": 720},
+        {"instruction": "Stir in the garlic, coriander, fenugreek, chili flakes and walnuts and cook for 1 minute."},
+        {"instruction": "Remove the bay leaves. Mash a third of the beans in the pot, add the onion mixture and salt and simmer until thick.", "duration_seconds": 600},
+        {"instruction": "Take off the heat, stir in the vinegar and cilantro and rest for 5 minutes before serving."}
+      ]
+    },
+    {
+      "title": "Gozinaki, walnut and honey brittle",
+      "wikipedia": "Gozinaki",
+      "description": "Toasted walnuts bound with boiled honey, rolled thin and cut into diamonds for New Year. Only honey and a little sugar hold it together.",
+      "servings": 20,
+      "prep_minutes": 20,
+      "cook_minutes": 20,
+      "total_minutes": 100,
+      "difficulty": "medium",
+      "countries": ["GE"],
+      "terms": [{"kind": "specialty", "name": "Dessert"}],
+      "ingredients": [
+        {"name": "walnuts", "ingredient": "Walnut", "quantity": "400", "unit": "g"},
+        {"name": "honey", "ingredient": "Honey", "quantity": "300", "unit": "g"},
+        {"name": "sugar", "ingredient": "Sugar", "quantity": "50", "unit": "g"},
+        {"name": "sunflower oil", "ingredient": "Sunflower oil", "quantity": "1", "unit": "tsp", "note": "for the board"}
+      ],
+      "steps": [
+        {"instruction": "Toast the walnuts in the oven at 170 °C until fragrant, rub off the loose skins and chop them to the size of peas.", "duration_seconds": 600},
+        {"instruction": "Bring the honey to a boil in a wide pan over low heat. Take it off, let it settle and boil it once more."},
+        {"instruction": "Stir in the sugar and boil until a drop holds its shape in cold water, at about 125 °C.", "duration_seconds": 360},
+        {"instruction": "Add the walnuts and stir over low heat until the mixture is thick and amber.", "duration_seconds": 300},
+        {"instruction": "Oil a wooden board and a rolling pin with the sunflower oil. Pour out the hot mixture. Do not touch it, because it burns."},
+        {"instruction": "Roll it out to 7 mm. Cut it into diamonds with an oiled knife while it is still warm."},
+        {"instruction": "Let the pieces cool until hard, and keep them between sheets of baking paper.", "duration_seconds": 3600}
+      ]
+    }
+  ]
+}

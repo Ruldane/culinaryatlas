@@ -1,0 +1,81 @@
+{
+  "country": "CC",
+  "imports": [],
+  "recipes": [
+    {
+      "title": "Opor ayam, chicken in mild coconut sauce",
+      "wikipedia": "Cuisine of the Cocos (Keeling) Islands",
+      "pictured": false,
+      "description": "Chicken in a pale, fragrant sauce of coconut milk without chili, a festive dish of the Malay kitchen that the islanders share. Do not let the coconut milk boil hard, or it splits.",
+      "servings": 5,
+      "prep_minutes": 25,
+      "cook_minutes": 55,
+      "total_minutes": 80,
+      "difficulty": "medium",
+      "countries": ["CC", "ID", "MY"],
+      "terms": [{"kind": "specialty", "name": "Curry"}],
+      "ingredients": [
+        {"name": "bone-in chicken pieces", "ingredient": "Chicken", "quantity": "1.3", "unit": "kg"},
+        {"name": "vegetable oil", "ingredient": "Vegetable oil", "quantity": "3", "unit": "tbsp"},
+        {"name": "stalks of lemongrass", "ingredient": "Lemongrass", "quantity": "2", "note": "bruised"},
+        {"name": "makrut lime leaves", "ingredient": "Makrut lime leaf", "quantity": "4", "note": "or strips of lime zest"},
+        {"name": "cinnamon stick", "ingredient": "Cinnamon", "quantity": "1"},
+        {"name": "water", "ingredient": "Water", "quantity": "300", "unit": "ml"},
+        {"name": "coconut milk", "ingredient": "Coconut milk", "quantity": "500", "unit": "ml"},
+        {"name": "palm sugar", "ingredient": "Palm sugar", "quantity": "1", "unit": "tbsp", "note": "or brown sugar"},
+        {"name": "tamarind paste", "ingredient": "Tamarind", "quantity": "1", "unit": "tbsp"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1.5", "unit": "tsp"},
+        {"name": "fried shallots", "ingredient": "Shallot", "quantity": "3", "unit": "tbsp", "note": "bought ready"},
+        {"name": "jasmine rice", "ingredient": "Rice", "quantity": "375", "unit": "g", "note": "cooked, to serve"},
+        {"name": "shallots", "ingredient": "Shallot", "quantity": "8", "section": "For the spice paste"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "5", "unit": "clove", "section": "For the spice paste"},
+        {"name": "galangal", "ingredient": "Galangal", "quantity": "25", "unit": "g", "note": "or ginger", "section": "For the spice paste"},
+        {"name": "candlenuts", "ingredient": "Candlenut", "quantity": "5", "note": "or macadamia nuts", "section": "For the spice paste"},
+        {"name": "ground coriander", "ingredient": "Coriander seed", "quantity": "1", "unit": "tbsp", "section": "For the spice paste"},
+        {"name": "ground cumin", "ingredient": "Cumin", "quantity": "1", "unit": "tsp", "section": "For the spice paste"},
+        {"name": "ground white pepper", "ingredient": "White pepper", "quantity": "0.5", "unit": "tsp", "section": "For the spice paste"}
+      ],
+      "steps": [
+        {"instruction": "Blend the shallots, garlic, galangal, candlenuts, coriander, cumin and white pepper with a little water to a smooth paste."},
+        {"instruction": "Fry the paste in the oil over low heat, stirring, until it smells sweet but is still pale. Add the lemongrass, lime leaves and cinnamon.", "duration_seconds": 360},
+        {"instruction": "Add the chicken and turn it until it is coated and white outside.", "duration_seconds": 300},
+        {"instruction": "Pour in the water, cover and simmer.", "duration_seconds": 1080},
+        {"instruction": "Add the coconut milk, palm sugar, tamarind and salt. Simmer gently without a lid, stirring often, until the sauce is creamy and the chicken is 74 °C in the center.", "duration_seconds": 1320},
+        {"instruction": "Take out the lemongrass, lime leaves and cinnamon. Scatter the fried shallots on top and serve with rice."}
+      ]
+    },
+    {
+      "title": "Dadar gulung, green pancakes rolled around coconut",
+      "wikipedia": "Cuisine of the Cocos (Keeling) Islands",
+      "pictured": false,
+      "description": "Soft pancakes, green from pandan, rolled around coconut cooked in palm sugar until dark and sticky. Coconut is the great ingredient of these islands. Let the filling cool before you roll.",
+      "servings": 6,
+      "prep_minutes": 25,
+      "cook_minutes": 30,
+      "total_minutes": 75,
+      "difficulty": "easy",
+      "countries": ["CC", "ID", "MY", "BN"],
+      "terms": [{"kind": "specialty", "name": "Dessert"}],
+      "ingredients": [
+        {"name": "plain flour", "ingredient": "Wheat flour", "quantity": "150", "unit": "g"},
+        {"name": "egg", "ingredient": "Egg", "quantity": "1"},
+        {"name": "coconut milk", "ingredient": "Coconut milk", "quantity": "350", "unit": "ml"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "0.25", "unit": "tsp"},
+        {"name": "pandan extract", "ingredient": "Pandan", "quantity": "1", "unit": "tsp", "note": "or vanilla and a drop of green coloring"},
+        {"name": "vegetable oil", "ingredient": "Vegetable oil", "quantity": "1", "unit": "tbsp"},
+        {"name": "palm sugar", "ingredient": "Palm sugar", "quantity": "130", "unit": "g", "note": "chopped, or dark brown sugar", "section": "For the filling"},
+        {"name": "water", "ingredient": "Water", "quantity": "120", "unit": "ml", "section": "For the filling"},
+        {"name": "grated coconut", "ingredient": "Coconut", "quantity": "200", "unit": "g", "note": "fresh or frozen, or 130 g desiccated coconut soaked in 80 ml of hot water", "section": "For the filling"},
+        {"name": "pinch of salt for the filling", "ingredient": "Salt", "quantity": "1", "section": "For the filling"}
+      ],
+      "steps": [
+        {"instruction": "Melt the palm sugar in the water with the pinch of salt. Add the grated coconut and stir over medium heat until sticky and nearly dry. Let it cool.", "duration_seconds": 600},
+        {"instruction": "Whisk the flour, egg, coconut milk, salt and pandan extract to a smooth, thin batter and let it stand.", "duration_seconds": 900},
+        {"instruction": "Heat a 20 cm pan over medium-low heat and wipe it with a little of the oil."},
+        {"instruction": "Pour in a small ladle of batter and swirl it. Cook until the top is dry, without letting it brown, and turn it out. Make 12 pancakes.", "duration_seconds": 1080},
+        {"instruction": "Put 1.5 tablespoons of coconut on each pancake, fold in the sides and roll it up like a small parcel."},
+        {"instruction": "Eat them the same day, and keep them in the fridge if they have to wait."}
+      ]
+    }
+  ]
+}

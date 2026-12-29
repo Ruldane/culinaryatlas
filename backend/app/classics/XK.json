@@ -1,0 +1,107 @@
+{
+  "country": "XK",
+  "imports": [],
+  "recipes": [
+    {
+      "title": "Flija, layered batter pie with cream",
+      "wikipedia": "Flia",
+      "description": "Dozens of thin batter layers with cream between them, usually baked under a hot metal lid by the fire. This version uses the oven grill, one layer at a time.",
+      "servings": 8,
+      "prep_minutes": 20,
+      "cook_minutes": 90,
+      "total_minutes": 130,
+      "difficulty": "hard",
+      "countries": ["XK", "AL"],
+      "terms": [{"kind": "specialty", "name": "Pie"}],
+      "ingredients": [
+        {"name": "plain flour", "ingredient": "Wheat flour", "quantity": "600", "unit": "g"},
+        {"name": "water", "ingredient": "Water", "quantity": "1.1", "unit": "l"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "2", "unit": "tsp"},
+        {"name": "kajmak", "ingredient": "Kaymak", "quantity": "500", "unit": "g", "note": "or thick sour cream"},
+        {"name": "melted butter", "ingredient": "Butter", "quantity": "120", "unit": "g"},
+        {"name": "plain yogurt", "ingredient": "Yogurt", "quantity": "100", "unit": "g"},
+        {"name": "honey", "ingredient": "Honey", "quantity": "80", "unit": "g", "note": "to serve"}
+      ],
+      "steps": [
+        {"instruction": "Whisk the flour, water and salt to a smooth, thin batter. Let it rest.", "duration_seconds": 1200},
+        {"instruction": "Stir the kajmak, melted butter and yogurt until they are smooth and easy to brush."},
+        {"instruction": "Heat the oven grill to about 230 °C. Butter a round 30 cm metal pan and set the rack in the upper third."},
+        {"instruction": "Pour thin stripes of batter in the pan like the rays of a sun, with gaps between them. Grill until dry, with brown spots.", "duration_seconds": 180},
+        {"instruction": "Brush lightly with the cream mixture. Pour batter in the gaps, grill again and brush again."},
+        {"instruction": "Go on in this way, always filling the gaps of the layer below, until the batter is used up. The pie will be about 4 cm high.", "duration_seconds": 4800},
+        {"instruction": "Brush the top with the last of the cream. Cover with a cloth and rest, so that the layers soften.", "duration_seconds": 600},
+        {"instruction": "Cut or tear into pieces and serve warm with the honey."}
+      ]
+    },
+    {
+      "title": "Tavë Prizreni, lamb and vegetable casserole",
+      "wikipedia": "Kosovan cuisine", "pictured": false,
+      "description": "A summer casserole from Prizren with lamb, eggplant, okra, peppers and tomatoes. Keep the okra whole, so that the sauce stays clear.",
+      "servings": 6,
+      "prep_minutes": 30,
+      "cook_minutes": 130,
+      "total_minutes": 160,
+      "difficulty": "easy",
+      "countries": ["XK", "AL"],
+      "terms": [{"kind": "region", "name": "Prizren", "country": "XK"}, {"kind": "specialty", "name": "Stew"}],
+      "ingredients": [
+        {"name": "lamb shoulder", "ingredient": "Lamb", "quantity": "900", "unit": "g", "note": "in 4 cm cubes"},
+        {"name": "sunflower oil", "ingredient": "Sunflower oil", "quantity": "4", "unit": "tbsp"},
+        {"name": "onions", "ingredient": "Onion", "quantity": "2", "note": "sliced"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "4", "unit": "clove", "note": "sliced"},
+        {"name": "eggplants", "ingredient": "Eggplant", "quantity": "2", "note": "in 3 cm cubes"},
+        {"name": "green peppers", "ingredient": "Bell pepper", "quantity": "3", "note": "in strips"},
+        {"name": "small okra", "ingredient": "Okra", "quantity": "250", "unit": "g", "note": "whole, stem ends trimmed"},
+        {"name": "ripe tomatoes", "ingredient": "Tomato", "quantity": "600", "unit": "g", "note": "sliced"},
+        {"name": "water", "ingredient": "Water", "quantity": "300", "unit": "ml"},
+        {"name": "sweet paprika", "ingredient": "Paprika", "quantity": "1", "unit": "tbsp"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "2", "unit": "tsp"},
+        {"name": "black pepper", "ingredient": "Black pepper", "quantity": "0.5", "unit": "tsp"},
+        {"name": "parsley", "ingredient": "Parsley", "quantity": "2", "unit": "tbsp", "note": "chopped"}
+      ],
+      "steps": [
+        {"instruction": "Season the lamb with half of the salt and the black pepper. Brown it in half of the sunflower oil in two batches."},
+        {"instruction": "Cook the onions in the same pot until soft. Stir in the garlic and paprika, return the lamb and add the water. Cover and simmer.", "duration_seconds": 3600},
+        {"instruction": "Heat the oven to 190 °C. Fry the eggplants and green peppers in the rest of the oil until lightly brown."},
+        {"instruction": "Spread the lamb with its liquid in a large clay or oven dish. Lay the eggplants, peppers and okra around and over it."},
+        {"instruction": "Season with the rest of the salt and cover with the tomatoes."},
+        {"instruction": "Bake until the lamb is very tender, the vegetables are soft and the tomatoes are brown at the edges.", "duration_seconds": 3000},
+        {"instruction": "Rest for 10 minutes, sprinkle with the parsley and serve with bread.", "duration_seconds": 600}
+      ]
+    },
+    {
+      "title": "Trileçe, milk-soaked sponge with caramel",
+      "wikipedia": "Trileçe",
+      "description": "A light sponge that drinks three kinds of milk, under a thin layer of caramel. Pour the cold milk over the warm cake, and wait until the next day if you can.",
+      "servings": 12,
+      "prep_minutes": 35,
+      "cook_minutes": 40,
+      "total_minutes": 315,
+      "difficulty": "medium",
+      "countries": ["XK", "AL", "TR", "MK", "BA", "RS"],
+      "terms": [{"kind": "specialty", "name": "Dessert"}],
+      "ingredients": [
+        {"name": "eggs", "ingredient": "Egg", "quantity": "5", "section": "For the sponge"},
+        {"name": "sugar", "ingredient": "Sugar", "quantity": "150", "unit": "g", "section": "For the sponge"},
+        {"name": "plain flour", "ingredient": "Wheat flour", "quantity": "150", "unit": "g", "section": "For the sponge"},
+        {"name": "baking powder", "ingredient": "Baking powder", "quantity": "1.5", "unit": "tsp", "section": "For the sponge"},
+        {"name": "whole milk", "ingredient": "Milk", "quantity": "400", "unit": "ml", "section": "For the milk"},
+        {"name": "evaporated milk", "ingredient": "Evaporated milk", "quantity": "400", "unit": "ml", "section": "For the milk"},
+        {"name": "sweetened condensed milk", "ingredient": "Condensed milk", "quantity": "300", "unit": "g", "section": "For the milk"},
+        {"name": "sugar for the caramel", "ingredient": "Sugar", "quantity": "150", "unit": "g", "section": "For the caramel"},
+        {"name": "cream", "ingredient": "Cream", "quantity": "200", "unit": "ml", "note": "warm", "section": "For the caramel"},
+        {"name": "butter", "ingredient": "Butter", "quantity": "20", "unit": "g", "section": "For the caramel"}
+      ],
+      "steps": [
+        {"instruction": "Heat the oven to 175 °C and line a 23 x 33 cm deep pan with baking paper."},
+        {"instruction": "Beat the eggs with the sugar for 8 minutes, until pale and three times bigger. Fold in the flour and baking powder in three parts."},
+        {"instruction": "Bake until the sponge is golden and springs back.", "duration_seconds": 1500},
+        {"instruction": "Whisk the whole milk, evaporated milk and condensed milk together and keep them cold."},
+        {"instruction": "Prick the warm sponge all over with a fork and pour the milk over it slowly. Chill for at least 3 hours.", "duration_seconds": 10800},
+        {"instruction": "Melt the sugar for the caramel in a dry pan until amber. Take it off the heat and add the warm cream carefully, because it splashes. Stir in the butter and boil for 2 minutes."},
+        {"instruction": "Let the caramel cool until thick but still liquid, then spread it over the cold cake.", "duration_seconds": 1800},
+        {"instruction": "Chill again for 30 minutes and cut into squares. Keep in the fridge.", "duration_seconds": 1800}
+      ]
+    }
+  ]
+}

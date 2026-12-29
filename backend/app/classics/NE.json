@@ -1,0 +1,118 @@
+{
+  "country": "NE",
+  "imports": [],
+  "recipes": [
+    {
+      "title": "Dambou, couscous with moringa leaves",
+      "wikipedia": "Dambou",
+      "description": "Steamed grain tossed with green moringa leaves, onion and peanut oil, a dish of the Zarma and Songhai. It is good warm or cool, and spinach can replace the moringa.",
+      "servings": 4, "prep_minutes": 20, "cook_minutes": 35, "total_minutes": 55,
+      "difficulty": "easy",
+      "countries": ["NE", "BJ"],
+      "terms": [{"kind": "region", "name": "Southwestern Niger", "country": "NE"}, {"kind": "specialty", "name": "Salad"}],
+      "ingredients": [
+        {"name": "millet or wheat couscous", "ingredient": "Couscous", "quantity": "350", "unit": "g"},
+        {"name": "peanut oil", "ingredient": "Peanut oil", "quantity": "6", "unit": "tbsp"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1.5", "unit": "tsp"},
+        {"name": "fresh moringa leaves", "ingredient": "Moringa", "quantity": "200", "unit": "g", "note": "without stems; or young spinach, finely cut"},
+        {"name": "onions", "ingredient": "Onion", "quantity": "2", "note": "finely chopped"},
+        {"name": "vegetable stock cube", "ingredient": "Stock cube", "quantity": "1", "note": "crumbled"},
+        {"name": "ground chili", "ingredient": "Chili powder", "quantity": "0.5", "unit": "tsp"},
+        {"name": "unsalted roasted peanuts", "ingredient": "Peanut", "quantity": "60", "unit": "g", "note": "coarsely crushed"}
+      ],
+      "steps": [
+        {"instruction": "Mix the couscous with 1 tablespoon of the peanut oil and half of the salt. Sprinkle with 200 ml of water and rub it with your fingers until every grain is wet. Leave it for 10 minutes.", "duration_seconds": 600},
+        {"instruction": "Put the couscous in a steamer lined with a cloth, over boiling water, and steam it for 15 minutes.", "duration_seconds": 900},
+        {"instruction": "Tip it into a bowl, break up the lumps, sprinkle with 150 ml of water and mix in the moringa leaves."},
+        {"instruction": "Put everything back in the steamer for 12 to 15 minutes, until the grain is tender and the leaves are soft and dark.", "duration_seconds": 900},
+        {"instruction": "Meanwhile fry half of the onions in 2 tablespoons of the oil until golden. Take off the heat and stir in the stock cube and the ground chili."},
+        {"instruction": "Toss the hot couscous with the fried onions, the raw onions, the rest of the oil and salt and the crushed peanuts. Serve warm."}
+      ]
+    },
+    {
+      "title": "Tuwon shinkafa with pumpkin and peanut soup",
+      "wikipedia": "Tuwon shinkafa",
+      "description": "Soft balls of mashed rice with miyan taushe, a thick soup of pumpkin, lamb, peanuts and greens. Use short, sticky rice: long-grain rice does not hold together.",
+      "servings": 5, "prep_minutes": 25, "cook_minutes": 95, "total_minutes": 120,
+      "difficulty": "medium",
+      "countries": ["NE", "NG"],
+      "terms": [{"kind": "specialty", "name": "Rice"}, {"kind": "specialty", "name": "Soup"}],
+      "ingredients": [
+        {"name": "lamb shoulder", "ingredient": "Lamb", "quantity": "600", "unit": "g", "note": "boneless, in cubes", "section": "For the soup"},
+        {"name": "peanut oil", "ingredient": "Peanut oil", "quantity": "4", "unit": "tbsp", "section": "For the soup"},
+        {"name": "onions", "ingredient": "Onion", "quantity": "2", "note": "chopped", "section": "For the soup"},
+        {"name": "red bell peppers", "ingredient": "Bell pepper", "quantity": "2", "note": "blended", "section": "For the soup"},
+        {"name": "tomatoes", "ingredient": "Tomato", "quantity": "2", "note": "blended", "section": "For the soup"},
+        {"name": "hot chili", "ingredient": "Chili", "quantity": "1", "note": "whole", "section": "For the soup"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1.5", "unit": "tsp", "section": "For the soup"},
+        {"name": "pumpkin", "ingredient": "Pumpkin", "quantity": "700", "unit": "g", "note": "peeled, in cubes", "section": "For the soup"},
+        {"name": "unsweetened peanut butter", "ingredient": "Peanut butter", "quantity": "100", "unit": "g", "section": "For the soup"},
+        {"name": "spinach", "ingredient": "Spinach", "quantity": "200", "unit": "g", "note": "washed and chopped", "section": "For the soup"},
+        {"name": "short-grain white rice", "ingredient": "Rice", "quantity": "400", "unit": "g", "section": "For the rice"}
+      ],
+      "steps": [
+        {"instruction": "Heat the peanut oil in a pot and brown the lamb for 8 minutes. Add the onions and cook for 5 minutes.", "duration_seconds": 780},
+        {"instruction": "Add the peppers and tomatoes and cook for 10 minutes, until most of the water is gone. Pour in 1.2 liters of water, add the whole chili and salt, cover and simmer for 35 minutes.", "duration_seconds": 2700},
+        {"instruction": "Add the pumpkin and cook for 20 minutes, until it falls apart. Crush it in the pot with a spoon.", "duration_seconds": 1200},
+        {"instruction": "Meanwhile cook the rice in 1.2 liters of water on low heat, covered, for 25 minutes, until it is very soft and has taken up the water.", "duration_seconds": 1500},
+        {"instruction": "Beat the rice hard with a wooden spoon until it is a sticky mash. Cover it for 5 minutes, then shape it into 5 balls with wet hands or a wet bowl.", "duration_seconds": 300},
+        {"instruction": "Loosen the peanut butter with some hot soup and stir it into the pot. Simmer for 10 minutes, then add the spinach for the last 3 minutes. The lamb must be tender.", "duration_seconds": 600},
+        {"instruction": "Take out the chili. Put a rice ball in each bowl and pour the hot soup around it."}
+      ]
+    },
+    {
+      "title": "Kopto, moringa and peanut salad",
+      "wikipedia": "Cuisine of Niger", "pictured": false,
+      "description": "Boiled moringa leaves dressed with crushed peanuts, onion, tomato and lemon, a daily side dish. Boiling takes away the bitter edge of the leaves.",
+      "servings": 4, "prep_minutes": 20, "cook_minutes": 12, "total_minutes": 32,
+      "difficulty": "easy",
+      "countries": ["NE"],
+      "terms": [{"kind": "specialty", "name": "Salad"}],
+      "ingredients": [
+        {"name": "fresh moringa leaves", "ingredient": "Moringa", "quantity": "400", "unit": "g", "note": "without stems; or kale or spinach"},
+        {"name": "unsalted roasted peanuts", "ingredient": "Peanut", "quantity": "100", "unit": "g"},
+        {"name": "onion", "ingredient": "Onion", "quantity": "1", "note": "finely chopped"},
+        {"name": "tomatoes", "ingredient": "Tomato", "quantity": "2", "note": "diced"},
+        {"name": "cucumber", "ingredient": "Cucumber", "quantity": "0.5", "note": "diced"},
+        {"name": "lemon", "ingredient": "Lemon", "quantity": "1", "note": "juice only"},
+        {"name": "peanut oil", "ingredient": "Peanut oil", "quantity": "3", "unit": "tbsp"},
+        {"name": "ground chili", "ingredient": "Chili powder", "quantity": "0.25", "unit": "tsp"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "0.75", "unit": "tsp"}
+      ],
+      "steps": [
+        {"instruction": "Boil the moringa leaves in plenty of salted water, made with a third of the salt, for 10 to 12 minutes, until tender. Kale takes as long, spinach only 2 minutes.", "duration_seconds": 720},
+        {"instruction": "Drain the leaves, cool them under cold water and squeeze them firmly in your hands. Chop them roughly."},
+        {"instruction": "Pound or pulse the peanuts to coarse crumbs that begin to stick together."},
+        {"instruction": "Mix the lemon juice, peanut oil, ground chili and the rest of the salt in a large bowl."},
+        {"instruction": "Work the peanuts into the leaves with your fingers, then toss them in the bowl with the onion, tomatoes and cucumber. Serve at once, with rice or grilled meat."}
+      ]
+    },
+    {
+      "title": "Fura da nono, spiced millet balls in yogurt",
+      "wikipedia": "Fura (food)",
+      "description": "Millet dumplings with ginger and cloves, boiled, crushed and stirred into cold yogurt. Something between a drink and a meal, popular in the hot afternoon.",
+      "servings": 4, "prep_minutes": 25, "cook_minutes": 25, "total_minutes": 110,
+      "difficulty": "medium",
+      "countries": ["NE", "NG", "GH"],
+      "terms": [{"kind": "specialty", "name": "Dumpling"}, {"kind": "specialty", "name": "Porridge"}],
+      "ingredients": [
+        {"name": "fine millet flour", "ingredient": "Millet", "quantity": "250", "unit": "g"},
+        {"name": "ground ginger", "ingredient": "Ginger", "quantity": "1", "unit": "tsp"},
+        {"name": "ground cloves", "ingredient": "Cloves", "quantity": "0.25", "unit": "tsp"},
+        {"name": "black pepper", "ingredient": "Black pepper", "quantity": "0.25", "unit": "tsp"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "0.25", "unit": "tsp"},
+        {"name": "plain yogurt", "ingredient": "Yogurt", "quantity": "500", "unit": "g"},
+        {"name": "cold milk", "ingredient": "Milk", "quantity": "250", "unit": "ml"},
+        {"name": "sugar", "ingredient": "Sugar", "quantity": "3", "quantity_max": "4", "unit": "tbsp", "note": "to taste"}
+      ],
+      "steps": [
+        {"instruction": "Mix the millet flour, ginger, cloves, black pepper and salt. Pour in about 170 ml of boiling water, a little at a time, and stir until the flour comes together."},
+        {"instruction": "When it is cool enough to touch, knead it for 3 minutes to a firm dough and roll it into balls the size of a large walnut."},
+        {"instruction": "Drop the balls into a wide pan of boiling water and simmer for 20 to 25 minutes, until they float and one cut in half is the same color to the center.", "duration_seconds": 1500},
+        {"instruction": "Drain them. Crush them while warm in a mortar or a bowl with a few spoons of the cooking water, until you have a soft, sticky dough. Shape it into 4 balls and chill for 45 minutes.", "duration_seconds": 2700},
+        {"instruction": "Whisk the yogurt with the cold milk and the sugar."},
+        {"instruction": "Break a ball into crumbs in each bowl, pour the cold yogurt over it and stir. Serve at once."}
+      ]
+    }
+  ]
+}

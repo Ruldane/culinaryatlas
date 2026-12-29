@@ -1,0 +1,78 @@
+{
+  "country": "SD",
+  "imports": [
+    "Cookbook:Kisra (Sudanese Bread)",
+    "Cookbook:Asida (Sudanese Porridge)"
+  ],
+  "recipes": [
+    {
+      "title": "Mullah ahmar, red mince stew with okra",
+      "wikipedia": "Sudanese cuisine", "pictured": false,
+      "description": "A deep red sauce of slowly fried onions and minced beef, thickened with powdered okra. It is eaten by hand with asida or kisra. The browner the onions, the better the stew.",
+      "servings": 4,
+      "prep_minutes": 15,
+      "cook_minutes": 60,
+      "total_minutes": 75,
+      "difficulty": "easy",
+      "countries": ["SD"],
+      "terms": [{"kind": "specialty", "name": "Stew"}],
+      "ingredients": [
+        {"name": "neutral oil", "ingredient": "Vegetable oil", "quantity": "4", "unit": "tbsp"},
+        {"name": "onions", "ingredient": "Onion", "quantity": "4", "note": "finely chopped"},
+        {"name": "ground beef", "ingredient": "Beef", "quantity": "500", "unit": "g"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "4", "unit": "clove", "note": "crushed"},
+        {"name": "tomato paste", "ingredient": "Tomato paste", "quantity": "5", "unit": "tbsp"},
+        {"name": "ground coriander", "ingredient": "Coriander seed", "quantity": "1.5", "unit": "tsp"},
+        {"name": "ground black pepper", "ingredient": "Black pepper", "quantity": "0.5", "unit": "tsp"},
+        {"name": "chili powder", "ingredient": "Chili", "quantity": "0.5", "unit": "tsp"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1.5", "unit": "tsp"},
+        {"name": "water", "ingredient": "Water", "quantity": "900", "unit": "ml", "note": "hot"},
+        {"name": "dried okra powder", "ingredient": "Okra", "quantity": "2", "unit": "tbsp", "note": "called waika; or 200 g fresh okra, very finely chopped"}
+      ],
+      "steps": [
+        {"instruction": "Heat the oil in a heavy pot. Fry the onions over medium heat, stirring often, until they are evenly deep brown.", "duration_seconds": 1200},
+        {"instruction": "Raise the heat and add the ground beef. Break it up until no pink is left and it reads 71 °C in the center.", "duration_seconds": 480},
+        {"instruction": "Stir in the garlic, tomato paste, coriander, pepper, chili powder and salt. Fry until the oil turns red.", "duration_seconds": 240},
+        {"instruction": "Pour in the hot water, cover and simmer until the onions disappear into the sauce.", "duration_seconds": 1200},
+        {"instruction": "Sprinkle in the okra powder a little at a time while you whisk, so that no lumps form. Simmer until the sauce is glossy and falls from the spoon in a ribbon. Fresh okra needs 10 minutes more.", "duration_seconds": 300},
+        {"instruction": "Taste for salt and serve very hot."}
+      ]
+    },
+    {
+      "title": "Salata aswad, eggplant and peanut salad",
+      "wikipedia": "Sudanese cuisine", "pictured": false,
+      "description": "The \"black salad\" of Sudan: eggplant fried until dark, mashed with peanut butter, tomato and lemon. Creamy, nutty and a little hot, it is scooped up with bread. A spoon of yogurt makes it milder.",
+      "servings": 4,
+      "prep_minutes": 15,
+      "cook_minutes": 30,
+      "total_minutes": 75,
+      "difficulty": "easy",
+      "countries": ["SD"],
+      "terms": [{"kind": "specialty", "name": "Salad"}],
+      "ingredients": [
+        {"name": "large eggplants", "ingredient": "Eggplant", "quantity": "2", "note": "about 800 g, in 2 cm cubes"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1.5", "unit": "tsp"},
+        {"name": "neutral oil", "ingredient": "Vegetable oil", "quantity": "120", "unit": "ml"},
+        {"name": "onion", "ingredient": "Onion", "quantity": "1", "note": "finely chopped"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "3", "unit": "clove", "note": "crushed"},
+        {"name": "tomato paste", "ingredient": "Tomato paste", "quantity": "2", "unit": "tbsp"},
+        {"name": "green chili", "ingredient": "Chili", "quantity": "1", "note": "finely chopped"},
+        {"name": "ground coriander", "ingredient": "Coriander seed", "quantity": "1", "unit": "tsp"},
+        {"name": "ground cumin", "ingredient": "Cumin", "quantity": "0.5", "unit": "tsp"},
+        {"name": "water", "ingredient": "Water", "quantity": "100", "unit": "ml"},
+        {"name": "smooth peanut butter", "ingredient": "Peanut butter", "quantity": "4", "unit": "tbsp", "note": "unsweetened"},
+        {"name": "lemon", "ingredient": "Lemon", "quantity": "1", "note": "juiced"},
+        {"name": "plain yogurt", "ingredient": "Yogurt", "quantity": "100", "unit": "g", "note": "optional"}
+      ],
+      "steps": [
+        {"instruction": "Toss the eggplants with 1 tsp of the salt. Leave them for 20 minutes, then squeeze out the water and pat them dry.", "duration_seconds": 1200},
+        {"instruction": "Heat the oil in a wide pan. Fry the eggplants in batches until very soft and dark brown, then lift them out.", "duration_seconds": 900},
+        {"instruction": "Leave 2 tbsp of oil in the pan and cook the onion until golden. Add the garlic, tomato paste, chili, coriander and cumin, and fry for 2 minutes.", "duration_seconds": 120},
+        {"instruction": "Add the water and the peanut butter, and stir over low heat until the sauce is smooth."},
+        {"instruction": "Return the eggplants and mash them coarsely into the sauce. Cook until thick.", "duration_seconds": 300},
+        {"instruction": "Take the pan off the heat. Stir in the lemon juice and the rest of the salt, and let it cool.", "duration_seconds": 1200},
+        {"instruction": "Fold in the yogurt, if you use it, and serve at room temperature."}
+      ]
+    }
+  ]
+}

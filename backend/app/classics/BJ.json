@@ -1,0 +1,122 @@
+{
+  "country": "BJ",
+  "imports": [],
+  "recipes": [
+    {
+      "title": "Amiwo, red corn dough with fried chicken",
+      "wikipedia": "Cuisine of Benin", "pictured": false,
+      "description": "Cornmeal cooked in tomato and chicken broth until it holds the shape of a bowl, with crisp fried chicken beside it. Good broth is the whole secret, so season it well.",
+      "servings": 4, "prep_minutes": 25, "cook_minutes": 75, "total_minutes": 100,
+      "difficulty": "medium",
+      "countries": ["BJ", "TG"],
+      "terms": [],
+      "ingredients": [
+        {"name": "chicken legs", "ingredient": "Chicken", "quantity": "1.2", "unit": "kg", "note": "cut into thighs and drumsticks"},
+        {"name": "onions", "ingredient": "Onion", "quantity": "2", "note": "1 quartered, 1 finely chopped"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "4", "unit": "clove", "note": "crushed"},
+        {"name": "fresh ginger", "ingredient": "Ginger", "quantity": "1", "unit": "tbsp", "note": "grated"},
+        {"name": "dried thyme", "ingredient": "Thyme", "quantity": "1", "unit": "tsp"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1.5", "unit": "tsp"},
+        {"name": "peanut oil", "ingredient": "Peanut oil", "quantity": "120", "unit": "ml"},
+        {"name": "tomato paste", "ingredient": "Tomato paste", "quantity": "3", "unit": "tbsp"},
+        {"name": "tomatoes", "ingredient": "Tomato", "quantity": "3", "note": "blended"},
+        {"name": "Scotch bonnet chili", "ingredient": "Scotch bonnet chili", "quantity": "1", "note": "whole"},
+        {"name": "fine cornmeal", "ingredient": "Cornmeal", "quantity": "300", "unit": "g"}
+      ],
+      "steps": [
+        {"instruction": "Put the chicken in a pot with the quartered onion, half of the garlic, the ginger, thyme, salt and 1.4 liters of water. Simmer for 30 minutes, until a thermometer shows 74 °C in the center of the thickest piece.", "duration_seconds": 1800},
+        {"instruction": "Lift out the chicken and pat it very dry. Strain the broth and measure 1.1 liters, with added water if needed."},
+        {"instruction": "Heat the peanut oil in a wide pan and fry the chicken for 4 to 5 minutes on each side until brown and crisp. Keep it hot in the oven at 90 °C.", "duration_seconds": 600},
+        {"instruction": "Pour 5 tablespoons of this oil into a heavy pot. Fry the chopped onion for 5 minutes, add the rest of the garlic and the tomato paste for 3 minutes, then the tomatoes. Cook for 10 minutes, until the oil rises.", "duration_seconds": 1080},
+        {"instruction": "Mix 60 g of the cornmeal with 200 ml of cold water. Add the broth and the whole chili to the pot, bring to a boil, stir in the cornmeal mixture and simmer for 5 minutes.", "duration_seconds": 300},
+        {"instruction": "Take out the chili. Rain in the rest of the cornmeal while you beat with a wooden spoon. Cook on low heat for 12 minutes, stirring often, until the dough is glossy and leaves the side of the pot.", "duration_seconds": 720},
+        {"instruction": "Press the amiwo into an oiled bowl, turn it out on a plate and serve it hot with the chicken."}
+      ]
+    },
+    {
+      "title": "Fried fish with moyo sauce",
+      "wikipedia": "Cuisine of Benin", "pictured": false,
+      "description": "Crisp fried fish under a fresh sauce of tomato, onion and chili sharpened with lemon. The sauce is warmed for a few minutes only, so that the onion keeps some bite.",
+      "servings": 4, "prep_minutes": 25, "cook_minutes": 25, "total_minutes": 50,
+      "difficulty": "easy",
+      "countries": ["BJ"],
+      "terms": [{"kind": "specialty", "name": "Sauce"}],
+      "ingredients": [
+        {"name": "sea bream or tilapia", "ingredient": "Fish", "quantity": "4", "note": "about 350 g each, scaled and gutted"},
+        {"name": "lemons", "ingredient": "Lemon", "quantity": "2", "note": "juice only"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "3", "unit": "clove", "note": "crushed"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1.5", "unit": "tsp"},
+        {"name": "black pepper", "ingredient": "Black pepper", "quantity": "0.5", "unit": "tsp"},
+        {"name": "wheat flour", "ingredient": "Flour", "quantity": "4", "unit": "tbsp"},
+        {"name": "peanut oil", "ingredient": "Peanut oil", "quantity": "300", "unit": "ml", "note": "mostly for frying"},
+        {"name": "tomatoes", "ingredient": "Tomato", "quantity": "5", "note": "diced small"},
+        {"name": "onions", "ingredient": "Onion", "quantity": "2", "note": "finely sliced"},
+        {"name": "green bell pepper", "ingredient": "Bell pepper", "quantity": "1", "note": "diced small"},
+        {"name": "green chili", "ingredient": "Chili", "quantity": "1", "quantity_max": "2", "note": "finely chopped"}
+      ],
+      "steps": [
+        {"instruction": "Cut three slashes in each side of the fish. Rub it with half of the lemon juice, the garlic, 1 teaspoon of the salt and the black pepper, and leave it in the fridge for 15 minutes.", "duration_seconds": 900},
+        {"instruction": "Set 3 tablespoons of the peanut oil aside. Heat the rest in a wide pan until a pinch of flour sizzles. Pat the fish dry and turn it in the flour."},
+        {"instruction": "Fry the fish for 5 to 6 minutes on each side, two at a time, until crisp and brown. The flesh must flake at the bone and reach 63 °C. Drain on kitchen paper."},
+        {"instruction": "Heat the oil that you set aside in a small pan. Add the onions, green pepper and chili and stir for 2 minutes."},
+        {"instruction": "Add the tomatoes and the rest of the salt and cook for 4 minutes, until they are hot and juicy but still in pieces. Take off the heat and stir in the rest of the lemon juice.", "duration_seconds": 240},
+        {"instruction": "Spoon the sauce over the hot fish and serve with corn dough or rice."}
+      ]
+    },
+    {
+      "title": "Wagasi in tomato and pepper sauce",
+      "wikipedia": "Wagasi",
+      "description": "Fried cubes of the mild cow's milk cheese of the north, which hold their shape in a hot tomato sauce. Halloumi is a good stand-in, but it is salty: taste before you add salt.",
+      "servings": 4, "prep_minutes": 15, "cook_minutes": 35, "total_minutes": 50,
+      "difficulty": "easy",
+      "countries": ["BJ"],
+      "terms": [{"kind": "region", "name": "Northern Benin", "country": "BJ"}, {"kind": "specialty", "name": "Sauce"}],
+      "ingredients": [
+        {"name": "wagasi cheese", "ingredient": "Cheese", "quantity": "500", "unit": "g", "note": "or halloumi or firm paneer"},
+        {"name": "peanut oil", "ingredient": "Peanut oil", "quantity": "5", "unit": "tbsp"},
+        {"name": "onions", "ingredient": "Onion", "quantity": "2", "note": "finely chopped"},
+        {"name": "red bell peppers", "ingredient": "Bell pepper", "quantity": "2", "note": "cut into pieces"},
+        {"name": "tomatoes", "ingredient": "Tomato", "quantity": "5", "note": "cut into pieces"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "3", "unit": "clove"},
+        {"name": "fresh ginger", "ingredient": "Ginger", "quantity": "2", "unit": "tsp", "note": "grated"},
+        {"name": "hot chili", "ingredient": "Chili", "quantity": "1", "note": "seeded"},
+        {"name": "tomato paste", "ingredient": "Tomato paste", "quantity": "1", "unit": "tbsp"},
+        {"name": "salt", "ingredient": "Salt", "text": "Salt, to taste"}
+      ],
+      "steps": [
+        {"instruction": "Cut the cheese into 3 cm cubes and pat them dry."},
+        {"instruction": "Heat the peanut oil in a wide pan and fry the cheese for 2 minutes on each side, until golden. Lift it out and leave the oil in the pan."},
+        {"instruction": "Blend the red peppers, tomatoes, garlic and chili to a coarse puree."},
+        {"instruction": "Fry the onions in the oil for 7 minutes until golden. Stir in the ginger and tomato paste for 2 minutes.", "duration_seconds": 540},
+        {"instruction": "Pour in the puree and cook on medium heat for 15 minutes, until the sauce is thick and the oil rises.", "duration_seconds": 900},
+        {"instruction": "Slide the cheese into the sauce with 100 ml of water and simmer for 6 minutes. Add salt to taste and serve with rice or boiled yam.", "duration_seconds": 360}
+      ]
+    },
+    {
+      "title": "Akara, black-eyed pea fritters",
+      "wikipedia": "Akara",
+      "description": "Light fritters of peeled black-eyed peas and onion, crisp outside and soft inside, eaten for breakfast. Salt goes in at the last minute, or the batter loses its air.",
+      "servings": 5, "prep_minutes": 35, "cook_minutes": 25, "total_minutes": 180,
+      "difficulty": "medium",
+      "countries": ["BJ", "NG", "TG"],
+      "terms": [{"kind": "specialty", "name": "Fritter"}],
+      "ingredients": [
+        {"name": "dried black-eyed peas", "ingredient": "Black-eyed pea", "quantity": "300", "unit": "g"},
+        {"name": "onion", "ingredient": "Onion", "quantity": "1", "note": "half in pieces, half finely chopped"},
+        {"name": "hot chili", "ingredient": "Chili", "quantity": "1", "note": "seeded and finely chopped"},
+        {"name": "fresh ginger", "ingredient": "Ginger", "quantity": "1", "unit": "tsp", "note": "grated"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1", "unit": "tsp"},
+        {"name": "vegetable oil", "ingredient": "Vegetable oil", "quantity": "750", "unit": "ml", "note": "for frying; mix in 100 ml of red palm oil for color"}
+      ],
+      "steps": [
+        {"instruction": "Cover the peas with cold water and let them soak.", "duration_seconds": 7200},
+        {"instruction": "Rub off the skins between your hands, pour them away with the water and repeat until most of the peas are white. Drain well."},
+        {"instruction": "Blend the peas with the onion pieces and only as much water as the blades need, about 100 ml, until you have a thick, very smooth paste."},
+        {"instruction": "Beat the paste in a bowl with an electric whisk for 5 minutes, until it is pale and fluffy and a little of it floats in water.", "duration_seconds": 300},
+        {"instruction": "Heat the vegetable oil to 175 °C in a deep pot that is no more than half full. Only now fold the chopped onion, chili, ginger and salt into the paste."},
+        {"instruction": "Drop in tablespoons of the batter, 6 at a time, and fry them for 5 minutes, turning once, until deep golden. Open one: the center must be dry and spongy, not pasty.", "duration_seconds": 300},
+        {"instruction": "Drain on kitchen paper and eat hot, in bread or with a chili sauce."}
+      ]
+    }
+  ]
+}

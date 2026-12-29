@@ -1,0 +1,114 @@
+{
+  "country": "RO",
+  "imports": ["Cookbook:Romanian Roasted Eggplant Spread II"],
+  "recipes": [
+    {
+      "title": "Sarmale, cabbage rolls with pork and rice",
+      "wikipedia": "Sarmale",
+      "description": "Small rolls of sour cabbage around pork and rice, cooked for hours with smoked bacon. They come to the table with polenta and sour cream.",
+      "servings": 8,
+      "prep_minutes": 70,
+      "cook_minutes": 185,
+      "total_minutes": 255,
+      "difficulty": "medium",
+      "countries": ["RO", "MD", "RS", "BG", "BA", "HR"],
+      "terms": [],
+      "ingredients": [
+        {"name": "whole soured cabbage", "ingredient": "Sauerkraut", "quantity": "1", "note": "about 1.5 kg, or a fresh cabbage boiled until the leaves bend"},
+        {"name": "ground pork", "ingredient": "Pork", "quantity": "800", "unit": "g", "note": "about 20 percent fat"},
+        {"name": "round-grain rice", "ingredient": "Rice", "quantity": "120", "unit": "g", "note": "rinsed"},
+        {"name": "onions", "ingredient": "Onion", "quantity": "3", "note": "finely chopped"},
+        {"name": "sunflower oil", "ingredient": "Sunflower oil", "quantity": "4", "unit": "tbsp"},
+        {"name": "tomato paste", "ingredient": "Tomato paste", "quantity": "2", "unit": "tbsp"},
+        {"name": "dried thyme", "ingredient": "Thyme", "quantity": "1", "unit": "tsp"},
+        {"name": "dill", "ingredient": "Dill", "quantity": "2", "unit": "tbsp", "note": "chopped"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1", "unit": "tsp"},
+        {"name": "black pepper", "ingredient": "Black pepper", "quantity": "1", "unit": "tsp"},
+        {"name": "smoked bacon", "ingredient": "Bacon", "quantity": "250", "unit": "g", "note": "in thick slices"},
+        {"name": "tomato juice", "ingredient": "Tomato", "quantity": "500", "unit": "ml"},
+        {"name": "water", "ingredient": "Water", "quantity": "800", "unit": "ml"},
+        {"name": "bay leaves", "ingredient": "Bay leaf", "quantity": "3"},
+        {"name": "sour cream", "ingredient": "Sour cream", "quantity": "300", "unit": "g", "note": "to serve"}
+      ],
+      "steps": [
+        {"instruction": "Separate the cabbage leaves. Soak them in cold water for 20 minutes if they are very salty. Cut out the thick ribs and halve the big leaves.", "duration_seconds": 1200},
+        {"instruction": "Cook the onions in the sunflower oil until soft, stir in the tomato paste and let the mixture cool."},
+        {"instruction": "Mix the ground pork with the onions, rice, thyme, dill, salt and black pepper."},
+        {"instruction": "Put a spoon of filling on each leaf, roll it up and push the ends in with a finger."},
+        {"instruction": "Chop the leaves that are left and spread them in a heavy pot. Lay in the rolls in tight circles, with the bacon and bay leaves between the layers."},
+        {"instruction": "Pour in the tomato juice and enough of the water to cover the rolls. Put a plate on top and bring to a simmer."},
+        {"instruction": "Cover and simmer very gently until the leaves are soft and the filling is well above 71 °C in the center. Shake the pot, do not stir.", "duration_seconds": 9600},
+        {"instruction": "Rest for 15 minutes and serve with the sour cream.", "duration_seconds": 900}
+      ]
+    },
+    {
+      "title": "Mititei, grilled garlic sausages without casing",
+      "wikipedia": "Mititei",
+      "description": "Juicy beef and lamb rolls with garlic, thyme and savory, straight from the charcoal with mustard. A night in the fridge makes them springy.",
+      "servings": 5,
+      "prep_minutes": 30,
+      "cook_minutes": 12,
+      "total_minutes": 525,
+      "difficulty": "easy",
+      "countries": ["RO", "MD"],
+      "terms": [{"kind": "specialty", "name": "Grill"}],
+      "ingredients": [
+        {"name": "ground beef", "ingredient": "Beef", "quantity": "600", "unit": "g", "note": "about 20 percent fat"},
+        {"name": "ground lamb", "ingredient": "Lamb", "quantity": "300", "unit": "g", "note": "or pork"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "5", "unit": "clove", "note": "crushed to a paste"},
+        {"name": "baking soda", "ingredient": "Baking soda", "quantity": "1", "unit": "tsp"},
+        {"name": "lemon juice", "ingredient": "Lemon", "quantity": "1", "unit": "tbsp"},
+        {"name": "beef stock", "ingredient": "Beef stock", "quantity": "150", "unit": "ml", "note": "cold"},
+        {"name": "dried thyme", "ingredient": "Thyme", "quantity": "1", "unit": "tsp"},
+        {"name": "dried savory", "ingredient": "Savory", "quantity": "1", "unit": "tsp"},
+        {"name": "ground coriander", "ingredient": "Coriander seed", "quantity": "0.5", "unit": "tsp"},
+        {"name": "black pepper", "ingredient": "Black pepper", "quantity": "1", "unit": "tsp"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "2", "unit": "tsp"},
+        {"name": "mustard", "ingredient": "Mustard", "quantity": "100", "unit": "g", "note": "to serve"}
+      ],
+      "steps": [
+        {"instruction": "Mix the ground beef and ground lamb with the garlic, thyme, savory, coriander, black pepper and salt."},
+        {"instruction": "Stir the baking soda into the lemon juice. It foams. Knead it into the meat."},
+        {"instruction": "Knead for 8 minutes and add the cold stock little by little, until the meat is sticky and has taken it all."},
+        {"instruction": "Cover and leave in the fridge overnight.", "duration_seconds": 28800},
+        {"instruction": "With wet hands, shape rolls 9 cm long and 3 cm thick."},
+        {"instruction": "Grill over hot charcoal or in a very hot grill pan, turning them three or four times, until browned and 71 °C in the center.", "duration_seconds": 660},
+        {"instruction": "Serve at once with the mustard and bread."}
+      ]
+    },
+    {
+      "title": "Papanași, cheese doughnuts with sour cream and jam",
+      "wikipedia": "Papanași",
+      "description": "Fried rings of fresh cheese dough, each with a small ball on top, under sour cream and dark berry jam. Eat them hot, while the outside is crisp.",
+      "servings": 4,
+      "prep_minutes": 25,
+      "cook_minutes": 20,
+      "total_minutes": 55,
+      "difficulty": "medium",
+      "countries": ["RO", "MD"],
+      "terms": [{"kind": "specialty", "name": "Dessert"}, {"kind": "specialty", "name": "Fritter"}],
+      "ingredients": [
+        {"name": "fresh cow cheese", "ingredient": "Curd cheese", "quantity": "400", "unit": "g", "note": "dry, or well drained quark or ricotta"},
+        {"name": "eggs", "ingredient": "Egg", "quantity": "2"},
+        {"name": "sugar", "ingredient": "Sugar", "quantity": "60", "unit": "g"},
+        {"name": "lemon", "ingredient": "Lemon", "quantity": "1", "note": "zest only"},
+        {"name": "vanilla extract", "ingredient": "Vanilla", "quantity": "1", "unit": "tsp"},
+        {"name": "baking soda", "ingredient": "Baking soda", "quantity": "1", "unit": "tsp"},
+        {"name": "plain flour", "ingredient": "Wheat flour", "quantity": "250", "unit": "g", "note": "plus more for your hands"},
+        {"name": "salt", "ingredient": "Salt", "text": "A pinch of salt"},
+        {"name": "sunflower oil", "ingredient": "Sunflower oil", "quantity": "1", "unit": "l", "note": "for frying"},
+        {"name": "sour cream", "ingredient": "Sour cream", "quantity": "200", "unit": "g"},
+        {"name": "blueberry jam", "ingredient": "Jam", "quantity": "150", "unit": "g", "note": "or sour cherry jam"}
+      ],
+      "steps": [
+        {"instruction": "Mash the cheese and stir in the eggs, sugar, lemon zest, vanilla, baking soda and salt."},
+        {"instruction": "Fold in the flour until you have a soft, slightly sticky dough. Let it rest.", "duration_seconds": 600},
+        {"instruction": "With floured hands, divide the dough into 8 parts. Shape a thick ring from most of each part and a small ball from the rest."},
+        {"instruction": "Heat the sunflower oil in a deep pot to 165 °C. Do not fill the pot more than half."},
+        {"instruction": "Fry the rings, two or three at a time, for about 6 minutes, turning them, until deep golden and cooked in the middle. Fry the balls for 3 minutes."},
+        {"instruction": "Drain on paper."},
+        {"instruction": "Put two rings on each plate, cover with the sour cream and blueberry jam and set the balls on top."}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "country": "BL",
+  "imports": [],
+  "recipes": [
+    {
+      "title": "Grilled mahi-mahi with sauce chien",
+      "wikipedia": "Saint Barthélemy",
+      "pictured": false,
+      "description": "Fish from the charcoal grill with the sharp herb sauce of the French Antilles: chives, garlic, chili and lime, opened up with hot water. Make the sauce first, because it improves as it stands.",
+      "servings": 4, "prep_minutes": 25, "cook_minutes": 10, "total_minutes": 65,
+      "difficulty": "easy",
+      "countries": ["BL", "GP", "MQ", "MF"],
+      "terms": [{"kind": "specialty", "name": "Grill"}],
+      "ingredients": [
+        {"name": "fresh chives", "ingredient": "Chives", "quantity": "1", "unit": "bunch", "note": "finely chopped", "section": "For the sauce chien"},
+        {"name": "flat-leaf parsley", "ingredient": "Parsley", "quantity": "0.5", "unit": "bunch", "note": "finely chopped", "section": "For the sauce chien"},
+        {"name": "shallot", "ingredient": "Shallot", "quantity": "1", "note": "minced", "section": "For the sauce chien"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "2", "unit": "clove", "note": "minced", "section": "For the sauce chien"},
+        {"name": "Scotch bonnet chili", "ingredient": "Scotch bonnet chili", "quantity": "0.5", "note": "seeded and minced", "section": "For the sauce chien"},
+        {"name": "limes", "ingredient": "Lime", "quantity": "2", "note": "juiced", "section": "For the sauce chien"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "0.75", "unit": "tsp", "section": "For the sauce chien"},
+        {"name": "sunflower oil", "ingredient": "Sunflower oil", "quantity": "5", "unit": "tbsp", "section": "For the sauce chien"},
+        {"name": "hot water", "ingredient": "Water", "quantity": "100", "unit": "ml", "section": "For the sauce chien"},
+        {"name": "mahi-mahi steaks", "ingredient": "Fish", "quantity": "4", "note": "180 g each; or swordfish or sea bass", "section": "For the fish"},
+        {"name": "lime", "ingredient": "Lime", "quantity": "1", "note": "juiced", "section": "For the fish"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "1", "unit": "clove", "note": "crushed", "section": "For the fish"},
+        {"name": "fresh thyme", "ingredient": "Thyme", "quantity": "2", "unit": "sprig", "note": "leaves only", "section": "For the fish"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "0.75", "unit": "tsp", "section": "For the fish"},
+        {"name": "sunflower oil", "ingredient": "Sunflower oil", "quantity": "2", "unit": "tbsp", "section": "For the fish"}
+      ],
+      "steps": [
+        {"instruction": "Put the chives, parsley, shallot, 2 cloves of garlic, chili and 0.75 teaspoon of salt in a bowl. Pour the hot water over them, then stir in the juice of 2 limes and 5 tablespoons of oil. Let it stand.", "duration_seconds": 1800},
+        {"instruction": "Rub the mahi-mahi with the juice of 1 lime, the crushed garlic, the thyme, 0.75 teaspoon of salt and 2 tablespoons of oil. Keep it in the fridge while the grill heats, no more than 30 minutes.", "duration_seconds": 1200},
+        {"instruction": "Heat a grill until very hot, then clean and oil the bars."},
+        {"instruction": "Grill the fish until it lets go of the bars by itself, about 4 minutes.", "duration_seconds": 240},
+        {"instruction": "Turn it once and grill until it flakes and reaches 63 °C in the center.", "duration_seconds": 240},
+        {"instruction": "Stir the sauce, spoon it generously over the hot fish, and serve."}
+      ]
+    },
+    {
+      "title": "Bananes flambées, bananas in flaming rum",
+      "wikipedia": "Saint Barthélemy",
+      "pictured": false,
+      "description": "Halved bananas browned in butter and cane sugar with orange, cinnamon and a flame of aged rum. The flame burns off the sharpness of the alcohol, but not all of the alcohol itself.",
+      "servings": 4, "prep_minutes": 5, "cook_minutes": 12, "total_minutes": 17,
+      "difficulty": "easy",
+      "countries": ["BL", "GP", "MQ", "MF"],
+      "terms": [{"kind": "specialty", "name": "Dessert"}],
+      "ingredients": [
+        {"name": "firm ripe bananas", "ingredient": "Banana", "quantity": "4"},
+        {"name": "butter", "ingredient": "Butter", "quantity": "50", "unit": "g"},
+        {"name": "brown cane sugar", "ingredient": "Brown sugar", "quantity": "60", "unit": "g"},
+        {"name": "orange", "ingredient": "Orange", "quantity": "1", "note": "juiced"},
+        {"name": "lime", "ingredient": "Lime", "quantity": "0.5", "note": "juiced"},
+        {"name": "ground cinnamon", "ingredient": "Cinnamon", "quantity": "0.5", "unit": "tsp"},
+        {"name": "vanilla bean", "ingredient": "Vanilla", "quantity": "0.5", "note": "seeds scraped out; or 1 teaspoon of extract"},
+        {"name": "aged rum", "ingredient": "Rum", "quantity": "60", "unit": "ml", "note": "at least 40% alcohol"}
+      ],
+      "steps": [
+        {"instruction": "Peel the bananas and halve them lengthwise."},
+        {"instruction": "Melt the butter in a wide pan over medium heat. Fry the bananas until golden on both sides and lift them out.", "duration_seconds": 240},
+        {"instruction": "Add the sugar to the pan and let it melt. Pour in the orange juice and lime juice, add the cinnamon and vanilla, and boil to a syrup.", "duration_seconds": 180},
+        {"instruction": "Return the bananas and turn them in the syrup. Switch off the hood and move everything that can burn away from the stove."},
+        {"instruction": "Warm the rum in a small pan, off the heat of the first one, and light it with a long match. Pour the burning rum over the bananas, standing back, and keep a lid at hand."},
+        {"instruction": "Shake the pan gently until the flame dies. Serve at once.", "duration_seconds": 60}
+      ]
+    }
+  ]
+}

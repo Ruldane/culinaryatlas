@@ -1,0 +1,62 @@
+{
+  "country": "FM",
+  "imports": [],
+  "recipes": [
+    {
+      "title": "Kon, pounded breadfruit with coconut cream",
+      "wikipedia": "Breadfruit", "pictured": false,
+      "description": "A dish of Chuuk: hot breadfruit pounded to a smooth, stretchy paste and served under coconut cream. Pound it while it steams, as it turns stiff when it cools.",
+      "servings": 6,
+      "prep_minutes": 20,
+      "cook_minutes": 45,
+      "total_minutes": 65,
+      "difficulty": "easy",
+      "countries": ["FM"],
+      "terms": [{"kind": "region", "name": "Chuuk", "country": "FM"}],
+      "ingredients": [
+        {"name": "large breadfruit", "ingredient": "Breadfruit", "quantity": "1", "note": "about 1.5 kg, mature but firm; or 1.2 kg floury potatoes, mashed instead of pounded"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1", "unit": "tsp"},
+        {"name": "coconut cream", "ingredient": "Coconut cream", "quantity": "400", "unit": "ml"}
+      ],
+      "steps": [
+        {"instruction": "Peel the breadfruit, cut it into wedges and cut out the spongy core."},
+        {"instruction": "Cover the wedges with water in a large pot, add half of the salt and boil until a knife slides through them.", "duration_seconds": 2100},
+        {"instruction": "Drain well and let the steam come off for a minute."},
+        {"instruction": "Pound the hot breadfruit in a mortar or a sturdy bowl with a wet pestle, a few pieces at a time, until smooth and stretchy."},
+        {"instruction": "Shape the paste into a flat loaf with wet hands and put it in a deep dish."},
+        {"instruction": "Warm the coconut cream with the rest of the salt, without boiling, and pour it over. Eat it warm, beside fish.", "duration_seconds": 300}
+      ]
+    },
+    {
+      "title": "Kosraean fish and rice soup with coconut",
+      "wikipedia": "Culture of the Federated States of Micronesia", "pictured": false,
+      "description": "A thick Sunday soup of Kosrae: rice cooked soft in fish broth, with tuna and coconut milk. Add the fish at the end, so that it stays tender.",
+      "servings": 5,
+      "prep_minutes": 15,
+      "cook_minutes": 45,
+      "total_minutes": 60,
+      "difficulty": "easy",
+      "countries": ["FM"],
+      "terms": [{"kind": "region", "name": "Kosrae", "country": "FM"}, {"kind": "specialty", "name": "Soup"}],
+      "ingredients": [
+        {"name": "medium-grain rice", "ingredient": "Rice", "quantity": "200", "unit": "g"},
+        {"name": "fish stock", "ingredient": "Fish stock", "quantity": "1.8", "unit": "l", "note": "or water with a little more salt"},
+        {"name": "onion", "ingredient": "Onion", "quantity": "1", "note": "chopped"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "2", "unit": "clove", "note": "crushed"},
+        {"name": "fresh ginger", "ingredient": "Ginger", "quantity": "1", "unit": "tbsp", "note": "grated"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1.5", "unit": "tsp", "note": "less if the stock is salty"},
+        {"name": "coconut milk", "ingredient": "Coconut milk", "quantity": "400", "unit": "ml"},
+        {"name": "tuna or firm white fish", "ingredient": "Tuna", "quantity": "600", "unit": "g", "note": "without skin and bones, in 3 cm pieces"},
+        {"name": "scallions", "ingredient": "Scallion", "quantity": "2", "note": "sliced"},
+        {"name": "lime", "ingredient": "Lime", "quantity": "1", "note": "in wedges"}
+      ],
+      "steps": [
+        {"instruction": "Rinse the rice and put it in a large pot with the fish stock, onion, garlic, ginger and salt."},
+        {"instruction": "Bring to a boil and simmer on low heat, stirring now and then, until the rice is very soft and the soup is thick.", "duration_seconds": 1680},
+        {"instruction": "Stir in the coconut milk and bring back to a gentle simmer.", "duration_seconds": 240},
+        {"instruction": "Add the tuna and poach it without stirring until it flakes and reads 63 °C in the center.", "duration_seconds": 420},
+        {"instruction": "Scatter the scallions on top and serve hot with the lime. Put leftovers in the fridge within an hour."}
+      ]
+    }
+  ]
+}

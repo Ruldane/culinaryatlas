@@ -1,0 +1,145 @@
+{
+  "country": "UZ",
+  "imports": [],
+  "recipes": [
+    {
+      "title": "Plov, rice with lamb, carrots and cumin",
+      "wikipedia": "Uzbek cuisine", "pictured": false,
+      "description": "Rice steamed over lamb, onions and a great deal of carrot, with a whole head of garlic in the middle. Do not stir after the rice goes in.",
+      "servings": 6,
+      "prep_minutes": 35,
+      "cook_minutes": 110,
+      "total_minutes": 155,
+      "difficulty": "medium",
+      "countries": ["UZ", "TJ", "KG", "TM", "KZ"],
+      "terms": [{"kind": "specialty", "name": "Rice"}],
+      "ingredients": [
+        {"name": "lamb shoulder", "ingredient": "Lamb", "quantity": "800", "unit": "g", "note": "boneless, in 4 cm cubes"},
+        {"name": "medium-grain rice", "ingredient": "Rice", "quantity": "600", "unit": "g", "note": "such as devzira, or a paella rice"},
+        {"name": "carrots", "ingredient": "Carrot", "quantity": "700", "unit": "g", "note": "in thick matchsticks"},
+        {"name": "onions", "ingredient": "Onion", "quantity": "3", "note": "in half rings"},
+        {"name": "sunflower oil", "ingredient": "Sunflower oil", "quantity": "150", "unit": "ml"},
+        {"name": "head of garlic", "ingredient": "Garlic", "quantity": "1", "note": "whole, outer skin rubbed off"},
+        {"name": "cumin seeds", "ingredient": "Cumin", "quantity": "2", "unit": "tsp"},
+        {"name": "dried barberries", "ingredient": "Barberry", "quantity": "1", "unit": "tbsp", "note": "or a few raisins"},
+        {"name": "dried red chili", "ingredient": "Chili", "quantity": "1", "note": "whole"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1", "unit": "tbsp"},
+        {"name": "hot water", "ingredient": "Water", "quantity": "1.2", "unit": "l"}
+      ],
+      "steps": [
+        {"instruction": "Rinse the rice until the water is clear, then soak it in warm water.", "duration_seconds": 1800},
+        {"instruction": "Heat the sunflower oil in a heavy cast-iron pot until very hot. Brown the lamb on all sides.", "duration_seconds": 600},
+        {"instruction": "Add the onions and fry until golden. Lay the carrots on top, wait 3 minutes, then turn them until they begin to bend.", "duration_seconds": 600},
+        {"instruction": "Add the cumin seeds, barberries, chili, salt and 700 ml of the hot water. Push in the head of garlic and simmer gently until the lamb is tender.", "duration_seconds": 2700},
+        {"instruction": "Drain the rice and spread it over the meat in an even layer. Pour in hot water through a spoon, until it stands 1.5 cm above the rice."},
+        {"instruction": "Boil over high heat without stirring until the water is gone from the surface.", "duration_seconds": 720},
+        {"instruction": "Gather the rice into a dome, poke holes in it to the bottom, cover with a cloth and a tight lid and steam over the lowest heat.", "duration_seconds": 1500},
+        {"instruction": "Take out the garlic and chili. Turn the rice, carrots and meat over gently, pile them on a plate and set the garlic on top."}
+      ]
+    },
+    {
+      "title": "Somsa, baked pastries with lamb and onion",
+      "wikipedia": "Samsa (food)",
+      "description": "Flaky baked pockets with small pieces of lamb and as much onion as meat. The onion melts and gives the juice, so do not use less.",
+      "servings": 6,
+      "prep_minutes": 60,
+      "cook_minutes": 35,
+      "total_minutes": 155,
+      "difficulty": "medium",
+      "countries": ["UZ", "KZ", "KG", "TJ", "TM"],
+      "terms": [{"kind": "specialty", "name": "Pastry"}],
+      "ingredients": [
+        {"name": "plain flour", "ingredient": "Wheat flour", "quantity": "500", "unit": "g", "section": "For the dough"},
+        {"name": "water", "ingredient": "Water", "quantity": "240", "unit": "ml", "section": "For the dough"},
+        {"name": "salt for the dough", "ingredient": "Salt", "quantity": "1", "unit": "tsp", "section": "For the dough"},
+        {"name": "soft butter", "ingredient": "Butter", "quantity": "100", "unit": "g", "section": "For the dough"},
+        {"name": "lamb shoulder", "ingredient": "Lamb", "quantity": "500", "unit": "g", "note": "boneless, with some fat, in 5 mm cubes", "section": "For the filling"},
+        {"name": "onions", "ingredient": "Onion", "quantity": "500", "unit": "g", "note": "finely chopped", "section": "For the filling"},
+        {"name": "ground cumin", "ingredient": "Cumin", "quantity": "1.5", "unit": "tsp", "section": "For the filling"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1.5", "unit": "tsp", "section": "For the filling"},
+        {"name": "black pepper", "ingredient": "Black pepper", "quantity": "1", "unit": "tsp", "section": "For the filling"},
+        {"name": "egg", "ingredient": "Egg", "quantity": "1", "note": "beaten", "section": "For the top"},
+        {"name": "sesame seeds", "ingredient": "Sesame", "quantity": "1", "unit": "tbsp", "note": "or nigella seeds", "section": "For the top"}
+      ],
+      "steps": [
+        {"instruction": "Mix the flour, water and the salt for the dough. Knead for 8 minutes until smooth, cover and let it rest.", "duration_seconds": 1200},
+        {"instruction": "Roll the dough to a very thin sheet, spread it with the butter and roll it up tightly. Wrap and chill until firm.", "duration_seconds": 2400},
+        {"instruction": "Mix the lamb with the onions, cumin, salt and black pepper."},
+        {"instruction": "Cut the roll into 18 slices. Lay each one cut side up, flatten it and roll it to an 11 cm circle, thinner at the edge."},
+        {"instruction": "Put a heaped tablespoon of filling in the middle, fold three sides over it to a triangle and pinch the seams."},
+        {"instruction": "Heat the oven to 200 °C. Lay the pastries seam down on lined trays, brush with the egg and sprinkle with the sesame seeds."},
+        {"instruction": "Bake until deep golden and at least 71 °C in the center. Rest for 5 minutes, because the juice is very hot.", "duration_seconds": 1980}
+      ]
+    },
+    {
+      "title": "Dimlama, layered lamb and vegetable stew",
+      "wikipedia": "Dimlama",
+      "description": "Lamb and big pieces of autumn vegetables, stacked under cabbage leaves and steamed in their own juice. Fill the pot to the top and do not lift the lid.",
+      "servings": 6,
+      "prep_minutes": 35,
+      "cook_minutes": 130,
+      "total_minutes": 165,
+      "difficulty": "easy",
+      "countries": ["UZ", "KG"],
+      "terms": [{"kind": "specialty", "name": "Stew"}],
+      "ingredients": [
+        {"name": "lamb shoulder", "ingredient": "Lamb", "quantity": "900", "unit": "g", "note": "in 5 cm pieces"},
+        {"name": "sunflower oil", "ingredient": "Sunflower oil", "quantity": "3", "unit": "tbsp"},
+        {"name": "onions", "ingredient": "Onion", "quantity": "4", "note": "in thick rings"},
+        {"name": "carrots", "ingredient": "Carrot", "quantity": "3", "note": "in thick rounds"},
+        {"name": "potatoes", "ingredient": "Potato", "quantity": "800", "unit": "g", "note": "halved"},
+        {"name": "red bell peppers", "ingredient": "Bell pepper", "quantity": "2", "note": "quartered"},
+        {"name": "eggplant", "ingredient": "Eggplant", "quantity": "1", "note": "in thick slices"},
+        {"name": "tomatoes", "ingredient": "Tomato", "quantity": "4", "note": "sliced"},
+        {"name": "white cabbage", "ingredient": "Cabbage", "quantity": "0.5", "note": "whole leaves"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "6", "unit": "clove", "note": "whole, peeled"},
+        {"name": "cumin seeds", "ingredient": "Cumin", "quantity": "2", "unit": "tsp"},
+        {"name": "ground coriander", "ingredient": "Coriander seed", "quantity": "1", "unit": "tsp"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1", "unit": "tbsp"},
+        {"name": "black pepper", "ingredient": "Black pepper", "quantity": "1", "unit": "tsp"},
+        {"name": "dill", "ingredient": "Dill", "quantity": "0.5", "unit": "bunch", "note": "chopped"}
+      ],
+      "steps": [
+        {"instruction": "Mix the salt, cumin seeds, coriander and black pepper."},
+        {"instruction": "Heat the sunflower oil in a heavy pot and brown the lamb with a third of the spice mixture.", "duration_seconds": 720},
+        {"instruction": "Take the pot off the heat. Spread the onions over the lamb, then the carrots, potatoes, garlic, eggplant, bell peppers and tomatoes. Season each layer with the spices."},
+        {"instruction": "Cover everything with the cabbage leaves and press down. Put a heavy plate on top, then a tight lid."},
+        {"instruction": "Heat over medium heat until you hear it bubble.", "duration_seconds": 600},
+        {"instruction": "Turn the heat to very low and cook without opening the pot, until the lamb and the vegetables are very soft.", "duration_seconds": 6300},
+        {"instruction": "Turn the cabbage leaves onto a wide plate, lay the vegetables and lamb over them and sprinkle with the dill. Serve the juice in bowls."}
+      ]
+    },
+    {
+      "title": "Obi non, round stamped flatbread",
+      "wikipedia": "Obi non",
+      "description": "A round bread with a puffy rim and a thin, stamped center full of sesame and nigella seeds. A very hot oven and a little steam stand in for the clay oven.",
+      "servings": 6,
+      "prep_minutes": 25,
+      "cook_minutes": 18,
+      "total_minutes": 165,
+      "difficulty": "medium",
+      "countries": ["UZ", "TJ", "KG", "KZ"],
+      "terms": [{"kind": "specialty", "name": "Bread"}],
+      "ingredients": [
+        {"name": "strong white flour", "ingredient": "Wheat flour", "quantity": "500", "unit": "g"},
+        {"name": "instant yeast", "ingredient": "Yeast", "quantity": "5", "unit": "g"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1.5", "unit": "tsp"},
+        {"name": "sugar", "ingredient": "Sugar", "quantity": "1", "unit": "tsp"},
+        {"name": "warm water", "ingredient": "Water", "quantity": "320", "unit": "ml"},
+        {"name": "plain yogurt", "ingredient": "Yogurt", "quantity": "1", "unit": "tbsp", "note": "for the top"},
+        {"name": "sesame seeds", "ingredient": "Sesame", "quantity": "1", "unit": "tsp"},
+        {"name": "nigella seeds", "ingredient": "Nigella", "quantity": "1", "unit": "tsp"}
+      ],
+      "steps": [
+        {"instruction": "Mix the flour, yeast, salt and sugar. Add the warm water and knead for 10 minutes to a smooth, elastic dough."},
+        {"instruction": "Cover and let the dough rise until doubled.", "duration_seconds": 4800},
+        {"instruction": "Divide in 2, shape tight balls, cover them and let them rest.", "duration_seconds": 1200},
+        {"instruction": "Heat the oven to 240 °C with a baking stone or a heavy tray inside."},
+        {"instruction": "Press each ball to a 22 cm round, thin in the middle and thick at the rim. Stamp or prick the middle many times with a fork."},
+        {"instruction": "Stir the yogurt with a spoon of water, brush it over the bread and sprinkle with the sesame and nigella seeds."},
+        {"instruction": "Slide the breads onto the hot stone on baking paper and spray a little water into the oven."},
+        {"instruction": "Bake until golden brown. Cool on a rack for 10 minutes and tear the bread by hand.", "duration_seconds": 1020}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,101 @@
+{
+  "country": "VU",
+  "imports": [],
+  "recipes": [
+    {
+      "title": "Laplap with chicken",
+      "wikipedia": "Laplap",
+      "description": "The national dish: grated yam baked in banana leaves with chicken, onion, tomato and coconut milk until it sets like a savory pudding. Cut it in thick squares.",
+      "servings": 6,
+      "prep_minutes": 45,
+      "cook_minutes": 100,
+      "total_minutes": 155,
+      "difficulty": "medium",
+      "countries": ["VU"],
+      "terms": [],
+      "ingredients": [
+        {"name": "yam", "ingredient": "Yam", "quantity": "1.3", "unit": "kg", "note": "true yam, peeled and finely grated; or grated cassava or green banana"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "2", "unit": "tsp"},
+        {"name": "coconut milk", "ingredient": "Coconut milk", "quantity": "500", "unit": "ml"},
+        {"name": "banana leaves", "ingredient": "Banana leaf", "quantity": "3", "note": "thawed; or baking paper"},
+        {"name": "spinach", "ingredient": "Spinach", "quantity": "200", "unit": "g", "note": "in place of island cabbage"},
+        {"name": "boneless chicken thighs", "ingredient": "Chicken", "quantity": "900", "unit": "g", "note": "halved"},
+        {"name": "onion", "ingredient": "Onion", "quantity": "1", "note": "sliced"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "3", "unit": "clove", "note": "crushed"},
+        {"name": "tomatoes", "ingredient": "Tomato", "quantity": "2", "note": "sliced"}
+      ],
+      "steps": [
+        {"instruction": "Heat the oven to 180 °C. Mix the chicken with the garlic and half of the salt."},
+        {"instruction": "Mix the yam with the rest of the salt and 200 ml of the coconut milk to a thick paste."},
+        {"instruction": "Soften the banana leaves over a flame or in a hot pan and line a 25 by 35 cm tin with them, with the ends hanging over."},
+        {"instruction": "Lay half of the spinach in the tin, spread the yam paste on it, about 3 cm thick, and cover with the rest of the spinach."},
+        {"instruction": "Press the chicken into the top, scatter the onion and tomatoes over it and pour on 200 ml of coconut milk."},
+        {"instruction": "Fold the leaves over, cover with foil and bake until the yam is firm and cooked through and the chicken reads 74 °C in the center.", "duration_seconds": 5100},
+        {"instruction": "Open the parcel, pour on the last of the coconut milk and bake uncovered.", "duration_seconds": 900},
+        {"instruction": "Let it stand so it sets, then cut it into squares.", "duration_seconds": 600}
+      ]
+    },
+    {
+      "title": "Simboro, banana rolls in coconut milk",
+      "wikipedia": "Vanuatuan cuisine", "pictured": false,
+      "description": "Grated green banana and cassava rolled in leaves, steamed and covered in salted coconut milk with scallions. A mild, filling dish without meat.",
+      "servings": 4,
+      "prep_minutes": 40,
+      "cook_minutes": 75,
+      "total_minutes": 115,
+      "difficulty": "medium",
+      "countries": ["VU"],
+      "terms": [{"kind": "specialty", "name": "Dumpling"}],
+      "ingredients": [
+        {"name": "green bananas", "ingredient": "Green banana", "quantity": "800", "unit": "g", "note": "unripe cooking bananas or green plantains"},
+        {"name": "cassava", "ingredient": "Cassava", "quantity": "400", "unit": "g", "note": "peeled and finely grated, fresh or frozen"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1.5", "unit": "tsp"},
+        {"name": "large Swiss chard leaves", "ingredient": "Swiss chard", "quantity": "16", "note": "stems cut out; or banana leaf, which is not eaten"},
+        {"name": "coconut milk", "ingredient": "Coconut milk", "quantity": "500", "unit": "ml"},
+        {"name": "scallions", "ingredient": "Scallion", "quantity": "3", "note": "sliced"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "1", "unit": "clove", "note": "crushed"}
+      ],
+      "steps": [
+        {"instruction": "Peel the green bananas under water, as the sap stains, and grate them finely."},
+        {"instruction": "Squeeze the grated cassava in a cloth and throw the liquid away. Mix it with the bananas and 1 teaspoon of the salt to a sticky paste."},
+        {"instruction": "Dip the chard leaves in boiling water for 20 seconds and lay them flat."},
+        {"instruction": "Put 2 tablespoons of paste on each leaf, fold in the sides and roll up firmly."},
+        {"instruction": "Set the rolls in a steamer with the seams down and steam until firm and cooked through. The paste must not taste raw or look white in the center.", "duration_seconds": 3300},
+        {"instruction": "Bring the coconut milk, garlic and the rest of the salt to a simmer in a wide pan, add the rolls and simmer without a lid until the sauce coats them.", "duration_seconds": 720},
+        {"instruction": "Scatter the scallions on top and serve hot."}
+      ]
+    },
+    {
+      "title": "Gateau huit, figure-eight doughnuts",
+      "wikipedia": "Vanuatuan cuisine", "pictured": false,
+      "description": "Soft yeast doughnuts twisted into the number eight and rolled in sugar, sold at markets and eaten with tea. Keep the oil steady so they cook inside.",
+      "servings": 14,
+      "prep_minutes": 40,
+      "cook_minutes": 25,
+      "total_minutes": 155,
+      "difficulty": "medium",
+      "countries": ["VU"],
+      "terms": [{"kind": "specialty", "name": "Fritter"}, {"kind": "specialty", "name": "Dessert"}],
+      "ingredients": [
+        {"name": "all-purpose flour", "ingredient": "Flour", "quantity": "500", "unit": "g"},
+        {"name": "instant yeast", "ingredient": "Yeast", "quantity": "7", "unit": "g"},
+        {"name": "sugar", "ingredient": "Sugar", "quantity": "70", "unit": "g"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "0.75", "unit": "tsp"},
+        {"name": "lukewarm milk", "ingredient": "Milk", "quantity": "230", "unit": "ml"},
+        {"name": "egg", "ingredient": "Egg", "quantity": "1"},
+        {"name": "butter", "ingredient": "Butter", "quantity": "60", "unit": "g", "note": "soft"},
+        {"name": "vegetable oil", "ingredient": "Vegetable oil", "quantity": "1", "unit": "l", "note": "for frying"},
+        {"name": "sugar", "ingredient": "Sugar", "quantity": "80", "unit": "g", "note": "to roll them in"}
+      ],
+      "steps": [
+        {"instruction": "Mix the flour, yeast, sugar and salt. Add the milk, egg and butter and knead for 10 minutes to a smooth, elastic dough."},
+        {"instruction": "Cover and leave in a warm place until doubled.", "duration_seconds": 3600},
+        {"instruction": "Cut the dough into 14 pieces and roll each into a rope 30 cm long. Join the ends, twist the ring once into an eight and press the crossing firmly."},
+        {"instruction": "Leave the doughnuts on oiled baking paper, covered, until puffy.", "duration_seconds": 1800},
+        {"instruction": "Heat the oil to 170 °C in a wide pot, no more than half full."},
+        {"instruction": "Fry 2 or 3 at a time, turning once, until deep golden on both sides.", "duration_seconds": 240},
+        {"instruction": "Drain on paper for a minute, then roll in the sugar while still hot. Best the same day."}
+      ]
+    }
+  ]
+}

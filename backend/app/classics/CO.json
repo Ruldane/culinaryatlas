@@ -1,0 +1,140 @@
+{
+  "country": "CO",
+  "imports": [],
+  "recipes": [
+    {
+      "title": "Ajiaco santafereño, chicken and three-potato soup",
+      "wikipedia": "Ajiaco",
+      "description": "Bogotá's thick chicken soup with three kinds of potato and the herb guascas, served with corn, cream, capers and avocado. One potato must melt completely: it is the only thickener.",
+      "servings": 6, "prep_minutes": 40, "cook_minutes": 95, "total_minutes": 135,
+      "difficulty": "medium",
+      "countries": ["CO"],
+      "terms": [{"kind": "region", "name": "Bogotá", "country": "CO"}, {"kind": "specialty", "name": "Soup"}],
+      "ingredients": [
+        {"name": "bone-in chicken breasts", "ingredient": "Chicken", "quantity": "1.2", "unit": "kg", "note": "without skin"},
+        {"name": "water", "ingredient": "Water", "quantity": "2.5", "unit": "l"},
+        {"name": "spring onions", "ingredient": "Spring onion", "quantity": "4", "note": "tied together"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "3", "unit": "clove", "note": "crushed"},
+        {"name": "cilantro", "ingredient": "Cilantro", "quantity": "6", "unit": "sprig", "note": "tied together"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "2", "unit": "tsp"},
+        {"name": "floury potatoes", "ingredient": "Potato", "quantity": "700", "unit": "g", "note": "peeled, in thin slices"},
+        {"name": "waxy potatoes", "ingredient": "Potato", "quantity": "500", "unit": "g", "note": "peeled, in thick slices"},
+        {"name": "small yellow potatoes", "ingredient": "Potato", "quantity": "500", "unit": "g", "note": "papa criolla, sold frozen, or Yukon Gold in pieces"},
+        {"name": "corn cobs", "ingredient": "Corn", "quantity": "3", "note": "halved"},
+        {"name": "dried guascas", "ingredient": "Guascas", "quantity": "3", "unit": "tbsp", "note": "from a Latin American shop; without it, 1 bay leaf and 1 teaspoon of oregano give another but good taste"},
+        {"name": "cream", "ingredient": "Cream", "quantity": "150", "unit": "ml", "section": "To serve"},
+        {"name": "capers", "ingredient": "Caper", "quantity": "4", "unit": "tbsp", "note": "drained", "section": "To serve"},
+        {"name": "avocados", "ingredient": "Avocado", "quantity": "2", "note": "sliced", "section": "To serve"}
+      ],
+      "steps": [
+        {"instruction": "Put the chicken in a large pot with the water, spring onions, garlic, cilantro and salt. Bring to a boil, skim, and simmer gently.", "duration_seconds": 1800},
+        {"instruction": "Take out the chicken when it reads 74 °C in the center. Discard the spring onions and cilantro. Shred the meat and keep it in the fridge."},
+        {"instruction": "Add the floury potatoes to the broth and cook until they start to fall apart.", "duration_seconds": 1500},
+        {"instruction": "Add the waxy potatoes and the corn and simmer.", "duration_seconds": 900},
+        {"instruction": "Add the yellow potatoes and the guascas and cook, stirring now and then, until the soup is thick and only the waxy slices are still whole.", "duration_seconds": 1200},
+        {"instruction": "Return the chicken and heat it through until steaming. Taste for salt.", "duration_seconds": 300},
+        {"instruction": "Serve in deep bowls with a piece of corn. Put the cream, capers and avocado on the table, so that everybody adds their own."}
+      ]
+    },
+    {
+      "title": "Bandeja paisa",
+      "wikipedia": "Bandeja paisa",
+      "description": "The big platter of Antioquia: red beans, rice, seasoned ground beef, crisp pork belly, chorizo, plantain, egg and avocado. Cook the beans the day before and the rest is easy.",
+      "servings": 6, "prep_minutes": 60, "cook_minutes": 150, "total_minutes": 720,
+      "difficulty": "hard",
+      "countries": ["CO"],
+      "terms": [{"kind": "region", "name": "Antioquia", "country": "CO"}],
+      "ingredients": [
+        {"name": "dried cranberry beans", "ingredient": "Cranberry bean", "quantity": "400", "unit": "g", "note": "or red kidney beans", "section": "For the beans"},
+        {"name": "carrot", "ingredient": "Carrot", "quantity": "1", "note": "grated", "section": "For the beans"},
+        {"name": "green plantain", "ingredient": "Plantain", "quantity": "0.5", "note": "peeled, in small dice", "section": "For the beans"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1.5", "unit": "tsp", "section": "For the beans"},
+        {"name": "vegetable oil", "ingredient": "Vegetable oil", "quantity": "3", "unit": "tbsp", "section": "For the hogao sauce"},
+        {"name": "spring onions", "ingredient": "Spring onion", "quantity": "6", "note": "sliced", "section": "For the hogao sauce"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "3", "unit": "clove", "note": "chopped", "section": "For the hogao sauce"},
+        {"name": "tomatoes", "ingredient": "Tomato", "quantity": "5", "note": "chopped", "section": "For the hogao sauce"},
+        {"name": "ground cumin", "ingredient": "Cumin", "quantity": "1", "unit": "tsp", "section": "For the hogao sauce"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "0.5", "unit": "tsp", "section": "For the hogao sauce"},
+        {"name": "pork belly with skin", "ingredient": "Pork", "quantity": "700", "unit": "g", "note": "in 6 strips, skin scored", "section": "For the platter"},
+        {"name": "water", "ingredient": "Water", "quantity": "250", "unit": "ml", "section": "For the platter"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1", "unit": "tsp", "section": "For the platter"},
+        {"name": "ground beef", "ingredient": "Beef", "quantity": "500", "unit": "g", "section": "For the platter"},
+        {"name": "fresh pork chorizos", "ingredient": "Sausage", "quantity": "6", "section": "For the platter"},
+        {"name": "long-grain rice", "ingredient": "Rice", "quantity": "350", "unit": "g", "section": "For the platter"},
+        {"name": "ripe plantains", "ingredient": "Plantain", "quantity": "2", "note": "peeled, in long slices", "section": "For the platter"},
+        {"name": "vegetable oil", "ingredient": "Vegetable oil", "quantity": "100", "unit": "ml", "note": "for frying", "section": "For the platter"},
+        {"name": "eggs", "ingredient": "Egg", "quantity": "6", "section": "For the platter"},
+        {"name": "avocados", "ingredient": "Avocado", "quantity": "2", "note": "sliced", "section": "For the platter"}
+      ],
+      "steps": [
+        {"instruction": "Soak the beans in plenty of cold water overnight, then drain them.", "duration_seconds": 28800},
+        {"instruction": "Cover the beans with 2 liters of fresh water and boil them hard for 10 minutes. Add the carrot and green plantain and simmer until the beans are creamy, about 90 minutes. Salt them at the end.", "duration_seconds": 6000},
+        {"instruction": "For the hogao, soften the spring onions in the oil, add the garlic, tomatoes, cumin and salt and cook to a thick sauce. Stir half of it into the beans.", "duration_seconds": 900},
+        {"instruction": "Put the pork belly in a heavy pan with the water and salt. Simmer until the water is gone, then fry it in its own fat, turning it, until crisp and brown.", "duration_seconds": 3600},
+        {"instruction": "Fry the ground beef in a dry pan until brown and 71 °C in the center. Stir in the rest of the hogao.", "duration_seconds": 600},
+        {"instruction": "Cook the rice in 700 ml of salted water, covered, until dry and fluffy.", "duration_seconds": 1080},
+        {"instruction": "Fry the chorizos over medium heat until they read 71 °C in the center. In another pan, fry the ripe plantains in the oil until dark gold.", "duration_seconds": 900},
+        {"instruction": "Fry the eggs in the plantain pan until the whites are set and the yolks have thickened.", "duration_seconds": 240},
+        {"instruction": "Give each plate some rice and beans, and lay the beef, pork belly, chorizo, plantain, egg and avocado around them."}
+      ]
+    },
+    {
+      "title": "Changua, milk and egg soup",
+      "wikipedia": "Changua",
+      "description": "A breakfast soup of the cold highlands around Bogotá: hot milk and water with eggs, spring onion and cilantro over dry bread. Keep it just under a boil, so that the milk does not split.",
+      "servings": 4, "prep_minutes": 10, "cook_minutes": 15, "total_minutes": 25,
+      "difficulty": "easy",
+      "countries": ["CO"],
+      "terms": [{"kind": "region", "name": "Bogotá", "country": "CO"}, {"kind": "specialty", "name": "Soup"}],
+      "ingredients": [
+        {"name": "butter", "ingredient": "Butter", "quantity": "20", "unit": "g"},
+        {"name": "spring onions", "ingredient": "Spring onion", "quantity": "5", "note": "sliced"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "1", "unit": "clove", "note": "crushed"},
+        {"name": "water", "ingredient": "Water", "quantity": "700", "unit": "ml"},
+        {"name": "whole milk", "ingredient": "Milk", "quantity": "700", "unit": "ml"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1.5", "unit": "tsp"},
+        {"name": "eggs", "ingredient": "Egg", "quantity": "4"},
+        {"name": "stale bread", "ingredient": "Bread", "quantity": "4", "unit": "slice", "note": "thick"},
+        {"name": "fresh white cheese", "ingredient": "Cheese", "quantity": "100", "unit": "g", "note": "in small cubes"},
+        {"name": "cilantro", "ingredient": "Cilantro", "quantity": "4", "unit": "tbsp", "note": "chopped"}
+      ],
+      "steps": [
+        {"instruction": "Melt the butter in a wide pot and soften most of the spring onions with the garlic. Keep a few slices for the end.", "duration_seconds": 180},
+        {"instruction": "Add the water and salt and boil for 3 minutes. Pour in the milk and heat until small bubbles show at the edge.", "duration_seconds": 360},
+        {"instruction": "Break each egg into a cup and slide it gently into the soup, one beside the other."},
+        {"instruction": "Cover and poach over low heat until the whites are firm and the yolks are set as you like them. For children, pregnant women and older people, cook the yolks firm.", "duration_seconds": 240},
+        {"instruction": "Put the stale bread and the cheese in 4 bowls. Lift an egg into each one and ladle the hot soup over it."},
+        {"instruction": "Scatter the cilantro and the last spring onions on top and serve at once."}
+      ]
+    },
+    {
+      "title": "Cholado, shaved ice with tropical fruit",
+      "wikipedia": "Cholado",
+      "description": "A tall glass of crushed ice, chopped fruit, berry syrup and condensed milk from Jamundí, near Cali. Have the fruit cut and cold before you crush the ice.",
+      "servings": 4, "prep_minutes": 25, "cook_minutes": null, "total_minutes": 25,
+      "difficulty": "easy",
+      "countries": ["CO"],
+      "terms": [{"kind": "region", "name": "Valle del Cauca", "country": "CO"}, {"kind": "specialty", "name": "Dessert"}],
+      "ingredients": [
+        {"name": "pineapple", "ingredient": "Pineapple", "quantity": "300", "unit": "g", "note": "peeled and diced"},
+        {"name": "papaya", "ingredient": "Papaya", "quantity": "300", "unit": "g", "note": "peeled, seeded and diced"},
+        {"name": "mango", "ingredient": "Mango", "quantity": "1", "note": "diced"},
+        {"name": "strawberries", "ingredient": "Strawberry", "quantity": "200", "unit": "g", "note": "quartered"},
+        {"name": "banana", "ingredient": "Banana", "quantity": "1", "note": "sliced"},
+        {"name": "passion fruits", "ingredient": "Passion fruit", "quantity": "3", "note": "pulp scooped out"},
+        {"name": "lime juice", "ingredient": "Lime", "quantity": "2", "unit": "tbsp"},
+        {"name": "ice cubes", "ingredient": "Ice", "quantity": "800", "unit": "g", "note": "made with drinking water"},
+        {"name": "blackberry syrup", "ingredient": "Fruit syrup", "quantity": "120", "unit": "ml", "note": "or another red fruit syrup"},
+        {"name": "sweetened condensed milk", "ingredient": "Condensed milk", "quantity": "160", "unit": "ml"},
+        {"name": "wafer biscuits", "ingredient": "Wafer", "quantity": "4"}
+      ],
+      "steps": [
+        {"instruction": "Wash all the fruit before you cut it. Mix the pineapple, papaya, mango, strawberries and banana with the lime juice and keep them in the fridge."},
+        {"instruction": "Crush the ice cubes in a strong blender in short pulses, until it looks like coarse snow."},
+        {"instruction": "Fill 4 tall glasses one third full with ice and pour half of the blackberry syrup over it."},
+        {"instruction": "Add the fruit, then a second layer of ice and the rest of the syrup."},
+        {"instruction": "Finish with the passion fruit pulp and the condensed milk. Stick a wafer in each glass and serve at once, with a long spoon and a straw."}
+      ]
+    }
+  ]
+}

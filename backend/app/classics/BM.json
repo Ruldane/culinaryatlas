@@ -1,0 +1,76 @@
+{
+  "country": "BM",
+  "imports": [],
+  "recipes": [
+    {
+      "title": "Bermuda fish chowder",
+      "wikipedia": "Bermuda fish chowder",
+      "description": "A dark, peppery fish and tomato soup finished with black rum and sherry pepper sauce. It needs a long simmer: the fish melts into the soup and thickens it.",
+      "servings": 8, "prep_minutes": 35, "cook_minutes": 120, "total_minutes": 155,
+      "difficulty": "medium",
+      "countries": ["BM"],
+      "terms": [{"kind": "specialty", "name": "Soup"}],
+      "ingredients": [
+        {"name": "white fish fillets", "ingredient": "White fish", "quantity": "800", "unit": "g", "note": "snapper, sea bass or cod"},
+        {"name": "fish stock", "ingredient": "Fish stock", "quantity": "2", "unit": "l"},
+        {"name": "streaky bacon", "ingredient": "Bacon", "quantity": "100", "unit": "g", "note": "diced"},
+        {"name": "butter", "ingredient": "Butter", "quantity": "30", "unit": "g"},
+        {"name": "onions", "ingredient": "Onion", "quantity": "2", "note": "chopped"},
+        {"name": "celery stalks", "ingredient": "Celery", "quantity": "4", "note": "diced"},
+        {"name": "carrots", "ingredient": "Carrot", "quantity": "3", "note": "diced"},
+        {"name": "green bell pepper", "ingredient": "Bell pepper", "quantity": "1", "note": "diced"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "3", "unit": "clove", "note": "chopped"},
+        {"name": "chopped tomatoes", "ingredient": "Tomato", "quantity": "1", "unit": "can", "note": "800 g"},
+        {"name": "potatoes", "ingredient": "Potato", "quantity": "500", "unit": "g", "note": "diced"},
+        {"name": "dried thyme", "ingredient": "Thyme", "quantity": "1", "unit": "tsp"},
+        {"name": "bay leaves", "ingredient": "Bay leaf", "quantity": "2"},
+        {"name": "ground cloves", "ingredient": "Clove", "quantity": "0.25", "unit": "tsp"},
+        {"name": "Worcestershire sauce", "ingredient": "Worcestershire sauce", "quantity": "2", "unit": "tbsp"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1", "unit": "tsp"},
+        {"name": "black rum", "ingredient": "Rum", "quantity": "60", "unit": "ml"},
+        {"name": "sherry pepper sauce", "ingredient": "Hot sauce", "quantity": "2", "unit": "tbsp", "note": "or dry sherry with a few drops of hot sauce"}
+      ],
+      "steps": [
+        {"instruction": "Check the fish for bones. Bring the fish stock to a gentle simmer, add the fish and cook until it flakes.", "duration_seconds": 600},
+        {"instruction": "Meanwhile, fry the bacon in the butter in a large pot until its fat runs. Add the onions, celery, carrots and bell pepper and soften them.", "duration_seconds": 720},
+        {"instruction": "Stir in the garlic, then the tomatoes, thyme, bay leaves, cloves and Worcestershire sauce. Cook until thick.", "duration_seconds": 600},
+        {"instruction": "Pour in the stock with the fish, broken into small flakes. Add the salt and simmer half covered, stirring now and then.", "duration_seconds": 3000},
+        {"instruction": "Add the potatoes and simmer until they are soft and the soup is thick.", "duration_seconds": 1800},
+        {"instruction": "Stir in the black rum and simmer for 5 more minutes. Take out the bay leaves.", "duration_seconds": 300},
+        {"instruction": "Season with the sherry pepper sauce, taste for salt, and put more rum and pepper sauce on the table."}
+      ]
+    },
+    {
+      "title": "Codfish and potatoes, Bermuda breakfast",
+      "wikipedia": "Bermudian cuisine",
+      "pictured": false,
+      "description": "The Sunday breakfast of Bermuda: salt cod and boiled potatoes with egg, banana, avocado and a warm tomato and onion sauce. Start the day before, because the cod must soak.",
+      "servings": 4, "prep_minutes": 25, "cook_minutes": 45, "total_minutes": 1510,
+      "difficulty": "easy",
+      "countries": ["BM"],
+      "terms": [],
+      "ingredients": [
+        {"name": "salt cod", "ingredient": "Cod", "quantity": "700", "unit": "g"},
+        {"name": "potatoes", "ingredient": "Potato", "quantity": "1", "unit": "kg", "note": "peeled, in large pieces"},
+        {"name": "eggs", "ingredient": "Egg", "quantity": "4"},
+        {"name": "olive oil", "ingredient": "Olive oil", "quantity": "4", "unit": "tbsp"},
+        {"name": "onions", "ingredient": "Onion", "quantity": "2", "note": "sliced"},
+        {"name": "chopped tomatoes", "ingredient": "Tomato", "quantity": "1", "unit": "can", "note": "400 g"},
+        {"name": "dried thyme", "ingredient": "Thyme", "quantity": "0.5", "unit": "tsp"},
+        {"name": "black pepper", "ingredient": "Black pepper", "quantity": "0.25", "unit": "tsp"},
+        {"name": "bananas", "ingredient": "Banana", "quantity": "4"},
+        {"name": "avocado", "ingredient": "Avocado", "quantity": "1", "note": "sliced"},
+        {"name": "butter", "ingredient": "Butter", "quantity": "40", "unit": "g", "note": "melted"}
+      ],
+      "steps": [
+        {"instruction": "Rinse the salt cod, cover it with cold water and soak it in the fridge for a day. Change the water three times.", "duration_seconds": 86400},
+        {"instruction": "Heat the olive oil in a pan and cook the onions slowly until soft and golden. Add the tomatoes, thyme and pepper and simmer to a thick sauce.", "duration_seconds": 1500},
+        {"instruction": "Put the potatoes in a large pot of cold water without salt, bring to a boil and cook for 10 minutes.", "duration_seconds": 600},
+        {"instruction": "Add the drained cod and simmer until the potatoes are tender and the fish flakes easily.", "duration_seconds": 900},
+        {"instruction": "Boil the eggs in another pan until hard, then cool, peel and halve them.", "duration_seconds": 600},
+        {"instruction": "Drain the fish and potatoes well and take out the skin and bones."},
+        {"instruction": "Arrange the cod and potatoes on plates with the eggs, peeled bananas and avocado. Pour the butter over the potatoes and the tomato sauce over the fish."}
+      ]
+    }
+  ]
+}

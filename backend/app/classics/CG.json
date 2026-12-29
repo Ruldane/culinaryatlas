@@ -1,0 +1,120 @@
+{
+  "country": "CG",
+  "imports": [],
+  "recipes": [
+    {
+      "title": "Poulet moambe, chicken in palm butter sauce",
+      "wikipedia": "Moambe chicken",
+      "description": "Chicken simmered in palm butter with onion, garlic and chile until the sauce turns thick and brick red. Palm butter is sold in cans as palm nut cream or sauce graine.",
+      "servings": 6, "prep_minutes": 20, "cook_minutes": 70, "total_minutes": 90,
+      "difficulty": "medium",
+      "countries": ["CG", "CD", "AO", "GA"],
+      "terms": [{"kind": "specialty", "name": "Stew"}],
+      "ingredients": [
+        {"name": "chicken thighs and drumsticks", "ingredient": "Chicken", "quantity": "1.5", "unit": "kg"},
+        {"name": "lemon", "ingredient": "Lemon", "quantity": "1", "note": "juiced"},
+        {"name": "vegetable oil", "ingredient": "Vegetable oil", "quantity": "2", "unit": "tbsp"},
+        {"name": "onions", "ingredient": "Onion", "quantity": "2", "note": "chopped"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "4", "unit": "clove", "note": "crushed"},
+        {"name": "tomatoes", "ingredient": "Tomato", "quantity": "3", "note": "chopped"},
+        {"name": "palm nut cream", "ingredient": "Palm nut cream", "quantity": "800", "unit": "g", "note": "1 large can, without added seasoning"},
+        {"name": "water", "ingredient": "Water", "quantity": "300", "unit": "ml"},
+        {"name": "hot chile", "ingredient": "Chile pepper", "quantity": "1", "note": "left whole"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "2", "unit": "tsp"}
+      ],
+      "steps": [
+        {"instruction": "Rub the chicken with the lemon juice and half of the salt."},
+        {"instruction": "Heat the vegetable oil in a heavy pot and brown the chicken on all sides. Set it aside."},
+        {"instruction": "Cook the onions in the same pot until golden, add the garlic and tomatoes and cook until thick.", "duration_seconds": 600},
+        {"instruction": "Stir in the palm nut cream, the water and the rest of the salt. Bring to a boil and cook uncovered, stirring often.", "duration_seconds": 600},
+        {"instruction": "Return the chicken with the whole chile. Cover halfway and simmer on low heat until the chicken is tender and reads 74 °C in the center.", "duration_seconds": 2100},
+        {"instruction": "Keep simmering without the lid until red oil shines on the surface and the sauce coats the chicken."},
+        {"instruction": "Take out the chile, taste for salt and serve hot."}
+      ]
+    },
+    {
+      "title": "Thomson, grilled horse mackerel with onion and chile",
+      "wikipedia": "Congolese cuisine", "pictured": false,
+      "description": "Horse mackerel, called thomson at the market, grilled whole and covered with onions in lemon and chile. Any fresh mackerel works; dry the skin well so that it does not stick.",
+      "servings": 4, "prep_minutes": 25, "cook_minutes": 20, "total_minutes": 75,
+      "difficulty": "easy",
+      "countries": ["CG", "CD"],
+      "terms": [{"kind": "specialty", "name": "Grill"}],
+      "ingredients": [
+        {"name": "whole horse mackerel", "ingredient": "Mackerel", "quantity": "4", "note": "about 350 g each, cleaned; or common mackerel"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "4", "unit": "clove"},
+        {"name": "fresh ginger", "ingredient": "Ginger", "quantity": "15", "unit": "g", "note": "peeled"},
+        {"name": "lemons", "ingredient": "Lemon", "quantity": "2", "note": "juiced"},
+        {"name": "vegetable oil", "ingredient": "Vegetable oil", "quantity": "5", "unit": "tbsp"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1.5", "unit": "tsp"},
+        {"name": "onions", "ingredient": "Onion", "quantity": "2", "note": "sliced into thin rings"},
+        {"name": "hot chiles", "ingredient": "Chile pepper", "quantity": "2", "note": "finely chopped"},
+        {"name": "tomatoes", "ingredient": "Tomato", "quantity": "2", "note": "diced"}
+      ],
+      "steps": [
+        {"instruction": "Cut 3 slashes in each side of the mackerel, down to the bone."},
+        {"instruction": "Blend the garlic, ginger, salt, half of the lemon juice and 3 tablespoons of the vegetable oil. Rub it into the slashes and the belly."},
+        {"instruction": "Cover the fish and leave it in the fridge.", "duration_seconds": 1800},
+        {"instruction": "Mix the onions, chiles and tomatoes with the rest of the lemon juice and oil and a pinch of salt."},
+        {"instruction": "Heat a grill or broiler until very hot, wipe the paste off the skin and oil the rack."},
+        {"instruction": "Grill the fish, turning it once, until the skin is charred in places and the flesh at the bone reaches 63 °C.", "duration_seconds": 960},
+        {"instruction": "Cover the hot fish with the onions, chiles and tomatoes and serve."}
+      ]
+    },
+    {
+      "title": "Dongo-dongo, okra sauce",
+      "wikipedia": "Congolese cuisine", "pictured": false,
+      "description": "Finely cut okra cooked with eggplant, tomato and palm oil to a soft, stretchy sauce for scooping with a ball of fufu. Cut the okra small: that is what makes it bind.",
+      "servings": 4, "prep_minutes": 20, "cook_minutes": 30, "total_minutes": 50,
+      "difficulty": "easy",
+      "countries": ["CG", "CD"],
+      "terms": [{"kind": "specialty", "name": "Sauce"}],
+      "ingredients": [
+        {"name": "okra", "ingredient": "Okra", "quantity": "500", "unit": "g", "note": "fresh or frozen"},
+        {"name": "eggplant", "ingredient": "Eggplant", "quantity": "1", "note": "small, peeled and diced"},
+        {"name": "onion", "ingredient": "Onion", "quantity": "1", "note": "chopped"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "3", "unit": "clove", "note": "crushed"},
+        {"name": "tomatoes", "ingredient": "Tomato", "quantity": "2", "note": "chopped"},
+        {"name": "water", "ingredient": "Water", "quantity": "500", "unit": "ml"},
+        {"name": "red palm oil", "ingredient": "Palm oil", "quantity": "3", "unit": "tbsp"},
+        {"name": "hot chile", "ingredient": "Chile pepper", "quantity": "1", "note": "left whole"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1", "unit": "tsp"}
+      ],
+      "steps": [
+        {"instruction": "Rinse and dry the okra, cut off the ends and chop it finely."},
+        {"instruction": "Bring the water to a boil with the eggplant, onion, garlic, tomatoes and salt and simmer until the eggplant is soft.", "duration_seconds": 600},
+        {"instruction": "Crush the eggplant against the side of the pot with a spoon."},
+        {"instruction": "Add the okra and the whole chile. Simmer uncovered, stirring often, until the okra is tender and the sauce stretches from the spoon.", "duration_seconds": 720},
+        {"instruction": "Stir in the palm oil and cook until it blends into the sauce.", "duration_seconds": 300},
+        {"instruction": "Take out the chile, taste for salt and serve at once."}
+      ]
+    },
+    {
+      "title": "Ngai-ngai ya musaka, sorrel leaves in palm sauce",
+      "wikipedia": "Congolese cuisine", "pictured": false,
+      "description": "Sour leaves of the roselle plant cooked in palm butter with smoked fish, sharp and rich at once. Outside Africa, use garden sorrel, or spinach with lemon juice.",
+      "servings": 4, "prep_minutes": 20, "cook_minutes": 45, "total_minutes": 65,
+      "difficulty": "medium",
+      "countries": ["CG", "CD"],
+      "terms": [{"kind": "specialty", "name": "Stew"}],
+      "ingredients": [
+        {"name": "roselle leaves", "ingredient": "Sorrel", "quantity": "800", "unit": "g", "note": "or garden sorrel; or spinach with the juice of 1 lemon"},
+        {"name": "palm nut cream", "ingredient": "Palm nut cream", "quantity": "400", "unit": "g", "note": "canned"},
+        {"name": "water", "ingredient": "Water", "quantity": "200", "unit": "ml"},
+        {"name": "onion", "ingredient": "Onion", "quantity": "1", "note": "chopped"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "3", "unit": "clove", "note": "crushed"},
+        {"name": "scallions", "ingredient": "Scallion", "quantity": "3", "note": "chopped"},
+        {"name": "smoked fish", "ingredient": "Smoked fish", "quantity": "250", "unit": "g", "note": "skin and bones removed, in pieces"},
+        {"name": "hot chile", "ingredient": "Chile pepper", "quantity": "1", "note": "left whole"},
+        {"name": "salt", "ingredient": "Salt", "text": "Salt, to taste"}
+      ],
+      "steps": [
+        {"instruction": "Pull the roselle leaves off their stems and wash them in two changes of water."},
+        {"instruction": "Boil the leaves in plenty of water until they lose their bright color. Drain them and press out the water. This takes away part of the acidity.", "duration_seconds": 300},
+        {"instruction": "Bring the palm nut cream and the measured water to a boil with the onion and garlic. Simmer, stirring, until slightly thick.", "duration_seconds": 900},
+        {"instruction": "Add the leaves, scallions, smoked fish and whole chile. Cook on low heat, stirring gently, until the leaves melt into the sauce and oil rises.", "duration_seconds": 1200},
+        {"instruction": "Take out the chile. Taste before you add salt, because the fish is salty, and serve hot."}
+      ]
+    }
+  ]
+}

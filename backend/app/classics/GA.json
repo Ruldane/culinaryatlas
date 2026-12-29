@@ -1,0 +1,118 @@
+{
+  "country": "GA",
+  "imports": [],
+  "recipes": [
+    {
+      "title": "Poulet à la moutarde, mustard chicken",
+      "wikipedia": "Gabonese cuisine", "pictured": false,
+      "description": "Chicken cooked down with a great deal of onion, garlic, mustard and lemon juice. The onions melt into a sharp, golden sauce, so do not cut back on them.",
+      "servings": 4, "prep_minutes": 20, "cook_minutes": 60, "total_minutes": 140,
+      "difficulty": "easy",
+      "countries": ["GA"],
+      "terms": [{"kind": "specialty", "name": "Stew"}],
+      "ingredients": [
+        {"name": "chicken thighs", "ingredient": "Chicken", "quantity": "1.2", "unit": "kg", "note": "with skin and bone"},
+        {"name": "Dijon mustard", "ingredient": "Mustard", "quantity": "6", "unit": "tbsp"},
+        {"name": "lemons", "ingredient": "Lemon", "quantity": "2", "note": "juiced"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "6", "unit": "clove", "note": "crushed"},
+        {"name": "ground black pepper", "ingredient": "Black pepper", "quantity": "1", "unit": "tsp"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1.5", "unit": "tsp"},
+        {"name": "vegetable oil", "ingredient": "Vegetable oil", "quantity": "3", "unit": "tbsp"},
+        {"name": "onions", "ingredient": "Onion", "quantity": "5", "note": "sliced"},
+        {"name": "water", "ingredient": "Water", "quantity": "200", "unit": "ml"}
+      ],
+      "steps": [
+        {"instruction": "Mix 4 tablespoons of the mustard with the lemon juice, garlic, black pepper and salt."},
+        {"instruction": "Turn the chicken in this marinade, cover and leave it in the fridge.", "duration_seconds": 3600},
+        {"instruction": "Lift the chicken out and scrape the marinade back into the bowl. Heat the vegetable oil in a wide pot and brown the chicken on both sides. Set it aside."},
+        {"instruction": "Cook the onions in the same pot, stirring, until soft and golden.", "duration_seconds": 900},
+        {"instruction": "Add the marinade and the water, bring to a boil and return the chicken. Cover and simmer until the chicken is tender and reads 74 °C in the center.", "duration_seconds": 1800},
+        {"instruction": "Uncover, stir in the rest of the mustard and simmer until the sauce coats the chicken.", "duration_seconds": 300},
+        {"instruction": "Taste for salt and serve hot."}
+      ]
+    },
+    {
+      "title": "Smoked fish with eggplant and tomato",
+      "wikipedia": "Gabonese cuisine", "pictured": false,
+      "description": "Hot-smoked fish warmed in a soft stew of eggplant, tomato and chile. The fish brings salt and smoke, so taste the sauce before you season it.",
+      "servings": 4, "prep_minutes": 20, "cook_minutes": 40, "total_minutes": 60,
+      "difficulty": "easy",
+      "countries": ["GA"],
+      "terms": [{"kind": "specialty", "name": "Stew"}],
+      "ingredients": [
+        {"name": "hot-smoked mackerel", "ingredient": "Smoked fish", "quantity": "400", "unit": "g", "note": "skin and bones removed"},
+        {"name": "eggplants", "ingredient": "Eggplant", "quantity": "3", "note": "cubed"},
+        {"name": "peanut oil", "ingredient": "Peanut oil", "quantity": "5", "unit": "tbsp"},
+        {"name": "onions", "ingredient": "Onion", "quantity": "2", "note": "chopped"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "4", "unit": "clove", "note": "chopped"},
+        {"name": "tomatoes", "ingredient": "Tomato", "quantity": "5", "note": "chopped"},
+        {"name": "hot chile", "ingredient": "Chile pepper", "quantity": "1", "note": "left whole"},
+        {"name": "water", "ingredient": "Water", "quantity": "200", "unit": "ml"},
+        {"name": "salt", "ingredient": "Salt", "text": "Salt, to taste"}
+      ],
+      "steps": [
+        {"instruction": "Heat the peanut oil in a wide pot and brown the eggplants, stirring, until soft at the edges.", "duration_seconds": 600},
+        {"instruction": "Add the onions and garlic and cook until soft.", "duration_seconds": 360},
+        {"instruction": "Add the tomatoes, water and whole chile. Cover and simmer until the eggplants collapse.", "duration_seconds": 900},
+        {"instruction": "Break the smoked mackerel into large pieces and check for bones."},
+        {"instruction": "Lay the fish on the sauce, cover and simmer without stirring until it is steaming hot in the middle.", "duration_seconds": 480},
+        {"instruction": "Take out the chile, add salt only if it needs some, and serve."}
+      ]
+    },
+    {
+      "title": "Brochettes, grilled beef skewers",
+      "wikipedia": "Gabonese cuisine", "pictured": false,
+      "description": "Beef skewers with garlic, ginger and chile, grilled fast over hot coals and eaten straight from the stick. Cut all the pieces the same size so that they cook together.",
+      "servings": 4, "prep_minutes": 25, "cook_minutes": 12, "total_minutes": 160,
+      "difficulty": "easy",
+      "countries": ["GA"],
+      "terms": [{"kind": "specialty", "name": "Grill"}],
+      "ingredients": [
+        {"name": "beef sirloin", "ingredient": "Beef", "quantity": "800", "unit": "g", "note": "in 2.5 cm cubes"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "4", "unit": "clove", "note": "crushed"},
+        {"name": "fresh ginger", "ingredient": "Ginger", "quantity": "15", "unit": "g", "note": "grated"},
+        {"name": "cayenne pepper", "ingredient": "Cayenne pepper", "quantity": "0.5", "unit": "tsp"},
+        {"name": "ground black pepper", "ingredient": "Black pepper", "quantity": "1", "unit": "tsp"},
+        {"name": "peanut oil", "ingredient": "Peanut oil", "quantity": "4", "unit": "tbsp"},
+        {"name": "lemon", "ingredient": "Lemon", "quantity": "1", "note": "juiced"},
+        {"name": "onions", "ingredient": "Onion", "quantity": "2", "note": "cut into wedges"},
+        {"name": "green bell pepper", "ingredient": "Bell pepper", "quantity": "1", "note": "in squares"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1.5", "unit": "tsp"}
+      ],
+      "steps": [
+        {"instruction": "Mix the garlic, ginger, cayenne pepper, black pepper, peanut oil and lemon juice."},
+        {"instruction": "Coat the beef with the mixture, cover and leave it in the fridge. If you use wooden skewers, soak them in water.", "duration_seconds": 7200},
+        {"instruction": "Thread the beef on skewers with pieces of onion and bell pepper between. Sprinkle with the salt."},
+        {"instruction": "Heat a grill or a grill pan until very hot."},
+        {"instruction": "Grill the skewers, turning them often, until the beef is browned outside and 63 °C in the center.", "duration_seconds": 600},
+        {"instruction": "Rest the skewers for a few minutes and serve hot.", "duration_seconds": 180}
+      ]
+    },
+    {
+      "title": "Baked bananas with sour cream and brown sugar",
+      "wikipedia": "Gabonese cuisine", "pictured": false,
+      "description": "Bananas in a buttery breadcrumb crust, baked until creamy and served with sour cream and brown sugar. Choose bananas that are yellow but still firm.",
+      "servings": 4, "prep_minutes": 15, "cook_minutes": 15, "total_minutes": 30,
+      "difficulty": "easy",
+      "countries": ["GA"],
+      "terms": [{"kind": "specialty", "name": "Dessert"}],
+      "ingredients": [
+        {"name": "firm ripe bananas", "ingredient": "Banana", "quantity": "4"},
+        {"name": "egg", "ingredient": "Egg", "quantity": "1"},
+        {"name": "orange juice", "ingredient": "Orange juice", "quantity": "2", "unit": "tbsp"},
+        {"name": "dry breadcrumbs", "ingredient": "Breadcrumbs", "quantity": "100", "unit": "g"},
+        {"name": "butter", "ingredient": "Butter", "quantity": "50", "unit": "g", "note": "melted"},
+        {"name": "sour cream", "ingredient": "Sour cream", "quantity": "150", "unit": "g"},
+        {"name": "brown sugar", "ingredient": "Brown sugar", "quantity": "4", "unit": "tbsp"}
+      ],
+      "steps": [
+        {"instruction": "Heat the oven to 200 °C and brush a baking dish with a little of the melted butter."},
+        {"instruction": "Beat the egg with the orange juice in a shallow bowl and spread the breadcrumbs on a plate."},
+        {"instruction": "Peel the bananas and cut them in half across. Dip them in the egg, then roll them in the breadcrumbs, pressing so that they stick."},
+        {"instruction": "Set the bananas in the dish and drizzle the rest of the butter over them."},
+        {"instruction": "Bake until the crust is golden and crisp and the bananas are soft inside, turning them once.", "duration_seconds": 900},
+        {"instruction": "Serve hot with the sour cream and the brown sugar on top."}
+      ]
+    }
+  ]
+}

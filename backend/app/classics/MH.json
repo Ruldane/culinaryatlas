@@ -1,0 +1,63 @@
+{
+  "country": "MH",
+  "imports": [],
+  "recipes": [
+    {
+      "title": "Chukuchuk, rice balls in coconut",
+      "wikipedia": "Chukuchuk",
+      "description": "Sticky rice pressed into balls the size of a golf ball and rolled in fresh coconut, made for parties and to go with grilled fish. Wet hands keep them neat.",
+      "servings": 6,
+      "prep_minutes": 25,
+      "cook_minutes": 18,
+      "total_minutes": 60,
+      "difficulty": "easy",
+      "countries": ["MH"],
+      "terms": [{"kind": "specialty", "name": "Rice"}],
+      "ingredients": [
+        {"name": "Calrose rice", "ingredient": "Short-grain rice", "quantity": "400", "unit": "g", "note": "or sushi rice"},
+        {"name": "water", "ingredient": "Water", "quantity": "560", "unit": "ml"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "0.75", "unit": "tsp"},
+        {"name": "grated coconut", "ingredient": "Coconut", "quantity": "180", "unit": "g", "note": "fresh or frozen and thawed; soak dried coconut in a little hot water"}
+      ],
+      "steps": [
+        {"instruction": "Rinse the rice twice and drain it. Unlike other rice, it should stay sticky."},
+        {"instruction": "Put the rice, water and salt in a pot, bring to a boil, cover and cook on the lowest heat.", "duration_seconds": 960},
+        {"instruction": "Leave the rice covered off the heat, then stir it and let it cool until you can touch it.", "duration_seconds": 600},
+        {"instruction": "Spread the grated coconut on a plate."},
+        {"instruction": "With wet hands press spoonfuls of the warm rice into firm balls of about 4 cm."},
+        {"instruction": "Roll the balls in the coconut until covered. Serve them the same day, and do not leave them out for more than 2 hours."}
+      ]
+    },
+    {
+      "title": "Fried reef fish with lime and soy",
+      "wikipedia": "Marshallese cuisine", "pictured": false,
+      "description": "Whole small fish fried until the fins crackle, with a sharp dip of lime, soy and chili. Dry the fish very well: water makes the oil spit.",
+      "servings": 4,
+      "prep_minutes": 20,
+      "cook_minutes": 20,
+      "total_minutes": 40,
+      "difficulty": "easy",
+      "countries": ["MH"],
+      "terms": [],
+      "ingredients": [
+        {"name": "small whole snappers", "ingredient": "Snapper", "quantity": "4", "note": "about 350 g each, scaled and gutted; or sea bream"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1.5", "unit": "tsp"},
+        {"name": "black pepper", "ingredient": "Black pepper", "quantity": "0.5", "unit": "tsp"},
+        {"name": "all-purpose flour", "ingredient": "Flour", "quantity": "60", "unit": "g"},
+        {"name": "vegetable oil", "ingredient": "Vegetable oil", "quantity": "250", "unit": "ml", "note": "for frying"},
+        {"name": "limes", "ingredient": "Lime", "quantity": "3"},
+        {"name": "soy sauce", "ingredient": "Soy sauce", "quantity": "4", "unit": "tbsp"},
+        {"name": "red chili", "ingredient": "Red chili", "quantity": "1", "note": "sliced"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "1", "unit": "clove", "note": "crushed"}
+      ],
+      "steps": [
+        {"instruction": "Mix the juice of 2 limes with the soy sauce, chili and garlic for the dip."},
+        {"instruction": "Cut 3 slashes in both sides of each snapper, dry them well inside and out, and rub with the salt and pepper."},
+        {"instruction": "Dust the fish with the flour and shake off the rest."},
+        {"instruction": "Heat the oil in a wide, deep pan until a pinch of flour sizzles at once."},
+        {"instruction": "Fry the fish two at a time, 4 to 5 minutes on each side, until crisp and the flesh at the bone is opaque and reads 63 °C.", "duration_seconds": 600},
+        {"instruction": "Drain on paper and serve right away with the dip and the last lime in wedges. Watch for bones."}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,122 @@
+{
+  "country": "KW",
+  "imports": [],
+  "recipes": [
+    {
+      "title": "Mutabbaq samak, spiced fish over rice",
+      "wikipedia": "Mutabbaq samak",
+      "description": "Fried pomfret on rice cooked in fish stock, with a sweet layer of dark onions and raisins. The stock carries the taste, so make it from the heads.",
+      "servings": 4,
+      "prep_minutes": 35,
+      "cook_minutes": 75,
+      "total_minutes": 115,
+      "difficulty": "medium",
+      "countries": ["KW", "IQ", "BH", "QA"],
+      "terms": [{"kind": "specialty", "name": "Rice"}],
+      "ingredients": [
+        {"name": "whole pomfrets", "ingredient": "Pomfret", "quantity": "4", "note": "about 350 g each, cleaned, heads kept; or sea bream"},
+        {"name": "basmati rice", "ingredient": "Basmati rice", "quantity": "400", "unit": "g"},
+        {"name": "onions", "ingredient": "Onion", "quantity": "4", "note": "sliced"},
+        {"name": "ghee", "ingredient": "Ghee", "quantity": "4", "unit": "tbsp"},
+        {"name": "vegetable oil", "ingredient": "Vegetable oil", "quantity": "100", "unit": "ml", "note": "for frying"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "4", "unit": "clove", "note": "crushed"},
+        {"name": "tomatoes", "ingredient": "Tomato", "quantity": "2", "note": "chopped"},
+        {"name": "dried limes", "ingredient": "Dried lime", "quantity": "2", "note": "pierced; or 3 strips of lemon zest"},
+        {"name": "cardamom pods", "ingredient": "Cardamom", "quantity": "5", "note": "cracked"},
+        {"name": "cinnamon stick", "ingredient": "Cinnamon", "quantity": "1"},
+        {"name": "water", "ingredient": "Water", "quantity": "1.2", "unit": "l"},
+        {"name": "raisins", "ingredient": "Raisin", "quantity": "60", "unit": "g"},
+        {"name": "ground coriander", "ingredient": "Coriander seed", "quantity": "2", "unit": "tsp", "section": "For the spice mix"},
+        {"name": "ground cumin", "ingredient": "Cumin", "quantity": "1.5", "unit": "tsp", "section": "For the spice mix"},
+        {"name": "ground turmeric", "ingredient": "Turmeric", "quantity": "1", "unit": "tsp", "section": "For the spice mix"},
+        {"name": "black pepper", "ingredient": "Black pepper", "quantity": "1", "unit": "tsp", "section": "For the spice mix"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "3", "unit": "tsp", "section": "For the spice mix"}
+      ],
+      "steps": [
+        {"instruction": "Mix the coriander, cumin, turmeric, pepper and salt. Cut the heads off the pomfrets, rub the fish with half of the spice mix and keep it in the fridge."},
+        {"instruction": "Simmer the heads with a quarter of the onions, the cardamom, cinnamon, dried limes and water. Strain: you need 650 ml of stock. Put the limes back in it.", "duration_seconds": 1500},
+        {"instruction": "Meanwhile rinse the rice and soak it."},
+        {"instruction": "Cook the rest of the onions in 2 tablespoons of the ghee on medium heat until dark brown. Add the raisins for the last 2 minutes and set aside.", "duration_seconds": 1200},
+        {"instruction": "Cook the garlic and tomatoes in the rest of the ghee with the rest of the spice mix until thick. Add the stock and bring to a boil."},
+        {"instruction": "Add the drained rice, cover and cook on the lowest heat until the stock is gone, then leave it covered off the heat for 10 minutes.", "duration_seconds": 900},
+        {"instruction": "Fry the fish in the hot oil, turning once, until crisp and the flesh at the bone is opaque and reads 63 °C.", "duration_seconds": 600},
+        {"instruction": "Heap the rice on a platter, cover with the onions and raisins and lay the fish on top. Watch for bones."}
+      ]
+    },
+    {
+      "title": "Margoog, vegetable stew with rolled dough",
+      "wikipedia": "Kuwaiti cuisine", "pictured": false,
+      "description": "Squash, eggplant and tomato stew in which thin pieces of dough cook like pasta and thicken the broth. Roll the dough thin and drop it in piece by piece.",
+      "servings": 6,
+      "prep_minutes": 40,
+      "cook_minutes": 60,
+      "total_minutes": 100,
+      "difficulty": "medium",
+      "countries": ["KW", "SA", "QA"],
+      "terms": [{"kind": "specialty", "name": "Stew"}],
+      "ingredients": [
+        {"name": "whole-wheat flour", "ingredient": "Whole-wheat flour", "quantity": "250", "unit": "g", "note": "plus a little for rolling", "section": "For the dough"},
+        {"name": "water", "ingredient": "Water", "quantity": "150", "unit": "ml", "section": "For the dough"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "0.5", "unit": "tsp", "section": "For the dough"},
+        {"name": "vegetable oil", "ingredient": "Vegetable oil", "quantity": "3", "unit": "tbsp", "section": "For the stew"},
+        {"name": "onions", "ingredient": "Onion", "quantity": "2", "note": "chopped", "section": "For the stew"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "4", "unit": "clove", "note": "crushed", "section": "For the stew"},
+        {"name": "tomato paste", "ingredient": "Tomato paste", "quantity": "2", "unit": "tbsp", "section": "For the stew"},
+        {"name": "tomatoes", "ingredient": "Tomato", "quantity": "3", "note": "chopped", "section": "For the stew"},
+        {"name": "ground coriander", "ingredient": "Coriander seed", "quantity": "2", "unit": "tsp", "section": "For the stew"},
+        {"name": "ground cumin", "ingredient": "Cumin", "quantity": "1", "unit": "tsp", "section": "For the stew"},
+        {"name": "ground turmeric", "ingredient": "Turmeric", "quantity": "1", "unit": "tsp", "section": "For the stew"},
+        {"name": "black pepper", "ingredient": "Black pepper", "quantity": "0.5", "unit": "tsp", "section": "For the stew"},
+        {"name": "dried limes", "ingredient": "Dried lime", "quantity": "2", "note": "pierced; or 3 strips of lemon zest", "section": "For the stew"},
+        {"name": "pumpkin or squash", "ingredient": "Pumpkin", "quantity": "500", "unit": "g", "note": "in 3 cm cubes", "section": "For the stew"},
+        {"name": "eggplants", "ingredient": "Eggplant", "quantity": "2", "note": "in 3 cm cubes", "section": "For the stew"},
+        {"name": "zucchini", "ingredient": "Zucchini", "quantity": "2", "note": "in thick slices", "section": "For the stew"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "2", "unit": "tsp", "section": "For the stew"},
+        {"name": "water", "ingredient": "Water", "quantity": "1.6", "unit": "l", "section": "For the stew"}
+      ],
+      "steps": [
+        {"instruction": "Knead the flour, water and salt of the dough until smooth, wrap it and let it rest.", "duration_seconds": 1800},
+        {"instruction": "Cook the onions in the oil in a wide pot until golden. Add the garlic, tomato paste, coriander, cumin, turmeric and pepper for 1 minute."},
+        {"instruction": "Add the tomatoes, dried limes, salt and water, bring to a boil and simmer.", "duration_seconds": 900},
+        {"instruction": "Add the pumpkin and eggplants and simmer.", "duration_seconds": 720},
+        {"instruction": "Roll the dough as thin as you can on a floured surface and cut it into pieces of about 6 cm."},
+        {"instruction": "Drop the dough into the boiling stew one piece at a time, stirring gently between them. Add the zucchini."},
+        {"instruction": "Simmer half covered, stirring now and then, until the dough is tender and the broth is thick. Add hot water if it sticks.", "duration_seconds": 1200},
+        {"instruction": "Take out the dried limes and serve hot in deep plates."}
+      ]
+    },
+    {
+      "title": "Gers ogaily, saffron and cardamom cake",
+      "wikipedia": "Kuwaiti cuisine", "pictured": false,
+      "description": "A light egg cake yellow with saffron, with a crust of sesame seeds, served with tea. Beat the eggs for a long time: they give most of the lift.",
+      "servings": 12,
+      "prep_minutes": 20,
+      "cook_minutes": 35,
+      "total_minutes": 85,
+      "difficulty": "easy",
+      "countries": ["KW", "BH", "QA"],
+      "terms": [{"kind": "specialty", "name": "Dessert"}],
+      "ingredients": [
+        {"name": "eggs", "ingredient": "Egg", "quantity": "5", "note": "at room temperature"},
+        {"name": "sugar", "ingredient": "Sugar", "quantity": "200", "unit": "g"},
+        {"name": "all-purpose flour", "ingredient": "Flour", "quantity": "220", "unit": "g"},
+        {"name": "baking powder", "ingredient": "Baking powder", "quantity": "2", "unit": "tsp"},
+        {"name": "ground cardamom", "ingredient": "Cardamom", "quantity": "1.5", "unit": "tsp"},
+        {"name": "saffron threads", "ingredient": "Saffron", "quantity": "0.5", "unit": "tsp"},
+        {"name": "rose water", "ingredient": "Rose water", "quantity": "3", "unit": "tbsp"},
+        {"name": "butter", "ingredient": "Butter", "quantity": "100", "unit": "g", "note": "melted, plus a little for the tin"},
+        {"name": "sesame seeds", "ingredient": "Sesame", "quantity": "3", "unit": "tbsp"},
+        {"name": "salt", "ingredient": "Salt", "text": "1 pinch"}
+      ],
+      "steps": [
+        {"instruction": "Heat the oven to 175 °C. Crush the saffron and leave it in the rose water."},
+        {"instruction": "Butter a 23 cm ring tin well and coat it with half of the sesame seeds."},
+        {"instruction": "Beat the eggs, sugar and salt with an electric mixer until pale, thick and three times the volume.", "duration_seconds": 480},
+        {"instruction": "Sift the flour, baking powder and cardamom over the eggs in three parts and fold in gently."},
+        {"instruction": "Fold in the melted butter and the saffron rose water. Pour into the tin and scatter the rest of the sesame seeds on top."},
+        {"instruction": "Bake until golden and a skewer comes out clean.", "duration_seconds": 2100},
+        {"instruction": "Leave the cake in the tin, then turn it out on a rack.", "duration_seconds": 900}
+      ]
+    }
+  ]
+}

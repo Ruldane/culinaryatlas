@@ -1,0 +1,70 @@
+{
+  "country": "KI",
+  "imports": [],
+  "recipes": [
+    {
+      "title": "Seared tuna with coconut syrup and chili onions",
+      "wikipedia": "Kiribati", "pictured": false,
+      "description": "Tuna with the dressing of the atolls: soy sauce, vinegar, coconut syrup, chili and raw onion. There the fish is mostly eaten raw; here it is seared and served on rice.",
+      "servings": 4,
+      "prep_minutes": 20,
+      "cook_minutes": 25,
+      "total_minutes": 50,
+      "difficulty": "easy",
+      "countries": ["KI"],
+      "terms": [],
+      "ingredients": [
+        {"name": "white rice", "ingredient": "Rice", "quantity": "350", "unit": "g"},
+        {"name": "water", "ingredient": "Water", "quantity": "520", "unit": "ml"},
+        {"name": "tuna steaks", "ingredient": "Tuna", "quantity": "600", "unit": "g", "note": "about 2.5 cm thick"},
+        {"name": "coconut oil", "ingredient": "Coconut oil", "quantity": "1", "unit": "tbsp"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "0.5", "unit": "tsp"},
+        {"name": "soy sauce", "ingredient": "Soy sauce", "quantity": "4", "unit": "tbsp", "section": "For the dressing"},
+        {"name": "rice vinegar", "ingredient": "Rice vinegar", "quantity": "2", "unit": "tbsp", "section": "For the dressing"},
+        {"name": "coconut syrup", "ingredient": "Coconut syrup", "quantity": "2", "unit": "tbsp", "note": "te kamaimai; or honey or palm sugar", "section": "For the dressing"},
+        {"name": "small red onion", "ingredient": "Red onion", "quantity": "1", "note": "very thinly sliced", "section": "For the dressing"},
+        {"name": "red chili", "ingredient": "Red chili", "quantity": "1", "note": "sliced", "section": "For the dressing"},
+        {"name": "lime", "ingredient": "Lime", "quantity": "1", "note": "juiced", "section": "For the dressing"}
+      ],
+      "steps": [
+        {"instruction": "Rinse the rice, cook it in the water with the lid on, and leave it covered for 10 minutes.", "duration_seconds": 900},
+        {"instruction": "Mix the soy sauce, vinegar, coconut syrup and lime juice until smooth. Add the onion and chili and let them soften in it."},
+        {"instruction": "Dry the tuna, rub it with the coconut oil and sprinkle with the salt."},
+        {"instruction": "Sear the tuna in a very hot pan, turning once, until it is brown outside and reads 63 °C in the center.", "duration_seconds": 420},
+        {"instruction": "Cut the tuna in thick slices."},
+        {"instruction": "Put the rice in bowls, lay the tuna on it and spoon the dressing with the onion and chili over the top."}
+      ]
+    },
+    {
+      "title": "Pork with bwabwai in coconut milk",
+      "wikipedia": "Kiribati", "pictured": false,
+      "description": "The pair for feast days: pork and swamp taro, simmered in coconut milk until both are soft. Ordinary taro replaces the giant bwabwai root abroad.",
+      "servings": 6,
+      "prep_minutes": 30,
+      "cook_minutes": 115,
+      "total_minutes": 145,
+      "difficulty": "easy",
+      "countries": ["KI"],
+      "terms": [{"kind": "specialty", "name": "Stew"}],
+      "ingredients": [
+        {"name": "boneless pork shoulder", "ingredient": "Pork", "quantity": "1.2", "unit": "kg", "note": "in 4 cm pieces"},
+        {"name": "coconut oil", "ingredient": "Coconut oil", "quantity": "1", "unit": "tbsp"},
+        {"name": "onion", "ingredient": "Onion", "quantity": "1", "note": "sliced"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "4", "unit": "clove", "note": "crushed"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "2", "unit": "tsp"},
+        {"name": "water", "ingredient": "Water", "quantity": "600", "unit": "ml"},
+        {"name": "taro", "ingredient": "Taro", "quantity": "1", "unit": "kg", "note": "in place of bwabwai; peeled, in 3 cm pieces"},
+        {"name": "coconut milk", "ingredient": "Coconut milk", "quantity": "400", "unit": "ml"},
+        {"name": "bok choy", "ingredient": "Bok choy", "quantity": "200", "unit": "g", "note": "sliced"}
+      ],
+      "steps": [
+        {"instruction": "Brown the pork in the coconut oil in a heavy pot, in two batches."},
+        {"instruction": "Add the onion and garlic and cook until soft."},
+        {"instruction": "Add the water and salt, bring to a boil, cover and simmer.", "duration_seconds": 3600},
+        {"instruction": "Peel the taro with gloves on, as the raw juice itches. Add it with the coconut milk and simmer until the taro is completely soft and the pork breaks with a spoon. Never eat it half cooked.", "duration_seconds": 2100},
+        {"instruction": "Stir in the bok choy until it wilts.", "duration_seconds": 240},
+        {"instruction": "Crush a few pieces of taro against the pot to thicken the sauce, and serve hot."}
+      ]
+    }
+  ]
+}

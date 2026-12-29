@@ -1,0 +1,106 @@
+{
+  "country": "CV",
+  "imports": [
+    "Cookbook:Bafa (Cape Verdean Seafood Stew)"
+  ],
+  "recipes": [
+    {
+      "title": "Cachupa rica",
+      "wikipedia": "Cachupa",
+      "description": "The national dish: hominy corn and beans simmered for hours with pork, smoked sausage, cassava, sweet potato and cabbage. It is even better the next morning, fried with an egg.",
+      "servings": 8, "prep_minutes": 35, "cook_minutes": 160, "total_minutes": 915,
+      "difficulty": "medium",
+      "countries": ["CV"],
+      "terms": [{"kind": "specialty", "name": "Stew"}],
+      "ingredients": [
+        {"name": "dried hominy corn", "ingredient": "Hominy", "quantity": "400", "unit": "g", "note": "cracked or whole white corn without its skin"},
+        {"name": "dried pinto or kidney beans", "ingredient": "Beans", "quantity": "200", "unit": "g"},
+        {"name": "olive oil", "ingredient": "Olive oil", "quantity": "3", "unit": "tbsp"},
+        {"name": "onions", "ingredient": "Onion", "quantity": "2", "note": "chopped"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "5", "unit": "clove", "note": "crushed"},
+        {"name": "bay leaves", "ingredient": "Bay leaf", "quantity": "2"},
+        {"name": "pork shoulder", "ingredient": "Pork", "quantity": "600", "unit": "g", "note": "cut into large cubes"},
+        {"name": "smoked bacon", "ingredient": "Bacon", "quantity": "150", "unit": "g", "note": "in one piece, cubed"},
+        {"name": "linguiça or chouriço sausage", "ingredient": "Sausage", "quantity": "250", "unit": "g", "note": "sliced"},
+        {"name": "tomatoes", "ingredient": "Tomato", "quantity": "3", "note": "chopped"},
+        {"name": "cassava", "ingredient": "Cassava", "quantity": "400", "unit": "g"},
+        {"name": "sweet potato", "ingredient": "Sweet potato", "quantity": "400", "unit": "g", "note": "peeled, in large pieces"},
+        {"name": "winter squash", "ingredient": "Squash", "quantity": "400", "unit": "g", "note": "peeled, in large pieces"},
+        {"name": "white cabbage or kale", "ingredient": "Cabbage", "quantity": "400", "unit": "g", "note": "in thick strips"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "2", "unit": "tsp"}
+      ],
+      "steps": [
+        {"instruction": "Cover the hominy and the beans with plenty of cold water, in two bowls, and soak them for 12 hours in the fridge. Drain both.", "duration_seconds": 43200},
+        {"instruction": "Put the hominy and beans in a very large pot with 3 liters of fresh water. Boil hard for 10 minutes and skim off the foam.", "duration_seconds": 600},
+        {"instruction": "Add the bay leaves and 1 tablespoon of the olive oil, lower the heat and simmer, half covered, for 60 minutes.", "duration_seconds": 3600},
+        {"instruction": "Meanwhile brown the pork, bacon and sausage in the rest of the oil. Add the onions, garlic and tomatoes and cook for 10 minutes.", "duration_seconds": 600},
+        {"instruction": "Tip the meat mixture into the corn pot and simmer for 40 minutes, with hot water when needed to keep everything covered.", "duration_seconds": 2400},
+        {"instruction": "Peel the cassava down to the white flesh, take out the woody core and cut it into pieces. Add it with the salt and cook for 15 minutes.", "duration_seconds": 900},
+        {"instruction": "Add the sweet potato, squash and cabbage and simmer for 25 minutes. The corn, beans and cassava must be completely soft, the pork must fall apart and the sausage must have passed 71 °C in the center.", "duration_seconds": 1500},
+        {"instruction": "Take the pot off the heat for 15 minutes so that the broth thickens, remove the bay leaves and serve in deep plates.", "duration_seconds": 900}
+      ]
+    },
+    {
+      "title": "Caldo de peixe, fish and vegetable soup",
+      "wikipedia": "Cape Verdean cuisine", "pictured": false,
+      "description": "A generous broth of firm fish with green banana, sweet potato and squash, eaten with rice. Add the fish at the very end so that it stays in big, juicy pieces.",
+      "servings": 6, "prep_minutes": 25, "cook_minutes": 45, "total_minutes": 70,
+      "difficulty": "easy",
+      "countries": ["CV"],
+      "terms": [{"kind": "specialty", "name": "Soup"}],
+      "ingredients": [
+        {"name": "firm fish steaks", "ingredient": "Fish", "quantity": "900", "unit": "g", "note": "grouper, sea bass or mackerel"},
+        {"name": "lemon", "ingredient": "Lemon", "quantity": "1", "note": "juice only"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "2", "unit": "tsp"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "4", "unit": "clove", "note": "crushed"},
+        {"name": "olive oil", "ingredient": "Olive oil", "quantity": "4", "unit": "tbsp"},
+        {"name": "onions", "ingredient": "Onion", "quantity": "2", "note": "sliced"},
+        {"name": "green bell pepper", "ingredient": "Bell pepper", "quantity": "1", "note": "sliced"},
+        {"name": "tomatoes", "ingredient": "Tomato", "quantity": "4", "note": "chopped"},
+        {"name": "bay leaf", "ingredient": "Bay leaf", "quantity": "1"},
+        {"name": "green bananas", "ingredient": "Green banana", "quantity": "2", "note": "peeled, in thick slices"},
+        {"name": "sweet potatoes", "ingredient": "Sweet potato", "quantity": "400", "unit": "g", "note": "peeled, in large cubes"},
+        {"name": "potatoes", "ingredient": "Potato", "quantity": "300", "unit": "g", "note": "peeled, in large cubes"},
+        {"name": "winter squash", "ingredient": "Squash", "quantity": "300", "unit": "g", "note": "peeled, in large cubes"},
+        {"name": "malagueta or other hot chili", "ingredient": "Chili", "quantity": "1", "note": "whole"},
+        {"name": "fresh coriander", "ingredient": "Coriander", "quantity": "3", "unit": "tbsp", "note": "chopped"}
+      ],
+      "steps": [
+        {"instruction": "Rub the fish with the lemon juice, half of the garlic and 1 teaspoon of the salt. Keep it in the fridge while you make the soup."},
+        {"instruction": "Heat the olive oil in a wide pot and soften the onions and green pepper for 8 minutes. Add the rest of the garlic, the tomatoes and the bay leaf and cook for 6 minutes.", "duration_seconds": 840},
+        {"instruction": "Add the green bananas, sweet potatoes, potatoes, whole chili, the rest of the salt and 1.6 liters of water. Simmer for 12 minutes.", "duration_seconds": 720},
+        {"instruction": "Add the squash and simmer for 8 to 10 minutes, until all the vegetables are just tender.", "duration_seconds": 600},
+        {"instruction": "Lay the fish in the broth, cover and poach gently for 6 to 8 minutes, until it flakes and reaches 63 °C in the center. Do not stir, shake the pot instead.", "duration_seconds": 480},
+        {"instruction": "Take out the chili and bay leaf, scatter with the coriander and serve with rice."}
+      ]
+    },
+    {
+      "title": "Fdjoss, banana fritters",
+      "wikipedia": "Cape Verdean cuisine", "pictured": false,
+      "description": "Soft fried fingers of ripe banana dough, with a crackle of cinnamon sugar. The blacker the bananas, the less sugar the dough needs.",
+      "servings": 6, "prep_minutes": 15, "cook_minutes": 20, "total_minutes": 65,
+      "difficulty": "easy",
+      "countries": ["CV", "GW"],
+      "terms": [{"kind": "specialty", "name": "Fritter"}, {"kind": "specialty", "name": "Dessert"}],
+      "ingredients": [
+        {"name": "very ripe bananas", "ingredient": "Banana", "quantity": "4", "note": "about 400 g without the peel"},
+        {"name": "eggs", "ingredient": "Egg", "quantity": "1"},
+        {"name": "sugar", "ingredient": "Sugar", "quantity": "50", "unit": "g"},
+        {"name": "wheat flour", "ingredient": "Flour", "quantity": "260", "unit": "g"},
+        {"name": "baking powder", "ingredient": "Baking powder", "quantity": "2", "unit": "tsp"},
+        {"name": "salt", "ingredient": "Salt", "text": "A pinch of salt"},
+        {"name": "milk", "ingredient": "Milk", "quantity": "60", "unit": "ml"},
+        {"name": "vegetable oil", "ingredient": "Vegetable oil", "quantity": "750", "unit": "ml", "note": "for deep frying"},
+        {"name": "cinnamon sugar", "ingredient": "Cinnamon", "quantity": "3", "unit": "tbsp", "note": "3 tbsp sugar mixed with 1 tsp ground cinnamon"}
+      ],
+      "steps": [
+        {"instruction": "Mash the bananas until smooth. Beat in the egg, sugar and milk."},
+        {"instruction": "Stir in the flour, baking powder and salt until you have a thick batter that falls slowly from the spoon. Let it rest for 30 minutes in the fridge.", "duration_seconds": 1800},
+        {"instruction": "Heat the vegetable oil to 170 °C in a deep pot that is no more than half full."},
+        {"instruction": "Push long spoonfuls of batter into the oil with a second spoon, 5 or 6 at a time. Fry for 4 to 5 minutes, turning them, until dark golden.", "duration_seconds": 300},
+        {"instruction": "Break one open: the inside must be cooked through, with no wet batter. Drain on kitchen paper."},
+        {"instruction": "Roll the hot fritters in the cinnamon sugar and serve warm."}
+      ]
+    }
+  ]
+}

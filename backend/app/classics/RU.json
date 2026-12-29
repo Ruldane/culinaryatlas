@@ -1,0 +1,115 @@
+{
+  "country": "RU",
+  "imports": ["Cookbook:Traditional Beef Stroganoff"],
+  "recipes": [
+    {
+      "title": "Pelmeni, small meat dumplings",
+      "wikipedia": "Pelmeni",
+      "description": "Bite-size dumplings of thin dough around pork and beef, boiled and served with butter and sour cream. Make many, because they freeze well before cooking.",
+      "servings": 6,
+      "prep_minutes": 80,
+      "cook_minutes": 15,
+      "total_minutes": 125,
+      "difficulty": "medium",
+      "countries": ["RU"],
+      "terms": [{"kind": "specialty", "name": "Dumpling"}],
+      "ingredients": [
+        {"name": "plain flour", "ingredient": "Wheat flour", "quantity": "500", "unit": "g", "section": "For the dough"},
+        {"name": "egg", "ingredient": "Egg", "quantity": "1", "section": "For the dough"},
+        {"name": "cold water", "ingredient": "Water", "quantity": "210", "unit": "ml", "section": "For the dough"},
+        {"name": "salt for the dough", "ingredient": "Salt", "quantity": "1", "unit": "tsp", "section": "For the dough"},
+        {"name": "ground pork", "ingredient": "Pork", "quantity": "300", "unit": "g", "section": "For the filling"},
+        {"name": "ground beef", "ingredient": "Beef", "quantity": "300", "unit": "g", "section": "For the filling"},
+        {"name": "large onion", "ingredient": "Onion", "quantity": "1", "note": "grated", "section": "For the filling"},
+        {"name": "ice water", "ingredient": "Water", "quantity": "60", "unit": "ml", "section": "For the filling"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1.5", "unit": "tsp", "section": "For the filling"},
+        {"name": "black pepper", "ingredient": "Black pepper", "quantity": "0.5", "unit": "tsp", "section": "For the filling"},
+        {"name": "bay leaves", "ingredient": "Bay leaf", "quantity": "2", "section": "To cook and serve"},
+        {"name": "butter", "ingredient": "Butter", "quantity": "50", "unit": "g", "section": "To cook and serve"},
+        {"name": "sour cream", "ingredient": "Sour cream", "quantity": "200", "unit": "g", "section": "To cook and serve"}
+      ],
+      "steps": [
+        {"instruction": "Mix the flour, egg, cold water and the salt for the dough. Knead for 10 minutes to a firm, smooth dough, wrap it and let it rest.", "duration_seconds": 1800},
+        {"instruction": "Mix the ground pork and beef with the onion, ice water, salt and black pepper until sticky."},
+        {"instruction": "Roll out a quarter of the dough to 1.5 mm and keep the rest covered. Cut circles of 5 cm."},
+        {"instruction": "Put half a teaspoon of filling on each circle, fold it to a half moon, pinch, and join the two corners."},
+        {"instruction": "Lay the dumplings on a floured tray. Freeze the ones that you do not cook now."},
+        {"instruction": "Bring a wide pot of salted water to a boil with the bay leaves. Add a third of the dumplings and stir once."},
+        {"instruction": "When they float, simmer for 5 more minutes, until the filling is 71 °C in the center."},
+        {"instruction": "Lift them out, toss them with the butter and serve with the sour cream."}
+      ]
+    },
+    {
+      "title": "Shchi, cabbage soup with beef",
+      "wikipedia": "Shchi",
+      "description": "Everyday Russian soup of fresh cabbage and slow-cooked beef, served with rye bread and sour cream. A day in the fridge makes it rounder.",
+      "servings": 6,
+      "prep_minutes": 25,
+      "cook_minutes": 140,
+      "total_minutes": 165,
+      "difficulty": "easy",
+      "countries": ["RU", "BY"],
+      "terms": [{"kind": "specialty", "name": "Soup"}],
+      "ingredients": [
+        {"name": "beef shank", "ingredient": "Beef", "quantity": "800", "unit": "g", "note": "with the bone"},
+        {"name": "water", "ingredient": "Water", "quantity": "2.5", "unit": "l"},
+        {"name": "onions", "ingredient": "Onion", "quantity": "2", "note": "one whole, one chopped"},
+        {"name": "carrots", "ingredient": "Carrot", "quantity": "2", "note": "grated"},
+        {"name": "white cabbage", "ingredient": "Cabbage", "quantity": "700", "unit": "g", "note": "shredded"},
+        {"name": "potatoes", "ingredient": "Potato", "quantity": "400", "unit": "g", "note": "in cubes"},
+        {"name": "tomatoes", "ingredient": "Tomato", "quantity": "2", "note": "peeled and chopped"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "2", "unit": "clove", "note": "crushed"},
+        {"name": "sunflower oil", "ingredient": "Sunflower oil", "quantity": "2", "unit": "tbsp"},
+        {"name": "bay leaves", "ingredient": "Bay leaf", "quantity": "2"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "2", "unit": "tsp"},
+        {"name": "black pepper", "ingredient": "Black pepper", "quantity": "0.5", "unit": "tsp"},
+        {"name": "dill", "ingredient": "Dill", "quantity": "0.5", "unit": "bunch", "note": "chopped"},
+        {"name": "sour cream", "ingredient": "Sour cream", "quantity": "150", "unit": "g", "note": "to serve"}
+      ],
+      "steps": [
+        {"instruction": "Put the beef in a large pot with the water, the whole onion and the bay leaves. Bring slowly to a boil and skim."},
+        {"instruction": "Add the salt and simmer until the beef is tender and comes off the bone.", "duration_seconds": 6600},
+        {"instruction": "Lift out the beef and cut it into pieces. Throw away the onion and the bay leaves."},
+        {"instruction": "Cook the chopped onion and carrots in the sunflower oil until soft. Add the tomatoes and cook for 5 minutes.", "duration_seconds": 720},
+        {"instruction": "Add the cabbage and potatoes to the broth and simmer until just soft.", "duration_seconds": 900},
+        {"instruction": "Stir in the fried vegetables, garlic, black pepper and beef and simmer for 5 minutes.", "duration_seconds": 300},
+        {"instruction": "Take off the heat and let the soup stand, covered, for 10 minutes. Serve with the dill and sour cream.", "duration_seconds": 600}
+      ]
+    },
+    {
+      "title": "Blini, thin yeast pancakes",
+      "wikipedia": "Blini",
+      "description": "Lacy pancakes from a light yeast batter, part buckwheat, stacked with melted butter between them. The first one is for the cook, so test the pan with it.",
+      "servings": 6,
+      "prep_minutes": 20,
+      "cook_minutes": 40,
+      "total_minutes": 150,
+      "difficulty": "medium",
+      "countries": ["RU", "BY", "UA"],
+      "terms": [],
+      "ingredients": [
+        {"name": "plain flour", "ingredient": "Wheat flour", "quantity": "250", "unit": "g"},
+        {"name": "buckwheat flour", "ingredient": "Buckwheat flour", "quantity": "100", "unit": "g"},
+        {"name": "instant yeast", "ingredient": "Yeast", "quantity": "5", "unit": "g"},
+        {"name": "sugar", "ingredient": "Sugar", "quantity": "2", "unit": "tbsp"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1", "unit": "tsp"},
+        {"name": "warm milk", "ingredient": "Milk", "quantity": "750", "unit": "ml"},
+        {"name": "eggs", "ingredient": "Egg", "quantity": "2", "note": "separated"},
+        {"name": "melted butter", "ingredient": "Butter", "quantity": "50", "unit": "g"},
+        {"name": "butter for the stack", "ingredient": "Butter", "quantity": "60", "unit": "g"},
+        {"name": "sunflower oil", "ingredient": "Sunflower oil", "quantity": "2", "unit": "tbsp", "note": "for the pan"},
+        {"name": "sour cream", "ingredient": "Sour cream", "quantity": "200", "unit": "g", "note": "to serve"},
+        {"name": "smoked salmon", "ingredient": "Salmon", "quantity": "150", "unit": "g", "note": "to serve, or jam"}
+      ],
+      "steps": [
+        {"instruction": "Mix the plain flour, buckwheat flour, yeast, sugar and salt. Whisk in 500 ml of the warm milk, the egg yolks and the melted butter."},
+        {"instruction": "Cover and let the batter rise until doubled and foamy.", "duration_seconds": 3600},
+        {"instruction": "Warm the rest of the milk and stir it in to make a thin batter. Beat the egg whites to soft peaks and fold them in."},
+        {"instruction": "Let the batter stand until bubbles come up again.", "duration_seconds": 1500},
+        {"instruction": "Heat a 20 cm pan, rub it with a little sunflower oil and pour in a small ladle of batter, turning the pan."},
+        {"instruction": "Fry until the top is dry and full of holes, about 1 minute. Turn and fry for 30 seconds more."},
+        {"instruction": "Stack the blini on a warm plate and brush each one with the butter for the stack. Serve with the sour cream and salmon."}
+      ]
+    }
+  ]
+}

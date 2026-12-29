@@ -1,0 +1,68 @@
+{
+  "country": "MQ",
+  "imports": [],
+  "recipes": [
+    {
+      "title": "Féroce d'avocat",
+      "wikipedia": "Féroce",
+      "description": "Avocado mashed with salt cod, cassava meal, lime and enough chili to earn its name, which means ferocious. Eat it the same hour, on toast or from a spoon.",
+      "servings": 4, "prep_minutes": 20, "cook_minutes": 15, "total_minutes": 515,
+      "difficulty": "easy",
+      "countries": ["MQ", "GP"],
+      "terms": [],
+      "ingredients": [
+        {"name": "boneless salt cod", "ingredient": "Salt cod", "quantity": "250", "unit": "g"},
+        {"name": "ripe avocados", "ingredient": "Avocado", "quantity": "2"},
+        {"name": "limes", "ingredient": "Lime", "quantity": "2", "note": "juiced"},
+        {"name": "fine cassava meal", "ingredient": "Cassava flour", "quantity": "100", "unit": "g", "note": "farine de manioc, already toasted; or gari"},
+        {"name": "shallot", "ingredient": "Shallot", "quantity": "1", "note": "minced"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "1", "unit": "clove", "note": "crushed"},
+        {"name": "Scotch bonnet chili", "ingredient": "Scotch bonnet chili", "quantity": "0.5", "note": "seeded and minced"},
+        {"name": "chives", "ingredient": "Chives", "quantity": "3", "unit": "tbsp", "note": "chopped"},
+        {"name": "flat-leaf parsley", "ingredient": "Parsley", "quantity": "2", "unit": "tbsp", "note": "chopped"},
+        {"name": "olive oil", "ingredient": "Olive oil", "quantity": "3", "unit": "tbsp"}
+      ],
+      "steps": [
+        {"instruction": "Soak the salt cod in cold water in the fridge overnight, and change the water twice.", "duration_seconds": 28800},
+        {"instruction": "Simmer the cod in fresh water until it flakes. Drain it, dry it with kitchen paper, and pull it into fine shreds without skin or bones.", "duration_seconds": 720},
+        {"instruction": "Mix the cod with the shallot, garlic, chili, chives, parsley, olive oil and half of the lime juice."},
+        {"instruction": "Mash the avocados with the rest of the lime juice, but leave some small pieces."},
+        {"instruction": "Fold in the cod, then rain in the cassava meal little by little until the mixture holds a soft shape. You may not need all of it."},
+        {"instruction": "Taste for salt, lime and chili. Shape small balls or fill the avocado skins, and serve at once."}
+      ]
+    },
+    {
+      "title": "Accras de morue, salt cod fritters",
+      "wikipedia": "Martinique",
+      "pictured": false,
+      "description": "Small, crisp, airy fritters with flakes of salt cod, chives and chili, the start of every Martinican party. Keep the batter thick and the oil hot, and they turn themselves over.",
+      "servings": 6, "prep_minutes": 25, "cook_minutes": 20, "total_minutes": 545,
+      "difficulty": "easy",
+      "countries": ["MQ", "GP", "MF", "BL", "GF"],
+      "terms": [{"kind": "specialty", "name": "Fritter"}],
+      "ingredients": [
+        {"name": "boneless salt cod", "ingredient": "Salt cod", "quantity": "250", "unit": "g"},
+        {"name": "plain flour", "ingredient": "Flour", "quantity": "200", "unit": "g"},
+        {"name": "baking powder", "ingredient": "Baking powder", "quantity": "1.5", "unit": "tsp"},
+        {"name": "egg", "ingredient": "Egg", "quantity": "1"},
+        {"name": "cold water", "ingredient": "Water", "quantity": "170", "unit": "ml"},
+        {"name": "spring onions", "ingredient": "Spring onion", "quantity": "3", "note": "very finely chopped"},
+        {"name": "chives", "ingredient": "Chives", "quantity": "3", "unit": "tbsp", "note": "chopped"},
+        {"name": "flat-leaf parsley", "ingredient": "Parsley", "quantity": "3", "unit": "tbsp", "note": "finely chopped"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "2", "unit": "clove", "note": "crushed"},
+        {"name": "fresh thyme", "ingredient": "Thyme", "quantity": "2", "unit": "sprig", "note": "leaves only"},
+        {"name": "Scotch bonnet chili", "ingredient": "Scotch bonnet chili", "quantity": "0.5", "note": "seeded and minced"},
+        {"name": "sunflower oil", "ingredient": "Sunflower oil", "quantity": "700", "unit": "ml", "note": "for frying"},
+        {"name": "lime", "ingredient": "Lime", "quantity": "1", "note": "in wedges"}
+      ],
+      "steps": [
+        {"instruction": "Soak the salt cod in cold water in the fridge overnight, and change the water twice.", "duration_seconds": 28800},
+        {"instruction": "Simmer the cod in fresh water until it flakes. Drain it and shred it very finely, without skin or bones.", "duration_seconds": 720},
+        {"instruction": "Mix the flour and baking powder. Beat in the egg and cold water to a smooth, thick batter."},
+        {"instruction": "Stir in the cod, spring onions, chives, parsley, garlic, thyme and chili. Let the batter rest in the fridge.", "duration_seconds": 1800},
+        {"instruction": "Heat the oil to 175 °C. Drop in teaspoons of batter, 8 to 10 at a time, and fry until golden all around and dry inside.", "duration_seconds": 240},
+        {"instruction": "Drain on kitchen paper, taste one before you add any salt, and serve hot with the lime."}
+      ]
+    }
+  ]
+}

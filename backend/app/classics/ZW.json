@@ -1,0 +1,56 @@
+{
+  "country": "ZW",
+  "imports": [
+    "Cookbook:Nyama Yemombe (Zimbabwean Beef Stew)",
+    "Cookbook:Muboora (Zimbabwean Pumpkin Leaves Stew)"
+  ],
+  "recipes": [
+    {
+      "title": "Mutakura, maize, beans and peanuts",
+      "wikipedia": "Zimbabwe", "pictured": false,
+      "description": "A pot of whole maize, black-eyed peas, ground beans and peanuts boiled until soft and seasoned with salt. It keeps for 3 days in the fridge and fills a lunch box well.",
+      "servings": 6, "prep_minutes": 15, "cook_minutes": 130, "total_minutes": 625,
+      "difficulty": "easy",
+      "countries": ["ZW"],
+      "terms": [],
+      "ingredients": [
+        {"name": "dried white hominy", "ingredient": "Hominy", "quantity": "250", "unit": "g", "note": "whole or broken, sold also as samp"},
+        {"name": "dried Bambara groundnuts", "ingredient": "Bambara groundnut", "quantity": "150", "unit": "g", "note": "or dried chickpeas"},
+        {"name": "dried black-eyed peas", "ingredient": "Black-eyed pea", "quantity": "150", "unit": "g"},
+        {"name": "raw peanuts", "ingredient": "Peanut", "quantity": "150", "unit": "g", "note": "skins on"},
+        {"name": "water", "ingredient": "Water", "quantity": "3", "unit": "l"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "2", "unit": "tsp"}
+      ],
+      "steps": [
+        {"instruction": "Cover the hominy and the Bambara groundnuts with cold water in one bowl and the black-eyed peas in another. Soak them overnight in the fridge.", "duration_seconds": 28800},
+        {"instruction": "Drain the hominy and Bambara groundnuts, put them in a large pot with the measured water and boil hard.", "duration_seconds": 600},
+        {"instruction": "Lower the heat, cover halfway and simmer until they begin to soften.", "duration_seconds": 3600},
+        {"instruction": "Drain the black-eyed peas, add them with the peanuts, bring back to a full boil and boil hard.", "duration_seconds": 600},
+        {"instruction": "Simmer until everything is soft but whole. Add hot water if the pot gets dry.", "duration_seconds": 2700},
+        {"instruction": "Stir in the salt, let the last of the water boil away and serve warm."}
+      ]
+    },
+    {
+      "title": "Rice with peanut butter",
+      "wikipedia": "Zimbabwe", "pictured": false,
+      "description": "Rice cooked very soft and beaten with peanut butter until creamy, served next to a stew with plenty of gravy. Stir firmly at the end so that no streaks are left.",
+      "servings": 4, "prep_minutes": 5, "cook_minutes": 30, "total_minutes": 35,
+      "difficulty": "easy",
+      "countries": ["ZW"],
+      "terms": [{"kind": "specialty", "name": "Rice"}],
+      "ingredients": [
+        {"name": "white rice", "ingredient": "Rice", "quantity": "300", "unit": "g"},
+        {"name": "water", "ingredient": "Water", "quantity": "900", "unit": "ml"},
+        {"name": "peanut butter", "ingredient": "Peanut butter", "quantity": "120", "unit": "g", "note": "smooth, unsweetened"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1", "unit": "tsp"}
+      ],
+      "steps": [
+        {"instruction": "Rinse the rice, put it in a heavy pot with the water and the salt and bring to a boil."},
+        {"instruction": "Cover and cook on low heat until the rice is very soft and a little wet.", "duration_seconds": 1320},
+        {"instruction": "Loosen the peanut butter with 3 tablespoons of hot water."},
+        {"instruction": "Add the peanut butter to the rice and stir firmly with a wooden spoon on low heat until smooth and thick.", "duration_seconds": 180},
+        {"instruction": "Serve at once. Put leftovers in the fridge within an hour."}
+      ]
+    }
+  ]
+}

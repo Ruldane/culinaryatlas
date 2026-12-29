@@ -1,0 +1,108 @@
+{
+  "country": "MO",
+  "imports": [],
+  "recipes": [
+    {
+      "title": "Minchi, minced meat with fried potatoes and egg",
+      "wikipedia": "Minchi",
+      "description": "Minced beef and pork fried with soy and Worcestershire sauce, with crisp little cubes of potato and a fried egg on rice. Add the potatoes at the end, so they stay crisp.",
+      "servings": 4,
+      "prep_minutes": 20,
+      "cook_minutes": 35,
+      "total_minutes": 55,
+      "difficulty": "easy",
+      "countries": ["MO"],
+      "terms": [{"kind": "specialty", "name": "Rice"}],
+      "ingredients": [
+        {"name": "long-grain rice", "ingredient": "Rice", "quantity": "300", "unit": "g"},
+        {"name": "potatoes", "ingredient": "Potato", "quantity": "500", "unit": "g", "note": "in 1 cm cubes"},
+        {"name": "vegetable oil", "ingredient": "Vegetable oil", "quantity": "120", "unit": "ml"},
+        {"name": "onion", "ingredient": "Onion", "quantity": "1", "note": "finely chopped"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "2", "unit": "clove", "note": "chopped"},
+        {"name": "bay leaf", "ingredient": "Bay leaf", "quantity": "1"},
+        {"name": "ground beef", "ingredient": "Beef", "quantity": "250", "unit": "g"},
+        {"name": "ground pork", "ingredient": "Pork", "quantity": "250", "unit": "g"},
+        {"name": "light soy sauce", "ingredient": "Soy sauce", "quantity": "2", "unit": "tbsp"},
+        {"name": "dark soy sauce", "ingredient": "Soy sauce", "quantity": "1", "unit": "tbsp"},
+        {"name": "Worcestershire sauce", "ingredient": "Worcestershire sauce", "quantity": "1", "unit": "tbsp"},
+        {"name": "sugar", "ingredient": "Sugar", "quantity": "1", "unit": "tsp"},
+        {"name": "black pepper", "ingredient": "Black pepper", "quantity": "0.5", "unit": "tsp"},
+        {"name": "eggs", "ingredient": "Egg", "quantity": "4"}
+      ],
+      "steps": [
+        {"instruction": "Boil or steam the rice and keep it covered over very low heat.", "duration_seconds": 1080},
+        {"instruction": "Rinse the potatoes and dry them very well. Fry them in the oil in a wide pan until golden and crisp. Lift them out and drain them.", "duration_seconds": 720},
+        {"instruction": "Pour off all but 2 tablespoons of the oil and keep the rest. Cook the onion, garlic and bay leaf in the pan until soft.", "duration_seconds": 300},
+        {"instruction": "Raise the heat, add the beef and pork and break them up with a spoon until brown, with no pink left and 71 °C in the center.", "duration_seconds": 420},
+        {"instruction": "Add both soy sauces, the Worcestershire sauce, sugar and pepper and fry until the liquid is gone.", "duration_seconds": 240},
+        {"instruction": "Fry the eggs in a little of the kept oil until the whites are crisp at the edge and the yolks are as firm as you like."},
+        {"instruction": "Stir the potatoes into the meat, take out the bay leaf, and serve on the rice with an egg on top."}
+      ]
+    },
+    {
+      "title": "Galinha à africana, African chicken",
+      "wikipedia": "Galinha à africana",
+      "description": "Chicken roasted under a thick sauce of chili, garlic, coconut and peanut, a favorite of the Macanese table. Bread catches the sauce.",
+      "servings": 4,
+      "prep_minutes": 30,
+      "cook_minutes": 60,
+      "total_minutes": 210,
+      "difficulty": "medium",
+      "countries": ["MO"],
+      "terms": [],
+      "ingredients": [
+        {"name": "chicken legs", "ingredient": "Chicken", "quantity": "1.6", "unit": "kg", "note": "cut in thighs and drumsticks"},
+        {"name": "lemon juice", "ingredient": "Lemon", "quantity": "2", "unit": "tbsp"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1.5", "unit": "tsp"},
+        {"name": "five-spice powder", "ingredient": "Five-spice powder", "quantity": "1", "unit": "tsp"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "4", "unit": "clove", "note": "crushed"},
+        {"name": "olive oil", "ingredient": "Olive oil", "quantity": "2", "unit": "tbsp"},
+        {"name": "loaf of crusty bread", "ingredient": "Bread", "quantity": "1", "note": "to serve"},
+        {"name": "olive oil for the sauce", "ingredient": "Olive oil", "quantity": "2", "unit": "tbsp", "section": "For the sauce"},
+        {"name": "shallots", "ingredient": "Shallot", "quantity": "5", "note": "finely chopped", "section": "For the sauce"},
+        {"name": "red bell pepper", "ingredient": "Bell pepper", "quantity": "1", "note": "finely chopped", "section": "For the sauce"},
+        {"name": "garlic for the sauce", "ingredient": "Garlic", "quantity": "4", "unit": "clove", "note": "chopped", "section": "For the sauce"},
+        {"name": "red bird's eye chiles", "ingredient": "Chili", "quantity": "2", "note": "chopped", "section": "For the sauce"},
+        {"name": "sweet paprika", "ingredient": "Paprika", "quantity": "1", "unit": "tbsp", "section": "For the sauce"},
+        {"name": "dry white wine", "ingredient": "White wine", "quantity": "100", "unit": "ml", "section": "For the sauce"},
+        {"name": "coconut milk", "ingredient": "Coconut milk", "quantity": "400", "unit": "ml", "section": "For the sauce"},
+        {"name": "smooth peanut butter", "ingredient": "Peanut butter", "quantity": "80", "unit": "g", "section": "For the sauce"},
+        {"name": "desiccated coconut", "ingredient": "Coconut", "quantity": "25", "unit": "g", "section": "For the sauce"},
+        {"name": "bay leaf", "ingredient": "Bay leaf", "quantity": "1", "section": "For the sauce"}
+      ],
+      "steps": [
+        {"instruction": "Mix the lemon juice, salt, five-spice powder, the 4 crushed garlic cloves and 2 tablespoons of olive oil. Rub it into the chicken and leave it in the fridge.", "duration_seconds": 7200},
+        {"instruction": "Heat the oven to 210 °C. Roast the chicken skin up in an oven dish.", "duration_seconds": 1800},
+        {"instruction": "Meanwhile cook the shallots and bell pepper in the oil for the sauce until soft. Add the chopped garlic, chiles and paprika and stir for 1 minute.", "duration_seconds": 480},
+        {"instruction": "Pour in the wine and let it boil away. Add the coconut milk, peanut butter, desiccated coconut and bay leaf and simmer, stirring, until thick. Taste for salt.", "duration_seconds": 600},
+        {"instruction": "Pour the fat off the chicken. Spoon the sauce over it and roast until the top is brown in spots and the thickest piece is 74 °C in the center.", "duration_seconds": 1200},
+        {"instruction": "Take out the bay leaf, rest for 5 minutes and serve with the bread."}
+      ]
+    },
+    {
+      "title": "Serradura, sawdust pudding with cream and biscuit",
+      "wikipedia": "Serradura",
+      "description": "Layers of sweet whipped cream and biscuit crushed as fine as sawdust, served cold in a glass. Crush the biscuits to powder, so they melt into the cream.",
+      "servings": 6,
+      "prep_minutes": 20,
+      "cook_minutes": null,
+      "total_minutes": 260,
+      "difficulty": "easy",
+      "countries": ["MO", "PT"],
+      "terms": [{"kind": "specialty", "name": "Dessert"}],
+      "ingredients": [
+        {"name": "Marie biscuits", "ingredient": "Biscuit", "quantity": "200", "unit": "g", "note": "or other plain tea biscuits"},
+        {"name": "cold whipping cream", "ingredient": "Cream", "quantity": "500", "unit": "ml"},
+        {"name": "sweetened condensed milk", "ingredient": "Condensed milk", "quantity": "160", "unit": "g"},
+        {"name": "vanilla extract", "ingredient": "Vanilla", "quantity": "1", "unit": "tsp"}
+      ],
+      "steps": [
+        {"instruction": "Grind the biscuits to a fine powder in a blender, or crush them in a bag with a rolling pin."},
+        {"instruction": "Whip the cold cream to soft peaks. Add the condensed milk and vanilla and whip until it just holds its shape."},
+        {"instruction": "Put a layer of biscuit powder in 6 glasses and tap it flat. Pipe or spoon a layer of cream on it."},
+        {"instruction": "Go on with thin layers and finish with the biscuit."},
+        {"instruction": "Cover and chill until firm. Serve cold.", "duration_seconds": 14400}
+      ]
+    }
+  ]
+}

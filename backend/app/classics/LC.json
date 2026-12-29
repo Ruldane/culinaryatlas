@@ -1,0 +1,104 @@
+{
+  "country": "LC",
+  "imports": [],
+  "recipes": [
+    {
+      "title": "Green fig and saltfish",
+      "wikipedia": "Saint Lucian cuisine",
+      "pictured": false,
+      "description": "Saint Lucia's national dish. Green figs are unripe bananas: boiled until tender, they come with salt cod fried with peppers, tomato and herbs. Oil on your hands keeps the banana sap off.",
+      "servings": 4, "prep_minutes": 25, "cook_minutes": 45, "total_minutes": 550,
+      "difficulty": "easy",
+      "countries": ["LC"],
+      "terms": [],
+      "ingredients": [
+        {"name": "boneless salt cod", "ingredient": "Salt cod", "quantity": "400", "unit": "g"},
+        {"name": "green bananas", "ingredient": "Green banana", "quantity": "8", "note": "very firm and green"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1", "unit": "tsp"},
+        {"name": "lime", "ingredient": "Lime", "quantity": "1", "note": "juiced"},
+        {"name": "coconut oil", "ingredient": "Coconut oil", "quantity": "4", "unit": "tbsp"},
+        {"name": "onion", "ingredient": "Onion", "quantity": "1", "note": "sliced"},
+        {"name": "bell peppers", "ingredient": "Bell pepper", "quantity": "2", "note": "one red, one green, sliced"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "3", "unit": "clove", "note": "minced"},
+        {"name": "Scotch bonnet chili", "ingredient": "Scotch bonnet chili", "quantity": "0.5", "note": "seeded and minced"},
+        {"name": "fresh thyme", "ingredient": "Thyme", "quantity": "4", "unit": "sprig"},
+        {"name": "tomatoes", "ingredient": "Tomato", "quantity": "2", "note": "chopped"},
+        {"name": "white cabbage", "ingredient": "Cabbage", "quantity": "150", "unit": "g", "note": "shredded"},
+        {"name": "spring onions", "ingredient": "Spring onion", "quantity": "3", "note": "sliced"},
+        {"name": "flat-leaf parsley", "ingredient": "Parsley", "quantity": "3", "unit": "tbsp", "note": "chopped"}
+      ],
+      "steps": [
+        {"instruction": "Soak the salt cod in cold water in the fridge overnight, and change the water twice.", "duration_seconds": 28800},
+        {"instruction": "Simmer the cod in fresh water until it flakes easily. Drain it, remove skin and bones, and break it into flakes.", "duration_seconds": 900},
+        {"instruction": "Cut the ends off the green bananas and slit the skins. Boil them in their skins with the salt and lime juice until a knife goes in easily.", "duration_seconds": 1200},
+        {"instruction": "Heat the coconut oil in a wide pan. Soften the onion and bell peppers, then add the garlic, chili and thyme for 1 minute.", "duration_seconds": 420},
+        {"instruction": "Add the tomatoes and cabbage and cook until the cabbage wilts. Stir in the cod and cook for 5 minutes more.", "duration_seconds": 600},
+        {"instruction": "Peel the bananas while warm and slice them thickly. Turn them gently in the pan, or lay them beside the cod."},
+        {"instruction": "Scatter the spring onions and parsley on top and serve hot."}
+      ]
+    },
+    {
+      "title": "Saint Lucian cocoa tea",
+      "wikipedia": "Saint Lucian cuisine",
+      "pictured": false,
+      "description": "A hot, spiced breakfast drink from local cocoa sticks, thin on the tongue but deep in taste. The little pearls of cocoa butter on top are a good sign.",
+      "servings": 4, "prep_minutes": 5, "cook_minutes": 20, "total_minutes": 25,
+      "difficulty": "easy",
+      "countries": ["LC", "DM", "GD"],
+      "terms": [],
+      "ingredients": [
+        {"name": "pure cocoa stick", "ingredient": "Cocoa", "quantity": "60", "unit": "g", "note": "grated; or 60 g of dark chocolate with 85% or more cocoa"},
+        {"name": "water", "ingredient": "Water", "quantity": "600", "unit": "ml"},
+        {"name": "cinnamon stick", "ingredient": "Cinnamon", "quantity": "1"},
+        {"name": "bay leaf", "ingredient": "Bay leaf", "quantity": "1"},
+        {"name": "grated nutmeg", "ingredient": "Nutmeg", "quantity": "0.25", "unit": "tsp"},
+        {"name": "salt", "ingredient": "Salt", "text": "1 pinch of salt"},
+        {"name": "milk", "ingredient": "Milk", "quantity": "400", "unit": "ml"},
+        {"name": "brown sugar", "ingredient": "Brown sugar", "quantity": "3", "unit": "tbsp", "note": "or more, to taste"},
+        {"name": "cornstarch", "ingredient": "Cornstarch", "quantity": "2", "unit": "tsp"},
+        {"name": "vanilla extract", "ingredient": "Vanilla", "quantity": "0.5", "unit": "tsp"}
+      ],
+      "steps": [
+        {"instruction": "Bring the water to a boil with the cinnamon stick, bay leaf, nutmeg and salt. Simmer for 5 minutes.", "duration_seconds": 300},
+        {"instruction": "Whisk in the grated cocoa and simmer gently, stirring often, until it has melted completely.", "duration_seconds": 480},
+        {"instruction": "Add the milk and sugar and heat until steaming, but do not let it boil over.", "duration_seconds": 180},
+        {"instruction": "Stir the cornstarch with 2 tablespoons of cold water and whisk it in. Simmer for 2 minutes, until the drink is very lightly thick.", "duration_seconds": 120},
+        {"instruction": "Stir in the vanilla, strain into cups, and serve hot."}
+      ]
+    },
+    {
+      "title": "Creole snapper in tomato and lime sauce",
+      "wikipedia": "Saint Lucian cuisine",
+      "pictured": false,
+      "description": "Whole snapper marinated in lime and garlic, then poached in a red sauce of tomato, thyme and chili. Spoon the sauce over the fish as it cooks, and do not turn it.",
+      "servings": 4, "prep_minutes": 25, "cook_minutes": 30, "total_minutes": 85,
+      "difficulty": "easy",
+      "countries": ["LC", "MQ", "GP", "DM"],
+      "terms": [],
+      "ingredients": [
+        {"name": "red snappers", "ingredient": "Fish", "quantity": "4", "note": "about 350 g each, scaled and gutted; or 800 g of thick fillets"},
+        {"name": "limes", "ingredient": "Lime", "quantity": "3"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "5", "unit": "clove", "note": "crushed"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1.5", "unit": "tsp"},
+        {"name": "black pepper", "ingredient": "Black pepper", "quantity": "0.5", "unit": "tsp"},
+        {"name": "vegetable oil", "ingredient": "Vegetable oil", "quantity": "3", "unit": "tbsp"},
+        {"name": "onion", "ingredient": "Onion", "quantity": "1", "note": "sliced"},
+        {"name": "spring onions", "ingredient": "Spring onion", "quantity": "4", "note": "chopped"},
+        {"name": "tomatoes", "ingredient": "Tomato", "quantity": "5", "note": "chopped"},
+        {"name": "tomato paste", "ingredient": "Tomato paste", "quantity": "1", "unit": "tbsp"},
+        {"name": "fresh thyme", "ingredient": "Thyme", "quantity": "5", "unit": "sprig"},
+        {"name": "Scotch bonnet chili", "ingredient": "Scotch bonnet chili", "quantity": "1", "note": "whole"},
+        {"name": "water", "ingredient": "Water", "quantity": "300", "unit": "ml"},
+        {"name": "flat-leaf parsley", "ingredient": "Parsley", "quantity": "3", "unit": "tbsp", "note": "chopped"}
+      ],
+      "steps": [
+        {"instruction": "Slash each snapper three times on both sides. Rub in the juice of 2 limes, half of the garlic, 1 teaspoon of the salt and the pepper. Leave it in the fridge for 30 minutes.", "duration_seconds": 1800},
+        {"instruction": "Heat the oil in a pan wide enough for the fish. Soften the onion and spring onions with the rest of the garlic.", "duration_seconds": 360},
+        {"instruction": "Add the tomatoes, tomato paste, thyme and the last half teaspoon of salt. Cook until the tomatoes collapse.", "duration_seconds": 480},
+        {"instruction": "Add the water and whole chili and simmer for 5 minutes.", "duration_seconds": 300},
+        {"instruction": "Lay the snappers in the sauce, cover, and simmer gently, spooning sauce over them, until the flesh leaves the bone and reaches 63 °C in the center.", "duration_seconds": 720},
+        {"instruction": "Take out the chili. Add the juice of the last lime and the parsley, and serve hot."}
+      ]
+    }
+  ]
+}

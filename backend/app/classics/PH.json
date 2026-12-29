@@ -1,0 +1,119 @@
+{
+  "country": "PH",
+  "imports": ["Cookbook:Adobo Chicken (Philippine)", "Cookbook:Halo-Halo (Filipino Layered Dessert)"],
+  "recipes": [
+    {
+      "title": "Sinigang na baboy, sour pork soup with tamarind",
+      "wikipedia": "Sinigang",
+      "description": "A clear soup that is sour before anything else, with tender pork, taro and greens. Add the tamarind little by little at the end, and stop when it makes you blink.",
+      "servings": 6,
+      "prep_minutes": 25,
+      "cook_minutes": 95,
+      "total_minutes": 120,
+      "difficulty": "easy",
+      "countries": ["PH"],
+      "terms": [{"kind": "specialty", "name": "Soup"}],
+      "ingredients": [
+        {"name": "pork belly", "ingredient": "Pork", "quantity": "1", "unit": "kg", "note": "or spare ribs, in 4 cm pieces"},
+        {"name": "water", "ingredient": "Water", "quantity": "2", "unit": "l"},
+        {"name": "onion", "ingredient": "Onion", "quantity": "1", "note": "quartered"},
+        {"name": "tomatoes", "ingredient": "Tomato", "quantity": "3", "note": "quartered"},
+        {"name": "taro", "ingredient": "Taro", "quantity": "300", "unit": "g", "note": "peeled and halved, or potatoes"},
+        {"name": "daikon radish", "ingredient": "Daikon radish", "quantity": "1", "note": "sliced"},
+        {"name": "green beans", "ingredient": "Green beans", "quantity": "150", "unit": "g", "note": "in 5 cm pieces"},
+        {"name": "small eggplant", "ingredient": "Eggplant", "quantity": "1", "note": "sliced"},
+        {"name": "okra", "ingredient": "Okra", "quantity": "100", "unit": "g"},
+        {"name": "green chiles", "ingredient": "Chili", "quantity": "2", "note": "long and mild"},
+        {"name": "water spinach", "ingredient": "Water spinach", "quantity": "200", "unit": "g", "note": "or spinach"},
+        {"name": "tamarind paste", "ingredient": "Tamarind", "quantity": "100", "unit": "g", "note": "or a packet of sinigang mix"},
+        {"name": "fish sauce", "ingredient": "Fish sauce", "quantity": "3", "unit": "tbsp"},
+        {"name": "jasmine rice", "ingredient": "Rice", "quantity": "450", "unit": "g", "note": "cooked, to serve"}
+      ],
+      "steps": [
+        {"instruction": "Cover the pork with the water, bring it to a boil and skim off the foam."},
+        {"instruction": "Add the onion and tomatoes and simmer until the pork is nearly tender.", "duration_seconds": 3600},
+        {"instruction": "Add the taro and cook until a knife slides in all the way. Taro must never be eaten half raw.", "duration_seconds": 1080},
+        {"instruction": "Add the daikon, green beans, eggplant, okra and chiles and simmer until just soft.", "duration_seconds": 480},
+        {"instruction": "Stir in the tamarind and the fish sauce, a spoon at a time, and taste as you go.", "duration_seconds": 180},
+        {"instruction": "Push in the water spinach, turn off the heat and cover for 2 minutes.", "duration_seconds": 120},
+        {"instruction": "Serve very hot, with rice and a little more fish sauce."}
+      ]
+    },
+    {
+      "title": "Kare-kare, oxtail in peanut sauce",
+      "wikipedia": "Kare-kare",
+      "description": "Oxtail simmered until it leaves the bone, in a mild golden sauce of peanut and toasted rice. The salt comes from the shrimp paste, which each person adds at the table.",
+      "servings": 6,
+      "prep_minutes": 30,
+      "cook_minutes": 220,
+      "total_minutes": 250,
+      "difficulty": "medium",
+      "countries": ["PH"],
+      "terms": [{"kind": "specialty", "name": "Stew"}],
+      "ingredients": [
+        {"name": "oxtail", "ingredient": "Beef", "quantity": "1.8", "unit": "kg", "note": "cut in pieces"},
+        {"name": "water", "ingredient": "Water", "quantity": "3", "unit": "l"},
+        {"name": "onions", "ingredient": "Onion", "quantity": "2", "note": "one halved, one chopped"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "2", "unit": "tsp"},
+        {"name": "vegetable oil", "ingredient": "Vegetable oil", "quantity": "4", "unit": "tbsp"},
+        {"name": "annatto powder", "ingredient": "Annatto", "quantity": "1.5", "unit": "tbsp", "note": "or 1 tbsp sweet paprika and 1 tsp turmeric"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "6", "unit": "clove", "note": "chopped"},
+        {"name": "smooth peanut butter", "ingredient": "Peanut butter", "quantity": "200", "unit": "g", "note": "without sugar"},
+        {"name": "rice flour", "ingredient": "Rice flour", "quantity": "50", "unit": "g", "note": "toasted in a dry pan until light brown"},
+        {"name": "long eggplants", "ingredient": "Eggplant", "quantity": "2", "note": "in thick slices"},
+        {"name": "green beans", "ingredient": "Green beans", "quantity": "200", "unit": "g", "note": "in 5 cm pieces"},
+        {"name": "bok choy", "ingredient": "Bok choy", "quantity": "300", "unit": "g"},
+        {"name": "fish sauce", "ingredient": "Fish sauce", "quantity": "1", "unit": "tbsp"},
+        {"name": "bagoong", "ingredient": "Shrimp paste", "quantity": "80", "unit": "g", "note": "Filipino shrimp paste, fried and ready to eat"}
+      ],
+      "steps": [
+        {"instruction": "Boil the oxtail for 5 minutes, drain and rinse it. Cover it with the measured water, add the halved onion and salt and simmer until the meat comes off the bone.", "duration_seconds": 10800},
+        {"instruction": "Lift out the meat. Strain the broth, skim off the fat and keep 1.5 liters."},
+        {"instruction": "Heat 2 tablespoons of the oil in a large pot. Cook the chopped onion and garlic until soft and stir in the annatto.", "duration_seconds": 360},
+        {"instruction": "Whisk in the peanut butter and the broth. Mix the rice flour with a cup of cold water, stir it in and simmer, stirring, until the sauce coats the spoon.", "duration_seconds": 720},
+        {"instruction": "Put the oxtail back with the fish sauce and warm it through over low heat.", "duration_seconds": 480},
+        {"instruction": "Meanwhile fry the eggplant in the rest of the oil until soft, and boil the green beans for 5 minutes and the bok choy for 2 minutes."},
+        {"instruction": "Lay the vegetables on the stew and serve with rice and the bagoong in a small bowl."}
+      ]
+    },
+    {
+      "title": "Pancit bihon, stir-fried rice noodles for birthdays",
+      "wikipedia": "Pancit",
+      "pictured": false,
+      "description": "Thin rice noodles with chicken, shrimp and crisp vegetables, served at every birthday for a long life. Do not cut the noodles, and squeeze citrus over your plate.",
+      "servings": 6,
+      "prep_minutes": 30,
+      "cook_minutes": 25,
+      "total_minutes": 55,
+      "difficulty": "easy",
+      "countries": ["PH"],
+      "terms": [{"kind": "specialty", "name": "Noodles"}],
+      "ingredients": [
+        {"name": "dried rice vermicelli", "ingredient": "Rice vermicelli", "quantity": "400", "unit": "g"},
+        {"name": "chicken breast", "ingredient": "Chicken", "quantity": "300", "unit": "g", "note": "in thin strips"},
+        {"name": "peeled shrimp", "ingredient": "Shrimp", "quantity": "200", "unit": "g"},
+        {"name": "vegetable oil", "ingredient": "Vegetable oil", "quantity": "4", "unit": "tbsp"},
+        {"name": "onion", "ingredient": "Onion", "quantity": "1", "note": "sliced"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "5", "unit": "clove", "note": "chopped"},
+        {"name": "carrots", "ingredient": "Carrot", "quantity": "2", "note": "in thin strips"},
+        {"name": "green beans", "ingredient": "Green beans", "quantity": "150", "unit": "g", "note": "cut on the slant"},
+        {"name": "small white cabbage", "ingredient": "Cabbage", "quantity": "0.5", "note": "shredded"},
+        {"name": "chicken stock", "ingredient": "Chicken stock", "quantity": "800", "unit": "ml"},
+        {"name": "soy sauce", "ingredient": "Soy sauce", "quantity": "5", "unit": "tbsp"},
+        {"name": "fish sauce", "ingredient": "Fish sauce", "quantity": "1", "unit": "tbsp"},
+        {"name": "black pepper", "ingredient": "Black pepper", "quantity": "0.5", "unit": "tsp"},
+        {"name": "scallions", "ingredient": "Scallion", "quantity": "3", "note": "sliced"},
+        {"name": "calamansi", "ingredient": "Calamansi", "quantity": "8", "note": "halved, or 2 limes in wedges"}
+      ],
+      "steps": [
+        {"instruction": "Soak the vermicelli in cold water until they bend, then drain them.", "duration_seconds": 600},
+        {"instruction": "Fry the shrimp in 1 tablespoon of the oil until pink and firm, and set them aside.", "duration_seconds": 120},
+        {"instruction": "Heat the rest of the oil in a large wok. Cook the onion and garlic until soft, add the chicken and fry until it is 74 °C in the center.", "duration_seconds": 420},
+        {"instruction": "Add the carrots and green beans for 2 minutes, then the cabbage for 1 minute. Lift everything out while it is still crisp.", "duration_seconds": 180},
+        {"instruction": "Pour the stock, soy sauce, fish sauce and pepper into the wok and bring to a boil. Add the noodles and lift and turn them until they have taken all the liquid.", "duration_seconds": 360},
+        {"instruction": "Put back the chicken, vegetables and shrimp and toss until hot.", "duration_seconds": 120},
+        {"instruction": "Heap it on a platter, scatter over the scallions and serve with the calamansi."}
+      ]
+    }
+  ]
+}

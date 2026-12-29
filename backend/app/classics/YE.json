@@ -1,0 +1,123 @@
+{
+  "country": "YE",
+  "imports": ["Cookbook:Malawach (Flaky Flatbread)"],
+  "recipes": [
+    {
+      "title": "Saltah, bubbling meat stew with fenugreek froth",
+      "wikipedia": "Saltah",
+      "description": "A very hot stew of shredded beef, potato and egg, topped with whipped fenugreek and a green chili and tomato relish. Eaten from the pot with flatbread.",
+      "servings": 4,
+      "prep_minutes": 35,
+      "cook_minutes": 125,
+      "total_minutes": 280,
+      "difficulty": "medium",
+      "countries": ["YE"],
+      "terms": [{"kind": "specialty", "name": "Stew"}],
+      "ingredients": [
+        {"name": "beef shank or stewing lamb", "ingredient": "Beef", "quantity": "600", "unit": "g", "note": "in large pieces"},
+        {"name": "water", "ingredient": "Water", "quantity": "1.5", "unit": "l"},
+        {"name": "onions", "ingredient": "Onion", "quantity": "2", "note": "chopped"},
+        {"name": "oil", "ingredient": "Vegetable oil", "quantity": "2", "unit": "tbsp"},
+        {"name": "tomatoes", "ingredient": "Tomato", "quantity": "2", "note": "chopped"},
+        {"name": "potatoes", "ingredient": "Potato", "quantity": "2", "note": "in small cubes"},
+        {"name": "zucchini", "ingredient": "Zucchini", "quantity": "1", "note": "in small cubes"},
+        {"name": "ground cumin", "ingredient": "Cumin", "quantity": "1", "unit": "tsp"},
+        {"name": "ground turmeric", "ingredient": "Turmeric", "quantity": "0.5", "unit": "tsp"},
+        {"name": "black pepper", "ingredient": "Black pepper", "quantity": "1", "unit": "tsp"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "2", "unit": "tsp"},
+        {"name": "eggs", "ingredient": "Egg", "quantity": "2", "note": "beaten"},
+        {"name": "flatbreads", "ingredient": "Flatbread", "quantity": "4", "note": "to serve"},
+        {"name": "ground fenugreek", "ingredient": "Fenugreek", "quantity": "2", "unit": "tbsp", "section": "For the fenugreek froth"},
+        {"name": "cold water", "ingredient": "Water", "quantity": "400", "unit": "ml", "section": "For the fenugreek froth"},
+        {"name": "lemon juice", "ingredient": "Lemon", "quantity": "1", "unit": "tbsp", "section": "For the fenugreek froth"},
+        {"name": "tomatoes", "ingredient": "Tomato", "quantity": "2", "note": "quartered", "section": "For the chili relish"},
+        {"name": "green chilies", "ingredient": "Green chili", "quantity": "2", "section": "For the chili relish"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "2", "unit": "clove", "section": "For the chili relish"},
+        {"name": "cilantro", "ingredient": "Cilantro", "quantity": "0.5", "unit": "bunch", "section": "For the chili relish"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "0.5", "unit": "tsp", "section": "For the chili relish"}
+      ],
+      "steps": [
+        {"instruction": "Stir the fenugreek into the cold water and leave it in the fridge until it swells. Pour off the water on top, then beat the paste with the lemon juice until pale and frothy.", "duration_seconds": 10800},
+        {"instruction": "Simmer the beef in the water with 1 teaspoon of the salt until it falls apart. Shred it and keep the broth.", "duration_seconds": 5400},
+        {"instruction": "Blend the tomatoes, chilies, garlic, cilantro and salt of the relish to a coarse sauce. Keep it cold."},
+        {"instruction": "Cook the onions in the oil in a heavy pot until golden. Add the cumin, turmeric and pepper, then the chopped tomatoes, and cook until thick."},
+        {"instruction": "Add the potatoes, zucchini, shredded beef, the rest of the salt and 700 ml of the broth, and simmer until the potatoes are soft.", "duration_seconds": 1200},
+        {"instruction": "Bring to a strong boil, pour in the eggs, stir and cook until they are fully set.", "duration_seconds": 180},
+        {"instruction": "Spoon the fenugreek froth over the boiling stew, add some of the relish and bring the pot to the table with the flatbreads."}
+      ]
+    },
+    {
+      "title": "Mandi, chicken roasted over spiced rice",
+      "wikipedia": "Mandi (food)",
+      "description": "Chicken rubbed with a turmeric and cumin mix, roasted on a rack so that its juices drip into the rice below. A home oven replaces the pit in the ground.",
+      "servings": 5,
+      "prep_minutes": 30,
+      "cook_minutes": 75,
+      "total_minutes": 135,
+      "difficulty": "medium",
+      "countries": ["YE", "SA", "OM", "AE"],
+      "terms": [{"kind": "specialty", "name": "Rice"}],
+      "ingredients": [
+        {"name": "chicken legs", "ingredient": "Chicken", "quantity": "1.4", "unit": "kg", "note": "thighs and drumsticks, skin on"},
+        {"name": "ghee", "ingredient": "Ghee", "quantity": "3", "unit": "tbsp", "note": "melted"},
+        {"name": "basmati rice", "ingredient": "Basmati rice", "quantity": "450", "unit": "g"},
+        {"name": "onion", "ingredient": "Onion", "quantity": "1", "note": "sliced"},
+        {"name": "cardamom pods", "ingredient": "Cardamom", "quantity": "5", "note": "cracked"},
+        {"name": "whole cloves", "ingredient": "Clove", "quantity": "4"},
+        {"name": "cinnamon stick", "ingredient": "Cinnamon", "quantity": "1"},
+        {"name": "boiling water", "ingredient": "Water", "quantity": "850", "unit": "ml"},
+        {"name": "raisins", "ingredient": "Raisin", "quantity": "50", "unit": "g"},
+        {"name": "slivered almonds", "ingredient": "Almond", "quantity": "50", "unit": "g", "note": "toasted"},
+        {"name": "ground cumin", "ingredient": "Cumin", "quantity": "2", "unit": "tsp", "section": "For the spice mix"},
+        {"name": "ground coriander", "ingredient": "Coriander seed", "quantity": "2", "unit": "tsp", "section": "For the spice mix"},
+        {"name": "ground turmeric", "ingredient": "Turmeric", "quantity": "1.5", "unit": "tsp", "section": "For the spice mix"},
+        {"name": "black pepper", "ingredient": "Black pepper", "quantity": "1.5", "unit": "tsp", "section": "For the spice mix"},
+        {"name": "ground cardamom", "ingredient": "Cardamom", "quantity": "0.5", "unit": "tsp", "section": "For the spice mix"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "3", "unit": "tsp", "section": "For the spice mix"}
+      ],
+      "steps": [
+        {"instruction": "Mix the cumin, coriander, turmeric, pepper, ground cardamom and salt. Rub two thirds of it on the chicken with half of the ghee and leave in the fridge. Soak the rice in cold water.", "duration_seconds": 1800},
+        {"instruction": "Heat the oven to 200 °C. Cook the onion in the rest of the ghee until golden, with the cardamom pods, cloves and cinnamon stick."},
+        {"instruction": "Spread the drained rice in a deep roasting tin. Stir in the onion with its spices, the raisins and the rest of the spice mix, and pour in the boiling water."},
+        {"instruction": "Set a rack over the tin with the chicken on it, skin up. Wrap the whole tin tightly in foil and put it in the oven.", "duration_seconds": 2700},
+        {"instruction": "Take off the foil and lift the rack onto another tin. Roast the chicken until the skin is brown and the thickest part reads 74 °C in the center.", "duration_seconds": 1200},
+        {"instruction": "Meanwhile cover the rice again and leave it to steam. If the grains are still firm, add 100 ml of boiling water and put it back in the oven for 10 minutes."},
+        {"instruction": "Fluff the rice, take out the whole spices, put the chicken on top and scatter the almonds over it."}
+      ]
+    },
+    {
+      "title": "Bint al-sahn, layered honey bread",
+      "wikipedia": "Bint al-sahn",
+      "description": "Many thin sheets of egg dough stacked with ghee, baked until they flake apart and drowned in honey and nigella. Pull off the layers with your hands.",
+      "servings": 10,
+      "prep_minutes": 50,
+      "cook_minutes": 32,
+      "total_minutes": 170,
+      "difficulty": "medium",
+      "countries": ["YE"],
+      "terms": [{"kind": "specialty", "name": "Bread"}, {"kind": "specialty", "name": "Pastry"}],
+      "ingredients": [
+        {"name": "all-purpose flour", "ingredient": "Flour", "quantity": "500", "unit": "g"},
+        {"name": "instant yeast", "ingredient": "Yeast", "quantity": "7", "unit": "g"},
+        {"name": "sugar", "ingredient": "Sugar", "quantity": "1", "unit": "tbsp"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1", "unit": "tsp"},
+        {"name": "eggs", "ingredient": "Egg", "quantity": "3"},
+        {"name": "lukewarm milk", "ingredient": "Milk", "quantity": "170", "unit": "ml"},
+        {"name": "ghee", "ingredient": "Ghee", "quantity": "180", "unit": "g", "note": "melted"},
+        {"name": "egg yolk", "ingredient": "Egg yolk", "quantity": "1"},
+        {"name": "nigella seeds", "ingredient": "Nigella", "quantity": "1", "unit": "tbsp"},
+        {"name": "honey", "ingredient": "Honey", "quantity": "150", "unit": "g", "note": "warmed, to serve"}
+      ],
+      "steps": [
+        {"instruction": "Mix the flour, yeast, sugar and salt. Add the eggs, milk and 50 g of the ghee and knead for 10 minutes to a soft, smooth dough."},
+        {"instruction": "Cover and leave in a warm place until puffy.", "duration_seconds": 3600},
+        {"instruction": "Divide the dough into 10 balls, oil them lightly with ghee and let them rest.", "duration_seconds": 900},
+        {"instruction": "Brush a round 28 cm tin with ghee. Stretch one ball with your hands into a very thin round, lay it in the tin and brush it with ghee."},
+        {"instruction": "Go on with the other balls, with ghee between all the layers. Press the edges down."},
+        {"instruction": "Leave the stack to rest. Heat the oven to 190 °C, brush the top with the egg yolk and sprinkle it with the nigella seeds.", "duration_seconds": 1200},
+        {"instruction": "Bake until deep golden and firm in the middle when pressed.", "duration_seconds": 1920},
+        {"instruction": "Pour the rest of the ghee and half of the honey over the hot bread. Serve at once with the rest of the honey."}
+      ]
+    }
+  ]
+}

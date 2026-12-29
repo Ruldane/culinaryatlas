@@ -1,0 +1,96 @@
+{
+  "country": "PR",
+  "imports": [],
+  "recipes": [
+    {
+      "title": "Arroz con gandules",
+      "wikipedia": "Arroz con gandules",
+      "description": "Rice with pigeon peas, pork and olives in a green sofrito, tinted orange with annatto. No Puerto Rican Christmas goes without it. The crust at the bottom, the pegao, goes to the quickest.",
+      "servings": 8, "prep_minutes": 25, "cook_minutes": 45, "total_minutes": 70,
+      "difficulty": "easy",
+      "countries": ["PR"],
+      "terms": [{"kind": "specialty", "name": "Rice"}],
+      "ingredients": [
+        {"name": "cubanelle or green bell pepper", "ingredient": "Bell pepper", "quantity": "1", "note": "in pieces"},
+        {"name": "onion", "ingredient": "Onion", "quantity": "1", "note": "in pieces"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "5", "unit": "clove"},
+        {"name": "coriander", "ingredient": "Coriander", "quantity": "0.5", "unit": "bunch"},
+        {"name": "culantro leaves", "ingredient": "Culantro", "quantity": "4", "note": "or more coriander"},
+        {"name": "annatto seeds", "ingredient": "Annatto", "quantity": "1", "unit": "tbsp", "note": "or 1 teaspoon of paprika and 0.5 teaspoon of turmeric"},
+        {"name": "olive oil", "ingredient": "Olive oil", "quantity": "5", "unit": "tbsp"},
+        {"name": "pork shoulder or smoked ham", "ingredient": "Pork", "quantity": "300", "unit": "g", "note": "in 1 cm cubes"},
+        {"name": "tomato sauce", "ingredient": "Tomato sauce", "quantity": "150", "unit": "ml"},
+        {"name": "green olives with pimento", "ingredient": "Olive", "quantity": "60", "unit": "g"},
+        {"name": "ground cumin", "ingredient": "Cumin", "quantity": "0.5", "unit": "tsp"},
+        {"name": "dried oregano", "ingredient": "Oregano", "quantity": "1", "unit": "tsp"},
+        {"name": "bay leaves", "ingredient": "Bay leaf", "quantity": "2"},
+        {"name": "medium-grain rice", "ingredient": "Rice", "quantity": "500", "unit": "g", "note": "rinsed"},
+        {"name": "canned pigeon peas", "ingredient": "Pigeon pea", "quantity": "425", "unit": "g", "note": "with their liquid"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "2", "unit": "tsp"},
+        {"name": "water", "ingredient": "Water", "quantity": "700", "unit": "ml"}
+      ],
+      "steps": [
+        {"instruction": "Blend the cubanelle pepper, onion, garlic, coriander and culantro to a wet green paste. This is the sofrito."},
+        {"instruction": "Warm the annatto seeds in the oil over low heat until the oil is orange, then strain it into a heavy pot and discard the seeds. If the seeds blacken, start again.", "duration_seconds": 180},
+        {"instruction": "Brown the pork in the oil. Add the sofrito and cook until most of its water is gone.", "duration_seconds": 720},
+        {"instruction": "Stir in the tomato sauce, olives, cumin, oregano and bay leaves and cook for 3 minutes.", "duration_seconds": 180},
+        {"instruction": "Add the rice and stir until it is coated. Add the pigeon peas with their liquid, the salt and the water, and bring to a boil."},
+        {"instruction": "Boil without a lid until the liquid is just below the top of the rice. Give it one good stir from the bottom, cover tightly, and cook over low heat.", "duration_seconds": 1500},
+        {"instruction": "Take the pot off the heat for 10 minutes, fluff the rice, and scrape up the crust.", "duration_seconds": 600}
+      ]
+    },
+    {
+      "title": "Mofongo",
+      "wikipedia": "Mofongo",
+      "description": "Fried green plantains pounded with garlic, olive oil and pork crackling, then shaped into a dome and served with hot broth. Pound them straight from the pan: cold plantain turns hard.",
+      "servings": 4, "prep_minutes": 20, "cook_minutes": 20, "total_minutes": 40,
+      "difficulty": "medium",
+      "countries": ["PR"],
+      "terms": [],
+      "ingredients": [
+        {"name": "green plantains", "ingredient": "Plantain", "quantity": "4", "note": "very firm"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1", "unit": "tsp"},
+        {"name": "vegetable oil", "ingredient": "Vegetable oil", "quantity": "500", "unit": "ml", "note": "for frying"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "6", "unit": "clove"},
+        {"name": "olive oil", "ingredient": "Olive oil", "quantity": "4", "unit": "tbsp"},
+        {"name": "pork crackling", "ingredient": "Pork rinds", "quantity": "100", "unit": "g", "note": "chicharrón, crushed"},
+        {"name": "hot chicken stock", "ingredient": "Chicken stock", "quantity": "500", "unit": "ml"},
+        {"name": "fresh coriander", "ingredient": "Coriander", "quantity": "2", "unit": "tbsp", "note": "chopped"}
+      ],
+      "steps": [
+        {"instruction": "Peel the plantains, cut them into rounds of 2.5 cm, and soak them in salted water for 10 minutes. Dry them very well.", "duration_seconds": 600},
+        {"instruction": "Pound the garlic with the salt in a large mortar, then work in the olive oil."},
+        {"instruction": "Heat the vegetable oil in a deep pan to 165 °C. Fry the plantains in two batches, turning them, until soft inside and pale gold, not brown.", "duration_seconds": 840},
+        {"instruction": "Drain them. Pound a quarter of the plantains at a time with a quarter of the garlic oil and crackling. Moisten with a few spoons of the hot stock until it holds together but still has pieces."},
+        {"instruction": "Press each portion into a small bowl and turn it out on a plate."},
+        {"instruction": "Scatter the coriander on top, pour some of the hot stock around, and serve the rest in cups."}
+      ]
+    },
+    {
+      "title": "Tembleque",
+      "wikipedia": "Tembleque",
+      "description": "A trembling white coconut pudding, turned out of its mold and dusted with cinnamon. It needs neither eggs nor gelatin. Stir without a break, or lumps form at the bottom.",
+      "servings": 8, "prep_minutes": 10, "cook_minutes": 10, "total_minutes": 260,
+      "difficulty": "easy",
+      "countries": ["PR"],
+      "terms": [{"kind": "specialty", "name": "Dessert"}],
+      "ingredients": [
+        {"name": "cornstarch", "ingredient": "Cornstarch", "quantity": "70", "unit": "g"},
+        {"name": "sugar", "ingredient": "Sugar", "quantity": "130", "unit": "g"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "0.25", "unit": "tsp"},
+        {"name": "coconut milk", "ingredient": "Coconut milk", "quantity": "800", "unit": "ml", "note": "full fat"},
+        {"name": "water", "ingredient": "Water", "quantity": "100", "unit": "ml"},
+        {"name": "orange blossom water", "ingredient": "Orange blossom water", "quantity": "1", "unit": "tsp", "note": "or vanilla extract"},
+        {"name": "ground cinnamon", "ingredient": "Cinnamon", "quantity": "1", "unit": "tsp"}
+      ],
+      "steps": [
+        {"instruction": "Rinse a mold of 1 liter or 8 small cups with cold water and leave them wet."},
+        {"instruction": "Whisk the cornstarch, sugar and salt with the water and 200 ml of the coconut milk in a cold pan until completely smooth. Whisk in the rest of the coconut milk."},
+        {"instruction": "Cook over medium heat, stirring all the time and scraping the bottom, until thick bubbles break the surface.", "duration_seconds": 420},
+        {"instruction": "Cook for 1 minute more, still stirring. Take the pan off the heat and stir in the orange blossom water.", "duration_seconds": 60},
+        {"instruction": "Pour into the mold, cover the surface, and chill in the fridge until firm.", "duration_seconds": 14400},
+        {"instruction": "Loosen the edge with a wet knife, turn the pudding out on a plate, and dust it with the cinnamon."}
+      ]
+    }
+  ]
+}

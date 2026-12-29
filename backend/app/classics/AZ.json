@@ -1,0 +1,113 @@
+{
+  "country": "AZ",
+  "imports": ["Cookbook:Dovga (Azerbaijani Yogurt Soup)"],
+  "recipes": [
+    {
+      "title": "Piti, lamb and chickpea soup in clay pots",
+      "wikipedia": "Piti (food)",
+      "description": "Lamb, chickpeas and chestnuts cooked slowly in small pots with saffron. First pour the broth over bread, then mash the rest and eat it with sumac.",
+      "servings": 4,
+      "prep_minutes": 25,
+      "cook_minutes": 220,
+      "total_minutes": 725,
+      "difficulty": "medium",
+      "countries": ["AZ"],
+      "terms": [{"kind": "region", "name": "Shaki", "country": "AZ"}, {"kind": "specialty", "name": "Soup"}],
+      "ingredients": [
+        {"name": "dried chickpeas", "ingredient": "Chickpea", "quantity": "200", "unit": "g"},
+        {"name": "lamb shoulder", "ingredient": "Lamb", "quantity": "800", "unit": "g", "note": "on the bone, in 4 large pieces"},
+        {"name": "lamb fat", "ingredient": "Lamb", "quantity": "100", "unit": "g", "note": "in 4 pieces, or 40 g butter"},
+        {"name": "water", "ingredient": "Water", "quantity": "1.8", "unit": "l"},
+        {"name": "onions", "ingredient": "Onion", "quantity": "2", "note": "halved"},
+        {"name": "potatoes", "ingredient": "Potato", "quantity": "400", "unit": "g", "note": "in large pieces"},
+        {"name": "cooked chestnuts", "ingredient": "Chestnut", "quantity": "150", "unit": "g", "note": "peeled"},
+        {"name": "tomatoes", "ingredient": "Tomato", "quantity": "2", "note": "halved"},
+        {"name": "saffron", "ingredient": "Saffron", "text": "A large pinch of saffron"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "2", "unit": "tsp"},
+        {"name": "black pepper", "ingredient": "Black pepper", "quantity": "0.5", "unit": "tsp"},
+        {"name": "sumac", "ingredient": "Sumac", "quantity": "2", "unit": "tsp"},
+        {"name": "flatbread", "ingredient": "Flatbread", "quantity": "4", "unit": "slice", "note": "torn"}
+      ],
+      "steps": [
+        {"instruction": "Soak the chickpeas overnight in plenty of cold water in the fridge, then drain them.", "duration_seconds": 28800},
+        {"instruction": "Boil the chickpeas hard in fresh water for 10 minutes and drain. Heat the oven to 160 °C.", "duration_seconds": 600},
+        {"instruction": "Divide the lamb, chickpeas and onions among 4 small ovenproof pots, or use one large pot. Pour in the water, bring slowly to a simmer and skim."},
+        {"instruction": "Cover and cook in the oven until the chickpeas are soft.", "duration_seconds": 7800},
+        {"instruction": "Steep the saffron in 3 spoons of hot water.", "duration_seconds": 600},
+        {"instruction": "Add the potatoes, chestnuts, tomatoes, saffron water, salt and black pepper, and lay the lamb fat on top. Cook until the lamb falls apart.", "duration_seconds": 4200},
+        {"instruction": "Pour the broth over the torn flatbread in bowls and eat this first."},
+        {"instruction": "Mash the meat, chickpeas and vegetables with a fork, sprinkle with the sumac and eat them as the second course."}
+      ]
+    },
+    {
+      "title": "Göy qutabı, thin flatbreads with herbs",
+      "wikipedia": "Qutab",
+      "description": "Half-moon flatbreads as thin as paper, full of spinach and fresh herbs, baked dry and brushed with butter. Eat them hot, with yogurt.",
+      "servings": 4,
+      "prep_minutes": 45,
+      "cook_minutes": 20,
+      "total_minutes": 95,
+      "difficulty": "medium",
+      "countries": ["AZ", "TM", "TR"],
+      "terms": [{"kind": "specialty", "name": "Bread"}],
+      "ingredients": [
+        {"name": "plain flour", "ingredient": "Wheat flour", "quantity": "350", "unit": "g", "section": "For the dough"},
+        {"name": "water", "ingredient": "Water", "quantity": "180", "unit": "ml", "section": "For the dough"},
+        {"name": "salt for the dough", "ingredient": "Salt", "quantity": "0.5", "unit": "tsp", "section": "For the dough"},
+        {"name": "spinach", "ingredient": "Spinach", "quantity": "300", "unit": "g", "note": "finely chopped", "section": "For the filling"},
+        {"name": "spring onions", "ingredient": "Spring onion", "quantity": "1", "unit": "bunch", "note": "finely chopped", "section": "For the filling"},
+        {"name": "cilantro", "ingredient": "Cilantro", "quantity": "1", "unit": "bunch", "note": "finely chopped", "section": "For the filling"},
+        {"name": "dill", "ingredient": "Dill", "quantity": "1", "unit": "bunch", "note": "finely chopped", "section": "For the filling"},
+        {"name": "soft butter", "ingredient": "Butter", "quantity": "30", "unit": "g", "section": "For the filling"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "0.5", "unit": "tsp", "section": "For the filling"},
+        {"name": "black pepper", "ingredient": "Black pepper", "quantity": "0.5", "unit": "tsp", "section": "For the filling"},
+        {"name": "melted butter", "ingredient": "Butter", "quantity": "50", "unit": "g", "section": "To serve"},
+        {"name": "sumac", "ingredient": "Sumac", "quantity": "2", "unit": "tsp", "section": "To serve"},
+        {"name": "plain yogurt", "ingredient": "Yogurt", "quantity": "250", "unit": "g", "section": "To serve"}
+      ],
+      "steps": [
+        {"instruction": "Mix the flour, water and the salt for the dough. Knead for 8 minutes until smooth, cover and let it rest.", "duration_seconds": 1800},
+        {"instruction": "Wash and dry the spinach and herbs very well before you chop them."},
+        {"instruction": "Just before baking, mix the spinach, spring onions, cilantro and dill with the soft butter, salt and black pepper."},
+        {"instruction": "Divide the dough into 10 balls and roll each one to a very thin 20 cm circle."},
+        {"instruction": "Spread the filling thinly on one half, fold the other half over, press out the air and pinch the edge."},
+        {"instruction": "Bake in a hot, dry pan for 2 minutes on each side, until brown spots appear."},
+        {"instruction": "Brush with the melted butter at once, stack, sprinkle with the sumac and serve with the yogurt."}
+      ]
+    },
+    {
+      "title": "Shekerbura, sweet pastries with almonds",
+      "wikipedia": "Shekerbura",
+      "description": "Half-moon pastries for Novruz with ground almonds, sugar and cardamom, marked with a wheat pattern. They should stay pale in the oven.",
+      "servings": 20,
+      "prep_minutes": 75,
+      "cook_minutes": 22,
+      "total_minutes": 170,
+      "difficulty": "hard",
+      "countries": ["AZ"],
+      "terms": [{"kind": "specialty", "name": "Pastry"}, {"kind": "specialty", "name": "Dessert"}],
+      "ingredients": [
+        {"name": "plain flour", "ingredient": "Wheat flour", "quantity": "500", "unit": "g", "section": "For the dough"},
+        {"name": "cold butter", "ingredient": "Butter", "quantity": "200", "unit": "g", "section": "For the dough"},
+        {"name": "instant yeast", "ingredient": "Yeast", "quantity": "3", "unit": "g", "section": "For the dough"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "0.5", "unit": "tsp", "section": "For the dough"},
+        {"name": "egg yolks", "ingredient": "Egg", "quantity": "2", "section": "For the dough"},
+        {"name": "sour cream", "ingredient": "Sour cream", "quantity": "120", "unit": "g", "section": "For the dough"},
+        {"name": "warm milk", "ingredient": "Milk", "quantity": "60", "unit": "ml", "section": "For the dough"},
+        {"name": "blanched almonds", "ingredient": "Almond", "quantity": "300", "unit": "g", "note": "or hazelnuts, finely ground", "section": "For the filling"},
+        {"name": "sugar", "ingredient": "Sugar", "quantity": "250", "unit": "g", "section": "For the filling"},
+        {"name": "ground cardamom", "ingredient": "Cardamom", "quantity": "1", "unit": "tsp", "section": "For the filling"}
+      ],
+      "steps": [
+        {"instruction": "Rub the butter into the flour with the salt. Stir the yeast into the warm milk, then mix it in with the egg yolks and sour cream."},
+        {"instruction": "Knead to a smooth, soft dough, wrap it and let it rest in a cool place.", "duration_seconds": 3600},
+        {"instruction": "Mix the almonds with the sugar and cardamom."},
+        {"instruction": "Divide the dough into 20 balls and keep them covered. Roll each one to a 10 cm circle."},
+        {"instruction": "Put a heaped tablespoon of filling on each circle, fold it over and pinch the edge. Fold the edge into a thin rope."},
+        {"instruction": "Mark the tops in slanting lines with clean tweezers or the tip of a knife, but do not cut through."},
+        {"instruction": "Heat the oven to 160 °C. Bake until the bottoms are light golden and the tops are still pale.", "duration_seconds": 1200},
+        {"instruction": "Cool completely, and keep in a closed box."}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,125 @@
+{
+  "country": "MR",
+  "imports": [],
+  "recipes": [
+    {
+      "title": "Maru we-llham, rice with lamb and vegetables",
+      "wikipedia": "Mauritanian cuisine", "pictured": false,
+      "description": "Rice that drinks up the broth of lamb and vegetables, all cooked in a single pot. Browning the lamb slowly gives the rice its color, without any spice mix.",
+      "servings": 5, "prep_minutes": 25, "cook_minutes": 100, "total_minutes": 125,
+      "difficulty": "easy",
+      "countries": ["MR"],
+      "terms": [{"kind": "specialty", "name": "Rice"}],
+      "ingredients": [
+        {"name": "lamb shoulder", "ingredient": "Lamb", "quantity": "900", "unit": "g", "note": "in large pieces"},
+        {"name": "vegetable oil", "ingredient": "Vegetable oil", "quantity": "5", "unit": "tbsp"},
+        {"name": "onions", "ingredient": "Onion", "quantity": "3", "note": "sliced"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "4", "unit": "clove", "note": "crushed"},
+        {"name": "tomato paste", "ingredient": "Tomato paste", "quantity": "1", "unit": "tbsp"},
+        {"name": "black pepper", "ingredient": "Black pepper", "quantity": "1", "unit": "tsp"},
+        {"name": "bay leaf", "ingredient": "Bay leaf", "quantity": "1"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1.5", "unit": "tsp"},
+        {"name": "carrots", "ingredient": "Carrot", "quantity": "3", "note": "halved"},
+        {"name": "white cabbage", "ingredient": "Cabbage", "quantity": "300", "unit": "g", "note": "in wedges"},
+        {"name": "winter squash", "ingredient": "Squash", "quantity": "300", "unit": "g", "note": "in large pieces"},
+        {"name": "long-grain rice", "ingredient": "Rice", "quantity": "400", "unit": "g", "note": "rinsed"}
+      ],
+      "steps": [
+        {"instruction": "Heat the vegetable oil in a heavy pot and brown the lamb on all sides for 12 minutes. Add the onions and cook for 8 minutes, until dark golden.", "duration_seconds": 1200},
+        {"instruction": "Stir in the garlic, tomato paste and black pepper for 2 minutes. Add the bay leaf, salt and 1.5 liters of water, cover and simmer for 45 minutes.", "duration_seconds": 2700},
+        {"instruction": "Add the carrots, cabbage and squash and cook for 15 minutes, until tender. Lift the vegetables out and keep them hot in a low oven.", "duration_seconds": 900},
+        {"instruction": "Measure the broth: you need about 750 ml around the lamb. Top it up or boil it down."},
+        {"instruction": "Stir in the rice, bring it to a boil, cover tightly and cook on low heat for 18 minutes, until the broth is gone and the rice is tender.", "duration_seconds": 1080},
+        {"instruction": "Take out the bay leaf. Spread the rice on a wide dish, put the lamb and vegetables on top and serve at once."}
+      ]
+    },
+    {
+      "title": "Al-aïch, couscous with chicken and beans",
+      "wikipedia": "Mauritanian cuisine", "pictured": false,
+      "description": "Fluffy couscous under a mild chicken and white bean stew with tomato and onion, served in one big dish to share. Keep the broth thin, so that the grain can soak it up.",
+      "servings": 6, "prep_minutes": 20, "cook_minutes": 60, "total_minutes": 80,
+      "difficulty": "easy",
+      "countries": ["MR"],
+      "terms": [{"kind": "specialty", "name": "Stew"}],
+      "ingredients": [
+        {"name": "chicken legs", "ingredient": "Chicken", "quantity": "1.2", "unit": "kg", "note": "cut into thighs and drumsticks"},
+        {"name": "vegetable oil", "ingredient": "Vegetable oil", "quantity": "4", "unit": "tbsp"},
+        {"name": "onions", "ingredient": "Onion", "quantity": "2", "note": "sliced"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "3", "unit": "clove", "note": "crushed"},
+        {"name": "tomatoes", "ingredient": "Tomato", "quantity": "3", "note": "chopped"},
+        {"name": "tomato paste", "ingredient": "Tomato paste", "quantity": "1", "unit": "tbsp"},
+        {"name": "ground cumin", "ingredient": "Cumin", "quantity": "1", "unit": "tsp"},
+        {"name": "black pepper", "ingredient": "Black pepper", "quantity": "0.5", "unit": "tsp"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1.5", "unit": "tsp"},
+        {"name": "carrots", "ingredient": "Carrot", "quantity": "3", "note": "in thick pieces"},
+        {"name": "canned white beans", "ingredient": "White beans", "quantity": "480", "unit": "g", "note": "drained weight, rinsed"},
+        {"name": "couscous", "ingredient": "Couscous", "quantity": "450", "unit": "g"},
+        {"name": "butter", "ingredient": "Butter", "quantity": "30", "unit": "g"}
+      ],
+      "steps": [
+        {"instruction": "Heat the vegetable oil in a large pot and brown the chicken for 10 minutes, turning it. Take it out.", "duration_seconds": 600},
+        {"instruction": "Cook the onions in the same pot for 7 minutes. Add the garlic, tomato paste, cumin and black pepper for 1 minute, then the tomatoes for 5 minutes.", "duration_seconds": 780},
+        {"instruction": "Return the chicken with the carrots, 1 teaspoon of the salt and 1.2 liters of water. Cover and simmer for 25 minutes.", "duration_seconds": 1500},
+        {"instruction": "Add the white beans and simmer for 10 minutes. A thermometer must show 74 °C in the center of the thickest piece of chicken.", "duration_seconds": 600},
+        {"instruction": "Meanwhile put the couscous in a bowl with the rest of the salt and pour 550 ml of boiling water over it. Cover for 6 minutes, then fluff it with a fork and the butter.", "duration_seconds": 360},
+        {"instruction": "Heap the couscous on a large dish, moisten it with broth and put the chicken, carrots and beans on top."}
+      ]
+    },
+    {
+      "title": "Leksour, pancakes with lamb and vegetable sauce",
+      "wikipedia": "Mauritanian cuisine", "pictured": false,
+      "description": "Thin, soft pancakes torn into pieces and soaked with a sauce of lamb, carrot and onion. Let the batter rest, so that the pancakes bend without breaking.",
+      "servings": 4, "prep_minutes": 25, "cook_minutes": 100, "total_minutes": 125,
+      "difficulty": "medium",
+      "countries": ["MR"],
+      "terms": [],
+      "ingredients": [
+        {"name": "lamb shoulder", "ingredient": "Lamb", "quantity": "600", "unit": "g", "note": "boneless, in small cubes", "section": "For the sauce"},
+        {"name": "vegetable oil", "ingredient": "Vegetable oil", "quantity": "3", "unit": "tbsp", "section": "For the sauce"},
+        {"name": "onions", "ingredient": "Onion", "quantity": "2", "note": "chopped", "section": "For the sauce"},
+        {"name": "tomatoes", "ingredient": "Tomato", "quantity": "2", "note": "chopped", "section": "For the sauce"},
+        {"name": "carrots", "ingredient": "Carrot", "quantity": "2", "note": "diced", "section": "For the sauce"},
+        {"name": "potatoes", "ingredient": "Potato", "quantity": "2", "note": "peeled and diced", "section": "For the sauce"},
+        {"name": "black pepper", "ingredient": "Black pepper", "quantity": "0.5", "unit": "tsp", "section": "For the sauce"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1", "unit": "tsp", "section": "For the sauce"},
+        {"name": "wheat flour", "ingredient": "Flour", "quantity": "300", "unit": "g", "section": "For the pancakes"},
+        {"name": "salt for the batter", "ingredient": "Salt", "quantity": "0.5", "unit": "tsp", "section": "For the pancakes"},
+        {"name": "butter", "ingredient": "Butter", "quantity": "40", "unit": "g", "note": "melted, for the pan", "section": "For the pancakes"}
+      ],
+      "steps": [
+        {"instruction": "Heat the vegetable oil in a pot and brown the lamb for 8 minutes. Add the onions for 6 minutes, then the tomatoes, black pepper and salt for 5 minutes.", "duration_seconds": 1140},
+        {"instruction": "Pour in 800 ml of water, cover and simmer for 45 minutes.", "duration_seconds": 2700},
+        {"instruction": "Meanwhile whisk the flour and the salt for the batter with 600 ml of water, added little by little, until smooth and as thin as cream. Rest it for 30 minutes.", "duration_seconds": 1800},
+        {"instruction": "Add the carrots and potatoes to the lamb and simmer for 20 to 25 minutes, until everything is soft and the sauce lightly thick.", "duration_seconds": 1500},
+        {"instruction": "Brush a non-stick pan with melted butter and pour in a thin layer of batter. Cook for 2 minutes, until the top is dry, turn and cook for 1 minute more. Stack the pancakes under a cloth.", "duration_seconds": 180},
+        {"instruction": "Tear the pancakes into a wide dish, ladle the hot sauce over them and wait 2 minutes before you eat.", "duration_seconds": 120}
+      ]
+    },
+    {
+      "title": "Lakh, millet porridge with yogurt and coconut",
+      "wikipedia": "Mauritanian cuisine", "pictured": false,
+      "description": "Warm, sweet millet porridge under cold yogurt and grated coconut. The contrast of hot and cold is the best part, so pour the yogurt on at the table.",
+      "servings": 4, "prep_minutes": 10, "cook_minutes": 20, "total_minutes": 30,
+      "difficulty": "easy",
+      "countries": ["MR", "SN"],
+      "terms": [{"kind": "specialty", "name": "Porridge"}, {"kind": "specialty", "name": "Dessert"}],
+      "ingredients": [
+        {"name": "millet grits or millet couscous", "ingredient": "Millet", "quantity": "200", "unit": "g"},
+        {"name": "salt", "ingredient": "Salt", "text": "A pinch of salt"},
+        {"name": "butter", "ingredient": "Butter", "quantity": "20", "unit": "g"},
+        {"name": "sugar", "ingredient": "Sugar", "quantity": "70", "unit": "g"},
+        {"name": "plain yogurt", "ingredient": "Yogurt", "quantity": "400", "unit": "g", "note": "cold"},
+        {"name": "vanilla extract", "ingredient": "Vanilla", "quantity": "0.5", "unit": "tsp"},
+        {"name": "ground nutmeg", "ingredient": "Nutmeg", "quantity": "0.25", "unit": "tsp"},
+        {"name": "unsweetened grated coconut", "ingredient": "Coconut", "quantity": "50", "unit": "g"}
+      ],
+      "steps": [
+        {"instruction": "Rinse the millet in a fine sieve. Bring 900 ml of water to a boil with the salt."},
+        {"instruction": "Rain in the millet while you stir. Cook on low heat for 15 to 20 minutes, stirring often, until the grains are soft and the porridge is thick.", "duration_seconds": 1200},
+        {"instruction": "Stir in the butter and half of the sugar."},
+        {"instruction": "Whisk the yogurt with the rest of the sugar, the vanilla and the nutmeg."},
+        {"instruction": "Spoon the hot porridge into bowls, pour the cold yogurt over it, sprinkle with the coconut and serve at once."}
+      ]
+    }
+  ]
+}

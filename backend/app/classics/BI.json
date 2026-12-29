@@ -1,0 +1,131 @@
+{
+  "country": "BI",
+  "imports": [],
+  "recipes": [
+    {
+      "title": "Boko boko, cracked wheat with chicken",
+      "wikipedia": "Burundian cuisine", "pictured": false,
+      "description": "Wheat and shredded chicken, cooked until they melt into a thick golden porridge, under crisp fried onions. It is often called the national dish of Burundi. Stir more and more often toward the end.",
+      "servings": 6,
+      "prep_minutes": 20,
+      "cook_minutes": 100,
+      "total_minutes": 120,
+      "difficulty": "medium",
+      "countries": ["BI"],
+      "terms": [{"kind": "specialty", "name": "Porridge"}],
+      "ingredients": [
+        {"name": "cracked wheat", "ingredient": "Bulgur", "quantity": "300", "unit": "g", "note": "or coarse bulgur"},
+        {"name": "chicken legs", "ingredient": "Chicken", "quantity": "1", "unit": "kg", "note": "without skin"},
+        {"name": "water", "ingredient": "Water", "quantity": "2", "unit": "l"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1.5", "unit": "tsp"},
+        {"name": "ground turmeric", "ingredient": "Turmeric", "quantity": "1", "unit": "tsp"},
+        {"name": "fresh ginger", "ingredient": "Ginger", "quantity": "1", "unit": "tbsp", "note": "grated"},
+        {"name": "ghee", "ingredient": "Ghee", "quantity": "4", "unit": "tbsp"},
+        {"name": "onions", "ingredient": "Onion", "quantity": "3", "note": "thinly sliced"},
+        {"name": "lemon", "ingredient": "Lemon", "quantity": "1", "note": "in wedges"}
+      ],
+      "steps": [
+        {"instruction": "Rinse the cracked wheat, cover it with cold water and leave it while you cook the chicken."},
+        {"instruction": "Simmer the chicken legs in the water with the salt, turmeric and ginger, until the meat leaves the bone and reads 74 °C in the center.", "duration_seconds": 2400},
+        {"instruction": "Lift out the chicken and keep the broth in the pot. Shred the meat finely and discard the bones."},
+        {"instruction": "Drain the wheat and add it to the broth with the shredded chicken. Simmer on low heat, stirring often, until the grains burst.", "duration_seconds": 2700},
+        {"instruction": "Meanwhile, heat the ghee in a pan. Fry the onions until crisp and brown, then lift them out and keep the ghee.", "duration_seconds": 900},
+        {"instruction": "Beat the porridge with a wooden spoon until thick and stretchy. Add a little hot water if it catches.", "duration_seconds": 600},
+        {"instruction": "Stir in half of the ghee. Serve in bowls with the rest of the ghee, the onions and the lemon wedges."}
+      ]
+    },
+    {
+      "title": "Ibiharage, fried beans with onions",
+      "wikipedia": "Burundian cuisine", "pictured": false,
+      "description": "Red beans, boiled until soft and then fried in palm oil with a lot of onion and a little chili. Burundians eat beans almost every day. Let them catch a little in the pan: the crust is the best part.",
+      "servings": 4,
+      "prep_minutes": 15,
+      "cook_minutes": 95,
+      "total_minutes": 590,
+      "difficulty": "easy",
+      "countries": ["BI", "RW"],
+      "terms": [],
+      "ingredients": [
+        {"name": "dried red kidney beans", "ingredient": "Beans", "quantity": "400", "unit": "g"},
+        {"name": "water", "ingredient": "Water", "quantity": "2", "unit": "l", "note": "plus more for soaking"},
+        {"name": "red palm oil", "ingredient": "Palm oil", "quantity": "4", "unit": "tbsp", "note": "or neutral oil"},
+        {"name": "onions", "ingredient": "Onion", "quantity": "3", "note": "sliced"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "3", "unit": "clove", "note": "crushed"},
+        {"name": "red chili", "ingredient": "Chili", "quantity": "1", "note": "finely chopped"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1.5", "unit": "tsp"}
+      ],
+      "steps": [
+        {"instruction": "Cover the kidney beans with plenty of cold water and soak them in the fridge overnight. Drain and rinse them.", "duration_seconds": 28800},
+        {"instruction": "Put the beans in a pot with the fresh water. Boil hard for at least 10 minutes: this makes kidney beans safe to eat.", "duration_seconds": 600},
+        {"instruction": "Lower the heat, cover and simmer until they are completely soft. Drain them, and keep a cup of the liquid.", "duration_seconds": 3900},
+        {"instruction": "Heat the palm oil gently in a wide pan. Fry the onions until golden brown.", "duration_seconds": 600},
+        {"instruction": "Add the garlic, red chili and salt, and stir for 1 minute.", "duration_seconds": 60},
+        {"instruction": "Add the beans and a few spoonfuls of their liquid. Fry, stirring now and then, until they are glossy and start to crisp at the edges.", "duration_seconds": 600},
+        {"instruction": "Taste for salt and serve hot."}
+      ]
+    },
+    {
+      "title": "Ndagala, small fried lake fish with tomato sauce",
+      "wikipedia": "Ndagala", "pictured": false,
+      "description": "The silvery small fish of Lake Tanganyika, fried whole until crisp and served with a sharp tomato sauce. Far from the lake, use fresh sprats or small whitebait. Dry them well, or they turn soft.",
+      "servings": 4,
+      "prep_minutes": 20,
+      "cook_minutes": 30,
+      "total_minutes": 50,
+      "difficulty": "easy",
+      "countries": ["BI", "TZ"],
+      "terms": [{"kind": "region", "name": "Lake Tanganyika", "country": "BI"}],
+      "ingredients": [
+        {"name": "fresh ndagala", "ingredient": "Sprat", "quantity": "600", "unit": "g", "note": "or sprats or whitebait, 6 to 8 cm long, cleaned", "section": "For the fish"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1", "unit": "tsp", "section": "For the fish"},
+        {"name": "wheat flour", "ingredient": "Flour", "quantity": "80", "unit": "g", "section": "For the fish"},
+        {"name": "neutral oil", "ingredient": "Vegetable oil", "quantity": "500", "unit": "ml", "note": "for frying", "section": "For the fish"},
+        {"name": "neutral oil", "ingredient": "Vegetable oil", "quantity": "1", "unit": "tbsp", "section": "For the sauce"},
+        {"name": "onions", "ingredient": "Onion", "quantity": "2", "note": "thinly sliced", "section": "For the sauce"},
+        {"name": "tomatoes", "ingredient": "Tomato", "quantity": "4", "note": "chopped", "section": "For the sauce"},
+        {"name": "red chili", "ingredient": "Chili", "quantity": "1", "note": "chopped", "section": "For the sauce"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "0.5", "unit": "tsp", "section": "For the sauce"},
+        {"name": "lemon", "ingredient": "Lemon", "quantity": "1", "note": "juiced", "section": "For the sauce"}
+      ],
+      "steps": [
+        {"instruction": "For the sauce, heat the oil and cook the onions until golden.", "duration_seconds": 480},
+        {"instruction": "Add the tomatoes, red chili and salt. Cook until thick, then stir in the lemon juice.", "duration_seconds": 600},
+        {"instruction": "Rinse the ndagala and dry them very well on paper. Toss them with the salt and the flour, and shake off what does not stick."},
+        {"instruction": "Heat the frying oil to 180 °C in a deep pan, no more than half full."},
+        {"instruction": "Fry the fish by handfuls until golden and crisp all the way through.", "duration_seconds": 210},
+        {"instruction": "Drain them on paper and serve at once, whole, with the warm sauce."}
+      ]
+    },
+    {
+      "title": "Ibitoke n'ibiharage, green bananas and beans",
+      "wikipedia": "Burundian cuisine", "pictured": false,
+      "description": "Green cooking bananas simmered with beans, onion and palm oil in one pot. The bananas soak up the red sauce and thicken it. Use bananas that are fully green: a yellow one makes the dish sweet.",
+      "servings": 4,
+      "prep_minutes": 25,
+      "cook_minutes": 45,
+      "total_minutes": 70,
+      "difficulty": "easy",
+      "countries": ["BI"],
+      "terms": [{"kind": "specialty", "name": "Stew"}],
+      "ingredients": [
+        {"name": "green cooking bananas", "ingredient": "Green banana", "quantity": "8", "note": "or 4 unripe plantains"},
+        {"name": "red palm oil", "ingredient": "Palm oil", "quantity": "4", "unit": "tbsp", "note": "or neutral oil"},
+        {"name": "onions", "ingredient": "Onion", "quantity": "2", "note": "sliced"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "2", "unit": "clove", "note": "crushed"},
+        {"name": "tomatoes", "ingredient": "Tomato", "quantity": "3", "note": "chopped"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1.5", "unit": "tsp"},
+        {"name": "chili powder", "ingredient": "Chili", "quantity": "0.5", "unit": "tsp"},
+        {"name": "cooked pinto beans", "ingredient": "Beans", "quantity": "480", "unit": "g", "note": "drained weight, from cans"},
+        {"name": "water", "ingredient": "Water", "quantity": "700", "unit": "ml", "note": "hot"}
+      ],
+      "steps": [
+        {"instruction": "Peel the green bananas with a knife, cut them into thick pieces and keep them in cold water."},
+        {"instruction": "Warm the palm oil in a wide pot and cook the onions until golden.", "duration_seconds": 480},
+        {"instruction": "Add the garlic, tomatoes, salt and chili powder. Cook until the tomatoes fall apart.", "duration_seconds": 420},
+        {"instruction": "Add the drained bananas and turn them in the sauce. Pour in the hot water, cover and simmer until a knife slides in.", "duration_seconds": 1200},
+        {"instruction": "Stir in the pinto beans and simmer uncovered until the sauce clings to the bananas.", "duration_seconds": 600},
+        {"instruction": "Taste for salt and serve hot."}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "country": "NO",
+  "imports": ["Cookbook:Fårikål (Norwegian Lamb and Cabbage Stew)", "Cookbook:Lefse (Norwegian Potato Flatbread)"],
+  "recipes": [
+    {
+      "title": "Rømmegrøt, sour cream porridge",
+      "wikipedia": "Rømmegrøt",
+      "description": "A rich, slightly sour porridge for feast days, eaten in small portions with butter, sugar and cinnamon. Use sour cream with at least 35 % fat and no thickener, or no butterfat will come out.",
+      "servings": 4, "prep_minutes": 5, "cook_minutes": 25, "total_minutes": 30,
+      "difficulty": "medium",
+      "countries": ["NO"],
+      "terms": [{"kind": "specialty", "name": "Porridge"}],
+      "ingredients": [
+        {"name": "full-fat sour cream", "ingredient": "Sour cream", "quantity": "500", "unit": "ml", "note": "35 % fat, without additives"},
+        {"name": "plain flour", "ingredient": "Flour", "quantity": "120", "unit": "g"},
+        {"name": "whole milk", "ingredient": "Milk", "quantity": "500", "unit": "ml"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "0.75", "unit": "tsp"},
+        {"name": "sugar", "ingredient": "Sugar", "quantity": "2", "unit": "tbsp"},
+        {"name": "ground cinnamon", "ingredient": "Cinnamon", "quantity": "1", "unit": "tsp"},
+        {"name": "butter", "ingredient": "Butter", "quantity": "30", "unit": "g", "note": "only if little fat comes out of the cream"}
+      ],
+      "steps": [
+        {"instruction": "Bring the sour cream to a gentle boil in a heavy pan and simmer it under a lid.", "duration_seconds": 300},
+        {"instruction": "Sift in about a third of the flour while stirring. Keep stirring over low heat until yellow butterfat runs out. Skim it off and keep it warm."},
+        {"instruction": "Sift in the rest of the flour and stir until smooth. Heat the milk in another pan."},
+        {"instruction": "Whisk in the hot milk in three parts, bringing the porridge back to the boil each time. Simmer, stirring, until it is thick and smooth and no longer tastes of flour. Stir in the salt.", "duration_seconds": 600},
+        {"instruction": "Serve in small deep plates with the warm butterfat, or with the butter, and with the sugar and cinnamon on top."}
+      ]
+    },
+    {
+      "title": "Kvæfjordkake, almond meringue cake with vanilla cream",
+      "wikipedia": "Kvæfjord cake",
+      "description": "Sponge and almond meringue baked in one layer, then folded around vanilla cream. Norwegians also call it the best in the world. The meringue softens overnight, so eat it on the same day.",
+      "servings": 10, "prep_minutes": 40, "cook_minutes": 30, "total_minutes": 160,
+      "difficulty": "medium",
+      "countries": ["NO"],
+      "terms": [{"kind": "region", "name": "Troms", "country": "NO"}, {"kind": "specialty", "name": "Dessert"}],
+      "ingredients": [
+        {"name": "soft butter", "ingredient": "Butter", "quantity": "100", "unit": "g"},
+        {"name": "sugar", "ingredient": "Sugar", "quantity": "100", "unit": "g"},
+        {"name": "eggs", "ingredient": "Egg", "quantity": "4", "note": "separated"},
+        {"name": "plain flour", "ingredient": "Flour", "quantity": "120", "unit": "g"},
+        {"name": "baking powder", "ingredient": "Baking powder", "quantity": "1", "unit": "tsp"},
+        {"name": "milk", "ingredient": "Milk", "quantity": "4", "unit": "tbsp"},
+        {"name": "caster sugar", "ingredient": "Sugar", "quantity": "180", "unit": "g", "section": "For the meringue"},
+        {"name": "flaked almonds", "ingredient": "Almond", "quantity": "50", "unit": "g", "section": "For the meringue"},
+        {"name": "milk", "ingredient": "Milk", "quantity": "200", "unit": "ml", "section": "For the cream"},
+        {"name": "egg yolks", "ingredient": "Egg", "quantity": "2", "section": "For the cream"},
+        {"name": "sugar", "ingredient": "Sugar", "quantity": "40", "unit": "g", "section": "For the cream"},
+        {"name": "cornstarch", "ingredient": "Cornstarch", "quantity": "1.5", "unit": "tbsp", "section": "For the cream"},
+        {"name": "vanilla extract", "ingredient": "Vanilla", "quantity": "1", "unit": "tsp", "section": "For the cream"},
+        {"name": "whipping cream", "ingredient": "Cream", "quantity": "250", "unit": "ml", "section": "For the cream"}
+      ],
+      "steps": [
+        {"instruction": "Heat the oven to 170 °C and line a 20 by 30 cm tin with baking paper. Beat the soft butter with the 100 g of sugar until pale, then beat in the 4 egg yolks."},
+        {"instruction": "Stir in the flour, baking powder and the 4 tablespoons of milk and spread this thinly in the tin."},
+        {"instruction": "Beat the 4 egg whites to soft peaks, add the caster sugar by the spoon and beat until stiff and glossy. Spread the meringue over the batter and scatter the flaked almonds on top."},
+        {"instruction": "Bake until the meringue is light brown and dry on top. Cool completely.", "duration_seconds": 1680},
+        {"instruction": "For the cream, whisk the 200 ml of milk with the 2 egg yolks, 40 g of sugar and the cornstarch in a pan. Stir over medium heat until it boils and thickens, then stir in the vanilla. Cover and chill until cold."},
+        {"instruction": "Whip the cream and fold it into the cold custard."},
+        {"instruction": "Cut the cake in half. Spread the cream over one half, lay the other half on top with the almonds up, and chill before cutting.", "duration_seconds": 3600}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "country": "GP",
+  "imports": [],
+  "recipes": [
+    {
+      "title": "Bokit",
+      "wikipedia": "Bokit",
+      "description": "Guadeloupe's fried sandwich: a yeast dough that balloons in hot oil, split and filled with salt cod, chicken or ham. This one has tuna, egg and crisp vegetables, a filling of every bokit van.",
+      "servings": 6, "prep_minutes": 35, "cook_minutes": 25, "total_minutes": 150,
+      "difficulty": "medium",
+      "countries": ["GP"],
+      "terms": [{"kind": "specialty", "name": "Bread"}],
+      "ingredients": [
+        {"name": "plain flour", "ingredient": "Flour", "quantity": "500", "unit": "g", "section": "For the dough"},
+        {"name": "instant yeast", "ingredient": "Yeast", "quantity": "7", "unit": "g", "section": "For the dough"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1.5", "unit": "tsp", "section": "For the dough"},
+        {"name": "sugar", "ingredient": "Sugar", "quantity": "1", "unit": "tsp", "section": "For the dough"},
+        {"name": "soft butter", "ingredient": "Butter", "quantity": "30", "unit": "g", "section": "For the dough"},
+        {"name": "lukewarm water", "ingredient": "Water", "quantity": "290", "unit": "ml", "section": "For the dough"},
+        {"name": "sunflower oil", "ingredient": "Sunflower oil", "quantity": "1", "unit": "l", "note": "for frying", "section": "For the dough"},
+        {"name": "canned tuna", "ingredient": "Tuna", "quantity": "300", "unit": "g", "note": "drained", "section": "For the filling"},
+        {"name": "mayonnaise", "ingredient": "Mayonnaise", "quantity": "80", "unit": "g", "section": "For the filling"},
+        {"name": "lime", "ingredient": "Lime", "quantity": "1", "note": "juiced", "section": "For the filling"},
+        {"name": "chives", "ingredient": "Chives", "quantity": "3", "unit": "tbsp", "note": "chopped", "section": "For the filling"},
+        {"name": "eggs", "ingredient": "Egg", "quantity": "3", "note": "hard-boiled and sliced", "section": "For the filling"},
+        {"name": "lettuce", "ingredient": "Lettuce", "quantity": "0.5", "note": "in strips", "section": "For the filling"},
+        {"name": "tomatoes", "ingredient": "Tomato", "quantity": "2", "note": "sliced", "section": "For the filling"},
+        {"name": "hot pepper sauce", "ingredient": "Hot sauce", "text": "Hot pepper sauce, to taste", "section": "For the filling"}
+      ],
+      "steps": [
+        {"instruction": "Mix the flour, yeast, salt and sugar. Work in the butter and lukewarm water and knead until smooth and elastic.", "duration_seconds": 600},
+        {"instruction": "Cover and let the dough rise until double.", "duration_seconds": 4500},
+        {"instruction": "Divide it into 6 balls and roll them to rounds 5 mm thick. Let them rest on a floured cloth.", "duration_seconds": 900},
+        {"instruction": "Mix the tuna with the mayonnaise, lime juice and chives. Keep it in the fridge."},
+        {"instruction": "Heat the oil in a deep pan to 175 °C. Fry one bokit at a time, spooning oil over it, until it swells and both sides are golden. Drain on kitchen paper.", "duration_seconds": 180},
+        {"instruction": "Split each bokit on one side while it is still warm. Fill it with lettuce, tuna, eggs and tomatoes, add pepper sauce, and eat at once."}
+      ]
+    },
+    {
+      "title": "Colombo de poulet",
+      "wikipedia": "Guadeloupe",
+      "pictured": false,
+      "description": "The mild, golden curry of the French Antilles, with chicken, eggplant and potatoes. Ground coriander, mustard and turmeric lead, and lime wakes it up at the end.",
+      "servings": 6, "prep_minutes": 30, "cook_minutes": 60, "total_minutes": 210,
+      "difficulty": "easy",
+      "countries": ["GP", "MQ", "MF", "BL"],
+      "terms": [{"kind": "specialty", "name": "Curry"}],
+      "ingredients": [
+        {"name": "chicken thighs and drumsticks", "ingredient": "Chicken", "quantity": "1.5", "unit": "kg", "note": "skin removed"},
+        {"name": "limes", "ingredient": "Lime", "quantity": "2", "note": "juiced"},
+        {"name": "colombo powder", "ingredient": "Curry powder", "quantity": "4", "unit": "tbsp", "note": "or mild curry powder with 1 teaspoon of ground mustard"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "5", "unit": "clove", "note": "crushed"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "2", "unit": "tsp"},
+        {"name": "sunflower oil", "ingredient": "Sunflower oil", "quantity": "4", "unit": "tbsp"},
+        {"name": "onions", "ingredient": "Onion", "quantity": "2", "note": "chopped"},
+        {"name": "chives or spring onions", "ingredient": "Chives", "quantity": "1", "unit": "bunch", "note": "chopped"},
+        {"name": "fresh thyme", "ingredient": "Thyme", "quantity": "5", "unit": "sprig"},
+        {"name": "potatoes", "ingredient": "Potato", "quantity": "500", "unit": "g", "note": "in 3 cm cubes"},
+        {"name": "eggplant", "ingredient": "Eggplant", "quantity": "1", "note": "in 3 cm cubes"},
+        {"name": "zucchini", "ingredient": "Zucchini", "quantity": "2", "note": "in thick slices"},
+        {"name": "Scotch bonnet chili", "ingredient": "Scotch bonnet chili", "quantity": "1", "note": "whole"},
+        {"name": "flat-leaf parsley", "ingredient": "Parsley", "quantity": "3", "unit": "tbsp", "note": "chopped"}
+      ],
+      "steps": [
+        {"instruction": "Rub the chicken with half of the lime juice, 2 tablespoons of the colombo powder, half of the garlic and the salt. Leave it in the fridge.", "duration_seconds": 7200},
+        {"instruction": "Brown the chicken in the oil in a wide pot and take it out.", "duration_seconds": 600},
+        {"instruction": "Soften the onions in the same pot. Add the rest of the garlic, the chives, the thyme and the other 2 tablespoons of colombo powder, and stir for 1 minute with a splash of water so that nothing burns.", "duration_seconds": 300},
+        {"instruction": "Return the chicken with the potatoes, eggplant, whole chili and 700 ml of water. Cover and simmer.", "duration_seconds": 1500},
+        {"instruction": "Add the zucchini and cook without a lid until the vegetables are soft, the sauce is thick, and the chicken reaches 74 °C in the center.", "duration_seconds": 1200},
+        {"instruction": "Take out the chili and thyme. Stir in the rest of the lime juice and the parsley, and serve hot."}
+      ]
+    }
+  ]
+}

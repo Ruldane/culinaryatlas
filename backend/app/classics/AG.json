@@ -1,0 +1,104 @@
+{
+  "country": "AG",
+  "imports": [],
+  "recipes": [
+    {
+      "title": "Antiguan pepperpot",
+      "wikipedia": "Antigua and Barbuda cuisine",
+      "pictured": false,
+      "description": "Half of the national dish: a thick green stew of spinach, okra, eggplant, squash and salted meat. The other half is fungee, a firm cornmeal mush, given here in its simplest form.",
+      "servings": 6, "prep_minutes": 40, "cook_minutes": 110, "total_minutes": 160,
+      "difficulty": "medium",
+      "countries": ["AG"],
+      "terms": [{"kind": "specialty", "name": "Stew"}],
+      "ingredients": [
+        {"name": "salt beef or smoked ham hock", "ingredient": "Salt beef", "quantity": "500", "unit": "g", "section": "For the pepperpot"},
+        {"name": "beef chuck", "ingredient": "Beef", "quantity": "400", "unit": "g", "note": "in 3 cm cubes", "section": "For the pepperpot"},
+        {"name": "vegetable oil", "ingredient": "Vegetable oil", "quantity": "2", "unit": "tbsp", "section": "For the pepperpot"},
+        {"name": "onions", "ingredient": "Onion", "quantity": "2", "note": "chopped", "section": "For the pepperpot"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "4", "unit": "clove", "note": "minced", "section": "For the pepperpot"},
+        {"name": "eggplant", "ingredient": "Eggplant", "quantity": "1", "note": "in 3 cm cubes", "section": "For the pepperpot"},
+        {"name": "pumpkin or squash", "ingredient": "Pumpkin", "quantity": "400", "unit": "g", "note": "in 3 cm cubes", "section": "For the pepperpot"},
+        {"name": "okra", "ingredient": "Okra", "quantity": "200", "unit": "g", "note": "sliced", "section": "For the pepperpot"},
+        {"name": "spinach", "ingredient": "Spinach", "quantity": "600", "unit": "g", "note": "roughly chopped", "section": "For the pepperpot"},
+        {"name": "green peas", "ingredient": "Peas", "quantity": "200", "unit": "g", "note": "frozen", "section": "For the pepperpot"},
+        {"name": "fresh thyme", "ingredient": "Thyme", "quantity": "5", "unit": "sprig", "section": "For the pepperpot"},
+        {"name": "fresh chives", "ingredient": "Chives", "quantity": "1", "unit": "bunch", "note": "chopped", "section": "For the pepperpot"},
+        {"name": "ground cloves", "ingredient": "Clove", "quantity": "0.25", "unit": "tsp", "section": "For the pepperpot"},
+        {"name": "Scotch bonnet chili", "ingredient": "Scotch bonnet chili", "quantity": "1", "note": "whole", "section": "For the pepperpot"},
+        {"name": "fine cornmeal", "ingredient": "Cornmeal", "quantity": "300", "unit": "g", "section": "For the fungee"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1", "unit": "tsp", "section": "For the fungee"},
+        {"name": "butter", "ingredient": "Butter", "quantity": "20", "unit": "g", "section": "For the fungee"}
+      ],
+      "steps": [
+        {"instruction": "Cover the salt beef with cold water, boil it for 15 minutes, and throw the water away. Cut the meat into cubes.", "duration_seconds": 900},
+        {"instruction": "Brown the beef chuck in the oil in a large pot. Add the onions and garlic and cook until soft.", "duration_seconds": 600},
+        {"instruction": "Add the salt beef and 1.2 liters of water, cover, and simmer until both meats are nearly tender.", "duration_seconds": 3600},
+        {"instruction": "Add the eggplant, pumpkin, okra, spinach, thyme, chives, cloves and whole chili. Simmer, stirring now and then, until the vegetables fall into a thick stew.", "duration_seconds": 1800},
+        {"instruction": "Take out the chili and thyme stalks, add the peas for the last 5 minutes, and taste before you add any salt.", "duration_seconds": 300},
+        {"instruction": "For the fungee, stir the cornmeal into 400 ml of cold water. Bring 900 ml of water to a boil with the salt, stir in the wet cornmeal, and cook over low heat, beating often, until stiff.", "duration_seconds": 900},
+        {"instruction": "Shape the fungee into balls in a buttered bowl and serve them with the pepperpot."}
+      ]
+    },
+    {
+      "title": "Ducana",
+      "wikipedia": "Ducana",
+      "description": "Sweet potato and coconut dumplings, wrapped and boiled, a little sweet and scented with nutmeg. Antiguans eat them on Good Friday beside salt fish and greens, but they are good alone.",
+      "servings": 8, "prep_minutes": 35, "cook_minutes": 45, "total_minutes": 80,
+      "difficulty": "easy",
+      "countries": ["AG", "KN", "VC"],
+      "terms": [{"kind": "specialty", "name": "Dumpling"}],
+      "ingredients": [
+        {"name": "sweet potatoes", "ingredient": "Sweet potato", "quantity": "600", "unit": "g", "note": "peeled and finely grated"},
+        {"name": "grated coconut", "ingredient": "Coconut", "quantity": "200", "unit": "g", "note": "fresh or frozen"},
+        {"name": "brown sugar", "ingredient": "Brown sugar", "quantity": "150", "unit": "g"},
+        {"name": "plain flour", "ingredient": "Flour", "quantity": "250", "unit": "g"},
+        {"name": "raisins", "ingredient": "Raisin", "quantity": "60", "unit": "g"},
+        {"name": "fresh ginger", "ingredient": "Ginger", "quantity": "1", "unit": "tsp", "note": "grated"},
+        {"name": "grated nutmeg", "ingredient": "Nutmeg", "quantity": "0.5", "unit": "tsp"},
+        {"name": "ground cinnamon", "ingredient": "Cinnamon", "quantity": "0.5", "unit": "tsp"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "0.5", "unit": "tsp"},
+        {"name": "coconut milk", "ingredient": "Coconut milk", "quantity": "100", "unit": "ml"},
+        {"name": "vanilla extract", "ingredient": "Vanilla", "quantity": "1", "unit": "tsp"},
+        {"name": "banana leaves", "ingredient": "Banana leaf", "text": "8 squares of banana leaf of 20 cm, softened over a flame, or baking paper"}
+      ],
+      "steps": [
+        {"instruction": "Mix the sweet potatoes, coconut, sugar, flour, raisins, ginger, nutmeg, cinnamon and salt."},
+        {"instruction": "Add the coconut milk and vanilla and stir to a thick paste that stays on the back of the spoon. Add a spoon of flour if it runs."},
+        {"instruction": "Put an eighth of the paste on each piece of banana leaf. Fold it into a flat parcel, then wrap it tightly in foil so that no water gets in."},
+        {"instruction": "Lower the parcels into a large pot of boiling salted water. Cover and simmer.", "duration_seconds": 2700},
+        {"instruction": "Open one: the ducana must be firm and darker, with no wet center. Give it 10 minutes more if needed."},
+        {"instruction": "Let them rest for 5 minutes, unwrap and serve warm.", "duration_seconds": 300}
+      ]
+    },
+    {
+      "title": "Antiguan Sunday bread",
+      "wikipedia": "Antigua and Barbuda cuisine",
+      "pictured": false,
+      "description": "White loaves with a tight, soft crumb and a strip of dough twisted on top, baked for Sunday breakfast. A little lard or butter in the dough keeps them tender until Monday.",
+      "servings": 12, "prep_minutes": 35, "cook_minutes": 30, "total_minutes": 170,
+      "difficulty": "medium",
+      "countries": ["AG"],
+      "terms": [{"kind": "specialty", "name": "Bread"}],
+      "ingredients": [
+        {"name": "strong white flour", "ingredient": "Flour", "quantity": "700", "unit": "g"},
+        {"name": "instant yeast", "ingredient": "Yeast", "quantity": "7", "unit": "g"},
+        {"name": "sugar", "ingredient": "Sugar", "quantity": "2", "unit": "tbsp"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "2", "unit": "tsp"},
+        {"name": "soft butter", "ingredient": "Butter", "quantity": "40", "unit": "g"},
+        {"name": "lard", "ingredient": "Lard", "quantity": "40", "unit": "g", "note": "or more butter"},
+        {"name": "lukewarm water", "ingredient": "Water", "quantity": "400", "unit": "ml"}
+      ],
+      "steps": [
+        {"instruction": "Mix the flour, yeast, sugar and salt. Rub in the butter and lard, then add the lukewarm water."},
+        {"instruction": "Knead until the dough is very smooth and springs back when you press it.", "duration_seconds": 720},
+        {"instruction": "Cover and let it rise until double.", "duration_seconds": 4200},
+        {"instruction": "Knead out the air. Cut off a fifth of the dough and set it aside. Divide the rest in 2 and shape two pointed oval loaves on a tray lined with baking paper."},
+        {"instruction": "Divide the small piece in 4, roll it into thin ropes, twist them in pairs, and lay one twist along the top of each loaf. Wet the dough so that it sticks."},
+        {"instruction": "Cover and let the loaves rise until puffy. Heat the oven to 190 °C.", "duration_seconds": 2400},
+        {"instruction": "Bake until golden all over. The bottom must sound hollow when tapped.", "duration_seconds": 1800},
+        {"instruction": "Cool on a rack before you slice them."}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "country": "TZ",
+  "imports": [
+    "Cookbook:Chipsi mayai",
+    "Cookbook:Mtori (Tanzanian stew)",
+    "Cookbook:Vitumbua (Coconut Rice Pancakes)"
+  ],
+  "recipes": [
+    {
+      "title": "Pilau ya nyama, Swahili spiced rice with beef",
+      "wikipedia": "Comorian cuisine", "pictured": false,
+      "description": "The feast rice of Zanzibar and the coast, brown from slowly fried onions and fragrant with whole spices. Its color comes from the onions alone, so fry them until they are really dark.",
+      "servings": 6,
+      "prep_minutes": 25,
+      "cook_minutes": 110,
+      "total_minutes": 140,
+      "difficulty": "medium",
+      "countries": ["TZ", "KE", "KM", "YT"],
+      "terms": [{"kind": "region", "name": "Zanzibar", "country": "TZ"}, {"kind": "specialty", "name": "Rice"}],
+      "ingredients": [
+        {"name": "beef chuck", "ingredient": "Beef", "quantity": "700", "unit": "g", "note": "in 3 cm cubes"},
+        {"name": "water", "ingredient": "Water", "quantity": "1.5", "unit": "l"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "2.5", "unit": "tsp"},
+        {"name": "neutral oil", "ingredient": "Vegetable oil", "quantity": "5", "unit": "tbsp"},
+        {"name": "onions", "ingredient": "Onion", "quantity": "3", "note": "thinly sliced"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "5", "unit": "clove", "note": "crushed"},
+        {"name": "fresh ginger", "ingredient": "Ginger", "quantity": "1", "unit": "tbsp", "note": "grated"},
+        {"name": "cumin seeds", "ingredient": "Cumin", "quantity": "1.5", "unit": "tsp"},
+        {"name": "cardamom pods", "ingredient": "Cardamom", "quantity": "8", "note": "cracked"},
+        {"name": "whole cloves", "ingredient": "Cloves", "quantity": "6"},
+        {"name": "cinnamon stick", "ingredient": "Cinnamon", "quantity": "1"},
+        {"name": "black peppercorns", "ingredient": "Black pepper", "quantity": "1", "unit": "tsp"},
+        {"name": "potatoes", "ingredient": "Potato", "quantity": "3", "note": "peeled, halved"},
+        {"name": "basmati rice", "ingredient": "Rice", "quantity": "400", "unit": "g", "note": "rinsed and soaked for 20 minutes"}
+      ],
+      "steps": [
+        {"instruction": "Simmer the beef in the water with 1.5 tsp of the salt, covered, until tender. Keep the broth.", "duration_seconds": 4500},
+        {"instruction": "Heat the oil in a wide, heavy pot. Fry the onions, stirring often, until they are dark brown but not burnt.", "duration_seconds": 1080},
+        {"instruction": "Add the garlic, ginger, cumin, cardamom, cloves, cinnamon stick and peppercorns, and stir for 2 minutes.", "duration_seconds": 120},
+        {"instruction": "Add the drained beef and the potatoes, and turn them in the onions until they are brown.", "duration_seconds": 300},
+        {"instruction": "Pour in 800 ml of the hot broth and the rest of the salt. Boil until the potatoes start to soften.", "duration_seconds": 480},
+        {"instruction": "Drain the rice and stir it in once. Cover tightly and cook on the lowest heat until the broth is gone.", "duration_seconds": 960},
+        {"instruction": "Rest the pot off the heat for 10 minutes, then loosen the rice with a fork and serve.", "duration_seconds": 600}
+      ]
+    }
+  ]
+}

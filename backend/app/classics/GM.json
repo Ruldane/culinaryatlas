@@ -1,0 +1,65 @@
+{
+  "country": "GM",
+  "imports": [
+    "Cookbook:Domoda (Gambian Peanut Stew)",
+    "Cookbook:Gambian Superkanja Soup"
+  ],
+  "recipes": [
+    {
+      "title": "Nyambeh nyebbeh, cassava and beans with fried snapper",
+      "wikipedia": "Gambian cuisine", "pictured": false,
+      "description": "Soft cassava and black-eyed beans under an onion and chili sauce, with crisp fried fish on top. Filling and cheap; the onions should be sweet and brown.",
+      "servings": 5, "prep_minutes": 30, "cook_minutes": 90, "total_minutes": 240,
+      "difficulty": "easy",
+      "countries": ["GM"],
+      "terms": [{"kind": "specialty", "name": "Stew"}],
+      "ingredients": [
+        {"name": "dried black-eyed beans", "ingredient": "Black-eyed pea", "quantity": "250", "unit": "g"},
+        {"name": "cassava", "ingredient": "Cassava", "quantity": "900", "unit": "g"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "2", "unit": "tsp"},
+        {"name": "red snapper fillets", "ingredient": "Snapper", "quantity": "600", "unit": "g", "note": "with skin, or other firm white fish"},
+        {"name": "black pepper", "ingredient": "Black pepper", "quantity": "0.5", "unit": "tsp"},
+        {"name": "peanut oil", "ingredient": "Peanut oil", "quantity": "150", "unit": "ml"},
+        {"name": "onions", "ingredient": "Onion", "quantity": "4", "note": "sliced"},
+        {"name": "hot chilies", "ingredient": "Chili", "quantity": "1", "quantity_max": "2", "note": "finely chopped"},
+        {"name": "vegetable stock", "ingredient": "Vegetable stock", "quantity": "250", "unit": "ml"}
+      ],
+      "steps": [
+        {"instruction": "Cover the beans with cold water and let them soak, then drain.", "duration_seconds": 7200},
+        {"instruction": "Boil the beans hard in 1.5 liters of fresh water for 10 minutes, then simmer for 30 minutes, until nearly soft.", "duration_seconds": 2400},
+        {"instruction": "Peel the cassava down to the white flesh, pull out the woody core and cut it into 4 cm pieces. Add it to the beans with 1 teaspoon of the salt and water to cover. Boil for 25 minutes, until a fork goes through without effort, then drain.", "duration_seconds": 1500},
+        {"instruction": "Season the snapper with the black pepper and half a teaspoon of the salt. Heat the peanut oil in a wide pan and fry the fish for 3 to 4 minutes on each side, until crisp and 63 °C in the center. Take it out.", "duration_seconds": 480},
+        {"instruction": "Pour off all but 5 tablespoons of the oil. Fry the onions in it for 12 minutes, until brown and sweet. Add the chilies for 1 minute, then the stock and the rest of the salt, and simmer for 4 minutes.", "duration_seconds": 1020},
+        {"instruction": "Put the cassava and beans on a dish, spoon the onion sauce over them and lay the snapper on top."}
+      ]
+    },
+    {
+      "title": "Chakery, sweet millet couscous with yogurt",
+      "wikipedia": "Chakery",
+      "description": "Cool, creamy yogurt with small grains of steamed millet, raisins and a little nutmeg. Make it two hours ahead, so that the grains swell and the cream thickens.",
+      "servings": 6, "prep_minutes": 15, "cook_minutes": 10, "total_minutes": 145,
+      "difficulty": "easy",
+      "countries": ["GM", "SN", "ML"],
+      "terms": [{"kind": "specialty", "name": "Dessert"}],
+      "ingredients": [
+        {"name": "millet couscous", "ingredient": "Millet", "quantity": "200", "unit": "g", "note": "or wheat couscous"},
+        {"name": "butter", "ingredient": "Butter", "quantity": "25", "unit": "g"},
+        {"name": "salt", "ingredient": "Salt", "text": "A pinch of salt"},
+        {"name": "plain yogurt", "ingredient": "Yogurt", "quantity": "500", "unit": "g"},
+        {"name": "sour cream", "ingredient": "Sour cream", "quantity": "200", "unit": "g"},
+        {"name": "sweetened condensed milk", "ingredient": "Condensed milk", "quantity": "200", "unit": "g"},
+        {"name": "vanilla extract", "ingredient": "Vanilla", "quantity": "1", "unit": "tsp"},
+        {"name": "ground nutmeg", "ingredient": "Nutmeg", "quantity": "0.25", "unit": "tsp"},
+        {"name": "raisins", "ingredient": "Raisin", "quantity": "60", "unit": "g"},
+        {"name": "unsweetened grated coconut", "ingredient": "Coconut", "quantity": "3", "unit": "tbsp", "note": "to serve"}
+      ],
+      "steps": [
+        {"instruction": "Put the couscous and salt in a bowl, pour 250 ml of boiling water over it and cover for 8 minutes. If your millet couscous must be steamed or boiled, follow the packet.", "duration_seconds": 480},
+        {"instruction": "Fluff the couscous with the butter, rubbing out every lump, and let it cool completely."},
+        {"instruction": "Whisk the yogurt, sour cream, condensed milk, vanilla and nutmeg until smooth."},
+        {"instruction": "Fold in the couscous and raisins. The mixture should be loose, because it thickens as it stands: add a splash of cold water if it is stiff."},
+        {"instruction": "Cover and chill for 2 hours. Serve cold, sprinkled with the coconut.", "duration_seconds": 7200}
+      ]
+    }
+  ]
+}

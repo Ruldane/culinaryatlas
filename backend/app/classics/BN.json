@@ -1,0 +1,112 @@
+{
+  "country": "BN",
+  "imports": [],
+  "recipes": [
+    {
+      "title": "Ambuyat, sago starch with sour chili dip and fish",
+      "wikipedia": "Ambuyat",
+      "description": "A clear, sticky mass of sago starch, twirled on a bamboo fork and dipped in a sour, hot sauce. It has little taste of its own, so the dip and the fish do the work. Swallow small pieces.",
+      "servings": 4,
+      "prep_minutes": 25,
+      "cook_minutes": 20,
+      "total_minutes": 45,
+      "difficulty": "medium",
+      "countries": ["BN", "MY"],
+      "terms": [],
+      "ingredients": [
+        {"name": "sago starch", "ingredient": "Sago", "quantity": "200", "unit": "g", "note": "or tapioca starch"},
+        {"name": "cold water", "ingredient": "Water", "quantity": "150", "unit": "ml"},
+        {"name": "boiling water", "ingredient": "Water", "quantity": "900", "unit": "ml"},
+        {"name": "mackerel fillets", "ingredient": "Mackerel", "quantity": "600", "unit": "g", "note": "or another firm fish"},
+        {"name": "ground turmeric", "ingredient": "Turmeric", "quantity": "1", "unit": "tsp"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "0.75", "unit": "tsp"},
+        {"name": "vegetable oil", "ingredient": "Vegetable oil", "quantity": "4", "unit": "tbsp"},
+        {"name": "cucumber", "ingredient": "Cucumber", "quantity": "1", "note": "in sticks"},
+        {"name": "red chiles", "ingredient": "Chili", "quantity": "4", "section": "For the dip"},
+        {"name": "shallots", "ingredient": "Shallot", "quantity": "3", "section": "For the dip"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "2", "unit": "clove", "section": "For the dip"},
+        {"name": "shrimp paste", "ingredient": "Shrimp paste", "quantity": "2", "unit": "tsp", "note": "belacan, toasted in a dry pan", "section": "For the dip"},
+        {"name": "lime juice", "ingredient": "Lime", "quantity": "4", "unit": "tbsp", "section": "For the dip"},
+        {"name": "tamarind paste", "ingredient": "Tamarind", "quantity": "3", "unit": "tbsp", "section": "For the dip"},
+        {"name": "sugar", "ingredient": "Sugar", "quantity": "1.5", "unit": "tbsp", "section": "For the dip"},
+        {"name": "hot water", "ingredient": "Water", "quantity": "100", "unit": "ml", "section": "For the dip"}
+      ],
+      "steps": [
+        {"instruction": "Pound or blend the chiles, shallots, garlic and shrimp paste. Stir in the lime juice, tamarind, sugar and hot water. Taste it: the dip must be sour, hot and salty."},
+        {"instruction": "Rub the mackerel with the turmeric and salt and fry it in the oil until crisp outside and 63 °C in the center.", "duration_seconds": 540},
+        {"instruction": "Stir the sago starch with the cold water in a large heatproof bowl, wait 10 minutes and pour off any clear water on top.", "duration_seconds": 600},
+        {"instruction": "Stir the starch again until it is liquid. Pour in the boiling water in a steady stream, stirring hard, until the white paste turns clear, thick and sticky."},
+        {"instruction": "If it stays white, put it in a pot and stir it over low heat until it is clear.", "duration_seconds": 120},
+        {"instruction": "Serve at once. Twirl a small ball of ambuyat on a fork or chopsticks, turn it in the dip and swallow it with little chewing. Eat the fish and cucumber beside it."}
+      ]
+    },
+    {
+      "title": "Nasi katok, fried chicken with rice and sambal",
+      "wikipedia": "Nasi katok",
+      "description": "Three things in a paper packet: hot rice, a piece of crisp fried chicken and a sweet, fiery sambal. It is cheap food for any hour, and the sambal makes all the difference.",
+      "servings": 4,
+      "prep_minutes": 25,
+      "cook_minutes": 45,
+      "total_minutes": 130,
+      "difficulty": "easy",
+      "countries": ["BN"],
+      "terms": [{"kind": "specialty", "name": "Rice"}],
+      "ingredients": [
+        {"name": "bone-in chicken pieces", "ingredient": "Chicken", "quantity": "1.2", "unit": "kg", "note": "thighs and drumsticks"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "4", "unit": "clove", "note": "crushed"},
+        {"name": "ginger", "ingredient": "Ginger", "quantity": "20", "unit": "g", "note": "grated"},
+        {"name": "ground turmeric", "ingredient": "Turmeric", "quantity": "1", "unit": "tsp"},
+        {"name": "ground coriander", "ingredient": "Coriander seed", "quantity": "2", "unit": "tsp"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1.5", "unit": "tsp"},
+        {"name": "cornstarch", "ingredient": "Cornstarch", "quantity": "60", "unit": "g"},
+        {"name": "vegetable oil", "ingredient": "Vegetable oil", "quantity": "1", "unit": "l", "note": "for frying"},
+        {"name": "jasmine rice", "ingredient": "Rice", "quantity": "350", "unit": "g"},
+        {"name": "red chiles", "ingredient": "Chili", "quantity": "8", "section": "For the sambal"},
+        {"name": "shallots", "ingredient": "Shallot", "quantity": "6", "section": "For the sambal"},
+        {"name": "garlic for the sambal", "ingredient": "Garlic", "quantity": "2", "unit": "clove", "section": "For the sambal"},
+        {"name": "shrimp paste", "ingredient": "Shrimp paste", "quantity": "1", "unit": "tsp", "note": "belacan", "section": "For the sambal"},
+        {"name": "sugar", "ingredient": "Sugar", "quantity": "2", "unit": "tbsp", "section": "For the sambal"},
+        {"name": "tamarind paste", "ingredient": "Tamarind", "quantity": "1", "unit": "tbsp", "section": "For the sambal"}
+      ],
+      "steps": [
+        {"instruction": "Rub the chicken with the crushed garlic, ginger, turmeric, coriander and salt and leave it in the fridge.", "duration_seconds": 3600},
+        {"instruction": "Blend the chiles, shallots, garlic for the sambal and shrimp paste. Fry the paste in 5 tablespoons of the oil over low heat until it is dark and shiny.", "duration_seconds": 720},
+        {"instruction": "Stir in the sugar and tamarind and cook until the sambal is thick. Taste for salt.", "duration_seconds": 180},
+        {"instruction": "Rinse the rice, cook it and keep it covered.", "duration_seconds": 1200},
+        {"instruction": "Heat the rest of the oil to 165 °C in a deep pan, filled no more than halfway. Turn the chicken in the cornstarch and shake it."},
+        {"instruction": "Fry the chicken in 2 batches until deep golden and 74 °C in the center, next to the bone. Drain it on a rack.", "duration_seconds": 1680},
+        {"instruction": "Serve each piece on hot rice with a big spoon of sambal."}
+      ]
+    },
+    {
+      "title": "Kelupis, sticky rice rolls with coconut",
+      "wikipedia": "Kelupis",
+      "description": "Small rolls of glutinous rice cooked in coconut milk, wrapped in leaves and steamed, made for weddings and feasts. They go with peanut sauce or curry.",
+      "servings": 6,
+      "prep_minutes": 50,
+      "cook_minutes": 75,
+      "total_minutes": 245,
+      "difficulty": "medium",
+      "countries": ["BN", "MY"],
+      "terms": [{"kind": "specialty", "name": "Rice"}],
+      "ingredients": [
+        {"name": "glutinous rice", "ingredient": "Glutinous rice", "quantity": "500", "unit": "g"},
+        {"name": "coconut milk", "ingredient": "Coconut milk", "quantity": "400", "unit": "ml"},
+        {"name": "water", "ingredient": "Water", "quantity": "100", "unit": "ml"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1.25", "unit": "tsp"},
+        {"name": "pandan leaves", "ingredient": "Pandan", "quantity": "2", "note": "tied in a knot, or leave them out"},
+        {"name": "vegetable oil", "ingredient": "Vegetable oil", "quantity": "1", "unit": "tbsp"},
+        {"name": "banana leaves", "ingredient": "Banana leaf", "quantity": "400", "unit": "g", "note": "thawed from frozen, or baking paper"}
+      ],
+      "steps": [
+        {"instruction": "Rinse the rice until the water is clear and soak it in cold water.", "duration_seconds": 7200},
+        {"instruction": "Wipe the banana leaves, pass them over a flame until they bend without breaking, and cut 18 rectangles of 15 x 20 cm."},
+        {"instruction": "Drain the rice. Bring the coconut milk, water, salt and pandan to a simmer in a wide pan."},
+        {"instruction": "Add the rice and stir over low heat until it has taken all the liquid. It is still firm inside. Take out the pandan and let the rice cool until you can touch it.", "duration_seconds": 720},
+        {"instruction": "Oil the leaves lightly. Put 2 tablespoons of rice on each one, shape it as a thin roll, wrap it tightly and fold the ends under."},
+        {"instruction": "Lay the rolls in a steamer with the seam down and steam until the rice is soft and sticky all through.", "duration_seconds": 3600},
+        {"instruction": "Let them cool for 15 minutes, so they hold their shape. Unwrap and eat the same day.", "duration_seconds": 900}
+      ]
+    }
+  ]
+}

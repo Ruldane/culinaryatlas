@@ -1,0 +1,152 @@
+{
+  "country": "IQ",
+  "imports": [],
+  "recipes": [
+    {
+      "title": "Masgouf, grilled butterflied carp",
+      "wikipedia": "Masgouf",
+      "description": "Freshwater fish opened flat, rubbed with tamarind and turmeric and grilled until the skin is crisp. At home the oven grill does the work of the open fire.",
+      "servings": 4,
+      "prep_minutes": 25,
+      "cook_minutes": 30,
+      "total_minutes": 75,
+      "difficulty": "medium",
+      "countries": ["IQ"],
+      "terms": [{"kind": "specialty", "name": "Grill"}],
+      "ingredients": [
+        {"name": "whole carp", "ingredient": "Carp", "quantity": "1.8", "unit": "kg", "note": "scaled, gutted and opened flat from the back by the fishmonger; sea bass or trout also work"},
+        {"name": "lemon", "ingredient": "Lemon", "quantity": "1", "note": "juiced"},
+        {"name": "tamarind paste", "ingredient": "Tamarind", "quantity": "3", "unit": "tbsp", "section": "For the rub"},
+        {"name": "olive oil", "ingredient": "Olive oil", "quantity": "3", "unit": "tbsp", "section": "For the rub"},
+        {"name": "ground turmeric", "ingredient": "Turmeric", "quantity": "1", "unit": "tsp", "section": "For the rub"},
+        {"name": "black pepper", "ingredient": "Black pepper", "quantity": "1", "unit": "tsp", "section": "For the rub"},
+        {"name": "coarse salt", "ingredient": "Salt", "quantity": "2", "unit": "tsp", "section": "For the rub"},
+        {"name": "olive oil", "ingredient": "Olive oil", "quantity": "1", "unit": "tbsp", "section": "For the topping"},
+        {"name": "onion", "ingredient": "Onion", "quantity": "1", "note": "finely chopped", "section": "For the topping"},
+        {"name": "tomatoes", "ingredient": "Tomato", "quantity": "3", "note": "chopped", "section": "For the topping"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "2", "unit": "clove", "note": "chopped", "section": "For the topping"},
+        {"name": "curry powder", "ingredient": "Curry powder", "quantity": "1", "unit": "tsp", "section": "For the topping"},
+        {"name": "flatbreads", "ingredient": "Flatbread", "quantity": "4", "section": "To serve"},
+        {"name": "red onion", "ingredient": "Red onion", "quantity": "1", "note": "sliced", "section": "To serve"}
+      ],
+      "steps": [
+        {"instruction": "Dry the carp, lay it open with the skin down on an oiled baking sheet and sprinkle it with the lemon juice."},
+        {"instruction": "Mix the tamarind, olive oil, turmeric, pepper and salt. Brush it over the flesh and leave the fish in the fridge.", "duration_seconds": 1800},
+        {"instruction": "For the topping, cook the chopped onion in the olive oil until soft, then add the tomatoes, garlic and curry powder and simmer until thick.", "duration_seconds": 720},
+        {"instruction": "Heat the oven to 220 °C and roast the fish on the middle shelf until the flesh is nearly opaque.", "duration_seconds": 1200},
+        {"instruction": "Spread the topping over the fish, turn on the oven grill and cook until the edges char and the thickest part reads 63 °C and flakes.", "duration_seconds": 360},
+        {"instruction": "Warm the flatbreads, and serve the fish at once with the red onion. Carp has fine bones, so eat it with your fingers and take care."}
+      ]
+    },
+    {
+      "title": "Quzi, slow-roasted lamb on spiced rice",
+      "wikipedia": "Quzi",
+      "description": "Lamb shoulder roasted for hours until it falls apart, on rice with raisins, almonds and peas. The dish for weddings and big family tables.",
+      "servings": 8,
+      "prep_minutes": 35,
+      "cook_minutes": 240,
+      "total_minutes": 275,
+      "difficulty": "medium",
+      "countries": ["IQ", "KW", "BH", "QA", "AE"],
+      "terms": [{"kind": "specialty", "name": "Rice"}],
+      "ingredients": [
+        {"name": "lamb shoulder on the bone", "ingredient": "Lamb", "quantity": "2.2", "unit": "kg"},
+        {"name": "olive oil", "ingredient": "Olive oil", "quantity": "3", "unit": "tbsp"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "3", "unit": "tsp"},
+        {"name": "onions", "ingredient": "Onion", "quantity": "2", "note": "thickly sliced"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "6", "unit": "clove"},
+        {"name": "dried limes", "ingredient": "Dried lime", "quantity": "2", "note": "pierced; or 3 strips of lemon zest"},
+        {"name": "water", "ingredient": "Water", "quantity": "700", "unit": "ml"},
+        {"name": "ground coriander", "ingredient": "Coriander seed", "quantity": "2", "unit": "tsp", "section": "For the spice mix"},
+        {"name": "ground cumin", "ingredient": "Cumin", "quantity": "2", "unit": "tsp", "section": "For the spice mix"},
+        {"name": "sweet paprika", "ingredient": "Paprika", "quantity": "2", "unit": "tsp", "section": "For the spice mix"},
+        {"name": "ground cinnamon", "ingredient": "Cinnamon", "quantity": "1", "unit": "tsp", "section": "For the spice mix"},
+        {"name": "ground cardamom", "ingredient": "Cardamom", "quantity": "1", "unit": "tsp", "section": "For the spice mix"},
+        {"name": "black pepper", "ingredient": "Black pepper", "quantity": "1", "unit": "tsp", "section": "For the spice mix"},
+        {"name": "basmati rice", "ingredient": "Basmati rice", "quantity": "600", "unit": "g", "section": "For the rice"},
+        {"name": "ghee", "ingredient": "Ghee", "quantity": "60", "unit": "g", "section": "For the rice"},
+        {"name": "vermicelli", "ingredient": "Vermicelli", "quantity": "60", "unit": "g", "note": "broken in short pieces", "section": "For the rice"},
+        {"name": "peas", "ingredient": "Pea", "quantity": "150", "unit": "g", "note": "fresh or frozen", "section": "For the rice"},
+        {"name": "raisins", "ingredient": "Raisin", "quantity": "80", "unit": "g", "section": "For the rice"},
+        {"name": "blanched almonds", "ingredient": "Almond", "quantity": "80", "unit": "g", "section": "For the rice"}
+      ],
+      "steps": [
+        {"instruction": "Heat the oven to 160 °C. Mix the coriander, cumin, paprika, cinnamon, cardamom and pepper. Rub the lamb with the olive oil, 2 teaspoons of the salt and all but 1 teaspoon of the spice mix."},
+        {"instruction": "Put the onions, garlic, dried limes and water in a roasting tin, set the lamb on top, cover tightly with foil and roast until the meat pulls from the bone.", "duration_seconds": 12600},
+        {"instruction": "Take off the foil, raise the heat to 220 °C and roast until brown.", "duration_seconds": 1200},
+        {"instruction": "Meanwhile rinse the rice and soak it for 20 minutes. Strain the lamb juices, skim the fat and add water to make 950 ml."},
+        {"instruction": "Heat 40 g of the ghee in a large pot and fry the vermicelli until brown. Add the drained rice, the last teaspoon of spice mix and the last teaspoon of salt, and stir for 1 minute."},
+        {"instruction": "Pour in the hot lamb juices, bring to a boil, cover and cook on the lowest heat. Put the peas on top for the last 5 minutes.", "duration_seconds": 900},
+        {"instruction": "Take the rice off the heat and leave it covered. Fry the almonds in the rest of the ghee until golden, then add the raisins until they puff up.", "duration_seconds": 600},
+        {"instruction": "Heap the rice on a platter, lay the lamb on top and finish with the almonds and raisins."}
+      ]
+    },
+    {
+      "title": "Samoon, diamond-shaped bread",
+      "wikipedia": "Samoon",
+      "description": "Soft white rolls with pointed ends and a thin crisp crust, good for kebabs, eggs or cheese. A pan of hot water in the oven helps them puff.",
+      "servings": 8,
+      "prep_minutes": 30,
+      "cook_minutes": 15,
+      "total_minutes": 135,
+      "difficulty": "medium",
+      "countries": ["IQ", "SY"],
+      "terms": [{"kind": "specialty", "name": "Bread"}],
+      "ingredients": [
+        {"name": "strong white flour", "ingredient": "Bread flour", "quantity": "500", "unit": "g"},
+        {"name": "instant yeast", "ingredient": "Yeast", "quantity": "7", "unit": "g"},
+        {"name": "sugar", "ingredient": "Sugar", "quantity": "1", "unit": "tsp"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "9", "unit": "g"},
+        {"name": "lukewarm water", "ingredient": "Water", "quantity": "300", "unit": "ml"},
+        {"name": "plain yogurt", "ingredient": "Yogurt", "quantity": "3", "unit": "tbsp", "note": "at room temperature"},
+        {"name": "olive oil", "ingredient": "Olive oil", "quantity": "1", "unit": "tbsp"},
+        {"name": "sesame seeds", "ingredient": "Sesame", "quantity": "1", "unit": "tbsp"}
+      ],
+      "steps": [
+        {"instruction": "Mix the flour, yeast, sugar and salt. Add the water, yogurt and olive oil and knead for 10 minutes to a soft, slightly sticky dough."},
+        {"instruction": "Cover the bowl and leave the dough in a warm place until doubled.", "duration_seconds": 3600},
+        {"instruction": "Heat the oven to 240 °C with a heavy baking sheet inside and an empty metal pan on the floor of the oven."},
+        {"instruction": "Divide the dough into 8 balls. Roll each into a short oval, pull the two ends into points and press it flat to about 1.5 cm. Put the breads on baking paper."},
+        {"instruction": "Cover with a cloth and let them rise until puffy.", "duration_seconds": 1500},
+        {"instruction": "Brush the tops with water, scatter the sesame seeds and cut one shallow slash along each bread."},
+        {"instruction": "Slide the paper onto the hot sheet, pour a cup of hot water into the empty pan and bake until the breads are golden and sound hollow underneath. Cool on a rack.", "duration_seconds": 780}
+      ]
+    },
+    {
+      "title": "Kleicha, date pinwheel cookies",
+      "wikipedia": "Kleicha",
+      "description": "Tender cookies rolled around a cardamom date paste, baked for Eid and for guests. Chill the roll before cutting, and the spirals stay neat.",
+      "servings": 40,
+      "prep_minutes": 50,
+      "cook_minutes": 25,
+      "total_minutes": 150,
+      "difficulty": "medium",
+      "countries": ["IQ", "SA"],
+      "terms": [{"kind": "specialty", "name": "Pastry"}, {"kind": "specialty", "name": "Dessert"}],
+      "ingredients": [
+        {"name": "all-purpose flour", "ingredient": "Flour", "quantity": "500", "unit": "g"},
+        {"name": "instant yeast", "ingredient": "Yeast", "quantity": "5", "unit": "g"},
+        {"name": "sugar", "ingredient": "Sugar", "quantity": "1", "unit": "tbsp"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "0.5", "unit": "tsp"},
+        {"name": "nigella seeds", "ingredient": "Nigella", "quantity": "1", "unit": "tsp"},
+        {"name": "butter", "ingredient": "Butter", "quantity": "200", "unit": "g", "note": "melted and cooled"},
+        {"name": "lukewarm milk", "ingredient": "Milk", "quantity": "150", "unit": "ml"},
+        {"name": "egg", "ingredient": "Egg", "quantity": "1", "note": "beaten with 1 tablespoon of water"},
+        {"name": "soft dates", "ingredient": "Date", "quantity": "450", "unit": "g", "note": "pitted", "section": "For the filling"},
+        {"name": "butter", "ingredient": "Butter", "quantity": "40", "unit": "g", "section": "For the filling"},
+        {"name": "ground cardamom", "ingredient": "Cardamom", "quantity": "1.5", "unit": "tsp", "section": "For the filling"},
+        {"name": "ground cinnamon", "ingredient": "Cinnamon", "quantity": "0.5", "unit": "tsp", "section": "For the filling"},
+        {"name": "water", "ingredient": "Water", "quantity": "3", "unit": "tbsp", "section": "For the filling"}
+      ],
+      "steps": [
+        {"instruction": "Mix the flour, yeast, sugar, salt and nigella seeds. Rub in the melted butter, add the milk and knead for 3 minutes to a soft, smooth dough."},
+        {"instruction": "Cover the dough and leave it at room temperature. It will rise only a little.", "duration_seconds": 2700},
+        {"instruction": "Cook the dates, butter, cardamom, cinnamon and water in a pan over low heat, mashing until you have a smooth paste. Let it cool.", "duration_seconds": 360},
+        {"instruction": "Halve the dough. Roll each half on baking paper into a rectangle of about 30 by 25 cm, spread it with half of the date paste and roll it up tightly from the long side."},
+        {"instruction": "Wrap the rolls and chill them in the fridge until firm.", "duration_seconds": 1800},
+        {"instruction": "Heat the oven to 180 °C. Cut the rolls into slices 1.5 cm thick, lay them on lined baking sheets and brush them with the egg."},
+        {"instruction": "Bake until golden brown. Cool on a rack, and keep in a closed tin for up to a week.", "duration_seconds": 1320}
+      ]
+    }
+  ]
+}

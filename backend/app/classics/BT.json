@@ -1,0 +1,112 @@
+{
+  "country": "BT",
+  "imports": [],
+  "recipes": [
+    {
+      "title": "Ema datshi, chiles in cheese sauce",
+      "wikipedia": "Ema datshi",
+      "description": "The national dish treats chiles as a vegetable: long green peppers simmered soft and coated with melted cheese. Choose mild chiles the first time, and eat it with red rice.",
+      "servings": 4,
+      "prep_minutes": 10,
+      "cook_minutes": 20,
+      "total_minutes": 30,
+      "difficulty": "easy",
+      "countries": ["BT"],
+      "terms": [{"kind": "specialty", "name": "Stew"}],
+      "ingredients": [
+        {"name": "long green chiles", "ingredient": "Chili", "quantity": "300", "unit": "g", "note": "mild or medium, halved, seeds removed for less heat"},
+        {"name": "onion", "ingredient": "Onion", "quantity": "1", "note": "sliced"},
+        {"name": "tomatoes", "ingredient": "Tomato", "quantity": "2", "note": "in wedges"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "4", "unit": "clove", "note": "crushed"},
+        {"name": "water", "ingredient": "Water", "quantity": "300", "unit": "ml"},
+        {"name": "butter", "ingredient": "Butter", "quantity": "1", "unit": "tbsp"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "0.5", "unit": "tsp"},
+        {"name": "feta", "ingredient": "Feta cheese", "quantity": "200", "unit": "g", "note": "crumbled, in place of Bhutanese datshi"},
+        {"name": "mild melting cheese", "ingredient": "Cheese", "quantity": "100", "unit": "g", "note": "such as young Gouda, grated"},
+        {"name": "cilantro", "ingredient": "Cilantro", "quantity": "1", "unit": "bunch", "note": "chopped"},
+        {"name": "red rice", "ingredient": "Rice", "quantity": "300", "unit": "g", "note": "cooked, to serve, or plain rice"}
+      ],
+      "steps": [
+        {"instruction": "Put the chiles, onion, water, butter and salt in a pot. Bring to a boil and simmer until the chiles are nearly soft.", "duration_seconds": 600},
+        {"instruction": "Add the tomatoes and garlic and cook until the tomatoes slump.", "duration_seconds": 240},
+        {"instruction": "Turn the heat to low. Spread both cheeses over the top, cover, and let them melt without stirring.", "duration_seconds": 180},
+        {"instruction": "Stir gently until the sauce is creamy. Do not let it boil again, or the cheese turns to threads."},
+        {"instruction": "Taste before you add salt, scatter over the cilantro and serve with red or plain rice."}
+      ]
+    },
+    {
+      "title": "Hoentay, buckwheat dumplings with greens and cheese",
+      "wikipedia": "Hoentay",
+      "description": "Earthy buckwheat dumplings from the Haa valley, filled with greens, fresh cheese and ginger, made for the New Year feast of Lomba. Wheat flour in the dough keeps it from cracking.",
+      "servings": 5,
+      "prep_minutes": 60,
+      "cook_minutes": 25,
+      "total_minutes": 115,
+      "difficulty": "medium",
+      "countries": ["BT"],
+      "terms": [{"kind": "region", "name": "Haa", "country": "BT"}, {"kind": "specialty", "name": "Dumpling"}],
+      "ingredients": [
+        {"name": "buckwheat flour", "ingredient": "Buckwheat flour", "quantity": "250", "unit": "g", "section": "For the dough"},
+        {"name": "plain flour", "ingredient": "Wheat flour", "quantity": "200", "unit": "g", "section": "For the dough"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "0.5", "unit": "tsp", "section": "For the dough"},
+        {"name": "hot water", "ingredient": "Water", "quantity": "260", "unit": "ml", "section": "For the dough"},
+        {"name": "turnip greens or spinach", "ingredient": "Spinach", "quantity": "600", "unit": "g", "section": "For the filling"},
+        {"name": "cottage cheese", "ingredient": "Cottage cheese", "quantity": "200", "unit": "g", "note": "well drained", "section": "For the filling"},
+        {"name": "butter", "ingredient": "Butter", "quantity": "60", "unit": "g", "section": "For the filling"},
+        {"name": "onion", "ingredient": "Onion", "quantity": "1", "note": "finely chopped", "section": "For the filling"},
+        {"name": "grated ginger", "ingredient": "Ginger", "quantity": "1", "unit": "tbsp", "section": "For the filling"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "2", "unit": "clove", "note": "chopped", "section": "For the filling"},
+        {"name": "chili powder", "ingredient": "Chili", "quantity": "1", "unit": "tsp", "section": "For the filling"},
+        {"name": "ground Sichuan pepper", "ingredient": "Sichuan pepper", "quantity": "0.5", "unit": "tsp", "section": "For the filling"},
+        {"name": "salt for the filling", "ingredient": "Salt", "quantity": "1", "unit": "tsp", "section": "For the filling"},
+        {"name": "vegetable oil", "ingredient": "Vegetable oil", "quantity": "1", "unit": "tbsp", "note": "for the steamer", "section": "For the filling"}
+      ],
+      "steps": [
+        {"instruction": "Mix both flours with the salt and stir in the hot water. Knead until smooth, cover and let the dough rest.", "duration_seconds": 1800},
+        {"instruction": "Boil the spinach or greens until tender, cool them in cold water, squeeze them very dry and chop them.", "duration_seconds": 240},
+        {"instruction": "Cook the onion, ginger and garlic in the butter until soft. Add the chili powder and Sichuan pepper and take the pan off the heat.", "duration_seconds": 300},
+        {"instruction": "Mix in the greens, cottage cheese and the salt for the filling. Let it cool."},
+        {"instruction": "Roll out the dough 2 mm thick and cut 30 circles of 9 cm. Keep them under a cloth."},
+        {"instruction": "Put a spoon of filling on each circle, fold it in half and press the edge firmly shut, or crimp it with a fork."},
+        {"instruction": "Oil the steamer and steam the dumplings in 2 batches until the dough is firm and no longer floury.", "duration_seconds": 1440},
+        {"instruction": "Serve hot."}
+      ]
+    },
+    {
+      "title": "Jasha maru, spicy chicken stew with ginger",
+      "wikipedia": "Bhutanese cuisine",
+      "pictured": false,
+      "description": "A light, brothy stew of finely cut chicken with tomato, green chili and a lot of ginger. It is thin like a soup, so serve it over a heap of rice.",
+      "servings": 4,
+      "prep_minutes": 15,
+      "cook_minutes": 30,
+      "total_minutes": 45,
+      "difficulty": "easy",
+      "countries": ["BT"],
+      "terms": [{"kind": "specialty", "name": "Stew"}],
+      "ingredients": [
+        {"name": "chicken thigh fillet", "ingredient": "Chicken", "quantity": "700", "unit": "g", "note": "in very small pieces"},
+        {"name": "butter", "ingredient": "Butter", "quantity": "2", "unit": "tbsp"},
+        {"name": "onion", "ingredient": "Onion", "quantity": "1", "note": "chopped"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "5", "unit": "clove", "note": "chopped"},
+        {"name": "ginger", "ingredient": "Ginger", "quantity": "40", "unit": "g", "note": "in fine strips"},
+        {"name": "tomatoes", "ingredient": "Tomato", "quantity": "3", "note": "chopped"},
+        {"name": "green chiles", "ingredient": "Chili", "quantity": "4", "note": "slit"},
+        {"name": "chicken stock", "ingredient": "Chicken stock", "quantity": "500", "unit": "ml", "note": "or water"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1", "unit": "tsp"},
+        {"name": "ground Sichuan pepper", "ingredient": "Sichuan pepper", "quantity": "0.5", "unit": "tsp"},
+        {"name": "scallions", "ingredient": "Scallion", "quantity": "2", "note": "sliced"},
+        {"name": "cilantro", "ingredient": "Cilantro", "quantity": "1", "unit": "bunch", "note": "chopped"},
+        {"name": "red rice", "ingredient": "Rice", "quantity": "300", "unit": "g", "note": "cooked, to serve, or plain rice"}
+      ],
+      "steps": [
+        {"instruction": "Cook the onion in the butter until soft. Add the garlic and half of the ginger and stir for 1 minute.", "duration_seconds": 360},
+        {"instruction": "Add the chicken and salt and fry until it is white on all sides.", "duration_seconds": 300},
+        {"instruction": "Add the tomatoes and chiles and cook until the tomatoes fall apart.", "duration_seconds": 300},
+        {"instruction": "Pour in the stock and simmer until the chicken is tender and 74 °C in the center.", "duration_seconds": 720},
+        {"instruction": "Stir in the Sichuan pepper and the rest of the ginger and cook for 1 minute."},
+        {"instruction": "Scatter over the scallions and cilantro and serve with red or plain rice."}
+      ]
+    }
+  ]
+}

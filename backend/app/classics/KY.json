@@ -1,0 +1,71 @@
+{
+  "country": "KY",
+  "imports": [],
+  "recipes": [
+    {
+      "title": "Cayman-style beef",
+      "wikipedia": "Culture of the Cayman Islands",
+      "pictured": false,
+      "description": "Beef rubbed with salt, pepper and chili and cooked for hours in its own juices until it falls into strands. Every Cayman feast has a big pot of it. Add water only by the splash.",
+      "servings": 6, "prep_minutes": 20, "cook_minutes": 195, "total_minutes": 335,
+      "difficulty": "easy",
+      "countries": ["KY"],
+      "terms": [{"kind": "specialty", "name": "Stew"}],
+      "ingredients": [
+        {"name": "beef chuck or brisket", "ingredient": "Beef", "quantity": "1.5", "unit": "kg", "note": "in 6 cm pieces"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "2", "unit": "tsp"},
+        {"name": "black pepper", "ingredient": "Black pepper", "quantity": "2", "unit": "tsp"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "5", "unit": "clove", "note": "crushed"},
+        {"name": "Scotch bonnet chili", "ingredient": "Scotch bonnet chili", "quantity": "1", "note": "seeded and minced"},
+        {"name": "fresh thyme", "ingredient": "Thyme", "quantity": "5", "unit": "sprig"},
+        {"name": "vegetable oil", "ingredient": "Vegetable oil", "quantity": "2", "unit": "tbsp"},
+        {"name": "onions", "ingredient": "Onion", "quantity": "2", "note": "sliced"},
+        {"name": "green bell pepper", "ingredient": "Bell pepper", "quantity": "1", "note": "sliced"},
+        {"name": "browning sauce or soy sauce", "ingredient": "Soy sauce", "quantity": "1", "unit": "tbsp"}
+      ],
+      "steps": [
+        {"instruction": "Rub the beef with the salt, pepper, garlic, chili and thyme. Cover it and leave it in the fridge.", "duration_seconds": 7200},
+        {"instruction": "Heat the oil in a heavy pot and brown the beef well on all sides, in two batches.", "duration_seconds": 900},
+        {"instruction": "Return all the beef to the pot with 250 ml of water. Cover tightly and cook over very low heat. Look every 30 minutes and add a splash of water only if the pot is dry.", "duration_seconds": 7200},
+        {"instruction": "Add the onions, bell pepper and browning sauce. Cover and cook until the beef falls apart when you press it.", "duration_seconds": 3000},
+        {"instruction": "Break the beef into rough strands in the pot and stir it through its thick juices. Take out the thyme stalks."},
+        {"instruction": "Taste for salt and serve hot."}
+      ]
+    },
+    {
+      "title": "Rum cake",
+      "wikipedia": "Rum cake",
+      "description": "A tender, golden ring cake with walnuts on top, soaked in butter and rum syrup. Tins of it leave the Cayman Islands in thousands of suitcases. It is best after a night of rest.",
+      "servings": 14, "prep_minutes": 30, "cook_minutes": 60, "total_minutes": 360,
+      "difficulty": "easy",
+      "countries": ["KY", "JM", "TT", "BB"],
+      "terms": [{"kind": "specialty", "name": "Dessert"}],
+      "ingredients": [
+        {"name": "walnuts", "ingredient": "Walnut", "quantity": "80", "unit": "g", "note": "chopped"},
+        {"name": "soft butter", "ingredient": "Butter", "quantity": "220", "unit": "g", "note": "plus a little for the pan"},
+        {"name": "sugar", "ingredient": "Sugar", "quantity": "250", "unit": "g"},
+        {"name": "eggs", "ingredient": "Egg", "quantity": "4"},
+        {"name": "vanilla extract", "ingredient": "Vanilla", "quantity": "2", "unit": "tsp"},
+        {"name": "plain flour", "ingredient": "Flour", "quantity": "300", "unit": "g"},
+        {"name": "cornstarch", "ingredient": "Cornstarch", "quantity": "40", "unit": "g"},
+        {"name": "baking powder", "ingredient": "Baking powder", "quantity": "2.5", "unit": "tsp"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "0.5", "unit": "tsp"},
+        {"name": "milk", "ingredient": "Milk", "quantity": "120", "unit": "ml"},
+        {"name": "dark rum", "ingredient": "Rum", "quantity": "100", "unit": "ml"},
+        {"name": "butter", "ingredient": "Butter", "quantity": "100", "unit": "g", "section": "For the syrup"},
+        {"name": "sugar", "ingredient": "Sugar", "quantity": "150", "unit": "g", "section": "For the syrup"},
+        {"name": "water", "ingredient": "Water", "quantity": "60", "unit": "ml", "section": "For the syrup"},
+        {"name": "dark rum", "ingredient": "Rum", "quantity": "100", "unit": "ml", "section": "For the syrup"}
+      ],
+      "steps": [
+        {"instruction": "Heat the oven to 165 °C. Butter a ring pan of 2.5 liters very well, dust it with flour, and scatter the walnuts in it."},
+        {"instruction": "Beat 220 g of butter with 250 g of sugar until pale and light. Beat in the eggs one by one, then the vanilla.", "duration_seconds": 300},
+        {"instruction": "Mix the flour, cornstarch, baking powder and salt. Fold this into the butter in turns with the milk and 100 ml of dark rum."},
+        {"instruction": "Fill the pan and bake until a skewer comes out clean.", "duration_seconds": 3300},
+        {"instruction": "For the syrup, boil 100 g of butter, 150 g of sugar and the water for 4 minutes. Take it off the heat, away from any flame, and stir in 100 ml of dark rum. It foams up.", "duration_seconds": 240},
+        {"instruction": "Prick the hot cake in the pan many times. Pour the syrup over it in 4 or 5 rounds and wait each time until it has sunk in."},
+        {"instruction": "Leave the cake in the pan until cold, then turn it out. Warm the pan for a moment if it sticks.", "duration_seconds": 14400}
+      ]
+    }
+  ]
+}

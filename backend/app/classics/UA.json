@@ -1,0 +1,105 @@
+{
+  "country": "UA",
+  "imports": ["Cookbook:Borscht"],
+  "recipes": [
+    {
+      "title": "Varenyky with sour cherries",
+      "wikipedia": "Varenyky",
+      "description": "Boiled dumplings full of tart cherries, served warm with sour cream and sugar. A little starch with the fruit keeps the juice from running out.",
+      "servings": 4,
+      "prep_minutes": 60,
+      "cook_minutes": 15,
+      "total_minutes": 110,
+      "difficulty": "medium",
+      "countries": ["UA", "MD"],
+      "terms": [{"kind": "specialty", "name": "Dumpling"}, {"kind": "specialty", "name": "Dessert"}],
+      "ingredients": [
+        {"name": "plain flour", "ingredient": "Wheat flour", "quantity": "400", "unit": "g", "section": "For the dough"},
+        {"name": "warm water", "ingredient": "Water", "quantity": "180", "unit": "ml", "section": "For the dough"},
+        {"name": "egg", "ingredient": "Egg", "quantity": "1", "section": "For the dough"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "0.5", "unit": "tsp", "section": "For the dough"},
+        {"name": "sour cherries", "ingredient": "Cherry", "quantity": "500", "unit": "g", "note": "pitted, frozen ones thawed and drained", "section": "For the filling"},
+        {"name": "sugar", "ingredient": "Sugar", "quantity": "80", "unit": "g", "section": "For the filling"},
+        {"name": "cornstarch", "ingredient": "Cornstarch", "quantity": "1", "unit": "tbsp", "section": "For the filling"},
+        {"name": "butter", "ingredient": "Butter", "quantity": "40", "unit": "g", "section": "To serve"},
+        {"name": "sour cream", "ingredient": "Sour cream", "quantity": "200", "unit": "g", "section": "To serve"},
+        {"name": "sugar to serve", "ingredient": "Sugar", "quantity": "2", "unit": "tbsp", "section": "To serve"}
+      ],
+      "steps": [
+        {"instruction": "Mix the flour, warm water, egg and salt. Knead for 8 minutes to a soft, smooth dough, cover and let it rest.", "duration_seconds": 1800},
+        {"instruction": "Drain the cherries well and keep their juice. Look for forgotten stones."},
+        {"instruction": "Roll out the dough to 2 mm and cut circles of 7 cm."},
+        {"instruction": "Put a pinch of sugar and cornstarch on each circle, then 3 cherries. Fold over and pinch the edge twice."},
+        {"instruction": "Simmer the juice of the cherries with any sugar that is left until it is syrupy."},
+        {"instruction": "Boil the dumplings in batches in lightly salted water, until they have floated for 3 minutes."},
+        {"instruction": "Lift them out, toss them in the butter and serve with the sour cream, the syrup and the sugar to serve."}
+      ]
+    },
+    {
+      "title": "Chicken Kyiv, fried cutlet with herb butter",
+      "wikipedia": "Chicken Kiev",
+      "description": "Pounded chicken breast wrapped around cold herb butter, with a double coat of crumbs. Cut it carefully, because the hot butter jumps out.",
+      "servings": 4,
+      "prep_minutes": 45,
+      "cook_minutes": 30,
+      "total_minutes": 165,
+      "difficulty": "hard",
+      "countries": ["UA", "RU"],
+      "terms": [],
+      "ingredients": [
+        {"name": "chicken breast fillets", "ingredient": "Chicken", "quantity": "4", "note": "about 180 g each"},
+        {"name": "soft butter", "ingredient": "Butter", "quantity": "120", "unit": "g"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "2", "unit": "clove", "note": "crushed"},
+        {"name": "dill", "ingredient": "Dill", "quantity": "3", "unit": "tbsp", "note": "finely chopped"},
+        {"name": "lemon juice", "ingredient": "Lemon", "quantity": "1", "unit": "tbsp"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1.5", "unit": "tsp"},
+        {"name": "black pepper", "ingredient": "Black pepper", "quantity": "0.5", "unit": "tsp"},
+        {"name": "plain flour", "ingredient": "Wheat flour", "quantity": "80", "unit": "g"},
+        {"name": "eggs", "ingredient": "Egg", "quantity": "3"},
+        {"name": "dry breadcrumbs", "ingredient": "Breadcrumbs", "quantity": "200", "unit": "g"},
+        {"name": "sunflower oil", "ingredient": "Sunflower oil", "quantity": "1", "unit": "l", "note": "for frying"}
+      ],
+      "steps": [
+        {"instruction": "Mix the butter with the garlic, dill, lemon juice and a third of the salt. Shape 4 small sticks in baking paper and freeze until hard.", "duration_seconds": 2700},
+        {"instruction": "Open each chicken fillet like a book and pound it between baking paper to 5 mm, thinner at the edges. Season with the rest of the salt and the black pepper."},
+        {"instruction": "Lay a stick of butter on each fillet, fold in the ends and roll up, so that no butter shows."},
+        {"instruction": "Roll in the flour, then beaten egg, then breadcrumbs, and again in egg and breadcrumbs. Chill, seam down.", "duration_seconds": 3600},
+        {"instruction": "Heat the oven to 180 °C and the sunflower oil in a deep pot to 170 °C. Do not fill the pot more than half."},
+        {"instruction": "Fry two at a time, turning them, until golden.", "duration_seconds": 300},
+        {"instruction": "Finish on a tray in the oven, until the thickest part of the meat, not the butter, is 74 °C in the center.", "duration_seconds": 900},
+        {"instruction": "Rest for 3 minutes and serve with mashed potatoes."}
+      ]
+    },
+    {
+      "title": "Kutia, wheat berries with poppy seeds and honey",
+      "wikipedia": "Kutia",
+      "description": "A sweet bowl of whole wheat, poppy seeds, honey and nuts that opens the Christmas Eve supper. The grains must be soft, but should still pop.",
+      "servings": 8,
+      "prep_minutes": 20,
+      "cook_minutes": 95,
+      "total_minutes": 600,
+      "difficulty": "easy",
+      "countries": ["UA", "BY", "PL", "LT", "RU"],
+      "terms": [{"kind": "specialty", "name": "Dessert"}],
+      "ingredients": [
+        {"name": "wheat berries", "ingredient": "Wheat", "quantity": "300", "unit": "g", "note": "or pearl barley, which needs no soaking"},
+        {"name": "water", "ingredient": "Water", "quantity": "1.5", "unit": "l"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "0.5", "unit": "tsp"},
+        {"name": "ground poppy seeds", "ingredient": "Poppy seed", "quantity": "150", "unit": "g", "note": "culinary seeds, bought ground"},
+        {"name": "milk", "ingredient": "Milk", "quantity": "150", "unit": "ml"},
+        {"name": "honey", "ingredient": "Honey", "quantity": "120", "unit": "g"},
+        {"name": "walnuts", "ingredient": "Walnut", "quantity": "100", "unit": "g", "note": "toasted and chopped"},
+        {"name": "raisins", "ingredient": "Raisin", "quantity": "100", "unit": "g"}
+      ],
+      "steps": [
+        {"instruction": "Soak the wheat berries overnight in plenty of cold water in the fridge, then drain them.", "duration_seconds": 28800},
+        {"instruction": "Simmer the wheat in the water with the salt until the grains open and are soft. Add hot water if needed.", "duration_seconds": 4800},
+        {"instruction": "Drain the wheat, but keep 100 ml of the cooking water. Let the wheat cool."},
+        {"instruction": "Simmer the poppy seeds in the milk, stirring, until thick.", "duration_seconds": 480},
+        {"instruction": "Pour hot water over the raisins, wait 10 minutes and drain them."},
+        {"instruction": "Dissolve the honey in the warm cooking water that you kept."},
+        {"instruction": "Mix the wheat, poppy seeds, raisins, honey water and most of the walnuts. Serve cool, with the rest of the walnuts on top, and keep it in the fridge."}
+      ]
+    }
+  ]
+}

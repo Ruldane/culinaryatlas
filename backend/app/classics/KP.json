@@ -1,0 +1,123 @@
+{
+  "country": "KP",
+  "imports": [],
+  "recipes": [
+    {
+      "title": "Pyongyang naengmyeon, cold buckwheat noodles in broth",
+      "wikipedia": "Naengmyeon",
+      "description": "Thin buckwheat noodles in an icy, clear beef broth with pear, cucumber and egg. The taste is gentle: each person adds vinegar and mustard at the table.",
+      "servings": 4,
+      "prep_minutes": 35,
+      "cook_minutes": 100,
+      "total_minutes": 330,
+      "difficulty": "medium",
+      "countries": ["KP", "KR"],
+      "terms": [{"kind": "region", "name": "Pyongyang", "country": "KP"}, {"kind": "specialty", "name": "Noodles"}],
+      "ingredients": [
+        {"name": "beef brisket", "ingredient": "Beef", "quantity": "500", "unit": "g"},
+        {"name": "water", "ingredient": "Water", "quantity": "2.2", "unit": "l"},
+        {"name": "onion", "ingredient": "Onion", "quantity": "1", "note": "halved"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "4", "unit": "clove"},
+        {"name": "ginger", "ingredient": "Ginger", "quantity": "4", "unit": "slice"},
+        {"name": "scallions", "ingredient": "Scallion", "quantity": "2"},
+        {"name": "soy sauce", "ingredient": "Soy sauce", "quantity": "1", "unit": "tbsp"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "2", "unit": "tsp"},
+        {"name": "brine of dongchimi", "ingredient": "Radish kimchi", "quantity": "400", "unit": "ml", "note": "radish water kimchi from the shop, or cold water with 2 tbsp rice vinegar and 1 tbsp sugar"},
+        {"name": "dried naengmyeon noodles", "ingredient": "Buckwheat noodles", "quantity": "500", "unit": "g", "note": "buckwheat noodles"},
+        {"name": "daikon radish", "ingredient": "Daikon radish", "quantity": "200", "unit": "g", "note": "in thin slices"},
+        {"name": "cucumber", "ingredient": "Cucumber", "quantity": "1", "note": "in thin strips"},
+        {"name": "rice vinegar", "ingredient": "Rice vinegar", "quantity": "3", "unit": "tbsp"},
+        {"name": "sugar", "ingredient": "Sugar", "quantity": "2", "unit": "tsp"},
+        {"name": "Korean pear", "ingredient": "Pear", "quantity": "1", "note": "in thin slices"},
+        {"name": "eggs", "ingredient": "Egg", "quantity": "2", "note": "hard-boiled and halved"},
+        {"name": "hot mustard", "ingredient": "Mustard", "quantity": "2", "unit": "tsp", "note": "to serve"}
+      ],
+      "steps": [
+        {"instruction": "Put the brisket in the water, bring it to a boil and skim it. Add the onion, garlic, ginger and scallions and simmer until a fork goes in easily.", "duration_seconds": 5400},
+        {"instruction": "Lift out the meat. Strain the broth and season it with the soy sauce and 1.5 teaspoons of the salt."},
+        {"instruction": "Set the pot in cold water with ice so it cools fast. Put the broth and the meat, covered, in the fridge until very cold.", "duration_seconds": 10800},
+        {"instruction": "Lift the hard fat off the broth, stir in the dongchimi brine and put it in the freezer until there is ice at the edge.", "duration_seconds": 2400},
+        {"instruction": "Mix the daikon and cucumber with 1 tablespoon of the vinegar, the sugar and the rest of the salt."},
+        {"instruction": "Boil the noodles as the packet says, rub them well under cold running water and drain them.", "duration_seconds": 240},
+        {"instruction": "Coil the noodles in 4 bowls. Top them with thin slices of the beef, the daikon, cucumber, pear and half an egg."},
+        {"instruction": "Pour the icy broth around the noodles. Serve with the mustard and the rest of the vinegar."}
+      ]
+    },
+    {
+      "title": "Nokdu-jijim, crisp mung bean pancakes",
+      "wikipedia": "Bindae-tteok",
+      "description": "Thick pancakes of ground mung beans with pork, kimchi and bean sprouts, crisp at the edge and soft inside. Grind the beans just before frying, or the batter turns watery.",
+      "servings": 4,
+      "prep_minutes": 25,
+      "cook_minutes": 30,
+      "total_minutes": 300,
+      "difficulty": "medium",
+      "countries": ["KP", "KR"],
+      "terms": [{"kind": "region", "name": "Pyongan", "country": "KP"}, {"kind": "specialty", "name": "Fritter"}],
+      "ingredients": [
+        {"name": "peeled split mung beans", "ingredient": "Mung bean", "quantity": "300", "unit": "g"},
+        {"name": "cold water", "ingredient": "Water", "quantity": "180", "unit": "ml"},
+        {"name": "glutinous rice flour", "ingredient": "Glutinous rice flour", "quantity": "3", "unit": "tbsp"},
+        {"name": "ground pork", "ingredient": "Pork", "quantity": "200", "unit": "g"},
+        {"name": "soy sauce", "ingredient": "Soy sauce", "quantity": "1", "unit": "tbsp"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "2", "unit": "clove", "note": "crushed"},
+        {"name": "sesame oil", "ingredient": "Sesame oil", "quantity": "1", "unit": "tsp"},
+        {"name": "napa cabbage kimchi", "ingredient": "Kimchi", "quantity": "150", "unit": "g", "note": "shop-bought, squeezed and chopped"},
+        {"name": "mung bean sprouts", "ingredient": "Bean sprouts", "quantity": "150", "unit": "g"},
+        {"name": "scallions", "ingredient": "Scallion", "quantity": "3", "note": "sliced"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "0.75", "unit": "tsp"},
+        {"name": "vegetable oil", "ingredient": "Vegetable oil", "quantity": "120", "unit": "ml"},
+        {"name": "soy sauce for the dip", "ingredient": "Soy sauce", "quantity": "3", "unit": "tbsp", "section": "For the dip"},
+        {"name": "rice vinegar", "ingredient": "Rice vinegar", "quantity": "1.5", "unit": "tbsp", "section": "For the dip"}
+      ],
+      "steps": [
+        {"instruction": "Rinse the mung beans until the water is clear and soak them in plenty of cold water in the fridge.", "duration_seconds": 14400},
+        {"instruction": "Mix the pork with the soy sauce, garlic and sesame oil."},
+        {"instruction": "Dip the bean sprouts in boiling water for 1 minute, drain, squeeze and chop them."},
+        {"instruction": "Drain the mung beans and grind them with the 180 ml of cold water to a slightly grainy batter. Stir in the rice flour and salt."},
+        {"instruction": "Fold in the pork, kimchi, sprouts and scallions."},
+        {"instruction": "Heat a good layer of the oil in a pan over medium heat. Drop in ladles of batter, press them to 1.5 cm and fry until the bottom is deep brown.", "duration_seconds": 300},
+        {"instruction": "Turn them and fry the other side, until the middle is firm and 71 °C in the center. Add oil for each batch.", "duration_seconds": 300},
+        {"instruction": "Mix the soy sauce and vinegar for the dip and serve the pancakes hot."}
+      ]
+    },
+    {
+      "title": "Pyeonsu, square summer dumplings from Kaesong",
+      "wikipedia": "Pyeonsu",
+      "description": "Light square parcels of beef, tofu and zucchini, served cool in a clear broth when the weather is hot. Press the tofu and vegetables dry, so the parcels stay closed.",
+      "servings": 4,
+      "prep_minutes": 50,
+      "cook_minutes": 15,
+      "total_minutes": 95,
+      "difficulty": "medium",
+      "countries": ["KP", "KR"],
+      "terms": [{"kind": "region", "name": "Kaesong", "country": "KP"}, {"kind": "specialty", "name": "Dumpling"}],
+      "ingredients": [
+        {"name": "zucchini", "ingredient": "Zucchini", "quantity": "1", "note": "in very thin short strips"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "0.75", "unit": "tsp"},
+        {"name": "bean sprouts", "ingredient": "Bean sprouts", "quantity": "150", "unit": "g"},
+        {"name": "dried shiitake mushrooms", "ingredient": "Shiitake mushroom", "quantity": "4", "note": "soaked for 30 minutes in hot water"},
+        {"name": "firm tofu", "ingredient": "Tofu", "quantity": "150", "unit": "g"},
+        {"name": "ground beef", "ingredient": "Beef", "quantity": "180", "unit": "g"},
+        {"name": "soy sauce", "ingredient": "Soy sauce", "quantity": "1", "unit": "tbsp"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "2", "unit": "clove", "note": "crushed"},
+        {"name": "sesame oil", "ingredient": "Sesame oil", "quantity": "2", "unit": "tsp"},
+        {"name": "black pepper", "ingredient": "Black pepper", "quantity": "0.25", "unit": "tsp"},
+        {"name": "square wonton wrappers", "ingredient": "Wonton wrapper", "quantity": "28", "note": "the thicker kind"},
+        {"name": "pine nuts", "ingredient": "Pine nut", "quantity": "2", "unit": "tbsp"},
+        {"name": "beef stock", "ingredient": "Beef stock", "quantity": "800", "unit": "ml", "note": "clear, without fat, cold from the fridge"},
+        {"name": "soy sauce for the dip", "ingredient": "Soy sauce", "quantity": "3", "unit": "tbsp", "section": "For the dip"},
+        {"name": "rice vinegar", "ingredient": "Rice vinegar", "quantity": "1.5", "unit": "tbsp", "section": "For the dip"}
+      ],
+      "steps": [
+        {"instruction": "Toss the zucchini with half a teaspoon of the salt, wait 10 minutes and squeeze it dry.", "duration_seconds": 600},
+        {"instruction": "Boil the bean sprouts for 2 minutes, drain, squeeze and chop them. Squeeze and chop the mushrooms without the stems. Press the tofu in a cloth and crumble it."},
+        {"instruction": "Mix the beef, tofu, zucchini, sprouts and mushrooms with the soy sauce, garlic, sesame oil, pepper and the rest of the salt."},
+        {"instruction": "Put a tablespoon of filling and 2 or 3 pine nuts on each wrapper. Wet the edges, bring the four corners up to the middle and pinch the four seams shut, so it is a flat square."},
+        {"instruction": "Boil the dumplings in batches until they float and the filling is 71 °C in the center.", "duration_seconds": 360},
+        {"instruction": "Lift them into iced water for 2 minutes, drain them and put them in the fridge for at most a few hours.", "duration_seconds": 1200},
+        {"instruction": "Serve them in bowls with the cold stock poured over. Mix the soy sauce and vinegar for the dip."}
+      ]
+    }
+  ]
+}

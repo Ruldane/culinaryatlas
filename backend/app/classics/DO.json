@@ -1,0 +1,73 @@
+{
+  "country": "DO",
+  "imports": [
+    "Cookbook:Habichuela con Dulce (Dominican Sweet Beans)",
+    "Cookbook:Locrio (Dominican Chicken and Rice)"
+  ],
+  "recipes": [
+    {
+      "title": "Mangú with los tres golpes",
+      "wikipedia": "Mangú",
+      "description": "The Dominican breakfast: green plantains mashed smooth with butter, under pickled red onions, with fried cheese, fried salami and an egg. Mash with the cooking water while it is hot.",
+      "servings": 4, "prep_minutes": 20, "cook_minutes": 35, "total_minutes": 55,
+      "difficulty": "easy",
+      "countries": ["DO"],
+      "terms": [{"kind": "specialty", "name": "Porridge"}],
+      "ingredients": [
+        {"name": "red onions", "ingredient": "Onion", "quantity": "2", "note": "in thin rings", "section": "For the onions"},
+        {"name": "white vinegar", "ingredient": "Vinegar", "quantity": "60", "unit": "ml", "section": "For the onions"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "0.5", "unit": "tsp", "section": "For the onions"},
+        {"name": "green plantains", "ingredient": "Plantain", "quantity": "4", "note": "very green and firm", "section": "For the mangú"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1.5", "unit": "tsp", "section": "For the mangú"},
+        {"name": "butter", "ingredient": "Butter", "quantity": "60", "unit": "g", "section": "For the mangú"},
+        {"name": "Dominican salami", "ingredient": "Salami", "quantity": "250", "unit": "g", "note": "in thick slices; or another cooked salami", "section": "For the three hits"},
+        {"name": "queso de freír", "ingredient": "Frying cheese", "quantity": "250", "unit": "g", "note": "in slices; or halloumi", "section": "For the three hits"},
+        {"name": "plain flour", "ingredient": "Flour", "quantity": "2", "unit": "tbsp", "section": "For the three hits"},
+        {"name": "vegetable oil", "ingredient": "Vegetable oil", "quantity": "5", "unit": "tbsp", "section": "For the three hits"},
+        {"name": "eggs", "ingredient": "Egg", "quantity": "4", "section": "For the three hits"}
+      ],
+      "steps": [
+        {"instruction": "Mix the onions with the vinegar and half a teaspoon of salt and leave them to soften."},
+        {"instruction": "Cut the ends off the plantains, slit the skin and pull it off. Halve them lengthwise, then across, and cover them with cold water. Add 1.5 teaspoons of salt and boil until very soft.", "duration_seconds": 1500},
+        {"instruction": "Meanwhile heat 2 tablespoons of oil in a pan. Fry the salami until its edges are dark and crisp, and keep it warm.", "duration_seconds": 300},
+        {"instruction": "Dust the cheese with the flour and fry it in 1 more tablespoon of oil until golden on both sides.", "duration_seconds": 180},
+        {"instruction": "Lift the plantains out and keep 250 ml of their water. Mash them at once with the butter, adding the hot water little by little until smooth and soft. It thickens as it cools."},
+        {"instruction": "Warm the onions with their vinegar and 1 tablespoon of oil in the pan until they turn bright pink.", "duration_seconds": 120},
+        {"instruction": "Fry the eggs in the last tablespoon of oil until the whites are set. Serve the mangú with the onions on top and the salami, cheese and eggs around it."}
+      ]
+    },
+    {
+      "title": "Pastelón de plátano maduro",
+      "wikipedia": "Pastelón",
+      "description": "Layers of sweet mashed ripe plantain with a beef, olive and raisin filling and melted cheese. Choose plantains with nearly black skins: yellow ones are too starchy and dry.",
+      "servings": 8, "prep_minutes": 40, "cook_minutes": 65, "total_minutes": 115,
+      "difficulty": "medium",
+      "countries": ["DO", "PR"],
+      "terms": [{"kind": "specialty", "name": "Pie"}],
+      "ingredients": [
+        {"name": "very ripe plantains", "ingredient": "Plantain", "quantity": "6", "note": "nearly black"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "2", "unit": "tsp"},
+        {"name": "butter", "ingredient": "Butter", "quantity": "60", "unit": "g"},
+        {"name": "olive oil", "ingredient": "Olive oil", "quantity": "2", "unit": "tbsp"},
+        {"name": "onion", "ingredient": "Onion", "quantity": "1", "note": "finely chopped"},
+        {"name": "green bell pepper", "ingredient": "Bell pepper", "quantity": "1", "note": "finely diced"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "4", "unit": "clove", "note": "minced"},
+        {"name": "ground beef", "ingredient": "Beef", "quantity": "700", "unit": "g"},
+        {"name": "dried oregano", "ingredient": "Oregano", "quantity": "1.5", "unit": "tsp"},
+        {"name": "tomato paste", "ingredient": "Tomato paste", "quantity": "3", "unit": "tbsp"},
+        {"name": "green olives", "ingredient": "Olive", "quantity": "60", "unit": "g", "note": "pitted and sliced"},
+        {"name": "raisins", "ingredient": "Raisin", "quantity": "40", "unit": "g"},
+        {"name": "mozzarella or mild cheddar", "ingredient": "Cheese", "quantity": "250", "unit": "g", "note": "grated"}
+      ],
+      "steps": [
+        {"instruction": "Cut the plantains in half, skin on, and boil them with 1 teaspoon of the salt until very soft.", "duration_seconds": 1200},
+        {"instruction": "Heat the olive oil in a wide pan and soften the onion and bell pepper. Add the garlic for 1 minute.", "duration_seconds": 360},
+        {"instruction": "Add the beef and break it up over high heat until no pink is left and it reaches 71 °C in the center of the thickest crumbs. Stir in the oregano and the other teaspoon of salt.", "duration_seconds": 480},
+        {"instruction": "Add the tomato paste, olives, raisins and 150 ml of water. Simmer until thick, with no loose liquid.", "duration_seconds": 600},
+        {"instruction": "Drain and peel the plantains and mash them with the butter until smooth. Heat the oven to 180 °C and butter a dish of 20 by 30 cm."},
+        {"instruction": "Spread half of the plantain in the dish. Cover it with the beef and half of the cheese, then the rest of the plantain and the rest of the cheese."},
+        {"instruction": "Bake until the cheese bubbles and browns. Let it rest for 10 minutes before you cut it.", "duration_seconds": 1800}
+      ]
+    }
+  ]
+}

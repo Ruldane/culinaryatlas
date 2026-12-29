@@ -1,0 +1,138 @@
+{
+  "country": "BY",
+  "imports": [],
+  "recipes": [
+    {
+      "title": "Draniki, potato pancakes with sour cream",
+      "wikipedia": "Draniki",
+      "description": "Crisp pancakes of finely grated potato and onion, eaten hot with cold sour cream. Work fast, because grated potato turns grey.",
+      "servings": 4,
+      "prep_minutes": 20,
+      "cook_minutes": 25,
+      "total_minutes": 45,
+      "difficulty": "easy",
+      "countries": ["BY", "UA", "RU", "LT", "PL"],
+      "terms": [{"kind": "specialty", "name": "Fritter"}],
+      "ingredients": [
+        {"name": "floury potatoes", "ingredient": "Potato", "quantity": "1", "unit": "kg"},
+        {"name": "onion", "ingredient": "Onion", "quantity": "1"},
+        {"name": "egg", "ingredient": "Egg", "quantity": "1"},
+        {"name": "plain flour", "ingredient": "Wheat flour", "quantity": "2", "unit": "tbsp"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1", "unit": "tsp"},
+        {"name": "black pepper", "ingredient": "Black pepper", "quantity": "0.5", "unit": "tsp"},
+        {"name": "sunflower oil", "ingredient": "Sunflower oil", "quantity": "100", "unit": "ml", "note": "for frying"},
+        {"name": "sour cream", "ingredient": "Sour cream", "quantity": "200", "unit": "g", "note": "to serve"}
+      ],
+      "steps": [
+        {"instruction": "Grate the potatoes and onion together on the fine side of a grater. The onion slows the browning of the potato."},
+        {"instruction": "Tip the mixture into a sieve for 3 minutes and press out the loose liquid."},
+        {"instruction": "Stir in the egg, flour, salt and black pepper."},
+        {"instruction": "Heat a layer of sunflower oil in a heavy pan until a drop of batter sizzles."},
+        {"instruction": "Drop in tablespoons of batter and flatten them to 1 cm. Fry for 3 to 4 minutes on each side, until deep golden and soft inside."},
+        {"instruction": "Drain on paper, add more oil between batches, and serve at once with the sour cream."}
+      ]
+    },
+    {
+      "title": "Machanka, pork gravy for dipping pancakes",
+      "wikipedia": "Belarusian cuisine", "pictured": false,
+      "description": "Pork ribs and sausage in a thick, creamy gravy, with folded pancakes to dip in it. The gravy should coat a spoon.",
+      "servings": 4,
+      "prep_minutes": 25,
+      "cook_minutes": 100,
+      "total_minutes": 125,
+      "difficulty": "medium",
+      "countries": ["BY"],
+      "terms": [{"kind": "specialty", "name": "Stew"}, {"kind": "specialty", "name": "Sauce"}],
+      "ingredients": [
+        {"name": "pork ribs", "ingredient": "Pork", "quantity": "600", "unit": "g", "note": "cut between the bones", "section": "For the gravy"},
+        {"name": "smoked pork sausage", "ingredient": "Sausage", "quantity": "200", "unit": "g", "note": "sliced", "section": "For the gravy"},
+        {"name": "onions", "ingredient": "Onion", "quantity": "2", "note": "sliced", "section": "For the gravy"},
+        {"name": "bay leaves", "ingredient": "Bay leaf", "quantity": "2", "section": "For the gravy"},
+        {"name": "water", "ingredient": "Water", "quantity": "700", "unit": "ml", "section": "For the gravy"},
+        {"name": "flour for the gravy", "ingredient": "Wheat flour", "quantity": "40", "unit": "g", "section": "For the gravy"},
+        {"name": "sour cream", "ingredient": "Sour cream", "quantity": "150", "unit": "g", "section": "For the gravy"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "2", "unit": "clove", "note": "crushed", "section": "For the gravy"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1", "unit": "tsp", "section": "For the gravy"},
+        {"name": "black pepper", "ingredient": "Black pepper", "quantity": "0.5", "unit": "tsp", "section": "For the gravy"},
+        {"name": "plain flour", "ingredient": "Wheat flour", "quantity": "200", "unit": "g", "section": "For the pancakes"},
+        {"name": "eggs", "ingredient": "Egg", "quantity": "2", "section": "For the pancakes"},
+        {"name": "milk", "ingredient": "Milk", "quantity": "450", "unit": "ml", "section": "For the pancakes"},
+        {"name": "sunflower oil", "ingredient": "Sunflower oil", "quantity": "3", "unit": "tbsp", "section": "For the pancakes"}
+      ],
+      "steps": [
+        {"instruction": "Season the ribs with the salt and black pepper. Brown them in a heavy pot with 1 tablespoon of the sunflower oil."},
+        {"instruction": "Add the onions and cook until golden. Pour in the water, add the bay leaves, cover and simmer until the meat is tender.", "duration_seconds": 4200},
+        {"instruction": "Whisk the plain flour, eggs, milk and 1 tablespoon of the sunflower oil to a smooth batter and let it rest while the ribs cook."},
+        {"instruction": "Fry 8 thin pancakes in a lightly oiled pan, about 1 minute on each side. Fold them in quarters and keep them warm."},
+        {"instruction": "Add the sausage to the pot and simmer until it reaches 71 °C in the center.", "duration_seconds": 600},
+        {"instruction": "Whisk the flour for the gravy with the sour cream and a ladle of the hot broth. Stir it into the pot with the garlic."},
+        {"instruction": "Simmer gently, stirring, until the gravy is thick. Remove the bay leaves and serve in bowls with the pancakes for dipping.", "duration_seconds": 300}
+      ]
+    },
+    {
+      "title": "Kalduny, small dumplings with beef and marjoram",
+      "wikipedia": "Kalduny",
+      "description": "Thin boiled dumplings with a juicy beef and onion filling scented with marjoram, tossed in butter. Seal the edges well, to keep the juice inside.",
+      "servings": 4,
+      "prep_minutes": 60,
+      "cook_minutes": 15,
+      "total_minutes": 105,
+      "difficulty": "medium",
+      "countries": ["BY", "LT", "PL"],
+      "terms": [{"kind": "specialty", "name": "Dumpling"}],
+      "ingredients": [
+        {"name": "plain flour", "ingredient": "Wheat flour", "quantity": "350", "unit": "g", "section": "For the dough"},
+        {"name": "egg", "ingredient": "Egg", "quantity": "1", "section": "For the dough"},
+        {"name": "warm water", "ingredient": "Water", "quantity": "150", "unit": "ml", "section": "For the dough"},
+        {"name": "salt for the dough", "ingredient": "Salt", "quantity": "0.5", "unit": "tsp", "section": "For the dough"},
+        {"name": "ground beef", "ingredient": "Beef", "quantity": "350", "unit": "g", "note": "about 20 percent fat", "section": "For the filling"},
+        {"name": "onion", "ingredient": "Onion", "quantity": "1", "note": "finely grated", "section": "For the filling"},
+        {"name": "dried marjoram", "ingredient": "Marjoram", "quantity": "1", "unit": "tsp", "section": "For the filling"},
+        {"name": "cold water", "ingredient": "Water", "quantity": "3", "unit": "tbsp", "section": "For the filling"},
+        {"name": "salt for the filling", "ingredient": "Salt", "quantity": "1", "unit": "tsp", "section": "For the filling"},
+        {"name": "black pepper", "ingredient": "Black pepper", "quantity": "0.5", "unit": "tsp", "section": "For the filling"},
+        {"name": "butter", "ingredient": "Butter", "quantity": "50", "unit": "g", "section": "To serve"},
+        {"name": "sour cream", "ingredient": "Sour cream", "quantity": "150", "unit": "g", "section": "To serve"}
+      ],
+      "steps": [
+        {"instruction": "Mix the flour, egg, warm water and the salt for the dough. Knead for 8 minutes to a smooth dough, cover and let it rest.", "duration_seconds": 1800},
+        {"instruction": "Mix the ground beef with the onion, marjoram, cold water, salt and black pepper until sticky."},
+        {"instruction": "Roll out the dough to 2 mm and cut circles of 6 cm."},
+        {"instruction": "Put a teaspoon of filling on each circle, fold it in half and pinch the edge firmly."},
+        {"instruction": "Boil the dumplings in batches in salted water. When they float, cook them for 5 more minutes, until the filling reaches 71 °C in the center."},
+        {"instruction": "Melt the butter in a wide pan, toss the drained dumplings in it and serve with the sour cream."}
+      ]
+    },
+    {
+      "title": "Syrniki, curd cheese pancakes",
+      "wikipedia": "Syrniki",
+      "description": "Thick little pancakes of fresh curd cheese, golden outside and creamy inside, for breakfast. Dry cheese is the secret: wet cheese needs too much flour.",
+      "servings": 4,
+      "prep_minutes": 15,
+      "cook_minutes": 15,
+      "total_minutes": 30,
+      "difficulty": "easy",
+      "countries": ["BY", "RU", "UA", "LV", "LT"],
+      "terms": [{"kind": "specialty", "name": "Dessert"}, {"kind": "specialty", "name": "Fritter"}],
+      "ingredients": [
+        {"name": "tvorog", "ingredient": "Tvorog", "quantity": "500", "unit": "g", "note": "or dry farmer cheese, or quark drained overnight in the fridge"},
+        {"name": "egg", "ingredient": "Egg", "quantity": "1"},
+        {"name": "sugar", "ingredient": "Sugar", "quantity": "3", "unit": "tbsp"},
+        {"name": "plain flour", "ingredient": "Wheat flour", "quantity": "70", "unit": "g"},
+        {"name": "flour for coating", "ingredient": "Wheat flour", "quantity": "50", "unit": "g"},
+        {"name": "salt", "ingredient": "Salt", "text": "A pinch of salt"},
+        {"name": "sunflower oil", "ingredient": "Sunflower oil", "quantity": "3", "unit": "tbsp", "note": "for frying"},
+        {"name": "sour cream", "ingredient": "Sour cream", "quantity": "150", "unit": "g", "note": "to serve"},
+        {"name": "berry jam", "ingredient": "Jam", "quantity": "100", "unit": "g", "note": "to serve"}
+      ],
+      "steps": [
+        {"instruction": "Press the tvorog through a sieve or mash it with a fork until there are no lumps."},
+        {"instruction": "Stir in the egg, sugar and salt, then the plain flour, until you have a soft dough that you can shape."},
+        {"instruction": "With floured hands, form 12 balls, flatten them to 2 cm and turn them in the flour for coating."},
+        {"instruction": "Heat the sunflower oil in a pan over medium-low heat."},
+        {"instruction": "Fry the pancakes for 4 to 5 minutes on each side, covered for the first side, until golden and hot in the middle."},
+        {"instruction": "Serve warm with the sour cream and berry jam."}
+      ]
+    }
+  ]
+}

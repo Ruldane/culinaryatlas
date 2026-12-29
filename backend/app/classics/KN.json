@@ -1,0 +1,104 @@
+{
+  "country": "KN",
+  "imports": [],
+  "recipes": [
+    {
+      "title": "Stewed saltfish with coconut dumplings",
+      "wikipedia": "Culture of Saint Kitts and Nevis",
+      "pictured": false,
+      "description": "The national dish of Saint Kitts and Nevis: flaked salt cod in tomato and pepper sauce, with firm coconut dumplings and spicy fried plantains. The dumplings are there to catch the sauce.",
+      "servings": 4, "prep_minutes": 40, "cook_minutes": 45, "total_minutes": 565,
+      "difficulty": "medium",
+      "countries": ["KN"],
+      "terms": [{"kind": "specialty", "name": "Stew"}],
+      "ingredients": [
+        {"name": "boneless salt cod", "ingredient": "Salt cod", "quantity": "450", "unit": "g", "section": "For the saltfish"},
+        {"name": "vegetable oil", "ingredient": "Vegetable oil", "quantity": "3", "unit": "tbsp", "section": "For the saltfish"},
+        {"name": "onion", "ingredient": "Onion", "quantity": "1", "note": "diced", "section": "For the saltfish"},
+        {"name": "bell peppers", "ingredient": "Bell pepper", "quantity": "2", "note": "diced", "section": "For the saltfish"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "4", "unit": "clove", "note": "minced", "section": "For the saltfish"},
+        {"name": "spring onions", "ingredient": "Spring onion", "quantity": "4", "note": "sliced", "section": "For the saltfish"},
+        {"name": "tomatoes", "ingredient": "Tomato", "quantity": "500", "unit": "g", "note": "chopped", "section": "For the saltfish"},
+        {"name": "butter", "ingredient": "Butter", "quantity": "20", "unit": "g", "section": "For the saltfish"},
+        {"name": "flat-leaf parsley", "ingredient": "Parsley", "quantity": "3", "unit": "tbsp", "note": "chopped", "section": "For the saltfish"},
+        {"name": "plain flour", "ingredient": "Flour", "quantity": "250", "unit": "g", "section": "For the dumplings"},
+        {"name": "grated coconut", "ingredient": "Coconut", "quantity": "80", "unit": "g", "note": "fresh, or dried and moistened", "section": "For the dumplings"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "0.5", "unit": "tsp", "section": "For the dumplings"},
+        {"name": "butter", "ingredient": "Butter", "quantity": "20", "unit": "g", "section": "For the dumplings"},
+        {"name": "water", "ingredient": "Water", "quantity": "130", "unit": "ml", "section": "For the dumplings"},
+        {"name": "ripe plantains", "ingredient": "Plantain", "quantity": "2", "note": "in 2 cm cubes", "section": "For the plantains"},
+        {"name": "fresh ginger", "ingredient": "Ginger", "quantity": "1", "unit": "tbsp", "note": "grated", "section": "For the plantains"},
+        {"name": "Scotch bonnet chili", "ingredient": "Scotch bonnet chili", "quantity": "0.5", "note": "seeded and minced", "section": "For the plantains"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "0.25", "unit": "tsp", "section": "For the plantains"},
+        {"name": "vegetable oil", "ingredient": "Vegetable oil", "quantity": "5", "unit": "tbsp", "section": "For the plantains"}
+      ],
+      "steps": [
+        {"instruction": "Soak the salt cod in cold water in the fridge overnight, and change the water twice.", "duration_seconds": 28800},
+        {"instruction": "Simmer the cod in fresh water until it flakes. Drain it, remove any bones, and break it up.", "duration_seconds": 900},
+        {"instruction": "For the dumplings, mix the flour, coconut and half a teaspoon of salt and rub in 20 g of butter. Add the water, knead for 3 minutes, and shape 12 short fingers.", "duration_seconds": 180},
+        {"instruction": "Boil the dumplings in salted water until they float and are firm all through. Drain them.", "duration_seconds": 900},
+        {"instruction": "Heat 3 tablespoons of oil and soften the onion, bell peppers and garlic. Add the spring onions and tomatoes and simmer until saucy.", "duration_seconds": 900},
+        {"instruction": "Stir in the cod, 20 g of butter and the parsley and cook gently for 5 minutes.", "duration_seconds": 300},
+        {"instruction": "Toss the plantains with the ginger, chili and a quarter teaspoon of salt. Fry them in 5 tablespoons of hot oil until brown on all sides.", "duration_seconds": 360},
+        {"instruction": "Serve the saltfish with the dumplings and plantains."}
+      ]
+    },
+    {
+      "title": "Sugar cake",
+      "wikipedia": "Sugar cake",
+      "description": "Small mounds of coconut set in ginger sugar, sold in white and pink at school gates and fairs. The mixture turns from wet to dry in seconds at the end, so have the tray ready.",
+      "servings": 16, "prep_minutes": 10, "cook_minutes": 25, "total_minutes": 65,
+      "difficulty": "medium",
+      "countries": ["KN", "BB", "TT", "GY"],
+      "terms": [{"kind": "specialty", "name": "Dessert"}],
+      "ingredients": [
+        {"name": "grated coconut", "ingredient": "Coconut", "quantity": "300", "unit": "g", "note": "fresh or frozen"},
+        {"name": "white sugar", "ingredient": "Sugar", "quantity": "400", "unit": "g"},
+        {"name": "water", "ingredient": "Water", "quantity": "150", "unit": "ml"},
+        {"name": "fresh ginger", "ingredient": "Ginger", "quantity": "1", "unit": "tsp", "note": "finely grated"},
+        {"name": "cinnamon stick", "ingredient": "Cinnamon", "quantity": "1"},
+        {"name": "salt", "ingredient": "Salt", "text": "1 pinch of salt"},
+        {"name": "vanilla extract", "ingredient": "Vanilla", "quantity": "1", "unit": "tsp"},
+        {"name": "pink food coloring", "ingredient": "Food coloring", "text": "1 or 2 drops of pink food coloring, if you like"}
+      ],
+      "steps": [
+        {"instruction": "Line a tray with baking paper. Have two spoons ready."},
+        {"instruction": "Stir the sugar and water in a heavy pan over medium heat until the sugar dissolves. Add the ginger and cinnamon stick and boil until the syrup spins a thread from the spoon, 110 °C.", "duration_seconds": 480},
+        {"instruction": "Add the coconut and salt. Cook, stirring all the time, until the syrup thickens and the mixture leaves the side of the pan.", "duration_seconds": 720},
+        {"instruction": "Take the pan off the heat and remove the cinnamon stick. Stir in the vanilla and beat with a wooden spoon until it looks cloudy. Color half of it with the food coloring."},
+        {"instruction": "Drop 16 spoonfuls on the tray at once. If the mixture hardens in the pan, warm it with a spoon of water. The sugar burns skin, so do not touch it."},
+        {"instruction": "Let the cakes set until dry on the outside.", "duration_seconds": 1800}
+      ]
+    },
+    {
+      "title": "Tannia fritters",
+      "wikipedia": "Xanthosoma sagittifolium",
+      "pictured": false,
+      "description": "Crisp, nutty fritters of grated tannia root with spring onion and chili, a Nevis snack or side dish. The grated root holds together by itself. Taro is the easiest replacement.",
+      "servings": 4, "prep_minutes": 25, "cook_minutes": 20, "total_minutes": 45,
+      "difficulty": "easy",
+      "countries": ["KN", "DM", "AG"],
+      "terms": [{"kind": "specialty", "name": "Fritter"}],
+      "ingredients": [
+        {"name": "tannia roots", "ingredient": "Tannia", "quantity": "600", "unit": "g", "note": "or taro"},
+        {"name": "spring onions", "ingredient": "Spring onion", "quantity": "4", "note": "finely chopped"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "2", "unit": "clove", "note": "crushed"},
+        {"name": "flat-leaf parsley", "ingredient": "Parsley", "quantity": "3", "unit": "tbsp", "note": "chopped"},
+        {"name": "Scotch bonnet chili", "ingredient": "Scotch bonnet chili", "quantity": "0.5", "note": "seeded and minced"},
+        {"name": "egg", "ingredient": "Egg", "quantity": "1"},
+        {"name": "plain flour", "ingredient": "Flour", "quantity": "3", "unit": "tbsp"},
+        {"name": "baking powder", "ingredient": "Baking powder", "quantity": "0.5", "unit": "tsp"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1", "unit": "tsp"},
+        {"name": "vegetable oil", "ingredient": "Vegetable oil", "quantity": "500", "unit": "ml", "note": "for frying"}
+      ],
+      "steps": [
+        {"instruction": "Put on gloves, because the raw root makes skin itch. Peel the tannia thickly, wash it, and grate it on the fine side of the grater."},
+        {"instruction": "Mix it with the spring onions, garlic, parsley, chili, egg, flour, baking powder and salt. Beat for a minute until sticky."},
+        {"instruction": "Heat the oil in a deep pan to 170 °C."},
+        {"instruction": "Slide in tablespoons of the mixture, a few at a time. Fry slowly, turning them, until deep brown and cooked to the center.", "duration_seconds": 420},
+        {"instruction": "Break one open: it must be dry and soft, never glassy. Half-cooked tannia stings the throat, so fry longer if you are not sure."},
+        {"instruction": "Drain on kitchen paper and serve hot."}
+      ]
+    }
+  ]
+}

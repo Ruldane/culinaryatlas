@@ -1,0 +1,115 @@
+{
+  "country": "SR",
+  "imports": [],
+  "recipes": [
+    {
+      "title": "Pom, baked pomtajer root with chicken",
+      "wikipedia": "Pom (dish)",
+      "description": "The festive bake of Suriname: grated pomtajer root with citrus around a rich chicken filling. No birthday without pom, people say, and the next day it goes cold into a bread roll.",
+      "servings": 8, "prep_minutes": 45, "cook_minutes": 150, "total_minutes": 210,
+      "difficulty": "medium",
+      "countries": ["SR"],
+      "terms": [{"kind": "specialty", "name": "Pie"}],
+      "ingredients": [
+        {"name": "boneless chicken thighs", "ingredient": "Chicken", "quantity": "1", "unit": "kg", "note": "in 3 cm pieces"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "2", "unit": "tsp"},
+        {"name": "black pepper", "ingredient": "Black pepper", "quantity": "0.5", "unit": "tsp"},
+        {"name": "butter", "ingredient": "Butter", "quantity": "120", "unit": "g"},
+        {"name": "onions", "ingredient": "Onion", "quantity": "2", "note": "chopped"},
+        {"name": "tomatoes", "ingredient": "Tomato", "quantity": "4", "note": "chopped"},
+        {"name": "tomato paste", "ingredient": "Tomato paste", "quantity": "2", "unit": "tbsp"},
+        {"name": "ground nutmeg", "ingredient": "Nutmeg", "quantity": "0.5", "unit": "tsp"},
+        {"name": "chicken stock", "ingredient": "Chicken stock", "quantity": "300", "unit": "ml"},
+        {"name": "celery leaves", "ingredient": "Celery", "quantity": "4", "unit": "tbsp", "note": "chopped"},
+        {"name": "grated pomtajer", "ingredient": "Yautia", "quantity": "1", "unit": "kg", "note": "sold frozen, thawed; or malanga (yautia), peeled with gloves and grated"},
+        {"name": "orange juice", "ingredient": "Orange", "quantity": "200", "unit": "ml"},
+        {"name": "lemon juice", "ingredient": "Lemon", "quantity": "3", "unit": "tbsp"},
+        {"name": "piccalilli", "ingredient": "Piccalilli", "quantity": "3", "unit": "tbsp"},
+        {"name": "sugar", "ingredient": "Sugar", "quantity": "2", "unit": "tbsp"}
+      ],
+      "steps": [
+        {"instruction": "Season the chicken with half of the salt and the pepper. Brown it in half of the butter, then take it out.", "duration_seconds": 600},
+        {"instruction": "Soften the onions in the same pan. Add the tomatoes, tomato paste, nutmeg and stock, return the chicken and simmer until it reads 74 °C in the center. Stir in the celery leaves.", "duration_seconds": 1500},
+        {"instruction": "Pour off and keep about 250 ml of the sauce. The filling should be moist but not swimming."},
+        {"instruction": "Heat the oven to 180 °C. Mix the grated pomtajer with the orange juice, lemon juice, piccalilli, sugar, the kept sauce and the rest of the salt. Never taste it before it is baked, because the root irritates the mouth when it is uncooked."},
+        {"instruction": "Butter a dish of 30 by 20 cm. Spread half of the pomtajer in it, then the chicken, then the rest of the pomtajer. Dot with the rest of the butter."},
+        {"instruction": "Cover with foil and bake.", "duration_seconds": 3600},
+        {"instruction": "Uncover and bake until the top is dark golden brown and the root is soft, with no pale or grainy part in the middle.", "duration_seconds": 2700},
+        {"instruction": "Let it stand before you cut it. Serve it warm, or cold in a roll.", "duration_seconds": 900}
+      ]
+    },
+    {
+      "title": "Bruine bonen met rijst, brown beans with rice",
+      "wikipedia": "Culture of Suriname",
+      "pictured": false,
+      "description": "Brown beans stewed with chicken, smoked sausage, tomato and allspice until the sauce is thick, for any day of the week. A whole Madame Jeanette pepper gives scent, not fire, if it stays closed.",
+      "servings": 6, "prep_minutes": 25, "cook_minutes": 110, "total_minutes": 640,
+      "difficulty": "easy",
+      "countries": ["SR"],
+      "terms": [{"kind": "specialty", "name": "Stew"}],
+      "ingredients": [
+        {"name": "dried brown beans", "ingredient": "Brown bean", "quantity": "400", "unit": "g", "note": "or borlotti or red kidney beans"},
+        {"name": "boneless chicken thighs", "ingredient": "Chicken", "quantity": "600", "unit": "g", "note": "in pieces"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1.5", "unit": "tsp"},
+        {"name": "vegetable oil", "ingredient": "Vegetable oil", "quantity": "3", "unit": "tbsp"},
+        {"name": "onions", "ingredient": "Onion", "quantity": "2", "note": "chopped"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "4", "unit": "clove", "note": "chopped"},
+        {"name": "tomato paste", "ingredient": "Tomato paste", "quantity": "2", "unit": "tbsp"},
+        {"name": "tomatoes", "ingredient": "Tomato", "quantity": "3", "note": "chopped"},
+        {"name": "smoked sausage", "ingredient": "Sausage", "quantity": "250", "unit": "g", "note": "sliced"},
+        {"name": "allspice berries", "ingredient": "Allspice", "quantity": "6"},
+        {"name": "bay leaves", "ingredient": "Bay leaf", "quantity": "2"},
+        {"name": "brown sugar", "ingredient": "Sugar", "quantity": "1", "unit": "tbsp"},
+        {"name": "Madame Jeanette pepper", "ingredient": "Chile pepper", "quantity": "1", "note": "whole, or a habanero"},
+        {"name": "celery leaves", "ingredient": "Celery", "quantity": "4", "unit": "tbsp", "note": "chopped"},
+        {"name": "long-grain rice", "ingredient": "Rice", "quantity": "400", "unit": "g"}
+      ],
+      "steps": [
+        {"instruction": "Soak the beans in plenty of cold water overnight, then drain them.", "duration_seconds": 28800},
+        {"instruction": "Cover the beans with 1.8 liters of fresh water and boil them hard for 10 minutes. Then simmer until soft. Keep the water.", "duration_seconds": 4200},
+        {"instruction": "Meanwhile, rub the chicken with the salt and brown it in the vegetable oil. Add the onions and garlic and cook until golden.", "duration_seconds": 900},
+        {"instruction": "Stir in the tomato paste and tomatoes and cook until the oil shows at the edge. Add the sausage, allspice, bay leaves and brown sugar.", "duration_seconds": 480},
+        {"instruction": "Tip in the beans with enough of their water to cover everything. Lay the whole pepper on top and simmer without a lid until thick. The chicken must read 74 °C in the center and the sausage 71 °C in the center.", "duration_seconds": 1800},
+        {"instruction": "Cook the rice in salted water until tender.", "duration_seconds": 1080},
+        {"instruction": "Crush some of the beans against the pot, take out the pepper, allspice and bay leaves, and stir in the celery leaves. Serve over the rice."}
+      ]
+    },
+    {
+      "title": "Fiadu, rolled raisin and almond cake",
+      "wikipedia": "Culture of Suriname",
+      "pictured": false,
+      "description": "A buttery yeast cake for birthdays, made of dough spirals full of raisins, almonds, cinnamon and candied peel. Pack the rolls close together, so that they rise up and not out.",
+      "servings": 12, "prep_minutes": 45, "cook_minutes": 45, "total_minutes": 245,
+      "difficulty": "medium",
+      "countries": ["SR"],
+      "terms": [{"kind": "specialty", "name": "Dessert"}, {"kind": "specialty", "name": "Bread"}],
+      "ingredients": [
+        {"name": "raisins", "ingredient": "Raisin", "quantity": "200", "unit": "g", "section": "For the filling"},
+        {"name": "candied citrus peel", "ingredient": "Candied peel", "quantity": "75", "unit": "g", "note": "finely chopped", "section": "For the filling"},
+        {"name": "dark rum", "ingredient": "Rum", "quantity": "4", "unit": "tbsp", "note": "or orange juice", "section": "For the filling"},
+        {"name": "soft butter", "ingredient": "Butter", "quantity": "75", "unit": "g", "section": "For the filling"},
+        {"name": "brown sugar", "ingredient": "Sugar", "quantity": "100", "unit": "g", "section": "For the filling"},
+        {"name": "ground cinnamon", "ingredient": "Cinnamon", "quantity": "1", "unit": "tbsp", "section": "For the filling"},
+        {"name": "blanched almonds", "ingredient": "Almond", "quantity": "100", "unit": "g", "note": "chopped", "section": "For the filling"},
+        {"name": "wheat flour", "ingredient": "Flour", "quantity": "500", "unit": "g", "section": "For the dough"},
+        {"name": "instant yeast", "ingredient": "Yeast", "quantity": "7", "unit": "g", "section": "For the dough"},
+        {"name": "sugar", "ingredient": "Sugar", "quantity": "60", "unit": "g", "section": "For the dough"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1", "unit": "tsp", "section": "For the dough"},
+        {"name": "warm milk", "ingredient": "Milk", "quantity": "200", "unit": "ml", "section": "For the dough"},
+        {"name": "eggs", "ingredient": "Egg", "quantity": "2", "section": "For the dough"},
+        {"name": "soft butter", "ingredient": "Butter", "quantity": "100", "unit": "g", "section": "For the dough"},
+        {"name": "butter", "ingredient": "Butter", "quantity": "25", "unit": "g", "note": "melted", "section": "For the glaze"}
+      ],
+      "steps": [
+        {"instruction": "Mix the raisins and candied peel with the rum and let them soak while you make the dough."},
+        {"instruction": "Mix the flour, yeast, sugar and salt. Add the warm milk, eggs and soft butter and knead for 10 minutes, until the dough is smooth and comes away from the bowl.", "duration_seconds": 600},
+        {"instruction": "Cover the dough and leave it in a warm place until doubled.", "duration_seconds": 4500},
+        {"instruction": "Drain the raisins and peel and keep the rum. Butter a 24 cm cake tin."},
+        {"instruction": "Roll out the dough to a rectangle of 50 by 40 cm. Spread it with the butter for the filling and scatter the brown sugar, cinnamon, almonds, raisins and peel over it."},
+        {"instruction": "Roll it up from the long side and cut it into 12 pieces. Stand them in the tin, cut side up and close together, and let them rise until puffy.", "duration_seconds": 2400},
+        {"instruction": "Bake at 180 °C until deep golden and hollow when you tap the bottom. Cover with foil if the raisins get too dark.", "duration_seconds": 2400},
+        {"instruction": "Brush the hot cake with the melted butter and the kept rum. Cool it in the tin, then pull the rolls apart or cut the cake into wedges.", "duration_seconds": 2400}
+      ]
+    }
+  ]
+}

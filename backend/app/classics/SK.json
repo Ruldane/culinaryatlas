@@ -1,0 +1,130 @@
+{
+  "country": "SK",
+  "imports": [],
+  "recipes": [
+    {
+      "title": "Bryndzové halušky, potato dumplings with sheep cheese",
+      "wikipedia": "Bryndzové halušky",
+      "description": "Small rough potato dumplings in a creamy coat of bryndza, with crisp bacon and its fat. Mix the cheese in off the heat, or it turns grainy.",
+      "servings": 4,
+      "prep_minutes": 25,
+      "cook_minutes": 25,
+      "total_minutes": 50,
+      "difficulty": "easy",
+      "countries": ["SK"],
+      "terms": [{"kind": "specialty", "name": "Dumpling"}],
+      "ingredients": [
+        {"name": "floury potatoes", "ingredient": "Potato", "quantity": "800", "unit": "g"},
+        {"name": "plain flour", "ingredient": "Wheat flour", "quantity": "300", "unit": "g"},
+        {"name": "egg", "ingredient": "Egg", "quantity": "1"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1", "unit": "tsp"},
+        {"name": "bryndza", "ingredient": "Bryndza", "quantity": "250", "unit": "g", "note": "or feta blended with a few spoons of sour cream"},
+        {"name": "smoked bacon", "ingredient": "Bacon", "quantity": "200", "unit": "g", "note": "diced"},
+        {"name": "chives", "ingredient": "Chives", "quantity": "2", "unit": "tbsp", "note": "chopped"}
+      ],
+      "steps": [
+        {"instruction": "Peel the potatoes, grate them very finely and pour off the loose liquid."},
+        {"instruction": "Stir in the flour, egg and salt to a thick, sticky batter that falls slowly from the spoon."},
+        {"instruction": "Fry the bacon in a dry pan until crisp and keep the fat.", "duration_seconds": 600},
+        {"instruction": "Bring a large pot of salted water to a boil. Press the batter through a spaetzle maker, or scrape small bits from a wet board into the water."},
+        {"instruction": "Cook until all the dumplings have floated for 2 minutes. Keep a cup of the cooking water.", "duration_seconds": 300},
+        {"instruction": "Mix the bryndza with a few spoons of the hot cooking water in a large warm bowl until creamy."},
+        {"instruction": "Lift the dumplings into the bowl and toss. Serve at once with the bacon, its fat and the chives."}
+      ]
+    },
+    {
+      "title": "Kapustnica, Christmas sauerkraut soup",
+      "wikipedia": "Slovak cuisine", "pictured": false,
+      "description": "A red, smoky and sour soup with pork, sausage, dried mushrooms and prunes. Every family has its own, and all of them get better the next day.",
+      "servings": 6,
+      "prep_minutes": 25,
+      "cook_minutes": 115,
+      "total_minutes": 140,
+      "difficulty": "easy",
+      "countries": ["SK", "CZ"],
+      "terms": [{"kind": "specialty", "name": "Soup"}],
+      "ingredients": [
+        {"name": "sauerkraut", "ingredient": "Sauerkraut", "quantity": "700", "unit": "g", "note": "chopped, with its liquid"},
+        {"name": "pork shoulder", "ingredient": "Pork", "quantity": "500", "unit": "g", "note": "in 2 cm cubes"},
+        {"name": "smoked sausage", "ingredient": "Sausage", "quantity": "250", "unit": "g", "note": "sliced"},
+        {"name": "dried porcini mushrooms", "ingredient": "Porcini", "quantity": "20", "unit": "g", "note": "bought dried"},
+        {"name": "prunes", "ingredient": "Prune", "quantity": "80", "unit": "g", "note": "pitted"},
+        {"name": "onions", "ingredient": "Onion", "quantity": "2", "note": "chopped"},
+        {"name": "lard", "ingredient": "Lard", "quantity": "2", "unit": "tbsp", "note": "or oil"},
+        {"name": "sweet paprika", "ingredient": "Paprika", "quantity": "2", "unit": "tsp"},
+        {"name": "water", "ingredient": "Water", "quantity": "2", "unit": "l"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "3", "unit": "clove", "note": "crushed"},
+        {"name": "bay leaves", "ingredient": "Bay leaf", "quantity": "2"},
+        {"name": "allspice berries", "ingredient": "Allspice", "quantity": "4"},
+        {"name": "caraway seeds", "ingredient": "Caraway", "quantity": "1", "unit": "tsp"},
+        {"name": "sour cream", "ingredient": "Sour cream", "quantity": "150", "unit": "g", "note": "to serve"},
+        {"name": "salt", "ingredient": "Salt", "text": "Salt, to taste"}
+      ],
+      "steps": [
+        {"instruction": "Soak the porcini in a cup of hot water, chop them and strain the water.", "duration_seconds": 1200},
+        {"instruction": "Cook the onions in the lard until golden. Take the pot off the heat and stir in the paprika."},
+        {"instruction": "Add the pork and stir over the heat until it is no longer pink outside."},
+        {"instruction": "Add the water, sauerkraut, porcini with their water, bay leaves, allspice and caraway seeds. Simmer until the pork is tender.", "duration_seconds": 4500},
+        {"instruction": "Add the sausage, prunes and garlic and simmer until the sausage is at least 71 °C in the center.", "duration_seconds": 1200},
+        {"instruction": "Taste. Add salt, or sauerkraut liquid if you want it more sour. Remove the bay leaves."},
+        {"instruction": "Serve with a spoon of sour cream and rye bread."}
+      ]
+    },
+    {
+      "title": "Lokše, thin potato flatbreads",
+      "wikipedia": "Lokše",
+      "description": "Soft, thin flatbreads of potato dough, baked in a dry pan and brushed with butter or goose fat. Roll them up with cabbage, or with poppy seeds and sugar.",
+      "servings": 4,
+      "prep_minutes": 35,
+      "cook_minutes": 40,
+      "total_minutes": 75,
+      "difficulty": "easy",
+      "countries": ["SK", "CZ"],
+      "terms": [{"kind": "specialty", "name": "Bread"}],
+      "ingredients": [
+        {"name": "floury potatoes", "ingredient": "Potato", "quantity": "1", "unit": "kg", "note": "cooked in their skins the day before if possible"},
+        {"name": "plain flour", "ingredient": "Wheat flour", "quantity": "300", "unit": "g", "note": "plus more for rolling"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1.5", "unit": "tsp"},
+        {"name": "butter", "ingredient": "Butter", "quantity": "100", "unit": "g", "note": "melted, or goose fat"}
+      ],
+      "steps": [
+        {"instruction": "Boil the potatoes in their skins until soft. Peel them while warm and let them cool completely.", "duration_seconds": 1800},
+        {"instruction": "Grate the potatoes finely or press them through a ricer. Add the salt and flour and knead quickly to a soft dough."},
+        {"instruction": "Divide the dough into 12 pieces. Work at once, because the dough gets wet when it waits."},
+        {"instruction": "Roll each piece on a floured surface to a 2 mm thin circle of about 20 cm. Brush off the loose flour."},
+        {"instruction": "Bake in a hot, dry pan for 1 to 2 minutes on each side, until brown spots appear."},
+        {"instruction": "Brush each flatbread with the melted butter, stack them and cover with a cloth, so that they stay soft."}
+      ]
+    },
+    {
+      "title": "Šúľance s makom, potato rolls with poppy seeds",
+      "wikipedia": "Šúľance",
+      "description": "Finger-long rolls of potato dough, boiled and tossed in butter, ground poppy seeds and sugar. A sweet main dish for children, and for Fridays.",
+      "servings": 4,
+      "prep_minutes": 35,
+      "cook_minutes": 35,
+      "total_minutes": 70,
+      "difficulty": "easy",
+      "countries": ["SK", "CZ"],
+      "terms": [{"kind": "specialty", "name": "Dessert"}, {"kind": "specialty", "name": "Dumpling"}],
+      "ingredients": [
+        {"name": "floury potatoes", "ingredient": "Potato", "quantity": "800", "unit": "g"},
+        {"name": "plain flour", "ingredient": "Wheat flour", "quantity": "200", "unit": "g"},
+        {"name": "fine semolina", "ingredient": "Semolina", "quantity": "50", "unit": "g"},
+        {"name": "egg", "ingredient": "Egg", "quantity": "1"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "0.5", "unit": "tsp"},
+        {"name": "butter", "ingredient": "Butter", "quantity": "80", "unit": "g", "note": "melted"},
+        {"name": "ground poppy seeds", "ingredient": "Poppy seed", "quantity": "100", "unit": "g", "note": "culinary seeds, bought ground"},
+        {"name": "powdered sugar", "ingredient": "Powdered sugar", "quantity": "70", "unit": "g"}
+      ],
+      "steps": [
+        {"instruction": "Boil the potatoes in their skins until soft, peel them and press them through a ricer. Let them cool.", "duration_seconds": 1800},
+        {"instruction": "Add the flour, semolina, egg and salt and knead briefly to a smooth dough."},
+        {"instruction": "Roll the dough into ropes as thick as a thumb, cut them in 2 cm pieces, and roll each piece between your palms to a finger with thin ends."},
+        {"instruction": "Boil in batches in lightly salted water until they float, then 2 minutes more."},
+        {"instruction": "Lift them out with a slotted spoon and toss them in the melted butter."},
+        {"instruction": "Mix the poppy seeds with the powdered sugar, sprinkle over the rolls and serve warm."}
+      ]
+    }
+  ]
+}

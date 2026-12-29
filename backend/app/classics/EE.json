@@ -1,0 +1,131 @@
+{
+  "country": "EE",
+  "imports": [],
+  "recipes": [
+    {
+      "title": "Mulgipuder, potato and barley porridge with pork",
+      "wikipedia": "Mulgipuder",
+      "description": "Potatoes and pearl barley cooked soft and mashed together, under a spoon of fried pork and onion. Stir with patience, because it catches easily.",
+      "servings": 4,
+      "prep_minutes": 15,
+      "cook_minutes": 75,
+      "total_minutes": 90,
+      "difficulty": "easy",
+      "countries": ["EE"],
+      "terms": [{"kind": "region", "name": "Mulgimaa", "country": "EE"}, {"kind": "specialty", "name": "Porridge"}],
+      "ingredients": [
+        {"name": "floury potatoes", "ingredient": "Potato", "quantity": "1", "unit": "kg", "note": "in chunks"},
+        {"name": "pearl barley", "ingredient": "Pearl barley", "quantity": "120", "unit": "g", "note": "rinsed"},
+        {"name": "water", "ingredient": "Water", "quantity": "1.2", "unit": "l"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1.5", "unit": "tsp"},
+        {"name": "butter", "ingredient": "Butter", "quantity": "30", "unit": "g"},
+        {"name": "smoked pork belly", "ingredient": "Pork", "quantity": "250", "unit": "g", "note": "in small cubes"},
+        {"name": "onions", "ingredient": "Onion", "quantity": "2", "note": "chopped"},
+        {"name": "sour cream", "ingredient": "Sour cream", "quantity": "150", "unit": "g", "note": "to serve"}
+      ],
+      "steps": [
+        {"instruction": "Put the potatoes in a heavy pot with the water and salt. Spread the barley on top and do not stir."},
+        {"instruction": "Bring to a boil, cover and simmer very gently until the barley is soft and the potatoes fall apart. Add a little hot water if the pot gets dry.", "duration_seconds": 3300},
+        {"instruction": "Pour off any loose water and keep it. Mash the potatoes and barley with a wooden masher, adding the water back until the porridge is thick and soft."},
+        {"instruction": "Beat in the butter. Keep the pot on the lowest heat for 5 minutes, stirring."},
+        {"instruction": "Fry the pork belly in a dry pan until the fat runs and the cubes are cooked through and brown.", "duration_seconds": 600},
+        {"instruction": "Add the onions and cook until golden."},
+        {"instruction": "Serve the porridge with the pork, onions and their fat on top, and the sour cream beside it."}
+      ]
+    },
+    {
+      "title": "Kiluvõileib, rye bread with spiced sprats and egg",
+      "wikipedia": "Estonian cuisine", "pictured": false,
+      "description": "A small open sandwich of dark rye bread, butter, spiced sprat fillets and egg, always there on Independence Day. Drain the fish well, so that the bread stays firm.",
+      "servings": 4,
+      "prep_minutes": 15,
+      "cook_minutes": 9,
+      "total_minutes": 25,
+      "difficulty": "easy",
+      "countries": ["EE"],
+      "terms": [],
+      "ingredients": [
+        {"name": "eggs", "ingredient": "Egg", "quantity": "4"},
+        {"name": "dark rye bread", "ingredient": "Rye bread", "quantity": "8", "unit": "slice"},
+        {"name": "soft butter", "ingredient": "Butter", "quantity": "60", "unit": "g"},
+        {"name": "spiced sprat fillets", "ingredient": "Sprat", "quantity": "125", "unit": "g", "note": "ready to eat from a tin or jar, or anchovy-style sprats"},
+        {"name": "small red onion", "ingredient": "Onion", "quantity": "0.5", "note": "in thin rings"},
+        {"name": "dill", "ingredient": "Dill", "quantity": "2", "unit": "tbsp", "note": "small sprigs"},
+        {"name": "chives", "ingredient": "Chives", "quantity": "2", "unit": "tbsp", "note": "chopped"}
+      ],
+      "steps": [
+        {"instruction": "Boil the eggs for 9 minutes, cool them in cold water and peel them.", "duration_seconds": 540},
+        {"instruction": "Lay the sprat fillets on kitchen paper to drain, and pull out any bones that are left."},
+        {"instruction": "Mix the soft butter with the chives and spread it to the edges of the rye bread."},
+        {"instruction": "Slice the eggs and lay the slices on the bread."},
+        {"instruction": "Put one or two sprat fillets on the egg, then a ring of onion and a sprig of dill. Serve within an hour, or keep covered in the fridge."}
+      ]
+    },
+    {
+      "title": "Kringel, braided cardamom bread",
+      "wikipedia": "Kringle",
+      "description": "A rich yeast dough with cardamom, cinnamon butter, raisins and almonds, twisted so that the layers show. It is the birthday bread of many families.",
+      "servings": 10,
+      "prep_minutes": 40,
+      "cook_minutes": 30,
+      "total_minutes": 160,
+      "difficulty": "medium",
+      "countries": ["EE", "LV"],
+      "terms": [{"kind": "specialty", "name": "Bread"}, {"kind": "specialty", "name": "Dessert"}],
+      "ingredients": [
+        {"name": "plain flour", "ingredient": "Wheat flour", "quantity": "450", "unit": "g", "section": "For the dough"},
+        {"name": "instant yeast", "ingredient": "Yeast", "quantity": "7", "unit": "g", "section": "For the dough"},
+        {"name": "sugar", "ingredient": "Sugar", "quantity": "60", "unit": "g", "section": "For the dough"},
+        {"name": "ground cardamom", "ingredient": "Cardamom", "quantity": "1.5", "unit": "tsp", "section": "For the dough"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "0.5", "unit": "tsp", "section": "For the dough"},
+        {"name": "warm milk", "ingredient": "Milk", "quantity": "200", "unit": "ml", "section": "For the dough"},
+        {"name": "egg", "ingredient": "Egg", "quantity": "1", "section": "For the dough"},
+        {"name": "soft butter for the dough", "ingredient": "Butter", "quantity": "80", "unit": "g", "section": "For the dough"},
+        {"name": "soft butter for the filling", "ingredient": "Butter", "quantity": "90", "unit": "g", "section": "For the filling"},
+        {"name": "brown sugar", "ingredient": "Brown sugar", "quantity": "80", "unit": "g", "section": "For the filling"},
+        {"name": "cinnamon", "ingredient": "Cinnamon", "quantity": "2", "unit": "tsp", "section": "For the filling"},
+        {"name": "raisins", "ingredient": "Raisin", "quantity": "80", "unit": "g", "section": "For the filling"},
+        {"name": "egg yolk", "ingredient": "Egg", "quantity": "1", "section": "For the top"},
+        {"name": "flaked almonds", "ingredient": "Almond", "quantity": "40", "unit": "g", "section": "For the top"}
+      ],
+      "steps": [
+        {"instruction": "Mix the flour, yeast, sugar, cardamom and salt. Add the warm milk, egg and the butter for the dough and knead for 10 minutes until smooth."},
+        {"instruction": "Cover and let the dough rise until doubled.", "duration_seconds": 4500},
+        {"instruction": "Beat the butter for the filling with the brown sugar and cinnamon."},
+        {"instruction": "Roll the dough to a 30 x 50 cm rectangle. Spread the filling over it, scatter the raisins and roll it up from the long side."},
+        {"instruction": "Cut the roll in half lengthwise, but leave one end joined. Twist the two strands with the cut sides up and close them into a ring on a lined tray."},
+        {"instruction": "Let the ring rise until puffy and heat the oven to 180 °C.", "duration_seconds": 1500},
+        {"instruction": "Brush with the egg yolk and sprinkle with the almonds."},
+        {"instruction": "Bake until deep golden. Cover with foil if the almonds get too dark. Cool before slicing.", "duration_seconds": 1680}
+      ]
+    },
+    {
+      "title": "Kama with curd and berries",
+      "wikipedia": "Kama (food)",
+      "description": "A cool dessert of toasted grain and pea flour stirred into thick curd and buttermilk, nutty and barely sweet. Let it stand, so that the flour swells.",
+      "servings": 4,
+      "prep_minutes": 10,
+      "cook_minutes": null,
+      "total_minutes": 40,
+      "difficulty": "easy",
+      "countries": ["EE", "FI"],
+      "terms": [{"kind": "specialty", "name": "Dessert"}],
+      "ingredients": [
+        {"name": "kama flour", "ingredient": "Kama", "quantity": "80", "unit": "g", "note": "or equal parts of rye, barley and oat flour with a spoon of pea flour, toasted in a dry pan until light brown and nutty"},
+        {"name": "quark", "ingredient": "Quark", "quantity": "300", "unit": "g"},
+        {"name": "buttermilk", "ingredient": "Buttermilk", "quantity": "300", "unit": "ml"},
+        {"name": "honey", "ingredient": "Honey", "quantity": "3", "unit": "tbsp"},
+        {"name": "salt", "ingredient": "Salt", "text": "A pinch of salt"},
+        {"name": "blueberries", "ingredient": "Blueberry", "quantity": "200", "unit": "g", "note": "or lingonberries"},
+        {"name": "dark rye bread", "ingredient": "Rye bread", "quantity": "30", "unit": "g", "note": "toasted and crumbled"}
+      ],
+      "steps": [
+        {"instruction": "Whisk the quark with the buttermilk, honey and salt until smooth."},
+        {"instruction": "Stir in the kama flour a spoon at a time, so that no lumps form."},
+        {"instruction": "Cover and leave in the fridge until the mixture is thick and creamy.", "duration_seconds": 1800},
+        {"instruction": "Stir again and add a little buttermilk if it is stiff."},
+        {"instruction": "Layer with the blueberries in glasses and finish with the rye bread crumbs."}
+      ]
+    }
+  ]
+}

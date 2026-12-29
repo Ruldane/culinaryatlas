@@ -1,0 +1,103 @@
+{
+  "country": "UG",
+  "imports": [
+    "Cookbook:Kabalagala (Ugandan Pancakes)"
+  ],
+  "recipes": [
+    {
+      "title": "Luwombo, chicken and peanut sauce steamed in banana leaves",
+      "wikipedia": "Luwombo",
+      "description": "A festive dish from Buganda: each guest opens a parcel of banana leaf with chicken in a smooth peanut sauce. Browning the chicken first gives the smoky taste of the original fire.",
+      "servings": 4,
+      "prep_minutes": 40,
+      "cook_minutes": 100,
+      "total_minutes": 140,
+      "difficulty": "medium",
+      "countries": ["UG"],
+      "terms": [{"kind": "region", "name": "Buganda", "country": "UG"}, {"kind": "specialty", "name": "Stew"}],
+      "ingredients": [
+        {"name": "chicken thighs", "ingredient": "Chicken", "quantity": "1", "unit": "kg", "note": "bone in"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1.5", "unit": "tsp"},
+        {"name": "neutral oil", "ingredient": "Vegetable oil", "quantity": "2", "unit": "tbsp"},
+        {"name": "onion", "ingredient": "Onion", "quantity": "1", "note": "finely chopped"},
+        {"name": "tomatoes", "ingredient": "Tomato", "quantity": "3", "note": "chopped"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "2", "unit": "clove", "note": "crushed"},
+        {"name": "button mushrooms", "ingredient": "Mushroom", "quantity": "200", "unit": "g", "note": "store-bought, sliced"},
+        {"name": "smooth peanut butter", "ingredient": "Peanut butter", "quantity": "180", "unit": "g", "note": "unsweetened"},
+        {"name": "water", "ingredient": "Water", "quantity": "400", "unit": "ml", "note": "hot"},
+        {"name": "large banana leaf pieces", "ingredient": "Banana leaf", "quantity": "4", "note": "about 40 cm, thawed if frozen; or baking paper"}
+      ],
+      "steps": [
+        {"instruction": "Season the chicken with 1 tsp of the salt. Brown it well under a hot grill or in a dry pan, about 6 minutes a side.", "duration_seconds": 720},
+        {"instruction": "Heat the oil in a pan and cook the onion until soft. Add the garlic, tomatoes and mushrooms, and cook until the juice is gone.", "duration_seconds": 720},
+        {"instruction": "Whisk the peanut butter with the hot water and the rest of the salt. Stir it into the pan and simmer until creamy.", "duration_seconds": 300},
+        {"instruction": "Hold the banana leaf pieces over a flame or dip them in boiling water until they bend without tearing."},
+        {"instruction": "Line 4 bowls with foil and then with a leaf. Divide the chicken and the sauce between them, gather the leaf into a tight parcel and close the foil around it."},
+        {"instruction": "Stand the parcels in a steamer, cover and steam. Add hot water to the steamer when it runs low.", "duration_seconds": 4200},
+        {"instruction": "Open one parcel: the chicken must read 74 °C in the center and come off the bone. Serve each person a closed parcel."}
+      ]
+    },
+    {
+      "title": "Rolex, rolled chapati and egg",
+      "wikipedia": "Rolex (food)",
+      "description": "The street snack of Kampala: a thin vegetable omelet rolled up in a warm chapati. The name comes from \"rolled eggs\". Slice the vegetables very thin, so that they cook with the eggs.",
+      "servings": 4,
+      "prep_minutes": 15,
+      "cook_minutes": 15,
+      "total_minutes": 30,
+      "difficulty": "easy",
+      "countries": ["UG"],
+      "terms": [],
+      "ingredients": [
+        {"name": "chapatis", "ingredient": "Chapati", "quantity": "4", "note": "homemade or store-bought"},
+        {"name": "eggs", "ingredient": "Egg", "quantity": "8"},
+        {"name": "white cabbage", "ingredient": "Cabbage", "quantity": "100", "unit": "g", "note": "very finely shredded"},
+        {"name": "red onion", "ingredient": "Onion", "quantity": "1", "note": "thinly sliced"},
+        {"name": "tomatoes", "ingredient": "Tomato", "quantity": "2", "note": "one diced, one sliced"},
+        {"name": "green pepper", "ingredient": "Green pepper", "quantity": "1", "note": "finely diced"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1", "unit": "tsp"},
+        {"name": "ground black pepper", "ingredient": "Black pepper", "quantity": "0.25", "unit": "tsp"},
+        {"name": "neutral oil", "ingredient": "Vegetable oil", "quantity": "4", "unit": "tbsp"}
+      ],
+      "steps": [
+        {"instruction": "Beat 2 eggs in a bowl with a quarter of the cabbage, onion, diced tomato and green pepper, and a pinch of the salt and black pepper."},
+        {"instruction": "Heat 1 tbsp of oil in a pan as wide as the chapatis. Pour in the eggs and spread them to the edges.", "duration_seconds": 90},
+        {"instruction": "When the bottom is set and the top is still sticky, press a chapati on it. Turn both over together."},
+        {"instruction": "Cook until the chapati is hot and the eggs are fully set.", "duration_seconds": 90},
+        {"instruction": "Slide it onto a sheet of paper with the egg side up. Add a few slices of tomato and roll it up tightly."},
+        {"instruction": "Repeat with the rest, and eat while hot."}
+      ]
+    },
+    {
+      "title": "Matoke with groundnut sauce",
+      "wikipedia": "Matoke",
+      "description": "Green bananas steamed and mashed into a soft, golden mound, under a pink peanut sauce. It is the daily plate of central Uganda. Oil your hands before you peel, because the sap sticks and stains.",
+      "servings": 6,
+      "prep_minutes": 30,
+      "cook_minutes": 75,
+      "total_minutes": 105,
+      "difficulty": "medium",
+      "countries": ["UG", "RW"],
+      "terms": [{"kind": "region", "name": "Central Region", "country": "UG"}, {"kind": "specialty", "name": "Sauce"}],
+      "ingredients": [
+        {"name": "green cooking bananas", "ingredient": "Green banana", "quantity": "12", "note": "matoke, about 2 kg; or unripe plantains"},
+        {"name": "large banana leaf pieces", "ingredient": "Banana leaf", "quantity": "4", "note": "or baking paper and foil"},
+        {"name": "neutral oil", "ingredient": "Vegetable oil", "quantity": "2", "unit": "tbsp", "note": "plus a little for your hands"},
+        {"name": "red onion", "ingredient": "Onion", "quantity": "1", "note": "finely chopped"},
+        {"name": "tomatoes", "ingredient": "Tomato", "quantity": "2", "note": "chopped"},
+        {"name": "raw peanuts", "ingredient": "Peanut", "quantity": "200", "unit": "g", "note": "skinned, finely ground"},
+        {"name": "water", "ingredient": "Water", "quantity": "700", "unit": "ml"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1.25", "unit": "tsp"}
+      ],
+      "steps": [
+        {"instruction": "Rub your hands with a little oil. Peel the green bananas with a knife and drop them in cold water."},
+        {"instruction": "Wrap the drained bananas in the banana leaf pieces. Steam the parcel over boiling water until a skewer goes through without effort.", "duration_seconds": 3600},
+        {"instruction": "Meanwhile, heat the oil and cook the onion and the tomatoes until soft.", "duration_seconds": 480},
+        {"instruction": "Whisk the ground peanuts with the water and salt, and pour the mixture into the pan. Bring to a boil, stirring."},
+        {"instruction": "Simmer on low heat, stirring often, until the sauce is thick, pink and no longer tastes raw.", "duration_seconds": 1800},
+        {"instruction": "Press the hot parcel with a cloth and your palms until the bananas are a smooth mash. Steam it for 10 minutes more.", "duration_seconds": 600},
+        {"instruction": "Open the parcel and serve the mash hot, with the sauce on top."}
+      ]
+    }
+  ]
+}

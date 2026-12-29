@@ -1,0 +1,87 @@
+{
+  "country": "MW",
+  "imports": [
+    "Cookbook:Zitumbuwa (Malawian Banana Pancakes)"
+  ],
+  "recipes": [
+    {
+      "title": "Chambo, pan-fried lake fish with tomato relish",
+      "wikipedia": "Malawian cuisine", "pictured": false,
+      "description": "The best-known fish of Lake Malawi, fried crisp and covered with a quick tomato and onion relish. Farmed tilapia is its close cousin and the right choice abroad.",
+      "servings": 4, "prep_minutes": 20, "cook_minutes": 30, "total_minutes": 50,
+      "difficulty": "easy",
+      "countries": ["MW"],
+      "terms": [{"kind": "region", "name": "Lake Malawi", "country": "MW"}],
+      "ingredients": [
+        {"name": "whole tilapia", "ingredient": "Tilapia", "quantity": "4", "note": "about 350 g each, scaled and cleaned"},
+        {"name": "lemon", "ingredient": "Lemon", "quantity": "1", "note": "juiced"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "2", "unit": "tsp"},
+        {"name": "all-purpose flour", "ingredient": "Flour", "quantity": "60", "unit": "g"},
+        {"name": "vegetable oil", "ingredient": "Vegetable oil", "quantity": "120", "unit": "ml"},
+        {"name": "onions", "ingredient": "Onion", "quantity": "2", "note": "sliced"},
+        {"name": "tomatoes", "ingredient": "Tomato", "quantity": "5", "note": "chopped"},
+        {"name": "mild curry powder", "ingredient": "Curry powder", "quantity": "1", "unit": "tsp"},
+        {"name": "water", "ingredient": "Water", "quantity": "100", "unit": "ml"}
+      ],
+      "steps": [
+        {"instruction": "Cut 3 slashes in each side of the tilapia. Rub the fish with the lemon juice and 1.5 teaspoons of the salt."},
+        {"instruction": "Dry the fish well and dust it with the flour, shaking off what does not stick."},
+        {"instruction": "Heat the vegetable oil in a large pan. Fry the fish, two at a time, about 6 minutes on each side, until crisp and 63 °C at the backbone. Keep them on a rack.", "duration_seconds": 1440},
+        {"instruction": "Meanwhile take 2 tablespoons of the hot oil to a second pan and cook the onions until soft.", "duration_seconds": 360},
+        {"instruction": "Add the tomatoes, curry powder, water and the rest of the salt and simmer to a thick relish.", "duration_seconds": 600},
+        {"instruction": "Spoon the relish over the fish and serve at once."}
+      ]
+    },
+    {
+      "title": "Futali, sweet potato in peanut sauce",
+      "wikipedia": "Malawian cuisine", "pictured": false,
+      "description": "Chunks of sweet potato cooked in ground peanuts until they begin to fall apart. It is eaten as a snack or a light meal, and a little salt is all it needs.",
+      "servings": 4, "prep_minutes": 15, "cook_minutes": 35, "total_minutes": 50,
+      "difficulty": "easy",
+      "countries": ["MW", "ZM"],
+      "terms": [],
+      "ingredients": [
+        {"name": "sweet potatoes", "ingredient": "Sweet potato", "quantity": "1", "unit": "kg", "note": "white or orange"},
+        {"name": "raw skinned peanuts", "ingredient": "Peanut", "quantity": "150", "unit": "g"},
+        {"name": "water", "ingredient": "Water", "quantity": "600", "unit": "ml"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1", "unit": "tsp"}
+      ],
+      "steps": [
+        {"instruction": "Grind the peanuts to a fine powder in short pulses."},
+        {"instruction": "Peel the sweet potatoes and cut them into 3 cm chunks."},
+        {"instruction": "Put the sweet potatoes in a pot with the water and the salt, cover and simmer until a knife just goes in.", "duration_seconds": 720},
+        {"instruction": "Sprinkle the ground peanuts over the top without stirring."},
+        {"instruction": "Cover again and cook on low heat so that the peanuts cook in the steam.", "duration_seconds": 600},
+        {"instruction": "Stir and crush some of the pieces with a wooden spoon. Cook uncovered, stirring, until the sauce is thick and no longer tastes of raw peanut.", "duration_seconds": 600},
+        {"instruction": "Taste for salt and serve warm."}
+      ]
+    },
+    {
+      "title": "Nthochi, banana bread",
+      "wikipedia": "Malawian cuisine", "pictured": false,
+      "description": "A simple loaf with a lot of very ripe banana, sold by the slice with tea. Black, soft bananas give the most flavor and let you use less sugar.",
+      "servings": 8, "prep_minutes": 15, "cook_minutes": 60, "total_minutes": 105,
+      "difficulty": "easy",
+      "countries": ["MW"],
+      "terms": [{"kind": "specialty", "name": "Bread"}],
+      "ingredients": [
+        {"name": "very ripe bananas", "ingredient": "Banana", "quantity": "4", "note": "about 450 g peeled"},
+        {"name": "soft butter", "ingredient": "Butter", "quantity": "100", "unit": "g", "note": "plus a little for the pan"},
+        {"name": "sugar", "ingredient": "Sugar", "quantity": "120", "unit": "g"},
+        {"name": "eggs", "ingredient": "Egg", "quantity": "2"},
+        {"name": "milk", "ingredient": "Milk", "quantity": "60", "unit": "ml"},
+        {"name": "all-purpose flour", "ingredient": "Flour", "quantity": "280", "unit": "g"},
+        {"name": "baking powder", "ingredient": "Baking powder", "quantity": "2.5", "unit": "tsp"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "0.5", "unit": "tsp"}
+      ],
+      "steps": [
+        {"instruction": "Heat the oven to 175 °C and butter a loaf pan of about 23 x 13 cm."},
+        {"instruction": "Mash the bananas with a fork."},
+        {"instruction": "Beat the butter with the sugar until light, then beat in the eggs one by one. Stir in the bananas and the milk."},
+        {"instruction": "Mix the flour, baking powder and salt, and fold them in until no dry flour shows. Do not beat."},
+        {"instruction": "Pour the batter into the pan and bake until the loaf is brown and a skewer comes out clean.", "duration_seconds": 3300},
+        {"instruction": "Leave the loaf in the pan for 10 minutes, then cool it on a rack before you slice it.", "duration_seconds": 1800}
+      ]
+    }
+  ]
+}

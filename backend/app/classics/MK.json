@@ -1,0 +1,107 @@
+{
+  "country": "MK",
+  "imports": [],
+  "recipes": [
+    {
+      "title": "Tavče gravče, beans baked with paprika and peppers",
+      "wikipedia": "Tavče gravče",
+      "description": "White beans baked in a clay dish with onions, dried peppers and red paprika. They should come out creamy inside with a dark crust on top.",
+      "servings": 6,
+      "prep_minutes": 20,
+      "cook_minutes": 120,
+      "total_minutes": 620,
+      "difficulty": "easy",
+      "countries": ["MK"],
+      "terms": [],
+      "ingredients": [
+        {"name": "dried white beans", "ingredient": "White beans", "quantity": "500", "unit": "g", "note": "the tetovac kind, or large white beans"},
+        {"name": "bay leaves", "ingredient": "Bay leaf", "quantity": "2"},
+        {"name": "sunflower oil", "ingredient": "Sunflower oil", "quantity": "100", "unit": "ml"},
+        {"name": "onions", "ingredient": "Onion", "quantity": "3", "note": "sliced"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "3", "unit": "clove", "note": "sliced"},
+        {"name": "sweet paprika", "ingredient": "Paprika", "quantity": "1.5", "unit": "tbsp"},
+        {"name": "plain flour", "ingredient": "Wheat flour", "quantity": "1", "unit": "tbsp"},
+        {"name": "dried red peppers", "ingredient": "Bell pepper", "quantity": "2", "note": "mild, or 1 roasted fresh pepper"},
+        {"name": "dried mint", "ingredient": "Mint", "quantity": "1", "unit": "tsp"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "2", "unit": "tsp"},
+        {"name": "black pepper", "ingredient": "Black pepper", "quantity": "0.5", "unit": "tsp"}
+      ],
+      "steps": [
+        {"instruction": "Soak the beans overnight in plenty of cold water in the fridge, then drain them.", "duration_seconds": 28800},
+        {"instruction": "Cover the beans with fresh water, boil them hard for 10 minutes and drain.", "duration_seconds": 600},
+        {"instruction": "Cover them again with fresh water, add the bay leaves and dried peppers and simmer until soft but whole.", "duration_seconds": 3600},
+        {"instruction": "Heat the oven to 200 °C. Cook the onions in the sunflower oil until golden, add the garlic, then the flour, and stir for 1 minute.", "duration_seconds": 720},
+        {"instruction": "Take the pan off the heat and stir in the paprika, so that it does not burn."},
+        {"instruction": "Drain the beans and keep 400 ml of their liquid. Remove the bay leaves and tear the peppers into strips."},
+        {"instruction": "Mix the beans, peppers, onions, mint, salt and black pepper in a clay baking dish. Pour in the bean liquid, which should almost cover them."},
+        {"instruction": "Bake until a crust forms and a little sauce is left. Rest for 10 minutes before serving.", "duration_seconds": 2100}
+      ]
+    },
+    {
+      "title": "Pastrmajlija, oval meat pie from Štip",
+      "wikipedia": "Pastrmalija",
+      "description": "A long open bread with salted pork cubes, and egg poured on near the end. Hot pickled peppers usually come with it.",
+      "servings": 4,
+      "prep_minutes": 35,
+      "cook_minutes": 25,
+      "total_minutes": 130,
+      "difficulty": "medium",
+      "countries": ["MK"],
+      "terms": [{"kind": "region", "name": "Štip", "country": "MK"}, {"kind": "specialty", "name": "Bread"}],
+      "ingredients": [
+        {"name": "pork neck", "ingredient": "Pork", "quantity": "500", "unit": "g", "note": "in 1.5 cm cubes", "section": "For the topping"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1", "unit": "tsp", "section": "For the topping"},
+        {"name": "sweet paprika", "ingredient": "Paprika", "quantity": "1", "unit": "tsp", "section": "For the topping"},
+        {"name": "lard", "ingredient": "Lard", "quantity": "50", "unit": "g", "note": "melted, or sunflower oil", "section": "For the topping"},
+        {"name": "eggs", "ingredient": "Egg", "quantity": "3", "section": "For the topping"},
+        {"name": "strong white flour", "ingredient": "Wheat flour", "quantity": "500", "unit": "g", "section": "For the dough"},
+        {"name": "instant yeast", "ingredient": "Yeast", "quantity": "7", "unit": "g", "section": "For the dough"},
+        {"name": "sugar", "ingredient": "Sugar", "quantity": "1", "unit": "tsp", "section": "For the dough"},
+        {"name": "salt for the dough", "ingredient": "Salt", "quantity": "1.5", "unit": "tsp", "section": "For the dough"},
+        {"name": "lukewarm water", "ingredient": "Water", "quantity": "310", "unit": "ml", "section": "For the dough"},
+        {"name": "sunflower oil", "ingredient": "Sunflower oil", "quantity": "2", "unit": "tbsp", "section": "For the dough"},
+        {"name": "pickled hot peppers", "ingredient": "Chili", "quantity": "8", "section": "To serve"}
+      ],
+      "steps": [
+        {"instruction": "Mix the pork with the salt and paprika, cover and keep in the fridge while you make the dough."},
+        {"instruction": "Mix the flour, yeast, sugar and the salt for the dough. Add the lukewarm water and sunflower oil, knead for 10 minutes and let the dough rise until doubled.", "duration_seconds": 4200},
+        {"instruction": "Heat the oven with a tray in it to 240 °C."},
+        {"instruction": "Divide the dough in 2 and stretch each piece to a long oval, 1 cm thick, with a raised rim. Lay them on baking paper."},
+        {"instruction": "Spread the pork over the dough in one layer and brush the rim and meat with the lard."},
+        {"instruction": "Slide the paper onto the hot tray and bake until the rim is golden and the pork reaches at least 63 °C.", "duration_seconds": 900},
+        {"instruction": "Beat the eggs, pour them over the meat and bake until the egg is set.", "duration_seconds": 300},
+        {"instruction": "Cut into strips and serve hot with the pickled peppers."}
+      ]
+    },
+    {
+      "title": "Ajvar, roasted red pepper and eggplant spread",
+      "wikipedia": "Ajvar",
+      "description": "Sweet red peppers and eggplant, roasted, peeled and cooked down to a thick, smoky spread. This is a small batch for the fridge, not for the pantry.",
+      "servings": 8,
+      "prep_minutes": 45,
+      "cook_minutes": 95,
+      "total_minutes": 170,
+      "difficulty": "medium",
+      "countries": ["MK", "RS", "BA", "HR", "BG", "XK", "SI"],
+      "terms": [{"kind": "specialty", "name": "Sauce"}],
+      "ingredients": [
+        {"name": "red peppers", "ingredient": "Bell pepper", "quantity": "2", "unit": "kg", "note": "long pointed ones if you can find them"},
+        {"name": "large eggplant", "ingredient": "Eggplant", "quantity": "1"},
+        {"name": "sunflower oil", "ingredient": "Sunflower oil", "quantity": "100", "unit": "ml"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "2", "unit": "clove", "note": "crushed"},
+        {"name": "wine vinegar", "ingredient": "Vinegar", "quantity": "2", "unit": "tbsp"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1.5", "unit": "tsp"},
+        {"name": "sugar", "ingredient": "Sugar", "quantity": "1", "unit": "tsp"}
+      ],
+      "steps": [
+        {"instruction": "Heat the oven to 230 °C. Prick the eggplant and roast it with the peppers on trays, turning them, until black in places and soft.", "duration_seconds": 2700},
+        {"instruction": "Put the peppers in a covered bowl for 20 minutes, so that the skin loosens.", "duration_seconds": 1200},
+        {"instruction": "Peel the peppers and eggplant, take out the seeds, and let the flesh drain in a sieve for 10 minutes."},
+        {"instruction": "Chop everything finely by hand or pulse it. Keep some texture."},
+        {"instruction": "Heat the sunflower oil in a wide pot, add the vegetables and cook over low heat, stirring often.", "duration_seconds": 2400},
+        {"instruction": "The ajvar is ready when the spoon leaves a clean line on the bottom of the pot. Stir in the garlic, vinegar, salt and sugar and cook for 5 more minutes."},
+        {"instruction": "Cool quickly, keep in the fridge in a clean closed jar and eat within 5 days. Freeze the rest."}
+      ]
+    }
+  ]
+}

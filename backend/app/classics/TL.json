@@ -1,0 +1,111 @@
+{
+  "country": "TL",
+  "imports": [],
+  "recipes": [
+    {
+      "title": "Ikan saboko, fish in banana leaf with tamarind",
+      "wikipedia": "Cuisine of Timor-Leste",
+      "pictured": false,
+      "description": "Oily fish with tamarind, basil and chili, folded in a leaf and grilled until the parcel is charred and smells of smoke. Foil under the leaf keeps the juice in.",
+      "servings": 4,
+      "prep_minutes": 30,
+      "cook_minutes": 20,
+      "total_minutes": 80,
+      "difficulty": "easy",
+      "countries": ["TL"],
+      "terms": [{"kind": "specialty", "name": "Grill"}],
+      "ingredients": [
+        {"name": "sardines", "ingredient": "Sardine", "quantity": "800", "unit": "g", "note": "cleaned, without heads, or mackerel fillets"},
+        {"name": "tamarind paste", "ingredient": "Tamarind", "quantity": "3", "unit": "tbsp"},
+        {"name": "shallots", "ingredient": "Shallot", "quantity": "4", "note": "finely sliced"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "3", "unit": "clove", "note": "crushed"},
+        {"name": "red chiles", "ingredient": "Chili", "quantity": "2", "note": "chopped"},
+        {"name": "red bell pepper", "ingredient": "Bell pepper", "quantity": "1", "note": "in thin strips"},
+        {"name": "ground turmeric", "ingredient": "Turmeric", "quantity": "1", "unit": "tsp"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1.25", "unit": "tsp"},
+        {"name": "vegetable oil", "ingredient": "Vegetable oil", "quantity": "2", "unit": "tbsp"},
+        {"name": "basil", "ingredient": "Basil", "quantity": "1", "unit": "bunch", "note": "lemon basil if you can find it"},
+        {"name": "banana leaves", "ingredient": "Banana leaf", "quantity": "300", "unit": "g", "note": "thawed from frozen, or baking paper"},
+        {"name": "lime", "ingredient": "Lime", "quantity": "1", "note": "in wedges"},
+        {"name": "jasmine rice", "ingredient": "Rice", "quantity": "300", "unit": "g", "note": "cooked, to serve"}
+      ],
+      "steps": [
+        {"instruction": "Mix the tamarind, shallots, garlic, chiles, bell pepper, turmeric, salt and oil. Turn the sardines in it and leave them in the fridge.", "duration_seconds": 1800},
+        {"instruction": "Pass the banana leaves over a flame until they bend without breaking. Cut 4 large pieces and set each one on a sheet of foil."},
+        {"instruction": "Divide the fish among the leaves, spoon over all the marinade and cover with basil."},
+        {"instruction": "Fold the leaves and the foil around the fish into flat, tight parcels."},
+        {"instruction": "Grill the parcels over medium heat, turning once, until the fish flakes and is 63 °C in the center. An oven at 220 °C needs the same time.", "duration_seconds": 1080},
+        {"instruction": "Open them at the table and serve with rice and lime. Mind the small bones."}
+      ]
+    },
+    {
+      "title": "Batar da'an, corn with pumpkin and mung beans",
+      "wikipedia": "Cuisine of Timor-Leste",
+      "pictured": false,
+      "description": "A thick, sweet and mild stew of corn, pumpkin and mung beans, eaten all over the country with rice or on its own. It has no meat, and it is filling enough for a dinner.",
+      "servings": 4,
+      "prep_minutes": 15,
+      "cook_minutes": 55,
+      "total_minutes": 190,
+      "difficulty": "easy",
+      "countries": ["TL"],
+      "terms": [{"kind": "specialty", "name": "Stew"}],
+      "ingredients": [
+        {"name": "dried mung beans", "ingredient": "Mung bean", "quantity": "150", "unit": "g", "note": "whole and green"},
+        {"name": "vegetable oil", "ingredient": "Vegetable oil", "quantity": "2", "unit": "tbsp"},
+        {"name": "onion", "ingredient": "Onion", "quantity": "1", "note": "chopped"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "4", "unit": "clove", "note": "crushed"},
+        {"name": "water", "ingredient": "Water", "quantity": "800", "unit": "ml"},
+        {"name": "corn kernels", "ingredient": "Corn", "quantity": "400", "unit": "g", "note": "fresh or frozen"},
+        {"name": "pumpkin", "ingredient": "Pumpkin", "quantity": "700", "unit": "g", "note": "peeled, in 3 cm cubes"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1.25", "unit": "tsp"},
+        {"name": "black pepper", "ingredient": "Black pepper", "quantity": "0.5", "unit": "tsp"}
+      ],
+      "steps": [
+        {"instruction": "Rinse the mung beans and soak them in cold water. Drain them.", "duration_seconds": 7200},
+        {"instruction": "Cook the onion in the oil until soft, add the garlic and stir for 1 minute.", "duration_seconds": 360},
+        {"instruction": "Add the mung beans and water, boil hard for 10 minutes, then lower the heat and simmer until nearly tender.", "duration_seconds": 1500},
+        {"instruction": "Add the pumpkin and corn, with a little more water if they are not half covered. Simmer until the pumpkin breaks at the edges.", "duration_seconds": 1200},
+        {"instruction": "Season with the salt and pepper. Crush some of the pumpkin against the side of the pot to thicken the stew."},
+        {"instruction": "Serve hot in bowls."}
+      ]
+    },
+    {
+      "title": "Caril de galinha, mild chicken curry with coconut",
+      "wikipedia": "Cuisine of Timor-Leste",
+      "pictured": false,
+      "description": "A gentle yellow curry with coconut milk and potatoes, full of soft peppers and tomato. Let it stand for ten minutes before serving, and it thickens.",
+      "servings": 5,
+      "prep_minutes": 20,
+      "cook_minutes": 50,
+      "total_minutes": 70,
+      "difficulty": "easy",
+      "countries": ["TL"],
+      "terms": [{"kind": "specialty", "name": "Curry"}],
+      "ingredients": [
+        {"name": "bone-in chicken pieces", "ingredient": "Chicken", "quantity": "1.2", "unit": "kg"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1.5", "unit": "tsp"},
+        {"name": "vegetable oil", "ingredient": "Vegetable oil", "quantity": "3", "unit": "tbsp"},
+        {"name": "onions", "ingredient": "Onion", "quantity": "2", "note": "sliced"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "4", "unit": "clove", "note": "crushed"},
+        {"name": "ginger", "ingredient": "Ginger", "quantity": "25", "unit": "g", "note": "grated"},
+        {"name": "mild curry powder", "ingredient": "Curry powder", "quantity": "2.5", "unit": "tbsp"},
+        {"name": "tomatoes", "ingredient": "Tomato", "quantity": "2", "note": "chopped"},
+        {"name": "potatoes", "ingredient": "Potato", "quantity": "500", "unit": "g", "note": "in large cubes"},
+        {"name": "red bell pepper", "ingredient": "Bell pepper", "quantity": "1", "note": "in strips"},
+        {"name": "coconut milk", "ingredient": "Coconut milk", "quantity": "400", "unit": "ml"},
+        {"name": "water", "ingredient": "Water", "quantity": "200", "unit": "ml"},
+        {"name": "lime juice", "ingredient": "Lime", "quantity": "1", "unit": "tbsp"},
+        {"name": "jasmine rice", "ingredient": "Rice", "quantity": "375", "unit": "g", "note": "cooked, to serve"}
+      ],
+      "steps": [
+        {"instruction": "Season the chicken with the salt and brown it in the oil on all sides. Take it out.", "duration_seconds": 480},
+        {"instruction": "Cook the onions in the same pot until golden. Add the garlic, ginger and curry powder and stir for 1 minute.", "duration_seconds": 420},
+        {"instruction": "Add the tomatoes and cook until they fall apart.", "duration_seconds": 240},
+        {"instruction": "Put back the chicken with the potatoes, bell pepper, coconut milk and water. Simmer gently, half covered, until the potatoes are soft and the chicken is 74 °C in the center.", "duration_seconds": 1800},
+        {"instruction": "Stir in the lime juice, taste for salt and take the pot off the heat for 10 minutes."},
+        {"instruction": "Serve with rice."}
+      ]
+    }
+  ]
+}

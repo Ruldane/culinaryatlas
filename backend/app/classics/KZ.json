@@ -1,0 +1,145 @@
+{
+  "country": "KZ",
+  "imports": [],
+  "recipes": [
+    {
+      "title": "Beshbarmak, boiled meat over wide noodles",
+      "wikipedia": "Beshbarmak",
+      "description": "Slowly boiled lamb and beef on wide sheets of fresh noodle, under onions softened in broth. The broth comes beside it in a bowl.",
+      "servings": 6,
+      "prep_minutes": 50,
+      "cook_minutes": 170,
+      "total_minutes": 230,
+      "difficulty": "medium",
+      "countries": ["KZ", "KG", "TM", "UZ"],
+      "terms": [{"kind": "specialty", "name": "Noodles"}],
+      "ingredients": [
+        {"name": "lamb shoulder", "ingredient": "Lamb", "quantity": "800", "unit": "g", "note": "on the bone", "section": "For the meat"},
+        {"name": "beef short ribs", "ingredient": "Beef", "quantity": "800", "unit": "g", "note": "in place of horse meat", "section": "For the meat"},
+        {"name": "water", "ingredient": "Water", "quantity": "3", "unit": "l", "section": "For the meat"},
+        {"name": "onion for the broth", "ingredient": "Onion", "quantity": "1", "note": "whole, peeled", "section": "For the meat"},
+        {"name": "bay leaves", "ingredient": "Bay leaf", "quantity": "2", "section": "For the meat"},
+        {"name": "black peppercorns", "ingredient": "Black pepper", "quantity": "8", "section": "For the meat"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1", "unit": "tbsp", "section": "For the meat"},
+        {"name": "plain flour", "ingredient": "Wheat flour", "quantity": "450", "unit": "g", "section": "For the noodles"},
+        {"name": "eggs", "ingredient": "Egg", "quantity": "2", "section": "For the noodles"},
+        {"name": "cold water", "ingredient": "Water", "quantity": "130", "unit": "ml", "section": "For the noodles"},
+        {"name": "salt for the noodles", "ingredient": "Salt", "quantity": "1", "unit": "tsp", "section": "For the noodles"},
+        {"name": "onions", "ingredient": "Onion", "quantity": "3", "note": "in rings", "section": "For the onions"},
+        {"name": "ground black pepper", "ingredient": "Black pepper", "quantity": "1", "unit": "tsp", "section": "For the onions"},
+        {"name": "parsley", "ingredient": "Parsley", "quantity": "3", "unit": "tbsp", "note": "chopped", "section": "For the onions"}
+      ],
+      "steps": [
+        {"instruction": "Put the lamb and beef in a large pot with the 3 liters of water. Bring slowly to a boil and skim well."},
+        {"instruction": "Add the whole onion, bay leaves, peppercorns and salt. Simmer gently until the meat falls off the bone.", "duration_seconds": 9000},
+        {"instruction": "Mix the flour, eggs, cold water and the salt for the noodles. Knead for 10 minutes, cover and let the dough rest.", "duration_seconds": 2400},
+        {"instruction": "Roll the dough to 1.5 mm and cut it into 8 cm squares. Let them dry for 10 minutes on a floured cloth."},
+        {"instruction": "Lift out the meat, keep it warm and pull it into pieces. Strain the broth."},
+        {"instruction": "Skim some fat and broth into a small pan, add the onion rings and ground pepper, and simmer until soft.", "duration_seconds": 360},
+        {"instruction": "Boil the squares in the broth until tender.", "duration_seconds": 420},
+        {"instruction": "Spread the noodles on a large plate, put the meat and the onions on top and sprinkle with parsley. Serve the hot broth in bowls."}
+      ]
+    },
+    {
+      "title": "Baursak, fried puffs of dough",
+      "wikipedia": "Baursak",
+      "description": "Golden, hollow puffs of yeast dough that fill the table whenever guests come. Serve them warm with tea, honey or jam.",
+      "servings": 8,
+      "prep_minutes": 30,
+      "cook_minutes": 25,
+      "total_minutes": 130,
+      "difficulty": "easy",
+      "countries": ["KZ", "KG", "UZ", "TM"],
+      "terms": [{"kind": "specialty", "name": "Bread"}, {"kind": "specialty", "name": "Fritter"}],
+      "ingredients": [
+        {"name": "plain flour", "ingredient": "Wheat flour", "quantity": "500", "unit": "g"},
+        {"name": "instant yeast", "ingredient": "Yeast", "quantity": "7", "unit": "g"},
+        {"name": "sugar", "ingredient": "Sugar", "quantity": "2", "unit": "tbsp"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1", "unit": "tsp"},
+        {"name": "warm milk", "ingredient": "Milk", "quantity": "200", "unit": "ml"},
+        {"name": "warm water", "ingredient": "Water", "quantity": "80", "unit": "ml"},
+        {"name": "egg", "ingredient": "Egg", "quantity": "1"},
+        {"name": "melted butter", "ingredient": "Butter", "quantity": "30", "unit": "g"},
+        {"name": "sunflower oil", "ingredient": "Sunflower oil", "quantity": "1", "unit": "l", "note": "for frying"},
+        {"name": "honey", "ingredient": "Honey", "quantity": "100", "unit": "g", "note": "to serve"}
+      ],
+      "steps": [
+        {"instruction": "Mix the flour, yeast, sugar and salt. Add the warm milk, warm water, egg and melted butter and knead for 8 minutes to a soft dough."},
+        {"instruction": "Cover and let the dough rise until doubled.", "duration_seconds": 3600},
+        {"instruction": "Roll it out to 1.5 cm on a floured surface and cut it into 3 cm squares or small circles."},
+        {"instruction": "Cover with a cloth and let them puff up a little.", "duration_seconds": 900},
+        {"instruction": "Heat the sunflower oil in a deep pot to 175 °C. Do not fill the pot more than half."},
+        {"instruction": "Fry in small batches for 2 to 3 minutes. Keep them moving, so that they brown on all sides."},
+        {"instruction": "Drain on paper and serve warm with the honey."}
+      ]
+    },
+    {
+      "title": "Kespe, broth with hand-cut noodles",
+      "wikipedia": "Kesme",
+      "description": "A clear beef broth with thin noodles cut by hand, carrots and fresh herbs. Dry the noodles for a while, so that they do not stick.",
+      "servings": 4,
+      "prep_minutes": 40,
+      "cook_minutes": 120,
+      "total_minutes": 165,
+      "difficulty": "easy",
+      "countries": ["KZ", "KG", "UZ"],
+      "terms": [{"kind": "specialty", "name": "Soup"}, {"kind": "specialty", "name": "Noodles"}],
+      "ingredients": [
+        {"name": "beef shank", "ingredient": "Beef", "quantity": "700", "unit": "g", "note": "with the bone", "section": "For the broth"},
+        {"name": "water", "ingredient": "Water", "quantity": "2.2", "unit": "l", "section": "For the broth"},
+        {"name": "onion", "ingredient": "Onion", "quantity": "1", "note": "chopped", "section": "For the broth"},
+        {"name": "carrot", "ingredient": "Carrot", "quantity": "1", "note": "in thin sticks", "section": "For the broth"},
+        {"name": "potatoes", "ingredient": "Potato", "quantity": "300", "unit": "g", "note": "in cubes", "section": "For the broth"},
+        {"name": "bay leaves", "ingredient": "Bay leaf", "quantity": "2", "section": "For the broth"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "2", "unit": "tsp", "section": "For the broth"},
+        {"name": "black pepper", "ingredient": "Black pepper", "quantity": "0.5", "unit": "tsp", "section": "For the broth"},
+        {"name": "dill", "ingredient": "Dill", "quantity": "2", "unit": "tbsp", "note": "chopped", "section": "For the broth"},
+        {"name": "plain flour", "ingredient": "Wheat flour", "quantity": "250", "unit": "g", "section": "For the noodles"},
+        {"name": "egg", "ingredient": "Egg", "quantity": "1", "section": "For the noodles"},
+        {"name": "cold water", "ingredient": "Water", "quantity": "80", "unit": "ml", "section": "For the noodles"},
+        {"name": "salt for the noodles", "ingredient": "Salt", "quantity": "0.5", "unit": "tsp", "section": "For the noodles"}
+      ],
+      "steps": [
+        {"instruction": "Bring the beef slowly to a boil in the water and skim. Add the bay leaves and salt and simmer until tender.", "duration_seconds": 6000},
+        {"instruction": "Mix the flour, egg, cold water and the salt for the noodles. Knead to a firm dough, cover and let it rest.", "duration_seconds": 1800},
+        {"instruction": "Roll the dough very thin, dust it with flour, fold it up loosely and cut fine strips. Shake them out and let them dry for 15 minutes."},
+        {"instruction": "Lift out the beef, cut it small and return it to the pot. Remove the bay leaves."},
+        {"instruction": "Add the onion, carrot and potatoes and simmer until almost soft.", "duration_seconds": 720},
+        {"instruction": "Drop in the noodles, stir and boil until tender.", "duration_seconds": 240},
+        {"instruction": "Season with the black pepper, sprinkle with the dill and serve."}
+      ]
+    },
+    {
+      "title": "Chak-chak, honey-glazed dough bites",
+      "wikipedia": "Chak-chak",
+      "description": "Small fried sticks of egg dough held together by hot honey in a golden mound. Boil the honey just long enough, so that it sets but stays soft.",
+      "servings": 12,
+      "prep_minutes": 45,
+      "cook_minutes": 30,
+      "total_minutes": 195,
+      "difficulty": "medium",
+      "countries": ["KZ", "RU", "UZ", "TJ", "KG"],
+      "terms": [{"kind": "specialty", "name": "Dessert"}, {"kind": "specialty", "name": "Pastry"}],
+      "ingredients": [
+        {"name": "plain flour", "ingredient": "Wheat flour", "quantity": "400", "unit": "g"},
+        {"name": "eggs", "ingredient": "Egg", "quantity": "4"},
+        {"name": "vodka", "ingredient": "Vodka", "quantity": "1", "unit": "tbsp", "note": "or milk"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "0.5", "unit": "tsp"},
+        {"name": "sunflower oil", "ingredient": "Sunflower oil", "quantity": "800", "unit": "ml", "note": "for frying"},
+        {"name": "honey", "ingredient": "Honey", "quantity": "300", "unit": "g"},
+        {"name": "sugar", "ingredient": "Sugar", "quantity": "100", "unit": "g"},
+        {"name": "hazelnuts", "ingredient": "Hazelnut", "quantity": "60", "unit": "g", "note": "toasted and chopped"}
+      ],
+      "steps": [
+        {"instruction": "Beat the eggs with the salt and vodka. Add the flour and knead to a soft, smooth dough. Cover and let it rest.", "duration_seconds": 1800},
+        {"instruction": "Roll the dough to 4 mm, cut it into strips and cut the strips into sticks 2 cm long. Shake off the loose flour."},
+        {"instruction": "Heat the sunflower oil in a deep pot to 170 °C. Do not fill the pot more than half."},
+        {"instruction": "Fry the sticks in small batches, stirring, until puffed and light golden. Drain on paper.", "duration_seconds": 180},
+        {"instruction": "Boil the honey with the sugar over low heat until a drop forms a soft ball in cold water, at about 118 °C.", "duration_seconds": 360},
+        {"instruction": "Put the fried dough and hazelnuts in a large bowl, pour the hot honey over them and turn quickly with an oiled spoon."},
+        {"instruction": "Pile the mixture on a plate. When it is only warm, press it into a mound with wet hands."},
+        {"instruction": "Let it set before you cut it.", "duration_seconds": 5400}
+      ]
+    }
+  ]
+}

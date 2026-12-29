@@ -1,0 +1,68 @@
+{
+  "country": "YT",
+  "imports": [],
+  "recipes": [
+    {
+      "title": "Mataba, cassava leaves in coconut milk",
+      "wikipedia": "Culture of Mayotte", "pictured": false,
+      "description": "Pounded cassava leaves simmered in coconut milk until thick and dark green, like creamed spinach with more character. A dish of ceremonies in Mayotte. The leaves must boil hard first, without a lid.",
+      "servings": 6,
+      "prep_minutes": 15,
+      "cook_minutes": 130,
+      "total_minutes": 145,
+      "difficulty": "medium",
+      "countries": ["YT", "KM"],
+      "terms": [{"kind": "specialty", "name": "Stew"}],
+      "ingredients": [
+        {"name": "frozen pounded cassava leaves", "ingredient": "Cassava leaves", "quantity": "800", "unit": "g", "note": "thawed; or chopped kale, boiled for only 20 minutes"},
+        {"name": "water", "ingredient": "Water", "quantity": "2", "unit": "l"},
+        {"name": "neutral oil", "ingredient": "Vegetable oil", "quantity": "2", "unit": "tbsp"},
+        {"name": "onions", "ingredient": "Onion", "quantity": "2", "note": "finely chopped"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "4", "unit": "clove", "note": "crushed"},
+        {"name": "coconut milk", "ingredient": "Coconut milk", "quantity": "800", "unit": "ml"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1.5", "unit": "tsp"},
+        {"name": "green chili", "ingredient": "Chili", "quantity": "1", "note": "whole"}
+      ],
+      "steps": [
+        {"instruction": "Put the cassava leaves in a large pot with the water. Boil them without a lid, in a well-aired kitchen, for a full hour. Then drain them and discard the water.", "duration_seconds": 3600},
+        {"instruction": "Heat the oil in the same pot and cook the onions until soft. Add the garlic and stir for 1 minute.", "duration_seconds": 480},
+        {"instruction": "Return the leaves to the pot with the coconut milk, salt and whole green chili. Bring to a simmer."},
+        {"instruction": "Cook on low heat without a lid, stirring often, until the coconut milk is absorbed and the oil shines on top.", "duration_seconds": 3600},
+        {"instruction": "Take out the chili, taste for salt and serve hot."}
+      ]
+    },
+    {
+      "title": "Mtsolola, green bananas with fish in coconut milk",
+      "wikipedia": "Culture of Mayotte", "pictured": false,
+      "description": "Green bananas and fried fish simmered with tomato and lemon, in a light coconut sauce. The bananas should be soft but whole. Fry the fish first, so that it holds together in the pot.",
+      "servings": 4,
+      "prep_minutes": 25,
+      "cook_minutes": 50,
+      "total_minutes": 75,
+      "difficulty": "medium",
+      "countries": ["YT", "KM"],
+      "terms": [{"kind": "specialty", "name": "Stew"}],
+      "ingredients": [
+        {"name": "tuna or swordfish steaks", "ingredient": "Tuna", "quantity": "700", "unit": "g", "note": "in large pieces"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1.5", "unit": "tsp"},
+        {"name": "neutral oil", "ingredient": "Vegetable oil", "quantity": "4", "unit": "tbsp"},
+        {"name": "green bananas", "ingredient": "Green banana", "quantity": "8", "note": "or 4 unripe plantains"},
+        {"name": "onions", "ingredient": "Onion", "quantity": "2", "note": "sliced"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "2", "unit": "clove", "note": "crushed"},
+        {"name": "tomatoes", "ingredient": "Tomato", "quantity": "3", "note": "chopped"},
+        {"name": "coconut milk", "ingredient": "Coconut milk", "quantity": "400", "unit": "ml"},
+        {"name": "water", "ingredient": "Water", "quantity": "400", "unit": "ml", "note": "hot"},
+        {"name": "green chili", "ingredient": "Chili", "quantity": "1", "note": "slit"},
+        {"name": "lemon", "ingredient": "Lemon", "quantity": "1", "note": "juiced"}
+      ],
+      "steps": [
+        {"instruction": "Season the tuna with half of the salt. Fry it in 2 tbsp of the oil until brown on both sides, and set it aside on a clean plate.", "duration_seconds": 300},
+        {"instruction": "Peel the green bananas with a knife and cut each one in half lengthwise and across. Keep them in cold water."},
+        {"instruction": "Heat the rest of the oil in a wide pot and cook the onions until soft. Add the garlic and tomatoes, and cook until thick.", "duration_seconds": 780},
+        {"instruction": "Add the drained bananas, coconut milk, hot water, green chili and the rest of the salt. Cover and simmer until a knife slides into the bananas.", "duration_seconds": 1500},
+        {"instruction": "Lay the tuna on top. Simmer very gently until it flakes and reads 63 °C in the center.", "duration_seconds": 420},
+        {"instruction": "Stir in the lemon juice without breaking the fish, and serve hot."}
+      ]
+    }
+  ]
+}

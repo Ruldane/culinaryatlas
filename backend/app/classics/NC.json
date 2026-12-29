@@ -1,0 +1,79 @@
+{
+  "country": "NC",
+  "imports": [],
+  "recipes": [
+    {
+      "title": "Bougna with chicken, yam and plantain",
+      "wikipedia": "Bougna",
+      "description": "The Kanak feast parcel: chicken, yam, taro, sweet potato and banana cooked in coconut milk inside banana leaves. Carry it to the table closed and open it there.",
+      "servings": 6,
+      "prep_minutes": 45,
+      "cook_minutes": 130,
+      "total_minutes": 180,
+      "difficulty": "medium",
+      "countries": ["NC", "VU"],
+      "terms": [],
+      "ingredients": [
+        {"name": "chicken legs", "ingredient": "Chicken", "quantity": "1.4", "unit": "kg", "note": "cut in thighs and drumsticks"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "2.5", "unit": "tsp"},
+        {"name": "black pepper", "ingredient": "Black pepper", "quantity": "1", "unit": "tsp"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "4", "unit": "clove", "note": "chopped"},
+        {"name": "banana leaves", "ingredient": "Banana leaf", "quantity": "4", "note": "thawed; or baking paper"},
+        {"name": "yam", "ingredient": "Yam", "quantity": "600", "unit": "g", "note": "peeled, in 2 cm slices; or potatoes"},
+        {"name": "taro", "ingredient": "Taro", "quantity": "500", "unit": "g", "note": "peeled, in 2 cm slices"},
+        {"name": "sweet potatoes", "ingredient": "Sweet potato", "quantity": "500", "unit": "g", "note": "peeled, in 3 cm slices"},
+        {"name": "ripe plantains", "ingredient": "Plantain", "quantity": "2", "note": "halved lengthwise and across"},
+        {"name": "onions", "ingredient": "Onion", "quantity": "2", "note": "sliced"},
+        {"name": "scallions", "ingredient": "Scallion", "quantity": "4", "note": "chopped"},
+        {"name": "tomatoes", "ingredient": "Tomato", "quantity": "3", "note": "sliced"},
+        {"name": "coconut milk", "ingredient": "Coconut milk", "quantity": "700", "unit": "ml"}
+      ],
+      "steps": [
+        {"instruction": "Heat the oven to 180 °C. Rub the chicken with the garlic, pepper and half of the salt."},
+        {"instruction": "Soften the banana leaves over a flame or in a hot pan. Lay them crosswise in a deep roasting tin with long ends hanging over."},
+        {"instruction": "Layer the taro and yam in the middle, then the sweet potatoes and plantains, and sprinkle with the rest of the salt."},
+        {"instruction": "Put the chicken on top, then the onions, scallions and tomatoes, and pour the coconut milk over."},
+        {"instruction": "Fold the leaves over into a parcel, tie it with string and cover the tin with foil."},
+        {"instruction": "Bake until the taro and yam are soft all through and the chicken reads 74 °C in the center.", "duration_seconds": 7200},
+        {"instruction": "Leave the parcel closed for a moment, then open it at the table and spoon out everything with the coconut milk.", "duration_seconds": 600}
+      ]
+    },
+    {
+      "title": "Bami calédonien, fried noodles with pork and shrimp",
+      "wikipedia": "New Caledonia", "pictured": false,
+      "description": "Wheat noodles tossed with pork, shrimp, cabbage and dark soy, the Indonesian side of cooking in New Caledonia. Use a very hot pan, so the noodles fry and do not steam.",
+      "servings": 5,
+      "prep_minutes": 30,
+      "cook_minutes": 20,
+      "total_minutes": 50,
+      "difficulty": "easy",
+      "countries": ["NC"],
+      "terms": [{"kind": "specialty", "name": "Noodles"}],
+      "ingredients": [
+        {"name": "dried wheat noodles", "ingredient": "Noodles", "quantity": "400", "unit": "g"},
+        {"name": "pork loin", "ingredient": "Pork", "quantity": "350", "unit": "g", "note": "in thin strips"},
+        {"name": "peeled shrimp", "ingredient": "Shrimp", "quantity": "200", "unit": "g"},
+        {"name": "vegetable oil", "ingredient": "Vegetable oil", "quantity": "4", "unit": "tbsp"},
+        {"name": "onion", "ingredient": "Onion", "quantity": "1", "note": "sliced"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "4", "unit": "clove", "note": "chopped"},
+        {"name": "fresh ginger", "ingredient": "Ginger", "quantity": "1", "unit": "tbsp", "note": "grated"},
+        {"name": "carrots", "ingredient": "Carrot", "quantity": "2", "note": "in thin strips"},
+        {"name": "cabbage", "ingredient": "Cabbage", "quantity": "300", "unit": "g", "note": "shredded"},
+        {"name": "bean sprouts", "ingredient": "Bean sprout", "quantity": "150", "unit": "g"},
+        {"name": "soy sauce", "ingredient": "Soy sauce", "quantity": "5", "unit": "tbsp"},
+        {"name": "oyster sauce", "ingredient": "Oyster sauce", "quantity": "1", "unit": "tbsp"},
+        {"name": "sugar", "ingredient": "Sugar", "quantity": "2", "unit": "tsp"},
+        {"name": "scallions", "ingredient": "Scallion", "quantity": "3", "note": "sliced"}
+      ],
+      "steps": [
+        {"instruction": "Cook the noodles as the packet says, drain, rinse and toss with 1 tablespoon of the oil. Mix the soy sauce, oyster sauce and sugar."},
+        {"instruction": "Heat 2 tablespoons of the oil in a wok and fry the pork until brown and cooked through. Take it out.", "duration_seconds": 300},
+        {"instruction": "Fry the shrimp until pink and firm all through. Take them out.", "duration_seconds": 180},
+        {"instruction": "Add the rest of the oil and cook the onion, garlic, ginger and carrots.", "duration_seconds": 300},
+        {"instruction": "Add the cabbage and bean sprouts and stir until the sprouts are hot and cooked.", "duration_seconds": 180},
+        {"instruction": "Add the noodles, pork, shrimp and sauce and toss on high heat until the noodles are glossy and brown in places.", "duration_seconds": 180},
+        {"instruction": "Scatter the scallions on top and serve immediately."}
+      ]
+    }
+  ]
+}

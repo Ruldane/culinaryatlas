@@ -1,0 +1,96 @@
+{
+  "country": "ES",
+  "imports": [],
+  "recipes": [
+    {
+      "title": "Gazpacho andaluz",
+      "wikipedia": "Gazpacho",
+      "description": "A cold, smooth soup of raw ripe tomatoes, pepper and cucumber, sharpened with sherry vinegar. Pour in the oil while blending, so that the soup turns creamy and orange.",
+      "servings": 4, "prep_minutes": 20, "cook_minutes": null, "total_minutes": 140,
+      "difficulty": "easy",
+      "countries": ["ES", "PT"],
+      "terms": [{"kind": "region", "name": "Andalusia", "country": "ES"}, {"kind": "specialty", "name": "Soup"}],
+      "ingredients": [
+        {"name": "very ripe tomatoes", "ingredient": "Tomato", "quantity": "1", "unit": "kg"},
+        {"name": "green Italian pepper", "ingredient": "Green pepper", "quantity": "1", "note": "or half a green bell pepper"},
+        {"name": "small cucumber", "ingredient": "Cucumber", "quantity": "1", "note": "peeled"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "1", "unit": "clove"},
+        {"name": "stale white bread", "ingredient": "Bread", "quantity": "60", "unit": "g", "note": "without crust"},
+        {"name": "sherry vinegar", "ingredient": "Vinegar", "quantity": "2", "unit": "tbsp"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1.25", "unit": "tsp"},
+        {"name": "extra virgin olive oil", "ingredient": "Olive oil", "quantity": "80", "unit": "ml"}
+      ],
+      "steps": [
+        {"instruction": "Cut the tomatoes, pepper and cucumber into chunks. Keep a small handful of cucumber and pepper, finely diced, for the table."},
+        {"instruction": "Mix the chunks with the garlic, bread, vinegar and salt in a blender jug and let the juices soak the bread.", "duration_seconds": 600},
+        {"instruction": "Blend for 2 minutes until very smooth. Pour in the olive oil in a thin stream while the blender runs."},
+        {"instruction": "Press the soup through a sieve. Thin it with a little cold water if it is too thick, and taste for salt and vinegar."},
+        {"instruction": "Chill until very cold.", "duration_seconds": 7200},
+        {"instruction": "Stir and serve in glasses or bowls with the diced cucumber and pepper on top."}
+      ]
+    },
+    {
+      "title": "Cocido madrileño, chickpea and meat stew",
+      "wikipedia": "Cocido madrileño",
+      "description": "Madrid's winter pot of chickpeas, meats and vegetables. It is served in turns: first the broth with thin noodles, then the chickpeas and vegetables, then the meat.",
+      "servings": 6, "prep_minutes": 30, "cook_minutes": 180, "total_minutes": 930,
+      "difficulty": "medium",
+      "countries": ["ES"],
+      "terms": [{"kind": "region", "name": "Madrid", "country": "ES"}, {"kind": "specialty", "name": "Stew"}],
+      "ingredients": [
+        {"name": "dried chickpeas", "ingredient": "Chickpea", "quantity": "400", "unit": "g"},
+        {"name": "beef shank", "ingredient": "Beef", "quantity": "600", "unit": "g"},
+        {"name": "beef marrow bone", "ingredient": "Beef bone", "quantity": "1"},
+        {"name": "ham bone", "ingredient": "Ham", "quantity": "1", "note": "or 100 g of serrano ham in one piece"},
+        {"name": "pork belly", "ingredient": "Pork", "quantity": "200", "unit": "g"},
+        {"name": "chicken legs", "ingredient": "Chicken", "quantity": "2"},
+        {"name": "Spanish chorizo sausages", "ingredient": "Chorizo", "quantity": "2"},
+        {"name": "carrots", "ingredient": "Carrot", "quantity": "3"},
+        {"name": "potatoes", "ingredient": "Potato", "quantity": "4"},
+        {"name": "green cabbage", "ingredient": "Cabbage", "quantity": "0.5", "note": "sliced"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "3", "unit": "clove", "note": "sliced"},
+        {"name": "olive oil", "ingredient": "Olive oil", "quantity": "3", "unit": "tbsp"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "2", "unit": "tsp"},
+        {"name": "fine soup noodles", "ingredient": "Noodles", "quantity": "150", "unit": "g"}
+      ],
+      "steps": [
+        {"instruction": "Soak the chickpeas in plenty of warm water overnight. Drain them.", "duration_seconds": 43200},
+        {"instruction": "Put the beef shank, marrow bone, ham bone and pork belly in a very large pot with 4 liters of water. Bring to the boil, skim, add the chickpeas, boil hard for 10 minutes, then simmer gently.", "duration_seconds": 5400},
+        {"instruction": "Add the chicken and carrots and simmer until the chickpeas are creamy and the chicken reaches 74 °C in the center.", "duration_seconds": 3600},
+        {"instruction": "Add the potatoes and salt and simmer until they are tender.", "duration_seconds": 1500},
+        {"instruction": "Meanwhile simmer the chorizo in a small pot of water until it reaches 71 °C in the center. Boil the cabbage in salted water until soft, drain it and fry it for 3 minutes in the olive oil with the garlic.", "duration_seconds": 1200},
+        {"instruction": "Strain about 1.5 liters of the broth into another pot, bring it to the boil and cook the noodles in it. Serve this soup first.", "duration_seconds": 240},
+        {"instruction": "Then serve the chickpeas, potatoes, carrots and cabbage on one dish, and the sliced meats and chorizo on another."}
+      ]
+    },
+    {
+      "title": "Churros con chocolate",
+      "wikipedia": "Churro",
+      "description": "Ridged sticks of fried dough, crisp outside and tender inside, dipped in thick hot chocolate. Use a star nozzle: a smooth round churro can burst in the oil.",
+      "servings": 4, "prep_minutes": 20, "cook_minutes": 25, "total_minutes": 45,
+      "difficulty": "medium",
+      "countries": ["ES"],
+      "terms": [{"kind": "specialty", "name": "Dessert"}, {"kind": "specialty", "name": "Fritter"}],
+      "ingredients": [
+        {"name": "water", "ingredient": "Water", "quantity": "300", "unit": "ml"},
+        {"name": "olive oil", "ingredient": "Olive oil", "quantity": "1", "unit": "tbsp"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "0.75", "unit": "tsp"},
+        {"name": "plain flour", "ingredient": "Flour", "quantity": "250", "unit": "g"},
+        {"name": "baking powder", "ingredient": "Baking powder", "quantity": "0.5", "unit": "tsp"},
+        {"name": "sunflower oil", "ingredient": "Vegetable oil", "quantity": "1", "unit": "l", "note": "for frying"},
+        {"name": "sugar", "ingredient": "Sugar", "quantity": "3", "unit": "tbsp"},
+        {"name": "milk", "ingredient": "Milk", "quantity": "500", "unit": "ml", "section": "For the chocolate"},
+        {"name": "cornstarch", "ingredient": "Cornstarch", "quantity": "1", "unit": "tbsp", "section": "For the chocolate"},
+        {"name": "dark chocolate", "ingredient": "Chocolate", "quantity": "150", "unit": "g", "note": "chopped", "section": "For the chocolate"}
+      ],
+      "steps": [
+        {"instruction": "Whisk the cornstarch into a little of the cold milk. Heat the rest of the milk, stir in the chocolate until melted, add the cornstarch and stir until the chocolate boils and thickens. Keep it warm over very low heat."},
+        {"instruction": "Mix the flour and baking powder in a bowl. Boil the water with the olive oil and salt, pour it over the flour at once and stir hard until there are no dry lumps."},
+        {"instruction": "Let the dough rest until you can handle it. Press it firmly into a piping bag with a star nozzle 1 cm wide, without air pockets.", "duration_seconds": 300},
+        {"instruction": "Heat the sunflower oil to 185 °C in a deep pan that is no more than half full."},
+        {"instruction": "Pipe sticks of 12 cm into the oil and cut them with scissors, five or six at a time. Fry until golden and crisp, turning once.", "duration_seconds": 240},
+        {"instruction": "Drain on kitchen paper, roll in the sugar and serve at once with the hot chocolate."}
+      ]
+    }
+  ]
+}

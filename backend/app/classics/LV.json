@@ -1,0 +1,137 @@
+{
+  "country": "LV",
+  "imports": [],
+  "recipes": [
+    {
+      "title": "Pelēkie zirņi, grey peas with bacon and onion",
+      "wikipedia": "Grey peas",
+      "description": "Large brown-grey peas cooked until creamy, with smoky bacon and golden onions. A glass of kefir is the usual company at Christmas.",
+      "servings": 4,
+      "prep_minutes": 10,
+      "cook_minutes": 80,
+      "total_minutes": 570,
+      "difficulty": "easy",
+      "countries": ["LV"],
+      "terms": [],
+      "ingredients": [
+        {"name": "dried grey peas", "ingredient": "Peas", "quantity": "400", "unit": "g", "note": "or dried marrowfat peas or brown chickpeas"},
+        {"name": "water", "ingredient": "Water", "quantity": "1.5", "unit": "l"},
+        {"name": "smoked streaky bacon", "ingredient": "Bacon", "quantity": "250", "unit": "g", "note": "diced"},
+        {"name": "onions", "ingredient": "Onion", "quantity": "2", "note": "chopped"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1.5", "unit": "tsp"},
+        {"name": "black pepper", "ingredient": "Black pepper", "quantity": "0.5", "unit": "tsp"},
+        {"name": "kefir", "ingredient": "Kefir", "quantity": "500", "unit": "ml", "note": "to drink with it"}
+      ],
+      "steps": [
+        {"instruction": "Soak the peas overnight in plenty of cold water in the fridge, then drain them.", "duration_seconds": 28800},
+        {"instruction": "Cover the peas with the fresh water and boil hard for 10 minutes.", "duration_seconds": 600},
+        {"instruction": "Lower the heat and simmer until the peas are soft but whole. Add the salt near the end.", "duration_seconds": 3600},
+        {"instruction": "Cook the bacon in a cold pan over medium heat until its fat runs and the cubes are brown."},
+        {"instruction": "Add the onions to the bacon and cook until golden.", "duration_seconds": 480},
+        {"instruction": "Drain the peas, season with the black pepper and serve with the bacon, onions and their fat on top. Pour the kefir into glasses."}
+      ]
+    },
+    {
+      "title": "Sklandrausis, rye tart with potato and carrot",
+      "wikipedia": "Sklandrausis",
+      "description": "Small open tarts of unsweetened rye dough with a layer of potato and a sweet layer of carrot with caraway. They are eaten cold, with a glass of milk.",
+      "servings": 10,
+      "prep_minutes": 50,
+      "cook_minutes": 50,
+      "total_minutes": 130,
+      "difficulty": "medium",
+      "countries": ["LV"],
+      "terms": [{"kind": "region", "name": "Kurzeme", "country": "LV"}, {"kind": "specialty", "name": "Pie"}],
+      "ingredients": [
+        {"name": "rye flour", "ingredient": "Rye flour", "quantity": "300", "unit": "g", "section": "For the dough"},
+        {"name": "soft butter", "ingredient": "Butter", "quantity": "60", "unit": "g", "section": "For the dough"},
+        {"name": "warm water", "ingredient": "Water", "quantity": "120", "unit": "ml", "section": "For the dough"},
+        {"name": "salt for the dough", "ingredient": "Salt", "quantity": "0.5", "unit": "tsp", "section": "For the dough"},
+        {"name": "potatoes", "ingredient": "Potato", "quantity": "400", "unit": "g", "section": "For the potato layer"},
+        {"name": "egg", "ingredient": "Egg", "quantity": "1", "section": "For the potato layer"},
+        {"name": "sour cream", "ingredient": "Sour cream", "quantity": "50", "unit": "g", "section": "For the potato layer"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "0.5", "unit": "tsp", "section": "For the potato layer"},
+        {"name": "carrots", "ingredient": "Carrot", "quantity": "500", "unit": "g", "section": "For the carrot layer"},
+        {"name": "egg for the carrots", "ingredient": "Egg", "quantity": "1", "section": "For the carrot layer"},
+        {"name": "sugar", "ingredient": "Sugar", "quantity": "60", "unit": "g", "section": "For the carrot layer"},
+        {"name": "sour cream for the carrots", "ingredient": "Sour cream", "quantity": "50", "unit": "g", "section": "For the carrot layer"},
+        {"name": "caraway seeds", "ingredient": "Caraway", "quantity": "1", "unit": "tsp", "section": "For the carrot layer"}
+      ],
+      "steps": [
+        {"instruction": "Boil the potatoes and carrots in separate pots until very soft, then drain and mash them separately.", "duration_seconds": 1500},
+        {"instruction": "Mix the rye flour, butter, warm water and the salt for the dough. Knead briefly, cover and let it rest.", "duration_seconds": 1200},
+        {"instruction": "Stir the egg, sour cream and salt into the potatoes."},
+        {"instruction": "Stir the other egg, half of the sugar and the sour cream for the carrots into the carrots."},
+        {"instruction": "Heat the oven to 190 °C. Roll the dough to 3 mm and cut ten circles of 12 cm. Fold up the edges and pinch them, to make small cups with a rim of 1.5 cm."},
+        {"instruction": "Spread a thin layer of potato in each cup and a thicker layer of carrot on top. Sprinkle with the caraway seeds and the rest of the sugar."},
+        {"instruction": "Bake until the rims are firm and the carrot is set and lightly brown.", "duration_seconds": 1500},
+        {"instruction": "Cool completely before eating, so that the rims soften."}
+      ]
+    },
+    {
+      "title": "Rupjmaizes kārtojums, layered rye bread dessert",
+      "wikipedia": "Layered rye bread",
+      "description": "Toasted dark rye crumbs, tart berry jam and whipped cream in layers, a little like a trifle. Toast the crumbs until they smell of caramel.",
+      "servings": 6,
+      "prep_minutes": 25,
+      "cook_minutes": 10,
+      "total_minutes": 155,
+      "difficulty": "easy",
+      "countries": ["LV"],
+      "terms": [{"kind": "specialty", "name": "Dessert"}],
+      "ingredients": [
+        {"name": "dark rye bread", "ingredient": "Rye bread", "quantity": "300", "unit": "g", "note": "one or two days old"},
+        {"name": "sugar", "ingredient": "Sugar", "quantity": "60", "unit": "g"},
+        {"name": "cinnamon", "ingredient": "Cinnamon", "quantity": "1", "unit": "tsp"},
+        {"name": "whipping cream", "ingredient": "Cream", "quantity": "400", "unit": "ml", "note": "cold"},
+        {"name": "powdered sugar", "ingredient": "Powdered sugar", "quantity": "2", "unit": "tbsp"},
+        {"name": "vanilla extract", "ingredient": "Vanilla", "quantity": "1", "unit": "tsp"},
+        {"name": "lingonberry jam", "ingredient": "Lingonberry", "quantity": "250", "unit": "g", "note": "or blackcurrant jam"},
+        {"name": "dark chocolate", "ingredient": "Dark chocolate", "quantity": "30", "unit": "g", "note": "grated"}
+      ],
+      "steps": [
+        {"instruction": "Grate the rye bread or pulse it to coarse crumbs."},
+        {"instruction": "Toast the crumbs with the sugar and cinnamon in a dry pan over medium heat, stirring, until dark and crisp.", "duration_seconds": 480},
+        {"instruction": "Spread the crumbs on a plate and let them cool completely."},
+        {"instruction": "Whip the cream with the powdered sugar and vanilla to soft peaks."},
+        {"instruction": "Layer crumbs, lingonberry jam and cream in glasses, two times, and finish with cream."},
+        {"instruction": "Chill, so that the crumbs soften a little.", "duration_seconds": 7200},
+        {"instruction": "Sprinkle with the grated chocolate before serving."}
+      ]
+    },
+    {
+      "title": "Speķrauši, bacon and onion buns",
+      "wikipedia": "Latvian cuisine", "pictured": false,
+      "description": "Small crescent buns filled with smoked bacon and onion, baked for Christmas and midsummer. Chop the filling very finely, so that the buns close well.",
+      "servings": 24,
+      "prep_minutes": 50,
+      "cook_minutes": 18,
+      "total_minutes": 165,
+      "difficulty": "medium",
+      "countries": ["LV"],
+      "terms": [{"kind": "specialty", "name": "Bread"}, {"kind": "specialty", "name": "Pastry"}],
+      "ingredients": [
+        {"name": "plain flour", "ingredient": "Wheat flour", "quantity": "500", "unit": "g", "section": "For the dough"},
+        {"name": "instant yeast", "ingredient": "Yeast", "quantity": "7", "unit": "g", "section": "For the dough"},
+        {"name": "sugar", "ingredient": "Sugar", "quantity": "1", "unit": "tbsp", "section": "For the dough"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1", "unit": "tsp", "section": "For the dough"},
+        {"name": "warm milk", "ingredient": "Milk", "quantity": "270", "unit": "ml", "section": "For the dough"},
+        {"name": "soft butter", "ingredient": "Butter", "quantity": "70", "unit": "g", "section": "For the dough"},
+        {"name": "smoked streaky bacon", "ingredient": "Bacon", "quantity": "350", "unit": "g", "note": "very finely diced", "section": "For the filling"},
+        {"name": "onions", "ingredient": "Onion", "quantity": "2", "note": "very finely chopped", "section": "For the filling"},
+        {"name": "black pepper", "ingredient": "Black pepper", "quantity": "0.5", "unit": "tsp", "section": "For the filling"},
+        {"name": "egg", "ingredient": "Egg", "quantity": "1", "note": "beaten", "section": "For the glaze"}
+      ],
+      "steps": [
+        {"instruction": "Mix the flour, yeast, sugar and salt. Add the warm milk and butter and knead for 10 minutes until smooth."},
+        {"instruction": "Cover and let the dough rise until doubled.", "duration_seconds": 4200},
+        {"instruction": "Cook the bacon in a pan until it is no longer raw. Add the onions and black pepper, cook for 5 minutes and let the filling cool."},
+        {"instruction": "Divide the dough into 24 pieces and flatten them to ovals of 9 cm."},
+        {"instruction": "Put a teaspoon of filling on each, fold over and pinch very well. Lay the buns seam down on lined trays and bend them into crescents."},
+        {"instruction": "Let them rise while the oven heats to 200 °C.", "duration_seconds": 1200},
+        {"instruction": "Brush with the egg and prick each bun once with a fork."},
+        {"instruction": "Bake until golden brown and serve warm.", "duration_seconds": 900}
+      ]
+    }
+  ]
+}

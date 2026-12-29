@@ -1,0 +1,115 @@
+{
+  "country": "TW",
+  "imports": ["Cookbook:Bubble Tea"],
+  "recipes": [
+    {
+      "title": "Niurou mian, red-braised beef noodle soup",
+      "wikipedia": "Taiwanese beef noodle soup",
+      "description": "Beef shank braised until soft in a dark, spicy broth with tomato and star anise, over chewy wheat noodles. It is even better the next day, after a night in the fridge.",
+      "servings": 6,
+      "prep_minutes": 30,
+      "cook_minutes": 180,
+      "total_minutes": 210,
+      "difficulty": "medium",
+      "countries": ["TW"],
+      "terms": [{"kind": "specialty", "name": "Noodles"}, {"kind": "specialty", "name": "Soup"}],
+      "ingredients": [
+        {"name": "beef shank", "ingredient": "Beef", "quantity": "1.2", "unit": "kg", "note": "in 4 cm pieces"},
+        {"name": "vegetable oil", "ingredient": "Vegetable oil", "quantity": "2", "unit": "tbsp"},
+        {"name": "onion", "ingredient": "Onion", "quantity": "1", "note": "in wedges"},
+        {"name": "ginger", "ingredient": "Ginger", "quantity": "40", "unit": "g", "note": "sliced"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "6", "unit": "clove", "note": "crushed"},
+        {"name": "doubanjiang", "ingredient": "Chili bean paste", "quantity": "3", "unit": "tbsp", "note": "chili bean paste"},
+        {"name": "tomatoes", "ingredient": "Tomato", "quantity": "2", "note": "quartered"},
+        {"name": "Shaoxing wine", "ingredient": "Rice wine", "quantity": "100", "unit": "ml", "note": "or dry sherry"},
+        {"name": "light soy sauce", "ingredient": "Soy sauce", "quantity": "100", "unit": "ml"},
+        {"name": "dark soy sauce", "ingredient": "Soy sauce", "quantity": "2", "unit": "tbsp"},
+        {"name": "rock sugar", "ingredient": "Sugar", "quantity": "30", "unit": "g", "note": "or brown sugar"},
+        {"name": "star anise", "ingredient": "Star anise", "quantity": "3"},
+        {"name": "cinnamon stick", "ingredient": "Cinnamon", "quantity": "1"},
+        {"name": "Sichuan pepper", "ingredient": "Sichuan pepper", "quantity": "1", "unit": "tsp"},
+        {"name": "water", "ingredient": "Water", "quantity": "2.5", "unit": "l"},
+        {"name": "dried wheat noodles", "ingredient": "Wheat noodles", "quantity": "600", "unit": "g"},
+        {"name": "bok choy", "ingredient": "Bok choy", "quantity": "300", "unit": "g"},
+        {"name": "pickled mustard greens", "ingredient": "Mustard greens", "quantity": "150", "unit": "g", "note": "rinsed and chopped"},
+        {"name": "cilantro", "ingredient": "Cilantro", "quantity": "1", "unit": "bunch", "note": "chopped"}
+      ],
+      "steps": [
+        {"instruction": "Cover the beef with cold water, bring it to a boil and cook for 3 minutes. Drain and rinse off the foam.", "duration_seconds": 600},
+        {"instruction": "Heat the oil in a large pot and fry the onion, ginger and garlic until brown at the edges. Add the doubanjiang and stir until the oil is red.", "duration_seconds": 360},
+        {"instruction": "Add the tomatoes, wine, both soy sauces and sugar and let it bubble for 2 minutes."},
+        {"instruction": "Tie the star anise, cinnamon and Sichuan pepper in a piece of cloth and add it with the beef and water. Simmer half covered until a spoon cuts the beef.", "duration_seconds": 9000},
+        {"instruction": "Take out the spice bag, skim off the fat and taste for salt."},
+        {"instruction": "Boil the noodles in another pot as the packet says, with the bok choy in the last minute. Drain.", "duration_seconds": 360},
+        {"instruction": "Divide the noodles and bok choy among 6 bowls, add beef and boiling broth, and finish with the mustard greens and cilantro."}
+      ]
+    },
+    {
+      "title": "Lu rou fan, soy-braised pork belly on rice",
+      "wikipedia": "Minced pork rice",
+      "description": "Small strips of pork belly cooked down with soy, rice wine and fried shallots until the sauce sticks to your lips. A spoon of it is enough for a bowl of rice.",
+      "servings": 6,
+      "prep_minutes": 25,
+      "cook_minutes": 110,
+      "total_minutes": 135,
+      "difficulty": "easy",
+      "countries": ["TW"],
+      "terms": [{"kind": "specialty", "name": "Rice"}],
+      "ingredients": [
+        {"name": "skin-on pork belly", "ingredient": "Pork", "quantity": "800", "unit": "g", "note": "in strips of 5 mm"},
+        {"name": "fried shallots", "ingredient": "Shallot", "quantity": "80", "unit": "g", "note": "bought ready, crushed"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "4", "unit": "clove", "note": "chopped"},
+        {"name": "rock sugar", "ingredient": "Sugar", "quantity": "30", "unit": "g", "note": "or brown sugar"},
+        {"name": "Taiwanese rice wine", "ingredient": "Rice wine", "quantity": "100", "unit": "ml", "note": "or dry sherry"},
+        {"name": "light soy sauce", "ingredient": "Soy sauce", "quantity": "90", "unit": "ml"},
+        {"name": "dark soy sauce", "ingredient": "Soy sauce", "quantity": "1", "unit": "tbsp"},
+        {"name": "five-spice powder", "ingredient": "Five-spice powder", "quantity": "1", "unit": "tsp"},
+        {"name": "star anise", "ingredient": "Star anise", "quantity": "2"},
+        {"name": "water", "ingredient": "Water", "quantity": "700", "unit": "ml"},
+        {"name": "eggs", "ingredient": "Egg", "quantity": "6", "note": "hard-boiled and peeled"},
+        {"name": "short-grain rice", "ingredient": "Rice", "quantity": "450", "unit": "g"},
+        {"name": "pickled daikon", "ingredient": "Pickled radish", "quantity": "100", "unit": "g", "note": "sliced, to serve"}
+      ],
+      "steps": [
+        {"instruction": "Put the pork belly in a dry heavy pot over medium heat and fry until it gives fat and the edges are golden.", "duration_seconds": 720},
+        {"instruction": "Add the garlic and sugar and stir until the pork is glossy and brown.", "duration_seconds": 180},
+        {"instruction": "Pour in the rice wine and let it bubble. Add both soy sauces, the five-spice powder, star anise, fried shallots and water."},
+        {"instruction": "Cover and simmer on the lowest heat, stirring now and then.", "duration_seconds": 3600},
+        {"instruction": "Add the peeled eggs and cook without a lid until the pork melts in the mouth and the sauce is thick.", "duration_seconds": 1800},
+        {"instruction": "Meanwhile rinse and cook the rice.", "duration_seconds": 1200},
+        {"instruction": "Take out the star anise. Spoon the pork and sauce over the rice and serve with an egg and the pickled daikon."}
+      ]
+    },
+    {
+      "title": "San bei ji, three-cup chicken with basil",
+      "wikipedia": "Sanbeiji",
+      "description": "Chicken in a sticky glaze of sesame oil, soy sauce and rice wine, with whole garlic, ginger and a big handful of basil. Cook the ginger slowly at the start, until it curls.",
+      "servings": 4,
+      "prep_minutes": 15,
+      "cook_minutes": 30,
+      "total_minutes": 45,
+      "difficulty": "easy",
+      "countries": ["TW", "CN"],
+      "terms": [],
+      "ingredients": [
+        {"name": "bone-in chicken thighs", "ingredient": "Chicken", "quantity": "1", "unit": "kg", "note": "chopped in 4 cm pieces by the butcher, or 700 g boneless"},
+        {"name": "toasted sesame oil", "ingredient": "Sesame oil", "quantity": "4", "unit": "tbsp"},
+        {"name": "ginger", "ingredient": "Ginger", "quantity": "60", "unit": "g", "note": "in thin slices"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "12", "unit": "clove", "note": "whole"},
+        {"name": "dried red chiles", "ingredient": "Chili", "quantity": "3"},
+        {"name": "rice wine", "ingredient": "Rice wine", "quantity": "120", "unit": "ml"},
+        {"name": "soy sauce", "ingredient": "Soy sauce", "quantity": "80", "unit": "ml"},
+        {"name": "sugar", "ingredient": "Sugar", "quantity": "1.5", "unit": "tbsp"},
+        {"name": "Thai basil leaves", "ingredient": "Thai basil", "quantity": "40", "unit": "g"}
+      ],
+      "steps": [
+        {"instruction": "Warm the sesame oil in a wok over low heat and cook the ginger until its edges curl.", "duration_seconds": 240},
+        {"instruction": "Add the garlic and dried chiles and stir until the garlic is pale gold.", "duration_seconds": 120},
+        {"instruction": "Raise the heat, add the chicken and fry until it is brown on all sides.", "duration_seconds": 420},
+        {"instruction": "Add the rice wine, soy sauce and sugar, bring to a boil, cover and simmer.", "duration_seconds": 600},
+        {"instruction": "Take off the lid and boil, turning the pieces, until the sauce is a sticky glaze and the chicken is 74 °C in the center.", "duration_seconds": 360},
+        {"instruction": "Take the wok off the heat, stir in the basil until it wilts and serve with rice."}
+      ]
+    }
+  ]
+}

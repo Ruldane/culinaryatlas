@@ -1,0 +1,119 @@
+{
+  "country": "MX",
+  "imports": [],
+  "recipes": [
+    {
+      "title": "Mole poblano with chicken",
+      "wikipedia": "Mole (sauce)",
+      "description": "The dark festive sauce of Puebla: dried chilies, nuts, seeds, spices and a little chocolate, fried and simmered for a long time. It is savory and deep, not sweet. It keeps for a week in the fridge.",
+      "servings": 8, "prep_minutes": 60, "cook_minutes": 105, "total_minutes": 165,
+      "difficulty": "hard",
+      "countries": ["MX"],
+      "terms": [{"kind": "region", "name": "Puebla", "country": "MX"}, {"kind": "specialty", "name": "Sauce"}],
+      "ingredients": [
+        {"name": "chicken legs", "ingredient": "Chicken", "quantity": "2", "unit": "kg", "note": "cut into thighs and drumsticks"},
+        {"name": "onion", "ingredient": "Onion", "quantity": "1", "note": "halved"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "6", "unit": "clove", "note": "unpeeled"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1", "unit": "tbsp"},
+        {"name": "dried ancho chilies", "ingredient": "Ancho chili", "quantity": "5"},
+        {"name": "dried mulato chilies", "ingredient": "Mulato chili", "quantity": "5", "note": "or more ancho"},
+        {"name": "dried pasilla chilies", "ingredient": "Pasilla chili", "quantity": "4"},
+        {"name": "lard or oil", "ingredient": "Lard", "quantity": "100", "unit": "g"},
+        {"name": "almonds", "ingredient": "Almond", "quantity": "60", "unit": "g"},
+        {"name": "peanuts", "ingredient": "Peanut", "quantity": "50", "unit": "g", "note": "unsalted"},
+        {"name": "raisins", "ingredient": "Raisin", "quantity": "50", "unit": "g"},
+        {"name": "sesame seeds", "ingredient": "Sesame seed", "quantity": "60", "unit": "g"},
+        {"name": "ripe plantain", "ingredient": "Plantain", "quantity": "0.5", "note": "sliced"},
+        {"name": "corn tortillas", "ingredient": "Tortilla", "quantity": "2", "note": "torn"},
+        {"name": "tomatoes", "ingredient": "Tomato", "quantity": "3"},
+        {"name": "cloves", "ingredient": "Clove", "quantity": "3"},
+        {"name": "black peppercorns", "ingredient": "Black pepper", "quantity": "5"},
+        {"name": "aniseed", "ingredient": "Anise", "quantity": "0.25", "unit": "tsp"},
+        {"name": "ground cinnamon", "ingredient": "Cinnamon", "quantity": "1", "unit": "tsp"},
+        {"name": "Mexican chocolate", "ingredient": "Chocolate", "quantity": "90", "unit": "g", "note": "or dark chocolate with a pinch of cinnamon"},
+        {"name": "sugar", "ingredient": "Sugar", "quantity": "1", "unit": "tbsp"},
+        {"name": "cooked white rice", "ingredient": "Rice", "quantity": "1.2", "unit": "kg", "note": "to serve"}
+      ],
+      "steps": [
+        {"instruction": "Simmer the chicken with half of the onion, 2 cloves of garlic and 2 teaspoons of the salt in 2.5 liters of water for 25 minutes. Keep the broth.", "duration_seconds": 1500},
+        {"instruction": "Take the stems and seeds out of the ancho, mulato and pasilla chilies. Fry them in half of the lard for 10 seconds on each side; they must not blacken. Soak them in 1 liter of the hot broth.", "duration_seconds": 1200},
+        {"instruction": "In the same fat, brown the almonds, peanuts, raisins, plantain and tortillas one after the other and take them out.", "duration_seconds": 600},
+        {"instruction": "Toast 50 g of the sesame seeds in a dry pan with the cloves, peppercorns and aniseed until golden.", "duration_seconds": 180},
+        {"instruction": "Char the tomatoes, the other half of the onion and the last 4 cloves of garlic in the dry pan until soft. Peel the garlic.", "duration_seconds": 600},
+        {"instruction": "Blend everything in batches with the chilies, their liquid and the cinnamon until very smooth, then push it through a sieve."},
+        {"instruction": "Heat the rest of the lard in a wide pot, add the sauce, and cook it over low heat, stirring often, until thick and dark. Thin it with broth when it gets stiff.", "duration_seconds": 2100},
+        {"instruction": "Stir in the chocolate, sugar and last teaspoon of salt. Add the chicken and simmer until it reaches 74 °C in the center.", "duration_seconds": 1200},
+        {"instruction": "Serve with the rice and scatter the other 10 g of sesame seeds on top."}
+      ]
+    },
+    {
+      "title": "Pozole rojo",
+      "wikipedia": "Pozole",
+      "pictured": false,
+      "description": "Fat white corn kernels and tender pork in a red chili broth. Everyone finishes the bowl at the table with cabbage, radish, onion, oregano and lime, and the crunch is half of the pleasure.",
+      "servings": 8, "prep_minutes": 35, "cook_minutes": 150, "total_minutes": 185,
+      "difficulty": "medium",
+      "countries": ["MX"],
+      "terms": [{"kind": "specialty", "name": "Soup"}],
+      "ingredients": [
+        {"name": "pork shoulder", "ingredient": "Pork", "quantity": "1.3", "unit": "kg", "note": "in large pieces"},
+        {"name": "pork ribs or trotter", "ingredient": "Pork", "quantity": "500", "unit": "g", "note": "for a richer broth"},
+        {"name": "onions", "ingredient": "Onion", "quantity": "2"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "8", "unit": "clove"},
+        {"name": "bay leaves", "ingredient": "Bay leaf", "quantity": "2"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1.5", "unit": "tbsp"},
+        {"name": "canned white hominy", "ingredient": "Hominy", "quantity": "1.6", "unit": "kg", "note": "drained and rinsed"},
+        {"name": "dried guajillo chilies", "ingredient": "Guajillo chili", "quantity": "6", "note": "seeded"},
+        {"name": "dried ancho chilies", "ingredient": "Ancho chili", "quantity": "3", "note": "seeded"},
+        {"name": "vegetable oil", "ingredient": "Vegetable oil", "quantity": "1", "unit": "tbsp"},
+        {"name": "dried oregano", "ingredient": "Oregano", "quantity": "1", "unit": "tbsp"},
+        {"name": "white cabbage", "ingredient": "Cabbage", "quantity": "0.5", "note": "finely shredded"},
+        {"name": "radishes", "ingredient": "Radish", "quantity": "10", "note": "thinly sliced"},
+        {"name": "limes", "ingredient": "Lime", "quantity": "4", "note": "in wedges"},
+        {"name": "tostadas", "ingredient": "Tortilla", "quantity": "16", "note": "crisp corn tortillas, to serve"}
+      ],
+      "steps": [
+        {"instruction": "Put the pork shoulder and ribs in a large pot with 1 onion, 5 cloves of garlic, the bay leaves, salt and 4 liters of water. Bring to a boil, skim, and simmer until the meat falls apart.", "duration_seconds": 6600},
+        {"instruction": "Soak the guajillo and ancho chilies in boiling water until soft.", "duration_seconds": 1200},
+        {"instruction": "Blend the chilies with the last 3 cloves of garlic, 1 teaspoon of the oregano and 300 ml of broth. Strain, then fry the sauce in the oil for 5 minutes.", "duration_seconds": 300},
+        {"instruction": "Lift out the meat, onion and bay leaves. Shred the meat and throw away the bones."},
+        {"instruction": "Stir the chili sauce, hominy and shredded meat into the broth. Simmer until the hominy is tender and the soup is red all through.", "duration_seconds": 2100},
+        {"instruction": "Chop the other onion finely. Set it out in bowls with the cabbage, radishes, limes, tostadas and the rest of the oregano."},
+        {"instruction": "Taste the soup for salt, serve it very hot, and let everyone add the toppings."}
+      ]
+    },
+    {
+      "title": "Pan de muerto",
+      "wikipedia": "Pan de muerto",
+      "description": "Soft, buttery bread scented with orange blossom and orange zest, with bones of dough across the top and a coat of sugar. Families share it and set it on altars for the Day of the Dead.",
+      "servings": 10, "prep_minutes": 45, "cook_minutes": 35, "total_minutes": 260,
+      "difficulty": "medium",
+      "countries": ["MX"],
+      "terms": [{"kind": "specialty", "name": "Bread"}, {"kind": "specialty", "name": "Dessert"}],
+      "ingredients": [
+        {"name": "strong white flour", "ingredient": "Flour", "quantity": "500", "unit": "g"},
+        {"name": "sugar", "ingredient": "Sugar", "quantity": "100", "unit": "g"},
+        {"name": "instant yeast", "ingredient": "Yeast", "quantity": "8", "unit": "g"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1", "unit": "tsp"},
+        {"name": "eggs", "ingredient": "Egg", "quantity": "3"},
+        {"name": "milk", "ingredient": "Milk", "quantity": "130", "unit": "ml", "note": "lukewarm"},
+        {"name": "orange", "ingredient": "Orange", "quantity": "1", "note": "zest only, finely grated"},
+        {"name": "orange blossom water", "ingredient": "Orange blossom water", "quantity": "1", "unit": "tbsp"},
+        {"name": "soft butter", "ingredient": "Butter", "quantity": "120", "unit": "g"},
+        {"name": "egg", "ingredient": "Egg", "quantity": "1", "note": "beaten", "section": "To finish"},
+        {"name": "butter", "ingredient": "Butter", "quantity": "40", "unit": "g", "note": "melted", "section": "To finish"},
+        {"name": "sugar", "ingredient": "Sugar", "quantity": "60", "unit": "g", "section": "To finish"}
+      ],
+      "steps": [
+        {"instruction": "Mix the flour, 100 g of sugar, yeast and salt. Add the 3 eggs, milk, orange zest and orange blossom water and knead to a dough.", "duration_seconds": 300},
+        {"instruction": "Work in the soft butter a piece at a time and knead until the dough is smooth and stretchy. It stays soft; do not add much flour.", "duration_seconds": 720},
+        {"instruction": "Cover and let it rise until double.", "duration_seconds": 6300},
+        {"instruction": "Set aside a fifth of the dough. Divide the rest in 2, shape two smooth balls, and put them on a tray lined with baking paper."},
+        {"instruction": "Roll the small piece into 4 ropes with knobs, pressing with spread fingers, and 2 little balls. Lay two ropes across each loaf and set a ball in the middle. Stick them on with a little beaten egg."},
+        {"instruction": "Cover and let the loaves rise until puffy. Heat the oven to 180 °C.", "duration_seconds": 3600},
+        {"instruction": "Brush with the rest of the beaten egg and bake until deep golden and hollow when tapped, 93 °C in the center.", "duration_seconds": 1800},
+        {"instruction": "Let them cool for 20 minutes. Brush with the melted butter and cover with 60 g of sugar.", "duration_seconds": 1200}
+      ]
+    }
+  ]
+}

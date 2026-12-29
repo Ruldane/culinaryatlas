@@ -1,0 +1,71 @@
+{
+  "country": "RW",
+  "imports": [
+    "Cookbook:Rwandan Goat Brochette",
+    "Cookbook:Ugali (Rwandan Cornmeal Porridge)"
+  ],
+  "recipes": [
+    {
+      "title": "Isombe, cassava leaves with peanut and eggplant",
+      "wikipedia": "Isombe",
+      "description": "Pounded cassava leaves cooked for a long time with eggplant, spinach and peanut butter into a thick green stew. The leaves must boil hard first, without a lid: never eat them raw or half cooked.",
+      "servings": 6,
+      "prep_minutes": 20,
+      "cook_minutes": 110,
+      "total_minutes": 130,
+      "difficulty": "medium",
+      "countries": ["RW", "BI"],
+      "terms": [{"kind": "specialty", "name": "Stew"}],
+      "ingredients": [
+        {"name": "frozen pounded cassava leaves", "ingredient": "Cassava leaves", "quantity": "800", "unit": "g", "note": "thawed; or chopped kale, boiled for only 20 minutes"},
+        {"name": "water", "ingredient": "Water", "quantity": "2.5", "unit": "l"},
+        {"name": "eggplants", "ingredient": "Eggplant", "quantity": "2", "note": "diced"},
+        {"name": "green peppers", "ingredient": "Green pepper", "quantity": "2", "note": "diced"},
+        {"name": "leeks", "ingredient": "Leek", "quantity": "2", "note": "sliced"},
+        {"name": "spinach", "ingredient": "Spinach", "quantity": "300", "unit": "g", "note": "chopped"},
+        {"name": "red palm oil", "ingredient": "Palm oil", "quantity": "3", "unit": "tbsp", "note": "or neutral oil"},
+        {"name": "onion", "ingredient": "Onion", "quantity": "1", "note": "chopped"},
+        {"name": "smooth peanut butter", "ingredient": "Peanut butter", "quantity": "150", "unit": "g", "note": "unsweetened"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1.5", "unit": "tsp"}
+      ],
+      "steps": [
+        {"instruction": "Put the cassava leaves in a large pot with 2 l of the water. Boil them without a lid, in a well-aired kitchen, for a full hour. Then drain them and discard the water.", "duration_seconds": 3600},
+        {"instruction": "Warm the palm oil in the same pot and cook the onion and the leeks until soft.", "duration_seconds": 480},
+        {"instruction": "Add the drained leaves, eggplants, green peppers, spinach and the other 500 ml of water. Cover and simmer until everything is very soft.", "duration_seconds": 1800},
+        {"instruction": "Loosen the peanut butter with a ladle of the hot liquid, and stir it into the pot with the salt."},
+        {"instruction": "Simmer on low heat, stirring often, until the stew is thick and the oil shows on top.", "duration_seconds": 900},
+        {"instruction": "Taste for salt and serve hot."}
+      ]
+    },
+    {
+      "title": "Ibihaza, pumpkin with beans",
+      "wikipedia": "Rwandan cuisine", "pictured": false,
+      "description": "Chunks of pumpkin cooked on top of a pot of beans, filling and slightly sweet. In Rwanda the skin often stays on and is left on the plate. Add the pumpkin late, so that it does not dissolve.",
+      "servings": 6,
+      "prep_minutes": 20,
+      "cook_minutes": 100,
+      "total_minutes": 600,
+      "difficulty": "easy",
+      "countries": ["RW", "BI"],
+      "terms": [{"kind": "specialty", "name": "Stew"}],
+      "ingredients": [
+        {"name": "dried red kidney beans", "ingredient": "Beans", "quantity": "350", "unit": "g"},
+        {"name": "water", "ingredient": "Water", "quantity": "2", "unit": "l", "note": "plus more for soaking"},
+        {"name": "pumpkin", "ingredient": "Pumpkin", "quantity": "1.2", "unit": "kg", "note": "seeded, in large chunks, with or without the skin"},
+        {"name": "neutral oil", "ingredient": "Vegetable oil", "quantity": "3", "unit": "tbsp"},
+        {"name": "onions", "ingredient": "Onion", "quantity": "2", "note": "sliced"},
+        {"name": "tomatoes", "ingredient": "Tomato", "quantity": "2", "note": "chopped"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1.5", "unit": "tsp"}
+      ],
+      "steps": [
+        {"instruction": "Cover the kidney beans with plenty of cold water and soak them in the fridge overnight. Drain and rinse them.", "duration_seconds": 28800},
+        {"instruction": "Put the beans in a large pot with the fresh water. Boil hard for at least 10 minutes: this makes kidney beans safe to eat.", "duration_seconds": 600},
+        {"instruction": "Lower the heat, cover and simmer until the beans are completely soft.", "duration_seconds": 3600},
+        {"instruction": "Meanwhile, heat the oil and fry the onions until brown. Add the tomatoes and salt, and cook until thick.", "duration_seconds": 720},
+        {"instruction": "Pour off the liquid until it just covers the beans. Stir in the onions and tomatoes, and lay the pumpkin on top."},
+        {"instruction": "Cover and cook over medium-low heat until a fork slides into the pumpkin and little liquid is left.", "duration_seconds": 1500},
+        {"instruction": "Fold gently, so that the pumpkin stays in pieces, and serve hot."}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,122 @@
+{
+  "country": "GN",
+  "imports": [],
+  "recipes": [
+    {
+      "title": "Konkoé, smoked catfish and vegetable stew",
+      "wikipedia": "Cuisine of Guinea", "pictured": false,
+      "description": "Smoked catfish and vegetables in a deep red palm oil and tomato sauce, ladled over rice. Smoked fish is salty, so taste the sauce before you add salt.",
+      "servings": 5, "prep_minutes": 30, "cook_minutes": 55, "total_minutes": 85,
+      "difficulty": "medium",
+      "countries": ["GN"],
+      "terms": [{"kind": "specialty", "name": "Stew"}],
+      "ingredients": [
+        {"name": "smoked catfish", "ingredient": "Catfish", "quantity": "500", "unit": "g", "note": "or other firm smoked fish, cooked and ready to eat"},
+        {"name": "red palm oil", "ingredient": "Palm oil", "quantity": "80", "unit": "ml"},
+        {"name": "onions", "ingredient": "Onion", "quantity": "2", "note": "blended"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "3", "unit": "clove", "note": "crushed"},
+        {"name": "tomato paste", "ingredient": "Tomato paste", "quantity": "3", "unit": "tbsp"},
+        {"name": "tomatoes", "ingredient": "Tomato", "quantity": "2", "note": "blended"},
+        {"name": "fish stock cube", "ingredient": "Stock cube", "quantity": "1"},
+        {"name": "Scotch bonnet chili", "ingredient": "Scotch bonnet chili", "quantity": "1", "note": "whole"},
+        {"name": "cassava", "ingredient": "Cassava", "quantity": "300", "unit": "g"},
+        {"name": "carrots", "ingredient": "Carrot", "quantity": "2", "note": "in thick slices"},
+        {"name": "eggplant", "ingredient": "Eggplant", "quantity": "1", "note": "in large cubes"},
+        {"name": "white cabbage", "ingredient": "Cabbage", "quantity": "250", "unit": "g", "note": "in wedges"},
+        {"name": "okra", "ingredient": "Okra", "quantity": "150", "unit": "g", "note": "trimmed"},
+        {"name": "white rice", "ingredient": "Rice", "quantity": "400", "unit": "g", "note": "cooked, to serve"}
+      ],
+      "steps": [
+        {"instruction": "Pour warm water over the smoked catfish and leave it for 10 minutes. Drain it, take off the skin, pull out the bones and break the fish into large pieces.", "duration_seconds": 600},
+        {"instruction": "Warm the palm oil in a wide pot and cook the onions and garlic for 6 minutes. Add the tomato paste and fry it for 4 minutes, until it darkens.", "duration_seconds": 600},
+        {"instruction": "Stir in the tomatoes, the stock cube, the whole chili and 1.2 liters of water and bring to a boil."},
+        {"instruction": "Peel the cassava down to the white flesh, remove the core and cut it into pieces. Add it with the carrots and simmer for 15 minutes.", "duration_seconds": 900},
+        {"instruction": "Add the eggplant and cabbage and cook for 10 minutes, then add the okra and the catfish and simmer for 10 minutes. The cassava must be completely soft.", "duration_seconds": 1200},
+        {"instruction": "Take out the chili and serve the stew at once over the hot rice."}
+      ]
+    },
+    {
+      "title": "Fouti, okra and eggplant with fonio",
+      "wikipedia": "Cuisine of Guinea", "pictured": false,
+      "description": "Fonio, a tiny grain that tastes a little of nuts, under a thick crushed sauce of okra, eggplant and beans. A meatless meal; rinse the fonio well, because it can hold fine sand.",
+      "servings": 4, "prep_minutes": 20, "cook_minutes": 45, "total_minutes": 65,
+      "difficulty": "easy",
+      "countries": ["GN"],
+      "terms": [{"kind": "region", "name": "Fouta Djallon", "country": "GN"}],
+      "ingredients": [
+        {"name": "eggplants", "ingredient": "Eggplant", "quantity": "2", "note": "peeled and cubed"},
+        {"name": "okra", "ingredient": "Okra", "quantity": "250", "unit": "g", "note": "trimmed"},
+        {"name": "onions", "ingredient": "Onion", "quantity": "2", "note": "1 quartered, 1 sliced"},
+        {"name": "tomatoes", "ingredient": "Tomato", "quantity": "2", "note": "halved"},
+        {"name": "vegetable stock cube", "ingredient": "Stock cube", "quantity": "1"},
+        {"name": "canned kidney beans", "ingredient": "Kidney bean", "quantity": "240", "unit": "g", "note": "drained weight, rinsed"},
+        {"name": "hot chili", "ingredient": "Chili", "quantity": "1", "note": "whole"},
+        {"name": "red palm oil", "ingredient": "Palm oil", "quantity": "4", "unit": "tbsp", "note": "or peanut oil"},
+        {"name": "lemon", "ingredient": "Lemon", "quantity": "0.5", "note": "juice only"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1", "unit": "tsp"},
+        {"name": "fonio", "ingredient": "Fonio", "quantity": "300", "unit": "g", "note": "or fine couscous, prepared as the packet says"}
+      ],
+      "steps": [
+        {"instruction": "Put the eggplants, okra, quartered onion, tomatoes, chili and stock cube in a pot with 600 ml of water. Simmer for 20 minutes, until everything is very soft.", "duration_seconds": 1200},
+        {"instruction": "Take out the chili. Lift the vegetables into a bowl with a slotted spoon and crush them with a fork or a pestle."},
+        {"instruction": "Return the crushed vegetables to the pot, add the kidney beans and half of the salt and simmer for 10 minutes, until thick.", "duration_seconds": 600},
+        {"instruction": "Meanwhile fry the sliced onion in the palm oil until brown at the edges, about 8 minutes.", "duration_seconds": 480},
+        {"instruction": "Rinse the fonio in several waters and drain it. Bring 600 ml of water to a boil with the rest of the salt, add the fonio, cover and cook on low heat for 5 minutes. Leave it off the heat for 5 minutes and fluff it with a fork.", "duration_seconds": 600},
+        {"instruction": "Stir the lemon juice into the sauce. Serve it over the fonio with the fried onion and its red oil."}
+      ]
+    },
+    {
+      "title": "Maffi hakko bantara, sweet potato leaf sauce",
+      "wikipedia": "Cuisine of Guinea", "pictured": false,
+      "description": "Finely cut sweet potato leaves cooked with beef, a spoon of peanut butter and palm oil until they turn into a thick green sauce for rice. Only sweet potato leaves are edible, never those of the white potato.",
+      "servings": 5, "prep_minutes": 25, "cook_minutes": 80, "total_minutes": 105,
+      "difficulty": "easy",
+      "countries": ["GN"],
+      "terms": [{"kind": "specialty", "name": "Stew"}],
+      "ingredients": [
+        {"name": "stewing beef", "ingredient": "Beef", "quantity": "600", "unit": "g", "note": "in small cubes"},
+        {"name": "onions", "ingredient": "Onion", "quantity": "2", "note": "chopped"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "3", "unit": "clove", "note": "crushed"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1.5", "unit": "tsp"},
+        {"name": "sweet potato leaves", "ingredient": "Sweet potato leaves", "quantity": "700", "unit": "g", "note": "without the thick stems; or spinach"},
+        {"name": "unsweetened peanut butter", "ingredient": "Peanut butter", "quantity": "80", "unit": "g"},
+        {"name": "smoked fish", "ingredient": "Smoked fish", "quantity": "100", "unit": "g", "note": "boned and flaked"},
+        {"name": "hot chili", "ingredient": "Chili", "quantity": "1", "note": "whole"},
+        {"name": "red palm oil", "ingredient": "Palm oil", "quantity": "80", "unit": "ml"},
+        {"name": "white rice", "ingredient": "Rice", "quantity": "400", "unit": "g", "note": "cooked, to serve"}
+      ],
+      "steps": [
+        {"instruction": "Put the beef in a pot with half of the onions, the garlic, salt and 1.2 liters of water. Simmer for 45 minutes, until nearly tender.", "duration_seconds": 2700},
+        {"instruction": "Wash the sweet potato leaves in several waters, roll them up in bundles and cut them as thin as you can."},
+        {"instruction": "Add the leaves, the rest of the onions and the whole chili to the pot. Cook uncovered for 15 minutes.", "duration_seconds": 900},
+        {"instruction": "Loosen the peanut butter with a ladle of the hot broth and stir it into the pot with the smoked fish."},
+        {"instruction": "Pour in the palm oil and simmer on low heat for 15 to 20 minutes, stirring often, until the beef is soft, the sauce is thick and the red oil shines on top.", "duration_seconds": 1200},
+        {"instruction": "Take out the chili and serve the sauce hot over the rice."}
+      ]
+    },
+    {
+      "title": "M'boyri, rice pearl porridge with lemon",
+      "wikipedia": "Rolled flour porridge",
+      "description": "Small pearls of rice flour in a light, sweet and lemony porridge, drunk warm from a bowl. Sprinkle the water drop by drop, so that the flour rolls into beads and not into dough.",
+      "servings": 4, "prep_minutes": 25, "cook_minutes": 20, "total_minutes": 45,
+      "difficulty": "medium",
+      "countries": ["GN"],
+      "terms": [{"kind": "specialty", "name": "Porridge"}],
+      "ingredients": [
+        {"name": "rice flour", "ingredient": "Rice flour", "quantity": "250", "unit": "g"},
+        {"name": "salt", "ingredient": "Salt", "text": "A pinch of salt"},
+        {"name": "sugar", "ingredient": "Sugar", "quantity": "80", "unit": "g"},
+        {"name": "lemon", "ingredient": "Lemon", "quantity": "1", "note": "juice only"},
+        {"name": "evaporated milk", "ingredient": "Milk", "quantity": "150", "unit": "ml", "note": "to serve"}
+      ],
+      "steps": [
+        {"instruction": "Keep 2 tablespoons of the rice flour aside. Put the rest in a wide bowl and sprinkle it with about 100 ml of water, a little at a time, while you rub and roll it with open fingers until beads the size of peppercorns form."},
+        {"instruction": "Shake the beads in a sieve to remove loose flour. Sprinkle that flour with a few drops of water and roll it again."},
+        {"instruction": "Bring 1.2 liters of water to a boil with the salt. Tip in the pearls in a thin stream and stir gently so that they do not stick."},
+        {"instruction": "Simmer for 12 minutes, until the pearls float and are tender all the way through.", "duration_seconds": 720},
+        {"instruction": "Mix the rice flour that you kept with 100 ml of cold water, stir it into the pot and cook for 3 minutes, until the porridge is lightly thick.", "duration_seconds": 180},
+        {"instruction": "Take it off the heat, stir in the sugar and lemon juice and pour it into bowls. Add a spoonful of evaporated milk to each bowl just before you eat, so that it does not curdle."}
+      ]
+    }
+  ]
+}

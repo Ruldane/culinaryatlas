@@ -1,0 +1,61 @@
+{
+  "country": "TK",
+  "imports": [],
+  "recipes": [
+    {
+      "title": "Puta, round doughnuts",
+      "wikipedia": "Tokelauan cuisine", "pictured": false,
+      "description": "Plain round yeast doughnuts, barely sweet, for breakfast or tea. The dough is soft on purpose: oil your hands and do not add more flour.",
+      "servings": 16,
+      "prep_minutes": 25,
+      "cook_minutes": 30,
+      "total_minutes": 130,
+      "difficulty": "medium",
+      "countries": ["TK"],
+      "terms": [{"kind": "specialty", "name": "Fritter"}],
+      "ingredients": [
+        {"name": "all-purpose flour", "ingredient": "Flour", "quantity": "450", "unit": "g"},
+        {"name": "instant yeast", "ingredient": "Yeast", "quantity": "7", "unit": "g"},
+        {"name": "sugar", "ingredient": "Sugar", "quantity": "70", "unit": "g"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "0.75", "unit": "tsp"},
+        {"name": "lukewarm water", "ingredient": "Water", "quantity": "200", "unit": "ml"},
+        {"name": "coconut milk", "ingredient": "Coconut milk", "quantity": "100", "unit": "ml"},
+        {"name": "vegetable oil", "ingredient": "Vegetable oil", "quantity": "1", "unit": "l", "note": "for frying, plus a little for your hands"}
+      ],
+      "steps": [
+        {"instruction": "Mix the flour, yeast, sugar and salt in a large bowl."},
+        {"instruction": "Add the water and coconut milk and beat with a spoon for 3 minutes to a soft, sticky dough."},
+        {"instruction": "Cover and leave in a warm place until doubled and full of bubbles.", "duration_seconds": 4500},
+        {"instruction": "Heat the oil to 170 °C in a deep pot, no more than half full."},
+        {"instruction": "With oiled hands pull off pieces the size of a small egg and shape them into balls."},
+        {"instruction": "Fry 4 or 5 at a time, turning often, until deep golden and light in weight.", "duration_seconds": 360},
+        {"instruction": "Break one open to check that the middle is not wet. Drain on paper and serve warm."}
+      ]
+    },
+    {
+      "title": "Puleleti, coconut and syrup balls",
+      "wikipedia": "Tokelauan cuisine", "pictured": false,
+      "description": "Chewy little balls of dried coconut held together by dark coconut syrup, and nothing else but salt. The syrup must boil to the soft ball stage to hold them.",
+      "servings": 8,
+      "prep_minutes": 15,
+      "cook_minutes": 15,
+      "total_minutes": 60,
+      "difficulty": "easy",
+      "countries": ["TK", "TV"],
+      "terms": [{"kind": "specialty", "name": "Dessert"}],
+      "ingredients": [
+        {"name": "unsweetened dried coconut", "ingredient": "Coconut", "quantity": "200", "unit": "g", "note": "finely grated"},
+        {"name": "coconut syrup", "ingredient": "Coconut syrup", "quantity": "200", "unit": "ml", "note": "or maple syrup or golden syrup"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "0.25", "unit": "tsp"}
+      ],
+      "steps": [
+        {"instruction": "Toast the dried coconut in a dry pan on low heat, stirring, until it smells sweet and is just turning golden. Tip it into a bowl.", "duration_seconds": 300},
+        {"instruction": "Boil the coconut syrup with the salt in a small pan until it reads 115 °C, or a drop in cold water forms a soft ball.", "duration_seconds": 420},
+        {"instruction": "Pour the syrup over the coconut and stir fast until every flake is coated."},
+        {"instruction": "Wait until you can touch the mix without burning yourself.", "duration_seconds": 300},
+        {"instruction": "With wet hands press it firmly into 24 small balls."},
+        {"instruction": "Let them set on baking paper. They keep for a week in a closed box.", "duration_seconds": 1500}
+      ]
+    }
+  ]
+}

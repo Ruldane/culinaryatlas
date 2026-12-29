@@ -1,0 +1,128 @@
+{
+  "country": "SS",
+  "imports": [],
+  "recipes": [
+    {
+      "title": "Combo, spinach with peanut butter and tomatoes",
+      "wikipedia": "South Sudanese cuisine", "pictured": false,
+      "description": "Greens cooked down with tomatoes and onions, then bound with peanut butter into a thick, savory sauce. Serve it with rice, bread or a stiff porridge. Add the peanut butter late, because it burns easily.",
+      "servings": 4,
+      "prep_minutes": 15,
+      "cook_minutes": 30,
+      "total_minutes": 45,
+      "difficulty": "easy",
+      "countries": ["SS"],
+      "terms": [{"kind": "specialty", "name": "Stew"}],
+      "ingredients": [
+        {"name": "spinach", "ingredient": "Spinach", "quantity": "800", "unit": "g", "note": "or chard, washed and chopped"},
+        {"name": "neutral oil", "ingredient": "Vegetable oil", "quantity": "3", "unit": "tbsp"},
+        {"name": "onions", "ingredient": "Onion", "quantity": "2", "note": "finely chopped"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "3", "unit": "clove", "note": "crushed"},
+        {"name": "tomatoes", "ingredient": "Tomato", "quantity": "4", "note": "chopped"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1", "unit": "tsp"},
+        {"name": "chili powder", "ingredient": "Chili", "quantity": "0.5", "unit": "tsp"},
+        {"name": "water", "ingredient": "Water", "quantity": "250", "unit": "ml", "note": "hot"},
+        {"name": "smooth peanut butter", "ingredient": "Peanut butter", "quantity": "150", "unit": "g", "note": "unsweetened"}
+      ],
+      "steps": [
+        {"instruction": "Heat the oil in a wide pot and cook the onions until golden.", "duration_seconds": 480},
+        {"instruction": "Add the garlic, tomatoes, salt and chili powder. Cook until the tomatoes fall apart.", "duration_seconds": 480},
+        {"instruction": "Add the spinach by handfuls and let each one wilt before the next. Cook until most of the liquid is gone.", "duration_seconds": 480},
+        {"instruction": "Stir the hot water into the peanut butter until it is as smooth as cream."},
+        {"instruction": "Pour this over the spinach and simmer on low heat, stirring all the time, until the sauce is thick and the oil shows at the edges.", "duration_seconds": 420},
+        {"instruction": "Taste for salt and serve hot."}
+      ]
+    },
+    {
+      "title": "Kajaik, fish stew with okra",
+      "wikipedia": "South Sudanese cuisine", "pictured": false,
+      "description": "A stew of the Nile and its marshes: fish in a brown onion and tomato sauce, thickened with okra. It is usually made with dried fish; fresh tilapia gives a milder pot that needs no soaking.",
+      "servings": 4,
+      "prep_minutes": 20,
+      "cook_minutes": 45,
+      "total_minutes": 65,
+      "difficulty": "easy",
+      "countries": ["SS", "SD"],
+      "terms": [{"kind": "specialty", "name": "Stew"}],
+      "ingredients": [
+        {"name": "tilapia fillets", "ingredient": "Tilapia", "quantity": "800", "unit": "g", "note": "or another firm white fish, in large pieces"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1", "unit": "tsp"},
+        {"name": "neutral oil", "ingredient": "Vegetable oil", "quantity": "5", "unit": "tbsp"},
+        {"name": "onions", "ingredient": "Onion", "quantity": "3", "note": "thinly sliced"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "4", "unit": "clove", "note": "crushed"},
+        {"name": "tomato paste", "ingredient": "Tomato paste", "quantity": "3", "unit": "tbsp"},
+        {"name": "tomatoes", "ingredient": "Tomato", "quantity": "2", "note": "chopped"},
+        {"name": "ground coriander", "ingredient": "Coriander seed", "quantity": "1", "unit": "tsp"},
+        {"name": "ground black pepper", "ingredient": "Black pepper", "quantity": "0.5", "unit": "tsp"},
+        {"name": "water", "ingredient": "Water", "quantity": "700", "unit": "ml", "note": "hot"},
+        {"name": "okra", "ingredient": "Okra", "quantity": "200", "unit": "g", "note": "very finely chopped, or 2 tbsp dried okra powder"},
+        {"name": "lemon", "ingredient": "Lemon", "quantity": "1", "note": "in wedges"}
+      ],
+      "steps": [
+        {"instruction": "Pat the tilapia dry and season it with half of the salt. Brown it quickly in 2 tbsp of the oil, then set it aside on a clean plate."},
+        {"instruction": "Add the rest of the oil and fry the onions over medium heat until deep brown.", "duration_seconds": 900},
+        {"instruction": "Stir in the garlic, tomato paste, tomatoes, coriander, pepper and the rest of the salt. Cook until the oil rises.", "duration_seconds": 360},
+        {"instruction": "Pour in the hot water and add the okra. Simmer until the okra melts and thickens the sauce.", "duration_seconds": 900},
+        {"instruction": "Slide in the fish and simmer very gently, without stirring, until it flakes and reads 63 °C in the center.", "duration_seconds": 480},
+        {"instruction": "Serve hot with the lemon wedges."}
+      ]
+    },
+    {
+      "title": "Gurassa, thick yeasted pancakes",
+      "wikipedia": "South Sudanese cuisine", "pictured": false,
+      "description": "A soft, bubbly flatbread as thick as a finger, cooked in a pan and torn to scoop up stews. Keep the heat low, so that the middle cooks before the bottom gets dark.",
+      "servings": 6,
+      "prep_minutes": 10,
+      "cook_minutes": 40,
+      "total_minutes": 110,
+      "difficulty": "easy",
+      "countries": ["SS", "SD"],
+      "terms": [{"kind": "specialty", "name": "Bread"}],
+      "ingredients": [
+        {"name": "wheat flour", "ingredient": "Flour", "quantity": "500", "unit": "g"},
+        {"name": "instant yeast", "ingredient": "Yeast", "quantity": "1.5", "unit": "tsp"},
+        {"name": "sugar", "ingredient": "Sugar", "quantity": "1", "unit": "tsp"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1.5", "unit": "tsp"},
+        {"name": "water", "ingredient": "Water", "quantity": "650", "unit": "ml", "note": "lukewarm"},
+        {"name": "neutral oil", "ingredient": "Vegetable oil", "quantity": "2", "unit": "tbsp", "note": "for the pan"}
+      ],
+      "steps": [
+        {"instruction": "Whisk the flour, yeast, sugar and salt. Pour in the water little by little and beat into a smooth, thick batter."},
+        {"instruction": "Cover the bowl and leave it in a warm place until the batter is full of bubbles and has doubled.", "duration_seconds": 3600},
+        {"instruction": "Heat a heavy pan over medium-low heat and wipe it with a little oil."},
+        {"instruction": "Stir the batter once. Pour in a ladle and a half, and spread it into a round about 1 cm thick."},
+        {"instruction": "Cook until the top is dry and covered with small holes. Turn it and cook the other side until golden.", "duration_seconds": 360},
+        {"instruction": "Wrap the breads in a clean cloth while you cook the rest. Serve them warm."}
+      ]
+    },
+    {
+      "title": "Ful sudani, peanut macaroons",
+      "wikipedia": "South Sudanese cuisine", "pictured": false,
+      "description": "Small crisp and chewy peanut sweets, served with tea or coffee to guests. Grind the peanuts coarsely: a few bits give a better bite, and too long in the machine makes butter.",
+      "servings": 12,
+      "prep_minutes": 20,
+      "cook_minutes": 20,
+      "total_minutes": 70,
+      "difficulty": "easy",
+      "countries": ["SS", "SD"],
+      "terms": [{"kind": "specialty", "name": "Dessert"}],
+      "ingredients": [
+        {"name": "roasted unsalted peanuts", "ingredient": "Peanut", "quantity": "300", "unit": "g"},
+        {"name": "sugar", "ingredient": "Sugar", "quantity": "150", "unit": "g"},
+        {"name": "egg whites", "ingredient": "Egg", "quantity": "2"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "0.25", "unit": "tsp"},
+        {"name": "vanilla extract", "ingredient": "Vanilla", "quantity": "1", "unit": "tsp"},
+        {"name": "powdered sugar", "ingredient": "Powdered sugar", "quantity": "2", "unit": "tbsp", "note": "for dusting"}
+      ],
+      "steps": [
+        {"instruction": "Heat the oven to 160 °C and line two trays with baking paper."},
+        {"instruction": "Pulse the peanuts with half of the sugar until they look like coarse sand."},
+        {"instruction": "Whisk the egg whites with the salt until they hold soft peaks. Add the other half of the sugar slowly, and whisk until the whites are shiny and firm."},
+        {"instruction": "Fold in the ground peanuts and the vanilla until no white streak is left."},
+        {"instruction": "Drop heaped teaspoons of the mixture on the trays, with space between them."},
+        {"instruction": "Bake until dry on top and lightly golden.", "duration_seconds": 1200},
+        {"instruction": "Leave them on the trays until they are cold and firm, then dust them with the powdered sugar.", "duration_seconds": 1800}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "country": "GG",
+  "imports": [],
+  "recipes": [
+    {
+      "title": "Guernsey bean jar",
+      "wikipedia": "Culture of Guernsey", "pictured": false,
+      "description": "White beans baked for hours with pork, shin of beef and onions until the liquid is thick and brown. Islanders ate it for breakfast, with bread and butter.",
+      "servings": 6, "prep_minutes": 20, "cook_minutes": 380, "total_minutes": 1130,
+      "difficulty": "easy",
+      "countries": ["GG"],
+      "terms": [{"kind": "specialty", "name": "Stew"}],
+      "ingredients": [
+        {"name": "dried haricot beans", "ingredient": "White bean", "quantity": "300", "unit": "g"},
+        {"name": "dried butter beans", "ingredient": "Butter bean", "quantity": "150", "unit": "g"},
+        {"name": "pig's trotter", "ingredient": "Pork", "quantity": "1", "note": "split, or 400 g of pork belly on the bone"},
+        {"name": "shin of beef", "ingredient": "Beef", "quantity": "400", "unit": "g", "note": "in large pieces"},
+        {"name": "onions", "ingredient": "Onion", "quantity": "2", "note": "sliced"},
+        {"name": "carrots", "ingredient": "Carrot", "quantity": "3", "note": "in thick slices"},
+        {"name": "bay leaves", "ingredient": "Bay leaf", "quantity": "2"},
+        {"name": "thyme", "ingredient": "Thyme", "quantity": "3", "unit": "sprig"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "2", "unit": "tsp"},
+        {"name": "black pepper", "ingredient": "Black pepper", "quantity": "0.5", "unit": "tsp"}
+      ],
+      "steps": [
+        {"instruction": "Soak the haricot beans and butter beans in plenty of cold water overnight. Drain them.", "duration_seconds": 43200},
+        {"instruction": "Cover the beans with fresh water, boil them hard for 10 minutes and drain.", "duration_seconds": 600},
+        {"instruction": "Heat the oven to 150 °C. Put the trotter in the bottom of a deep ovenproof pot and lay the beef, beans, onions, carrots, bay leaves and thyme on top."},
+        {"instruction": "Cover with boiling water by 3 cm and put on a tight lid."},
+        {"instruction": "Bake for 6 hours, until the beans are creamy and the meat falls apart. Look at it every 2 hours and add boiling water if the beans are dry.", "duration_seconds": 21600},
+        {"instruction": "Stir in the salt and pepper for the last hour. Take out the bones, bay leaves and thyme stems before serving."}
+      ]
+    },
+    {
+      "title": "Guernsey gâche, fruit bread",
+      "wikipedia": "Guernsey Gâche",
+      "description": "A buttery yeast loaf heavy with sultanas, raisins and mixed peel, eaten in thick slices with yet more butter. It is pronounced a little like \"gosh\".",
+      "servings": 12, "prep_minutes": 25, "cook_minutes": 50, "total_minutes": 225,
+      "difficulty": "easy",
+      "countries": ["GG"],
+      "terms": [{"kind": "specialty", "name": "Bread"}],
+      "ingredients": [
+        {"name": "bread flour", "ingredient": "Flour", "quantity": "450", "unit": "g"},
+        {"name": "dried yeast", "ingredient": "Yeast", "quantity": "7", "unit": "g"},
+        {"name": "brown sugar", "ingredient": "Sugar", "quantity": "50", "unit": "g"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1", "unit": "tsp"},
+        {"name": "soft salted butter", "ingredient": "Butter", "quantity": "200", "unit": "g", "note": "from Guernsey if you can"},
+        {"name": "lukewarm milk", "ingredient": "Milk", "quantity": "200", "unit": "ml"},
+        {"name": "sultanas", "ingredient": "Raisin", "quantity": "250", "unit": "g"},
+        {"name": "raisins", "ingredient": "Raisin", "quantity": "100", "unit": "g"},
+        {"name": "mixed candied peel", "ingredient": "Candied peel", "quantity": "100", "unit": "g"}
+      ],
+      "steps": [
+        {"instruction": "Rub the butter into the flour. Stir in the yeast, brown sugar and salt."},
+        {"instruction": "Add the milk and knead for 8 minutes to a soft dough. Work in the sultanas, raisins and peel until evenly spread."},
+        {"instruction": "Cover and let the dough rise until clearly bigger. It is heavy and rises slowly.", "duration_seconds": 5400},
+        {"instruction": "Press it into a buttered 1 kg loaf tin, cover and let it rise to the rim. Heat the oven to 190 °C.", "duration_seconds": 2700},
+        {"instruction": "Bake until dark golden and hollow when you tap the bottom. Cover with foil after 25 minutes if the fruit on top gets too dark.", "duration_seconds": 3000},
+        {"instruction": "Cool on a rack before slicing."}
+      ]
+    }
+  ]
+}

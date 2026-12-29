@@ -1,0 +1,106 @@
+{
+  "country": "MC",
+  "imports": [],
+  "recipes": [
+    {
+      "title": "Barbajuan, chard and ricotta fritters",
+      "wikipedia": "Barbajuan",
+      "description": "Crisp little fried parcels with chard, rice and ricotta, eaten above all on the national day, 19 November. Drain the chard very well, or the parcels will burst.",
+      "servings": 6, "prep_minutes": 60, "cook_minutes": 25, "total_minutes": 115,
+      "difficulty": "medium",
+      "countries": ["MC", "FR", "IT"],
+      "terms": [{"kind": "specialty", "name": "Fritter"}],
+      "ingredients": [
+        {"name": "plain flour", "ingredient": "Flour", "quantity": "300", "unit": "g"},
+        {"name": "olive oil", "ingredient": "Olive oil", "quantity": "60", "unit": "ml"},
+        {"name": "egg", "ingredient": "Egg", "quantity": "1"},
+        {"name": "water", "ingredient": "Water", "quantity": "80", "unit": "ml"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "0.5", "unit": "tsp"},
+        {"name": "round-grain rice", "ingredient": "Rice", "quantity": "40", "unit": "g", "section": "For the filling"},
+        {"name": "Swiss chard leaves", "ingredient": "Swiss chard", "quantity": "400", "unit": "g", "note": "without stems", "section": "For the filling"},
+        {"name": "onion", "ingredient": "Onion", "quantity": "1", "note": "finely chopped", "section": "For the filling"},
+        {"name": "olive oil", "ingredient": "Olive oil", "quantity": "1", "unit": "tbsp", "section": "For the filling"},
+        {"name": "ricotta", "ingredient": "Ricotta", "quantity": "150", "unit": "g", "section": "For the filling"},
+        {"name": "Parmesan cheese", "ingredient": "Parmesan", "quantity": "50", "unit": "g", "note": "grated", "section": "For the filling"},
+        {"name": "egg", "ingredient": "Egg", "quantity": "1", "section": "For the filling"},
+        {"name": "dried marjoram", "ingredient": "Marjoram", "quantity": "1", "unit": "tsp", "section": "For the filling"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "0.5", "unit": "tsp", "section": "For the filling"},
+        {"name": "sunflower oil", "ingredient": "Vegetable oil", "quantity": "1", "unit": "l", "note": "for frying", "section": "For the filling"}
+      ],
+      "steps": [
+        {"instruction": "Knead the flour with the 60 ml of olive oil, one egg, the water and half a teaspoon of salt until smooth. Wrap the dough and let it rest.", "duration_seconds": 1800},
+        {"instruction": "Boil the rice until tender, drain it and cool it under cold water.", "duration_seconds": 720},
+        {"instruction": "Boil the chard leaves, cool them in cold water and squeeze out all the water with your hands. Chop them finely.", "duration_seconds": 180},
+        {"instruction": "Soften the onion in the spoon of olive oil. Mix it with the chard, rice, ricotta, Parmesan, the second egg, the marjoram and the rest of the salt."},
+        {"instruction": "Roll the dough out as thin as pasta and cut rounds of 8 cm. Put a teaspoon of filling on each, moisten the edge, fold it over and press it shut with a fork."},
+        {"instruction": "Heat the sunflower oil to 175 °C in a deep pan that is no more than half full. Fry the parcels in small batches, turning once, until golden brown and hot in the middle.", "duration_seconds": 300},
+        {"instruction": "Drain on kitchen paper and serve warm."}
+      ]
+    },
+    {
+      "title": "Stocafi, dried cod in tomato and olive stew",
+      "wikipedia": "Monégasque cuisine", "pictured": false,
+      "description": "Dried cod stewed with tomatoes, peppers, potatoes and black olives, the Friday lunch of Monaco. Salt cod is easier to find and cooks faster than stockfish.",
+      "servings": 6, "prep_minutes": 30, "cook_minutes": 75, "total_minutes": 1545,
+      "difficulty": "medium",
+      "countries": ["MC"],
+      "terms": [{"kind": "specialty", "name": "Stew"}],
+      "ingredients": [
+        {"name": "salt cod", "ingredient": "Cod", "quantity": "800", "unit": "g", "note": "or stockfish that is sold already soaked"},
+        {"name": "olive oil", "ingredient": "Olive oil", "quantity": "80", "unit": "ml"},
+        {"name": "onions", "ingredient": "Onion", "quantity": "2", "note": "sliced"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "4", "unit": "clove", "note": "sliced"},
+        {"name": "red bell peppers", "ingredient": "Bell pepper", "quantity": "2", "note": "in strips"},
+        {"name": "canned chopped tomatoes", "ingredient": "Tomato", "quantity": "800", "unit": "g"},
+        {"name": "dry white wine", "ingredient": "White wine", "quantity": "200", "unit": "ml"},
+        {"name": "bay leaf", "ingredient": "Bay leaf", "quantity": "1"},
+        {"name": "thyme", "ingredient": "Thyme", "quantity": "3", "unit": "sprig"},
+        {"name": "waxy potatoes", "ingredient": "Potato", "quantity": "800", "unit": "g", "note": "in thick slices"},
+        {"name": "small black olives", "ingredient": "Olive", "quantity": "100", "unit": "g", "note": "Niçoise type"},
+        {"name": "parsley", "ingredient": "Parsley", "quantity": "0.5", "unit": "bunch", "note": "chopped"},
+        {"name": "black pepper", "ingredient": "Black pepper", "quantity": "0.5", "unit": "tsp"}
+      ],
+      "steps": [
+        {"instruction": "Soak the salt cod in cold water in the fridge for 24 hours and change the water four times. Drain it, take off the skin and bones and cut it into large pieces.", "duration_seconds": 86400},
+        {"instruction": "Soften the onions and bell peppers in the olive oil in a wide pot. Add the garlic for the last minute.", "duration_seconds": 720},
+        {"instruction": "Add the tomatoes, wine, bay leaf and thyme and simmer until the sauce thickens.", "duration_seconds": 1200},
+        {"instruction": "Add the potatoes and 300 ml of water, cover and simmer until they are almost tender.", "duration_seconds": 1500},
+        {"instruction": "Lay the cod and olives in the sauce and simmer very gently, without stirring, until the fish flakes and reaches 63 °C.", "duration_seconds": 900},
+        {"instruction": "Season with the pepper, and with salt only after tasting. Scatter the parsley on top and serve."}
+      ]
+    },
+    {
+      "title": "Fougasse monégasque, orange blossom bread with almonds",
+      "wikipedia": "Monégasque cuisine", "pictured": false,
+      "description": "A flat, sweet bread scented with orange blossom water and anise, with almonds on top. It is a festive bread, best on the day it is baked.",
+      "servings": 10, "prep_minutes": 25, "cook_minutes": 22, "total_minutes": 170,
+      "difficulty": "medium",
+      "countries": ["MC"],
+      "terms": [{"kind": "specialty", "name": "Bread"}, {"kind": "specialty", "name": "Dessert"}],
+      "ingredients": [
+        {"name": "bread flour", "ingredient": "Flour", "quantity": "400", "unit": "g"},
+        {"name": "dried yeast", "ingredient": "Yeast", "quantity": "7", "unit": "g"},
+        {"name": "sugar", "ingredient": "Sugar", "quantity": "80", "unit": "g"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "0.75", "unit": "tsp"},
+        {"name": "lukewarm water", "ingredient": "Water", "quantity": "90", "unit": "ml"},
+        {"name": "eggs", "ingredient": "Egg", "quantity": "2"},
+        {"name": "orange blossom water", "ingredient": "Orange blossom water", "quantity": "3", "unit": "tbsp"},
+        {"name": "brandy", "ingredient": "Brandy", "quantity": "1", "unit": "tbsp", "note": "optional"},
+        {"name": "olive oil", "ingredient": "Olive oil", "quantity": "80", "unit": "ml"},
+        {"name": "anise seeds", "ingredient": "Anise", "quantity": "1", "unit": "tsp"},
+        {"name": "orange", "ingredient": "Orange", "quantity": "1", "note": "finely grated zest only"},
+        {"name": "whole almonds", "ingredient": "Almond", "quantity": "60", "unit": "g"},
+        {"name": "sugar", "ingredient": "Sugar", "quantity": "2", "unit": "tbsp", "note": "for the top"}
+      ],
+      "steps": [
+        {"instruction": "Mix the flour, yeast, the 80 g of sugar and the salt. Add the water, eggs, 2 tablespoons of the orange blossom water and the brandy and knead for 5 minutes."},
+        {"instruction": "Work in the olive oil little by little, then the anise and orange zest, until the dough is soft and smooth."},
+        {"instruction": "Cover and let it rise until doubled.", "duration_seconds": 5400},
+        {"instruction": "Press the dough into an oval 2 cm thick on a lined tray and cut a few slits through it with a knife. Open them with your fingers."},
+        {"instruction": "Push the almonds into the top, cover and let it rise again. Heat the oven to 190 °C.", "duration_seconds": 1800},
+        {"instruction": "Bake until golden brown and hollow when you tap the bottom.", "duration_seconds": 1320},
+        {"instruction": "Brush the hot bread with the rest of the orange blossom water and sprinkle with the 2 tablespoons of sugar. Cool on a rack."}
+      ]
+    }
+  ]
+}

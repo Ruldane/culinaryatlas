@@ -1,0 +1,93 @@
+{
+  "country": "ST",
+  "imports": [],
+  "recipes": [
+    {
+      "title": "Barriga de peixe, grilled fish with cassava",
+      "wikipedia": "Cuisine of São Tomé and Príncipe", "pictured": false,
+      "description": "Fish soaked in lime, garlic and hot chili, grilled until the skin blisters, with boiled cassava to catch the juices. Breadfruit or rice is just as usual on the side.",
+      "servings": 4, "prep_minutes": 25, "cook_minutes": 40, "total_minutes": 95,
+      "difficulty": "easy",
+      "countries": ["ST"],
+      "terms": [{"kind": "specialty", "name": "Grill"}],
+      "ingredients": [
+        {"name": "sea bass, snapper or grouper steaks", "ingredient": "Fish", "quantity": "900", "unit": "g", "note": "3 cm thick, with skin"},
+        {"name": "limes", "ingredient": "Lime", "quantity": "2", "note": "1 for juice, 1 in wedges"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "4", "unit": "clove", "note": "crushed"},
+        {"name": "malagueta or other hot chili", "ingredient": "Chili", "quantity": "1", "note": "finely chopped"},
+        {"name": "olive oil", "ingredient": "Olive oil", "quantity": "4", "unit": "tbsp"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1.5", "unit": "tsp"},
+        {"name": "cassava", "ingredient": "Cassava", "quantity": "1", "unit": "kg", "note": "or breadfruit"},
+        {"name": "onion", "ingredient": "Onion", "quantity": "1", "note": "finely sliced"},
+        {"name": "tomatoes", "ingredient": "Tomato", "quantity": "2", "note": "diced"}
+      ],
+      "steps": [
+        {"instruction": "Mix the juice of one lime with the garlic, chili, 2 tablespoons of the olive oil and 1 teaspoon of the salt. Rub it over the fish and leave it in the fridge for 30 minutes.", "duration_seconds": 1800},
+        {"instruction": "Peel the cassava down to the white flesh, take out the woody core and cut it into pieces. Boil it in plenty of water with the rest of the salt for 25 to 30 minutes, until it splits and a fork goes in without effort. Drain it.", "duration_seconds": 1800},
+        {"instruction": "Heat a grill or a ridged pan until very hot and oil it lightly with a little of the olive oil."},
+        {"instruction": "Lay the fish on the grill and leave it for 5 to 6 minutes, until it lets go by itself. Turn and grill for 4 to 5 minutes more, until it flakes and reaches 63 °C in the center.", "duration_seconds": 660},
+        {"instruction": "Toss the onion and tomatoes with the rest of the olive oil."},
+        {"instruction": "Serve the fish at once with the cassava, the tomato salad and the lime wedges."}
+      ]
+    },
+    {
+      "title": "Chicken with coffee sauce",
+      "wikipedia": "Cuisine of São Tomé and Príncipe", "pictured": false,
+      "description": "Browned chicken in a dark cream sauce with white wine, garlic and strong coffee from an island that grows it. The coffee tastes roasted, not sweet. Do not boil it for long, or it turns bitter.",
+      "servings": 4, "prep_minutes": 15, "cook_minutes": 55, "total_minutes": 70,
+      "difficulty": "easy",
+      "countries": ["ST"],
+      "terms": [{"kind": "specialty", "name": "Sauce"}],
+      "ingredients": [
+        {"name": "chicken thighs", "ingredient": "Chicken", "quantity": "1.1", "unit": "kg", "note": "with bone and skin"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1.5", "unit": "tsp"},
+        {"name": "black pepper", "ingredient": "Black pepper", "quantity": "0.5", "unit": "tsp"},
+        {"name": "butter", "ingredient": "Butter", "quantity": "20", "unit": "g"},
+        {"name": "olive oil", "ingredient": "Olive oil", "quantity": "2", "unit": "tbsp"},
+        {"name": "onion", "ingredient": "Onion", "quantity": "1", "note": "finely chopped"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "5", "unit": "clove", "note": "sliced"},
+        {"name": "coffee beans", "ingredient": "Coffee", "quantity": "1", "unit": "tbsp", "note": "roughly crushed"},
+        {"name": "bay leaf", "ingredient": "Bay leaf", "quantity": "1"},
+        {"name": "dry white wine", "ingredient": "White wine", "quantity": "150", "unit": "ml"},
+        {"name": "strong brewed coffee", "ingredient": "Coffee", "quantity": "150", "unit": "ml", "note": "without sugar"},
+        {"name": "cream", "ingredient": "Cream", "quantity": "150", "unit": "ml"}
+      ],
+      "steps": [
+        {"instruction": "Season the chicken with the salt and black pepper. Heat the butter and olive oil in a wide pan and fry the chicken, skin down first, for 12 minutes, until golden on both sides. Take it out.", "duration_seconds": 720},
+        {"instruction": "Pour off all but 2 tablespoons of the fat. Cook the onion for 5 minutes, then add the garlic, crushed coffee beans and bay leaf for 1 minute.", "duration_seconds": 360},
+        {"instruction": "Pour in the white wine and boil it for 3 minutes, scraping the pan.", "duration_seconds": 180},
+        {"instruction": "Return the chicken with 150 ml of water. Cover and simmer for 25 minutes, until a thermometer shows 74 °C in the center of the thickest piece.", "duration_seconds": 1500},
+        {"instruction": "Lift out the chicken and strain the sauce to remove the coffee beans and bay leaf. Pour it back into the pan."},
+        {"instruction": "Add the brewed coffee and the cream and simmer for 5 minutes, until the sauce coats a spoon. Turn the chicken in it and serve with rice or fried banana.", "duration_seconds": 300}
+      ]
+    },
+    {
+      "title": "Arroz doce with corn and coconut",
+      "wikipedia": "Cuisine of São Tomé and Príncipe", "pictured": false,
+      "description": "Creamy rice pudding with sweet corn and coconut milk, eaten at breakfast, warm or cold. Stir often in the last ten minutes, when it starts to catch.",
+      "servings": 6, "prep_minutes": 10, "cook_minutes": 40, "total_minutes": 50,
+      "difficulty": "easy",
+      "countries": ["ST"],
+      "terms": [{"kind": "specialty", "name": "Porridge"}, {"kind": "specialty", "name": "Dessert"}],
+      "ingredients": [
+        {"name": "short-grain rice", "ingredient": "Rice", "quantity": "180", "unit": "g"},
+        {"name": "water", "ingredient": "Water", "quantity": "500", "unit": "ml"},
+        {"name": "salt", "ingredient": "Salt", "text": "A pinch of salt"},
+        {"name": "cinnamon stick", "ingredient": "Cinnamon", "quantity": "1"},
+        {"name": "lemon peel", "ingredient": "Lemon", "quantity": "1", "note": "one wide strip, without the white part"},
+        {"name": "coconut milk", "ingredient": "Coconut milk", "quantity": "400", "unit": "ml"},
+        {"name": "milk", "ingredient": "Milk", "quantity": "300", "unit": "ml"},
+        {"name": "sweet corn kernels", "ingredient": "Corn", "quantity": "200", "unit": "g", "note": "canned and drained, or frozen"},
+        {"name": "sugar", "ingredient": "Sugar", "quantity": "80", "unit": "g"},
+        {"name": "ground cinnamon", "ingredient": "Cinnamon", "quantity": "1", "unit": "tsp", "note": "to dust"}
+      ],
+      "steps": [
+        {"instruction": "Put the rice in a heavy pan with the water, salt, cinnamon stick and lemon peel. Simmer for 12 minutes, until the water is nearly gone.", "duration_seconds": 720},
+        {"instruction": "Stir in the coconut milk and milk and bring back to a gentle simmer."},
+        {"instruction": "Cook on low heat for 15 minutes, stirring now and then.", "duration_seconds": 900},
+        {"instruction": "Add the corn and sugar and cook for 10 minutes, stirring often, until the rice is soft and the pudding moves slowly when you tilt the pan.", "duration_seconds": 600},
+        {"instruction": "Take out the cinnamon stick and lemon peel. Serve warm, dusted with the ground cinnamon, or put it in the fridge within an hour and eat it cold."}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "country": "KE",
+  "imports": [
+    "Cookbook:Githeri"
+  ],
+  "recipes": [
+    {
+      "title": "Nyama choma with kachumbari",
+      "wikipedia": "Nyama choma",
+      "description": "Goat with nothing but salt, roasted slowly over charcoal, chopped on a board and shared with a fresh tomato and onion relish. Keep it away from the flames: the fat must melt before the outside gets dark.",
+      "servings": 6,
+      "prep_minutes": 25,
+      "cook_minutes": 100,
+      "total_minutes": 140,
+      "difficulty": "medium",
+      "countries": ["KE", "TZ"],
+      "terms": [{"kind": "specialty", "name": "Grill"}],
+      "ingredients": [
+        {"name": "goat leg or ribs", "ingredient": "Goat", "quantity": "2", "unit": "kg", "note": "bone in; or lamb", "section": "For the meat"},
+        {"name": "coarse salt", "ingredient": "Salt", "quantity": "1.5", "unit": "tbsp", "section": "For the meat"},
+        {"name": "neutral oil", "ingredient": "Vegetable oil", "quantity": "2", "unit": "tbsp", "section": "For the meat"},
+        {"name": "tomatoes", "ingredient": "Tomato", "quantity": "5", "note": "diced", "section": "For the kachumbari"},
+        {"name": "large red onion", "ingredient": "Onion", "quantity": "1", "note": "very thinly sliced", "section": "For the kachumbari"},
+        {"name": "green chili", "ingredient": "Chili", "quantity": "1", "note": "finely chopped", "section": "For the kachumbari"},
+        {"name": "fresh coriander", "ingredient": "Coriander", "quantity": "0.5", "unit": "bunch", "note": "chopped", "section": "For the kachumbari"},
+        {"name": "limes", "ingredient": "Lime", "quantity": "2", "note": "juiced", "section": "For the kachumbari"},
+        {"name": "fine salt", "ingredient": "Salt", "quantity": "0.5", "unit": "tsp", "section": "For the kachumbari"}
+      ],
+      "steps": [
+        {"instruction": "Light a charcoal grill and push the coals to one side. Rub the goat with the oil and 1 tbsp of the coarse salt."},
+        {"instruction": "Lay the goat on the side without coals, cover and roast it slowly, turning it every 20 minutes. Add coals when the heat drops.", "duration_seconds": 4800},
+        {"instruction": "Move the meat over the coals and brown it on all sides until the fat is crisp. It must read at least 63 °C at the thickest part.", "duration_seconds": 900},
+        {"instruction": "Rest the meat on a board for 10 minutes.", "duration_seconds": 600},
+        {"instruction": "Meanwhile, rinse the onion in cold water and drain it. Mix it with the tomatoes, green chili, coriander, lime juice and fine salt."},
+        {"instruction": "Chop the meat into bite-sized pieces, bones included. Serve it on the board with the rest of the coarse salt and the kachumbari."}
+      ]
+    },
+    {
+      "title": "Sukuma wiki, braised collard greens",
+      "wikipedia": "Sukuma wiki",
+      "description": "Finely cut collard greens with onion and tomato, the everyday partner of ugali. The name means \"push the week\". Slice the leaves as thin as you can and cook them briefly, so that they stay bright.",
+      "servings": 4,
+      "prep_minutes": 15,
+      "cook_minutes": 15,
+      "total_minutes": 30,
+      "difficulty": "easy",
+      "countries": ["KE", "TZ", "UG"],
+      "terms": [],
+      "ingredients": [
+        {"name": "collard greens", "ingredient": "Collard greens", "quantity": "600", "unit": "g", "note": "or kale, thick stems removed"},
+        {"name": "neutral oil", "ingredient": "Vegetable oil", "quantity": "3", "unit": "tbsp"},
+        {"name": "red onions", "ingredient": "Onion", "quantity": "2", "note": "sliced"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "2", "unit": "clove", "note": "crushed"},
+        {"name": "tomatoes", "ingredient": "Tomato", "quantity": "3", "note": "chopped"},
+        {"name": "ground coriander", "ingredient": "Coriander seed", "quantity": "0.5", "unit": "tsp"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1", "unit": "tsp"},
+        {"name": "water", "ingredient": "Water", "quantity": "60", "unit": "ml"}
+      ],
+      "steps": [
+        {"instruction": "Wash the collard greens. Stack the leaves, roll them up tightly and slice them into thin ribbons."},
+        {"instruction": "Heat the oil in a wide pan and cook the onions until they start to brown.", "duration_seconds": 360},
+        {"instruction": "Add the garlic, tomatoes, coriander and salt. Cook until the tomatoes turn into a sauce.", "duration_seconds": 300},
+        {"instruction": "Add the greens and the water. Toss over medium-high heat until they are tender but still green.", "duration_seconds": 360},
+        {"instruction": "Taste for salt and serve at once."}
+      ]
+    },
+    {
+      "title": "Mandazi, coconut and cardamom doughnuts",
+      "wikipedia": "Mandazi",
+      "description": "Puffy triangles of lightly sweet dough with coconut milk and cardamom, eaten with morning tea on the Swahili coast. Turn them as soon as they float, so that both sides swell.",
+      "servings": 8,
+      "prep_minutes": 30,
+      "cook_minutes": 20,
+      "total_minutes": 125,
+      "difficulty": "easy",
+      "countries": ["KE", "TZ", "UG", "RW", "SS", "SO", "KM"],
+      "terms": [{"kind": "region", "name": "Swahili coast", "country": "KE"}, {"kind": "specialty", "name": "Fritter"}, {"kind": "specialty", "name": "Bread"}],
+      "ingredients": [
+        {"name": "wheat flour", "ingredient": "Flour", "quantity": "500", "unit": "g", "note": "plus a little for rolling"},
+        {"name": "sugar", "ingredient": "Sugar", "quantity": "80", "unit": "g"},
+        {"name": "instant yeast", "ingredient": "Yeast", "quantity": "1.5", "unit": "tsp"},
+        {"name": "ground cardamom", "ingredient": "Cardamom", "quantity": "1.5", "unit": "tsp"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "0.5", "unit": "tsp"},
+        {"name": "coconut milk", "ingredient": "Coconut milk", "quantity": "220", "unit": "ml", "note": "lukewarm"},
+        {"name": "egg", "ingredient": "Egg", "quantity": "1"},
+        {"name": "butter", "ingredient": "Butter", "quantity": "30", "unit": "g", "note": "melted"},
+        {"name": "neutral oil", "ingredient": "Vegetable oil", "quantity": "1", "unit": "l", "note": "for frying"}
+      ],
+      "steps": [
+        {"instruction": "Mix the flour, sugar, yeast, cardamom and salt. Add the coconut milk, egg and melted butter, and knead for 8 minutes into a soft, smooth dough.", "duration_seconds": 480},
+        {"instruction": "Cover the dough and let it rise in a warm place until doubled.", "duration_seconds": 3600},
+        {"instruction": "Divide the dough in four. Roll each piece on a floured surface into a round 1 cm thick, and cut it into 4 triangles."},
+        {"instruction": "Cover the triangles and let them rest while the oil heats.", "duration_seconds": 600},
+        {"instruction": "Heat the oil to 170 °C in a deep pan, no more than half full."},
+        {"instruction": "Fry a few triangles at a time and turn them often, until they are puffed and evenly golden.", "duration_seconds": 240},
+        {"instruction": "Drain on paper and serve warm."}
+      ]
+    }
+  ]
+}
