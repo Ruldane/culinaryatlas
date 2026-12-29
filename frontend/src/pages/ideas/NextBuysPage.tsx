@@ -8,6 +8,7 @@ import { useNextBuys } from '@/features/ideas/useIdeas';
 import { FoodPicture } from '@/features/pictures/FoodPicture';
 import { pictureOf } from '@/features/pictures/pictureOf';
 import { EmptyPlate } from '@/features/pictures/EmptyPlate';
+import { HowItWorks } from '@/features/help/HowItWorks';
 import { countRecipes, t } from '@/i18n';
 import type { NextBuy } from '@/lib/api';
 
@@ -24,6 +25,7 @@ function NextBuys() {
       <PageTitle>{t('nextBuys.title')}</PageTitle>
       <header>
         <h1>{t('nextBuys.title')}</h1>
+        <HowItWorks tool="nextBuys" />
         {data && data.items.length > 0 && (
           <p>{t('nextBuys.text', { ready: countRecipes(data.ready) })}</p>
         )}

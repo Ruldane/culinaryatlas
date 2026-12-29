@@ -14,6 +14,7 @@ import {
   useChangePreferences,
   usePreferences,
 } from '@/features/household/usePreferences';
+import { HowItWorks } from '@/features/help/HowItWorks';
 import { t } from '@/i18n';
 import type { Appliance, FoodGroup, Preferences } from '@/lib/api';
 
@@ -46,6 +47,7 @@ function Loaded() {
     <div className={styles.page}>
       <PageTitle>{t('preferences.title')}</PageTitle>
       <h1>{t('preferences.title')}</h1>
+      <HowItWorks tool="preferences" />
       <p>{t('preferences.intro')}</p>
       <p className={styles.safety}>{t('preferences.safety')}</p>
       <Editor saved={data} />

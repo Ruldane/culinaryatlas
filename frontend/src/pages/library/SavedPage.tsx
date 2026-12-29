@@ -6,6 +6,7 @@ import { RequireUser } from '@/features/accounts/RequireUser';
 import { useCollections, useFavorites } from '@/features/library/useLibrary';
 import { RecipeRows } from '@/features/recipes/RecipeRows';
 import { EmptyPlate } from '@/features/pictures/EmptyPlate';
+import { HowItWorks } from '@/features/help/HowItWorks';
 import { countRecipes, t } from '@/i18n';
 
 import styles from './library.module.css';
@@ -25,6 +26,7 @@ function Saved() {
     <div className={styles.page}>
       <PageTitle>{t('saved.title')}</PageTitle>
       <h1>{t('saved.title')}</h1>
+      <HowItWorks tool="saved" />
       {problem && <p role="alert">{describeProblem(problem)}</p>}
       <section aria-labelledby="collections-title">
         <h2 id="collections-title">{t('saved.collections')}</h2>

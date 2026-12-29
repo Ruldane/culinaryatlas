@@ -6,6 +6,7 @@ import { describeProblem } from '@/components/forms/problems';
 import { RequireUser } from '@/features/accounts/RequireUser';
 import { useStartRecipe } from '@/features/studio/useStudio';
 import { EmptyPlate } from '@/features/pictures/EmptyPlate';
+import { HowItWorks } from '@/features/help/HowItWorks';
 import { formatDate, t } from '@/i18n';
 import { dataOf, listOwnRecipes, type OwnRecipe } from '@/lib/api';
 
@@ -27,6 +28,7 @@ function Studio() {
     <FormPage
       title={t('studio.title')}
       text={t('studio.text')}
+      help={<HowItWorks tool="studio" />}
       aside={
         <button
           type="button"

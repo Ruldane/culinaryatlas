@@ -7,6 +7,7 @@ import { RequireUser } from '@/features/accounts/RequireUser';
 import { useChangePreferences } from '@/features/household/usePreferences';
 import { useRefreshPlanning } from '@/features/planning/usePlanning';
 import { RecipeRows } from '@/features/recipes/RecipeRows';
+import { HowItWorks } from '@/features/help/HowItWorks';
 import { t } from '@/i18n';
 import { dataOf, listSuggestions, type SuggestionReason } from '@/lib/api';
 
@@ -36,6 +37,7 @@ function Discover() {
     <div className={styles.page}>
       <PageTitle>{t('discover.title')}</PageTitle>
       <h1>{t('discover.title')}</h1>
+      <HowItWorks tool="discover" />
       {problem && <p role="alert">{describeProblem(problem)}</p>}
       {!data && !problem && <Waiting />}
       {data && (

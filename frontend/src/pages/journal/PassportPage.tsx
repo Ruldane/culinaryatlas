@@ -7,6 +7,7 @@ import { RequireUser } from '@/features/accounts/RequireUser';
 import { useOutline } from '@/features/atlas/shapes';
 import { usePassport } from '@/features/journal/useJournal';
 import { RecipeRows } from '@/features/recipes/RecipeRows';
+import { HowItWorks } from '@/features/help/HowItWorks';
 import { formatDate, joinNames, nameContinent, nameCountry, t } from '@/i18n';
 import type { ContinentProgress, Stamp } from '@/lib/api';
 
@@ -23,6 +24,7 @@ function Passport() {
       <PageTitle>{t('passport.title')}</PageTitle>
       <header>
         <h1>{t('passport.title')}</h1>
+        <HowItWorks tool="passport" />
         <p>{t('passport.text')}</p>
         <Link to="/journal">{t('journal.done.see')}</Link>
       </header>

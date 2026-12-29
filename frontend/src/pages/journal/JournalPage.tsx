@@ -11,6 +11,7 @@ import { MealFields, readMeal } from '@/features/journal/MealFields';
 import { useChangeMeal, useDeleteMeal, useJournal } from '@/features/journal/useJournal';
 import { RecipePlate } from '@/features/recipes/RecipePlate';
 import { EmptyPlate } from '@/features/pictures/EmptyPlate';
+import { HowItWorks } from '@/features/help/HowItWorks';
 import { formatDate, t } from '@/i18n';
 import type { JournalEntry } from '@/lib/api';
 
@@ -28,6 +29,7 @@ function Journal() {
       <PageTitle>{t('journal.title')}</PageTitle>
       <header>
         <h1>{t('journal.title')}</h1>
+        <HowItWorks tool="journal" />
         <Link to="/passport">{t('journal.done.passport')}</Link>
       </header>
       {error && <p role="alert">{describeProblem(error)}</p>}

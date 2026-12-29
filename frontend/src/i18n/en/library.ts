@@ -2,6 +2,13 @@
 export const library = {
   'nav.kitchen': 'My kitchen',
   'kitchen.title': 'My kitchen',
+  'kitchen.view': 'Show as',
+  'kitchen.view.pictures': 'Pictures',
+  'kitchen.view.list': 'List',
+  'kitchen.group.cook': 'What to cook',
+  'kitchen.group.home': 'At home',
+  'kitchen.group.book': 'My recipes',
+  'kitchen.group.people': 'People and tastes',
   'kitchen.saved': 'Saved recipes',
   'kitchen.saved.text': 'Your favorites and your collections. Only you can see them.',
   'kitchen.studio': 'Studio',

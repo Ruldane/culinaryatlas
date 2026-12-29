@@ -1,0 +1,61 @@
+.help {
+  margin-block: var(--space-3);
+  position: relative;
+  justify-self: start;
+  max-inline-size: 100%;
+}
+
+.help button {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  padding-inline: var(--space-2) var(--space-3);
+}
+
+.help button span {
+  display: grid;
+  place-items: center;
+  inline-size: 1.75rem;
+  block-size: 1.75rem;
+  border-radius: 50%;
+  background: var(--color-warm);
+  color: var(--color-ink);
+  font-weight: 650;
+}
+
+/* On a phone the explanation takes its place in the page, under the button. */
+.panel {
+  padding-block-start: var(--space-2);
+}
+
+.panel dl {
+  display: grid;
+  gap: var(--space-3);
+  max-inline-size: 26rem;
+  margin: 0;
+  padding: var(--space-4);
+  border: 2px solid var(--color-ink);
+  border-radius: 1.2rem;
+  background: var(--color-surface);
+  color: var(--color-ink);
+  font-size: var(--text-body);
+}
+
+.panel dt {
+  font-weight: 650;
+}
+
+.panel dd {
+  margin: 0;
+}
+
+/* Elsewhere it floats, so that the page does not jump under the mouse. */
+@media (min-width: 48rem) {
+  .panel {
+    position: absolute;
+    inset-block-start: 100%;
+    inset-inline-start: 0;
+    z-index: 5;
+    inline-size: 26rem;
+  }
+}

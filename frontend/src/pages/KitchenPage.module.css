@@ -1,37 +1,72 @@
 .page {
-  display: grid;
-  gap: var(--space-6);
-  padding: var(--space-5) var(--page-gutter) var(--space-7);
+  padding: var(--space-4) var(--page-gutter) var(--space-7);
+}
+
+.page header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+  margin-block-end: var(--space-5);
 }
 
 .page h1 {
   margin: 0;
-  font-size: var(--text-hero);
+  font-size: var(--text-title);
 }
 
 .page h2 {
+  margin: 0 0 var(--space-3);
   font-size: var(--text-lead);
+}
+
+/* Two halves of one switch. */
+.views {
+  display: flex;
+}
+
+.views button {
+  border-color: var(--color-ink);
+  background: var(--color-surface);
+  color: var(--color-ink);
+}
+
+.views button:is(:hover, :active) {
+  box-shadow: none;
+  transform: none;
+}
+
+.views button:first-child {
+  border-inline-end: 0;
+  border-start-end-radius: 0;
+  border-end-end-radius: 0;
+}
+
+.views button:last-child {
+  border-start-start-radius: 0;
+  border-end-start-radius: 0;
+}
+
+.views button[aria-pressed='true'] {
+  background: var(--color-ink);
+  color: var(--color-background);
+}
+
+.pictures {
+  display: grid;
+  gap: var(--space-6);
 }
 
 .rooms {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(min(100%, 19rem), 1fr));
-  gap: var(--space-4);
   margin: 0;
   padding: 0;
   list-style: none;
 }
 
-/* Doors of a kitchen cupboard. */
 .rooms li {
   position: relative;
-  display: grid;
-  align-content: start;
-  gap: var(--space-2);
-  padding: var(--space-4);
-  border: 2px solid var(--color-ink);
-  border-radius: 1.2rem;
-  background: var(--color-surface);
   transition: background-color 260ms;
 }
 
@@ -39,20 +74,7 @@
   background: var(--color-warm);
 }
 
-.drawing {
-  inline-size: 4rem;
-  transform-origin: 50% 100%;
-  transition: transform 420ms var(--ease-serve);
-}
-
-.rooms li:hover .drawing {
-  transform: translateY(-0.6rem) rotate(-10deg) scale(1.25);
-}
-
 .rooms a {
-  font-family: var(--font-display);
-  font-size: clamp(1.5rem, 1.3rem + 0.9vw, 2.1rem);
-  line-height: 1.1;
   text-decoration: none;
   overflow-wrap: anywhere;
 }
@@ -66,6 +88,75 @@
 }
 
 .rooms p {
-  max-inline-size: 44ch;
   margin: 0;
+}
+
+.drawing {
+  transform-origin: 50% 100%;
+  transition: transform 420ms var(--ease-serve);
+}
+
+/* Doors of a kitchen cupboard: the drawing beside its words. */
+.pictures .rooms {
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 19rem), 1fr));
+  gap: var(--space-3);
+}
+
+.pictures .rooms li {
+  display: grid;
+  grid-template-columns: 3.5rem 1fr;
+  align-content: center;
+  align-items: center;
+  column-gap: var(--space-3);
+  padding: var(--space-3) var(--space-4);
+  border-radius: 1.2rem;
+  background: var(--color-surface);
+}
+
+.pictures .rooms li:hover {
+  background: var(--color-warm);
+}
+
+.pictures .drawing {
+  grid-row: span 2;
+}
+
+.pictures .rooms a {
+  align-self: end;
+  font-family: var(--font-display);
+  font-size: 1.5rem;
+  line-height: 1.1;
+}
+
+.pictures .rooms p {
+  align-self: start;
+}
+
+.rooms li:hover .drawing {
+  transform: translateY(-0.3rem) rotate(-10deg) scale(1.15);
+}
+
+/* The same doors as the lines of a menu: all of them at a glance. */
+.list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 13rem), 1fr));
+  gap: var(--space-5);
+}
+
+.list .rooms li {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  min-block-size: 3rem;
+  padding-inline: var(--space-2);
+  border-block-start: 1px solid var(--color-control-border);
+}
+
+.list .drawing {
+  flex: none;
+  inline-size: 1.75rem;
+}
+
+.list .rooms a {
+  font-weight: 650;
 }

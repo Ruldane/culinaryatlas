@@ -13,7 +13,7 @@ export const legal = {
   'privacy.keep.words':
     'What you write or choose: your profile, recipes, photos, comments, reactions, messages, lists, pantry, meals, cooking journal, tastes and questions to the assistant.',
   'privacy.keep.cookie':
-    'One cookie, which keeps you signed in for 30 days. Your language, your basket and your choice of calm pages stay in your browser. No advertising, no measuring of visitors, no other company in the pages.',
+    'One cookie, which keeps you signed in for 30 days. Your language, your basket and the way you like the pages stay in your browser. No advertising, no measuring of visitors, no other company in the pages.',
   'privacy.keep.photo': 'Photos lose the place and the date that a camera hides in them.',
   'privacy.see.title': 'Who sees it',
   'privacy.see.public': 'Everyone sees your public page, your published recipes and your comments.',

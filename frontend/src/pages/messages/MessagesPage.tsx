@@ -5,6 +5,7 @@ import { describeProblem } from '@/components/forms/problems';
 import { RequireUser } from '@/features/accounts/RequireUser';
 import { useConversations } from '@/features/messages/useMessages';
 import { EmptyPlate } from '@/features/pictures/EmptyPlate';
+import { HowItWorks } from '@/features/help/HowItWorks';
 import { formatMoment, t } from '@/i18n';
 
 import styles from './messages.module.css';
@@ -20,6 +21,7 @@ function Conversations() {
     <FormPage
       title={t('messages.title')}
       text={t('messages.text')}
+      help={<HowItWorks tool="messages" />}
       aside={<Link to="/account/community">{t('account.community')}</Link>}
     >
       {error && <p role="alert">{describeProblem(error)}</p>}

@@ -15,6 +15,7 @@ import { PANTRY_MATCHES, usePantry, useRefreshPlanning } from '@/features/planni
 import { formatQuantity } from '@/features/recipes/quantity';
 import { RecipeRows } from '@/features/recipes/RecipeRows';
 import { readMeasure } from '@/features/recipes/units';
+import { HowItWorks } from '@/features/help/HowItWorks';
 import { joinNames, t } from '@/i18n';
 import {
   addToPantry,
@@ -45,6 +46,7 @@ function Pantry() {
       <PageTitle>{t('pantry.title')}</PageTitle>
       <header>
         <h1>{t('pantry.title')}</h1>
+        <HowItWorks tool="pantry" />
         {pantry?.reads_photos && <Link to="/pantry/photo">{t('shelf.link')}</Link>}
       </header>
       <div className={styles.label}>

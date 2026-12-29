@@ -1,0 +1,103 @@
+import type { help as en } from '../en/help';
+
+export const help: Record<keyof typeof en, string> = {
+  'help.title': 'Comment ça marche',
+  'help.does': 'Ce que ça fait',
+  'help.asks': 'Ce que vous donnez',
+  'help.gives': 'Ce que vous obtenez à la fin',
+
+  'help.assistant.does': 'Une envie, dite avec vos mots, devient des recettes.',
+  'help.assistant.asks':
+    'Une phrase, comme « quelque chose de chaud, sans lait, en 30 minutes ». Ce que vous ne mangez jamais est déjà compté, si vous l’avez noté dans Goûts et allergies.',
+  'help.assistant.gives':
+    'Des recettes de l’atlas qui conviennent, ou une nouvelle recette si vous la demandez. Elle dit alors qu’une IA l’a écrite, et reste privée quand vous la gardez.',
+
+  'help.match.does': 'Compare ce que vous avez avec toutes les recettes.',
+  'help.match.asks': 'Les aliments que vous avez, un par ligne.',
+  'help.match.gives':
+    'D’abord les recettes qui demandent le moins de courses. Chacune dit ce que vous avez et ce qui manque.',
+
+  'help.discover.does': 'Trouve des recettes que vous ne gardez pas encore.',
+  'help.discover.asks':
+    'Rien. Si vous êtes d’accord, ce que vous gardez, aimez et suivez aide à mieux choisir.',
+  'help.discover.gives':
+    'Quelques recettes, chacune avec sa raison, comme « Du Maroc, comme votre tajine de poulet ».',
+
+  'help.table.does': 'Cherche des plats que chaque invité peut manger.',
+  'help.table.asks':
+    'Chaque invité, avec ce qu’il ne mange pas. Les noms ne quittent jamais la page.',
+  'help.table.gives':
+    'Les plats qui conviennent à tous, puis ceux qui demandent un seul changement, et pour qui. En cas d’allergie, lisez quand même les emballages.',
+
+  'help.pantry.does': 'Retient ce que vous avez chez vous. D’autres outils partent de là.',
+  'help.pantry.asks':
+    'Chaque aliment et, si vous voulez, sa quantité et la date écrite sur l’emballage.',
+  'help.pantry.gives':
+    'Ce qu’il faut utiliser d’abord, et les recettes possibles maintenant. Un aliment dont la date est passée n’est plus compté.',
+
+  'help.shopping.does': 'Garde vos listes de courses.',
+  'help.shopping.asks':
+    'Une semaine de repas prévus, qui remplit la liste pour vous, ou des lignes que vous écrivez.',
+  'help.shopping.gives':
+    'Ce qu’il faut acheter, additionné, et à part ce qu’il faut d’abord vérifier chez vous. Au retour, un bouton range vos achats dans les placards.',
+
+  'help.plan.does': 'Contient les repas de votre semaine.',
+  'help.plan.asks': 'Sur une recette, choisissez un jour, un repas et le nombre de personnes.',
+  'help.plan.gives':
+    'Votre semaine d’un coup d’œil, et une seule liste de courses pour tout, sans ce que vous avez déjà.',
+
+  'help.waste.does':
+    'Cherche dans vos placards les aliments dont la date arrive dans les dix jours, et trouve des dîners qui les utilisent.',
+  'help.waste.asks': 'Seulement les dates notées dans vos placards.',
+  'help.waste.gives':
+    'Au plus un dîner par jour, l’aliment le plus urgent d’abord, avec ce que chaque dîner sauve. Rien n’entre dans votre semaine sans votre accord.',
+
+  'help.nextBuys.does':
+    'Lit les recettes à qui il ne manque qu’une chose, et compte ce qui revient le plus souvent.',
+  'help.nextBuys.asks': 'Seulement ce qui est dans vos placards.',
+  'help.nextBuys.gives':
+    'Les achats qui ouvrent le plus de nouvelles recettes. Par exemple, un lait de coco peut ouvrir cinq dîners.',
+
+  'help.saved.does': 'Garde les recettes que vous voulez retrouver.',
+  'help.saved.asks': 'Sur une recette, ajoutez-la à vos favoris ou rangez-la dans une collection.',
+  'help.saved.gives':
+    'Vos favoris et vos collections au même endroit. Personne d’autre ne les voit.',
+
+  'help.family.does': 'Sauve une recette qui n’existe que sur une fiche ou dans une mémoire.',
+  'help.family.asks': 'Une photo nette de la fiche, ou la recette racontée avec vos mots.',
+  'help.family.gives':
+    'Une recette privée à corriger, à côté des mots d’origine. Ce qui n’a pas pu être lu revient en question. Rien n’est inventé.',
+
+  'help.journal.does': 'Retient les plats que vous avez cuisinés.',
+  'help.journal.asks':
+    'Sous une recette, dites quand vous l’avez faite, comment c’était et quoi changer la prochaine fois.',
+  'help.journal.gives':
+    'L’histoire de vos repas. Quand vous rouvrez la recette, elle vous rappelle vos conseils. Vous seul les voyez.',
+
+  'help.passport.does': 'Dessine votre tour du monde, plat après plat.',
+  'help.passport.asks': 'Rien ici. Chaque plat noté dans le carnet compte.',
+  'help.passport.gives':
+    'Un tampon par pays, votre avancée sur chaque continent, et des idées pour le prochain pays.',
+
+  'help.studio.does': 'C’est là que vous écrivez vos propres recettes.',
+  'help.studio.asks':
+    'Un titre, des ingrédients et des étapes, et une photo si vous en avez une. Vous pouvez arrêter et revenir plus tard.',
+  'help.studio.gives':
+    'Un brouillon que vous seul voyez. Quand vous l’envoyez, un administrateur le lit, puis il paraît sur le site.',
+
+  'help.feed.does': 'Rassemble les recettes des personnes que vous suivez.',
+  'help.feed.asks': 'Sur la page d’une personne, choisissez « Suivre ».',
+  'help.feed.gives': 'Leurs nouvelles recettes, la plus récente d’abord.',
+
+  'help.messages.does': 'Permet de parler en privé avec une autre personne qui cuisine.',
+  'help.messages.asks':
+    'Suivez la personne, puis écrivez-lui depuis sa page. Elle doit accepter les messages.',
+  'help.messages.gives':
+    'Une conversation sur le site, entre vous deux. Aucun e-mail n’est envoyé : un nouveau message apparaît dans les nouvelles.',
+
+  'help.preferences.does': 'Dit à tous les outils ce que vous ne voulez jamais voir proposé.',
+  'help.preferences.asks':
+    'Cochez vos allergènes, régimes et aliments, la taille de votre table et vos appareils.',
+  'help.preferences.gives':
+    'Des propositions sans ces aliments, et le bon nombre de parts. Le site lit des noms, pas des étiquettes : en cas d’allergie, vérifiez les emballages.',
+};

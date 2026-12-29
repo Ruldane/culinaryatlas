@@ -1,7 +1,7 @@
 /** Texts about the ideas: waste, next purchase, table, timeline, cousins. */
 export const ideas = {
   'kitchen.waste': 'Nothing wasted',
-  'kitchen.waste.text': 'Seven dinners that use what expires first.',
+  'kitchen.waste.text': 'Dinners for the week that use what expires first.',
   'kitchen.nextBuys': 'One thing to buy',
   'kitchen.nextBuys.text': 'The single purchase that opens the most recipes.',
   'kitchen.table': 'A table for everyone',
@@ -9,7 +9,7 @@ export const ideas = {
 
   'waste.title': 'Nothing wasted',
   'waste.text': 'Your pantry has dates. Here are dinners that use the most urgent food first.',
-  'waste.empty': 'Nothing in your pantry expires in the next seven days.',
+  'waste.empty': 'Nothing in your pantry expires in the next ten days.',
   'waste.empty.pantry': 'Add dates in the pantry',
   'waste.saves': 'Saves {names}',
   'waste.by': '{name} (until {date})',

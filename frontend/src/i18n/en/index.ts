@@ -5,6 +5,7 @@ import { basket } from './basket';
 import { common } from './common';
 import { community } from './community';
 import { cooking } from './cooking';
+import { help } from './help';
 import { household } from './household';
 import { ideas } from './ideas';
 import { imports } from './imports';
@@ -30,6 +31,7 @@ export const subjects = [
   studio,
   library,
   imports,
+  help,
   household,
   planning,
   reading,
@@ -53,6 +55,7 @@ export const texts = {
   ...studio,
   ...library,
   ...imports,
+  ...help,
   ...household,
   ...planning,
   ...reading,

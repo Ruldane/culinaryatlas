@@ -11,6 +11,7 @@ import { MatchLines } from '@/features/household/MatchLines';
 import { readList } from '@/features/household/usePreferences';
 import { formatMinutes } from '@/features/recipes/quantity';
 import { RecipeRows } from '@/features/recipes/RecipeRows';
+import { HowItWorks } from '@/features/help/HowItWorks';
 import { joinNames, t } from '@/i18n';
 import { ApiFailure, dataOf, matchIngredients, type MatchList } from '@/lib/api';
 
@@ -28,6 +29,7 @@ export function MatchPage() {
     <div className={styles.page}>
       <PageTitle>{t('match.title')}</PageTitle>
       <h1>{t('match.title')}</h1>
+      <HowItWorks tool="match" />
       <Form
         key={address.toString()}
         submitLabel={t('match.submit')}

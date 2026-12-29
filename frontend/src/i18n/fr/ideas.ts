@@ -1,7 +1,7 @@
 /** Les textes des idées : gaspillage, prochain achat, table, horaire, cousins. */
 export const ideas = {
   'kitchen.waste': 'Rien ne se perd',
-  'kitchen.waste.text': 'Sept dîners qui utilisent d’abord ce qui périme.',
+  'kitchen.waste.text': 'Des dîners pour la semaine qui utilisent d’abord ce qui périme.',
   'kitchen.nextBuys': 'Un seul achat',
   'kitchen.nextBuys.text': 'L’achat qui ouvre le plus de recettes.',
   'kitchen.table': 'Une table pour tous',
@@ -9,7 +9,7 @@ export const ideas = {
 
   'waste.title': 'Rien ne se perd',
   'waste.text': 'Votre placard a des dates. Voici des dîners qui utilisent d’abord le plus urgent.',
-  'waste.empty': 'Rien dans votre placard ne périme dans les sept prochains jours.',
+  'waste.empty': 'Rien dans votre placard ne périme dans les dix prochains jours.',
   'waste.empty.pantry': 'Ajouter des dates dans le placard',
   'waste.saves': 'Sauve {names}',
   'waste.by': '{name} (jusqu’au {date})',

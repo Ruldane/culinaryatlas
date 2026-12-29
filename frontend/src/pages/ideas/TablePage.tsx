@@ -8,6 +8,7 @@ import { PageTitle } from '@/components/ui/PageTitle';
 import { LeftOutNote } from '@/features/household/LeftOutNote';
 import { ALLERGENS, OTHER_GROUPS, readList } from '@/features/household/usePreferences';
 import { RecipeRows } from '@/features/recipes/RecipeRows';
+import { HowItWorks } from '@/features/help/HowItWorks';
 import { joinNames, t } from '@/i18n';
 import { dataOf, type FoodGroup, setTable, type TableAnswer, type TableDish } from '@/lib/api';
 
@@ -48,6 +49,7 @@ export function TablePage() {
       <PageTitle>{t('table.title')}</PageTitle>
       <header>
         <h1>{t('table.title')}</h1>
+        <HowItWorks tool="table" />
         <p>{t('table.text')}</p>
       </header>
       <Form submitLabel={t('table.submit')} onSubmit={(values) => find.mutateAsync(values)}>

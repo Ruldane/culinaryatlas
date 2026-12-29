@@ -7,6 +7,7 @@ import { PageTitle } from '@/components/ui/PageTitle';
 import { Waiting } from '@/components/ui/Waiting';
 import { RequireUser } from '@/features/accounts/RequireUser';
 import { useRefreshPlanning, useShoppingLists } from '@/features/planning/usePlanning';
+import { HowItWorks } from '@/features/help/HowItWorks';
 import { t } from '@/i18n';
 import { createShoppingList, dataOf } from '@/lib/api';
 
@@ -24,6 +25,7 @@ function Lists() {
     <div className={styles.page}>
       <PageTitle>{t('shopping.title')}</PageTitle>
       <h1>{t('shopping.title')}</h1>
+      <HowItWorks tool="shopping" />
       {error && <p role="alert">{describeProblem(error)}</p>}
       {!lists && !error && <Waiting />}
       {lists?.length === 0 && (

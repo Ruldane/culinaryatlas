@@ -3,6 +3,13 @@ import type { library as en } from '../en/library';
 export const library: Record<keyof typeof en, string> = {
   'nav.kitchen': 'Ma cuisine',
   'kitchen.title': 'Ma cuisine',
+  'kitchen.view': 'Afficher en',
+  'kitchen.view.pictures': 'Images',
+  'kitchen.view.list': 'Liste',
+  'kitchen.group.cook': 'Quoi cuisiner',
+  'kitchen.group.home': 'À la maison',
+  'kitchen.group.book': 'Mes recettes',
+  'kitchen.group.people': 'Les autres et mes goûts',
   'kitchen.saved': 'Recettes gardées',
   'kitchen.saved.text': 'Vos favoris et vos collections. Personne d’autre ne les voit.',
   'kitchen.studio': 'Atelier',

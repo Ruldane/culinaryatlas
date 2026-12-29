@@ -1,0 +1,98 @@
+export const help = {
+  'help.title': 'How it works',
+  'help.does': 'What it does',
+  'help.asks': 'What you give',
+  'help.gives': 'What you get in the end',
+
+  'help.assistant.does': 'It turns a wish, in your own words, into recipes.',
+  'help.assistant.asks':
+    'One sentence, such as “something warm, without milk, in 30 minutes”. What you never eat is already counted, if you saved it in Tastes and allergies.',
+  'help.assistant.gives':
+    'Recipes of the atlas that fit, or a new recipe if you ask for one. A new recipe says that an AI wrote it, and stays private when you save it.',
+
+  'help.match.does': 'It compares what you have with every recipe.',
+  'help.match.asks': 'The foods you have, one per line.',
+  'help.match.gives':
+    'Recipes that need the least shopping first. Each one says what you have and what is missing.',
+
+  'help.discover.does': 'It finds recipes that you do not keep yet.',
+  'help.discover.asks':
+    'Nothing. If you agree, it looks at what you keep, like and follow to choose better.',
+  'help.discover.gives':
+    'A few recipes, each with its reason, such as “From Morocco, like your chicken tagine”.',
+
+  'help.table.does': 'It looks for dishes that every guest can eat.',
+  'help.table.asks': 'Each guest, with what they do not eat. The names never leave the page.',
+  'help.table.gives':
+    'The dishes that suit everyone, then those that need one change, and for whom. With an allergy, still read the packages.',
+
+  'help.pantry.does': 'It remembers what you have at home. Other tools start from it.',
+  'help.pantry.asks': 'Each food, and if you like its quantity and the date on the package.',
+  'help.pantry.gives':
+    'What to use first, and the recipes that you can cook now. Foods past their date are no longer counted.',
+
+  'help.shopping.does': 'It keeps your lists of what to buy.',
+  'help.shopping.asks':
+    'A week of planned meals, which makes the list for you, or lines that you write.',
+  'help.shopping.gives':
+    'What to buy, added up, and apart from it what to check at home first. Once back, one button puts what you bought in the pantry.',
+
+  'help.plan.does': 'It holds the meals of your week.',
+  'help.plan.asks': 'On a recipe, choose a day, a meal and for how many people.',
+  'help.plan.gives':
+    'Your week at a glance, and one shopping list for all of it, without what your pantry has.',
+
+  'help.waste.does':
+    'It looks for the foods of your pantry whose date comes in the next ten days, and finds dinners that use them.',
+  'help.waste.asks': 'Only the dates in your pantry.',
+  'help.waste.gives':
+    'At most one dinner a day, the most urgent food first, with what each dinner saves. Nothing enters your week before you say yes.',
+
+  'help.nextBuys.does':
+    'It reads the recipes that miss one single thing, and counts what comes back the most.',
+  'help.nextBuys.asks': 'Only what is in your pantry.',
+  'help.nextBuys.gives':
+    'The purchases that open the most new recipes. For example, one coconut milk may open five dinners.',
+
+  'help.saved.does': 'It keeps the recipes that you want to find again.',
+  'help.saved.asks': 'On a recipe, choose “favorite”, or put it in a collection.',
+  'help.saved.gives': 'Your favorites and your collections in one place. Nobody else sees them.',
+
+  'help.family.does': 'It saves a recipe that exists only on a card or in a memory.',
+  'help.family.asks': 'A clear photo of the card, or the recipe told in your own words.',
+  'help.family.gives':
+    'A private recipe to correct, beside the original words. What could not be read comes back as a question. Nothing is invented.',
+
+  'help.journal.does': 'It remembers the dishes that you cooked.',
+  'help.journal.asks':
+    'Under a recipe, say when you cooked it, how it was and what to change next time.',
+  'help.journal.gives':
+    'Your story of meals. The next time that you open the recipe, it reminds you of your advice. Only you see it.',
+
+  'help.passport.does': 'It draws your journey around the world, dish by dish.',
+  'help.passport.asks': 'Nothing here. Each dish that you write in the journal counts.',
+  'help.passport.gives':
+    'A stamp for each country, how much of each continent you have cooked, and ideas for the next country.',
+
+  'help.studio.does': 'It is where you write your own recipes.',
+  'help.studio.asks':
+    'A title, ingredients and steps, and a photo if you have one. You can stop and come back later.',
+  'help.studio.gives':
+    'A draft that only you see. When you send it, an administrator reads it, then it appears on the site.',
+
+  'help.feed.does': 'It gathers the recipes of the cooks you follow.',
+  'help.feed.asks': 'On the page of a cook, choose “Follow”.',
+  'help.feed.gives': 'Their new recipes, the latest first.',
+
+  'help.messages.does': 'It lets you talk with another cook in private.',
+  'help.messages.asks':
+    'Follow the cook, then choose “Write a message” on their page. The cook must accept messages.',
+  'help.messages.gives':
+    'A conversation on the site, between the two of you. No email is sent: a new message shows in News.',
+
+  'help.preferences.does': 'It tells every tool what you never want in a suggestion.',
+  'help.preferences.asks':
+    'Tick your allergens, diets and foods, the size of your table and your machines.',
+  'help.preferences.gives':
+    'Suggestions without those foods, and the right number of servings. It reads names, not labels: with an allergy, check the packages.',
+} as const;

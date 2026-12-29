@@ -17,6 +17,7 @@ import {
   useThreads,
 } from '@/features/assistant/useAssistant';
 import { useRecipe } from '@/features/recipes/useRecipe';
+import { HowItWorks } from '@/features/help/HowItWorks';
 import { formatDate, t } from '@/i18n';
 import { ApiFailure, type RunRequest } from '@/lib/api';
 
@@ -41,6 +42,7 @@ function NewConversation() {
     <div className={styles.page}>
       <PageTitle>{t('assistant.title')}</PageTitle>
       <h1>{t('assistant.title')}</h1>
+      <HowItWorks tool="assistant" />
       <p>{t('assistant.intro')}</p>
       {threads.data?.writes === false && <p role="status">{t('assistant.off')}</p>}
       <Ask label={t('assistant.question')} hint={t('assistant.question.hint')} />

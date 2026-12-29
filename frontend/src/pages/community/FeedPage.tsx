@@ -8,6 +8,7 @@ import { RequireUser } from '@/features/accounts/RequireUser';
 import { COMMUNITY, useFeed } from '@/features/community/useCommunity';
 import { RecipeRows } from '@/features/recipes/RecipeRows';
 import { EmptyPlate } from '@/features/pictures/EmptyPlate';
+import { HowItWorks } from '@/features/help/HowItWorks';
 import { t } from '@/i18n';
 import { dataOf, listFollowing } from '@/lib/api';
 import library from '@/pages/library/library.module.css';
@@ -31,6 +32,7 @@ function Feed() {
     <div className={library.page}>
       <PageTitle>{t('feed.title')}</PageTitle>
       <h1>{t('feed.title')}</h1>
+      <HowItWorks tool="feed" />
       {feed.error && <p role="alert">{describeProblem(feed.error)}</p>}
       {feed.data && items.length === 0 && (
         <EmptyPlate foods={['bread', 'tomato', 'shrimp']}>

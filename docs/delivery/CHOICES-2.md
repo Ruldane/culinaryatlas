@@ -51,4 +51,6 @@ The owner asked for these on 2026-12-29 and let the details be decided alone. Th
 - The drawings are ours, a few paths each, so no picture library and no rights to follow.
 - Animations are written in CSS and with the browser's own animation interface. No library was added.
 - A button at the foot of every page stops them all, and the setting of the device does the same.
+- My kitchen keeps its drawings by default. The list is a choice, kept in the browser and not in the account.
+- The help of a tool is a button, not only a bubble under the mouse: a phone has no mouse.
 - `/login` leads to the sign-in page, because people type it.

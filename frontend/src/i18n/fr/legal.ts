@@ -14,7 +14,7 @@ export const legal: Record<keyof typeof en, string> = {
   'privacy.keep.words':
     'Ce que vous écrivez ou choisissez : profil, recettes, photos, commentaires, réactions, messages, listes, garde-manger, repas, carnet de cuisine, goûts et questions à l’assistant.',
   'privacy.keep.cookie':
-    'Un seul cookie, qui vous garde connecté pendant 30 jours. Votre langue, votre panier et votre choix de pages calmes restent dans votre navigateur. Pas de publicité, pas de mesure des visites, aucune autre entreprise dans les pages.',
+    'Un seul cookie, qui vous garde connecté pendant 30 jours. Votre langue, votre panier et vos préférences d’affichage restent dans votre navigateur. Pas de publicité, pas de mesure des visites, aucune autre entreprise dans les pages.',
   'privacy.keep.photo': 'Les photos perdent le lieu et la date que l’appareil y cache.',
   'privacy.see.title': 'Qui le voit',
   'privacy.see.public':

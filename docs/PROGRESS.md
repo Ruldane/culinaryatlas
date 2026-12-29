@@ -50,6 +50,7 @@ For each feature, check only after implementation, required tests, docs and acce
 
 ## Latest evidence
 
+- [My kitchen](delivery/reports/2026-12-29-kitchen.md): two views, and a help in each of the 17 tools.
 - [More recipes and filters](delivery/reports/2026-12-29-more-recipes.md): 525 more dishes, estimates and the new recipe search.
 - [Living atlas report](delivery/reports/2026-12-29-living-atlas.md): F27 to F36, the basket, the first 823 classics and the animations.
 - [Launch report](delivery/LAUNCH.md): what is ready, what is not, and what only the owner can do.
