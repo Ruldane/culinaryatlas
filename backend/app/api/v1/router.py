@@ -8,6 +8,7 @@ from app.api.v1 import (
     auth,
     basket,
     batches,
+    books,
     capsules,
     community,
     dinners,
@@ -95,6 +96,7 @@ router.include_router(shops.router)
 router.include_router(price_searches.router)
 router.include_router(receipts.router)
 router.include_router(batches.router)
+router.include_router(books.router)
 router.include_router(planning.router)
 router.include_router(journal.router)
 router.include_router(suggestions.router)

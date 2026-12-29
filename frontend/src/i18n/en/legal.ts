@@ -11,7 +11,7 @@ export const legal = {
   'privacy.keep.account':
     'Your email address, to sign you in and to write to you about your account. Nobody else sees it. Your password is stored in a form that cannot be read back.',
   'privacy.keep.words':
-    'What you write or choose: your profile, recipes, photos, comments, reactions, messages, lists, pantry, meals, cooking journal, tastes, shared dinners, postcards, your journey, duels and votes, restaurants of one evening with the bookings of your guests, ghost recipes, capsules with their words and voice, and questions to the assistant.',
+    'What you write or choose: your profile, recipes, photos, comments, reactions, messages, lists, pantry, meals, cooking journal, family book, tastes, shared dinners, postcards, your journey, duels and votes, restaurants of one evening with the bookings of your guests, ghost recipes, capsules with their words and voice, and questions to the assistant.',
   'privacy.keep.cookie':
     'One cookie, which keeps you signed in for 30 days. Your language, your basket and the way you like the pages stay in your browser, with a copy of your lists and of the last recipes that you opened, for a place without network. Signing out erases this copy. No advertising, no measuring of visitors, no other company in the pages.',
   'privacy.keep.photo': 'Photos lose the place and the date that a camera hides in them.',

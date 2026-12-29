@@ -16,6 +16,7 @@ from culinary_mcp.settings import Settings
 from culinary_mcp.tools.annotations import READS
 from culinary_mcp.tools.assistant import add_assistant
 from culinary_mcp.tools.batches import add_batches
+from culinary_mcp.tools.books import add_books
 from culinary_mcp.tools.capsules import add_capsules
 from culinary_mcp.tools.dinners import add_dinners
 from culinary_mcp.tools.discovery import add_discovery
@@ -80,6 +81,7 @@ def create_server(
     add_receipts(server, api)
     add_batches(server, api)
     add_lessons(server, api)
+    add_books(server, api)
     add_homes(server, api)
     add_catalog(server, api)
     return server

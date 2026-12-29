@@ -63,6 +63,7 @@ For each feature, check only after implementation, required tests, docs and acce
 - [ ] F52 The till receipt and F53 what a plate costs, built: [API tests](../backend/tests/features/shops/test_receipts.py), [screen tests](../frontend/src/pages/planning/receipt.test.tsx), [MCP tests](../mcp/tests/test_receipts.py), [browser journey](../frontend/tests/e2e/receipt.spec.ts).
 - [ ] F54 Cook once, eat all week, built: [rules and API tests](../backend/tests/features/batches), [screen tests](../frontend/src/pages/planning/batch.test.tsx), [MCP tests](../mcp/tests/test_batches.py), [browser journey](../frontend/tests/e2e/batch.spec.ts).
 - [ ] F55 Little chefs and F56 the school of gestures, built: [rules and API tests](../backend/tests/features/lessons), [screen tests](../frontend/src/features/gestures/gestures.test.tsx), [MCP tests](../mcp/tests/test_lessons.py), [browser journey](../frontend/tests/e2e/lessons.spec.ts).
+- [ ] F57 The family book, built: [API and printing tests](../backend/tests/features/books), [screen tests](../frontend/src/pages/journal/book.test.tsx), [MCP tests](../mcp/tests/test_books.py), [browser journey](../frontend/tests/e2e/book.spec.ts).
 - [ ] Basket and PDF, classics of the world, living site, built: [screen tests](../frontend/src/pages/basket/basket.test.tsx), [classics tests](../backend/tests/unit/test_classics.py), [browser journey](../frontend/tests/e2e/living.spec.ts).
 
 ## Latest evidence

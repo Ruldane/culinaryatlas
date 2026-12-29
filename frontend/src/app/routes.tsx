@@ -45,6 +45,7 @@ import { MessagesPage } from '@/pages/messages/MessagesPage';
 import { NotFoundPage } from '@/pages/NotFoundPage';
 import { LittleChefsPage } from '@/pages/lessons/LittleChefsPage';
 import { SchoolPage } from '@/pages/lessons/SchoolPage';
+import { BookPage } from '@/pages/journal/BookPage';
 import { BatchPage } from '@/pages/planning/BatchPage';
 import { DiscoverPage } from '@/pages/planning/DiscoverPage';
 import { PantryPage } from '@/pages/planning/PantryPage';
@@ -124,6 +125,7 @@ export const routes: RouteObject[] = [
       { path: '/receipt', element: <ReceiptPage /> },
       { path: '/little-chefs', element: <LittleChefsPage /> },
       { path: '/school', element: <SchoolPage /> },
+      { path: '/book', element: <BookPage /> },
       { path: '/batch', element: <BatchPage /> },
       { path: '/reminders', element: <RemindersPage /> },
       { path: '/shopping', element: <ShoppingPage /> },

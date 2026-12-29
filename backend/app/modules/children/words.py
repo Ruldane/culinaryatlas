@@ -117,7 +117,8 @@ JOBS = {
         r"pour", r"add", r"put", r"place", r"drizzle", r"vers(?:er|ez)", r"ajout", r"mett"
     ),
     "sprinkle": _any(
-        r"sprinkl", r"salt the", r"season", r"scatter", r"dust", r"garnish", r"decorat", r"serve", r"parsem",
+        r"sprinkl", r"salt the", r"season", r"scatter", r"dust", r"garnish", r"decorat",
+        r"serve", r"parsem",
         r"saupoudr", r"assaisonn", r"d[ée]cor", r"serv(?:ir|ez)",
     ),
     "mash": _any(r"mash", r"press", r"squeez", r"[ée]cras", r"press(?:er|ez)"),

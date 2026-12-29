@@ -3,6 +3,7 @@ import { assistant } from './assistant';
 import { atlas } from './atlas';
 import { basket } from './basket';
 import { batch } from './batch';
+import { book } from './book';
 import { lessons } from './lessons';
 import { capsules } from './capsules';
 import { common } from './common';
@@ -61,6 +62,7 @@ export const subjects = [
   legal,
   basket,
   batch,
+  book,
   lessons,
   shops,
   ideas,
@@ -92,6 +94,7 @@ export const texts = {
   ...legal,
   ...basket,
   ...batch,
+  ...book,
   ...lessons,
   ...shops,
   ...ideas,

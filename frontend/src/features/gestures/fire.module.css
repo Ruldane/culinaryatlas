@@ -1,0 +1,112 @@
+/* What moves over the fire. The shared movements are in scenes.module.css. */
+.jump {
+  animation: jump 1.3s cubic-bezier(0.3, 0, 0.5, 1) infinite;
+}
+
+.sink {
+  transform-origin: 100px 100px;
+  animation: sink 4.5s ease-in-out infinite;
+}
+
+.brown {
+  animation: brown 4.5s ease-in-out infinite alternate;
+}
+
+.bubble {
+  animation: bubble 1.7s ease-in infinite;
+}
+
+.late {
+  animation-delay: -700ms;
+}
+
+.later {
+  animation-delay: -1.2s;
+}
+
+.dip {
+  animation: dip 5s ease-in-out infinite;
+}
+
+.steam {
+  opacity: 0.7;
+  stroke-dasharray: 8 6;
+  animation: steam 2.4s ease-in-out infinite;
+}
+
+.flame {
+  transform-origin: 100px 118px;
+  animation: flame 700ms ease-in-out infinite alternate;
+}
+
+@keyframes jump {
+  50% {
+    transform: translate(8px, -26px) rotate(8deg);
+  }
+}
+
+@keyframes sink {
+  80%,
+  100% {
+    transform: scaleY(0.45);
+  }
+}
+
+@keyframes brown {
+  from {
+    fill: var(--paint-cream);
+  }
+
+  to {
+    fill: var(--paint-cocoa);
+  }
+}
+
+@keyframes bubble {
+  from {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+
+  40% {
+    opacity: 1;
+  }
+
+  to {
+    opacity: 0;
+    transform: translateY(-14px);
+  }
+}
+
+@keyframes dip {
+  0%,
+  100% {
+    transform: translate(0, -26px);
+  }
+
+  20%,
+  40% {
+    transform: none;
+  }
+
+  55% {
+    transform: translate(48px, -44px);
+  }
+
+  72%,
+  88% {
+    transform: translate(100px, 6px);
+  }
+}
+
+@keyframes steam {
+  50% {
+    transform: translateY(-7px);
+  }
+}
+
+@keyframes flame {
+  to {
+    transform: scaleY(0.72);
+  }
+}

@@ -1,0 +1,112 @@
+.page {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--space-6);
+}
+
+.page p {
+  margin: 0;
+}
+
+.notes {
+  display: flex;
+  gap: var(--space-3);
+  align-items: start;
+}
+
+.notes input {
+  flex: none;
+  inline-size: 1.5rem;
+  block-size: 1.5rem;
+  margin: 0;
+}
+
+.notes small {
+  display: block;
+  color: var(--color-muted);
+}
+
+.pages,
+.ideas {
+  display: grid;
+  gap: var(--space-3);
+  min-inline-size: 0;
+}
+
+.pages h2,
+.ideas h2 {
+  margin: 0;
+  font-size: var(--text-lead);
+}
+
+/* Books that lie on each other: one spine for each recipe. */
+.pages ol {
+  counter-reset: page;
+  display: grid;
+  padding: 0;
+  margin: 0;
+  border-block-end: 0.4rem solid var(--color-ink);
+  list-style: none;
+}
+
+.pages li {
+  counter-increment: page;
+  display: flex;
+  gap: var(--space-2);
+  align-items: center;
+  min-block-size: 3.25rem;
+  padding: var(--space-1) var(--space-2) var(--space-1) var(--space-4);
+  border: 2px solid var(--color-ink);
+  border-block-end: 0;
+  border-inline-start-width: 0.75rem;
+  border-radius: 0.2rem 0.6rem 0.6rem 0.2rem;
+  background: var(--color-surface);
+}
+
+.pages li:nth-child(3n + 1) {
+  border-inline-start-color: var(--color-accent);
+}
+
+.pages li:nth-child(3n + 2) {
+  margin-inline-end: var(--space-3);
+  border-inline-start-color: var(--color-warm);
+}
+
+.pages li::before {
+  content: counter(page);
+  color: var(--color-muted);
+}
+
+.pages li > span {
+  flex: 1;
+  min-inline-size: 0;
+  overflow-wrap: anywhere;
+}
+
+.pages li button {
+  min-inline-size: 2.75rem;
+  padding-inline: var(--space-2);
+}
+
+.ideas ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+
+.ideas li,
+.ideas button {
+  max-inline-size: 100%;
+  overflow-wrap: anywhere;
+  text-align: start;
+}
+
+.print {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-3) var(--space-4);
+  align-items: center;
+}

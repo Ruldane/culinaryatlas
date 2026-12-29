@@ -6,6 +6,7 @@ from app.ai.photos import models as photos
 from app.ai.retrieval import models as retrieval
 from app.ai.translation import models as translation
 from app.modules.accounts import models as accounts
+from app.modules.books import models as books
 from app.modules.capsules import models as capsules
 from app.modules.catalog import models as catalog
 from app.modules.community import models as community
@@ -34,6 +35,7 @@ from app.modules.votes import models as votes
 __all__ = [
     "accounts",
     "assistant",
+    "books",
     "capsules",
     "catalog",
     "community",

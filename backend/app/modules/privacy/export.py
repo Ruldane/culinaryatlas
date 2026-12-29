@@ -10,6 +10,7 @@ from app.ai.kitchen.models import KitchenRequest
 from app.ai.orchestration.models import AiRun, AssistantThread
 from app.ai.photos.models import PantryPhoto
 from app.modules.accounts.models import ApiToken, Profile, User, UserSession
+from app.modules.books.models import FamilyBook, FamilyBookRecipe
 from app.modules.capsules.models import Capsule
 from app.modules.catalog.models import Recipe, RecipeIngredient, RecipeStep, RecipeVersion
 from app.modules.community.models import Block, Comment, CommunitySettings, Follow, Reaction
@@ -120,6 +121,10 @@ def _kitchen(user_id: UUID) -> dict[str, Query]:
             CookedMeal.next_time,
             CookedMeal.created_at,
         ).where(CookedMeal.user_id == user_id),
+        "family_book": _all_of(FamilyBook, FamilyBook.user_id == user_id),
+        "family_book_recipes": select(Recipe.slug, FamilyBookRecipe.position)
+        .join(Recipe, Recipe.id == FamilyBookRecipe.recipe_id)
+        .where(FamilyBookRecipe.user_id == user_id),
         "shared_dinners": select(Recipe.slug, Dinner.serve_at, Dinner.guest_name, Dinner.created_at)
         .join(Recipe, Recipe.id == Dinner.recipe_id)
         .where(Dinner.user_id == user_id),

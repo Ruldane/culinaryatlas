@@ -14,6 +14,7 @@ export const TOOLS = {
   batch: '/batch',
   'little-chefs': '/little-chefs',
   school: '/school',
+  book: '/book',
   reminders: '/reminders',
   pocket: '/pocket',
   waste: '/waste',

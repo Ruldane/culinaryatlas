@@ -356,6 +356,125 @@ export type BatchPlan = {
 };
 
 /**
+ * BookAddition
+ *
+ * Recipes to put at the end. The words are kept only where the book has none yet.
+ */
+export type BookAddition = {
+    /**
+     * Slugs
+     */
+    slugs?: Array<string>;
+    /**
+     * Title
+     */
+    title?: string;
+    /**
+     * Dedication
+     */
+    dedication?: string;
+};
+
+/**
+ * BookChange
+ *
+ * The whole book, as the person wants it.
+ */
+export type BookChange = {
+    /**
+     * Title
+     */
+    title?: string;
+    /**
+     * Dedication
+     */
+    dedication?: string;
+    /**
+     * With Notes
+     *
+     * Print the notes of the journal.
+     */
+    with_notes?: boolean;
+    /**
+     * Slugs
+     *
+     * In the order of the pages.
+     */
+    slugs: Array<string>;
+};
+
+/**
+ * BookIdeas
+ *
+ * Recipes that the person could add.
+ */
+export type BookIdeas = {
+    /**
+     * Mine
+     */
+    mine: Array<BookRecipe>;
+    /**
+     * Cooked
+     */
+    cooked: Array<BookRecipe>;
+    /**
+     * Favorites
+     */
+    favorites: Array<BookRecipe>;
+};
+
+/**
+ * BookPage
+ *
+ * The book, and what could go in it.
+ */
+export type BookPage = {
+    /**
+     * Title
+     */
+    title: string;
+    /**
+     * Dedication
+     */
+    dedication: string;
+    /**
+     * With Notes
+     */
+    with_notes: boolean;
+    /**
+     * Recipes
+     */
+    recipes: Array<BookRecipe>;
+    /**
+     * Gone
+     *
+     * Chosen once, and no longer readable. They are not printed.
+     */
+    gone: number;
+    ideas: BookIdeas;
+};
+
+/**
+ * BookRecipe
+ *
+ * A recipe that can be printed.
+ */
+export type BookRecipe = {
+    /**
+     * Slug
+     */
+    slug: string;
+    /**
+     * Title
+     */
+    title: string;
+    /**
+     * Mine
+     */
+    mine: boolean;
+};
+
+/**
  * Booking
  *
  * A table, for the host.
@@ -4319,6 +4438,18 @@ export type PrintOrder = {
      * Timezone
      */
     timezone?: string;
+};
+
+/**
+ * PrintedBook
+ *
+ * How to print it.
+ */
+export type PrintedBook = {
+    /**
+     * Language
+     */
+    language?: 'en' | 'fr';
 };
 
 /**
@@ -11827,6 +11958,106 @@ export type RemoveBatchResponses = {
 };
 
 export type RemoveBatchResponse = RemoveBatchResponses[keyof RemoveBatchResponses];
+
+export type GetFamilyBookData = {
+    body?: never;
+    path?: never;
+    query?: never;
+    url: '/api/v1/me/book';
+};
+
+export type GetFamilyBookErrors = {
+    /**
+     * The request was refused
+     */
+    '4XX': ErrorResponse;
+};
+
+export type GetFamilyBookError = GetFamilyBookErrors[keyof GetFamilyBookErrors];
+
+export type GetFamilyBookResponses = {
+    /**
+     * Successful Response
+     */
+    200: BookPage;
+};
+
+export type GetFamilyBookResponse = GetFamilyBookResponses[keyof GetFamilyBookResponses];
+
+export type ChangeFamilyBookData = {
+    body: BookChange;
+    path?: never;
+    query?: never;
+    url: '/api/v1/me/book';
+};
+
+export type ChangeFamilyBookErrors = {
+    /**
+     * The request was refused
+     */
+    '4XX': ErrorResponse;
+};
+
+export type ChangeFamilyBookError = ChangeFamilyBookErrors[keyof ChangeFamilyBookErrors];
+
+export type ChangeFamilyBookResponses = {
+    /**
+     * Successful Response
+     */
+    200: BookPage;
+};
+
+export type ChangeFamilyBookResponse = ChangeFamilyBookResponses[keyof ChangeFamilyBookResponses];
+
+export type AddToFamilyBookData = {
+    body: BookAddition;
+    path?: never;
+    query?: never;
+    url: '/api/v1/me/book/recipes';
+};
+
+export type AddToFamilyBookErrors = {
+    /**
+     * The request was refused
+     */
+    '4XX': ErrorResponse;
+};
+
+export type AddToFamilyBookError = AddToFamilyBookErrors[keyof AddToFamilyBookErrors];
+
+export type AddToFamilyBookResponses = {
+    /**
+     * Successful Response
+     */
+    200: BookPage;
+};
+
+export type AddToFamilyBookResponse = AddToFamilyBookResponses[keyof AddToFamilyBookResponses];
+
+export type PrintFamilyBookData = {
+    body: PrintedBook;
+    path?: never;
+    query?: never;
+    url: '/api/v1/me/book/pdf';
+};
+
+export type PrintFamilyBookErrors = {
+    /**
+     * The request was refused
+     */
+    '4XX': ErrorResponse;
+};
+
+export type PrintFamilyBookError = PrintFamilyBookErrors[keyof PrintFamilyBookErrors];
+
+export type PrintFamilyBookResponses = {
+    /**
+     * Successful Response
+     */
+    200: Blob | File;
+};
+
+export type PrintFamilyBookResponse = PrintFamilyBookResponses[keyof PrintFamilyBookResponses];
 
 export type GetMealPlanData = {
     body?: never;

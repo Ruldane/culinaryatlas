@@ -107,7 +107,9 @@ async def _cook_once(use: Use, slug: str, day: str) -> dict[str, Any]:
     kept = await use("keep_batch", **wanted, days=days)
     gesture = await use("explain_gesture", gesture="simmer")
     shared = await use("share_with_child", slug=slug)
+    book = await use("add_to_family_book", slugs=[slug], title="Ours")
     return {
         "batch": [plan["dishes"][0]["servings"], [one["day"] for one in kept["items"]] == days],
+        "book": [one["slug"] for one in book["recipes"]] == [slug],
         "lessons": [gesture["name"], len(shared["steps"]) > 0],
     }

@@ -61,6 +61,12 @@ export const help = {
   'help.little-chefs.gives':
     'For each step, who does it and why. When the site is not sure, it says together.',
 
+  'help.book.does': 'It makes a book of A5 pages from the recipes that you choose.',
+  'help.book.asks':
+    'Your recipes, their order, a title and a few words. Your notes only if you want them.',
+  'help.book.gives':
+    'A PDF with a cover, a table of contents, the photos, and the names of those to thank.',
+
   'help.school.does': 'It shows the gestures that recipes name without explaining them.',
   'help.school.asks': 'Nothing. Touch a gesture here, or a word with a wavy line in a recipe.',
   'help.school.gives': 'A moving drawing, three movements and the mistake to avoid.',

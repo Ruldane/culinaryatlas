@@ -7730,6 +7730,163 @@
         }
       }
     },
+    "/api/v1/me/book": {
+      "get": {
+        "tags": [
+          "book"
+        ],
+        "summary": "Get Family Book",
+        "description": "Return the book, and the recipes that could go in it.",
+        "operationId": "getFamilyBook",
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/BookPage"
+                }
+              }
+            }
+          },
+          "4XX": {
+            "description": "The request was refused",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      },
+      "put": {
+        "tags": [
+          "book"
+        ],
+        "summary": "Change Family Book",
+        "description": "Replace the words and the recipes. Empty ones empty the book.",
+        "operationId": "changeFamilyBook",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/BookChange"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/BookPage"
+                }
+              }
+            }
+          },
+          "4XX": {
+            "description": "The request was refused",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/me/book/recipes": {
+      "post": {
+        "tags": [
+          "book"
+        ],
+        "summary": "Add To Family Book",
+        "description": "Add recipes at the end. Nothing is removed nor replaced.",
+        "operationId": "addToFamilyBook",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/BookAddition"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/BookPage"
+                }
+              }
+            }
+          },
+          "4XX": {
+            "description": "The request was refused",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/me/book/pdf": {
+      "post": {
+        "tags": [
+          "book"
+        ],
+        "summary": "Print Family Book",
+        "description": "Return the book as a PDF. It holds private notes when the person kept them.",
+        "operationId": "printFamilyBook",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/PrintedBook"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/pdf": {
+                "schema": {
+                  "type": "string",
+                  "format": "binary"
+                }
+              }
+            }
+          },
+          "4XX": {
+            "description": "The request was refused",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
     "/api/v1/me/meal-plan": {
       "get": {
         "tags": [
@@ -10530,6 +10687,178 @@
         ],
         "title": "BatchPlan",
         "description": "What the week would look like. Nothing is planned yet."
+      },
+      "BookAddition": {
+        "properties": {
+          "slugs": {
+            "items": {
+              "type": "string",
+              "maxLength": 200
+            },
+            "type": "array",
+            "maxItems": 60,
+            "title": "Slugs",
+            "default": []
+          },
+          "title": {
+            "type": "string",
+            "maxLength": 80,
+            "pattern": "^[^\u0000]*$",
+            "title": "Title",
+            "default": ""
+          },
+          "dedication": {
+            "type": "string",
+            "maxLength": 600,
+            "pattern": "^[^\u0000]*$",
+            "title": "Dedication",
+            "default": ""
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "title": "BookAddition",
+        "description": "Recipes to put at the end. The words are kept only where the book has none yet."
+      },
+      "BookChange": {
+        "properties": {
+          "title": {
+            "type": "string",
+            "maxLength": 80,
+            "pattern": "^[^\u0000]*$",
+            "title": "Title",
+            "default": ""
+          },
+          "dedication": {
+            "type": "string",
+            "maxLength": 600,
+            "pattern": "^[^\u0000]*$",
+            "title": "Dedication",
+            "default": ""
+          },
+          "with_notes": {
+            "type": "boolean",
+            "title": "With Notes",
+            "description": "Print the notes of the journal.",
+            "default": true
+          },
+          "slugs": {
+            "items": {
+              "type": "string",
+              "maxLength": 200
+            },
+            "type": "array",
+            "maxItems": 60,
+            "title": "Slugs",
+            "description": "In the order of the pages."
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "slugs"
+        ],
+        "title": "BookChange",
+        "description": "The whole book, as the person wants it."
+      },
+      "BookIdeas": {
+        "properties": {
+          "mine": {
+            "items": {
+              "$ref": "#/components/schemas/BookRecipe"
+            },
+            "type": "array",
+            "title": "Mine"
+          },
+          "cooked": {
+            "items": {
+              "$ref": "#/components/schemas/BookRecipe"
+            },
+            "type": "array",
+            "title": "Cooked"
+          },
+          "favorites": {
+            "items": {
+              "$ref": "#/components/schemas/BookRecipe"
+            },
+            "type": "array",
+            "title": "Favorites"
+          }
+        },
+        "type": "object",
+        "required": [
+          "mine",
+          "cooked",
+          "favorites"
+        ],
+        "title": "BookIdeas",
+        "description": "Recipes that the person could add."
+      },
+      "BookPage": {
+        "properties": {
+          "title": {
+            "type": "string",
+            "title": "Title"
+          },
+          "dedication": {
+            "type": "string",
+            "title": "Dedication"
+          },
+          "with_notes": {
+            "type": "boolean",
+            "title": "With Notes"
+          },
+          "recipes": {
+            "items": {
+              "$ref": "#/components/schemas/BookRecipe"
+            },
+            "type": "array",
+            "title": "Recipes"
+          },
+          "gone": {
+            "type": "integer",
+            "title": "Gone",
+            "description": "Chosen once, and no longer readable. They are not printed."
+          },
+          "ideas": {
+            "$ref": "#/components/schemas/BookIdeas"
+          }
+        },
+        "type": "object",
+        "required": [
+          "title",
+          "dedication",
+          "with_notes",
+          "recipes",
+          "gone",
+          "ideas"
+        ],
+        "title": "BookPage",
+        "description": "The book, and what could go in it."
+      },
+      "BookRecipe": {
+        "properties": {
+          "slug": {
+            "type": "string",
+            "title": "Slug"
+          },
+          "title": {
+            "type": "string",
+            "title": "Title"
+          },
+          "mine": {
+            "type": "boolean",
+            "title": "Mine"
+          }
+        },
+        "type": "object",
+        "required": [
+          "slug",
+          "title",
+          "mine"
+        ],
+        "title": "BookRecipe",
+        "description": "A recipe that can be printed."
       },
       "Booking": {
         "properties": {
@@ -17166,6 +17495,23 @@
         "type": "object",
         "title": "PrintOrder",
         "description": "The language of the page."
+      },
+      "PrintedBook": {
+        "properties": {
+          "language": {
+            "type": "string",
+            "enum": [
+              "en",
+              "fr"
+            ],
+            "title": "Language",
+            "default": "en"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "title": "PrintedBook",
+        "description": "How to print it."
       },
       "PrintedNotebook": {
         "properties": {

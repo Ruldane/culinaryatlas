@@ -66,6 +66,12 @@ export const help: Record<keyof typeof en, string> = {
   'help.little-chefs.gives':
     'Pour chaque étape, qui la fait et pourquoi. Quand le site n’est pas sûr, il dit ensemble.',
 
+  'help.book.does': 'Il fait un livre de pages A5 avec les recettes que vous choisissez.',
+  'help.book.asks':
+    'Vos recettes, leur ordre, un titre et quelques mots. Vos notes seulement si vous le voulez.',
+  'help.book.gives':
+    'Un PDF avec une couverture, un sommaire, les photos et les noms de ceux qu’il faut remercier.',
+
   'help.school.does': 'Elle montre les gestes que les recettes nomment sans les expliquer.',
   'help.school.asks':
     'Rien. Touchez un geste ici, ou un mot souligné d’une vague dans une recette.',

@@ -42,6 +42,7 @@ const GROUPS = [
     rooms: [
       ['/saved', t('kitchen.saved'), t('kitchen.saved.text'), 'fruit'],
       ['/family', t('kitchen.family'), t('kitchen.family.text'), 'egg'],
+      ['/book', t('kitchen.book'), t('kitchen.book.text'), 'bread'],
       ['/journal', t('kitchen.journal'), t('kitchen.journal.text'), 'bread'],
       ['/passport', t('kitchen.passport'), t('kitchen.passport.text'), 'coconut'],
       ['/studio', t('kitchen.studio'), t('kitchen.studio.text'), 'wheat'],

@@ -69,6 +69,15 @@ The owner chose these ten ideas on 2026-12-29 and asked for all of them without 
 - Words with two meanings are left out ("reduce the heat", "fold the dough in three"). Each gesture is marked once in a step.
 - The words follow the language of the recipe, and the explanation follows the language of the reader.
 
+## The family book (F57)
+
+- One book for each person, 60 recipes at most, on A5 pages: two of them make an A4 sheet, and most printers know how to make a booklet.
+- What may be printed: your recipes, even before publication, those of your home, those of the site, and those whose license allows copies. The recipe or the photo of another cook without a license is refused, because the site has the right to show it and not to give it away.
+- Authors, licenses, addresses and changes are printed on the last page. A translation is used when a reader already asked for it, and it is announced. Printing never starts a paid work.
+- The notes of the journal are private. The page says that anyone who holds the book reads them, and one box takes them out. At most the last six for each recipe.
+- A program can fill the book through MCP. It cannot take anything out, change your words, or print: the file holds private notes.
+- The PDF is made again each time and is not stored.
+
 ## What a phone really shows
 
 - The frame of the site clips what goes past the edge, so the width of the page never told that something was cut. The browser tests now measure each control and each text ([fits.ts](../../frontend/tests/e2e/fits.ts)). This found a cut button on the capsules, the postcards, the duels and the dinners, and three photo fields that were too wide. All are repaired.

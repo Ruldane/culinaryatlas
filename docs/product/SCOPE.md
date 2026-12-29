@@ -69,6 +69,7 @@ Priority: P0 = core launch foundation; P1 = community and household expansion; P
 | F54 | P1 | Cook once, eat all week | One to three dishes cooked on one day, spread over the free days. Fixed rules say what goes in the fridge and what goes in the freezer. |
 | F55 | P2 | Little chefs | For each step and by age (3 to 5, 6 to 8, 9 to 12): the child, together, or the adult, with the reason. |
 | F56 | P2 | The school of gestures | 22 gestures with a moving drawing. The words of the recipes open them. |
+| F57 | P2 | The family book | Chosen recipes, photos and notes of the journal in an A5 PDF with a cover, a table of contents and the credits. |
 
 The owner asked for F27 to F36 on 2026-12-29, together with three things that belong to no single feature: a basket that turns recipes into a shopping list on paper (PDF), classics of nearly every country, and a site that feels alive. F37 to F46, the ten little wonders, were asked the same day, each one also in the MCP server. F47 followed on 2026-12-29: prices found online by the program of the person over MCP, or by the model of the site. The ten ideas for the kitchen of every day, F48 to F57, came the same day, each one also in the MCP server.
 

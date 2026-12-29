@@ -78,6 +78,7 @@ Do not retain raw third-party page text if rights do not permit it. Use versione
 |---|---|
 | pantry_items | user_id, name, key (its words in the singular), quantity, unit, expires_on; unique user, key, unit and date, so the same thing grows |
 | meal_plan_entries | user_id, recipe_id, day, slot (breakfast, lunch, dinner, snack), servings; null when the recipe does not say how many it serves; batch_id, cooked_on and kept (fridge, freezer) when it was cooked for several meals (F54) |
+| family_books, family_book_recipes | user_id, title, dedication, with_notes; the recipes and their order (F57). The PDF is never stored |
 | shopping_lists | user_id, name |
 | cooked_meals | user_id, recipe_id (empty once the recipe is gone), title, cooked_on, rating, note, next_time |
 | shops | user_id, name, place, country, currency; 10 at most for each person |

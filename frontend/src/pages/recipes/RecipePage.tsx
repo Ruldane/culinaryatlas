@@ -58,6 +58,7 @@ function Reader({ recipe: original }: { recipe: RecipeDetail }) {
             <PlanRecipe recipe={recipe} />
             <PlateCost slug={recipe.slug} servings={servings} />
             <Link to={`/little-chefs?recipe=${recipe.slug}`}>{t('chefs.link')}</Link>
+            <Link to={`/book?recipe=${recipe.slug}`}>{t('book.link')}</Link>
             <Link to={`/assistant?recipe=${recipe.slug}`}>{t('assistant.adapt')}</Link>
           </>
         )}

@@ -78,10 +78,11 @@ Prefer stillness? One button at the foot of every page calms everything, and the
 - *Cook once, eat all week*: one big pot on Sunday, spread over the free evenings, with what to freeze.
 - *Little chefs*: what a child can do at each step, by age, and what stays with you.
 - *The school of gestures*: touch "poach" in a recipe, and a drawing shows you.
+- *The family book*: your recipes, photos and notes in a book to print and give.
 
 **Ask**
 - An assistant answers from the recipes of the site and links each one it used. It can adapt or translate a recipe, and fixed food safety rules read its answers.
-- Nearly all of this is also a tool for your own AI, through an [MCP server](mcp) with 63 tools. You choose what each token opens. None of them deletes, sends or publishes ([list](docs/ai/MCP.md)).
+- Nearly all of this is also a tool for your own AI, through an [MCP server](mcp) with 78 tools. You choose what each token opens. None of them deletes, sends or publishes ([list](docs/ai/MCP.md)).
 
 The interface speaks English and French.
 
