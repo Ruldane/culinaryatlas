@@ -1,0 +1,39 @@
+# Where a food is in a shop, by its first name in foods.txt. One entry goes on while indented.
+# Meat, fish, milk and eggs are found by their group. What is not here is "other".
+produce: tomato, onion, spring onion, garlic, leek, chive, ginger, galangal, potato, sweet potato, yam,
+  carrot, parsnip, turnip, rutabaga, beet, radish, daikon, cabbage, kale, collard, spinach, chard,
+  lettuce, arugula, watercress, cauliflower, broccoli, brussels sprout, asparagus, artichoke, fennel,
+  cucumber, zucchini, eggplant, pumpkin, squash, pepper, okra, celery cabbage, chili, corn, pea,
+  green bean, broad bean, bean sprout, mushroom, shiitake, oyster mushroom, porcini, chanterelle,
+  tomatillo, papaya, avocado, cassava, plantain, banana, banana leaf, lemon, lime, lime leaf, orange,
+  apple, pear, peach, apricot, plum, cherry, grape, strawberry, raspberry, blueberry, blackberry, berry,
+  cranberry, mango, pineapple, coconut, fig, pomegranate, rhubarb, melon, watermelon, passion fruit,
+  kiwi, fruit, parsley, coriander, basil, thai basil, mint, sage, dill, tarragon, lemongrass, curry leaf,
+  celery, celeriac, vegetable
+spices: chili powder, paprika, black pepper, turmeric, thyme, rosemary, oregano, bay, coriander seed,
+  cumin, cinnamon, clove, nutmeg, cardamom, allspice, star anise, anise, caraway, fenugreek, saffron,
+  sumac, juniper, asafoetida, nigella, herb, mango powder, curry powder, garam masala, berbere,
+  ras el hanout, chaat masala, tandoori masala, spice blend, mitmita, five spice, masala, seasoning,
+  taco seasoning, cajun seasoning, salt, vanilla, mustard seed, celery seed, sesame, poppy seed, annatto
+bakery: bread, pita, naan, bun, crouton, puff pastry, pastry, phyllo, tortilla, flour tortilla,
+  corn tortilla, brioche, sponge cake, cake, ladyfinger, injera
+pantry: tomato paste, passata, split pea, bean, black bean, kidney bean, pinto bean, white bean,
+  butter bean, mung bean, chickpea, chickpea flour, lentil, olive, caper, seaweed, cassava flour, farofa,
+  gherkin, preserved lemon, prune, coconut milk, coconut water, date, tamarind, rice, sticky rice,
+  rice flour, rice noodle, rice paper, potato starch, arrowroot, buckwheat flour, quinoa, millet,
+  sorghum, teff, sunflower seed, pumpkin seed, flaxseed, chia seed, masa, corn flour, cornmeal, sugar,
+  palm sugar, golden syrup, maple syrup, corn syrup, molasses, agave, honey, oil, coconut oil, palm oil,
+  vinegar, wine vinegar, balsamic vinegar, baking soda, baking powder, cream of tartar, yeast, agar,
+  gelatin, pectin, cocoa, coffee, tea, rose water, orange blossom water, flour, whole wheat flour,
+  semolina, couscous, bulgur, spelt, rye, barley, farro, seitan, malt, oat, breadcrumb, pasta, noodle,
+  vermicelli, egg noodle, biscuit, cracker, almond, almond flour, almond extract, walnut, hazelnut,
+  cashew, pistachio, pecan, macadamia, brazil nut, nut, marzipan, pine nut, peanut, peanut butter,
+  peanut oil, sesame oil, tahini, mustard, mustard oil, mayonnaise, soy sauce, tamari, miso, hoisin,
+  teriyaki, okonomiyaki sauce, oyster sauce, fish sauce, shrimp paste, dried shrimp, anchovy,
+  worcestershire sauce, dashi, stock, vegetable stock, chicken stock, beef stock, meat stock, veal stock,
+  fish stock, curry paste, red curry paste, green curry paste, ketchup, barbecue sauce, tomato sauce,
+  salsa, hot sauce, sriracha, harissa, sambal, gochujang, chili sauce, chili paste, chocolate,
+  chocolate sprinkle, jam, umeboshi, pickle, raisin, dried apricot, dried fruit, condensed milk,
+  evaporated milk, dulce de leche, pesto, praline, zaatar, dukkah, food coloring
+drinks: wine, red wine, port, sherry, marsala, champagne, vermouth, madeira, sake, mirin, shaoxing wine,
+  beer, stout, rum, brandy, vodka, whisky, tequila, gin, cachaca, liqueur, triple sec, kirsch

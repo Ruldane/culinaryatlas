@@ -6,6 +6,7 @@ from app.api.v1 import (
     admin,
     assistant,
     auth,
+    basket,
     community,
     household,
     ideas,
@@ -57,6 +58,7 @@ router.include_router(moderation.admin_router)
 router.include_router(household.router)
 router.include_router(ideas.router)
 router.include_router(pantry.router)
+router.include_router(basket.router)
 router.include_router(planning.router)
 router.include_router(journal.router)
 router.include_router(suggestions.router)

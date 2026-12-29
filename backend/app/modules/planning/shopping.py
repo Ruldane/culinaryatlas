@@ -1,5 +1,6 @@
 """Shopping lists. Every function takes the owner, and never touches the rows of others."""
 
+from collections.abc import Iterable
 from uuid import UUID
 
 from sqlalchemy import delete, func, select
@@ -8,7 +9,7 @@ from sqlalchemy.orm import Session
 from app.core.errors import ApiError
 from app.modules.household import pantry
 from app.modules.household.schemas import NewPantryItem
-from app.modules.planning.gathering import make_lines
+from app.modules.planning.gathering import Line, make_lines
 from app.modules.planning.models import ShoppingItem, ShoppingList
 from app.modules.planning.plan import read_plan
 from app.modules.planning.schemas import (
@@ -48,6 +49,12 @@ def create_from_plan(db: Session, user_id: UUID, wanted: PlanToBuy) -> ShoppingL
     # What is past its date does not count, whatever state it is in.
     lines = make_lines(meals, [item for item in items if not pantry.is_past(item)])
     shopping = create_list(db, user_id, wanted.name or f"{wanted.start} to {wanted.end}")
+    store_lines(db, shopping, lines)
+    return shopping
+
+
+def store_lines(db: Session, shopping: ShoppingList, lines: Iterable[Line]) -> None:
+    """Write the lines into a list."""
     for line in lines:
         item = ShoppingItem(
             list_id=shopping.id, name=line.name, sources=line.sources, at_home=line.at_home
@@ -57,7 +64,6 @@ def create_from_plan(db: Session, user_id: UUID, wanted: PlanToBuy) -> ShoppingL
         db.add(item)
         # One by one: the identifiers keep the order of the lines.
         db.flush()
-    return shopping
 
 
 def list_lists(db: Session, user_id: UUID) -> list[ListSummary]:

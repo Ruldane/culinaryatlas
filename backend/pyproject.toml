@@ -17,6 +17,7 @@ dependencies = [
   "psycopg[binary]>=3.2,<4",
   "pydantic-settings>=2.10,<3",
   "redis>=8,<9",
+  "reportlab>=4.4,<5",
   "sqlalchemy>=2.1,<2.2",
   "uvicorn[standard]>=0.38,<1",
 ]
@@ -24,6 +25,7 @@ dependencies = [
 [dependency-groups]
 dev = [
   "mypy>=2.5,<3",
+  "types-reportlab>=4.4,<5",
   "pytest>=9.2,<10",
   "pytest-cov>=7,<8",
   "pytest-xdist>=3.8,<4",
