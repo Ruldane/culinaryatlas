@@ -6,6 +6,7 @@ from uuid import UUID
 
 from pydantic import BaseModel, ConfigDict, Field, StringConstraints, model_validator
 
+from app.modules.batches.rules import Kept
 from app.modules.catalog.content import Quantity as NewQuantity
 from app.modules.catalog.content import Unit
 from app.modules.catalog.schemas import Quantity, RecipeSummary
@@ -63,6 +64,15 @@ class MealChange(_Input):
     servings: Servings = 1
 
 
+class MealBatch(BaseModel):
+    """The cooking that a meal comes from, when it was cooked for several."""
+
+    id: UUID
+    cooked_on: date
+    kept: Kept | None = Field(description="Where it waits. Null: eaten when it is cooked.")
+    cooks: int = Field(description="Servings of this dish in the whole cooking.")
+
+
 class Meal(BaseModel):
     """A recipe on a day. Its recipe is null when it is no longer public."""
 
@@ -71,6 +81,7 @@ class Meal(BaseModel):
     slot: Slot
     servings: int | None = Field(description="Null: the recipe does not say how many it serves.")
     recipe: RecipeSummary | None
+    batch: MealBatch | None = None
 
 
 class MealPlan(BaseModel):

@@ -23,11 +23,12 @@ export const legal = {
     'Your lists, pantry, meals, cooking journal, shops and tastes are yours alone. If you join a shared home, the people of that home see and change the pantry, the meals and the lists, and nothing else. Nothing is sold, and nothing trains a model.',
   'privacy.assistant.title': 'The assistant',
   'privacy.assistant.text':
-    'A question to the assistant, a photo of your shelf or of a recipe card, a recipe that you tell, a recipe that you send for approval without its time, servings or difficulty, or a call for help while cooking goes to Anthropic, the company that makes the model, with what you leave out of your meals, the number of people and the recipes found. When you ask it to find prices, the name, the town and the country of the shop and the foods go there too, and Anthropic searches the web with them. Your name, address and messages are never sent. Anthropic can keep these requests for 30 days, for safety.',
+    'A question to the assistant, a photo of your shelf, of a till receipt or of a recipe card, a recipe that you tell, a recipe that you send for approval without its time, servings or difficulty, or a call for help while cooking goes to Anthropic, the company that makes the model, with what you leave out of your meals, the number of people and the recipes found. When you ask it to find prices, the name, the town and the country of the shop and the foods go there too, and Anthropic searches the web with them. Your name, address and messages are never sent. Anthropic can keep these requests for 30 days, for safety.',
   'privacy.time.title': 'For how long',
   'privacy.time.account':
     'Your account and what you wrote: until you delete them. That is also true of a capsule, whatever its day, and of the voice in it.',
-  'privacy.time.shelf': 'Photos of your shelf: until they are read, one day at most.',
+  'privacy.time.shelf':
+    'Photos of your shelf and of your receipts: until they are read, one day at most.',
   'privacy.time.kitchen':
     'Recipes that you told or photographed, memories of a lost dish, calls for help while cooking, and searches for prices: 7 days. The photo of a card goes as soon as it is read.',
   'privacy.time.links':

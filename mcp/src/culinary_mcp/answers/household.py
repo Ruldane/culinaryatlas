@@ -117,6 +117,15 @@ class Passport(BaseModel):
     next: list[RecipeSummary]
 
 
+class MealBatch(BaseModel):
+    """The cooking that a meal comes from, when it was cooked for several."""
+
+    id: UUID
+    cooked_on: date
+    kept: Literal["fridge", "freezer"] | None = Field(description="Null: eaten when cooked.")
+    cooks: int = Field(description="Servings of this dish in the whole cooking.")
+
+
 class Meal(BaseModel):
     """A recipe on a day."""
 
@@ -124,6 +133,7 @@ class Meal(BaseModel):
     slot: Slot
     servings: int | None
     recipe: RecipeSummary | None = Field(description="Null when it is no longer public.")
+    batch: MealBatch | None = None
 
 
 class MealPlan(BaseModel):

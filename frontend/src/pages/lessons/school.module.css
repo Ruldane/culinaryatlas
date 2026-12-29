@@ -1,0 +1,75 @@
+.page {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--space-6);
+  padding: var(--space-5) var(--page-gutter) var(--space-7);
+}
+
+.page h1 {
+  margin: 0;
+  font-size: var(--text-title);
+}
+
+.page header {
+  display: grid;
+  justify-items: start;
+  gap: var(--space-4);
+}
+
+.page header p {
+  max-inline-size: 52ch;
+  margin: 0;
+}
+
+.page ul {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(15rem, 100%), 1fr));
+  gap: var(--space-5);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+/* Sheets pinned on a wall, a little askew. */
+.page li button {
+  display: grid;
+  align-content: start;
+  gap: var(--space-2);
+  inline-size: 100%;
+  block-size: 100%;
+  padding: var(--space-5) var(--space-4) var(--space-4);
+  border: 2px solid var(--color-ink);
+  border-radius: 0.4rem;
+  background: var(--color-surface);
+  text-align: start;
+  transition: transform 320ms var(--ease-serve);
+}
+
+.page li:nth-child(odd) button {
+  transform: rotate(-0.8deg);
+}
+
+.page li:nth-child(3n) button {
+  transform: rotate(0.9deg);
+}
+
+.page li button:hover {
+  background: var(--color-surface);
+  color: inherit;
+  transform: scale(1.03);
+}
+
+.page li strong {
+  font-family: var(--font-display);
+  font-size: var(--text-lead);
+  font-weight: 400;
+}
+
+.page li span {
+  font-size: var(--text-small);
+}
+
+/* Only the sheet under the hand moves. */
+.page li:not(:hover, :focus-within) svg * {
+  animation-play-state: paused;
+}

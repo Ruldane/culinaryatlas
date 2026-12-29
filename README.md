@@ -75,6 +75,9 @@ Prefer stillness? One button at the foot of every page calms everything, and the
 - *The site in the pocket*: it installs like an app, and your lists open in a shop without network.
 - *The till receipt*: a photo, your look on each line, and the pantry fills with what you really paid.
 - *What a plate costs*: on each recipe, with the prices of your own shop.
+- *Cook once, eat all week*: one big pot on Sunday, spread over the free evenings, with what to freeze.
+- *Little chefs*: what a child can do at each step, by age, and what stays with you.
+- *The school of gestures*: touch "poach" in a recipe, and a drawing shows you.
 
 **Ask**
 - An assistant answers from the recipes of the site and links each one it used. It can adapt or translate a recipe, and fixed food safety rules read its answers.

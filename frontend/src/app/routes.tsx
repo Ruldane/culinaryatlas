@@ -43,6 +43,9 @@ import { SavedPage } from '@/pages/library/SavedPage';
 import { ConversationPage } from '@/pages/messages/ConversationPage';
 import { MessagesPage } from '@/pages/messages/MessagesPage';
 import { NotFoundPage } from '@/pages/NotFoundPage';
+import { LittleChefsPage } from '@/pages/lessons/LittleChefsPage';
+import { SchoolPage } from '@/pages/lessons/SchoolPage';
+import { BatchPage } from '@/pages/planning/BatchPage';
 import { DiscoverPage } from '@/pages/planning/DiscoverPage';
 import { PantryPage } from '@/pages/planning/PantryPage';
 import { PlanPage } from '@/pages/planning/PlanPage';
@@ -119,6 +122,9 @@ export const routes: RouteObject[] = [
       { path: '/plan', element: <PlanPage /> },
       { path: '/pocket', element: <PocketPage /> },
       { path: '/receipt', element: <ReceiptPage /> },
+      { path: '/little-chefs', element: <LittleChefsPage /> },
+      { path: '/school', element: <SchoolPage /> },
+      { path: '/batch', element: <BatchPage /> },
       { path: '/reminders', element: <RemindersPage /> },
       { path: '/shopping', element: <ShoppingPage /> },
       { path: '/shopping/:id', element: <ShoppingListPage key="list" /> },

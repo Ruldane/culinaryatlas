@@ -1,6 +1,7 @@
 import AxeBuilder from '@axe-core/playwright';
 import { expect, type Page, test } from '@playwright/test';
 
+import { expectToFit } from './fits';
 import { invite, join, newHandle } from './people';
 
 async function expectAccessible(page: Page) {
@@ -27,7 +28,7 @@ test('two people share a kitchen, and vote for dinner', async ({ page, browser }
   await phone.goto(link);
   await expect(phone.getByText(/lives here\./)).toBeVisible();
   await expectAccessible(phone);
-  expect(await phone.evaluate(() => document.documentElement.scrollWidth)).toBe(320);
+  await expectToFit(phone);
   await phone.getByRole('button', { name: 'Come in' }).click();
   await expect(phone.getByRole('heading', { level: 1 })).toHaveText('Rue des Lilas');
   await expect(phone.getByRole('list').getByText(/, you/)).toBeVisible();
@@ -64,7 +65,7 @@ test('two people share a kitchen, and vote for dinner', async ({ page, browser }
   await lasting(phone).click();
   await expect(phone.getByText(/^We eat: /)).toBeVisible();
   await expectAccessible(phone);
-  expect(await phone.evaluate(() => document.documentElement.scrollWidth)).toBe(320);
+  await expectToFit(phone);
   await phone.screenshot({ path: `test-results/vote-${test.info().project.name}.png` });
   await phone.getByRole('button', { name: 'Put it on the plan' }).click();
   await expect(phone.getByRole('link', { name: 'See the week' })).toBeVisible();

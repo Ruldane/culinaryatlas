@@ -36,9 +36,11 @@ async def keep_house(use: Use, slug: str) -> dict[str, Any]:
     basket = await use("fill_basket", recipes=[{"slug": slug}])
     priced = await _price(use, slug)
     home = await _live_together(use, day)
+    batch = await _cook_once(use, slug, day)
     return (
         priced
         | home
+        | batch
         | {
             "pantry": [item["name"] for item in pantry["items"]],
             "waste": isinstance(waste["ideas"], list),
@@ -95,3 +97,17 @@ async def _live_together(use: Use, day: str) -> dict[str, Any]:
     done = await use("vote_for_dinner", vote_id=vote["id"], slug=asked[0])
     (seen,) = (await use("list_dinner_votes"))["items"]
     return {"home": home["name"], "vote": [len(asked), seen["winner"] == done["mine"]]}
+
+
+async def _cook_once(use: Use, slug: str, day: str) -> dict[str, Any]:
+    """Spread one pot over some evenings, as the site proposes it."""
+    wanted = {"slugs": [slug], "cooked_on": day, "people": 2, "meals": 3}
+    plan = await use("plan_batch", **wanted)
+    days = [meal["day"] for meal in plan["meals"]]
+    kept = await use("keep_batch", **wanted, days=days)
+    gesture = await use("explain_gesture", gesture="simmer")
+    shared = await use("share_with_child", slug=slug)
+    return {
+        "batch": [plan["dishes"][0]["servings"], [one["day"] for one in kept["items"]] == days],
+        "lessons": [gesture["name"], len(shared["steps"]) > 0],
+    }

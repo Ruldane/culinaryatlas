@@ -1,5 +1,6 @@
 .picker {
   display: grid;
+  grid-template-columns: minmax(0, 1fr);
   gap: var(--space-2);
 }
 
@@ -61,14 +62,22 @@
 }
 
 .chosen {
-  display: grid;
-  grid-template-columns: 5rem 1fr auto;
-  gap: var(--space-4);
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-3) var(--space-4);
   align-items: center;
 }
 
+.chosen > svg {
+  flex: none;
+  inline-size: 5rem;
+}
+
 .chosen p {
+  flex: 1 1 7rem;
+  min-inline-size: 0;
   margin: 0;
+  overflow-wrap: anywhere;
 }
 
 .chosen strong {

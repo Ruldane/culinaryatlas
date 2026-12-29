@@ -2,6 +2,8 @@ import { accounts } from './accounts';
 import { assistant } from './assistant';
 import { atlas } from './atlas';
 import { basket } from './basket';
+import { batch } from './batch';
+import { lessons } from './lessons';
 import { capsules } from './capsules';
 import { common } from './common';
 import { community } from './community';
@@ -58,6 +60,8 @@ export const subjects = [
   operations,
   legal,
   basket,
+  batch,
+  lessons,
   shops,
   ideas,
   journal,
@@ -97,6 +101,8 @@ export const texts = {
   ...operations,
   ...legal,
   ...basket,
+  ...batch,
+  ...lessons,
   ...shops,
   ...ideas,
   ...journal,

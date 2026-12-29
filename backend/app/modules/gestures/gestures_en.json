@@ -1,0 +1,398 @@
+[
+  {
+    "id": "chop",
+    "name": "Chop",
+    "words": [
+      "chop",
+      "chopped",
+      "chopping",
+      "roughly chop",
+      "coarsely chop"
+    ],
+    "what": "Cut into pieces that are more or less the same size. They do not need to be pretty.",
+    "how": [
+      "Tuck the fingertips of the hand that holds the food, like a claw.",
+      "Keep the tip of the knife on the board and rock the blade.",
+      "Gather the pieces with the back of the knife and go once more."
+    ],
+    "watch": "A sharp knife slips less than a blunt one. Put a damp cloth under the board."
+  },
+  {
+    "id": "mince",
+    "name": "Mince",
+    "words": [
+      "mince",
+      "minced",
+      "mincing",
+      "finely chop",
+      "finely chopped"
+    ],
+    "what": "Chop very small, almost to a paste. Garlic and herbs give more taste that way.",
+    "how": [
+      "Chop roughly first and make a small heap.",
+      "Lay one hand flat on the back of the blade.",
+      "Rock the blade over the heap, turning like the hand of a clock."
+    ],
+    "watch": "Minced garlic burns in seconds. Put it in the pan after the onion."
+  },
+  {
+    "id": "slice",
+    "name": "Slice",
+    "words": [
+      "slice",
+      "slicing",
+      "thinly slice",
+      "cut into slices"
+    ],
+    "what": "Cut into flat pieces of the same thickness, so that they cook together.",
+    "how": [
+      "Cut a flat side, so that the food stops rolling.",
+      "Slide the knife forward and down, without pressing.",
+      "Move the claw of your fingers back by one thickness, and again."
+    ],
+    "watch": "The thickness counts more than the speed."
+  },
+  {
+    "id": "dice",
+    "name": "Dice",
+    "words": [
+      "dice",
+      "dicing",
+      "cut into cubes",
+      "cut into small cubes",
+      "cut into dice"
+    ],
+    "what": "Cut into small cubes that all cook in the same time.",
+    "how": [
+      "Cut slices.",
+      "Pile them and cut sticks.",
+      "Turn the sticks and cut across."
+    ],
+    "watch": "Do not pile more than three slices: they slip."
+  },
+  {
+    "id": "julienne",
+    "name": "Julienne",
+    "words": [
+      "julienne",
+      "matchsticks",
+      "cut into matchsticks",
+      "cut into thin strips"
+    ],
+    "what": "Cut into sticks as thin as a match.",
+    "how": [
+      "Cut pieces as long as a finger.",
+      "Slice them thinly, lengthwise.",
+      "Pile a few slices and cut them again, lengthwise."
+    ],
+    "watch": "A carrot rolls: cut one side flat before anything else."
+  },
+  {
+    "id": "zest",
+    "name": "Zest",
+    "words": [
+      "zest the",
+      "grate the zest",
+      "finely grate the zest",
+      "finely grated zest"
+    ],
+    "what": "Take only the colored skin of a lemon or an orange. All its perfume is there.",
+    "how": [
+      "Wash the fruit in warm water and dry it.",
+      "Pass it once over the grater, without pressing.",
+      "Turn it as soon as the white shows."
+    ],
+    "watch": "The white part is bitter. Zest first, press the juice after."
+  },
+  {
+    "id": "knead",
+    "name": "Knead",
+    "words": [
+      "knead",
+      "kneading",
+      "knead the dough"
+    ],
+    "what": "Work a dough until it becomes smooth and springs back.",
+    "how": [
+      "Push it away with the heel of the hand.",
+      "Fold it back over itself.",
+      "Give it a quarter turn, and again for about ten minutes."
+    ],
+    "watch": "It sticks at first. Wait before adding flour: it dries the bread."
+  },
+  {
+    "id": "rise",
+    "name": "Let rise",
+    "words": [
+      "let rise",
+      "leave to rise",
+      "let it rise",
+      "rise until",
+      "until doubled",
+      "until doubled in size",
+      "proof",
+      "let the dough rise"
+    ],
+    "what": "Leave a dough in peace while the yeast fills it with gas.",
+    "how": [
+      "Put it in an oiled bowl, large enough for twice the dough.",
+      "Cover it with a damp cloth, far from drafts.",
+      "Press it with a finger: the mark must come back slowly."
+    ],
+    "watch": "The size decides, not the clock. A warm kitchen goes faster."
+  },
+  {
+    "id": "fold_in",
+    "name": "Fold in",
+    "words": [
+      "fold in",
+      "fold into",
+      "gently fold",
+      "fold the egg whites",
+      "fold gently"
+    ],
+    "what": "Mix something light into something heavy without losing its air.",
+    "how": [
+      "Put a third of the light part first, to loosen the rest.",
+      "Go down the middle with a wide spatula, then up along the side.",
+      "Turn the bowl a little, and stop as soon as the streaks go."
+    ],
+    "watch": "Never use a whisk here. A few white streaks are better than a flat cake."
+  },
+  {
+    "id": "whip_whites",
+    "name": "Whip egg whites",
+    "words": [
+      "stiff peaks",
+      "soft peaks",
+      "beat the egg whites",
+      "whisk the egg whites",
+      "whip the egg whites",
+      "beat the whites",
+      "whisk the whites",
+      "whip the whites"
+    ],
+    "what": "Fill egg whites with air until they stand up.",
+    "how": [
+      "Take a clean, dry bowl. One drop of yolk is enough to spoil it.",
+      "Start slowly until it foams, then go faster.",
+      "Lift the whisk: a soft peak bends, a stiff peak stands."
+    ],
+    "watch": "Grainy whites have been beaten too long. Stop while they shine."
+  },
+  {
+    "id": "cream_butter",
+    "name": "Cream butter and sugar",
+    "words": [
+      "cream the butter",
+      "cream together",
+      "cream butter",
+      "light and fluffy",
+      "pale and fluffy"
+    ],
+    "what": "Beat soft butter with sugar until it is pale. This air makes the cake rise.",
+    "how": [
+      "Take the butter out an hour before: a finger must sink in.",
+      "Crush the sugar into it with a spatula.",
+      "Beat until it is pale and light, four or five minutes."
+    ],
+    "watch": "Melted butter holds no air. Cold butter does not either."
+  },
+  {
+    "id": "emulsify",
+    "name": "Emulsify",
+    "words": [
+      "emulsify",
+      "emulsified",
+      "until emulsified",
+      "in a thin stream",
+      "in a slow stream"
+    ],
+    "what": "Marry oil and water, which do not like each other, in a smooth sauce.",
+    "how": [
+      "Start with the yolk or the mustard: it holds the two together.",
+      "Add the oil drop by drop while you whisk.",
+      "Once it thickens, pour in a thin stream."
+    ],
+    "watch": "It split? Start again with a spoon of water in a clean bowl, and pour the sauce into it slowly."
+  },
+  {
+    "id": "sear",
+    "name": "Sear",
+    "words": [
+      "sear",
+      "seared",
+      "searing",
+      "brown the meat",
+      "brown the chicken",
+      "brown the beef",
+      "brown on all sides"
+    ],
+    "what": "Give a brown crust over high heat. It is taste, not a seal.",
+    "how": [
+      "Dry the food well with paper.",
+      "Lay it in a very hot pan, away from you, and leave space.",
+      "Do not touch it: it comes off by itself when the crust is ready."
+    ],
+    "watch": "A full pan steams and stays gray. Work in several rounds."
+  },
+  {
+    "id": "saute",
+    "name": "Sauté",
+    "words": [
+      "sauté",
+      "saute",
+      "sautéed",
+      "sauteed",
+      "stir-fry",
+      "stir fry"
+    ],
+    "what": "Cook quickly in a little fat, always moving.",
+    "how": [
+      "Heat the pan first, then the fat.",
+      "Put the pieces in one layer.",
+      "Stir or toss so that no side stays down."
+    ],
+    "watch": "Butter alone burns. A little oil helps it."
+  },
+  {
+    "id": "deglaze",
+    "name": "Deglaze",
+    "words": [
+      "deglaze",
+      "deglazing",
+      "scraping up the browned bits",
+      "scrape up the browned bits",
+      "scraping the bottom",
+      "scrape the bottom"
+    ],
+    "what": "Melt what sticks to the pan with a little liquid. The best of the sauce is there.",
+    "how": [
+      "Take the food out and pour off the extra fat.",
+      "Pour wine, stock or water into the hot pan.",
+      "Scrape with a wooden spoon while it boils."
+    ],
+    "watch": "With alcohol, take the pan away from the flame before you pour."
+  },
+  {
+    "id": "reduce",
+    "name": "Reduce",
+    "words": [
+      "reduced by half",
+      "reduce by half",
+      "until reduced",
+      "reduce until",
+      "reduce the sauce",
+      "reduces by half",
+      "reduced by a third"
+    ],
+    "what": "Let water leave a sauce so that it thickens and tastes of more.",
+    "how": [
+      "Take the lid off, and choose a wide pan.",
+      "Keep it bubbling.",
+      "Draw a line on the back of a spoon with a finger: it must stay."
+    ],
+    "watch": "Salt at the end. The water leaves, the salt stays."
+  },
+  {
+    "id": "caramelize",
+    "name": "Caramelize",
+    "words": [
+      "caramelize",
+      "caramelized",
+      "caramelise",
+      "caramelised",
+      "until caramelized"
+    ],
+    "what": "Brown the sugar, the one you add or the one that hides in an onion.",
+    "how": [
+      "Choose a wide pan with a pale bottom, to see the color.",
+      "Go gently: onions take forty minutes.",
+      "Stop a shade before the color you want: it goes on without you."
+    ],
+    "watch": "Caramel is hotter than frying oil and sticks to the skin. Keep children away."
+  },
+  {
+    "id": "simmer",
+    "name": "Simmer",
+    "words": [
+      "simmer",
+      "simmering",
+      "simmers",
+      "simmer gently"
+    ],
+    "what": "Cook in a liquid that barely moves.",
+    "how": [
+      "Bring it to a boil first.",
+      "Turn the heat down until a few bubbles come up, here and there.",
+      "Tilt the lid so that it never boils over."
+    ],
+    "watch": "Big bubbles make meat tough and stocks cloudy."
+  },
+  {
+    "id": "poach",
+    "name": "Poach",
+    "words": [
+      "poach",
+      "poached",
+      "poaching"
+    ],
+    "what": "Cook something fragile in hot liquid, without a bubble.",
+    "how": [
+      "Heat the liquid until it trembles.",
+      "Slide the food in, close to the surface.",
+      "Lift it out with a slotted spoon and let it drip."
+    ],
+    "watch": "For an egg: very fresh, in a cup first, three minutes."
+  },
+  {
+    "id": "blanch",
+    "name": "Blanch",
+    "words": [
+      "blanch",
+      "blanched",
+      "blanching"
+    ],
+    "what": "Plunge into boiling water for a moment, then into ice. The green stays green.",
+    "how": [
+      "Boil a lot of salted water.",
+      "Plunge the vegetables in for one to three minutes.",
+      "Move them straight to a bowl of ice water."
+    ],
+    "watch": "Without the ice water they go on cooking and turn gray."
+  },
+  {
+    "id": "steam",
+    "name": "Steam",
+    "words": [
+      "steam",
+      "steamed",
+      "steaming"
+    ],
+    "what": "Cook above the water, not in it.",
+    "how": [
+      "Put two fingers of water in the pot. It must not touch the basket.",
+      "Wait for the steam before you put the food in.",
+      "Close the lid and keep it closed."
+    ],
+    "watch": "Open the lid away from your face: steam burns more than water."
+  },
+  {
+    "id": "water_bath",
+    "name": "Water bath",
+    "words": [
+      "water bath",
+      "bain-marie",
+      "double boiler",
+      "over simmering water",
+      "over barely simmering water"
+    ],
+    "what": "Heat gently, with hot water between the fire and the food.",
+    "how": [
+      "Put two fingers of water in a pan and let it tremble.",
+      "Set a bowl on top. It must not touch the water.",
+      "Stir until it melts or thickens."
+    ],
+    "watch": "One drop of water makes chocolate seize. Dry the bowl well."
+  }
+]

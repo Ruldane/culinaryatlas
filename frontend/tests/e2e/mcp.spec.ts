@@ -80,6 +80,8 @@ test('a program with a token searches and adapts, and publishes nothing', async 
     basket: true,
     shop: ['Corner Market', 'EUR'],
     receipt: [true, true],
+    batch: [6, true],
+    lessons: ['Simmer', true],
     dish: [true, true],
     priced: ['program', true],
     searched: 'succeeded',

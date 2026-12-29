@@ -71,6 +71,9 @@ U = unit; I = integration/API; C = frontend component; E = Playwright end-to-end
 | F51 | C/E | Real browser without network: list, recipe and tick; the tick told later; everything erased at sign-out |
 | F52 | I/C/E/Q | Nothing kept before a yes, link and impossible day dropped, a receipt is not a shelf, shop of another person refused, a fresh price not replaced by an old receipt |
 | F53 | I/C/E | Part of a pack, price of one plate, missing foods said, staples not counted |
+| F54 | U/I/C/E | Rice and fish one day, raw dishes refused, all portions bought once, a moved portion kept in another way, too long in the fridge refused, thawing told the evening before |
+| F55 | U/I/C/E | Real steps of the catalog, unknown words are never a yes, a pan stays hot and meat stays raw in the next steps |
+| F56 | U/C/E | Same gestures in both languages, one word for one gesture, text left unchanged, focus given back, arrows kept from the recipe behind |
 | Basket | U/I/C/E | Units added, scaled servings, pantry left out, PDF in both languages, withdrawn recipe |
 | Motion | C/E | Calm button kept, reduced motion of the device, contrast while things move |
 

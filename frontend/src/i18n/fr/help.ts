@@ -54,6 +54,23 @@ export const help: Record<keyof typeof en, string> = {
     'Deux ou trois plats, ou aucun, et le temps pour répondre. Puis une voix chacun.',
   'help.vote.gives': 'Un gagnant, que vous mettez au menu avec un bouton.',
 
+  'help.batch.does':
+    'Il transforme une seule cuisson en plusieurs dîners, sans le même plat deux soirs de suite.',
+  'help.batch.asks':
+    'Un à trois plats, un jour aux fourneaux, et le nombre de repas que vous voulez en tirer.',
+  'help.batch.gives':
+    'Des repas dans votre semaine, une seule liste de courses, et un rappel pour sortir la boîte du congélateur.',
+
+  'help.little-chefs.does': 'Il partage une recette entre un enfant et vous, étape par étape.',
+  'help.little-chefs.asks': 'Une recette et un âge : 3 à 5, 6 à 8 ou 9 à 12 ans.',
+  'help.little-chefs.gives':
+    'Pour chaque étape, qui la fait et pourquoi. Quand le site n’est pas sûr, il dit ensemble.',
+
+  'help.school.does': 'Elle montre les gestes que les recettes nomment sans les expliquer.',
+  'help.school.asks':
+    'Rien. Touchez un geste ici, ou un mot souligné d’une vague dans une recette.',
+  'help.school.gives': 'Un dessin animé, trois mouvements et l’erreur à éviter.',
+
   'help.reminders.does':
     'Il dit quoi faire la veille, pour que les pois chiches aient trempé et que la viande soit décongelée.',
   'help.reminders.asks': 'Des repas prévus et, dans le placard, ce qui est au congélateur.',

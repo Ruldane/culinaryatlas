@@ -5,6 +5,7 @@ import { describeProblem } from '@/components/forms/problems';
 import { Notice } from '@/components/ui/Notice';
 import { PageTitle } from '@/components/ui/PageTitle';
 import { Waiting } from '@/components/ui/Waiting';
+import { GestureText } from '@/features/gestures/GestureText';
 import { StepTimer } from '@/features/cooking/StepTimer';
 import { TimerBar } from '@/features/cooking/TimerBar';
 import { useTimers } from '@/features/cooking/useTimers';
@@ -77,7 +78,9 @@ function Cooking({ recipe: original }: { recipe: RecipeDetail }) {
                 <span aria-hidden="true">{step}</span>
                 <span className="visually-hidden">{t('cook.step', { step, count })}</span>
               </h2>
-              <p lang={textLanguage}>{current.instruction}</p>
+              <p lang={textLanguage}>
+                <GestureText key={step} text={current.instruction} lang={textLanguage} />
+              </p>
               <ActionPicture
                 key={step}
                 action={actionOf(current.instruction)}

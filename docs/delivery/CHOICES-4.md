@@ -45,3 +45,30 @@ The owner chose these ten ideas on 2026-12-29 and asked for all of them without 
 
 - Only the part of each packet that goes in the dish counts, whatever is at home: what is there was paid too. The basket keeps its own way of counting, by whole packets.
 - A food without a price is named, and the amount then says "or more". Salt, water and the like are named and not counted.
+
+## Cook once, eat all week (F54)
+
+- The delays are the strictest of three official sources: 48 hours in the fridge and 24 for rice ([Food Standards Agency](https://www.food.gov.uk/safety-hygiene/student-guide-to-food-safety-and-hygiene)), 3 days ([Anses](https://www.anses.fr/fr/content/comment-bien-conserver-ses-aliments-et-ne-pas-interrompre-la-chaine-du-froid)), 3 to 4 days ([USDA](https://webarchive.library.unt.edu/web/20120915114427/http:/www.fsis.usda.gov/PDF/Leftovers_and_Food_Safety.pdf)). The site keeps 2 days, and 1 for rice, fish and shellfish. What is eaten later is frozen on the day of the cooking.
+- The server alone decides between fridge and freezer. A portion that moves is decided again, and one that waited in the fridge can not be put off beyond its delay.
+- A raw dish, or one that nothing heats, is refused. On the 1,421 recipes of 2026-12-29 the rules refuse 38. Fixed words, no model: they are careful, so they can also refuse a dish that would keep.
+- With one dish, one day out of two; with several, they take turns. Days that are taken are skipped, within four weeks.
+- The shopping list buys on the day of the cooking, for all the portions. Soaking is told once, and thawing the evening before each frozen portion.
+- **Before the site opens to the public, a person who is competent in food safety must read these rules and the texts of the page again.** They were written from the sources above, without such a reading.
+
+## Little chefs (F55)
+
+- Three groups of ages, from the advice of public extension services ([Illinois](https://extension.illinois.edu/food/kids-kitchen), [Kansas State](https://bookstore.ksre.ksu.edu/download/healthy-connections-cooking-with-kids-at-every-age-fact-sheet_MF3732), [Clemson](https://hgic.clemson.edu/factsheet/kids-in-the-kitchen/)): washing, mixing and tearing from 3; whisking, cracking eggs and soft food with a small knife from 6, with an adult; simple work at the stove from 9, with an adult. Hot oil, caramel and flames are for the adult at any age.
+- Fixed words, no model. A step that the rules do not know is "together", never "the child". A pan stays hot and meat stays raw in the steps that follow, until the text says otherwise.
+- Three samples of the 9,858 real steps were read by eye. The first showed raw pork and an onion in butter given to a child of 3: these cases are now tests. Words can still be missing, so the page asks the adult to decide.
+- The age stays on the screen. It is not sent, nor kept.
+- **Before the site opens to the public, a person who is competent in child safety must read these rules and the texts of the page again.** They were written without such a reading.
+
+## The school of gestures (F56)
+
+- 22 gestures, with their texts in English and French beside the code and their drawings in the site. No photo, no video, nothing to load from elsewhere.
+- Words with two meanings are left out ("reduce the heat", "fold the dough in three"). Each gesture is marked once in a step.
+- The words follow the language of the recipe, and the explanation follows the language of the reader.
+
+## What a phone really shows
+
+- The frame of the site clips what goes past the edge, so the width of the page never told that something was cut. The browser tests now measure each control and each text ([fits.ts](../../frontend/tests/e2e/fits.ts)). This found a cut button on the capsules, the postcards, the duels and the dinners, and three photo fields that were too wide. All are repaired.

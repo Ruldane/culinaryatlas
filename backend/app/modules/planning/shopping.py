@@ -38,10 +38,10 @@ def create_list(db: Session, user_id: UUID, name: str) -> ShoppingList:
 
 
 def create_from_plan(db: Session, user_id: UUID, wanted: PlanToBuy) -> ShoppingList:
-    """Add up the meals of a period."""
+    """Add up the meals that are cooked in a period."""
     meals = [
         (entry.servings, version)
-        for entry, _, version in read_plan(db, user_id, wanted)
+        for entry, _, version in read_plan(db, user_id, wanted, by_cooking=True)
         if version is not None
     ]
     if not meals:

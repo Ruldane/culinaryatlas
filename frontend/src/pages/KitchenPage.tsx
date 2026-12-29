@@ -17,6 +17,8 @@ const GROUPS = [
       ['/match', t('kitchen.match'), t('kitchen.match.text'), 'tomato'],
       ['/discover', t('kitchen.discover'), t('kitchen.discover.text'), 'chili'],
       ['/table', t('kitchen.table'), t('kitchen.table.text'), 'noodles'],
+      ['/school', t('kitchen.school'), t('kitchen.school.text'), 'egg'],
+      ['/little-chefs', t('kitchen.littleChefs'), t('kitchen.littleChefs.text'), 'banana'],
     ],
   },
   {
@@ -28,6 +30,7 @@ const GROUPS = [
       ['/shopping', t('kitchen.shopping'), t('kitchen.shopping.text'), 'carrot'],
       ['/receipt', t('kitchen.receipt'), t('kitchen.receipt.text'), 'oil'],
       ['/plan', t('kitchen.plan'), t('kitchen.plan.text'), 'rice'],
+      ['/batch', t('kitchen.batch'), t('kitchen.batch.text'), 'noodles'],
       ['/reminders', t('kitchen.reminders'), t('kitchen.reminders.text'), 'milk'],
       ['/pocket', t('kitchen.pocket'), t('kitchen.pocket.text'), 'shell'],
       ['/waste', t('kitchen.waste'), t('kitchen.waste.text'), 'banana'],

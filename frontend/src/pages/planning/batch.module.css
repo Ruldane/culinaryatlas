@@ -1,0 +1,116 @@
+/* The question, then the answer. */
+.page {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--space-6);
+}
+
+/* One pot, then lunch boxes in a row, each with its lid. */
+.week {
+  display: grid;
+  gap: var(--space-4);
+}
+
+.week > * {
+  margin: 0;
+}
+
+.week h2,
+.week h3 {
+  font-size: var(--text-lead);
+}
+
+.pots,
+.boxes {
+  display: grid;
+  gap: var(--space-4);
+  padding: 0;
+  list-style: none;
+}
+
+.pots {
+  grid-template-columns: repeat(auto-fit, minmax(min(13rem, 100%), 1fr));
+}
+
+/* A pot seen from the side: two handles and a lid. */
+.pots li {
+  position: relative;
+  margin-inline: 0.75rem;
+  padding: var(--space-4);
+  border-block-start: 0.5rem solid var(--color-warm);
+  border-radius: 0.25rem 0.25rem 1.5rem 1.5rem;
+  background: var(--color-ink);
+  text-align: center;
+  overflow-wrap: anywhere;
+}
+
+.pots li::before,
+.pots li::after {
+  content: '';
+  position: absolute;
+  inset-block-start: 0.5rem;
+  inline-size: 0.75rem;
+  block-size: 0.75rem;
+  background: var(--color-ink);
+}
+
+.pots li::before {
+  inset-inline-end: 100%;
+  border-radius: 0.5rem 0 0 0.5rem;
+}
+
+.pots li::after {
+  inset-inline-start: 100%;
+  border-radius: 0 0.5rem 0.5rem 0;
+}
+
+.pots a {
+  color: var(--color-surface);
+  font-weight: 650;
+}
+
+.boxes {
+  grid-template-columns: repeat(auto-fill, minmax(min(12rem, 100%), 1fr));
+}
+
+.boxes li {
+  display: grid;
+  align-content: start;
+  gap: var(--space-2);
+  padding: var(--space-4);
+  border: 2px solid var(--color-border);
+  border-block-start: 0.6rem solid var(--color-accent);
+  border-radius: 0.5rem 0.5rem 1rem 1rem;
+  background: var(--color-surface);
+  overflow-wrap: anywhere;
+}
+
+.boxes li[data-kept='fridge'] {
+  border-block-start-color: var(--color-leaf);
+}
+
+.boxes li[data-kept='freezer'] {
+  border-style: dashed;
+  border-block-start: 0.6rem solid var(--paint-sea);
+}
+
+.boxes strong::first-letter {
+  text-transform: uppercase;
+}
+
+.boxes input {
+  min-block-size: 2.75rem;
+  min-inline-size: 0;
+  padding: var(--space-2);
+  border: 2px solid var(--color-control-border);
+  border-radius: var(--radius-control);
+  background: var(--color-surface);
+  color: inherit;
+  font: inherit;
+}
+
+.care {
+  display: grid;
+  gap: var(--space-2);
+  padding-inline-start: 1.25rem;
+}

@@ -1,6 +1,7 @@
 import AxeBuilder from '@axe-core/playwright';
 import { expect, test } from '@playwright/test';
 
+import { expectToFit } from './fits';
 import { invite, join, linkFromEmail, newHandle, signIn } from './people';
 
 test('a person joins, writes a profile, and everyone can read it', async ({ page, browser }) => {
@@ -88,6 +89,6 @@ for (const path of ['/sign-in', '/register', '/register#invitation=x', '/recover
 
     const { violations } = await new AxeBuilder({ page }).analyze();
     expect(violations).toEqual([]);
-    expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBe(320);
+    await expectToFit(page);
   });
 }

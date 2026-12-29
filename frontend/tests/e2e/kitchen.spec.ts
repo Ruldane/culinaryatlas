@@ -1,6 +1,7 @@
 import AxeBuilder from '@axe-core/playwright';
 import { expect, test } from '@playwright/test';
 
+import { expectToFit } from './fits';
 import { invite, join, newHandle } from './people';
 
 /** Pages that only hold doors: they have no help. */
@@ -47,11 +48,7 @@ test('the kitchen and its help fit a phone', async ({ page }) => {
     await page.goto(path);
     if (!DOORS.includes(path))
       await page.getByRole('button', { name: 'How it works', exact: true }).click();
-    const wide = await page.evaluate(() => {
-      const { scrollWidth, clientWidth } = document.documentElement;
-      return scrollWidth - clientWidth;
-    });
-    expect(wide, path).toBeLessThanOrEqual(0);
+    await expectToFit(page);
   }
 });
 
@@ -120,5 +117,15 @@ test('the help of a door hides nothing of the door, and stays under the mouse', 
     await page.keyboard.press('Escape');
     await expect(does).toBeHidden();
     await page.mouse.move(0, 0);
+  }
+});
+
+test('a chosen dish and its form fit a phone', async ({ page }) => {
+  await join(page, invite(), newHandle('chosen'));
+  await page.setViewportSize({ width: 320, height: 800 });
+  for (const path of ['/capsules', '/postcards', '/duels', '/dinners', '/batch']) {
+    await page.goto(`${path}?recipe=ratatouille`);
+    await expect(page.getByRole('button', { name: 'Another dish' }).first(), path).toBeVisible();
+    await expectToFit(page);
   }
 });

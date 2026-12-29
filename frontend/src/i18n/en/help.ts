@@ -49,6 +49,22 @@ export const help = {
   'help.vote.asks': 'Two or three dishes, or none, and the time to answer. Then one voice each.',
   'help.vote.gives': 'A winner that you put on the plan with one button.',
 
+  'help.batch.does':
+    'It turns one cooking into several dinners, without the same dish two evenings in a row.',
+  'help.batch.asks':
+    'One to three dishes, a day at the stove, and how many meals you want from it.',
+  'help.batch.gives':
+    'Meals in your week, one shopping list for all of them, and a reminder to take the box out of the freezer.',
+
+  'help.little-chefs.does': 'It shares a recipe between a child and you, step by step.',
+  'help.little-chefs.asks': 'A recipe and an age: 3 to 5, 6 to 8, or 9 to 12.',
+  'help.little-chefs.gives':
+    'For each step, who does it and why. When the site is not sure, it says together.',
+
+  'help.school.does': 'It shows the gestures that recipes name without explaining them.',
+  'help.school.asks': 'Nothing. Touch a gesture here, or a word with a wavy line in a recipe.',
+  'help.school.gives': 'A moving drawing, three movements and the mistake to avoid.',
+
   'help.reminders.does':
     'It says what to do the evening before, so that the chickpeas have soaked and the meat has thawed.',
   'help.reminders.asks': 'Planned meals, and in the pantry a word on what is in the freezer.',

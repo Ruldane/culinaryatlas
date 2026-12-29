@@ -1,6 +1,7 @@
 import AxeBuilder from '@axe-core/playwright';
 import { expect, type Page, test } from '@playwright/test';
 
+import { expectToFit } from './fits';
 import { invite, join, newHandle } from './people';
 
 async function expectAccessible(page: Page) {
@@ -31,7 +32,7 @@ test('a shop is chosen, and the basket says roughly what it costs', async ({ pag
   await expect(bill.getByText(/^About €/)).toBeVisible();
   await expect(bill.getByText(/Not counted/)).toBeVisible();
   await expectAccessible(page);
-  expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBe(320);
+  await expectToFit(page);
 
   // Then online, by the model of the site.
   await bill.getByRole('button', { name: 'Find the prices online' }).click();

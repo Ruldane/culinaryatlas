@@ -1,0 +1,394 @@
+[
+  {
+    "id": "chop",
+    "name": "Hacher grossièrement",
+    "words": [
+      "hacher grossièrement",
+      "hachez grossièrement",
+      "couper en morceaux",
+      "coupez en morceaux"
+    ],
+    "what": "Couper en morceaux à peu près égaux. Ils n’ont pas besoin d’être jolis.",
+    "how": [
+      "Repliez le bout des doigts qui tiennent l’aliment, comme une griffe.",
+      "Gardez la pointe du couteau sur la planche et balancez la lame.",
+      "Rassemblez les morceaux avec le dos du couteau et recommencez."
+    ],
+    "watch": "Un couteau bien aiguisé glisse moins qu’un couteau usé. Mettez un torchon humide sous la planche."
+  },
+  {
+    "id": "mince",
+    "name": "Hacher finement",
+    "words": [
+      "hacher",
+      "hachez",
+      "hacher finement",
+      "hachez finement",
+      "ciseler",
+      "ciselez"
+    ],
+    "what": "Couper très petit, presque en pâte. L’ail et les herbes donnent ainsi plus de goût.",
+    "how": [
+      "Coupez d’abord grossièrement et faites un petit tas.",
+      "Posez une main à plat sur le dos de la lame.",
+      "Balancez la lame sur le tas, en tournant comme une aiguille de montre."
+    ],
+    "watch": "L’ail haché brûle en quelques secondes. Mettez-le dans la poêle après l’oignon."
+  },
+  {
+    "id": "slice",
+    "name": "Trancher",
+    "words": [
+      "émincer",
+      "émincez",
+      "trancher",
+      "tranchez",
+      "couper en tranches",
+      "coupez en tranches"
+    ],
+    "what": "Couper en morceaux plats de la même épaisseur, pour qu’ils cuisent ensemble.",
+    "how": [
+      "Coupez un côté plat, pour que l’aliment ne roule plus.",
+      "Faites glisser le couteau vers l’avant et vers le bas, sans appuyer.",
+      "Reculez la griffe des doigts d’une épaisseur, et recommencez."
+    ],
+    "watch": "L’épaisseur compte plus que la vitesse."
+  },
+  {
+    "id": "dice",
+    "name": "Couper en dés",
+    "words": [
+      "couper en dés",
+      "coupez en dés",
+      "couper en cubes",
+      "coupez en cubes",
+      "détailler en dés"
+    ],
+    "what": "Couper en petits cubes qui cuisent tous en même temps.",
+    "how": [
+      "Coupez des tranches.",
+      "Empilez-les et coupez des bâtonnets.",
+      "Tournez les bâtonnets et coupez en travers."
+    ],
+    "watch": "N’empilez pas plus de trois tranches : elles glissent."
+  },
+  {
+    "id": "julienne",
+    "name": "Tailler en julienne",
+    "words": [
+      "julienne",
+      "en julienne",
+      "tailler en julienne",
+      "taillez en julienne",
+      "couper en fines lanières"
+    ],
+    "what": "Couper en bâtonnets aussi fins qu’une allumette.",
+    "how": [
+      "Coupez des tronçons longs comme un doigt.",
+      "Tranchez-les finement dans la longueur.",
+      "Empilez quelques tranches et recoupez-les dans la longueur."
+    ],
+    "watch": "Une carotte roule : coupez d’abord un côté bien plat."
+  },
+  {
+    "id": "zest",
+    "name": "Zester",
+    "words": [
+      "zester",
+      "zestez",
+      "râper le zeste",
+      "râpez le zeste",
+      "prélever le zeste",
+      "prélevez le zeste"
+    ],
+    "what": "Ne prendre que la peau colorée d’un citron ou d’une orange. Tout le parfum est là.",
+    "how": [
+      "Lavez le fruit à l’eau tiède et séchez-le.",
+      "Passez-le une seule fois sur la râpe, sans appuyer.",
+      "Tournez dès que le blanc apparaît."
+    ],
+    "watch": "La partie blanche est amère. Le zeste d’abord, le jus ensuite."
+  },
+  {
+    "id": "knead",
+    "name": "Pétrir",
+    "words": [
+      "pétrir",
+      "pétrissez",
+      "pétrir la pâte",
+      "pétrissez la pâte"
+    ],
+    "what": "Travailler une pâte jusqu’à ce qu’elle soit lisse et reprenne sa forme.",
+    "how": [
+      "Poussez-la avec la paume.",
+      "Repliez-la sur elle-même.",
+      "Faites un quart de tour, et recommencez une dizaine de minutes."
+    ],
+    "watch": "Elle colle au début. Attendez avant d’ajouter de la farine : elle dessèche le pain."
+  },
+  {
+    "id": "rise",
+    "name": "Laisser lever",
+    "words": [
+      "laisser lever",
+      "laissez lever",
+      "doubler de volume",
+      "doublé de volume",
+      "laisser pousser",
+      "laissez pousser"
+    ],
+    "what": "Laisser une pâte tranquille pendant que la levure la remplit de gaz.",
+    "how": [
+      "Mettez-la dans un bol huilé, assez grand pour deux fois la pâte.",
+      "Couvrez d’un torchon humide, loin des courants d’air.",
+      "Appuyez avec un doigt : la marque doit revenir doucement."
+    ],
+    "watch": "C’est la taille qui décide, pas l’horloge. Une cuisine chaude va plus vite."
+  },
+  {
+    "id": "fold_in",
+    "name": "Incorporer délicatement",
+    "words": [
+      "incorporer délicatement",
+      "incorporez délicatement",
+      "incorporer les blancs",
+      "incorporez les blancs"
+    ],
+    "what": "Mélanger une chose légère à une chose lourde sans perdre l’air.",
+    "how": [
+      "Mettez d’abord un tiers de la partie légère, pour détendre le reste.",
+      "Descendez au milieu avec une spatule large, puis remontez le long du bord.",
+      "Tournez un peu le bol, et arrêtez dès que les traces disparaissent."
+    ],
+    "watch": "Jamais de fouet ici. Quelques traces blanches valent mieux qu’un gâteau plat."
+  },
+  {
+    "id": "whip_whites",
+    "name": "Monter les blancs en neige",
+    "words": [
+      "blancs en neige",
+      "monter les blancs",
+      "montez les blancs",
+      "battre les blancs",
+      "battez les blancs",
+      "fouetter les blancs"
+    ],
+    "what": "Remplir les blancs d’œufs d’air jusqu’à ce qu’ils tiennent debout.",
+    "how": [
+      "Prenez un bol propre et sec. Une goutte de jaune suffit à tout gâcher.",
+      "Commencez doucement jusqu’à la mousse, puis accélérez.",
+      "Levez le fouet : une pointe souple plie, une pointe ferme tient."
+    ],
+    "watch": "Des blancs granuleux ont été battus trop longtemps. Arrêtez tant qu’ils brillent."
+  },
+  {
+    "id": "cream_butter",
+    "name": "Crémer le beurre",
+    "words": [
+      "crémer le beurre",
+      "crémez le beurre",
+      "travailler le beurre en pommade",
+      "beurre en pommade",
+      "jusqu’à ce que le mélange blanchisse"
+    ],
+    "what": "Battre du beurre mou avec du sucre jusqu’à ce qu’il pâlisse. Cet air fait monter le gâteau.",
+    "how": [
+      "Sortez le beurre une heure avant : un doigt doit s’y enfoncer.",
+      "Écrasez le sucre dedans avec une spatule.",
+      "Battez jusqu’à ce que ce soit pâle et léger, quatre ou cinq minutes."
+    ],
+    "watch": "Le beurre fondu ne garde pas l’air. Le beurre froid non plus."
+  },
+  {
+    "id": "emulsify",
+    "name": "Émulsionner",
+    "words": [
+      "émulsionner",
+      "émulsionnez",
+      "en filet",
+      "en mince filet"
+    ],
+    "what": "Marier l’huile et l’eau, qui ne s’aiment pas, dans une sauce lisse.",
+    "how": [
+      "Commencez par le jaune ou la moutarde : ils tiennent les deux ensemble.",
+      "Ajoutez l’huile goutte à goutte en fouettant.",
+      "Quand la sauce épaissit, versez en mince filet."
+    ],
+    "watch": "Elle a tranché ? Recommencez avec une cuillère d’eau dans un bol propre, et versez-y la sauce doucement."
+  },
+  {
+    "id": "sear",
+    "name": "Saisir",
+    "words": [
+      "saisir",
+      "saisissez",
+      "faire dorer la viande",
+      "faites dorer la viande",
+      "dorer sur toutes les faces",
+      "faire dorer de tous les côtés"
+    ],
+    "what": "Donner une croûte brune à feu vif. C’est du goût, pas une barrière.",
+    "how": [
+      "Séchez bien l’aliment avec du papier.",
+      "Posez-le dans une poêle très chaude, en l’éloignant de vous, et laissez de la place.",
+      "N’y touchez plus : il se détache seul quand la croûte est prête."
+    ],
+    "watch": "Une poêle pleine fait de la vapeur et tout reste gris. Travaillez en plusieurs fois."
+  },
+  {
+    "id": "saute",
+    "name": "Faire sauter",
+    "words": [
+      "faire sauter",
+      "faites sauter",
+      "sauter à la poêle"
+    ],
+    "what": "Cuire vite dans un peu de matière grasse, en remuant toujours.",
+    "how": [
+      "Chauffez d’abord la poêle, puis la matière grasse.",
+      "Mettez les morceaux en une seule couche.",
+      "Remuez pour qu’aucun côté ne reste dessous."
+    ],
+    "watch": "Le beurre seul brûle. Un peu d’huile l’aide."
+  },
+  {
+    "id": "deglaze",
+    "name": "Déglacer",
+    "words": [
+      "déglacer",
+      "déglacez",
+      "gratter les sucs",
+      "grattez les sucs",
+      "décoller les sucs"
+    ],
+    "what": "Fondre ce qui colle à la poêle avec un peu de liquide. Le meilleur de la sauce est là.",
+    "how": [
+      "Sortez l’aliment et videz le trop de gras.",
+      "Versez du vin, du bouillon ou de l’eau dans la poêle chaude.",
+      "Grattez avec une cuillère en bois pendant que cela bout."
+    ],
+    "watch": "Avec de l’alcool, éloignez la poêle de la flamme avant de verser."
+  },
+  {
+    "id": "reduce",
+    "name": "Faire réduire",
+    "words": [
+      "faire réduire",
+      "faites réduire",
+      "laisser réduire",
+      "laissez réduire",
+      "réduire de moitié"
+    ],
+    "what": "Laisser partir l’eau d’une sauce pour qu’elle épaississe et ait plus de goût.",
+    "how": [
+      "Ôtez le couvercle et choisissez une casserole large.",
+      "Gardez de vraies bulles.",
+      "Tracez une ligne au dos d’une cuillère avec un doigt : elle doit rester."
+    ],
+    "watch": "Salez à la fin. L’eau part, le sel reste."
+  },
+  {
+    "id": "caramelize",
+    "name": "Caraméliser",
+    "words": [
+      "caraméliser",
+      "caramélisez",
+      "faire caraméliser",
+      "faites caraméliser",
+      "jusqu’à caramélisation"
+    ],
+    "what": "Brunir le sucre, celui qu’on ajoute ou celui qui se cache dans un oignon.",
+    "how": [
+      "Choisissez une poêle large au fond clair, pour voir la couleur.",
+      "Allez doucement : des oignons prennent quarante minutes.",
+      "Arrêtez un ton avant la couleur voulue : cela continue sans vous."
+    ],
+    "watch": "Le caramel est plus chaud que l’huile de friture et colle à la peau. Éloignez les enfants."
+  },
+  {
+    "id": "simmer",
+    "name": "Mijoter",
+    "words": [
+      "mijoter",
+      "mijotez",
+      "laisser mijoter",
+      "laissez mijoter",
+      "faire mijoter",
+      "frémir",
+      "petits bouillons"
+    ],
+    "what": "Cuire dans un liquide qui bouge à peine.",
+    "how": [
+      "Portez d’abord à ébullition.",
+      "Baissez le feu jusqu’à ce que quelques bulles montent, ici et là.",
+      "Posez le couvercle de travers pour que rien ne déborde."
+    ],
+    "watch": "De grosses bulles durcissent la viande et troublent le bouillon."
+  },
+  {
+    "id": "poach",
+    "name": "Pocher",
+    "words": [
+      "pocher",
+      "pochez",
+      "faire pocher",
+      "faites pocher"
+    ],
+    "what": "Cuire une chose fragile dans un liquide chaud, sans une bulle.",
+    "how": [
+      "Chauffez le liquide jusqu’à ce qu’il tremble.",
+      "Glissez l’aliment tout près de la surface.",
+      "Sortez-le avec une écumoire et laissez égoutter."
+    ],
+    "watch": "Pour un œuf : très frais, d’abord dans une tasse, trois minutes."
+  },
+  {
+    "id": "blanch",
+    "name": "Blanchir",
+    "words": [
+      "blanchir",
+      "blanchissez",
+      "faire blanchir",
+      "faites blanchir"
+    ],
+    "what": "Plonger un instant dans l’eau bouillante, puis dans la glace. Le vert reste vert.",
+    "how": [
+      "Faites bouillir beaucoup d’eau salée.",
+      "Plongez les légumes une à trois minutes.",
+      "Passez-les tout de suite dans un bol d’eau glacée."
+    ],
+    "watch": "Sans eau glacée, ils continuent à cuire et deviennent gris."
+  },
+  {
+    "id": "steam",
+    "name": "Cuire à la vapeur",
+    "words": [
+      "à la vapeur",
+      "cuire à la vapeur",
+      "cuisez à la vapeur"
+    ],
+    "what": "Cuire au-dessus de l’eau, pas dedans.",
+    "how": [
+      "Mettez deux doigts d’eau dans la marmite. Elle ne doit pas toucher le panier.",
+      "Attendez la vapeur avant de mettre l’aliment.",
+      "Fermez le couvercle et gardez-le fermé."
+    ],
+    "watch": "Ouvrez le couvercle loin du visage : la vapeur brûle plus que l’eau."
+  },
+  {
+    "id": "water_bath",
+    "name": "Bain-marie",
+    "words": [
+      "bain-marie",
+      "au bain-marie",
+      "bain marie"
+    ],
+    "what": "Chauffer doucement, avec de l’eau chaude entre le feu et l’aliment.",
+    "how": [
+      "Mettez deux doigts d’eau dans une casserole et laissez-la frémir.",
+      "Posez un bol dessus. Il ne doit pas toucher l’eau.",
+      "Remuez jusqu’à ce que cela fonde ou épaississe."
+    ],
+    "watch": "Une goutte d’eau fait figer le chocolat. Essuyez bien le bol."
+  }
+]

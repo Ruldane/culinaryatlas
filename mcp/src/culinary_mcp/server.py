@@ -15,6 +15,7 @@ from culinary_mcp.schemas import ServiceStatus
 from culinary_mcp.settings import Settings
 from culinary_mcp.tools.annotations import READS
 from culinary_mcp.tools.assistant import add_assistant
+from culinary_mcp.tools.batches import add_batches
 from culinary_mcp.tools.capsules import add_capsules
 from culinary_mcp.tools.dinners import add_dinners
 from culinary_mcp.tools.discovery import add_discovery
@@ -26,6 +27,7 @@ from culinary_mcp.tools.household import add_household
 from culinary_mcp.tools.housekeeping import add_housekeeping
 from culinary_mcp.tools.ideas import add_ideas
 from culinary_mcp.tools.journeys import add_journeys
+from culinary_mcp.tools.lessons import add_lessons
 from culinary_mcp.tools.memories import add_memories
 from culinary_mcp.tools.postcards import add_postcards
 from culinary_mcp.tools.receipts import add_receipts
@@ -76,6 +78,8 @@ def create_server(
     add_helping(server, api)
     add_shops(server, api)
     add_receipts(server, api)
+    add_batches(server, api)
+    add_lessons(server, api)
     add_homes(server, api)
     add_catalog(server, api)
     return server

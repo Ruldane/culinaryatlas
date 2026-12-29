@@ -3,11 +3,12 @@
 from datetime import date, datetime
 from decimal import Decimal
 from enum import StrEnum
+from typing import TYPE_CHECKING
 from uuid import UUID
 
-from sqlalchemy import CheckConstraint, ForeignKey, Index, Numeric, Text, func, text
+from sqlalchemy import CheckConstraint, ForeignKey, Index, Numeric, Text, func, select, text
 from sqlalchemy.dialects.postgresql import ARRAY
-from sqlalchemy.orm import Mapped, mapped_column
+from sqlalchemy.orm import Mapped, aliased, column_property, mapped_column
 
 from app.infrastructure.orm import Base
 from app.modules.accounts.models import User
@@ -37,6 +38,13 @@ class MealPlanEntry(Base):
     __table_args__ = (
         CheckConstraint("slot IN ('breakfast', 'lunch', 'dinner', 'snack')", name="slot"),
         CheckConstraint("servings BETWEEN 1 AND 100", name="servings"),
+        CheckConstraint("kept IN ('fridge', 'freezer')", name="kept"),
+        CheckConstraint(
+            "(batch_id IS NULL) = (cooked_on IS NULL)"
+            " AND (kept IS NULL OR batch_id IS NOT NULL)"
+            " AND (cooked_on IS NULL OR cooked_on <= day)",
+            name="batch",
+        ),
         Index("ix_meal_plan_entries_user_id_day", "user_id", "day"),
     )
 
@@ -49,6 +57,26 @@ class MealPlanEntry(Base):
     servings: Mapped[int | None]
     # When the home was told what to do the evening before.
     reminded_at: Mapped[datetime | None]
+    # One cooking for several meals: the same number, and the day at the stove.
+    batch_id: Mapped[UUID | None] = mapped_column(index=True)
+    cooked_on: Mapped[date | None]
+    # Where this portion waits. Nothing when it is eaten the day it is cooked.
+    kept: Mapped[str | None]
+    if TYPE_CHECKING:
+        cooks: int | None
+
+
+_sibling = aliased(MealPlanEntry)
+# The servings of this dish in the whole cooking.
+MealPlanEntry.cooks = column_property(  # type: ignore[assignment]
+    select(func.sum(_sibling.servings))
+    .where(
+        _sibling.batch_id == MealPlanEntry.batch_id,
+        _sibling.recipe_id == MealPlanEntry.recipe_id,
+    )
+    .correlate_except(_sibling)
+    .scalar_subquery()
+)
 
 
 class ShoppingList(Base):

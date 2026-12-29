@@ -26,6 +26,8 @@ export function useTicks() {
 /** A line that is gone, or a list that is no longer theirs: there is nothing left to tell. */
 const isOver = (error: unknown) => error instanceof ApiFailure && [404, 422].includes(error.status);
 
+const SLOWEST = 30_000;
+
 /** Tell the site what was ticked without network, as soon as it answers again. */
 export function useTellTicks() {
   const queries = useQueryClient();
@@ -52,12 +54,16 @@ export function useTellTicks() {
       }
       await queries.invalidateQueries({ queryKey: ['planning'] });
     };
-    // A network that says it is back does not always answer.
-    const again = setInterval(() => void tell().catch(() => undefined), 30_000);
-    void tell().catch(() => undefined);
+    // A network that says it is back does not always answer: soon again, then less often.
+    let again: ReturnType<typeof setTimeout>;
+    const insist = async (delay: number) => {
+      await tell().catch(() => undefined);
+      if (!left) again = setTimeout(() => void insist(Math.min(delay * 2, SLOWEST)), delay);
+    };
+    void insist(1000);
     return () => {
       left = true;
-      clearInterval(again);
+      clearTimeout(again);
     };
   }, [handle, online, queries, waiting]);
 }

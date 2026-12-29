@@ -1,6 +1,7 @@
 import AxeBuilder from '@axe-core/playwright';
 import { expect, test } from '@playwright/test';
 
+import { expectToFit } from './fits';
 import { invite, join, newHandle } from './people';
 
 test('a receipt written by hand fills the pantry, and a plate then has a price', async ({
@@ -22,7 +23,7 @@ test('a receipt written by hand fills the pantry, and a plate then has a price',
   await line.getByLabel('Unit').selectOption('kg');
   await line.getByLabel(/Paid for the line/).fill('3,20');
   expect((await new AxeBuilder({ page }).analyze()).violations).toEqual([]);
-  expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBe(320);
+  await expectToFit(page);
   await page.screenshot({ path: `test-results/receipt-${test.info().project.name}.png` });
   await page.getByRole('button', { name: 'Put it all away' }).click();
   await expect(page.getByText('Prices kept: aubergines.')).toBeVisible();

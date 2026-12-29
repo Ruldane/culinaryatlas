@@ -1,6 +1,7 @@
 import AxeBuilder from '@axe-core/playwright';
 import { expect, test } from '@playwright/test';
 
+import { expectToFit } from './fits';
 import { invite, join, newHandle } from './people';
 
 test('the chicken leaves the freezer the evening before', async ({ page }) => {
@@ -30,7 +31,7 @@ test('the chicken leaves the freezer the evening before', async ({ page }) => {
   await expect(tonight.getByText('Take out of the freezer')).toBeVisible();
   await expect(tonight.getByText('Chicken thighs')).toBeVisible();
   expect((await new AxeBuilder({ page }).analyze()).violations).toEqual([]);
-  expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBe(320);
+  await expectToFit(page);
   await page.screenshot({ path: `test-results/reminders-${test.info().project.name}.png` });
 
   const waiting = page.waitForEvent('download');

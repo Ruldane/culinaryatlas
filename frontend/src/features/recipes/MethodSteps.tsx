@@ -1,3 +1,4 @@
+import { GestureText } from '@/features/gestures/GestureText';
 import { ActionPicture } from '@/features/pictures/ActionPicture';
 import { actionOf } from '@/features/pictures/actions';
 import { language, t } from '@/i18n';
@@ -16,7 +17,9 @@ export function MethodSteps({ steps, lang }: { steps: StepItem[]; lang?: string 
             <ActionPicture action={actionOf(step.instruction)} />
           </span>
           <div>
-            <p>{step.instruction}</p>
+            <p>
+              <GestureText text={step.instruction} lang={lang} />
+            </p>
             {step.duration_seconds !== null && (
               <small lang={language}>
                 {t('timer.set', { time: formatDuration(step.duration_seconds) })}

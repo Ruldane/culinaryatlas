@@ -159,7 +159,11 @@ test('who cooked both dishes votes, and sees the score', async ({ page }) => {
   await cookIt(page, second);
   await page.goto(`/duels?recipe=${first}`);
   await page.getByLabel('Its rival').fill(second.replaceAll('-', ' '));
-  await page.getByRole('list', { name: 'Dishes found' }).getByRole('button').first().click();
+  // By its name: the first results may still answer an empty question.
+  await page
+    .getByRole('list', { name: 'Dishes found' })
+    .getByRole('button', { name: new RegExp(second.replaceAll('-', ' '), 'i') })
+    .click();
   await page.getByRole('button', { name: 'Start the duel' }).click();
   const ring = page
     .getByRole('article')

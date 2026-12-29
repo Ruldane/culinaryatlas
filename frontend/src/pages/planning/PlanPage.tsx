@@ -8,6 +8,7 @@ import { describeProblem } from '@/components/forms/problems';
 import { PageTitle } from '@/components/ui/PageTitle';
 import { Waiting } from '@/components/ui/Waiting';
 import { RequireUser } from '@/features/accounts/RequireUser';
+import { BatchNote } from '@/features/planning/BatchNote';
 import { SLOT_CHOICES } from '@/features/planning/slots';
 import { useMealPlan, useRefreshPlanning } from '@/features/planning/usePlanning';
 import { HowItWorks } from '@/features/help/HowItWorks';
@@ -81,7 +82,7 @@ function Day({ day, meals }: { day: string; meals: Meal[] }) {
 }
 
 function Dish({ meal }: { meal: Meal }) {
-  const { recipe, servings, slot } = meal;
+  const { recipe, servings, slot, batch } = meal;
   const refresh = useRefreshPlanning();
   const [changing, setChanging] = useState(false);
   const path = { entry_id: meal.id };
@@ -90,7 +91,9 @@ function Dish({ meal }: { meal: Meal }) {
     onSuccess: refresh,
   });
   const title = recipe?.title ?? t('plan.gone');
-  const address = servings === null ? '' : `?servings=${String(servings)}`;
+  // At the stove, the whole pot counts. Later, only what is on the table.
+  const cooked = batch && batch.kept === null ? batch.cooks : servings;
+  const address = cooked === null ? '' : `?servings=${String(cooked)}`;
   return (
     <>
       <div className={styles.line}>
@@ -132,6 +135,7 @@ function Dish({ meal }: { meal: Meal }) {
           </button>
         </div>
       </div>
+      {batch && <BatchNote batch={batch} />}
       {remove.error && <p role="alert">{describeProblem(remove.error)}</p>}
       {changing && (
         <Form

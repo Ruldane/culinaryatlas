@@ -1,6 +1,8 @@
 import AxeBuilder from '@axe-core/playwright';
 import { expect, test } from '@playwright/test';
 
+import { expectToFit } from './fits';
+
 test('a recipe shows its ingredients, its method and its origin', async ({ page }) => {
   await page.goto('/recipes/jollof-rice');
 
@@ -20,6 +22,6 @@ for (const slug of ['jollof-rice', 'quick-cucumber-pickles']) {
 
     const { violations } = await new AxeBuilder({ page }).analyze();
     expect(violations).toEqual([]);
-    expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBe(320);
+    await expectToFit(page);
   });
 }

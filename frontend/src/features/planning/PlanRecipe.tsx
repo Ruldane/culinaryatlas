@@ -56,6 +56,11 @@ export function PlanRecipe({ recipe }: { recipe: RecipeDetail }) {
           />
         )}
       </Form>
+      {recipe.servings !== null && (
+        <p>
+          <Link to={`/batch?recipe=${recipe.slug}`}>{t('batch.link')}</Link>
+        </p>
+      )}
       <p role="status">
         {plan.data && (
           <>

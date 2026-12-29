@@ -25,11 +25,12 @@ export const legal: Record<keyof typeof en, string> = {
     'Vos listes, votre garde-manger, vos repas, votre carnet de cuisine, vos magasins et vos goûts sont pour vous seul. Si vous rejoignez un foyer partagé, les personnes de ce foyer voient et changent le garde-manger, les repas et les listes, et rien d’autre. Rien n’est vendu, et rien n’entraîne un modèle.',
   'privacy.assistant.title': 'L’assistant',
   'privacy.assistant.text':
-    'Une question à l’assistant, une photo de votre étagère ou d’une fiche de recette, une recette racontée, une recette envoyée sans son temps, ses portions ou sa difficulté, ou un appel à l’aide en cuisine part chez Anthropic, l’entreprise qui fait le modèle, avec ce que vous écartez de vos repas, le nombre de personnes et les recettes trouvées. Quand vous lui demandez de trouver des prix, le nom, la ville et le pays du magasin et les aliments y partent aussi, et Anthropic cherche sur le web avec eux. Votre nom, votre adresse et vos messages ne sont jamais envoyés. Anthropic peut garder ces demandes 30 jours, pour la sécurité.',
+    'Une question à l’assistant, une photo de votre étagère, d’un ticket de caisse ou d’une fiche de recette, une recette racontée, une recette envoyée sans son temps, ses portions ou sa difficulté, ou un appel à l’aide en cuisine part chez Anthropic, l’entreprise qui fait le modèle, avec ce que vous écartez de vos repas, le nombre de personnes et les recettes trouvées. Quand vous lui demandez de trouver des prix, le nom, la ville et le pays du magasin et les aliments y partent aussi, et Anthropic cherche sur le web avec eux. Votre nom, votre adresse et vos messages ne sont jamais envoyés. Anthropic peut garder ces demandes 30 jours, pour la sécurité.',
   'privacy.time.title': 'Combien de temps',
   'privacy.time.account':
     'Votre compte et ce que vous avez écrit : jusqu’à ce que vous les supprimiez. C’est aussi vrai d’une capsule, quel que soit son jour, et de la voix qu’elle contient.',
-  'privacy.time.shelf': 'Les photos de votre étagère : le temps de les lire, un jour au plus.',
+  'privacy.time.shelf':
+    'Les photos de votre étagère et de vos tickets : le temps de les lire, un jour au plus.',
   'privacy.time.kitchen':
     'Les recettes racontées ou photographiées, les souvenirs d’un plat perdu, les appels à l’aide en cuisine et les recherches de prix : 7 jours. La photo d’une fiche part dès qu’elle est lue.',
   'privacy.time.links':

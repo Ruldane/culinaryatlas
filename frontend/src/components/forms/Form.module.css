@@ -1,5 +1,7 @@
 .form {
   display: grid;
+  /* A long word or a wide field never pushes the others past the edge. */
+  grid-template-columns: minmax(0, 1fr);
   gap: var(--space-4);
 }
 

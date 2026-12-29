@@ -1,6 +1,8 @@
 import AxeBuilder from '@axe-core/playwright';
 import { expect, test } from '@playwright/test';
 
+import { expectToFit } from './fits';
+
 test('from the recipe to the last step, with other servings', async ({ page, isMobile }) => {
   await page.goto('/recipes/jollof-rice');
   await page.getByRole('button', { name: 'More servings' }).click();
@@ -52,6 +54,6 @@ for (const [name, size] of [
 
     const { violations } = await new AxeBuilder({ page }).analyze();
     expect(violations).toEqual([]);
-    expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBe(size.width);
+    await expectToFit(page);
   });
 }

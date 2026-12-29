@@ -44,6 +44,13 @@ export type ActionItem = {
 };
 
 /**
+ * Age
+ *
+ * Groups of ages. Under three years, a child looks on.
+ */
+export type Age = '3-5' | '6-8' | '9-12';
+
+/**
  * Aisle
  *
  * The parts of a shop, in the order of a usual walk.
@@ -284,6 +291,71 @@ export type BasketRecipe = {
 };
 
 /**
+ * BatchDish
+ *
+ * A dish to cook in one go.
+ */
+export type BatchDish = {
+    recipe: RecipeSummary;
+    /**
+     * Servings
+     *
+     * Of all its meals together.
+     */
+    servings: number;
+    /**
+     * Fridge Days
+     *
+     * After that many days, the portion must be frozen.
+     */
+    fridge_days: number;
+    /**
+     * Notes
+     */
+    notes: Array<KeepNote>;
+};
+
+/**
+ * BatchMeal
+ *
+ * One of the meals.
+ */
+export type BatchMeal = {
+    /**
+     * Slug
+     */
+    slug: string;
+    /**
+     * Title
+     */
+    title: string;
+    /**
+     * Day
+     */
+    day: string;
+    /**
+     * Null: eaten on the day it is cooked.
+     */
+    kept: Kept | null;
+};
+
+/**
+ * BatchPlan
+ *
+ * What the week would look like. Nothing is planned yet.
+ */
+export type BatchPlan = {
+    /**
+     * Dishes
+     */
+    dishes: Array<BatchDish>;
+    /**
+     * Meals
+     */
+    meals: Array<BatchMeal>;
+};
+
+/**
  * Booking
  *
  * A table, for the host.
@@ -371,6 +443,40 @@ export type Capsules = {
      * Items
      */
     items: Array<CapsuleItem>;
+};
+
+/**
+ * ChefStep
+ *
+ * One step, and who does it.
+ */
+export type ChefStep = {
+    /**
+     * Position
+     */
+    position: number;
+    /**
+     * Instruction
+     */
+    instruction: string;
+    /**
+     * Who
+     *
+     * By age. A child who does it still has an adult in the room.
+     */
+    who: {
+        [key in Age]?: Who;
+    };
+    /**
+     * Dangers
+     *
+     * Why it is not for a child alone.
+     */
+    dangers: Array<Danger>;
+    /**
+     * Jobs
+     */
+    jobs: Array<Job>;
 };
 
 /**
@@ -938,6 +1044,13 @@ export type CurrentPassword = {
      */
     code?: string;
 };
+
+/**
+ * Danger
+ *
+ * Why a step is not for a child alone, the worst first.
+ */
+export type Danger = 'burning' | 'oven' | 'heat' | 'still_hot' | 'chili' | 'knife' | 'machine' | 'raw' | 'warm_dish' | 'egg';
 
 /**
  * Decision
@@ -1564,6 +1677,56 @@ export type FoundFood = {
 };
 
 /**
+ * Gesture
+ *
+ * One gesture of the kitchen.
+ */
+export type Gesture = {
+    /**
+     * Id
+     */
+    id: string;
+    /**
+     * Name
+     */
+    name: string;
+    /**
+     * Words
+     *
+     * How recipes write it.
+     */
+    words: Array<string>;
+    /**
+     * What
+     */
+    what: string;
+    /**
+     * How
+     *
+     * Three movements, in order.
+     */
+    how: Array<string>;
+    /**
+     * Watch
+     *
+     * What goes wrong, or what hurts.
+     */
+    watch: string;
+};
+
+/**
+ * GestureList
+ *
+ * All of them.
+ */
+export type GestureList = {
+    /**
+     * Items
+     */
+    items: Array<Gesture>;
+};
+
+/**
  * GhostPage
  *
  * The open ghost, and how many were named.
@@ -2047,6 +2210,13 @@ export type ItemChange = {
 };
 
 /**
+ * Job
+ *
+ * What a child can do.
+ */
+export type Job = 'wash' | 'tear' | 'mix' | 'pour' | 'sprinkle' | 'mash' | 'knead' | 'shape' | 'spread' | 'cover' | 'measure' | 'sift' | 'whisk' | 'egg' | 'fold' | 'fill';
+
+/**
  * Journal
  *
  * One page of the journal, the latest day first.
@@ -2167,6 +2337,20 @@ export type JourneyState = {
      */
     recipes: Array<RecipeSummary>;
 };
+
+/**
+ * KeepNote
+ *
+ * What to know before cooking for several days.
+ */
+export type KeepNote = 'rice' | 'fish' | 'crisp' | 'freezer';
+
+/**
+ * Kept
+ *
+ * Where a portion waits.
+ */
+export type Kept = 'fridge' | 'freezer';
 
 /**
  * KeptRecipeAnswer
@@ -2308,6 +2492,26 @@ export type ListSummary = {
      * Bought
      */
     bought: number;
+};
+
+/**
+ * LittleChefs
+ *
+ * A recipe shared between a child and an adult. Fixed rules, not a promise of safety.
+ */
+export type LittleChefs = {
+    /**
+     * Slug
+     */
+    slug: string;
+    /**
+     * Title
+     */
+    title: string;
+    /**
+     * Steps
+     */
+    steps: Array<ChefStep>;
 };
 
 /**
@@ -2475,6 +2679,33 @@ export type Meal = {
      */
     servings: number | null;
     recipe: RecipeSummary | null;
+    batch?: MealBatch | null;
+};
+
+/**
+ * MealBatch
+ *
+ * The cooking that a meal comes from, when it was cooked for several.
+ */
+export type MealBatch = {
+    /**
+     * Id
+     */
+    id: string;
+    /**
+     * Cooked On
+     */
+    cooked_on: string;
+    /**
+     * Where it waits. Null: eaten when it is cooked.
+     */
+    kept: Kept | null;
+    /**
+     * Cooks
+     *
+     * Servings of this dish in the whole cooking.
+     */
+    cooks: number;
 };
 
 /**
@@ -2792,6 +3023,37 @@ export type NewBallot = {
      * Slug
      */
     slug: string;
+};
+
+/**
+ * NewBatch
+ *
+ * One to three dishes cooked on one day, for several meals. The dishes take turns.
+ */
+export type NewBatch = {
+    /**
+     * Slugs
+     */
+    slugs: Array<string>;
+    /**
+     * Cooked On
+     */
+    cooked_on: string;
+    slot?: Slot;
+    /**
+     * People
+     */
+    people: number;
+    /**
+     * Meals
+     */
+    meals?: number;
+    /**
+     * Days
+     *
+     * One for each meal. Without them, the site chooses.
+     */
+    days?: Array<string> | null;
 };
 
 /**
@@ -6151,6 +6413,13 @@ export type WeatherPlate = {
 };
 
 /**
+ * Who
+ *
+ * Who does it. Even alone at it, a child always has an adult in the room.
+ */
+export type Who = 'child' | 'together' | 'adult';
+
+/**
  * WorldPast
  *
  * Everything the map needs for every year.
@@ -7070,6 +7339,66 @@ export type CreateInvitationResponses = {
 };
 
 export type CreateInvitationResponse = CreateInvitationResponses[keyof CreateInvitationResponses];
+
+export type ListGesturesData = {
+    body?: never;
+    path?: never;
+    query?: {
+        /**
+         * Language
+         */
+        language?: 'en' | 'fr';
+    };
+    url: '/api/v1/gestures';
+};
+
+export type ListGesturesErrors = {
+    /**
+     * The request was refused
+     */
+    '4XX': ErrorResponse;
+};
+
+export type ListGesturesError = ListGesturesErrors[keyof ListGesturesErrors];
+
+export type ListGesturesResponses = {
+    /**
+     * Successful Response
+     */
+    200: GestureList;
+};
+
+export type ListGesturesResponse = ListGesturesResponses[keyof ListGesturesResponses];
+
+export type ShareWithChildData = {
+    body?: never;
+    path: {
+        /**
+         * Slug
+         */
+        slug: string;
+    };
+    query?: never;
+    url: '/api/v1/recipes/{slug}/little-chefs';
+};
+
+export type ShareWithChildErrors = {
+    /**
+     * The request was refused
+     */
+    '4XX': ErrorResponse;
+};
+
+export type ShareWithChildError = ShareWithChildErrors[keyof ShareWithChildErrors];
+
+export type ShareWithChildResponses = {
+    /**
+     * Successful Response
+     */
+    200: LittleChefs;
+};
+
+export type ShareWithChildResponse = ShareWithChildResponses[keyof ShareWithChildResponses];
 
 export type ListRecipesData = {
     body?: never;
@@ -11418,6 +11747,86 @@ export type KeepReceiptResponses = {
 };
 
 export type KeepReceiptResponse = KeepReceiptResponses[keyof KeepReceiptResponses];
+
+export type PreviewBatchData = {
+    body: NewBatch;
+    path?: never;
+    query?: never;
+    url: '/api/v1/me/meal-plan/batches/preview';
+};
+
+export type PreviewBatchErrors = {
+    /**
+     * The request was refused
+     */
+    '4XX': ErrorResponse;
+};
+
+export type PreviewBatchError = PreviewBatchErrors[keyof PreviewBatchErrors];
+
+export type PreviewBatchResponses = {
+    /**
+     * Successful Response
+     */
+    200: BatchPlan;
+};
+
+export type PreviewBatchResponse = PreviewBatchResponses[keyof PreviewBatchResponses];
+
+export type KeepBatchData = {
+    body: NewBatch;
+    path?: never;
+    query?: never;
+    url: '/api/v1/me/meal-plan/batches';
+};
+
+export type KeepBatchErrors = {
+    /**
+     * The request was refused
+     */
+    '4XX': ErrorResponse;
+};
+
+export type KeepBatchError = KeepBatchErrors[keyof KeepBatchErrors];
+
+export type KeepBatchResponses = {
+    /**
+     * Successful Response
+     */
+    201: MealPlan;
+};
+
+export type KeepBatchResponse = KeepBatchResponses[keyof KeepBatchResponses];
+
+export type RemoveBatchData = {
+    body?: never;
+    path: {
+        /**
+         * Batch Id
+         */
+        batch_id: string;
+    };
+    query?: never;
+    url: '/api/v1/me/meal-plan/batches/{batch_id}';
+};
+
+export type RemoveBatchErrors = {
+    /**
+     * The request was refused
+     */
+    '4XX': ErrorResponse;
+};
+
+export type RemoveBatchError = RemoveBatchErrors[keyof RemoveBatchErrors];
+
+export type RemoveBatchResponses = {
+    /**
+     * Successful Response
+     */
+    204: void;
+};
+
+export type RemoveBatchResponse = RemoveBatchResponses[keyof RemoveBatchResponses];
 
 export type GetMealPlanData = {
     body?: never;

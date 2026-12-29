@@ -860,6 +860,97 @@
         }
       }
     },
+    "/api/v1/gestures": {
+      "get": {
+        "tags": [
+          "lessons"
+        ],
+        "summary": "Get Gestures",
+        "description": "Return the gestures of the kitchen, with the words that recipes use for them.",
+        "operationId": "listGestures",
+        "parameters": [
+          {
+            "name": "language",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "enum": [
+                "en",
+                "fr"
+              ],
+              "type": "string",
+              "default": "en",
+              "title": "Language"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/GestureList"
+                }
+              }
+            }
+          },
+          "4XX": {
+            "description": "The request was refused",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/recipes/{slug}/little-chefs": {
+      "get": {
+        "tags": [
+          "lessons"
+        ],
+        "summary": "Get Little Chefs",
+        "description": "Say for each step what a child can do by age, and what stays with the adult.",
+        "operationId": "shareWithChild",
+        "parameters": [
+          {
+            "name": "slug",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "title": "Slug"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/LittleChefs"
+                }
+              }
+            }
+          },
+          "4XX": {
+            "description": "The request was refused",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
     "/api/v1/recipes": {
       "get": {
         "tags": [
@@ -7518,6 +7609,127 @@
         }
       }
     },
+    "/api/v1/me/meal-plan/batches/preview": {
+      "post": {
+        "tags": [
+          "planning"
+        ],
+        "summary": "Preview Batch",
+        "description": "Spread one cooking over the free days, without planning anything.",
+        "operationId": "previewBatch",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/NewBatch"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/BatchPlan"
+                }
+              }
+            }
+          },
+          "4XX": {
+            "description": "The request was refused",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/me/meal-plan/batches": {
+      "post": {
+        "tags": [
+          "planning"
+        ],
+        "summary": "Keep Batch",
+        "description": "Put the meals of one cooking in the plan.",
+        "operationId": "keepBatch",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/NewBatch"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "201": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/MealPlan"
+                }
+              }
+            }
+          },
+          "4XX": {
+            "description": "The request was refused",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/me/meal-plan/batches/{batch_id}": {
+      "delete": {
+        "tags": [
+          "planning"
+        ],
+        "summary": "Remove Batch",
+        "description": "Take all of them out.",
+        "operationId": "removeBatch",
+        "parameters": [
+          {
+            "name": "batch_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "uuid",
+              "title": "Batch Id"
+            }
+          }
+        ],
+        "responses": {
+          "204": {
+            "description": "Successful Response"
+          },
+          "4XX": {
+            "description": "The request was refused",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
     "/api/v1/me/meal-plan": {
       "get": {
         "tags": [
@@ -9824,6 +10036,16 @@
         "title": "ActionItem",
         "description": "A line of the record of decisions."
       },
+      "Age": {
+        "type": "string",
+        "enum": [
+          "3-5",
+          "6-8",
+          "9-12"
+        ],
+        "title": "Age",
+        "description": "Groups of ages. Under three years, a child looks on."
+      },
       "Aisle": {
         "type": "string",
         "enum": [
@@ -10214,6 +10436,101 @@
         "title": "BasketRecipe",
         "description": "A recipe, and for how many people."
       },
+      "BatchDish": {
+        "properties": {
+          "recipe": {
+            "$ref": "#/components/schemas/RecipeSummary"
+          },
+          "servings": {
+            "type": "integer",
+            "title": "Servings",
+            "description": "Of all its meals together."
+          },
+          "fridge_days": {
+            "type": "integer",
+            "title": "Fridge Days",
+            "description": "After that many days, the portion must be frozen."
+          },
+          "notes": {
+            "items": {
+              "$ref": "#/components/schemas/KeepNote"
+            },
+            "type": "array",
+            "title": "Notes"
+          }
+        },
+        "type": "object",
+        "required": [
+          "recipe",
+          "servings",
+          "fridge_days",
+          "notes"
+        ],
+        "title": "BatchDish",
+        "description": "A dish to cook in one go."
+      },
+      "BatchMeal": {
+        "properties": {
+          "slug": {
+            "type": "string",
+            "title": "Slug"
+          },
+          "title": {
+            "type": "string",
+            "title": "Title"
+          },
+          "day": {
+            "type": "string",
+            "format": "date",
+            "title": "Day"
+          },
+          "kept": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/Kept"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "description": "Null: eaten on the day it is cooked."
+          }
+        },
+        "type": "object",
+        "required": [
+          "slug",
+          "title",
+          "day",
+          "kept"
+        ],
+        "title": "BatchMeal",
+        "description": "One of the meals."
+      },
+      "BatchPlan": {
+        "properties": {
+          "dishes": {
+            "items": {
+              "$ref": "#/components/schemas/BatchDish"
+            },
+            "type": "array",
+            "title": "Dishes"
+          },
+          "meals": {
+            "items": {
+              "$ref": "#/components/schemas/BatchMeal"
+            },
+            "type": "array",
+            "title": "Meals"
+          }
+        },
+        "type": "object",
+        "required": [
+          "dishes",
+          "meals"
+        ],
+        "title": "BatchPlan",
+        "description": "What the week would look like. Nothing is planned yet."
+      },
       "Booking": {
         "properties": {
           "id": {
@@ -10348,6 +10665,54 @@
         ],
         "title": "Capsules",
         "description": "The next one to open first."
+      },
+      "ChefStep": {
+        "properties": {
+          "position": {
+            "type": "integer",
+            "title": "Position"
+          },
+          "instruction": {
+            "type": "string",
+            "title": "Instruction"
+          },
+          "who": {
+            "additionalProperties": {
+              "$ref": "#/components/schemas/Who"
+            },
+            "propertyNames": {
+              "$ref": "#/components/schemas/Age"
+            },
+            "type": "object",
+            "title": "Who",
+            "description": "By age. A child who does it still has an adult in the room."
+          },
+          "dangers": {
+            "items": {
+              "$ref": "#/components/schemas/Danger"
+            },
+            "type": "array",
+            "title": "Dangers",
+            "description": "Why it is not for a child alone."
+          },
+          "jobs": {
+            "items": {
+              "$ref": "#/components/schemas/Job"
+            },
+            "type": "array",
+            "title": "Jobs"
+          }
+        },
+        "type": "object",
+        "required": [
+          "position",
+          "instruction",
+          "who",
+          "dangers",
+          "jobs"
+        ],
+        "title": "ChefStep",
+        "description": "One step, and who does it."
       },
       "CollectionChoice": {
         "properties": {
@@ -11180,6 +11545,23 @@
         ],
         "title": "CurrentPassword",
         "description": "Proof that the person is still the one who signed in."
+      },
+      "Danger": {
+        "type": "string",
+        "enum": [
+          "burning",
+          "oven",
+          "heat",
+          "still_hot",
+          "chili",
+          "knife",
+          "machine",
+          "raw",
+          "warm_dish",
+          "egg"
+        ],
+        "title": "Danger",
+        "description": "Why a step is not for a child alone, the worst first."
       },
       "Decision": {
         "properties": {
@@ -12279,6 +12661,71 @@
         "title": "FoundFood",
         "description": "What a model believes it saw."
       },
+      "Gesture": {
+        "properties": {
+          "id": {
+            "type": "string",
+            "title": "Id"
+          },
+          "name": {
+            "type": "string",
+            "title": "Name"
+          },
+          "words": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Words",
+            "description": "How recipes write it."
+          },
+          "what": {
+            "type": "string",
+            "title": "What"
+          },
+          "how": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "How",
+            "description": "Three movements, in order."
+          },
+          "watch": {
+            "type": "string",
+            "title": "Watch",
+            "description": "What goes wrong, or what hurts."
+          }
+        },
+        "type": "object",
+        "required": [
+          "id",
+          "name",
+          "words",
+          "what",
+          "how",
+          "watch"
+        ],
+        "title": "Gesture",
+        "description": "One gesture of the kitchen."
+      },
+      "GestureList": {
+        "properties": {
+          "items": {
+            "items": {
+              "$ref": "#/components/schemas/Gesture"
+            },
+            "type": "array",
+            "title": "Items"
+          }
+        },
+        "type": "object",
+        "required": [
+          "items"
+        ],
+        "title": "GestureList",
+        "description": "All of them."
+      },
       "GhostPage": {
         "properties": {
           "ghost": {
@@ -13124,6 +13571,29 @@
         "title": "ItemChange",
         "description": "The fields to change. Those left out stay as they are."
       },
+      "Job": {
+        "type": "string",
+        "enum": [
+          "wash",
+          "tear",
+          "mix",
+          "pour",
+          "sprinkle",
+          "mash",
+          "knead",
+          "shape",
+          "spread",
+          "cover",
+          "measure",
+          "sift",
+          "whisk",
+          "egg",
+          "fold",
+          "fill"
+        ],
+        "title": "Job",
+        "description": "What a child can do."
+      },
       "Journal": {
         "properties": {
           "items": {
@@ -13342,6 +13812,26 @@
         ],
         "title": "JourneyState",
         "description": "Where the person is. The stops can be cooked in any order."
+      },
+      "KeepNote": {
+        "type": "string",
+        "enum": [
+          "rice",
+          "fish",
+          "crisp",
+          "freezer"
+        ],
+        "title": "KeepNote",
+        "description": "What to know before cooking for several days."
+      },
+      "Kept": {
+        "type": "string",
+        "enum": [
+          "fridge",
+          "freezer"
+        ],
+        "title": "Kept",
+        "description": "Where a portion waits."
       },
       "KeptRecipeAnswer": {
         "properties": {
@@ -13602,6 +14092,33 @@
         "title": "ListSummary",
         "description": "A list among the others."
       },
+      "LittleChefs": {
+        "properties": {
+          "slug": {
+            "type": "string",
+            "title": "Slug"
+          },
+          "title": {
+            "type": "string",
+            "title": "Title"
+          },
+          "steps": {
+            "items": {
+              "$ref": "#/components/schemas/ChefStep"
+            },
+            "type": "array",
+            "title": "Steps"
+          }
+        },
+        "type": "object",
+        "required": [
+          "slug",
+          "title",
+          "steps"
+        ],
+        "title": "LittleChefs",
+        "description": "A recipe shared between a child and an adult. Fixed rules, not a promise of safety."
+      },
       "ManyApprovals": {
         "properties": {
           "recipes": {
@@ -13847,6 +14364,16 @@
                 "type": "null"
               }
             ]
+          },
+          "batch": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/MealBatch"
+              },
+              {
+                "type": "null"
+              }
+            ]
           }
         },
         "type": "object",
@@ -13859,6 +14386,45 @@
         ],
         "title": "Meal",
         "description": "A recipe on a day. Its recipe is null when it is no longer public."
+      },
+      "MealBatch": {
+        "properties": {
+          "id": {
+            "type": "string",
+            "format": "uuid",
+            "title": "Id"
+          },
+          "cooked_on": {
+            "type": "string",
+            "format": "date",
+            "title": "Cooked On"
+          },
+          "kept": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/Kept"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "description": "Where it waits. Null: eaten when it is cooked."
+          },
+          "cooks": {
+            "type": "integer",
+            "title": "Cooks",
+            "description": "Servings of this dish in the whole cooking."
+          }
+        },
+        "type": "object",
+        "required": [
+          "id",
+          "cooked_on",
+          "kept",
+          "cooks"
+        ],
+        "title": "MealBatch",
+        "description": "The cooking that a meal comes from, when it was cooked for several."
       },
       "MealChange": {
         "properties": {
@@ -14347,6 +14913,67 @@
         ],
         "title": "NewBallot",
         "description": "The dish that the person wants."
+      },
+      "NewBatch": {
+        "properties": {
+          "slugs": {
+            "items": {
+              "type": "string",
+              "maxLength": 200
+            },
+            "type": "array",
+            "maxItems": 3,
+            "minItems": 1,
+            "title": "Slugs"
+          },
+          "cooked_on": {
+            "type": "string",
+            "format": "date",
+            "title": "Cooked On"
+          },
+          "slot": {
+            "$ref": "#/components/schemas/Slot",
+            "default": "dinner"
+          },
+          "people": {
+            "type": "integer",
+            "maximum": 12.0,
+            "minimum": 1.0,
+            "title": "People"
+          },
+          "meals": {
+            "type": "integer",
+            "maximum": 8.0,
+            "minimum": 2.0,
+            "title": "Meals",
+            "default": 4
+          },
+          "days": {
+            "anyOf": [
+              {
+                "items": {
+                  "type": "string",
+                  "format": "date"
+                },
+                "type": "array"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Days",
+            "description": "One for each meal. Without them, the site chooses."
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "slugs",
+          "cooked_on",
+          "people"
+        ],
+        "title": "NewBatch",
+        "description": "One to three dishes cooked on one day, for several meals. The dishes take turns."
       },
       "NewBooking": {
         "properties": {
@@ -20001,6 +20628,16 @@
         ],
         "title": "WeatherPlate",
         "description": "What people cook under the same sky, the closest countries first."
+      },
+      "Who": {
+        "type": "string",
+        "enum": [
+          "child",
+          "together",
+          "adult"
+        ],
+        "title": "Who",
+        "description": "Who does it. Even alone at it, a child always has an adult in the room."
       },
       "WorldPast": {
         "properties": {

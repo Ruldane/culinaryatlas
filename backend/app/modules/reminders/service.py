@@ -4,9 +4,10 @@ from collections.abc import Iterator, Sequence
 from datetime import date, datetime, timedelta
 from uuid import UUID
 
-from sqlalchemy import select
+from sqlalchemy import ColumnElement, and_, or_, select
 from sqlalchemy.orm import Session, selectinload
 
+from app.modules.batches.rules import Kept
 from app.modules.catalog.foods import FoodGroup, read_foods
 from app.modules.catalog.matching import Kitchen
 from app.modules.catalog.models import Recipe, RecipeVersion
@@ -17,7 +18,7 @@ from app.modules.notifications.models import Kind
 from app.modules.notifications.service import notify
 from app.modules.planning import plan
 from app.modules.planning.models import MealPlanEntry
-from app.modules.planning.schemas import Period
+from app.modules.planning.schemas import Meal, Period
 from app.modules.reminders.rules import Early, EarlyKind, read_line, read_step
 from app.modules.reminders.schemas import Reminder
 
@@ -37,25 +38,39 @@ Found = tuple[int | None, Early]
 
 def list_reminders(db: Session, user_id: UUID, day: date) -> list[Reminder]:
     """Return what the meals of the next days ask for, in the order of the days."""
-    planned = plan.read_plan(db, user_id, Period(start=day, end=day + AHEAD))
+    period = Period(start=day, end=day + AHEAD)
     frozen = [item.name for item in pantry.list_items(db, user_id) if item.frozen]
-    found = [
-        Reminder(
-            due=entry.day - timedelta(days=early.days),
-            kind=early.kind,
-            must=early.must,
-            late=entry.day - timedelta(days=early.days) < day,
-            text=early.text,
-            step=step,
-            meal=plan.describe(entry, slug, version),
-        )
-        for entry, slug, version in planned
-        if version
-        for step, early in read_recipe(version, frozen)
-    ]
+    found = []
+    seen = set()
+    for entry, slug, version in plan.read_plan(db, user_id, period, by_cooking=True):
+        # Several meals, one cooking: the beans are soaked once.
+        cooking = (entry.batch_id or entry.id, entry.recipe_id)
+        if version is None or cooking in seen:
+            continue
+        seen.add(cooking)
+        cooked_on = entry.cooked_on or entry.day
+        meal = plan.describe(entry, slug, version).model_copy(update={"day": cooked_on})
+        found += [_remind(early, step, meal, day) for step, early in read_recipe(version, frozen)]
+    for entry, slug, version in plan.read_plan(db, user_id, period):
+        if version and entry.kept == Kept.FREEZER:
+            thaw = Early(EarlyKind.THAW, 1, must=True, text=version.title)
+            found.append(_remind(thaw, None, plan.describe(entry, slug, version), day))
     # What is only better, and too late, is no use to anyone.
     useful = [one for one in found if one.must or not one.late]
     return sorted(useful, key=lambda one: (one.due, not one.must))
+
+
+def _remind(early: Early, step: int | None, meal: Meal, day: date) -> Reminder:
+    due = meal.day - timedelta(days=early.days)
+    return Reminder(
+        due=due,
+        kind=early.kind,
+        must=early.must,
+        late=due < day,
+        text=early.text,
+        step=step,
+        meal=meal,
+    )
 
 
 def read_recipe(version: RecipeVersion, frozen: Sequence[str]) -> Iterator[Found]:
@@ -77,6 +92,15 @@ def read_recipe(version: RecipeVersion, frozen: Sequence[str]) -> Iterator[Found
             yield None, early
 
 
+def _is_soon(day: date) -> ColumnElement[bool]:
+    """Choose the meals to cook soon, and the portions that leave the freezer tonight."""
+    tomorrow = day + timedelta(days=1)
+    return or_(
+        MealPlanEntry.kept.is_(None) & MealPlanEntry.day.between(tomorrow, day + SOONEST),
+        and_(MealPlanEntry.kept == Kept.FREEZER, MealPlanEntry.day == tomorrow),
+    )
+
+
 def tell_people(db: Session, now: datetime) -> None:
     """Add a line to the news of each home on the evening before. Each meal once."""
     if now.hour < EVENING:
@@ -87,7 +111,7 @@ def tell_people(db: Session, now: datetime) -> None:
         .join(Recipe, (Recipe.id == MealPlanEntry.recipe_id) & is_public())
         .join(RecipeVersion, RecipeVersion.id == Recipe.published_version_id)
         .where(
-            MealPlanEntry.day.between(day + timedelta(days=1), day + SOONEST),
+            _is_soon(day),
             MealPlanEntry.reminded_at.is_(None),
         )
         .options(selectinload(RecipeVersion.steps), selectinload(RecipeVersion.ingredients))
@@ -95,7 +119,7 @@ def tell_people(db: Session, now: datetime) -> None:
     )
     for entry, version in rows.all():
         frozen = [item.name for item in pantry.list_items(db, entry.user_id) if item.frozen]
-        if not any(
+        if entry.kept is None and not any(
             early.must and entry.day - timedelta(days=early.days) <= day
             for _, early in read_recipe(version, frozen)
         ):

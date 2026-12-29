@@ -59,12 +59,20 @@ test('a tick without network stays, waits, and is told when the network is back'
   expect(screen.getByRole('checkbox', { name: 'flour' })).toBeChecked();
   expect(screen.queryByRole('alert')).not.toBeInTheDocument();
 
-  reachable = true;
+  // The network says that it is back a moment before the site answers.
   network(true);
-
   await waitFor(() => {
-    expect(told).toEqual([['i1', { bought: true }]]);
+    expect(screen.queryByRole('link', { name: /No network/ })).not.toBeInTheDocument();
   });
+  expect(told).toEqual([]);
+  reachable = true;
+
+  await waitFor(
+    () => {
+      expect(told).toEqual([['i1', { bought: true }]]);
+    },
+    { timeout: 4000 },
+  );
   await waitFor(() => {
     expect(screen.queryByText(/Ticks that wait/)).not.toBeInTheDocument();
   });

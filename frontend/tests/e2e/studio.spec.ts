@@ -1,6 +1,7 @@
 import AxeBuilder from '@axe-core/playwright';
 import { expect, type Page, test } from '@playwright/test';
 
+import { expectToFit } from './fits';
 import { invite, join, newHandle } from './people';
 
 /** Draw a real photo in the browser, so that no picture has to be kept in the repository. */
@@ -111,7 +112,7 @@ test('the editor fits a narrow screen, and warns before unsaved words are lost',
   await page.goto('/studio');
   await page.getByRole('button', { name: 'Write a recipe' }).click();
   await page.getByLabel('Name of the dish').fill('Soup');
-  expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBe(320);
+  await expectToFit(page);
 
   await page.getByRole('link', { name: 'Atlas', exact: true }).click();
   await page.getByRole('button', { name: 'Stay here' }).click();
