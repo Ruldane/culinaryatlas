@@ -41,5 +41,8 @@ class RecipeSource(Protocol):
     def find_photo(self, name: str) -> PhotoFile | None:
         """Return the address and the credits of a photo."""
 
+    def find_article_photo(self, article: str) -> str | None:
+        """Return the name of the free photo that illustrates an article, if it has one."""
+
     def download(self, photo: PhotoFile) -> bytes:
         """Return the file of a photo."""

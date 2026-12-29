@@ -24,6 +24,7 @@ from app.modules.accounts.invitations import create_invitation
 from app.modules.accounts.models import Role, User
 from app.modules.catalog.samples import load_samples
 from app.modules.catalog.search_index import ask_for_vectors, index_recipes
+from app.modules.imports.classics import request_classics, request_sample_photos
 from app.modules.imports.service import request_imports
 from app.modules.operations.files import read_archive, write_archive
 from app.modules.operations.status import read_status
@@ -97,6 +98,19 @@ def import_recipes(settings: Settings, options: Namespace) -> None:
     with _change(settings) as db:
         request_imports(db, options.pages, options.country, admin_id=None)
     print("The worker reads them now. The recipes wait for an administrator.")
+
+
+def load_classics(settings: Settings, options: Namespace) -> None:
+    """Ask the worker for the classics of some countries, or of all."""
+    with _change(settings) as db:
+        count = request_classics(db, options.countries)
+    print(f"The worker prepares {count} recipes and the free pages. They wait for your approval.")
+
+
+def find_sample_photos(settings: Settings, _: Namespace) -> None:
+    """Ask the worker for the photos of the sample recipes."""
+    with _change(settings) as db:
+        print(f"The worker looks for {request_sample_photos(db)} photos")
 
 
 def reset_second_factor(settings: Settings, options: Namespace) -> None:

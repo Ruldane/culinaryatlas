@@ -138,3 +138,32 @@ def test_two_recipes_with_the_same_title_have_different_addresses(
     slugs = {item["slug"] for item in browser.get("/recipes").json()["items"]}
     assert len(slugs) == 2
     assert "lentils-of-the-week" in slugs
+
+
+def test_the_queue_is_read_by_country_and_approved_together(
+    join: Join, browser: Browser, write: Write
+) -> None:
+    ada, chief = join("ada"), join("chief", Role.ADMINISTRATOR)
+    drafts = [
+        write(ada, title="Couscous", countries=["MA"]),
+        write(ada, title="Harira", countries=["MA", "FR"]),
+        write(ada, title="Lentils"),
+    ]
+    for draft in drafts:
+        submit(ada, draft)
+
+    queue = chief.get("/admin/reviews", params={"country": "MA"}).json()
+
+    assert [item["title"] for item in queue["items"]] == ["Couscous", "Harira"]
+    assert queue["total"] == 3
+    assert [(one["code"], one["count"]) for one in queue["countries"]] == [("FR", 2), ("MA", 2)]
+    assert queue["items"][1]["card"]["countries"][0]["code"] == "MA"
+
+    # The cook takes one back after the administrator has seen it.
+    ada.post(f"/studio/recipes/{drafts[1]['id']}/withdraw")
+    seen = [{"id": item["id"], "version_id": item["version_id"]} for item in queue["items"]]
+    answer = chief.post("/admin/reviews/approve", {"recipes": seen})
+
+    assert answer.json() == {"approved": 1, "left": [drafts[1]["id"]]}
+    assert [one["title"] for one in browser.get("/recipes").json()["items"]] == ["Couscous"]
+    assert ada.post("/admin/reviews/approve", {"recipes": seen}).status_code == 403

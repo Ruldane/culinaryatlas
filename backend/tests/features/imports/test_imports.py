@@ -225,7 +225,7 @@ def test_a_second_worker_leaves_the_pages_to_the_first(
     mailbox.library.pages[PAGE] = SOUP
     ask(chief)
 
-    db.execute(text("SELECT pg_advisory_xact_lock(:key)"), {"key": work._LOCK})
+    db.execute(text("SELECT pg_advisory_xact_lock(:key)"), {"key": work.LOCK})
     mailbox.deliver()
 
     assert first(chief)["status"] == "waiting"

@@ -16,16 +16,12 @@ from app.infrastructure.storage import FileStore
 from app.modules.catalog.models import Origin
 from app.modules.imports.cookbook import read_page
 from app.modules.imports.models import ImportItem, ImportStatus
-from app.modules.imports.rights import (
-    TEXT_LICENSE,
-    TEXT_LICENSE_URL,
-    check_text_license,
-    read_photo_credits,
-)
+from app.modules.imports.photos import PhotoFinder
+from app.modules.imports.rights import TEXT_LICENSE, TEXT_LICENSE_URL, check_text_license
 from app.modules.imports.service import RUN
 from app.modules.imports.source import RecipeSource, SourcePage, SourceUnavailableError
 from app.modules.imports.wikitext import PageRefusedError
-from app.modules.media.service import MediaWork, is_ready, receive
+from app.modules.media.service import MediaWork
 from app.modules.outbox.service import Handler, enqueue
 from app.modules.studio.content import DraftContent, DraftPhoto, complete
 from app.modules.studio.service import create_draft, submit
@@ -35,7 +31,7 @@ logger = logging.getLogger(__name__)
 # One run must end well before the time limit of the worker. The next one goes on.
 LONGEST_RUN_SECONDS = 60.0
 # Any number, the same for every worker.
-_LOCK = 7_260_814
+LOCK = 7_260_814
 _CHANGES = (
     "Rearranged for this site: quantities separated from the ingredients, repeated measures "
     "left out. Notes and variations are on the original page."
@@ -49,9 +45,8 @@ class ImportWork:
         self, factory: SessionFactory, store: FileStore, source: RecipeSource, media: MediaWork
     ) -> None:
         self._factory = factory
-        self._store = store
         self._source = source
-        self._media = media
+        self._photos = PhotoFinder(factory, store, source, media)
 
     def handlers(self) -> dict[str, Handler]:
         """Return the work by kind."""
@@ -60,7 +55,7 @@ class ImportWork:
     def _run(self, _payload: dict[str, Any]) -> None:
         with self._factory() as guard:
             # Two workers would send two requests at the same time to the site.
-            if not guard.scalar(text("SELECT pg_try_advisory_xact_lock(:key)"), {"key": _LOCK}):
+            if not guard.scalar(text("SELECT pg_try_advisory_xact_lock(:key)"), {"key": LOCK}):
                 return
             end = monotonic() + LONGEST_RUN_SECONDS
             while (item := self._next()) is not None:
@@ -112,7 +107,7 @@ class ImportWork:
         self._refuse_duplicate(item.id, content_hash)
         content = read.content
         if read.photo_name:
-            content = content.model_copy(update={"photo": self._fetch_photo(read.photo_name, page)})
+            content = content.model_copy(update={"photo": self._find_photo(read.photo_name, page)})
         with self._factory.begin() as db:
             draft = create_draft(db, None, content, origin=Origin.IMPORTED, source=source)
             submit(db, draft)
@@ -129,23 +124,8 @@ class ImportWork:
             if db.scalar(same):
                 raise PageRefusedError("duplicate")
 
-    def _fetch_photo(self, name: str, page: SourcePage) -> DraftPhoto | None:
-        """Return the photo when its license allows it. A recipe without a photo is still good."""
-        photo = self._source.find_photo(name)
-        credits = read_photo_credits(photo) if photo else None
-        if photo is None or credits is None:
-            return None
-        try:
-            with self._factory.begin() as db:
-                media_id = receive(db, self._store, self._source.download(photo), None).id
-        except ApiError:
-            return None
-        self._media.prepare(media_id)
-        with self._factory() as db:
-            if not is_ready(db, media_id):
-                return None
-        title = page.title.removeprefix("Cookbook:")
-        return DraftPhoto(media_id=media_id, alt_text=title, rights="licensed", **credits)
+    def _find_photo(self, name: str, page: SourcePage) -> DraftPhoto | None:
+        return self._photos.fetch(name, page.title.removeprefix("Cookbook:"))
 
 
 def _write_credits(page: SourcePage) -> dict[str, Any]:

@@ -38,6 +38,7 @@ class FakeLibrary:
 
     def __init__(self) -> None:
         self.pages: dict[str, str] = {}
+        self.articles: dict[str, str] = {}
         self.license_url = LICENSE
         self.photo_license_url = "https://creativecommons.org/licenses/by/2.0"
         self.photo = picture(size=(1200, 800))
@@ -57,6 +58,11 @@ class FakeLibrary:
         page = f"https://commons.wikimedia.org/wiki/File:{name.replace(' ', '_')}"
         author = '<a href="//example.org">Ana &amp; Co</a>'
         return PhotoFile("https://x", page, author, "CC BY 2.0", self.photo_license_url)
+
+    def find_article_photo(self, article: str) -> str | None:
+        if self.broken:
+            raise SourceUnavailableError("down")
+        return self.articles.get(article)
 
     def download(self, photo: PhotoFile) -> bytes:
         return self.photo

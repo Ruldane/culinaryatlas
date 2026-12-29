@@ -1,13 +1,14 @@
 """Decide which recipes readers see. Every decision leaves a trace."""
 
+from collections.abc import Sequence
 from uuid import UUID
 
-from sqlalchemy import select
-from sqlalchemy.orm import Session
+from sqlalchemy import func, select
+from sqlalchemy.orm import Session, selectinload
 
 from app.core.errors import ApiError
 from app.modules.accounts.models import User
-from app.modules.catalog.models import Recipe, RecipeVersion
+from app.modules.catalog.models import Country, Recipe, RecipeCountry, RecipeVersion
 from app.modules.catalog.publication import publish, restore, retract
 from app.modules.notifications.models import Kind
 from app.modules.notifications.service import notify
@@ -15,15 +16,32 @@ from app.modules.studio.models import Decision, DraftStatus, RecipeDraft, Recipe
 from app.modules.studio.service import release
 
 
-def list_waiting(db: Session) -> list[tuple[RecipeDraft, RecipeVersion]]:
+def list_waiting(db: Session, country: str | None) -> list[tuple[RecipeDraft, RecipeVersion]]:
     """Return the recipes that wait, the oldest first."""
     query = (
         select(RecipeDraft, RecipeVersion)
         .join(RecipeVersion, RecipeVersion.id == RecipeDraft.submitted_version_id)
-        .order_by(RecipeDraft.updated_at)
+        .options(selectinload(RecipeVersion.countries), selectinload(RecipeVersion.photo))
+        .order_by(RecipeDraft.updated_at, RecipeDraft.recipe_id)
         .limit(200)
     )
+    if country:
+        query = query.where(RecipeVersion.countries.any(Country.code == country))
     return [(draft, version) for draft, version in db.execute(query)]
+
+
+def count_waiting(db: Session) -> tuple[int, list[tuple[str, str, int]]]:
+    """Return how many recipes wait, and how many for each country."""
+    waits = RecipeDraft.submitted_version_id.is_not(None)
+    total = db.scalar(select(func.count()).select_from(RecipeDraft).where(waits)) or 0
+    rows = db.execute(
+        select(Country.code, Country.name, func.count())
+        .join(RecipeCountry, RecipeCountry.country_code == Country.code)
+        .join(RecipeDraft, RecipeDraft.submitted_version_id == RecipeCountry.version_id)
+        .group_by(Country.code, Country.name)
+        .order_by(Country.name)
+    )
+    return total, [(code, name, count) for code, name, count in rows]
 
 
 def list_hidden(db: Session) -> list[tuple[Recipe, RecipeVersion]]:
@@ -79,6 +97,17 @@ def approve(db: Session, admin: User, recipe_id: UUID, version_id: UUID) -> Reci
     _record(db, admin, recipe_id, version.title, Decision.APPROVED, None)
     _tell(db, draft.recipe, Kind.APPROVED)
     return draft.recipe
+
+
+def approve_many(db: Session, admin: User, seen: Sequence[tuple[UUID, UUID]]) -> list[UUID]:
+    """Publish the versions that the administrator has seen. Return those that were left."""
+    left = []
+    for recipe_id, version_id in seen:
+        try:
+            approve(db, admin, recipe_id, version_id)
+        except ApiError:
+            left.append(recipe_id)
+    return left
 
 
 def send_back(db: Session, admin: User, recipe_id: UUID, version_id: UUID, note: str) -> None:

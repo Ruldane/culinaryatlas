@@ -17,6 +17,8 @@ from app.core.config import Settings
 from app.infrastructure.embeddings import FakeEmbedder
 from app.infrastructure.storage import FileStore
 from app.modules.accounts.emails import AccountEmails
+from app.modules.imports.classics import ClassicsWork
+from app.modules.imports.photos import PhotoFinder
 from app.modules.imports.work import ImportWork
 from app.modules.media.service import MediaWork
 from app.modules.outbox.service import process_outbox
@@ -38,9 +40,14 @@ class Mailbox:
         media = MediaWork(factory, store)
         self.library = FakeLibrary()
         imports = ImportWork(factory, store, self.library, media)
+        classics = ClassicsWork(factory, PhotoFinder(factory, store, self.library, media))
         vectors = EmbeddingWork(factory, FakeEmbedder())
         self._handlers = (
-            emails.handlers() | media.handlers() | imports.handlers() | vectors.handlers()
+            emails.handlers()
+            | media.handlers()
+            | imports.handlers()
+            | classics.handlers()
+            | vectors.handlers()
         )
 
     def _send(self, message: EmailMessage) -> None:

@@ -21,6 +21,8 @@ from app.infrastructure.storage import FileStore
 from app.infrastructure.wikimedia import Wikimedia
 from app.modules.accounts.emails import AccountEmails
 from app.modules.accounts.service import purge_expired
+from app.modules.imports.classics import ClassicsWork
+from app.modules.imports.photos import PhotoFinder
 from app.modules.imports.work import ImportWork
 from app.modules.media.service import MediaWork, purge_unused
 from app.modules.outbox.service import process_outbox
@@ -50,7 +52,9 @@ def register_tasks(celery: Celery, settings: Settings) -> None:
             emails = AccountEmails(settings.app_base_url, factory, create_mailer(settings))
             store = FileStore(settings)
             media = MediaWork(factory, store)
-            imports = ImportWork(factory, store, Wikimedia(), media)
+            library = Wikimedia()
+            imports = ImportWork(factory, store, library, media)
+            classics = ClassicsWork(factory, PhotoFinder(factory, store, library, media))
             embedder = create_embedder(settings)
             vectors = EmbeddingWork(factory, embedder)
             model, budget = create_model(settings), settings.ai_daily_budget
@@ -60,7 +64,7 @@ def register_tasks(celery: Celery, settings: Settings) -> None:
             kitchen = KitchenWork(factory, store, meter)
             translations = TranslationWork(factory, meter)
             models = (assistant, photos, kitchen, translations)
-            workers = (emails, media, imports, vectors, *models)
+            workers = (emails, media, imports, classics, vectors, *models)
             process_outbox(factory, {k: do for w in workers for k, do in w.handlers().items()})
 
     @celery.task(name=PURGE_ACCOUNTS, shared=False, ignore_result=True)

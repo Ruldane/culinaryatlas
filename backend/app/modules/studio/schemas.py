@@ -6,7 +6,7 @@ from uuid import UUID
 
 from pydantic import BaseModel, Field, StringConstraints
 
-from app.modules.catalog.schemas import AuthorName, RecipeDetail
+from app.modules.catalog.schemas import AuthorName, RecipeDetail, RecipeSummary
 from app.modules.studio.content import DraftContent
 
 Status = Literal["editing", "submitted", "returned", "published"]
@@ -69,12 +69,23 @@ class WaitingRecipe(BaseModel):
     author: AuthorName | None
     first_time: bool = Field(description="Readers have never seen this recipe.")
     submitted_at: datetime
+    card: RecipeSummary = Field(description="The recipe as a list would show it.")
+
+
+class WaitingCountry(BaseModel):
+    """How many recipes of a country wait."""
+
+    code: str
+    name: str
+    count: int
 
 
 class WaitingList(BaseModel):
     """Recipes that wait for a decision, the oldest first."""
 
     items: list[WaitingRecipe]
+    total: int = Field(description="All that wait, with or without this country.")
+    countries: list[WaitingCountry]
 
 
 class HiddenRecipe(BaseModel):
@@ -101,6 +112,25 @@ class Approval(BaseModel):
     """The version that the administrator has read."""
 
     version_id: UUID
+
+
+class SeenRecipe(Approval):
+    """One recipe that the administrator has seen."""
+
+    id: UUID
+
+
+class ManyApprovals(BaseModel):
+    """Every recipe is named: nothing that arrived since is approved with them."""
+
+    recipes: Annotated[list[SeenRecipe], Field(min_length=1, max_length=200)]
+
+
+class ManyApproved(BaseModel):
+    """What was published. The others changed or left the queue in between."""
+
+    approved: int
+    left: list[UUID]
 
 
 class Return(Approval):

@@ -16,7 +16,10 @@ from urllib.parse import urlencode, urlsplit
 from app.modules.imports.source import PhotoFile, SourcePage, SourceUnavailableError
 
 API = "https://en.wikibooks.org/w/api.php"
-HOSTS = frozenset({"en.wikibooks.org", "upload.wikimedia.org", "thumb.wikimedia.org"})
+ARTICLES_API = "https://en.wikipedia.org/w/api.php"
+HOSTS = frozenset(
+    {"en.wikibooks.org", "en.wikipedia.org", "upload.wikimedia.org", "thumb.wikimedia.org"}
+)
 USER_AGENT = "recipe-import/0.1"
 TIMEOUT_SECONDS = 20
 PAUSE_SECONDS = 1.5
@@ -24,6 +27,8 @@ LONGEST_WAIT_SECONDS = 60
 # How long the import stops when the site says "slow down" without saying for how long.
 USUAL_PAUSE_SECONDS = 600
 LONGEST_PAUSE_SECONDS = 86_400
+# A drawing, a map or a video is not the photo of a dish.
+PHOTO_NAMES = (".jpg", ".jpeg", ".png", ".webp")
 MAX_PAGE_BYTES = 2 * 1024 * 1024
 MAX_PHOTO_BYTES = 10 * 1024 * 1024
 # One of the widths that the photo server prepares for everyone.
@@ -99,13 +104,23 @@ class Wikimedia:
             license_url=credits.get("LicenseUrl", ""),
         )
 
+    def find_article_photo(self, article: str) -> str | None:
+        """Return the name of the free photo that illustrates an article, if it has one."""
+        answer = self._ask(
+            ARTICLES_API,
+            titles=article, redirects="1", prop="pageimages", piprop="name", pilicense="free",
+        )  # fmt: skip
+        (page,) = answer["pages"]
+        name = str(page.get("pageimage", ""))
+        return name if name.lower().endswith(PHOTO_NAMES) else None
+
     def download(self, photo: PhotoFile) -> bytes:
         """Return the file of a photo."""
         return self._get(photo.url, MAX_PHOTO_BYTES)
 
-    def _ask(self, **query: str) -> dict[str, Any]:
+    def _ask(self, api: str = API, /, **query: str) -> dict[str, Any]:
         shared = {"action": "query", "format": "json", "formatversion": "2"}
-        content = self._get(f"{API}?{urlencode(query | shared)}", MAX_PAGE_BYTES)
+        content = self._get(f"{api}?{urlencode(query | shared)}", MAX_PAGE_BYTES)
         answer = json.loads(content)
         if "query" not in answer:
             raise SourceUnavailableError("the site gave no answer")

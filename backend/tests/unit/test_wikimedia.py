@@ -138,3 +138,22 @@ def test_a_file_that_is_too_long_is_refused() -> None:
 
     with pytest.raises(SourceUnavailableError):
         site.client().download(photo("https://upload.wikimedia.org/a.jpg"))
+
+
+@pytest.mark.parametrize(
+    ("page", "name"),
+    [
+        ({"title": "Ndole", "pageimage": "Ndole_plate.JPG"}, "Ndole_plate.JPG"),
+        ({"title": "Ndole", "pageimage": "Map_of_Cameroon.svg"}, None),
+        ({"title": "Ndole"}, None),
+        ({"title": "Nothing", "missing": True}, None),
+    ],
+)
+def test_the_photo_of_an_article_is_a_free_photo(page: dict[str, object], name: str | None) -> None:
+    site = Site(json.dumps({"query": {"pages": [page]}}).encode())
+
+    assert site.client().find_article_photo("Ndole") == name
+
+    (request,) = site.asked
+    assert request.full_url.startswith("https://en.wikipedia.org/w/api.php?")
+    assert "pilicense=free" in request.full_url
