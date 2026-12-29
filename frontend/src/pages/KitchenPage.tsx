@@ -1,11 +1,9 @@
-import { useState } from 'react';
-
 import { PageTitle } from '@/components/ui/PageTitle';
 import { RequireUser } from '@/features/accounts/RequireUser';
-import { type Room, Rooms, type View } from '@/features/kitchen/Rooms';
+import { type Room, Rooms } from '@/features/kitchen/Rooms';
+import { useView, ViewChoice } from '@/features/kitchen/ViewChoice';
 import { WONDERS } from '@/features/kitchen/wonders';
 import { t } from '@/i18n';
-import { readStored, store } from '@/lib/stored';
 
 import styles from './KitchenPage.module.css';
 
@@ -59,12 +57,8 @@ const OFFICE = [
   ['/admin/status', t('kitchen.status'), t('kitchen.status.text'), 'oil'],
 ] as const satisfies readonly Room[];
 
-const VIEWS = ['pictures', 'list'] as const satisfies readonly View[];
-
 export function KitchenPage() {
-  const [view, setView] = useState<View>(
-    readStored('kitchen-view') === 'list' ? 'list' : 'pictures',
-  );
+  const [view, setView] = useView();
   return (
     <RequireUser>
       {(user) => (
@@ -72,21 +66,7 @@ export function KitchenPage() {
           <PageTitle>{t('kitchen.title')}</PageTitle>
           <header>
             <h1>{t('kitchen.title')}</h1>
-            <div role="group" aria-label={t('kitchen.view')} className={styles.views}>
-              {VIEWS.map((name) => (
-                <button
-                  key={name}
-                  type="button"
-                  aria-pressed={view === name}
-                  onClick={() => {
-                    setView(name);
-                    store('kitchen-view', name);
-                  }}
-                >
-                  {t(`kitchen.view.${name}`)}
-                </button>
-              ))}
-            </div>
+            <ViewChoice view={view} onChoose={setView} />
           </header>
           <div className={view === 'list' ? styles.list : styles.pictures}>
             {GROUPS.map(({ name, rooms }) => (

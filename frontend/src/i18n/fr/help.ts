@@ -2,6 +2,8 @@ import type { help as en } from '../en/help';
 
 export const help: Record<keyof typeof en, string> = {
   'help.title': 'Comment ça marche',
+  'help.door': 'Comment ça marche : {name}',
+  'help.understood': 'J’ai compris',
   'help.does': 'Ce que ça fait',
   'help.asks': 'Ce que vous donnez',
   'help.gives': 'Ce que vous obtenez à la fin',

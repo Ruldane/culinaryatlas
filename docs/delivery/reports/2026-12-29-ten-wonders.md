@@ -14,6 +14,8 @@ Date: 2026-12-29. It follows the [report on My kitchen](2026-12-29-kitchen.md). 
 - Two pages used a color that did not exist and showed black. A test now checks every color name.
 - On the weather page and the time machine, a choice could jump back for an instant on a busy computer. It now stays where it was put.
 - Nine of the ten wonders stood at the bottom of My kitchen, among people and tastes, and no menu led to them. The owner could not find them. They now stand together, first in My kitchen, on the home page and under Wonders in the menu.
+- The page of the wonders had one view and no explanation. It now has pictures or a list, the same choice as My kitchen. A question mark on each door says what the tool does, asks and gives, and the page of a wonder opens with that text until the person presses Got it. This lives in the browser only, so the MCP server does not change.
+- The help could open alone when a page slid under a mouse at rest. It now waits for the mouse to move.
 
 ## Limits
 

@@ -1,12 +1,7 @@
-.pictures :is(h1, h2),
+.pictures h2,
 .list h2 {
   margin: 0 0 var(--space-3);
   font-size: var(--text-lead);
-}
-
-.pictures h1 {
-  margin-block-end: var(--space-5);
-  font-size: var(--text-title);
 }
 
 .rooms {
@@ -55,7 +50,7 @@
 
 .pictures .rooms li {
   display: grid;
-  grid-template-columns: 3.5rem 1fr;
+  grid-template-columns: 3.5rem 1fr auto;
   align-content: center;
   align-items: center;
   column-gap: var(--space-3);
@@ -87,6 +82,10 @@
   transform: translateY(-0.3rem) rotate(-10deg) scale(1.15);
 }
 
+.pictures .rooms li > div {
+  grid-area: 1 / 3 / span 2;
+}
+
 /* The same doors as the lines of a menu: all of them at a glance. */
 .list .rooms li {
   display: flex;
@@ -95,6 +94,10 @@
   min-block-size: 3rem;
   padding-inline: var(--space-2);
   border-block-start: 1px solid var(--color-control-border);
+}
+
+.list .rooms li > div {
+  margin-inline-start: auto;
 }
 
 .list .drawing {

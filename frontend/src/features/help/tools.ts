@@ -30,3 +30,22 @@ export const TOOLS = {
 } as const;
 
 export type Tool = keyof typeof TOOLS;
+
+/** The little wonders: unusual enough to explain themselves the first time. */
+const WONDERS: readonly Tool[] = [
+  ...(['dinners', 'postcards', 'time', 'memories', 'journey'] as const),
+  ...(['duels', 'weather', 'suppers', 'ghosts', 'capsules'] as const),
+];
+
+export function isWonder(tool: Tool): boolean {
+  return WONDERS.includes(tool);
+}
+
+const BY_PATH = new Map(
+  (Object.entries(TOOLS) as [Tool, string][]).map(([tool, path]) => [path, tool]),
+);
+
+/** The tool behind a door, if it has something to explain. */
+export function toolAt(path: string): Tool | undefined {
+  return BY_PATH.get(path);
+}

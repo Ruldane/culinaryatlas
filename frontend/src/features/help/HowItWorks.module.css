@@ -5,14 +5,14 @@
   max-inline-size: 100%;
 }
 
-.help button {
+.help [aria-expanded] {
   display: inline-flex;
   align-items: center;
   gap: var(--space-2);
   padding-inline: var(--space-2) var(--space-3);
 }
 
-.help button span {
+.help [aria-expanded] span {
   display: grid;
   place-items: center;
   inline-size: 1.75rem;
@@ -58,4 +58,52 @@
     z-index: 5;
     inline-size: 26rem;
   }
+}
+
+/* The first time, it takes its own place: nothing of the page is hidden under it. */
+.greeting .panel {
+  position: static;
+  inline-size: auto;
+  max-inline-size: 26rem;
+}
+
+.greeting .panel > button {
+  margin-block-start: var(--space-3);
+}
+
+/* On a door: a round button above the link, and a panel just below the door. */
+.door {
+  position: static;
+  margin: 0;
+}
+
+.door [aria-expanded] {
+  position: relative;
+  z-index: 1;
+  justify-content: center;
+  inline-size: 2.75rem;
+  min-block-size: 2.75rem;
+  padding: 0;
+  border-color: transparent;
+  border-radius: 50%;
+}
+
+.door [aria-expanded] span {
+  border: 2px solid var(--color-ink);
+}
+
+/* From the button down to the panel: the mouse can go there without closing it. */
+.door [aria-expanded='true']::after {
+  content: '';
+  position: absolute;
+  inset: 100% 0 auto;
+  block-size: 5rem;
+}
+
+.door .panel {
+  position: absolute;
+  inset: 100% 0 auto auto;
+  z-index: 5;
+  inline-size: min(100%, 26rem);
+  padding: 0;
 }

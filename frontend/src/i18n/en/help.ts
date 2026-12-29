@@ -1,5 +1,7 @@
 export const help = {
   'help.title': 'How it works',
+  'help.door': 'How it works: {name}',
+  'help.understood': 'Got it',
   'help.does': 'What it does',
   'help.asks': 'What you give',
   'help.gives': 'What you get in the end',

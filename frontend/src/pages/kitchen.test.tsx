@@ -71,3 +71,39 @@ test('the wonders come first in the kitchen, and the menu leads to them', async 
   const menu = screen.getByRole('navigation', { name: 'Main' });
   expect(within(menu).getByRole('link', { name: 'Wonders' })).toHaveAttribute('href', '/wonders');
 });
+
+test('the wonders become a list too, with the same choice as the kitchen', async () => {
+  const { unmount } = renderApp('/wonders');
+  const text = 'Two kitchens, one dish, one clock.';
+  expect(await screen.findByText(text)).toBeInTheDocument();
+
+  await userEvent.click(screen.getByRole('button', { name: 'List' }));
+
+  expect(screen.queryByText(text)).not.toBeInTheDocument();
+  expect(screen.getByRole('link', { name: 'The capsule' })).toBeInTheDocument();
+  unmount();
+  signedInAs(ada);
+  renderApp('/kitchen');
+  const list = await screen.findByRole('button', { name: 'List' });
+  expect(list).toHaveAttribute('aria-pressed', 'true');
+});
+
+test.each(['Pictures', 'List'])('each wonder explains itself on its door, as %s', async (view) => {
+  renderApp('/wonders');
+  await userEvent.click(await screen.findByRole('button', { name: view }));
+  expect(screen.getAllByRole('button', { name: /^How it works: / })).toHaveLength(10);
+
+  await userEvent.click(screen.getByRole('button', { name: 'How it works: The ghost recipe' }));
+
+  expect(screen.getByText('It hides the name of a recipe, and you find it.')).toBeInTheDocument();
+  expect(screen.getByRole('heading', { name: 'Little wonders' })).toBeInTheDocument();
+});
+
+test('the tools of the kitchen explain themselves on their doors', async () => {
+  signedInAs({ ...ada, role: 'administrator' });
+  renderApp('/kitchen');
+
+  const office = await screen.findByRole('region', { name: 'Administration' });
+  expect(within(office).queryByRole('button')).not.toBeInTheDocument();
+  expect(screen.getAllByRole('button', { name: /^How it works: / })).toHaveLength(27);
+});
