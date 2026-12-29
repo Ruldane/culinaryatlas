@@ -9,6 +9,7 @@ from app.modules.catalog import models as catalog
 from app.modules.community import models as community
 from app.modules.household import models as household
 from app.modules.imports import models as imports
+from app.modules.journal import models as journal
 from app.modules.library import models as library
 from app.modules.media import models as media
 from app.modules.messaging import models as messaging
@@ -26,6 +27,7 @@ __all__ = [
     "community",
     "household",
     "imports",
+    "journal",
     "library",
     "media",
     "messaging",

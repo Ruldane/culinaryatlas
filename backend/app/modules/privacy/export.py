@@ -12,6 +12,7 @@ from app.modules.accounts.models import ApiToken, Profile, User, UserSession
 from app.modules.catalog.models import Recipe, RecipeIngredient, RecipeStep, RecipeVersion
 from app.modules.community.models import Block, Comment, CommunitySettings, Follow, Reaction
 from app.modules.household.models import PantryItem, UserPreferences
+from app.modules.journal.models import CookedMeal
 from app.modules.library.models import Collection, CollectionItem, Favorite
 from app.modules.media.models import MediaAsset
 from app.modules.messaging.models import Conversation, Message
@@ -88,6 +89,15 @@ def _kitchen(user_id: UUID) -> dict[str, Query]:
         "meals": select(MealPlanEntry.day, MealPlanEntry.slot, MealPlanEntry.servings, Recipe.slug)
         .join(Recipe, Recipe.id == MealPlanEntry.recipe_id)
         .where(MealPlanEntry.user_id == user_id),
+        "cooking_journal": select(
+            CookedMeal.title,
+            CookedMeal.countries,
+            CookedMeal.cooked_on,
+            CookedMeal.rating,
+            CookedMeal.note,
+            CookedMeal.next_time,
+            CookedMeal.created_at,
+        ).where(CookedMeal.user_id == user_id),
         "shopping_lists": _all_of(ShoppingList, ShoppingList.user_id == user_id),
         "shopping_items": _all_of(ShoppingItem, ShoppingItem.list_id.in_(lists)),
         "assistant_conversations": _all_of(AssistantThread, AssistantThread.user_id == user_id),
