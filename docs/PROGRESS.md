@@ -68,6 +68,7 @@ For each feature, check only after implementation, required tests, docs and acce
 
 ## Latest evidence
 
+- 2026-12-29, F52 to F57: the 15 steps of `scripts/check.py` passed, all browser journeys on desktop and phone included. `scripts/check_security.py` then found two invented links in a test of F48; they are named in `.gitleaksignore`. Reading a receipt was never tried with the real model.
 - 2026-12-29, F48 to F51: 14 of the 15 steps of `scripts/check.py` passed. In the last one, 179 browser tests of 180 passed: the vote journey chose the recipe of another test, whose author closed the account meanwhile. The journey now votes for a lasting dish (6 of 6), a server test covers a dish that disappears, and `scripts/check_security.py` passed.
 - F48 to F57: choices and limits in [CHOICES-4](delivery/CHOICES-4.md).
 - F47: every check of `scripts/check.py` and `scripts/check_security.py` passed on 2026-12-29. In an earlier run on a busy computer, two migration tests went over their 30 seconds; alone they take 2 to 6. One real search found 4 prices of 4. Choices and limits: [CHOICES-3](delivery/CHOICES-3.md).

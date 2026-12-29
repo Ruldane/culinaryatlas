@@ -1,2 +1,5 @@
 # An invented key of the tests: frontend/src/pages/accounts/security.test.tsx
 bf9d5b89aadaac7f4c80b9dc43307306e0cbcd84:frontend/src/pages/accounts/security.test.tsx:generic-api-key:13
+# Two invented links of the tests, "0123456789abcdefghijk": frontend/src/pages/homes/homes.test.tsx
+ef05d90731ff3f6919876feb68abf8d11216d822:frontend/src/pages/homes/homes.test.tsx:generic-api-key:117
+ef05d90731ff3f6919876feb68abf8d11216d822:frontend/src/pages/homes/homes.test.tsx:generic-api-key:135
