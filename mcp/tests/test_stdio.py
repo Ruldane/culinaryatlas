@@ -7,7 +7,7 @@ import pytest
 from mcp import Client
 from mcp.client.stdio import StdioServerParameters, stdio_client
 
-from tests.test_server import TOOLS
+from tests.test_offer import TOOLS
 
 
 @pytest.fixture

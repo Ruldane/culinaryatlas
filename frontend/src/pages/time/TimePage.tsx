@@ -1,5 +1,5 @@
 import { useDeferredValue, useId } from 'react';
-import { Link, useSearchParams } from 'react-router';
+import { Link } from 'react-router';
 
 import { describeProblem } from '@/components/forms/problems';
 import { PageTitle } from '@/components/ui/PageTitle';
@@ -12,6 +12,7 @@ import { Arrivals } from '@/features/time/Arrivals';
 import { useCountryPast, useWorldPast } from '@/features/time/useTime';
 import { shareIn } from '@/features/time/years';
 import { countRecipes, nameCountry, t } from '@/i18n';
+import { useChoices } from '@/lib/useChoices';
 import type { RecipeSummary, WorldPast } from '@/lib/api';
 
 import styles from './time.module.css';
@@ -36,21 +37,11 @@ export function TimePage() {
 
 function Machine({ world }: { world: WorldPast }) {
   const id = useId();
-  const [address, setAddress] = useSearchParams();
+  const [address, change] = useChoices();
   const { data: countries = [] } = useCountries();
   const asked = Number(address.get('year') ?? START);
   const year = Math.min(world.last_year, Math.max(world.first_year, Math.round(asked) || 0));
   const code = address.get('country') ?? 'IT';
-
-  function change(name: string, value: string) {
-    setAddress(
-      (before) => {
-        before.set(name, value);
-        return before;
-      },
-      { replace: true, preventScrollReset: true },
-    );
-  }
 
   const shares = Object.fromEntries(
     world.countries.map((country) => [country.code, shareIn(country, year)]),

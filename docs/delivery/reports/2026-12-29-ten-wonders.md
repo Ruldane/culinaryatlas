@@ -12,6 +12,7 @@ Date: 2026-12-29. It follows the [report on My kitchen](2026-12-29-kitchen.md). 
 
 - A backup now holds the voices of the capsules. It only held the photos.
 - Two pages used a color that did not exist and showed black. A test now checks every color name.
+- On the weather page and the time machine, a choice could jump back for an instant on a busy computer. It now stays where it was put.
 
 ## Limits
 
@@ -25,7 +26,7 @@ Date: 2026-12-29. It follows the [report on My kitchen](2026-12-29-kitchen.md). 
 
 | Command | Result |
 |---|---|
-| `python scripts/check.py` | 15 steps out of 15 pass, browser journeys on desktop and phone included |
+| `python scripts/check.py` | 15 steps out of 15 pass on the final version, browser journeys on desktop and phone included. The run before it failed on two steps, both corrected: a test file that was too long, and the choice that jumped back |
 | `python scripts/check_security.py` | no secret, and no known weakness that already has a correction |
 
 `check_browsers.py` and `rehearse_production.py` were not run again on this version.

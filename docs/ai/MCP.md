@@ -116,7 +116,8 @@ Use the actual versioned Playwright E2E suite under frontend/tests/e2e for repro
 
 ## Tests (F26)
 
-- [test_server.py](../../mcp/tests/test_server.py): the exact list of tools, missing or refused token, missing scope, unknown recipe, invalid arguments, busy, too many calls, API down or slow, answer too long, no secret in errors or logs, and the choices compared with the contract of the API.
+- [test_offer.py](../../mcp/tests/test_offer.py): the exact list of tools, and the choices compared with the contract of the API.
+- [test_server.py](../../mcp/tests/test_server.py): missing or refused token, missing scope, unknown recipe, invalid arguments, busy, too many calls, API down or slow, answer too long, and no secret in errors or logs.
 - [test_tools.py](../../mcp/tests/test_tools.py): what each tool sends and returns, links, credits, safety notes and resources.
 - [test_api_tokens.py](../../backend/tests/features/accounts/test_api_tokens.py): scopes, expiry, revocation, limits, and the routes that a token does not open.
 - [test_household_tokens.py](../../backend/tests/features/accounts/test_household_tokens.py): what a program reads and adds at home, that it changes and deletes nothing, and that a basket never shows it the pantry.

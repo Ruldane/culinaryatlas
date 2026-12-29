@@ -1,5 +1,5 @@
 import { useDeferredValue, useId } from 'react';
-import { Link, useSearchParams } from 'react-router';
+import { Link } from 'react-router';
 
 import { describeProblem } from '@/components/forms/problems';
 import { PageTitle } from '@/components/ui/PageTitle';
@@ -9,6 +9,7 @@ import { RecipeCards } from '@/features/recipes/RecipeCards';
 import { SKIES, type Sky, useWeather, type Weather } from '@/features/weather/useWeather';
 import { Window } from '@/features/weather/Window';
 import { language, nameCountry, t } from '@/i18n';
+import { useChoices } from '@/lib/useChoices';
 
 import styles from './weather.module.css';
 
@@ -33,18 +34,8 @@ function readWeather(address: URLSearchParams): Weather {
 
 export function WeatherPage() {
   const id = useId();
-  const [address, setAddress] = useSearchParams();
+  const [address, change] = useChoices();
   const weather = readWeather(address);
-
-  function change(name: string, value: string) {
-    setAddress(
-      (before) => {
-        before.set(name, value);
-        return before;
-      },
-      { replace: true, preventScrollReset: true },
-    );
-  }
 
   return (
     <div className={styles.page}>
