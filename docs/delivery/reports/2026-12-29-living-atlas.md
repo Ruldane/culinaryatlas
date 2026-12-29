@@ -40,6 +40,7 @@ Two full runs failed before the one that passed. Three browser tests failed in t
 - A told quantity such as "2 pots" was written twice. The instructions to the model now forbid it.
 - "Do not eat it" came without a reason when the site decided alone.
 - The first run on GitHub caught the words of a button in the middle of a fade, too pale to read. Buttons do not fade any more, and a test keeps it so.
+- The second run on GitHub failed too: one test of the pantry read a field before it was emptied, and two journeys ran out of time. The test now waits for the field. On GitHub, two journeys run at once instead of four, each with 60 seconds instead of 20. What they verify did not change.
 - Courgettes were drawn as carrots, and butter beans as butter.
 - The link of the basket had a name that did not match its visible words.
 

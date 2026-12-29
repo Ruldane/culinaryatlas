@@ -1,4 +1,4 @@
-import { screen, within } from '@testing-library/react';
+import { screen, waitFor, within } from '@testing-library/react';
 import userEvent from '@testing-library/user-event';
 import { http, HttpResponse } from 'msw';
 import { expect, test } from 'vitest';
@@ -76,7 +76,9 @@ test('the pantry shows what to use first, and takes a new item', async () => {
   await userEvent.selectOptions(screen.getByLabelText('Unit'), 'kg');
   await userEvent.click(screen.getByRole('button', { name: 'Add' }));
 
-  expect(await screen.findByLabelText('What is it?')).toHaveValue('');
+  await waitFor(() => {
+    expect(screen.getByLabelText('What is it?')).toHaveValue('');
+  });
   expect(sent).toEqual([
     { items: [{ name: 'Lentils', quantity: '1.5', unit: 'kg', expires_on: null }] },
   ]);

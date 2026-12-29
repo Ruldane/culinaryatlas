@@ -15,13 +15,17 @@ const beforeRelease = [
   { name: 'iphone', use: { ...devices['iPhone 15'] } },
 ];
 
+// The computers of the CI are small: fewer journeys at once, and more time for each.
+const small = Boolean(process.env.CI);
+
 export default defineConfig({
   testDir: 'tests/e2e',
   fullyParallel: true,
-  forbidOnly: Boolean(process.env.CI),
+  forbidOnly: small,
   retries: 0,
-  workers: 4,
-  timeout: 20_000,
+  workers: small ? 2 : 4,
+  timeout: small ? 60_000 : 20_000,
+  expect: { timeout: small ? 15_000 : 5_000 },
   reporter: [['list'], ['html', { open: 'never' }]],
   use: {
     baseURL,
