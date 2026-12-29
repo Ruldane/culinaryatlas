@@ -74,6 +74,30 @@ class WrittenRecipe(_Output):
     changes: Annotated[list[Annotated[str, Field(max_length=400)]], Field(max_length=30)]
 
 
+class KeptRecipe(_Output):
+    """A recipe of the person, put in order. What was not said stays empty."""
+
+    title: Annotated[str, Field(max_length=120)]
+    description: Annotated[str, Field(max_length=600)]
+    servings: Annotated[int, Field(gt=0, le=100)] | None
+    prep_minutes: Annotated[int, Field(ge=0, le=20160)] | None
+    cook_minutes: Annotated[int, Field(ge=0, le=20160)] | None
+    total_minutes: Annotated[int, Field(ge=0, le=20160)] | None
+    ingredients: Annotated[list[WrittenIngredient], Field(max_length=80)]
+    steps: Annotated[list[WrittenStep], Field(max_length=60)]
+    doubts: Annotated[list[Annotated[str, Field(max_length=300)]], Field(max_length=20)]
+    original: Annotated[str, Field(max_length=8000)]
+
+
+class RescuePlan(_Output):
+    """What to do with a dish that goes wrong."""
+
+    throw_away: bool
+    message: Annotated[str, Field(max_length=500)]
+    now: Annotated[list[Annotated[str, Field(max_length=300)]], Field(max_length=5)]
+    next_time: Annotated[str, Field(max_length=500)]
+
+
 class SeenFood(_Output):
     """A food in a photo."""
 

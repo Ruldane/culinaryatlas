@@ -5,6 +5,7 @@ from email.message import EmailMessage
 
 from sqlalchemy.orm import Session, sessionmaker
 
+from app.ai.kitchen.service import KitchenWork
 from app.ai.orchestration.meter import Meter
 from app.ai.orchestration.work import AssistantWork
 from app.ai.photos.service import PhotoWork
@@ -53,10 +54,15 @@ class Mailbox:
         assistant = AssistantWork(self._factory, FakeEmbedder(), self.model, self.budget)
         meter = Meter(self._factory, self.model, self.budget)
         photos = PhotoWork(self._factory, self._store, meter)
+        kitchen = KitchenWork(self._factory, self._store, meter)
         translations = TranslationWork(self._factory, meter)
         process_outbox(
             self._factory,
-            self._handlers | assistant.handlers() | photos.handlers() | translations.handlers(),
+            self._handlers
+            | assistant.handlers()
+            | photos.handlers()
+            | kitchen.handlers()
+            | translations.handlers(),
         )
         return self.messages[already:]
 

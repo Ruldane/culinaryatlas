@@ -13,7 +13,7 @@ from tests.features.catalog.recipes import AddRecipe
 from tests.features.people import Join
 
 PATH = "/me/journal"
-TODAY = date.today()  # noqa: DTZ011
+TODAY = date.today()
 
 
 def cook(person: Browser, slug: str = "chicken-tagine", **changes: Any) -> Any:  # noqa: ANN401

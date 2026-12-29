@@ -6,6 +6,7 @@ from uuid import UUID
 from sqlalchemy import ColumnElement, Select, or_, select
 from sqlalchemy.orm import Session, aliased
 
+from app.ai.kitchen.models import KitchenRequest
 from app.ai.orchestration.models import AiRun, AssistantThread
 from app.ai.photos.models import PantryPhoto
 from app.modules.accounts.models import ApiToken, Profile, User, UserSession
@@ -100,6 +101,7 @@ def _kitchen(user_id: UUID) -> dict[str, Query]:
         ).where(CookedMeal.user_id == user_id),
         "shopping_lists": _all_of(ShoppingList, ShoppingList.user_id == user_id),
         "shopping_items": _all_of(ShoppingItem, ShoppingItem.list_id.in_(lists)),
+        "kitchen_requests": _all_of(KitchenRequest, KitchenRequest.user_id == user_id),
         "assistant_conversations": _all_of(AssistantThread, AssistantThread.user_id == user_id),
         "assistant_requests": select(
             AiRun.thread_id, AiRun.kind, AiRun.question, AiRun.result, AiRun.created_at

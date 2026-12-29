@@ -81,7 +81,8 @@ def _find_next(db: Session, user_id: UUID, cooked: set[str]) -> list[RecipeSumma
         .limit(CANDIDATES)
         .options(selectinload(RecipeVersion.countries), selectinload(RecipeVersion.photo))
     )
-    found, seen = [], set(cooked)
+    found: list[RecipeSummary] = []
+    seen = set(cooked)
     for slug, version in rows:
         codes = {country.code for country in version.countries}
         if len(found) < NEXT and not codes & seen:

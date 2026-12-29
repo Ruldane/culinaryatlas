@@ -50,6 +50,11 @@ def words_to_remove(content: DraftContent) -> list[str]:
     return list(dict.fromkeys(found)) + (["a link"] if _LINK.search(text) else [])
 
 
+def has_link(text: str) -> bool:
+    """Tell whether a text leads somewhere else."""
+    return bool(_LINK.search(text))
+
+
 def _steps(content: DraftContent) -> list[str]:
     return [step.instruction for step in content.steps]
 

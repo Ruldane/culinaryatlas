@@ -4,6 +4,7 @@ from typing import Any
 
 from celery import Celery
 
+from app.ai.kitchen.service import KitchenWork, purge_requests
 from app.ai.orchestration.meter import Meter
 from app.ai.orchestration.work import AssistantWork
 from app.ai.photos.service import PhotoWork, purge_photos
@@ -56,8 +57,10 @@ def register_tasks(celery: Celery, settings: Settings) -> None:
             assistant = AssistantWork(factory, embedder, model, budget)
             meter = Meter(factory, model, budget)
             photos = PhotoWork(factory, store, meter)
+            kitchen = KitchenWork(factory, store, meter)
             translations = TranslationWork(factory, meter)
-            workers = (emails, media, imports, vectors, assistant, photos, translations)
+            models = (assistant, photos, kitchen, translations)
+            workers = (emails, media, imports, vectors, *models)
             process_outbox(factory, {k: do for w in workers for k, do in w.handlers().items()})
 
     @celery.task(name=PURGE_ACCOUNTS, shared=False, ignore_result=True)
@@ -71,7 +74,9 @@ def register_tasks(celery: Celery, settings: Settings) -> None:
         """Forget the photos that no recipe uses, and those of the pantries."""
         with open_sessions(settings) as factory, factory.begin() as db:
             purge_unused(db)
-            purge_photos(db, FileStore(settings))
+            store = FileStore(settings)
+            purge_photos(db, store)
+            purge_requests(db, store)
 
     @celery.task(name=FORGET, shared=False, ignore_result=True)
     def forget() -> None:

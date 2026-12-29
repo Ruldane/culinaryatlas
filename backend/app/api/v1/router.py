@@ -10,6 +10,7 @@ from app.api.v1 import (
     household,
     imports,
     journal,
+    kitchen,
     library,
     media,
     messages,
@@ -47,6 +48,7 @@ router.include_router(recipes.router)
 router.include_router(translations.router)
 router.include_router(assistant.router)
 router.include_router(photos.router)
+router.include_router(kitchen.router)
 router.include_router(community.router)
 router.include_router(messages.router)
 router.include_router(moderation.router)

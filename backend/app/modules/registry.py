@@ -1,5 +1,6 @@
 """Import every model, so that relationships and checks know the whole schema."""
 
+from app.ai.kitchen import models as kitchen
 from app.ai.orchestration import models as assistant
 from app.ai.photos import models as photos
 from app.ai.retrieval import models as retrieval
@@ -28,6 +29,7 @@ __all__ = [
     "household",
     "imports",
     "journal",
+    "kitchen",
     "library",
     "media",
     "messaging",

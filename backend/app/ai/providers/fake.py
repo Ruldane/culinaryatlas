@@ -68,6 +68,37 @@ class FakeModel:
             ]
         }
 
+    def _read_card(self, _: dict[str, Any]) -> dict[str, Any]:
+        return self._kept("Grandma's potato cake", "Pommes de terre, 1 kg. Beurre.")
+
+    def _listen(self, data: dict[str, Any]) -> dict[str, Any]:
+        return self._kept(data["story"].split(".")[0][:120], "")
+
+    def _kept(self, title: str, original: str) -> dict[str, Any]:
+        return {
+            "title": title,
+            "description": "",
+            "servings": None,
+            "prep_minutes": None,
+            "cook_minutes": 40,
+            "total_minutes": None,
+            "ingredients": [
+                {"quantity": "1", "unit": "kg", "name": "potatoes", "note": ""},
+                {"quantity": "", "unit": None, "name": "butter", "note": "the size of a walnut"},
+            ],
+            "steps": [{"instruction": "Bake until golden.", "minutes": 40}],
+            "doubts": ["The heat of the oven is not written."],
+            "original": original,
+        }
+
+    def _rescue(self, data: dict[str, Any]) -> dict[str, Any]:
+        return {
+            "throw_away": False,
+            "message": f"It can be saved: {data['problem']}",
+            "now": ["Take the pan off the heat.", "Add a peeled potato and wait ten minutes."],
+            "next_time": "Season at the end, and taste first.",
+        }
+
     def _translate(self, data: dict[str, Any]) -> dict[str, Any]:
         def mark(text: str) -> str:
             return f"{data['language']}: {text}" if text else ""
