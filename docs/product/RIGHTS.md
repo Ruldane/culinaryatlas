@@ -7,13 +7,15 @@ Done on 2026-12-29 by an AI from the data of the site and the license files. It 
 | Origin | Number | Public | Rights |
 |---|---|---|---|
 | Wikibooks Cookbook | 57 | no, they wait for the owner | CC BY-SA 4.0. Each page shows the authors, the license, a link to the source and what was changed. The revision that was read is kept |
+| Classics from Wikibooks | 88 pages | no, they wait for the owner | the same as above |
+| Classics written by an AI | 735 | no, they wait for the owner | Written for this project, in its own words, labeled. Wikipedia only shows that the dish exists: no text is taken from it |
 | Samples written by an AI | 16 | on a developer's computer only | Written for this project, labeled. The command that loads them refuses production |
 
 CC BY-SA asks that an adapted text keeps the same license. The site does that for the adaptations of the assistant. A translation shows the credits and the license of its original.
 
 ## Photos
 
-41 photos, all from Wikimedia Commons with the imported recipes. Each one names its author, its license and its source.
+The first 41 photos came from Wikimedia Commons with the imported recipes. The classics bring more, by the same rules: the article of Wikipedia names a photo, and the program takes it only when Commons gives a free license and an author. Each one names its author, its license and its source.
 
 | License | Number |
 |---|---|
@@ -32,6 +34,8 @@ CC BY-SA asks that an adapted text keeps the same license. The site does that fo
 |---|---|---|
 | Libraries in the browser | MIT, ISC | their text travels with the site, at `/licenses.txt`, written by the build |
 | Fonts Caprasimo and Hanken Grotesk | OFL 1.1 | the same. They cannot be sold alone |
+| ReportLab, for the PDF | BSD | nothing |
+| Drawings of foods | made for this project | nothing |
 | Shapes of the map | Natural Earth, public domain | nothing; the rules page names it |
 | Python packages | MIT, BSD, Apache 2.0, MPL 2.0, PSF; psycopg is LGPL 3 | nothing while the code stays on your server. Read them again before you give the images to someone |
 | Model for the search by meaning | MIT | nothing |

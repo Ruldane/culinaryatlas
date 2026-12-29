@@ -41,9 +41,16 @@ For each feature, check only after implementation, required tests, docs and acce
 - [ ] F24 Voice cooking, built with a fake voice: [screen tests](../frontend/src/features/voice/voice.test.tsx), [browser journey](../frontend/tests/e2e/reading.spec.ts).
 - [ ] F25 Recommendations, built: [API tests](../backend/tests/features/planning/test_suggestions.py), [screen tests](../frontend/src/pages/planning/planning.test.tsx), [browser journey](../frontend/tests/e2e/planning.spec.ts).
 - [ ] F26 Product MCP, built: [setup and tools](ai/MCP.md), [server tests](../mcp/tests), [token tests](../backend/tests/features/accounts/test_api_tokens.py), [browser journey](../frontend/tests/e2e/mcp.spec.ts).
+- [ ] F27 Cooking journal, F28 Culinary passport, built: [API tests](../backend/tests/features/journal), [screen tests](../frontend/src/pages/journal/journal.test.tsx), [browser journey](../frontend/tests/e2e/living.spec.ts).
+- [ ] F29 Family recipe card, F30 Told recipe, F31 Dish rescue, built: [API tests](../backend/tests/features/ai/test_kitchen_help.py), [screen tests](../frontend/src/pages/journal/journal.test.tsx).
+- [ ] F32 Dinners against waste, F33 Next purchase, built: [API tests](../backend/tests/features/ideas/test_pantry_ideas.py), [screen tests](../frontend/src/pages/ideas/ideas.test.tsx).
+- [ ] F34 A table for everyone, F36 Cousins, built: [API tests](../backend/tests/features/ideas/test_table_and_cousins.py), [screen tests](../frontend/src/pages/ideas/ideas.test.tsx).
+- [ ] F35 Everything hot at once, built: [rules](../backend/tests/unit/test_timeline.py), [API tests](../backend/tests/features/ideas/test_timeline_page.py), [browser journey](../frontend/tests/e2e/living.spec.ts).
+- [ ] Basket and PDF, classics of the world, living site, built: [screen tests](../frontend/src/pages/basket/basket.test.tsx), [classics tests](../backend/tests/unit/test_classics.py), [browser journey](../frontend/tests/e2e/living.spec.ts).
 
 ## Latest evidence
 
+- [Living atlas report](delivery/reports/2026-12-29-living-atlas.md): F27 to F36, the basket, 823 classics and the animations.
 - [Launch report](delivery/LAUNCH.md): what is ready, what is not, and what only the owner can do.
 - [First real answers](delivery/reports/2026-12-29-real-answers.md): what the real model gave, its time and its cost.
 - [Phase 5 report](delivery/reports/2026-12-29-phase-5.md): security, production, measures, browsers and scans.
@@ -55,8 +62,7 @@ For each feature, check only after implementation, required tests, docs and acce
 
 ## Open issues
 
-- The CI workflows have never run on GitHub: no remote repository exists yet.
-- The 57 imported recipes wait for the owner at `/admin/reviews`. Their license is checked, their cooking is not.
+- The imported recipes and the classics wait for the owner at `/admin/reviews`. Nobody has cooked them.
 - Real AI was measured on a few requests only, never on a photo, and stays reserved to administrators until the owner opens it.
 - The rest is in the [launch report](delivery/LAUNCH.md).
 

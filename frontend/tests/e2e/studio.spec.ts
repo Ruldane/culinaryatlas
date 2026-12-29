@@ -76,6 +76,8 @@ test('a cook writes a recipe with a photo, and readers see it once approved', as
   await admin.getByRole('link', { name: dish }).click();
   await expect(admin.getByText('Simmer until soft.')).toBeVisible();
   await admin.getByRole('button', { name: 'Approve and publish' }).click();
+  await expect(admin.getByRole('heading', { level: 1 })).not.toHaveText(dish);
+  await admin.goto('/admin/reviews');
   await expect(admin.getByRole('heading', { level: 1 })).toHaveText('Recipes to approve');
   await expect(admin.getByRole('link', { name: dish })).toHaveCount(0);
   await admin.close();

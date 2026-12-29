@@ -195,3 +195,20 @@ test('in the cooking mode, a dish that goes wrong gets help for this step', asyn
   expect(screen.getByText('Turn off the heat.')).toBeInTheDocument();
   expect(trouble).toEqual({ slug: 'chicken-tagine', step: 2, problem: 'All black' });
 });
+
+test('food that nobody should eat comes with a reason, even without a model', async () => {
+  const spoiled = { throw_away: true, message: '', now: [], next_time: '', notes: [] };
+  const help = { ...kept, kind: 'rescue', kept: null, rescue: spoiled };
+  server.use(
+    http.get('*/api/v1/recipes/:slug', () => HttpResponse.json(tagine)),
+    http.post('*/api/v1/assistant/rescues', () => HttpResponse.json(help, { status: 202 })),
+    http.get('*/api/v1/assistant/kitchen-help/h1', () => HttpResponse.json(help)),
+  );
+  renderApp('/recipes/chicken-tagine/cook?step=2');
+
+  await userEvent.click(await screen.findByText('Something went wrong?'));
+  await userEvent.type(screen.getByLabelText('What happened?'), 'Left out all night');
+  await userEvent.click(screen.getByRole('button', { name: 'Help me save it' }));
+
+  expect(await screen.findByText(/Cooking it again does not make it safe/)).toBeInTheDocument();
+});

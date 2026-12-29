@@ -2,6 +2,8 @@
 
 On 2026-12-28 the owner approved F01 to F04, then lifted the phase gates: the remaining features are built to the end without waiting, and the details are decided along the way. Every such choice is listed here for the owner's final review. Anything that spends money, leaves the computer or goes online still needs an explicit yes.
 
+The choices about F27 to F36, the basket, the classics and the animations are in the [second part](CHOICES-2.md).
+
 ## Whole project
 
 - The Anthropic key came last, on 2026-12-29. The first real answers are in [this report](reports/2026-12-29-real-answers.md). The tests still use fake answers.

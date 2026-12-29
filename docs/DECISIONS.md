@@ -82,6 +82,15 @@ The owner lifted the phase gates and asked for the whole project to be built, wi
 
 A third model, granite-embedding-107m-multilingual, does not run in this server. The target was 85%. The figures are optimistic: an AI wrote the questions knowing the recipes, the same questions chose the weight, and 73 recipes are few. Measure again when the catalog grows. A question about something else is recognized (3 of 3), but a dish that the atlas does not have (5 questions) still brings its neighbors, so an answer must say that they are neighbors.
 
+## Ten more features (2026-12-29)
+
+The owner asked for ten more features, a basket with a PDF, classics of nearly every country, photos and a livelier site. Details: [CHOICES, second part](delivery/CHOICES-2.md).
+
+- **ReportLab** draws the PDF on the server. It is the one new library, BSD licensed, and needs no browser.
+- **Wikipedia** joins Wikibooks and Wikimedia Commons in the list of addresses that the worker may read, only to find the photo of an article.
+- **The basket stays in the browser.** The server computes and forgets, so no table and no account are needed.
+- **Approval of many recipes at once** carries the version of each one that was on the screen. A recipe that changed meanwhile stays in the queue.
+
 ## Owner decisions still needed
 
 - (Before launch) Product/brand name and final visual identity.

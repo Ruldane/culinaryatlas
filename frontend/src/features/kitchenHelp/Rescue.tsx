@@ -57,7 +57,7 @@ function Advice({ answer }: { answer: RescueAnswer }) {
   return (
     <div className={styles.advice} data-throw={throw_away} aria-live="polite">
       {throw_away && <strong>{t('rescue.throw')}</strong>}
-      <p>{message}</p>
+      <p>{message || (throw_away && t('rescue.throw.why'))}</p>
       {now.length > 0 && (
         <>
           <h3>{t('rescue.now')}</h3>

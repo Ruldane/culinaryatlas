@@ -1,31 +1,121 @@
+<div align="center">
+
 # Culinary Atlas
 
-An AI-first cookbook laid out like an atlas. "Culinary Atlas" is a working title. Everything runs on one computer; nothing is online yet. State of the work: [docs/PROGRESS.md](docs/PROGRESS.md).
+**Cook your way around the world, one plate at a time.**
+
+243 countries and territories. 823 classic dishes. A pantry that plans dinner, an assistant that quotes its sources, and a kitchen where everything moves.
+
+![A recipe page: the foods turn around the plate, then fly to the basket](docs/images/alive.webp)
+
+![Python 3.13](https://img.shields.io/badge/Python-3.13-20362b) ![FastAPI](https://img.shields.io/badge/FastAPI-20362b) ![React 19](https://img.shields.io/badge/React-19-20362b) ![TypeScript](https://img.shields.io/badge/TypeScript-strict-20362b) ![PostgreSQL 18](https://img.shields.io/badge/PostgreSQL-18-20362b) ![Claude](https://img.shields.io/badge/AI-Claude-b84b2a)
+
+[See it](#see-it) · [What it does](#what-it-does) · [Start](#start) · [How it is built](#how-it-is-built) · [Check](#check) · [Honest limits](#honest-limits)
+
+</div>
+
+## See it
+
+| | |
+|---|---|
+| ![A recipe with its ingredients around the plate](docs/images/recipe.webp) | ![The atlas, with the countries that have recipes](docs/images/atlas.webp) |
+| **Every recipe is a scene.** Its own ingredients turn around the plate, fall into the bowl when you tick them, and each step shows its gesture. | **The world is the menu.** Pick a country on the map and open its classics. |
+| ![The basket, a shopping list by aisle](docs/images/basket.webp) | ![The sign-in page, a table that reacts](docs/images/sign-in.webp) |
+| **Push to basket.** Several recipes become one list by aisle, for the right number of people, on a PDF to carry. | **Even the door is alive.** The plate fills as you type, and the cover shuts its eyes at the password. |
+
+Prefer stillness? One button at the foot of every page calms everything, and the setting of your device does the same.
+
+## What it does
+
+**Discover**
+- Browse by country on an atlas, or search by words, spelling mistakes, meaning, time, diet and foods to avoid.
+- Meet the *cousins* of a dish: recipes from elsewhere that share its main foods.
+- Collect a stamp in your *culinary passport* for each country you cook.
+
+**Cook**
+- A cooking mode with large steps, timers, and a voice that reads and listens.
+- Change the servings, and every quantity follows.
+- *Everything hot at once*: one timeline for several dishes, counted back from dinner.
+- *Dish rescue*: say what went wrong at this step. If the food is dangerous, it says so before anything else.
+
+**Plan and shop**
+- A pantry with dates, filled by hand or from a photo of your shelves.
+- *Nothing wasted*: dinners built around what expires first.
+- *One thing to buy*: the single food that opens the most recipes.
+- *A table for everyone*: dishes for guests who do not eat the same things.
+- A week of meals, shopping lists, and the basket with its PDF.
+
+**Keep and share**
+- Photograph a grandmother's handwritten card, or tell a recipe in your own words. Doubts come back as questions, never as inventions.
+- A cooking journal: what you made, how it went, what to change next time.
+- Write recipes with versions and photos, follow cooks, comment, send messages, report.
+
+**Ask**
+- An assistant answers from the recipes of the site and links each one it used. It can adapt or translate a recipe, and fixed food safety rules read its answers.
+- Programs can search and draft through an [MCP server](mcp), with a token that never publishes.
+
+The interface speaks English and French.
 
 ## Start
 
 You need Docker with Compose 2.30 or later.
 
 ```bash
+git clone https://github.com/Ruldane/culinaryatlas.git
+cd culinaryatlas
 cp .env.example .env    # then choose a POSTGRES_PASSWORD
 docker compose up --build --wait
 ```
 
-- Site: http://localhost:5180
-- API: http://localhost:8010/docs
-- Emails sent by the site: http://localhost:8025
-
-Migrations run by themselves before the API starts, and add sample recipes that carry an AI label. Change the ports in `.env` if they are taken.
+Open **http://localhost:5180**. Sample recipes, labeled as written by an AI, are already there. Then make yourself at home:
 
 | Need | Command |
 |---|---|
-| Update containers as files change | `docker compose watch` |
-| Invite yourself as administrator | `docker compose exec api python -m app.manage invite --administrator` |
-| Invite a member | the same without `--administrator`, or the Invitations page |
-| See what waits or failed | `docker compose exec api python -m app.manage status`, or `/admin/status` |
-| Turn the assistant on | put `ANTHROPIC_API_KEY` in `.env`, then start again ([ASSISTANT](docs/ai/ASSISTANT.md)) |
-| Read the logs | `docker compose logs -f api worker` |
+| An administrator account | `docker compose exec api python -m app.manage invite --administrator` prints a link |
+| The classics of the world | `docker compose exec api python -m app.manage load-classics`, then approve them at `/admin/reviews` |
+| Photos for the samples | `docker compose exec api python -m app.manage sample-photos` |
+| The assistant | put `ANTHROPIC_API_KEY` in `.env` and start again ([more](docs/ai/ASSISTANT.md)). Without a key, the rest works |
+| What waits or failed | `docker compose exec api python -m app.manage status`, or `/admin/status` |
+| Follow file changes | `docker compose watch` |
 | Stop, and keep the data | `docker compose down` |
+
+The API describes itself at http://localhost:8010/docs, and the emails of the site land at http://localhost:8025. Photos load slowly on purpose, to respect Wikimedia: count an hour or two for all the classics.
+
+## How it is built
+
+```mermaid
+flowchart LR
+    B[Browser<br/>React] --> N[nginx]
+    P[Your program] --> M[MCP server] --> A
+    N --> A[API<br/>FastAPI]
+    A --> D[(PostgreSQL 18<br/>words, spelling, vectors)]
+    A --> S[(Photos<br/>SeaweedFS)]
+    A --> R[(Redis)] --> W[Worker<br/>Celery]
+    W --> D
+    W --> S
+    W --> E[Embeddings<br/>open model, local]
+    W --> C[Claude]
+    W --> K[Wikibooks, Wikipedia<br/>Wikimedia Commons]
+```
+
+Some choices that shape the code:
+
+- **One application, small modules.** Each feature owns its folder. No source file passes 280 lines, and a check refuses longer ones.
+- **The contract comes first.** The [OpenAPI file](contracts) is committed, and the typed client of the browser is generated from it.
+- **Work cannot be lost.** A job is written in the same transaction as the change that needs it.
+- **Honest data.** "Unknown" stays unknown. A food that nobody checked is never shown as safe for an allergy.
+- **AI on a short leash.** A daily budget, limits for each person, sources for each answer, fixed safety rules, and a person who approves before anything is public.
+- **No animation library.** Some forty foods are drawn for this project, a few paths each, and CSS makes them move.
+
+| Folder | Content |
+|---|---|
+| [frontend/](frontend) | React application, and the nginx configuration that serves it |
+| [backend/](backend) | FastAPI application and Celery worker, from one code base |
+| [mcp/](mcp) | MCP server, a client of the API |
+| [contracts/](contracts) | OpenAPI file shared by the backend and the frontend |
+| [deploy/](deploy) | Configuration of the production door |
+| [scripts/](scripts) | Checks, backups and the rehearsal |
+| [docs/](docs) | Specification; start with [MASTER_PLAN.md](MASTER_PLAN.md) |
 
 ## Check
 
@@ -52,26 +142,29 @@ docker compose -f compose.test.yaml run --rm --no-deps backend-tools python -m a
 npm run api:generate --prefix frontend
 ```
 
-Before a release, there is more: `check_browsers.py` for Firefox and Safari, `check_security.py` for secrets and known flaws, both in `scripts/`, and the [load measure](docs/engineering/PERFORMANCE.md).
+Before a release: `check_browsers.py` for Firefox and Safari, `check_security.py` for secrets and known flaws, both in `scripts/`, and the [load measure](docs/engineering/PERFORMANCE.md).
 
 ## Put it online
 
-Read the [launch report](docs/delivery/LAUNCH.md), then [OPERATIONS](docs/engineering/OPERATIONS.md). Before that, rehearse on your computer. The script starts the production site under another name, destroys it, restores it, and removes what it made:
+Read the [launch report](docs/delivery/LAUNCH.md), then [OPERATIONS](docs/engineering/OPERATIONS.md). Rehearse first: this script starts the production site under another name, destroys it, restores it, and removes what it made.
 
 ```bash
 python scripts/rehearse_production.py
 ```
 
-## Find your way
+## Honest limits
 
-| Folder | Content |
-|---|---|
-| [frontend/](frontend) | React application, and the nginx configuration that serves it |
-| [backend/](backend) | FastAPI application and Celery worker, from one code base |
-| [mcp/](mcp) | MCP server, a client of the API |
-| [contracts/](contracts) | OpenAPI file shared by the backend and the frontend |
-| [deploy/](deploy) | Configuration of the production door |
-| [scripts/](scripts) | Checks, backups and the rehearsal |
-| [docs/](docs) | Specification; start with [MASTER_PLAN.md](MASTER_PLAN.md) |
+- The site runs on one computer. It has never met the public.
+- An AI wrote 735 of the 823 classics, and nobody has cooked them. The other 88 come from Wikibooks. All of them stay hidden until an administrator approves them.
+- An AI also wrote the food safety rules, the list of allergens and the French texts. A specialist should read them before anyone relies on them.
+- "Culinary Atlas" is a working title.
+
+The whole list is in the [launch report](docs/delivery/LAUNCH.md), the state of the work in [PROGRESS](docs/PROGRESS.md), and the choices in [DECISIONS](docs/DECISIONS.md).
+
+## Credits and rights
+
+Recipes from the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Table_of_Contents) are under CC BY-SA 4.0, and each page names its authors. Photos come from Wikimedia Commons under free licenses, with their authors. Map shapes: Natural Earth. Fonts: Caprasimo and Hanken Grotesk, OFL. The dish in the pictures above is jollof rice, by Noahalorwu, CC BY-SA 4.0. Details in [RIGHTS](docs/product/RIGHTS.md).
+
+The owner has not chosen a license for the code yet. Until then, all rights are reserved.
 
 Rules for contributors and agents are in [AGENTS.md](AGENTS.md).

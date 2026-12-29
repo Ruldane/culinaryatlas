@@ -6,7 +6,7 @@
 
 | Subject | Evidence |
 |---|---|
-| F01 to F26 are built | [PROGRESS](../PROGRESS.md), with the tests of each one |
+| F01 to F36 are built | [PROGRESS](../PROGRESS.md), with the tests of each one |
 | Every check passes | [Phase 5 report](reports/2026-12-29-phase-5.md) |
 | Chromium, Firefox, Safari's engine, and phones | the same browser journeys in each |
 | The production version starts, is destroyed and comes back from a backup | rehearsed on a developer's computer, in about 70 seconds |
@@ -16,7 +16,7 @@
 ## Must be done before the public comes
 
 1. **Read real answers.** The key works locally, and the [first real answers and translations](reports/2026-12-29-real-answers.md) are good. No real photo was tried, and production needs its own key. Follow [ASSISTANT](../ai/ASSISTANT.md#before-opening-it-to-everyone). The site also works without a key: the assistant then only searches.
-2. **Fill the catalog.** A new production site has no recipe: the samples are refused there. Import from `/admin/imports`, read each recipe, and approve it.
+2. **Fill the catalog.** A new production site has no recipe: the samples are refused there. Load the classics with `load-classics`, or import from `/admin/imports`, then read each recipe and approve it.
 3. **Have the food safety read by a specialist:** the temperatures, the refusals, and the list of foods and allergens. An AI wrote them.
 4. **Have the privacy and rules pages read by someone who knows the law,** and add the name and address of the publisher. Then take the word "Draft" away.
 5. **Choose and pay** a server, a domain and a mail service, then follow [OPERATIONS](../engineering/OPERATIONS.md).

@@ -81,6 +81,8 @@ export const journal = {
   'rescue.submit': 'Aidez-moi à le sauver',
   'rescue.working': 'Je regarde votre étape…',
   'rescue.throw': 'Ne le mangez pas.',
+  'rescue.throw.why':
+    'Un plat resté des heures hors du frigo, ou dont l’odeur ou l’aspect a changé, peut rendre malade. Le recuire ne le rend pas sûr.',
   'rescue.now': 'À faire tout de suite',
   'rescue.next': 'La prochaine fois',
   'rescue.failed': 'Pas d’aide cette fois',

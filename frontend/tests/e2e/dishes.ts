@@ -19,7 +19,8 @@ export async function publish(cook: Page, administrator: Page, dish: string): Pr
   await administrator.goto('/admin/reviews');
   await administrator.getByRole('link', { name: dish }).click();
   await administrator.getByRole('button', { name: 'Approve and publish' }).click();
-  await expect(administrator.getByRole('heading', { level: 1 })).toHaveText('Recipes to approve');
+  // Then comes the next recipe that waits, or the list when there is none.
+  await expect(administrator.getByRole('heading', { level: 1 })).not.toHaveText(dish);
 
   await cook.goto(`/recipes?q=${encodeURIComponent(dish)}`);
   await cook.getByRole('link', { name: dish }).first().click();

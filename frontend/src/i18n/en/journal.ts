@@ -76,6 +76,8 @@ export const journal = {
   'rescue.submit': 'Help me save it',
   'rescue.working': 'Looking at your step…',
   'rescue.throw': 'Do not eat it.',
+  'rescue.throw.why':
+    'Food that stayed out of the fridge for hours, or that smells or looks wrong, can make you ill. Cooking it again does not make it safe.',
   'rescue.now': 'Do this now',
   'rescue.next': 'Next time',
   'rescue.failed': 'No help this time',
