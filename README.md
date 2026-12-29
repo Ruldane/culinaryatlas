@@ -23,6 +23,10 @@
 | ![The basket, a shopping list by aisle](docs/images/basket.webp) | ![The sign-in page, a table that reacts](docs/images/sign-in.webp) |
 | **Push to basket.** Several recipes become one list by aisle, for the right number of people, on a PDF to carry. | **Even the door is alive.** The plate fills as you type, and the cover shuts its eyes at the password. |
 
+![The recipes, with nine kinds of dishes, a column of filters and large cards](docs/images/recipes.webp)
+
+**What do you feel like?** Nine kinds of dishes, quick or slow, little work, a short list: each choice counts at once.
+
 Prefer stillness? One button at the foot of every page calms everything, and the setting of your device does the same.
 
 ## What it does
@@ -164,7 +168,7 @@ The whole list is in the [launch report](docs/delivery/LAUNCH.md), the state of 
 
 ## Credits and rights
 
-Recipes from the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Table_of_Contents) are under CC BY-SA 4.0, and each page names its authors. Photos come from Wikimedia Commons under free licenses, with their authors. Map shapes: Natural Earth. Fonts: Caprasimo and Hanken Grotesk, OFL. The dish in the pictures above is jollof rice, by Noahalorwu, CC BY-SA 4.0. Details in [RIGHTS](docs/product/RIGHTS.md).
+Recipes from the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Table_of_Contents) are under CC BY-SA 4.0, and each page names its authors. Photos come from Wikimedia Commons under free licenses, with their authors. Map shapes: Natural Earth. Fonts: Caprasimo and Hanken Grotesk, OFL. The dishes in the pictures above: jollof rice by Noahalorwu, CC BY-SA 4.0; [tortilla soup](https://commons.wikimedia.org/wiki/File:Sopa_de_tortilla_con_chicharron_de_real_del_monte.jpg) by Elizabethcasasola, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0); [salsa verde](https://commons.wikimedia.org/wiki/File:Salsa_verde.jpg) by stu_spivack, [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0); [red lentil soup](https://commons.wikimedia.org/wiki/File:EgFoodLentilSoup.jpg) by Roland Unger, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0). Details in [RIGHTS](docs/product/RIGHTS.md).
 
 The code is under the [MIT license](LICENSE): reuse it, change it, and keep the notice. This does not cover the work of other people. Recipes imported from Wikibooks, photos, fonts and libraries keep their own licenses.
 

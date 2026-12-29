@@ -21,6 +21,7 @@ Date: 2026-12-29. It follows the [living atlas report](2026-12-29-living-atlas.m
 | `python scripts/check.py` | every backend, MCP, screen, format, type and size step passes. One MCP file needed formatting: corrected, then that step passed |
 | Browser tests in that run | 138 of 144 passed. The computer was busy with other programs, and six long journeys ran out of time |
 | `npx playwright test --workers=2` | 142 of 144 passed. The two others ran out of time, and passed when run alone |
+| [GitHub, on a computer of its own](https://github.com/Ruldane/culinaryatlas/actions/runs/52492648273) | everything passes, the browser journeys included |
 | `python scripts/check_security.py` | no secret, and no known weakness that already has a correction |
 
 The browser tests found one real defect on the way: on a phone, the page was wider than the screen. The frame of the site is corrected, and a test now measures it.
