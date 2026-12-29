@@ -110,18 +110,25 @@ def _share(foods: Any) -> Any:  # noqa: ANN401
     return shared.scalar_subquery() * 1.0 / func.cardinality(RecipeSearch.foods)
 
 
-def find_matches(
-    db: Session, have: list[str], left_out: LeftOut, max_time: int | None, limit: int
-) -> list[Match]:
-    """Return the recipes that use the most of what is there and ask for the least."""
-    foods = _array({food for item in have for food in read_foods(item).foods})
+def find_candidates(
+    db: Session,
+    using: list[str],
+    have: list[str],
+    left_out: LeftOut,
+    *,
+    max_time: int | None = None,
+    limit: int | None = None,
+) -> list[tuple[str, RecipeVersion]]:
+    """Return recipes that use some foods, those that need the least beside them first."""
+    foods = _array({food for item in using for food in read_foods(item).foods})
+    at_hand = _array({food for item in have for food in read_foods(item).foods})
     query = (
         select(Recipe.slug, RecipeVersion)
         .join(RecipeVersion, RecipeVersion.id == Recipe.published_version_id)
         .join(RecipeSearch, RecipeSearch.recipe_id == Recipe.id)
         .where(is_public(), allows(left_out), RecipeSearch.foods.bool_op("&&")(foods))
-        .order_by(_share(foods).desc(), Recipe.published_at.desc())
-        .limit(CANDIDATES)
+        .order_by(_share(at_hand).desc(), Recipe.published_at.desc())
+        .limit(limit or CANDIDATES)
         .options(
             selectinload(RecipeVersion.countries),
             selectinload(RecipeVersion.photo),
@@ -130,8 +137,16 @@ def find_matches(
     )
     if max_time:
         query = query.where(RecipeVersion.total_minutes <= max_time)
+    return [(slug, version) for slug, version in db.execute(query)]
+
+
+def find_matches(
+    db: Session, have: list[str], left_out: LeftOut, max_time: int | None, limit: int
+) -> list[Match]:
+    """Return the recipes that use the most of what is there and ask for the least."""
     kitchen = Kitchen(have)
-    matches = [compare(kitchen, slug, version) for slug, version in db.execute(query)]
+    found = find_candidates(db, have, have, left_out, max_time=max_time)
+    matches = [compare(kitchen, slug, version) for slug, version in found]
     # Stable: between two equal matches, the newest recipe comes first.
     matches.sort(key=lambda match: (-_coverage(match), len(match.missing)))
     return [match for match in matches if match.have][:limit]

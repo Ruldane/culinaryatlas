@@ -8,6 +8,7 @@ from app.api.v1 import (
     auth,
     community,
     household,
+    ideas,
     imports,
     journal,
     kitchen,
@@ -54,6 +55,7 @@ router.include_router(messages.router)
 router.include_router(moderation.router)
 router.include_router(moderation.admin_router)
 router.include_router(household.router)
+router.include_router(ideas.router)
 router.include_router(pantry.router)
 router.include_router(planning.router)
 router.include_router(journal.router)
