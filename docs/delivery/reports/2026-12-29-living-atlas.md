@@ -24,10 +24,28 @@ Scope: F27 to F36, the basket with its PDF, classics of nearly every country, ph
 - **Nobody cooked anything.** The choice of the dish is less sure, because no article names it, for: Christmas Island, the Cocos Islands, Timor-Leste, the Falklands, Saint Pierre and Miquelon, Anguilla, Saint Barthélemy, Saint Martin, Sint Maarten, Montserrat, the Turks and Caicos, the British Virgin Islands, Bonaire, Kiribati, Palau, Micronesia, Wallis and Futuna, New Caledonia, Burundi, Turkmenistan and Tajikistan. Read those first.
 - Left out on purpose: protected animals, whale, seal, bat, and long fermentations.
 
-RESULTS
+## Commands and results
+
+| Command | Result |
+|---|---|
+| `python scripts/check.py` | every step passes: 967 backend tests (243 of them check one file of classics each), 37 MCP tests, 293 screen tests, 142 browser tests |
+| `python scripts/check_security.py` | no secret in the history, no late correction. Flaws without a correction remain in the base images, 2 of them critical |
+| The three helps with the real model | a handwritten card in French, a told soup, and rice left out all night: three good answers, about 10 seconds each |
+| Animations | 60 images a second, at most 11% of a processor core |
+
+Two full runs failed before the one that passed. Three browser tests failed in the first: two did not know that an approval now opens the next recipe, and one ran out of time on a busy computer. A test of the worker failed in both, because it measured the slow start of the worker with its answer. The tests were corrected; no check was removed.
+
+## Found and corrected on the way
+
+- A told quantity such as "2 pots" was written twice. The instructions to the model now forbid it.
+- "Do not eat it" came without a reason when the site decided alone.
+- Courgettes were drawn as carrots, and butter beans as butter.
+- The link of the basket had a name that did not match its visible words.
+
 
 ## Not done
 
+- `check_browsers.py` and the rehearsal of production were not run again for this work.
 - Nobody has tested a recipe, and no specialist has read the food safety.
 - The shared household is not built: it changes who may read what, so it needs the owner's decision.
 - The French texts were written by an AI.
