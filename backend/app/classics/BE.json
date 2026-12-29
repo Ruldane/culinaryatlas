@@ -6,128 +6,1229 @@
       "title": "Moules-frites, mussels with fries",
       "wikipedia": "Moules-frites",
       "description": "A pot of mussels steamed with celery, leek and white wine, with a heap of twice-fried potatoes beside it. Use an empty shell as tongs, and dip the fries in mayonnaise.",
-      "servings": 2, "prep_minutes": 35, "cook_minutes": 25, "total_minutes": 60,
+      "servings": 2,
+      "prep_minutes": 35,
+      "cook_minutes": 25,
+      "total_minutes": 60,
       "difficulty": "medium",
-      "countries": ["BE", "FR"],
+      "course": "main",
+      "countries": [
+        "BE",
+        "FR"
+      ],
       "terms": [],
       "ingredients": [
-        {"name": "floury potatoes", "ingredient": "Potato", "quantity": "600", "unit": "g"},
-        {"name": "neutral oil", "ingredient": "Vegetable oil", "quantity": "1", "unit": "l", "note": "or beef dripping, for frying"},
-        {"name": "live mussels", "ingredient": "Mussel", "quantity": "2", "unit": "kg"},
-        {"name": "butter", "ingredient": "Butter", "quantity": "30", "unit": "g"},
-        {"name": "onion", "ingredient": "Onion", "quantity": "1", "note": "sliced"},
-        {"name": "celery stalks", "ingredient": "Celery", "quantity": "2", "note": "sliced"},
-        {"name": "small leek", "ingredient": "Leek", "quantity": "1", "note": "sliced"},
-        {"name": "dry white wine", "ingredient": "White wine", "quantity": "200", "unit": "ml"},
-        {"name": "flat-leaf parsley", "ingredient": "Parsley", "quantity": "0.5", "unit": "bunch", "note": "chopped"},
-        {"name": "black pepper", "ingredient": "Black pepper", "quantity": "1", "unit": "tsp"},
-        {"name": "salt", "ingredient": "Salt", "quantity": "1", "unit": "tsp"},
-        {"name": "mayonnaise", "ingredient": "Mayonnaise", "quantity": "4", "unit": "tbsp", "note": "to serve"}
+        {
+          "name": "floury potatoes",
+          "ingredient": "Potato",
+          "quantity": "600",
+          "unit": "g"
+        },
+        {
+          "name": "neutral oil",
+          "ingredient": "Vegetable oil",
+          "quantity": "1",
+          "unit": "l",
+          "note": "or beef dripping, for frying"
+        },
+        {
+          "name": "live mussels",
+          "ingredient": "Mussel",
+          "quantity": "2",
+          "unit": "kg"
+        },
+        {
+          "name": "butter",
+          "ingredient": "Butter",
+          "quantity": "30",
+          "unit": "g"
+        },
+        {
+          "name": "onion",
+          "ingredient": "Onion",
+          "quantity": "1",
+          "note": "sliced"
+        },
+        {
+          "name": "celery stalks",
+          "ingredient": "Celery",
+          "quantity": "2",
+          "note": "sliced"
+        },
+        {
+          "name": "small leek",
+          "ingredient": "Leek",
+          "quantity": "1",
+          "note": "sliced"
+        },
+        {
+          "name": "dry white wine",
+          "ingredient": "White wine",
+          "quantity": "200",
+          "unit": "ml"
+        },
+        {
+          "name": "flat-leaf parsley",
+          "ingredient": "Parsley",
+          "quantity": "0.5",
+          "unit": "bunch",
+          "note": "chopped"
+        },
+        {
+          "name": "black pepper",
+          "ingredient": "Black pepper",
+          "quantity": "1",
+          "unit": "tsp"
+        },
+        {
+          "name": "salt",
+          "ingredient": "Salt",
+          "quantity": "1",
+          "unit": "tsp"
+        },
+        {
+          "name": "mayonnaise",
+          "ingredient": "Mayonnaise",
+          "quantity": "4",
+          "unit": "tbsp",
+          "note": "to serve"
+        }
       ],
       "steps": [
-        {"instruction": "Peel the potatoes, cut them into sticks 1 cm thick and leave them in cold water. Dry them very well in a towel.", "duration_seconds": 900},
-        {"instruction": "Heat the oil to 150 °C in a deep pan that is no more than half full. Fry the potatoes in two batches until soft but still pale, then drain.", "duration_seconds": 360},
-        {"instruction": "Scrub the mussels in cold water and pull off the beards. Throw away broken ones and those that stay open when you tap them."},
-        {"instruction": "Melt the butter in a large pot. Soften the onion, celery and leek without browning them.", "duration_seconds": 480},
-        {"instruction": "Add the wine and pepper and bring to a fierce boil. Tip in the mussels, cover and cook over high heat, shaking the pot twice, until the shells are wide open.", "duration_seconds": 300},
-        {"instruction": "Heat the oil to 180 °C and fry the potatoes again until crisp and golden. Drain and sprinkle with the salt.", "duration_seconds": 180},
-        {"instruction": "Throw away the mussels that stayed closed. Stir in the parsley and serve the pot at once with the fries and the mayonnaise."}
+        {
+          "instruction": "Peel the potatoes, cut them into sticks 1 cm thick and leave them in cold water. Dry them very well in a towel.",
+          "duration_seconds": 900
+        },
+        {
+          "instruction": "Heat the oil to 150 °C in a deep pan that is no more than half full. Fry the potatoes in two batches until soft but still pale, then drain.",
+          "duration_seconds": 360
+        },
+        {
+          "instruction": "Scrub the mussels in cold water and pull off the beards. Throw away broken ones and those that stay open when you tap them."
+        },
+        {
+          "instruction": "Melt the butter in a large pot. Soften the onion, celery and leek without browning them.",
+          "duration_seconds": 480
+        },
+        {
+          "instruction": "Add the wine and pepper and bring to a fierce boil. Tip in the mussels, cover and cook over high heat, shaking the pot twice, until the shells are wide open.",
+          "duration_seconds": 300
+        },
+        {
+          "instruction": "Heat the oil to 180 °C and fry the potatoes again until crisp and golden. Drain and sprinkle with the salt.",
+          "duration_seconds": 180
+        },
+        {
+          "instruction": "Throw away the mussels that stayed closed. Stir in the parsley and serve the pot at once with the fries and the mayonnaise."
+        }
       ]
     },
     {
       "title": "Stoofvlees, beef stewed in brown beer",
       "wikipedia": "Carbonade flamande",
       "description": "Beef cooked slowly in dark beer until it falls apart, in a sweet and sour sauce thickened with mustard bread. It is even better on the next day, with fries.",
-      "servings": 6, "prep_minutes": 30, "cook_minutes": 180, "total_minutes": 210,
+      "servings": 6,
+      "prep_minutes": 30,
+      "cook_minutes": 180,
+      "total_minutes": 210,
       "difficulty": "easy",
-      "countries": ["BE"],
-      "terms": [{"kind": "region", "name": "Flanders", "country": "BE"}, {"kind": "specialty", "name": "Stew"}],
+      "course": "main",
+      "countries": [
+        "BE"
+      ],
+      "terms": [
+        {
+          "kind": "region",
+          "name": "Flanders",
+          "country": "BE"
+        },
+        {
+          "kind": "specialty",
+          "name": "Stew"
+        }
+      ],
       "ingredients": [
-        {"name": "beef chuck", "ingredient": "Beef", "quantity": "1.5", "unit": "kg", "note": "in 4 cm cubes"},
-        {"name": "salt", "ingredient": "Salt", "quantity": "2", "unit": "tsp"},
-        {"name": "black pepper", "ingredient": "Black pepper", "quantity": "1", "unit": "tsp"},
-        {"name": "butter", "ingredient": "Butter", "quantity": "50", "unit": "g"},
-        {"name": "onions", "ingredient": "Onion", "quantity": "4", "note": "sliced"},
-        {"name": "Belgian brown beer", "ingredient": "Beer", "quantity": "750", "unit": "ml", "note": "a malty one that is not bitter"},
-        {"name": "beef stock", "ingredient": "Beef stock", "quantity": "250", "unit": "ml"},
-        {"name": "thyme", "ingredient": "Thyme", "quantity": "3", "unit": "sprig"},
-        {"name": "bay leaves", "ingredient": "Bay leaf", "quantity": "2"},
-        {"name": "cloves", "ingredient": "Clove", "quantity": "2"},
-        {"name": "brown bread", "ingredient": "Bread", "quantity": "2", "unit": "slice"},
-        {"name": "sharp mustard", "ingredient": "Mustard", "quantity": "2", "unit": "tbsp"},
-        {"name": "brown sugar", "ingredient": "Sugar", "quantity": "1.5", "unit": "tbsp"},
-        {"name": "cider vinegar", "ingredient": "Vinegar", "quantity": "1", "unit": "tbsp"}
+        {
+          "name": "beef chuck",
+          "ingredient": "Beef",
+          "quantity": "1.5",
+          "unit": "kg",
+          "note": "in 4 cm cubes"
+        },
+        {
+          "name": "salt",
+          "ingredient": "Salt",
+          "quantity": "2",
+          "unit": "tsp"
+        },
+        {
+          "name": "black pepper",
+          "ingredient": "Black pepper",
+          "quantity": "1",
+          "unit": "tsp"
+        },
+        {
+          "name": "butter",
+          "ingredient": "Butter",
+          "quantity": "50",
+          "unit": "g"
+        },
+        {
+          "name": "onions",
+          "ingredient": "Onion",
+          "quantity": "4",
+          "note": "sliced"
+        },
+        {
+          "name": "Belgian brown beer",
+          "ingredient": "Beer",
+          "quantity": "750",
+          "unit": "ml",
+          "note": "a malty one that is not bitter"
+        },
+        {
+          "name": "beef stock",
+          "ingredient": "Beef stock",
+          "quantity": "250",
+          "unit": "ml"
+        },
+        {
+          "name": "thyme",
+          "ingredient": "Thyme",
+          "quantity": "3",
+          "unit": "sprig"
+        },
+        {
+          "name": "bay leaves",
+          "ingredient": "Bay leaf",
+          "quantity": "2"
+        },
+        {
+          "name": "cloves",
+          "ingredient": "Clove",
+          "quantity": "2"
+        },
+        {
+          "name": "brown bread",
+          "ingredient": "Bread",
+          "quantity": "2",
+          "unit": "slice"
+        },
+        {
+          "name": "sharp mustard",
+          "ingredient": "Mustard",
+          "quantity": "2",
+          "unit": "tbsp"
+        },
+        {
+          "name": "brown sugar",
+          "ingredient": "Sugar",
+          "quantity": "1.5",
+          "unit": "tbsp"
+        },
+        {
+          "name": "cider vinegar",
+          "ingredient": "Vinegar",
+          "quantity": "1",
+          "unit": "tbsp"
+        }
       ],
       "steps": [
-        {"instruction": "Season the beef with the salt and pepper. Brown it in the butter in a heavy pot, in three batches, until it has a dark crust. Set it aside."},
-        {"instruction": "Cook the onions in the same fat over medium heat until soft and brown.", "duration_seconds": 900},
-        {"instruction": "Pour in the beer and scrape the bottom of the pot. Add the stock, thyme, bay leaves and cloves, and return the beef."},
-        {"instruction": "Spread the bread with the mustard and lay it on top, mustard side down. It will melt into the sauce."},
-        {"instruction": "Cover and simmer very gently, stirring now and then, until the beef breaks under a fork.", "duration_seconds": 9000},
-        {"instruction": "Stir in the sugar and vinegar and simmer without the lid until the sauce coats a spoon. Take out the thyme, bay leaves and cloves before serving.", "duration_seconds": 900}
+        {
+          "instruction": "Season the beef with the salt and pepper. Brown it in the butter in a heavy pot, in three batches, until it has a dark crust. Set it aside."
+        },
+        {
+          "instruction": "Cook the onions in the same fat over medium heat until soft and brown.",
+          "duration_seconds": 900
+        },
+        {
+          "instruction": "Pour in the beer and scrape the bottom of the pot. Add the stock, thyme, bay leaves and cloves, and return the beef."
+        },
+        {
+          "instruction": "Spread the bread with the mustard and lay it on top, mustard side down. It will melt into the sauce."
+        },
+        {
+          "instruction": "Cover and simmer very gently, stirring now and then, until the beef breaks under a fork.",
+          "duration_seconds": 9000
+        },
+        {
+          "instruction": "Stir in the sugar and vinegar and simmer without the lid until the sauce coats a spoon. Take out the thyme, bay leaves and cloves before serving.",
+          "duration_seconds": 900
+        }
       ]
     },
     {
       "title": "Gentse waterzooi, chicken and vegetable stew with cream",
       "wikipedia": "Waterzooi",
       "description": "Between a soup and a stew: chicken and fine vegetable strips in a pale broth bound with cream and egg yolk. Serve it in deep plates with bread for the sauce.",
-      "servings": 4, "prep_minutes": 30, "cook_minutes": 60, "total_minutes": 90,
+      "servings": 4,
+      "prep_minutes": 30,
+      "cook_minutes": 60,
+      "total_minutes": 90,
       "difficulty": "medium",
-      "countries": ["BE"],
-      "terms": [{"kind": "region", "name": "Ghent", "country": "BE"}, {"kind": "specialty", "name": "Stew"}, {"kind": "specialty", "name": "Soup"}],
+      "course": "main",
+      "countries": [
+        "BE"
+      ],
+      "terms": [
+        {
+          "kind": "region",
+          "name": "Ghent",
+          "country": "BE"
+        },
+        {
+          "kind": "specialty",
+          "name": "Stew"
+        },
+        {
+          "kind": "specialty",
+          "name": "Soup"
+        }
+      ],
       "ingredients": [
-        {"name": "chicken legs", "ingredient": "Chicken", "quantity": "1.4", "unit": "kg", "note": "bone in"},
-        {"name": "chicken stock", "ingredient": "Chicken stock", "quantity": "1.5", "unit": "l"},
-        {"name": "bay leaf", "ingredient": "Bay leaf", "quantity": "1"},
-        {"name": "thyme", "ingredient": "Thyme", "quantity": "3", "unit": "sprig"},
-        {"name": "butter", "ingredient": "Butter", "quantity": "40", "unit": "g"},
-        {"name": "leeks", "ingredient": "Leek", "quantity": "2", "note": "white part, in fine strips"},
-        {"name": "carrots", "ingredient": "Carrot", "quantity": "3", "note": "in fine strips"},
-        {"name": "celery stalks", "ingredient": "Celery", "quantity": "3", "note": "in fine strips"},
-        {"name": "waxy potatoes", "ingredient": "Potato", "quantity": "500", "unit": "g", "note": "in 2 cm cubes"},
-        {"name": "whipping cream", "ingredient": "Cream", "quantity": "200", "unit": "ml"},
-        {"name": "egg yolks", "ingredient": "Egg", "quantity": "2"},
-        {"name": "salt", "ingredient": "Salt", "quantity": "1", "unit": "tsp"},
-        {"name": "ground nutmeg", "ingredient": "Nutmeg", "quantity": "0.25", "unit": "tsp"},
-        {"name": "parsley", "ingredient": "Parsley", "quantity": "0.5", "unit": "bunch", "note": "chopped"}
+        {
+          "name": "chicken legs",
+          "ingredient": "Chicken",
+          "quantity": "1.4",
+          "unit": "kg",
+          "note": "bone in"
+        },
+        {
+          "name": "chicken stock",
+          "ingredient": "Chicken stock",
+          "quantity": "1.5",
+          "unit": "l"
+        },
+        {
+          "name": "bay leaf",
+          "ingredient": "Bay leaf",
+          "quantity": "1"
+        },
+        {
+          "name": "thyme",
+          "ingredient": "Thyme",
+          "quantity": "3",
+          "unit": "sprig"
+        },
+        {
+          "name": "butter",
+          "ingredient": "Butter",
+          "quantity": "40",
+          "unit": "g"
+        },
+        {
+          "name": "leeks",
+          "ingredient": "Leek",
+          "quantity": "2",
+          "note": "white part, in fine strips"
+        },
+        {
+          "name": "carrots",
+          "ingredient": "Carrot",
+          "quantity": "3",
+          "note": "in fine strips"
+        },
+        {
+          "name": "celery stalks",
+          "ingredient": "Celery",
+          "quantity": "3",
+          "note": "in fine strips"
+        },
+        {
+          "name": "waxy potatoes",
+          "ingredient": "Potato",
+          "quantity": "500",
+          "unit": "g",
+          "note": "in 2 cm cubes"
+        },
+        {
+          "name": "whipping cream",
+          "ingredient": "Cream",
+          "quantity": "200",
+          "unit": "ml"
+        },
+        {
+          "name": "egg yolks",
+          "ingredient": "Egg",
+          "quantity": "2"
+        },
+        {
+          "name": "salt",
+          "ingredient": "Salt",
+          "quantity": "1",
+          "unit": "tsp"
+        },
+        {
+          "name": "ground nutmeg",
+          "ingredient": "Nutmeg",
+          "quantity": "0.25",
+          "unit": "tsp"
+        },
+        {
+          "name": "parsley",
+          "ingredient": "Parsley",
+          "quantity": "0.5",
+          "unit": "bunch",
+          "note": "chopped"
+        }
       ],
       "steps": [
-        {"instruction": "Put the chicken in a pot with the stock, bay leaf and thyme. Bring to the boil, skim, and simmer gently until the thickest part reaches 74 °C in the center.", "duration_seconds": 2400},
-        {"instruction": "Lift out the chicken, take off the skin and bones and pull the meat into large pieces. Strain the broth and keep 1 liter hot."},
-        {"instruction": "Melt the butter in the pot and soften the leeks, carrots and celery without browning them.", "duration_seconds": 480},
-        {"instruction": "Add the potatoes and the hot broth and simmer until the potatoes are tender.", "duration_seconds": 900},
-        {"instruction": "Whisk the cream with the egg yolks and a ladle of hot broth. Pour it back into the pot and stir over low heat until the broth thickens slightly. It must not boil, or the yolks will curdle."},
-        {"instruction": "Return the chicken and heat it until steaming. Season with the salt and nutmeg, scatter the parsley on top and serve."}
+        {
+          "instruction": "Put the chicken in a pot with the stock, bay leaf and thyme. Bring to the boil, skim, and simmer gently until the thickest part reaches 74 °C in the center.",
+          "duration_seconds": 2400
+        },
+        {
+          "instruction": "Lift out the chicken, take off the skin and bones and pull the meat into large pieces. Strain the broth and keep 1 liter hot."
+        },
+        {
+          "instruction": "Melt the butter in the pot and soften the leeks, carrots and celery without browning them.",
+          "duration_seconds": 480
+        },
+        {
+          "instruction": "Add the potatoes and the hot broth and simmer until the potatoes are tender.",
+          "duration_seconds": 900
+        },
+        {
+          "instruction": "Whisk the cream with the egg yolks and a ladle of hot broth. Pour it back into the pot and stir over low heat until the broth thickens slightly. It must not boil, or the yolks will curdle."
+        },
+        {
+          "instruction": "Return the chicken and heat it until steaming. Season with the salt and nutmeg, scatter the parsley on top and serve."
+        }
       ]
     },
     {
       "title": "Liège waffles with pearl sugar",
       "wikipedia": "Belgian waffle",
       "description": "Small, dense waffles of butter dough with lumps of sugar that melt and caramelize on the iron. Eat them warm and plain. Wipe the iron with care: the sugar is very hot.",
-      "servings": 10, "prep_minutes": 25, "cook_minutes": 30, "total_minutes": 145,
+      "servings": 10,
+      "prep_minutes": 25,
+      "cook_minutes": 30,
+      "total_minutes": 145,
       "difficulty": "medium",
-      "countries": ["BE"],
-      "terms": [{"kind": "region", "name": "Liège", "country": "BE"}, {"kind": "specialty", "name": "Dessert"}],
+      "course": "dessert",
+      "countries": [
+        "BE"
+      ],
+      "terms": [
+        {
+          "kind": "region",
+          "name": "Liège",
+          "country": "BE"
+        },
+        {
+          "kind": "specialty",
+          "name": "Dessert"
+        }
+      ],
       "ingredients": [
-        {"name": "lukewarm milk", "ingredient": "Milk", "quantity": "120", "unit": "ml"},
-        {"name": "dried yeast", "ingredient": "Yeast", "quantity": "7", "unit": "g"},
-        {"name": "bread flour", "ingredient": "Flour", "quantity": "400", "unit": "g"},
-        {"name": "brown sugar", "ingredient": "Sugar", "quantity": "20", "unit": "g"},
-        {"name": "salt", "ingredient": "Salt", "quantity": "1", "unit": "tsp"},
-        {"name": "ground cinnamon", "ingredient": "Cinnamon", "quantity": "0.5", "unit": "tsp"},
-        {"name": "eggs", "ingredient": "Egg", "quantity": "2"},
-        {"name": "vanilla extract", "ingredient": "Vanilla", "quantity": "2", "unit": "tsp"},
-        {"name": "soft butter", "ingredient": "Butter", "quantity": "180", "unit": "g"},
-        {"name": "pearl sugar", "ingredient": "Sugar", "quantity": "200", "unit": "g", "note": "or sugar cubes, roughly crushed"}
+        {
+          "name": "lukewarm milk",
+          "ingredient": "Milk",
+          "quantity": "120",
+          "unit": "ml"
+        },
+        {
+          "name": "dried yeast",
+          "ingredient": "Yeast",
+          "quantity": "7",
+          "unit": "g"
+        },
+        {
+          "name": "bread flour",
+          "ingredient": "Flour",
+          "quantity": "400",
+          "unit": "g"
+        },
+        {
+          "name": "brown sugar",
+          "ingredient": "Sugar",
+          "quantity": "20",
+          "unit": "g"
+        },
+        {
+          "name": "salt",
+          "ingredient": "Salt",
+          "quantity": "1",
+          "unit": "tsp"
+        },
+        {
+          "name": "ground cinnamon",
+          "ingredient": "Cinnamon",
+          "quantity": "0.5",
+          "unit": "tsp"
+        },
+        {
+          "name": "eggs",
+          "ingredient": "Egg",
+          "quantity": "2"
+        },
+        {
+          "name": "vanilla extract",
+          "ingredient": "Vanilla",
+          "quantity": "2",
+          "unit": "tsp"
+        },
+        {
+          "name": "soft butter",
+          "ingredient": "Butter",
+          "quantity": "180",
+          "unit": "g"
+        },
+        {
+          "name": "pearl sugar",
+          "ingredient": "Sugar",
+          "quantity": "200",
+          "unit": "g",
+          "note": "or sugar cubes, roughly crushed"
+        }
       ],
       "steps": [
-        {"instruction": "Stir the yeast into the milk and wait until it foams.", "duration_seconds": 300},
-        {"instruction": "Mix the flour, brown sugar, salt and cinnamon. Add the yeast milk, eggs and vanilla and knead for 5 minutes."},
-        {"instruction": "Knead in the butter piece by piece, for about 8 minutes, until the dough is smooth and pulls away from the bowl."},
-        {"instruction": "Cover and let it rise until doubled.", "duration_seconds": 5400},
-        {"instruction": "Knead in the pearl sugar quickly, divide the dough into 10 balls and let them rest.", "duration_seconds": 900},
-        {"instruction": "Heat a waffle iron with deep squares to medium. Bake each ball for about 4 minutes, until deep brown with a glossy layer of caramel.", "duration_seconds": 240},
-        {"instruction": "Cool on a rack for a few minutes, because the melted sugar burns. Serve warm."}
+        {
+          "instruction": "Stir the yeast into the milk and wait until it foams.",
+          "duration_seconds": 300
+        },
+        {
+          "instruction": "Mix the flour, brown sugar, salt and cinnamon. Add the yeast milk, eggs and vanilla and knead for 5 minutes."
+        },
+        {
+          "instruction": "Knead in the butter piece by piece, for about 8 minutes, until the dough is smooth and pulls away from the bowl."
+        },
+        {
+          "instruction": "Cover and let it rise until doubled.",
+          "duration_seconds": 5400
+        },
+        {
+          "instruction": "Knead in the pearl sugar quickly, divide the dough into 10 balls and let them rest.",
+          "duration_seconds": 900
+        },
+        {
+          "instruction": "Heat a waffle iron with deep squares to medium. Bake each ball for about 4 minutes, until deep brown with a glossy layer of caramel.",
+          "duration_seconds": 240
+        },
+        {
+          "instruction": "Cool on a rack for a few minutes, because the melted sugar burns. Serve warm."
+        }
+      ]
+    },
+    {
+      "title": "Garnaalkroketten, grey shrimp croquettes",
+      "wikipedia": "Belgian cuisine",
+      "pictured": false,
+      "description": "A thin crisp shell around a creamy sauce full of small North Sea shrimp, served with fried parsley and lemon. The filling must be ice cold when you shape it.",
+      "servings": 4,
+      "prep_minutes": 45,
+      "cook_minutes": 25,
+      "total_minutes": 310,
+      "difficulty": "hard",
+      "course": "starter",
+      "countries": [
+        "BE"
+      ],
+      "terms": [
+        {
+          "kind": "region",
+          "name": "Flanders",
+          "country": "BE"
+        },
+        {
+          "kind": "specialty",
+          "name": "Fritter"
+        }
+      ],
+      "ingredients": [
+        {
+          "name": "butter",
+          "ingredient": "Butter",
+          "quantity": "70",
+          "unit": "g"
+        },
+        {
+          "name": "plain flour",
+          "ingredient": "Flour",
+          "quantity": "90",
+          "unit": "g",
+          "note": "for the sauce"
+        },
+        {
+          "name": "fish stock",
+          "ingredient": "Fish stock",
+          "quantity": "250",
+          "unit": "ml"
+        },
+        {
+          "name": "milk",
+          "ingredient": "Milk",
+          "quantity": "250",
+          "unit": "ml"
+        },
+        {
+          "name": "Gruyère",
+          "ingredient": "Gruyère",
+          "quantity": "50",
+          "unit": "g",
+          "note": "grated"
+        },
+        {
+          "name": "egg yolks",
+          "ingredient": "Egg",
+          "quantity": "2"
+        },
+        {
+          "name": "lemon juice",
+          "ingredient": "Lemon",
+          "quantity": "1",
+          "unit": "tbsp"
+        },
+        {
+          "name": "salt",
+          "ingredient": "Salt",
+          "quantity": "0.5",
+          "unit": "tsp"
+        },
+        {
+          "name": "cayenne pepper",
+          "ingredient": "Cayenne pepper",
+          "text": "A pinch of cayenne pepper"
+        },
+        {
+          "name": "peeled grey shrimp",
+          "ingredient": "Shrimp",
+          "quantity": "300",
+          "unit": "g",
+          "note": "cooked, or the smallest cooked shrimp you can find"
+        },
+        {
+          "name": "plain flour",
+          "ingredient": "Flour",
+          "quantity": "60",
+          "unit": "g",
+          "section": "For the coating"
+        },
+        {
+          "name": "eggs",
+          "ingredient": "Egg",
+          "quantity": "2",
+          "section": "For the coating"
+        },
+        {
+          "name": "fine dry breadcrumbs",
+          "ingredient": "Breadcrumbs",
+          "quantity": "150",
+          "unit": "g",
+          "section": "For the coating"
+        },
+        {
+          "name": "frying oil",
+          "ingredient": "Vegetable oil",
+          "quantity": "1.5",
+          "unit": "l",
+          "section": "For frying and serving"
+        },
+        {
+          "name": "parsley",
+          "ingredient": "Parsley",
+          "quantity": "1",
+          "unit": "bunch",
+          "note": "small, washed and very dry",
+          "section": "For frying and serving"
+        },
+        {
+          "name": "lemon",
+          "ingredient": "Lemon",
+          "quantity": "1",
+          "section": "For frying and serving"
+        }
+      ],
+      "steps": [
+        {
+          "instruction": "Melt the butter, stir in the 90 g of flour and cook for 2 minutes. Whisk in the fish stock and milk and simmer, stirring, until very thick.",
+          "duration_seconds": 360
+        },
+        {
+          "instruction": "Off the heat, beat in the Gruyère, egg yolks, lemon juice, salt and cayenne. Dry the shrimp well with paper and fold them in."
+        },
+        {
+          "instruction": "Spread the mixture 2 cm thick in an oiled dish, press cling film on it and chill until firm.",
+          "duration_seconds": 14400
+        },
+        {
+          "instruction": "With floured hands, shape 12 short rolls. Turn them in the flour, then in the beaten eggs, then in the breadcrumbs. Coat them a second time with egg and crumbs, so that they do not burst."
+        },
+        {
+          "instruction": "Heat the oil to 180 °C in a deep pot, not more than half full. Fry 3 or 4 croquettes at a time until deep golden and hot in the center.",
+          "duration_seconds": 240
+        },
+        {
+          "instruction": "Drain on paper. Fry the dry parsley for a few seconds, standing back because it spits."
+        },
+        {
+          "instruction": "Serve the croquettes at once with the parsley and lemon wedges."
+        }
+      ]
+    },
+    {
+      "title": "Boulets à la liégeoise, meatballs in sweet and sour sauce",
+      "wikipedia": "Belgian cuisine",
+      "pictured": false,
+      "description": "Big, soft meatballs in a dark onion sauce with vinegar, brown sugar and the pear and apple syrup of Liège. Fries belong beside them.",
+      "servings": 4,
+      "prep_minutes": 30,
+      "cook_minutes": 75,
+      "total_minutes": 105,
+      "difficulty": "easy",
+      "course": "main",
+      "countries": [
+        "BE"
+      ],
+      "terms": [
+        {
+          "kind": "region",
+          "name": "Liège",
+          "country": "BE"
+        }
+      ],
+      "ingredients": [
+        {
+          "name": "white bread",
+          "ingredient": "Bread",
+          "quantity": "2",
+          "unit": "slice"
+        },
+        {
+          "name": "milk",
+          "ingredient": "Milk",
+          "quantity": "100",
+          "unit": "ml"
+        },
+        {
+          "name": "ground pork",
+          "ingredient": "Ground pork",
+          "quantity": "400",
+          "unit": "g"
+        },
+        {
+          "name": "ground beef",
+          "ingredient": "Ground beef",
+          "quantity": "400",
+          "unit": "g"
+        },
+        {
+          "name": "onion",
+          "ingredient": "Onion",
+          "quantity": "1"
+        },
+        {
+          "name": "egg",
+          "ingredient": "Egg",
+          "quantity": "1"
+        },
+        {
+          "name": "parsley",
+          "ingredient": "Parsley",
+          "quantity": "3",
+          "unit": "tbsp",
+          "note": "chopped"
+        },
+        {
+          "name": "ground nutmeg",
+          "ingredient": "Nutmeg",
+          "quantity": "0.25",
+          "unit": "tsp"
+        },
+        {
+          "name": "salt",
+          "ingredient": "Salt",
+          "quantity": "1.5",
+          "unit": "tsp"
+        },
+        {
+          "name": "black pepper",
+          "ingredient": "Black pepper",
+          "quantity": "0.5",
+          "unit": "tsp"
+        },
+        {
+          "name": "butter",
+          "ingredient": "Butter",
+          "quantity": "40",
+          "unit": "g"
+        },
+        {
+          "name": "onions",
+          "ingredient": "Onion",
+          "quantity": "3",
+          "section": "For the sauce"
+        },
+        {
+          "name": "brown sugar",
+          "ingredient": "Sugar",
+          "quantity": "1",
+          "unit": "tbsp",
+          "section": "For the sauce"
+        },
+        {
+          "name": "plain flour",
+          "ingredient": "Flour",
+          "quantity": "1",
+          "unit": "tbsp",
+          "section": "For the sauce"
+        },
+        {
+          "name": "red wine vinegar",
+          "ingredient": "Vinegar",
+          "quantity": "3",
+          "unit": "tbsp",
+          "section": "For the sauce"
+        },
+        {
+          "name": "beef stock",
+          "ingredient": "Beef stock",
+          "quantity": "500",
+          "unit": "ml",
+          "section": "For the sauce"
+        },
+        {
+          "name": "Liège syrup",
+          "ingredient": "Fruit syrup",
+          "quantity": "3",
+          "unit": "tbsp",
+          "note": "or apple butter",
+          "section": "For the sauce"
+        },
+        {
+          "name": "bay leaf",
+          "ingredient": "Bay leaf",
+          "quantity": "1",
+          "section": "For the sauce"
+        },
+        {
+          "name": "thyme",
+          "ingredient": "Thyme",
+          "quantity": "2",
+          "unit": "sprig",
+          "section": "For the sauce"
+        },
+        {
+          "name": "cloves",
+          "ingredient": "Cloves",
+          "quantity": "2",
+          "section": "For the sauce"
+        },
+        {
+          "name": "raisins",
+          "ingredient": "Raisins",
+          "quantity": "50",
+          "unit": "g",
+          "section": "For the sauce"
+        }
+      ],
+      "steps": [
+        {
+          "instruction": "Soak the bread in the milk for 5 minutes and mash it with a fork.",
+          "duration_seconds": 300
+        },
+        {
+          "instruction": "Mix it with the pork, beef, chopped onion, egg, parsley, nutmeg, salt and pepper. Shape 8 balls with wet hands."
+        },
+        {
+          "instruction": "Brown the meatballs on all sides in the butter in a wide pot, then lift them out.",
+          "duration_seconds": 720
+        },
+        {
+          "instruction": "Cook the sliced onions in the same fat until golden. Add the brown sugar and let it melt, then stir in the flour.",
+          "duration_seconds": 900
+        },
+        {
+          "instruction": "Add the vinegar and boil for 1 minute. Stir in the stock, syrup, bay leaf, thyme and cloves."
+        },
+        {
+          "instruction": "Return the meatballs, cover and simmer over low heat until they read 71 °C in the center.",
+          "duration_seconds": 1800
+        },
+        {
+          "instruction": "Add the raisins and simmer without the lid until the sauce is glossy. Take out the bay leaf, thyme and cloves and serve.",
+          "duration_seconds": 720
+        }
+      ]
+    },
+    {
+      "title": "Stoemp with sausages, mashed potatoes and carrots",
+      "wikipedia": "Stoemp",
+      "description": "Potatoes roughly crushed with carrots, leek and butter, under a brown sausage and its juice. Keep some lumps: it is not a fine purée.",
+      "servings": 4,
+      "prep_minutes": 20,
+      "cook_minutes": 40,
+      "total_minutes": 60,
+      "difficulty": "easy",
+      "course": "main",
+      "countries": [
+        "BE"
+      ],
+      "terms": [
+        {
+          "kind": "region",
+          "name": "Brussels",
+          "country": "BE"
+        }
+      ],
+      "ingredients": [
+        {
+          "name": "floury potatoes",
+          "ingredient": "Potato",
+          "quantity": "1",
+          "unit": "kg",
+          "note": "in chunks"
+        },
+        {
+          "name": "carrots",
+          "ingredient": "Carrot",
+          "quantity": "500",
+          "unit": "g",
+          "note": "in thick slices"
+        },
+        {
+          "name": "salt",
+          "ingredient": "Salt",
+          "quantity": "1.5",
+          "unit": "tsp"
+        },
+        {
+          "name": "butter",
+          "ingredient": "Butter",
+          "quantity": "80",
+          "unit": "g"
+        },
+        {
+          "name": "fresh pork sausages",
+          "ingredient": "Sausage",
+          "quantity": "4"
+        },
+        {
+          "name": "onion",
+          "ingredient": "Onion",
+          "quantity": "1"
+        },
+        {
+          "name": "leek",
+          "ingredient": "Leek",
+          "quantity": "1"
+        },
+        {
+          "name": "milk",
+          "ingredient": "Milk",
+          "quantity": "100",
+          "unit": "ml",
+          "note": "hot"
+        },
+        {
+          "name": "ground nutmeg",
+          "ingredient": "Nutmeg",
+          "quantity": "0.25",
+          "unit": "tsp"
+        },
+        {
+          "name": "black pepper",
+          "ingredient": "Black pepper",
+          "quantity": "0.5",
+          "unit": "tsp"
+        }
+      ],
+      "steps": [
+        {
+          "instruction": "Cover the potatoes and carrots with water, add 1 teaspoon of the salt and boil until very tender.",
+          "duration_seconds": 1320
+        },
+        {
+          "instruction": "Meanwhile fry the sausages in 20 g of the butter over medium heat, turning them often, until brown and 71 °C in the center.",
+          "duration_seconds": 1200
+        },
+        {
+          "instruction": "Soften the onion and leek in another 20 g of the butter without browning.",
+          "duration_seconds": 600
+        },
+        {
+          "instruction": "Drain the potatoes and carrots and let them steam dry for 1 minute. Crush them roughly with the hot milk and the rest of the butter."
+        },
+        {
+          "instruction": "Fold in the onion and leek. Season with the nutmeg, pepper and the rest of the salt."
+        },
+        {
+          "instruction": "Add 4 tablespoons of water to the sausage pan and scrape up the brown bits. Serve the sausages on the stoemp with this juice."
+        }
+      ],
+      "pictured": false
+    },
+    {
+      "title": "Chicons au gratin, endives with ham and cheese sauce",
+      "wikipedia": "Belgian cuisine",
+      "pictured": false,
+      "description": "Tender Belgian endives rolled in ham and baked under a cheese sauce. A little bitter, a little sweet. Press the water out of the endives, or the sauce turns thin.",
+      "servings": 4,
+      "prep_minutes": 25,
+      "cook_minutes": 65,
+      "total_minutes": 90,
+      "difficulty": "easy",
+      "course": "main",
+      "countries": [
+        "BE"
+      ],
+      "terms": [],
+      "ingredients": [
+        {
+          "name": "Belgian endives",
+          "ingredient": "Endive",
+          "quantity": "8"
+        },
+        {
+          "name": "butter",
+          "ingredient": "Butter",
+          "quantity": "80",
+          "unit": "g"
+        },
+        {
+          "name": "sugar",
+          "ingredient": "Sugar",
+          "quantity": "1",
+          "unit": "tsp"
+        },
+        {
+          "name": "lemon juice",
+          "ingredient": "Lemon",
+          "quantity": "1",
+          "unit": "tbsp"
+        },
+        {
+          "name": "salt",
+          "ingredient": "Salt",
+          "quantity": "0.5",
+          "unit": "tsp"
+        },
+        {
+          "name": "plain flour",
+          "ingredient": "Flour",
+          "quantity": "50",
+          "unit": "g"
+        },
+        {
+          "name": "milk",
+          "ingredient": "Milk",
+          "quantity": "600",
+          "unit": "ml"
+        },
+        {
+          "name": "Gruyère",
+          "ingredient": "Gruyère",
+          "quantity": "150",
+          "unit": "g",
+          "note": "grated"
+        },
+        {
+          "name": "ground nutmeg",
+          "ingredient": "Nutmeg",
+          "quantity": "0.25",
+          "unit": "tsp"
+        },
+        {
+          "name": "black pepper",
+          "ingredient": "Black pepper",
+          "quantity": "0.25",
+          "unit": "tsp"
+        },
+        {
+          "name": "cooked ham",
+          "ingredient": "Ham",
+          "quantity": "8",
+          "unit": "slice"
+        }
+      ],
+      "steps": [
+        {
+          "instruction": "Trim the endives and cut a small cone out of the hard, bitter base."
+        },
+        {
+          "instruction": "Lay them in a wide pan with 30 g of the butter, the sugar, lemon juice, salt and 100 ml of water. Cover and cook gently, turning once, until a knife goes in easily.",
+          "duration_seconds": 2100
+        },
+        {
+          "instruction": "Drain the endives standing up in a sieve and press out the water.",
+          "duration_seconds": 600
+        },
+        {
+          "instruction": "Heat the oven to 200 °C. Melt the rest of the butter, stir in the flour for 2 minutes, then whisk in the milk and simmer until thick.",
+          "duration_seconds": 360
+        },
+        {
+          "instruction": "Off the heat, stir in two thirds of the Gruyère, the nutmeg and pepper."
+        },
+        {
+          "instruction": "Roll each endive in a slice of ham and lay them side by side in a baking dish. Cover with the sauce and the rest of the cheese."
+        },
+        {
+          "instruction": "Bake until brown and bubbling. Wait 5 minutes before serving.",
+          "duration_seconds": 1320
+        }
+      ]
+    },
+    {
+      "title": "Belgian frites, fries cooked twice",
+      "wikipedia": "French fries",
+      "description": "Thick fries, soft inside and crisp outside, because they go into the oil twice. Friteries serve them in a paper cone with mayonnaise. Beef fat gives the deepest taste.",
+      "servings": 4,
+      "prep_minutes": 25,
+      "cook_minutes": 25,
+      "total_minutes": 90,
+      "difficulty": "medium",
+      "course": "side",
+      "countries": [
+        "BE"
+      ],
+      "terms": [],
+      "ingredients": [
+        {
+          "name": "floury potatoes",
+          "ingredient": "Potato",
+          "quantity": "1.2",
+          "unit": "kg",
+          "note": "such as Bintje or Maris Piper"
+        },
+        {
+          "name": "beef dripping",
+          "ingredient": "Beef fat",
+          "quantity": "2",
+          "unit": "l",
+          "note": "melted, or peanut or sunflower oil"
+        },
+        {
+          "name": "fine salt",
+          "ingredient": "Salt",
+          "quantity": "1",
+          "unit": "tsp"
+        },
+        {
+          "name": "mayonnaise",
+          "ingredient": "Mayonnaise",
+          "quantity": "150",
+          "unit": "g"
+        }
+      ],
+      "steps": [
+        {
+          "instruction": "Peel the potatoes and cut them into sticks 1 cm thick. Rinse them quickly and dry them very well in a cloth."
+        },
+        {
+          "instruction": "Heat the dripping to 150 °C in a deep pot, not more than half full. Never leave it alone on the heat."
+        },
+        {
+          "instruction": "Fry the potatoes in small batches until soft but still pale.",
+          "duration_seconds": 360
+        },
+        {
+          "instruction": "Spread them out and let them cool completely.",
+          "duration_seconds": 1800
+        },
+        {
+          "instruction": "Heat the fat to 180 °C. Fry the potatoes again in small batches until golden and crisp. They sound dry when you shake the basket.",
+          "duration_seconds": 180
+        },
+        {
+          "instruction": "Drain on paper, toss with the salt and serve at once with the mayonnaise."
+        }
+      ]
+    },
+    {
+      "title": "Speculoos, crisp caramel and cinnamon biscuits",
+      "wikipedia": "Speculoos",
+      "description": "Thin, brittle biscuits that taste of dark sugar and cinnamon, eaten with coffee and baked for Saint Nicholas. They get crisp only when they are cold.",
+      "servings": 12,
+      "prep_minutes": 25,
+      "cook_minutes": 30,
+      "total_minutes": 210,
+      "difficulty": "easy",
+      "course": "dessert",
+      "countries": [
+        "BE",
+        "NL"
+      ],
+      "terms": [
+        {
+          "kind": "specialty",
+          "name": "Pastry"
+        }
+      ],
+      "ingredients": [
+        {
+          "name": "soft butter",
+          "ingredient": "Butter",
+          "quantity": "150",
+          "unit": "g"
+        },
+        {
+          "name": "dark brown sugar",
+          "ingredient": "Sugar",
+          "quantity": "200",
+          "unit": "g"
+        },
+        {
+          "name": "salt",
+          "ingredient": "Salt",
+          "quantity": "0.25",
+          "unit": "tsp"
+        },
+        {
+          "name": "milk",
+          "ingredient": "Milk",
+          "quantity": "3",
+          "unit": "tbsp"
+        },
+        {
+          "name": "plain flour",
+          "ingredient": "Flour",
+          "quantity": "300",
+          "unit": "g"
+        },
+        {
+          "name": "baking soda",
+          "ingredient": "Baking soda",
+          "quantity": "0.5",
+          "unit": "tsp"
+        },
+        {
+          "name": "ground cinnamon",
+          "ingredient": "Cinnamon",
+          "quantity": "2",
+          "unit": "tsp"
+        },
+        {
+          "name": "ground cloves",
+          "ingredient": "Cloves",
+          "text": "A pinch of ground cloves"
+        }
+      ],
+      "steps": [
+        {
+          "instruction": "Beat the butter with the brown sugar and salt until smooth, then stir in the milk."
+        },
+        {
+          "instruction": "Mix the flour with the baking soda, cinnamon and cloves. Stir it into the butter until you have a firm dough."
+        },
+        {
+          "instruction": "Shape a flat block, wrap it and chill until hard. A whole night is even better.",
+          "duration_seconds": 7200
+        },
+        {
+          "instruction": "Heat the oven to 170 °C and line two trays with baking paper."
+        },
+        {
+          "instruction": "Roll the dough 4 mm thick on a floured table. Press it into floured wooden molds, or cut out about 36 shapes, and lay them on the trays."
+        },
+        {
+          "instruction": "Bake one tray at a time until the edges are a shade darker. They are still soft now.",
+          "duration_seconds": 780
+        },
+        {
+          "instruction": "Cool on a rack until crisp. Keep them in a closed tin.",
+          "duration_seconds": 1800
+        }
       ]
     }
   ]

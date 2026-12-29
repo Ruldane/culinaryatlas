@@ -8,6 +8,7 @@
       "description": "Egg pasta in a soft sauce of cream, egg yolk, ham and Parmesan. The name means \"in the pope's style\", and it is quoted as the unofficial national dish of Vatican City.",
       "servings": 4, "prep_minutes": 10, "cook_minutes": 20, "total_minutes": 30,
       "difficulty": "easy",
+      "course": "main",
       "countries": ["VA", "IT"],
       "terms": [{"kind": "specialty", "name": "Noodles"}],
       "ingredients": [

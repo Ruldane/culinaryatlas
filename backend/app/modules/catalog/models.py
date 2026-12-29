@@ -101,6 +101,19 @@ class Recipe(Base):
     created_at: Mapped[datetime] = mapped_column(server_default=func.now())
 
 
+COURSES = (
+    "breakfast",
+    "starter",
+    "soup",
+    "main",
+    "side",
+    "bread",
+    "dessert",
+    "sauce",
+    "drink",
+)
+
+
 class RecipeVersion(Base):
     """The content of a recipe at one moment. Its words never change after publication."""
 
@@ -109,6 +122,7 @@ class RecipeVersion(Base):
         UniqueConstraint("recipe_id", "revision"),
         CheckConstraint("origin IN ('user', 'imported', 'ai')", name="origin"),
         CheckConstraint("difficulty IN ('easy', 'medium', 'hard')", name="difficulty"),
+        CheckConstraint(f"course IN {COURSES}", name="course"),
         CheckConstraint("servings > 0", name="servings"),
     )
 
@@ -125,7 +139,9 @@ class RecipeVersion(Base):
     cook_minutes: Mapped[int | None]
     total_minutes: Mapped[int | None]
     difficulty: Mapped[str | None]
-    # Among servings, time and difficulty.
+    # What kind of dish it is, to choose among many.
+    course: Mapped[str | None]
+    # Among servings, time, difficulty and course.
     estimated: Mapped[list[str]] = mapped_column(ARRAY(Text), server_default=text("'{}'"))
     # The version that this one adapts.
     parent_version_id: Mapped[UUID | None] = mapped_column(

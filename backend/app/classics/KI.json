@@ -11,6 +11,7 @@
       "cook_minutes": 25,
       "total_minutes": 50,
       "difficulty": "easy",
+      "course": "main",
       "countries": ["KI"],
       "terms": [],
       "ingredients": [
@@ -44,6 +45,7 @@
       "cook_minutes": 115,
       "total_minutes": 145,
       "difficulty": "easy",
+      "course": "main",
       "countries": ["KI"],
       "terms": [{"kind": "specialty", "name": "Stew"}],
       "ingredients": [

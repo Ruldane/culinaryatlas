@@ -8,6 +8,7 @@
       "description": "Chickpea flour, water and olive oil baked in a very hot tin: crusty on top, almost like custard inside. It is cut into squares and eaten warm with plenty of pepper.",
       "servings": 6, "prep_minutes": 10, "cook_minutes": 50, "total_minutes": 180,
       "difficulty": "easy",
+      "course": "starter",
       "countries": ["GI"],
       "terms": [{"kind": "specialty", "name": "Bread"}],
       "ingredients": [

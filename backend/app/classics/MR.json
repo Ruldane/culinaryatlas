@@ -8,6 +8,7 @@
       "description": "Rice that drinks up the broth of lamb and vegetables, all cooked in a single pot. Browning the lamb slowly gives the rice its color, without any spice mix.",
       "servings": 5, "prep_minutes": 25, "cook_minutes": 100, "total_minutes": 125,
       "difficulty": "easy",
+      "course": "main",
       "countries": ["MR"],
       "terms": [{"kind": "specialty", "name": "Rice"}],
       "ingredients": [
@@ -39,6 +40,7 @@
       "description": "Fluffy couscous under a mild chicken and white bean stew with tomato and onion, served in one big dish to share. Keep the broth thin, so that the grain can soak it up.",
       "servings": 6, "prep_minutes": 20, "cook_minutes": 60, "total_minutes": 80,
       "difficulty": "easy",
+      "course": "main",
       "countries": ["MR"],
       "terms": [{"kind": "specialty", "name": "Stew"}],
       "ingredients": [
@@ -71,6 +73,7 @@
       "description": "Thin, soft pancakes torn into pieces and soaked with a sauce of lamb, carrot and onion. Let the batter rest, so that the pancakes bend without breaking.",
       "servings": 4, "prep_minutes": 25, "cook_minutes": 100, "total_minutes": 125,
       "difficulty": "medium",
+      "course": "main",
       "countries": ["MR"],
       "terms": [],
       "ingredients": [
@@ -101,6 +104,7 @@
       "description": "Warm, sweet millet porridge under cold yogurt and grated coconut. The contrast of hot and cold is the best part, so pour the yogurt on at the table.",
       "servings": 4, "prep_minutes": 10, "cook_minutes": 20, "total_minutes": 30,
       "difficulty": "easy",
+      "course": "breakfast",
       "countries": ["MR", "SN"],
       "terms": [{"kind": "specialty", "name": "Porridge"}, {"kind": "specialty", "name": "Dessert"}],
       "ingredients": [

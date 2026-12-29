@@ -11,6 +11,7 @@
       "cook_minutes": 150,
       "total_minutes": 185,
       "difficulty": "medium",
+      "course": "main",
       "countries": ["JO", "PS", "SY", "IQ", "SA"],
       "terms": [{"kind": "specialty", "name": "Rice"}, {"kind": "specialty", "name": "Stew"}],
       "ingredients": [
@@ -51,6 +52,7 @@
       "cook_minutes": 30,
       "total_minutes": 40,
       "difficulty": "easy",
+      "course": "main",
       "countries": ["JO", "PS"],
       "terms": [],
       "ingredients": [
@@ -81,6 +83,7 @@
       "cook_minutes": 95,
       "total_minutes": 830,
       "difficulty": "easy",
+      "course": "sauce",
       "countries": ["JO", "LB", "SY", "PS", "IL"],
       "terms": [],
       "ingredients": [
@@ -113,6 +116,7 @@
       "cook_minutes": 40,
       "total_minutes": 130,
       "difficulty": "medium",
+      "course": "dessert",
       "countries": ["JO", "EG", "PS", "SY", "LB"],
       "terms": [{"kind": "specialty", "name": "Pastry"}, {"kind": "specialty", "name": "Dessert"}],
       "ingredients": [

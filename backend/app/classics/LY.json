@@ -14,6 +14,7 @@
       "cook_minutes": 120,
       "total_minutes": 160,
       "difficulty": "hard",
+      "course": "main",
       "countries": ["LY"],
       "terms": [{"kind": "specialty", "name": "Stew"}],
       "ingredients": [
@@ -56,6 +57,7 @@
       "cook_minutes": 60,
       "total_minutes": 80,
       "difficulty": "easy",
+      "course": "main",
       "countries": ["LY"],
       "terms": [{"kind": "specialty", "name": "Noodles"}, {"kind": "specialty", "name": "Stew"}],
       "ingredients": [

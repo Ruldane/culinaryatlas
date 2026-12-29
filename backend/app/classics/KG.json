@@ -11,6 +11,7 @@
       "cook_minutes": 70,
       "total_minutes": 90,
       "difficulty": "easy",
+      "course": "main",
       "countries": ["KG", "KZ", "TM", "UZ"],
       "terms": [{"kind": "specialty", "name": "Stew"}],
       "ingredients": [
@@ -42,6 +43,7 @@
       "cook_minutes": 45,
       "total_minutes": 80,
       "difficulty": "medium",
+      "course": "main",
       "countries": ["KG", "KZ", "UZ", "CN"],
       "terms": [{"kind": "specialty", "name": "Noodles"}],
       "ingredients": [
@@ -82,6 +84,7 @@
       "cook_minutes": 30,
       "total_minutes": 195,
       "difficulty": "medium",
+      "course": "main",
       "countries": ["KG"],
       "terms": [{"kind": "region", "name": "Karakol", "country": "KG"}, {"kind": "specialty", "name": "Noodles"}],
       "ingredients": [
@@ -121,6 +124,7 @@
       "cook_minutes": 30,
       "total_minutes": 100,
       "difficulty": "medium",
+      "course": "bread",
       "countries": ["KG", "KZ", "UZ"],
       "terms": [{"kind": "specialty", "name": "Bread"}],
       "ingredients": [

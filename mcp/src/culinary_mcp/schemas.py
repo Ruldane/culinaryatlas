@@ -45,8 +45,10 @@ class RecipeSummary(RecipeLink):
     description: str
     total_minutes: int | None
     difficulty: str | None
+    course: str | None = Field(default=None, description="Kind of dish: main, dessert, soup...")
     estimated: list[str] = Field(
-        default=[], description="Which of servings, time and difficulty an AI estimated."
+        default=[],
+        description="Which of these facts an AI estimated: servings, time, difficulty...",
     )
     origin: Origin = Field(description="Who wrote it: a cook, a credited source, or an AI.")
     countries: list[CountryName]
@@ -103,8 +105,10 @@ class RecipeText(BaseModel):
     cook_minutes: int | None
     total_minutes: int | None
     difficulty: str | None
+    course: str | None = Field(default=None, description="Kind of dish: main, dessert, soup...")
     estimated: list[str] = Field(
-        default=[], description="Which of servings, time and difficulty an AI estimated."
+        default=[],
+        description="Which of these facts an AI estimated: servings, time, difficulty...",
     )
     ingredients: list[Ingredient]
     steps: list[Step]

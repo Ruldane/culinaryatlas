@@ -11,6 +11,7 @@
       "cook_minutes": 12,
       "total_minutes": 525,
       "difficulty": "easy",
+      "course": "main",
       "countries": ["BA", "RS", "HR", "ME", "MK", "SI", "XK"],
       "terms": [{"kind": "specialty", "name": "Grill"}],
       "ingredients": [
@@ -45,6 +46,7 @@
       "cook_minutes": 210,
       "total_minutes": 245,
       "difficulty": "easy",
+      "course": "main",
       "countries": ["BA"],
       "terms": [{"kind": "specialty", "name": "Stew"}],
       "ingredients": [
@@ -83,6 +85,7 @@
       "cook_minutes": 80,
       "total_minutes": 105,
       "difficulty": "medium",
+      "course": "soup",
       "countries": ["BA"],
       "terms": [{"kind": "region", "name": "Sarajevo", "country": "BA"}, {"kind": "specialty", "name": "Soup"}],
       "ingredients": [
@@ -120,6 +123,7 @@
       "cook_minutes": 25,
       "total_minutes": 175,
       "difficulty": "easy",
+      "course": "dessert",
       "countries": ["BA", "HR", "RS", "MK"],
       "terms": [{"kind": "specialty", "name": "Dessert"}],
       "ingredients": [

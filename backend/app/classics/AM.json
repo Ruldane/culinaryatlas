@@ -11,6 +11,7 @@
       "cook_minutes": 35,
       "total_minutes": 310,
       "difficulty": "easy",
+      "course": "main",
       "countries": ["AM"],
       "terms": [{"kind": "specialty", "name": "Grill"}],
       "ingredients": [
@@ -47,6 +48,7 @@
       "cook_minutes": 60,
       "total_minutes": 75,
       "difficulty": "easy",
+      "course": "soup",
       "countries": ["AM"],
       "terms": [{"kind": "specialty", "name": "Soup"}],
       "ingredients": [
@@ -79,6 +81,7 @@
       "cook_minutes": 100,
       "total_minutes": 140,
       "difficulty": "easy",
+      "course": "main",
       "countries": ["AM"],
       "terms": [{"kind": "specialty", "name": "Rice"}, {"kind": "specialty", "name": "Dessert"}],
       "ingredients": [
@@ -113,6 +116,7 @@
       "cook_minutes": 30,
       "total_minutes": 195,
       "difficulty": "medium",
+      "course": "dessert",
       "countries": ["AM"],
       "terms": [{"kind": "specialty", "name": "Bread"}, {"kind": "specialty", "name": "Dessert"}],
       "ingredients": [

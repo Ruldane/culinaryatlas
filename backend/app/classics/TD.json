@@ -10,6 +10,7 @@
       "description": "A thick vegetable stew of okra, sweet potato, tomato and greens bound with peanut butter. It is filling without meat, and good with rice or a stiff millet porridge.",
       "servings": 4, "prep_minutes": 20, "cook_minutes": 40, "total_minutes": 60,
       "difficulty": "easy",
+      "course": "main",
       "countries": ["TD"],
       "terms": [{"kind": "specialty", "name": "Stew"}],
       "ingredients": [
@@ -38,6 +39,7 @@
       "description": "Beef shank simmered for more than two hours with carrots, green beans and okra in a light tomato broth. The marrow bones make the sauce silky, so buy it on the bone.",
       "servings": 6, "prep_minutes": 25, "cook_minutes": 170, "total_minutes": 195,
       "difficulty": "easy",
+      "course": "main",
       "countries": ["TD"],
       "terms": [{"kind": "specialty", "name": "Stew"}],
       "ingredients": [
@@ -70,6 +72,7 @@
       "description": "A hot breakfast porridge of soft rice, milk and peanut butter, sharpened with a little lemon. It thickens as it cools, so keep some hot milk aside to loosen it.",
       "servings": 4, "prep_minutes": 5, "cook_minutes": 35, "total_minutes": 40,
       "difficulty": "easy",
+      "course": "breakfast",
       "countries": ["TD"],
       "terms": [{"kind": "specialty", "name": "Porridge"}],
       "ingredients": [

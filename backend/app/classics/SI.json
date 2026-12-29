@@ -11,6 +11,7 @@
       "cook_minutes": 12,
       "total_minutes": 115,
       "difficulty": "hard",
+      "course": "main",
       "countries": ["SI"],
       "terms": [{"kind": "region", "name": "Idrija", "country": "SI"}, {"kind": "specialty", "name": "Dumpling"}],
       "ingredients": [
@@ -49,6 +50,7 @@
       "cook_minutes": 125,
       "total_minutes": 645,
       "difficulty": "easy",
+      "course": "soup",
       "countries": ["SI", "IT", "HR"],
       "terms": [{"kind": "specialty", "name": "Soup"}],
       "ingredients": [
@@ -85,6 +87,7 @@
       "cook_minutes": 60,
       "total_minutes": 300,
       "difficulty": "hard",
+      "course": "dessert",
       "countries": ["SI"],
       "terms": [{"kind": "specialty", "name": "Pastry"}, {"kind": "specialty", "name": "Dessert"}],
       "ingredients": [

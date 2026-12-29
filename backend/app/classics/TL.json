@@ -12,6 +12,7 @@
       "cook_minutes": 20,
       "total_minutes": 80,
       "difficulty": "easy",
+      "course": "main",
       "countries": ["TL"],
       "terms": [{"kind": "specialty", "name": "Grill"}],
       "ingredients": [
@@ -48,6 +49,7 @@
       "cook_minutes": 55,
       "total_minutes": 190,
       "difficulty": "easy",
+      "course": "main",
       "countries": ["TL"],
       "terms": [{"kind": "specialty", "name": "Stew"}],
       "ingredients": [
@@ -80,6 +82,7 @@
       "cook_minutes": 50,
       "total_minutes": 70,
       "difficulty": "easy",
+      "course": "main",
       "countries": ["TL"],
       "terms": [{"kind": "specialty", "name": "Curry"}],
       "ingredients": [

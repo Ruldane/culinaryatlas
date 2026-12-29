@@ -8,6 +8,7 @@
       "description": "Bogotá's thick chicken soup with three kinds of potato and the herb guascas, served with corn, cream, capers and avocado. One potato must melt completely: it is the only thickener.",
       "servings": 6, "prep_minutes": 40, "cook_minutes": 95, "total_minutes": 135,
       "difficulty": "medium",
+      "course": "soup",
       "countries": ["CO"],
       "terms": [{"kind": "region", "name": "Bogotá", "country": "CO"}, {"kind": "specialty", "name": "Soup"}],
       "ingredients": [
@@ -42,6 +43,7 @@
       "description": "The big platter of Antioquia: red beans, rice, seasoned ground beef, crisp pork belly, chorizo, plantain, egg and avocado. Cook the beans the day before and the rest is easy.",
       "servings": 6, "prep_minutes": 60, "cook_minutes": 150, "total_minutes": 720,
       "difficulty": "hard",
+      "course": "main",
       "countries": ["CO"],
       "terms": [{"kind": "region", "name": "Antioquia", "country": "CO"}],
       "ingredients": [
@@ -84,6 +86,7 @@
       "description": "A breakfast soup of the cold highlands around Bogotá: hot milk and water with eggs, spring onion and cilantro over dry bread. Keep it just under a boil, so that the milk does not split.",
       "servings": 4, "prep_minutes": 10, "cook_minutes": 15, "total_minutes": 25,
       "difficulty": "easy",
+      "course": "breakfast",
       "countries": ["CO"],
       "terms": [{"kind": "region", "name": "Bogotá", "country": "CO"}, {"kind": "specialty", "name": "Soup"}],
       "ingredients": [
@@ -113,6 +116,7 @@
       "description": "A tall glass of crushed ice, chopped fruit, berry syrup and condensed milk from Jamundí, near Cali. Have the fruit cut and cold before you crush the ice.",
       "servings": 4, "prep_minutes": 25, "cook_minutes": null, "total_minutes": 25,
       "difficulty": "easy",
+      "course": "dessert",
       "countries": ["CO"],
       "terms": [{"kind": "region", "name": "Valle del Cauca", "country": "CO"}, {"kind": "specialty", "name": "Dessert"}],
       "ingredients": [

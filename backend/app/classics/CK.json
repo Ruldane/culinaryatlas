@@ -11,6 +11,7 @@
       "cook_minutes": 75,
       "total_minutes": 95,
       "difficulty": "easy",
+      "course": "side",
       "countries": ["CK"],
       "terms": [],
       "ingredients": [
@@ -40,6 +41,7 @@
       "cook_minutes": 85,
       "total_minutes": 105,
       "difficulty": "medium",
+      "course": "main",
       "countries": ["CK"],
       "terms": [{"kind": "specialty", "name": "Stew"}],
       "ingredients": [

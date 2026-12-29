@@ -11,6 +11,7 @@
       "cook_minutes": 125,
       "total_minutes": 150,
       "difficulty": "easy",
+      "course": "main",
       "countries": ["NZ"],
       "terms": [{"kind": "specialty", "name": "Soup"}, {"kind": "specialty", "name": "Dumpling"}],
       "ingredients": [
@@ -44,6 +45,7 @@
       "cook_minutes": 20,
       "total_minutes": 50,
       "difficulty": "easy",
+      "course": "starter",
       "countries": ["NZ"],
       "terms": [{"kind": "region", "name": "Southland", "country": "NZ"}],
       "ingredients": [

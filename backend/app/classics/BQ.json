@@ -9,6 +9,7 @@
       "description": "Goats roam freely on Bonaire, and this slow stew is what they are best known for: tender meat in a dark sauce with cumin, lime, olives and potatoes. Serve it with funchi or rice.",
       "servings": 6, "prep_minutes": 30, "cook_minutes": 150, "total_minutes": 180,
       "difficulty": "easy",
+      "course": "main",
       "countries": ["BQ", "CW", "AW"],
       "terms": [{"kind": "specialty", "name": "Stew"}],
       "ingredients": [
@@ -46,6 +47,7 @@
       "description": "Small orange pancakes of mashed pumpkin with cinnamon, raisins and a crisp buttery edge, eaten as a snack or beside stews. Dry the pumpkin well: a wet mash makes heavy pancakes.",
       "servings": 4, "prep_minutes": 15, "cook_minutes": 40, "total_minutes": 55,
       "difficulty": "easy",
+      "course": "dessert",
       "countries": ["BQ", "CW", "AW"],
       "terms": [{"kind": "specialty", "name": "Dessert"}],
       "ingredients": [

@@ -8,6 +8,7 @@
       "description": "The great soup of the Ecuadorian coast: tuna and soft cassava in a tomato and cumin broth under a heap of lime-pickled red onion. Cook part of the cassava until it breaks, to give the broth body.",
       "servings": 4, "prep_minutes": 35, "cook_minutes": 60, "total_minutes": 95,
       "difficulty": "easy",
+      "course": "soup",
       "countries": ["EC"],
       "terms": [{"kind": "specialty", "name": "Soup"}],
       "ingredients": [
@@ -41,6 +42,7 @@
       "description": "Golden potato patties with a heart of melted cheese and a mild peanut sauce, from the highlands. Chill the patties before frying, so that a crust forms and they do not break.",
       "servings": 4, "prep_minutes": 40, "cook_minutes": 55, "total_minutes": 125,
       "difficulty": "medium",
+      "course": "main",
       "countries": ["EC"],
       "terms": [{"kind": "specialty", "name": "Sauce"}],
       "ingredients": [
@@ -73,6 +75,7 @@
       "description": "A dark, slightly sour goat stew with beer, tomato and naranjilla, for Sundays and parties. Lamb shoulder works just as well and needs half an hour less.",
       "servings": 6, "prep_minutes": 35, "cook_minutes": 160, "total_minutes": 195,
       "difficulty": "medium",
+      "course": "main",
       "countries": ["EC", "PE"],
       "terms": [{"kind": "specialty", "name": "Stew"}],
       "ingredients": [
@@ -110,6 +113,7 @@
       "description": "A warm, thick drink of purple corn flour, berries, pineapple and spices for the Day of the Dead, served with sweet bread. Whisk the flour into cold liquid first, or it makes lumps.",
       "servings": 10, "prep_minutes": 30, "cook_minutes": 55, "total_minutes": 85,
       "difficulty": "easy",
+      "course": "drink",
       "countries": ["EC"],
       "terms": [],
       "ingredients": [

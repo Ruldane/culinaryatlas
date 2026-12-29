@@ -10,6 +10,7 @@
       "description": "The best-known fish of Lake Malawi, fried crisp and covered with a quick tomato and onion relish. Farmed tilapia is its close cousin and the right choice abroad.",
       "servings": 4, "prep_minutes": 20, "cook_minutes": 30, "total_minutes": 50,
       "difficulty": "easy",
+      "course": "main",
       "countries": ["MW"],
       "terms": [{"kind": "region", "name": "Lake Malawi", "country": "MW"}],
       "ingredients": [
@@ -38,6 +39,7 @@
       "description": "Chunks of sweet potato cooked in ground peanuts until they begin to fall apart. It is eaten as a snack or a light meal, and a little salt is all it needs.",
       "servings": 4, "prep_minutes": 15, "cook_minutes": 35, "total_minutes": 50,
       "difficulty": "easy",
+      "course": "side",
       "countries": ["MW", "ZM"],
       "terms": [],
       "ingredients": [
@@ -62,6 +64,7 @@
       "description": "A simple loaf with a lot of very ripe banana, sold by the slice with tea. Black, soft bananas give the most flavor and let you use less sugar.",
       "servings": 8, "prep_minutes": 15, "cook_minutes": 60, "total_minutes": 105,
       "difficulty": "easy",
+      "course": "dessert",
       "countries": ["MW"],
       "terms": [{"kind": "specialty", "name": "Bread"}],
       "ingredients": [

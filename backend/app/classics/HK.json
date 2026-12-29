@@ -11,33 +11,152 @@
       "cook_minutes": 45,
       "total_minutes": 90,
       "difficulty": "medium",
-      "countries": ["HK", "MO", "CN"],
-      "terms": [{"kind": "specialty", "name": "Noodles"}],
+      "course": "soup",
+      "countries": [
+        "HK",
+        "MO",
+        "CN"
+      ],
+      "terms": [
+        {
+          "kind": "specialty",
+          "name": "Noodles"
+        }
+      ],
       "ingredients": [
-        {"name": "chicken stock", "ingredient": "Chicken stock", "quantity": "1.5", "unit": "l", "note": "without salt", "section": "For the broth"},
-        {"name": "dried shrimp", "ingredient": "Dried shrimp", "quantity": "20", "unit": "g", "note": "or a piece of dried flounder", "section": "For the broth"},
-        {"name": "ginger", "ingredient": "Ginger", "quantity": "4", "unit": "slice", "section": "For the broth"},
-        {"name": "fish sauce", "ingredient": "Fish sauce", "quantity": "1", "unit": "tbsp", "section": "For the broth"},
-        {"name": "peeled shrimp", "ingredient": "Shrimp", "quantity": "250", "unit": "g", "note": "chopped in large pieces", "section": "For the wontons"},
-        {"name": "ground pork", "ingredient": "Pork", "quantity": "120", "unit": "g", "section": "For the wontons"},
-        {"name": "light soy sauce", "ingredient": "Soy sauce", "quantity": "1", "unit": "tbsp", "section": "For the wontons"},
-        {"name": "sesame oil", "ingredient": "Sesame oil", "quantity": "1", "unit": "tsp", "section": "For the wontons"},
-        {"name": "cornstarch", "ingredient": "Cornstarch", "quantity": "1", "unit": "tsp", "section": "For the wontons"},
-        {"name": "sugar", "ingredient": "Sugar", "quantity": "0.5", "unit": "tsp", "section": "For the wontons"},
-        {"name": "ground white pepper", "ingredient": "White pepper", "quantity": "0.25", "unit": "tsp", "section": "For the wontons"},
-        {"name": "thin square wonton wrappers", "ingredient": "Wonton wrapper", "quantity": "28", "section": "For the wontons"},
-        {"name": "fresh thin egg noodles", "ingredient": "Egg noodles", "quantity": "320", "unit": "g", "section": "To serve"},
-        {"name": "choy sum", "ingredient": "Choy sum", "quantity": "200", "unit": "g", "note": "or bok choy", "section": "To serve"},
-        {"name": "scallions", "ingredient": "Scallion", "quantity": "2", "note": "finely sliced", "section": "To serve"}
+        {
+          "name": "chicken stock",
+          "ingredient": "Chicken stock",
+          "quantity": "1.5",
+          "unit": "l",
+          "note": "without salt",
+          "section": "For the broth"
+        },
+        {
+          "name": "dried shrimp",
+          "ingredient": "Dried shrimp",
+          "quantity": "20",
+          "unit": "g",
+          "note": "or a piece of dried flounder",
+          "section": "For the broth"
+        },
+        {
+          "name": "ginger",
+          "ingredient": "Ginger",
+          "quantity": "4",
+          "unit": "slice",
+          "section": "For the broth"
+        },
+        {
+          "name": "fish sauce",
+          "ingredient": "Fish sauce",
+          "quantity": "1",
+          "unit": "tbsp",
+          "section": "For the broth"
+        },
+        {
+          "name": "peeled shrimp",
+          "ingredient": "Shrimp",
+          "quantity": "250",
+          "unit": "g",
+          "note": "chopped in large pieces",
+          "section": "For the wontons"
+        },
+        {
+          "name": "ground pork",
+          "ingredient": "Pork",
+          "quantity": "120",
+          "unit": "g",
+          "section": "For the wontons"
+        },
+        {
+          "name": "light soy sauce",
+          "ingredient": "Soy sauce",
+          "quantity": "1",
+          "unit": "tbsp",
+          "section": "For the wontons"
+        },
+        {
+          "name": "sesame oil",
+          "ingredient": "Sesame oil",
+          "quantity": "1",
+          "unit": "tsp",
+          "section": "For the wontons"
+        },
+        {
+          "name": "cornstarch",
+          "ingredient": "Cornstarch",
+          "quantity": "1",
+          "unit": "tsp",
+          "section": "For the wontons"
+        },
+        {
+          "name": "sugar",
+          "ingredient": "Sugar",
+          "quantity": "0.5",
+          "unit": "tsp",
+          "section": "For the wontons"
+        },
+        {
+          "name": "ground white pepper",
+          "ingredient": "White pepper",
+          "quantity": "0.25",
+          "unit": "tsp",
+          "section": "For the wontons"
+        },
+        {
+          "name": "thin square wonton wrappers",
+          "ingredient": "Wonton wrapper",
+          "quantity": "28",
+          "section": "For the wontons"
+        },
+        {
+          "name": "fresh thin egg noodles",
+          "ingredient": "Egg noodles",
+          "quantity": "320",
+          "unit": "g",
+          "section": "To serve"
+        },
+        {
+          "name": "choy sum",
+          "ingredient": "Choy sum",
+          "quantity": "200",
+          "unit": "g",
+          "note": "or bok choy",
+          "section": "To serve"
+        },
+        {
+          "name": "scallions",
+          "ingredient": "Scallion",
+          "quantity": "2",
+          "note": "finely sliced",
+          "section": "To serve"
+        }
       ],
       "steps": [
-        {"instruction": "Simmer the stock with the dried shrimp and ginger, then strain it and season it with the fish sauce.", "duration_seconds": 1800},
-        {"instruction": "Stir the pork with the soy sauce, sesame oil, cornstarch, sugar and white pepper until sticky. Fold in the shrimp."},
-        {"instruction": "Put a heaped teaspoon in the middle of each wrapper, wet the edge, gather it around the filling and squeeze it shut. Keep the wontons in the fridge until the water boils."},
-        {"instruction": "Boil the wontons in a large pot of water until they float and look see-through, and the filling is 71 °C in the center. Lift them into 4 bowls.", "duration_seconds": 300},
-        {"instruction": "Cook the choy sum in the same water for 1 minute and lift it out."},
-        {"instruction": "Boil the noodles for about 1 minute, rinse them in cold water, dip them in the hot water again and drain."},
-        {"instruction": "Put the noodles on the wontons, pour over the boiling broth and finish with the choy sum and scallions."}
+        {
+          "instruction": "Simmer the stock with the dried shrimp and ginger, then strain it and season it with the fish sauce.",
+          "duration_seconds": 1800
+        },
+        {
+          "instruction": "Stir the pork with the soy sauce, sesame oil, cornstarch, sugar and white pepper until sticky. Fold in the shrimp."
+        },
+        {
+          "instruction": "Put a heaped teaspoon in the middle of each wrapper, wet the edge, gather it around the filling and squeeze it shut. Keep the wontons in the fridge until the water boils."
+        },
+        {
+          "instruction": "Boil the wontons in a large pot of water until they float and look see-through, and the filling is 71 °C in the center. Lift them into 4 bowls.",
+          "duration_seconds": 300
+        },
+        {
+          "instruction": "Cook the choy sum in the same water for 1 minute and lift it out."
+        },
+        {
+          "instruction": "Boil the noodles for about 1 minute, rinse them in cold water, dip them in the hot water again and drain."
+        },
+        {
+          "instruction": "Put the noodles on the wontons, pour over the boiling broth and finish with the choy sum and scallions."
+        }
       ]
     },
     {
@@ -49,34 +168,151 @@
       "cook_minutes": 45,
       "total_minutes": 110,
       "difficulty": "medium",
-      "countries": ["HK", "MO"],
-      "terms": [{"kind": "specialty", "name": "Rice"}],
+      "course": "main",
+      "countries": [
+        "HK",
+        "MO"
+      ],
+      "terms": [
+        {
+          "kind": "specialty",
+          "name": "Rice"
+        }
+      ],
       "ingredients": [
-        {"name": "thin pork chops", "ingredient": "Pork", "quantity": "4", "note": "boneless, about 500 g"},
-        {"name": "soy sauce", "ingredient": "Soy sauce", "quantity": "2", "unit": "tbsp"},
-        {"name": "sugar", "ingredient": "Sugar", "quantity": "1", "unit": "tsp"},
-        {"name": "black pepper", "ingredient": "Black pepper", "quantity": "0.5", "unit": "tsp"},
-        {"name": "cornstarch", "ingredient": "Cornstarch", "quantity": "2", "unit": "tbsp"},
-        {"name": "vegetable oil", "ingredient": "Vegetable oil", "quantity": "6", "unit": "tbsp"},
-        {"name": "eggs", "ingredient": "Egg", "quantity": "3", "note": "beaten"},
-        {"name": "cooked rice", "ingredient": "Rice", "quantity": "700", "unit": "g", "note": "cooled quickly and kept in the fridge"},
-        {"name": "salt", "ingredient": "Salt", "quantity": "0.5", "unit": "tsp"},
-        {"name": "mozzarella", "ingredient": "Mozzarella", "quantity": "180", "unit": "g", "note": "grated"},
-        {"name": "onion", "ingredient": "Onion", "quantity": "1", "note": "sliced", "section": "For the sauce"},
-        {"name": "garlic", "ingredient": "Garlic", "quantity": "2", "unit": "clove", "note": "chopped", "section": "For the sauce"},
-        {"name": "tomatoes", "ingredient": "Tomato", "quantity": "3", "note": "in wedges", "section": "For the sauce"},
-        {"name": "ketchup", "ingredient": "Ketchup", "quantity": "5", "unit": "tbsp", "section": "For the sauce"},
-        {"name": "Worcestershire sauce", "ingredient": "Worcestershire sauce", "quantity": "1", "unit": "tbsp", "section": "For the sauce"},
-        {"name": "water", "ingredient": "Water", "quantity": "200", "unit": "ml", "section": "For the sauce"}
+        {
+          "name": "thin pork chops",
+          "ingredient": "Pork",
+          "quantity": "4",
+          "note": "boneless, about 500 g"
+        },
+        {
+          "name": "soy sauce",
+          "ingredient": "Soy sauce",
+          "quantity": "2",
+          "unit": "tbsp"
+        },
+        {
+          "name": "sugar",
+          "ingredient": "Sugar",
+          "quantity": "1",
+          "unit": "tsp"
+        },
+        {
+          "name": "black pepper",
+          "ingredient": "Black pepper",
+          "quantity": "0.5",
+          "unit": "tsp"
+        },
+        {
+          "name": "cornstarch",
+          "ingredient": "Cornstarch",
+          "quantity": "2",
+          "unit": "tbsp"
+        },
+        {
+          "name": "vegetable oil",
+          "ingredient": "Vegetable oil",
+          "quantity": "6",
+          "unit": "tbsp"
+        },
+        {
+          "name": "eggs",
+          "ingredient": "Egg",
+          "quantity": "3",
+          "note": "beaten"
+        },
+        {
+          "name": "cooked rice",
+          "ingredient": "Rice",
+          "quantity": "700",
+          "unit": "g",
+          "note": "cooled quickly and kept in the fridge"
+        },
+        {
+          "name": "salt",
+          "ingredient": "Salt",
+          "quantity": "0.5",
+          "unit": "tsp"
+        },
+        {
+          "name": "mozzarella",
+          "ingredient": "Mozzarella",
+          "quantity": "180",
+          "unit": "g",
+          "note": "grated"
+        },
+        {
+          "name": "onion",
+          "ingredient": "Onion",
+          "quantity": "1",
+          "note": "sliced",
+          "section": "For the sauce"
+        },
+        {
+          "name": "garlic",
+          "ingredient": "Garlic",
+          "quantity": "2",
+          "unit": "clove",
+          "note": "chopped",
+          "section": "For the sauce"
+        },
+        {
+          "name": "tomatoes",
+          "ingredient": "Tomato",
+          "quantity": "3",
+          "note": "in wedges",
+          "section": "For the sauce"
+        },
+        {
+          "name": "ketchup",
+          "ingredient": "Ketchup",
+          "quantity": "5",
+          "unit": "tbsp",
+          "section": "For the sauce"
+        },
+        {
+          "name": "Worcestershire sauce",
+          "ingredient": "Worcestershire sauce",
+          "quantity": "1",
+          "unit": "tbsp",
+          "section": "For the sauce"
+        },
+        {
+          "name": "water",
+          "ingredient": "Water",
+          "quantity": "200",
+          "unit": "ml",
+          "section": "For the sauce"
+        }
       ],
       "steps": [
-        {"instruction": "Beat the pork chops thin with a rolling pin. Rub them with the soy sauce, sugar and pepper and leave them in the fridge.", "duration_seconds": 1800},
-        {"instruction": "Dust the chops with the cornstarch. Fry them in 3 tablespoons of the oil until golden on both sides and 63 °C in the center. Set them aside.", "duration_seconds": 360},
-        {"instruction": "Cook the onion in 1 tablespoon of oil until soft. Add the garlic, tomatoes, ketchup, Worcestershire sauce and water and simmer until thick.", "duration_seconds": 720},
-        {"instruction": "Heat the oven to 220 °C."},
-        {"instruction": "Heat the last 2 tablespoons of oil in a wok, pour in the eggs, stir once and add the cold rice before they set. Add the salt and fry until every grain is steaming hot.", "duration_seconds": 300},
-        {"instruction": "Spread the rice in an oven dish, lay the chops on top, cover with the sauce and scatter over the mozzarella."},
-        {"instruction": "Bake until the cheese bubbles and has brown spots. Serve hot.", "duration_seconds": 900}
+        {
+          "instruction": "Beat the pork chops thin with a rolling pin. Rub them with the soy sauce, sugar and pepper and leave them in the fridge.",
+          "duration_seconds": 1800
+        },
+        {
+          "instruction": "Dust the chops with the cornstarch. Fry them in 3 tablespoons of the oil until golden on both sides and 63 °C in the center. Set them aside.",
+          "duration_seconds": 360
+        },
+        {
+          "instruction": "Cook the onion in 1 tablespoon of oil until soft. Add the garlic, tomatoes, ketchup, Worcestershire sauce and water and simmer until thick.",
+          "duration_seconds": 720
+        },
+        {
+          "instruction": "Heat the oven to 220 °C."
+        },
+        {
+          "instruction": "Heat the last 2 tablespoons of oil in a wok, pour in the eggs, stir once and add the cold rice before they set. Add the salt and fry until every grain is steaming hot.",
+          "duration_seconds": 300
+        },
+        {
+          "instruction": "Spread the rice in an oven dish, lay the chops on top, cover with the sauce and scatter over the mozzarella."
+        },
+        {
+          "instruction": "Bake until the cheese bubbles and has brown spots. Serve hot.",
+          "duration_seconds": 900
+        }
       ]
     },
     {
@@ -88,31 +324,134 @@
       "cook_minutes": 18,
       "total_minutes": 180,
       "difficulty": "medium",
-      "countries": ["HK"],
-      "terms": [{"kind": "specialty", "name": "Bread"}],
+      "course": "bread",
+      "countries": [
+        "HK"
+      ],
+      "terms": [
+        {
+          "kind": "specialty",
+          "name": "Bread"
+        }
+      ],
       "ingredients": [
-        {"name": "strong white flour", "ingredient": "Wheat flour", "quantity": "350", "unit": "g", "section": "For the dough"},
-        {"name": "sugar", "ingredient": "Sugar", "quantity": "50", "unit": "g", "section": "For the dough"},
-        {"name": "instant yeast", "ingredient": "Yeast", "quantity": "6", "unit": "g", "section": "For the dough"},
-        {"name": "salt", "ingredient": "Salt", "quantity": "0.5", "unit": "tsp", "section": "For the dough"},
-        {"name": "warm milk", "ingredient": "Milk", "quantity": "170", "unit": "ml", "section": "For the dough"},
-        {"name": "egg", "ingredient": "Egg", "quantity": "1", "section": "For the dough"},
-        {"name": "soft butter", "ingredient": "Butter", "quantity": "40", "unit": "g", "section": "For the dough"},
-        {"name": "butter for the crust", "ingredient": "Butter", "quantity": "60", "unit": "g", "note": "soft", "section": "For the crust"},
-        {"name": "fine sugar", "ingredient": "Sugar", "quantity": "80", "unit": "g", "section": "For the crust"},
-        {"name": "egg yolks", "ingredient": "Egg", "quantity": "2", "section": "For the crust"},
-        {"name": "plain flour", "ingredient": "Wheat flour", "quantity": "130", "unit": "g", "section": "For the crust"},
-        {"name": "baking powder", "ingredient": "Baking powder", "quantity": "0.5", "unit": "tsp", "section": "For the crust"},
-        {"name": "milk for the glaze", "ingredient": "Milk", "quantity": "1", "unit": "tsp", "section": "For the crust"}
+        {
+          "name": "strong white flour",
+          "ingredient": "Wheat flour",
+          "quantity": "350",
+          "unit": "g",
+          "section": "For the dough"
+        },
+        {
+          "name": "sugar",
+          "ingredient": "Sugar",
+          "quantity": "50",
+          "unit": "g",
+          "section": "For the dough"
+        },
+        {
+          "name": "instant yeast",
+          "ingredient": "Yeast",
+          "quantity": "6",
+          "unit": "g",
+          "section": "For the dough"
+        },
+        {
+          "name": "salt",
+          "ingredient": "Salt",
+          "quantity": "0.5",
+          "unit": "tsp",
+          "section": "For the dough"
+        },
+        {
+          "name": "warm milk",
+          "ingredient": "Milk",
+          "quantity": "170",
+          "unit": "ml",
+          "section": "For the dough"
+        },
+        {
+          "name": "egg",
+          "ingredient": "Egg",
+          "quantity": "1",
+          "section": "For the dough"
+        },
+        {
+          "name": "soft butter",
+          "ingredient": "Butter",
+          "quantity": "40",
+          "unit": "g",
+          "section": "For the dough"
+        },
+        {
+          "name": "butter for the crust",
+          "ingredient": "Butter",
+          "quantity": "60",
+          "unit": "g",
+          "note": "soft",
+          "section": "For the crust"
+        },
+        {
+          "name": "fine sugar",
+          "ingredient": "Sugar",
+          "quantity": "80",
+          "unit": "g",
+          "section": "For the crust"
+        },
+        {
+          "name": "egg yolks",
+          "ingredient": "Egg",
+          "quantity": "2",
+          "section": "For the crust"
+        },
+        {
+          "name": "plain flour",
+          "ingredient": "Wheat flour",
+          "quantity": "130",
+          "unit": "g",
+          "section": "For the crust"
+        },
+        {
+          "name": "baking powder",
+          "ingredient": "Baking powder",
+          "quantity": "0.5",
+          "unit": "tsp",
+          "section": "For the crust"
+        },
+        {
+          "name": "milk for the glaze",
+          "ingredient": "Milk",
+          "quantity": "1",
+          "unit": "tsp",
+          "section": "For the crust"
+        }
       ],
       "steps": [
-        {"instruction": "Mix the strong flour, sugar, yeast and salt with the warm milk and the egg. Knead for 5 minutes, add the 40 g of butter and knead for 8 minutes more, until smooth."},
-        {"instruction": "Cover the dough and let it rise until doubled.", "duration_seconds": 4500},
-        {"instruction": "Beat the butter for the crust with the fine sugar and one egg yolk. Mix in the plain flour and baking powder, form a log, wrap it and chill it.", "duration_seconds": 1800},
-        {"instruction": "Shape the bread dough into 8 smooth balls and set them well apart on a lined tray. Cover and let them rise until puffy.", "duration_seconds": 2100},
-        {"instruction": "Heat the oven to 180 °C. Cut the crust in 8 pieces, roll each one between sheets of baking paper to a 9 cm circle and lay it on a bun."},
-        {"instruction": "Score a crosshatch in the crust with a knife. Mix the second egg yolk with the teaspoon of milk and brush it on."},
-        {"instruction": "Bake until the crust is golden and cracked. Cool for 10 minutes and eat them the same day.", "duration_seconds": 1020}
+        {
+          "instruction": "Mix the strong flour, sugar, yeast and salt with the warm milk and the egg. Knead for 5 minutes, add the 40 g of butter and knead for 8 minutes more, until smooth."
+        },
+        {
+          "instruction": "Cover the dough and let it rise until doubled.",
+          "duration_seconds": 4500
+        },
+        {
+          "instruction": "Beat the butter for the crust with the fine sugar and one egg yolk. Mix in the plain flour and baking powder, form a log, wrap it and chill it.",
+          "duration_seconds": 1800
+        },
+        {
+          "instruction": "Shape the bread dough into 8 smooth balls and set them well apart on a lined tray. Cover and let them rise until puffy.",
+          "duration_seconds": 2100
+        },
+        {
+          "instruction": "Heat the oven to 180 °C. Cut the crust in 8 pieces, roll each one between sheets of baking paper to a 9 cm circle and lay it on a bun."
+        },
+        {
+          "instruction": "Score a crosshatch in the crust with a knife. Mix the second egg yolk with the teaspoon of milk and brush it on."
+        },
+        {
+          "instruction": "Bake until the crust is golden and cracked. Cool for 10 minutes and eat them the same day.",
+          "duration_seconds": 1020
+        }
       ]
     },
     {
@@ -124,24 +463,692 @@
       "cook_minutes": 15,
       "total_minutes": 130,
       "difficulty": "easy",
-      "countries": ["HK", "SG", "MY", "TW"],
-      "terms": [{"kind": "specialty", "name": "Dessert"}],
+      "course": "dessert",
+      "countries": [
+        "HK",
+        "SG",
+        "MY",
+        "TW"
+      ],
+      "terms": [
+        {
+          "kind": "specialty",
+          "name": "Dessert"
+        }
+      ],
       "ingredients": [
-        {"name": "small sago pearls", "ingredient": "Sago", "quantity": "80", "unit": "g", "note": "or small tapioca pearls"},
-        {"name": "ripe mangoes", "ingredient": "Mango", "quantity": "4", "note": "about 1.4 kg"},
-        {"name": "coconut milk", "ingredient": "Coconut milk", "quantity": "300", "unit": "ml"},
-        {"name": "evaporated milk", "ingredient": "Evaporated milk", "quantity": "150", "unit": "ml"},
-        {"name": "sugar", "ingredient": "Sugar", "quantity": "50", "unit": "g"},
-        {"name": "hot water", "ingredient": "Water", "quantity": "80", "unit": "ml"},
-        {"name": "pomelo flesh", "ingredient": "Pomelo", "quantity": "250", "unit": "g", "note": "peeled and pulled apart, or pink grapefruit"}
+        {
+          "name": "small sago pearls",
+          "ingredient": "Sago",
+          "quantity": "80",
+          "unit": "g",
+          "note": "or small tapioca pearls"
+        },
+        {
+          "name": "ripe mangoes",
+          "ingredient": "Mango",
+          "quantity": "4",
+          "note": "about 1.4 kg"
+        },
+        {
+          "name": "coconut milk",
+          "ingredient": "Coconut milk",
+          "quantity": "300",
+          "unit": "ml"
+        },
+        {
+          "name": "evaporated milk",
+          "ingredient": "Evaporated milk",
+          "quantity": "150",
+          "unit": "ml"
+        },
+        {
+          "name": "sugar",
+          "ingredient": "Sugar",
+          "quantity": "50",
+          "unit": "g"
+        },
+        {
+          "name": "hot water",
+          "ingredient": "Water",
+          "quantity": "80",
+          "unit": "ml"
+        },
+        {
+          "name": "pomelo flesh",
+          "ingredient": "Pomelo",
+          "quantity": "250",
+          "unit": "g",
+          "note": "peeled and pulled apart, or pink grapefruit"
+        }
       ],
       "steps": [
-        {"instruction": "Boil the sago in plenty of water, stirring now and then, until only a white dot is left in each pearl.", "duration_seconds": 600},
-        {"instruction": "Take the pot off the heat, cover it and wait until the pearls are clear. Rinse them in cold water and drain.", "duration_seconds": 600},
-        {"instruction": "Dissolve the sugar in the hot water and let it cool."},
-        {"instruction": "Peel the mangoes. Cut a third of the flesh into small cubes and blend the rest with the coconut milk, evaporated milk and syrup until smooth."},
-        {"instruction": "Stir in the sago, the mango cubes and most of the pomelo, and chill.", "duration_seconds": 5400},
-        {"instruction": "Serve in small bowls with the rest of the pomelo on top. Eat it the same day, before the pearls turn hard."}
+        {
+          "instruction": "Boil the sago in plenty of water, stirring now and then, until only a white dot is left in each pearl.",
+          "duration_seconds": 600
+        },
+        {
+          "instruction": "Take the pot off the heat, cover it and wait until the pearls are clear. Rinse them in cold water and drain.",
+          "duration_seconds": 600
+        },
+        {
+          "instruction": "Dissolve the sugar in the hot water and let it cool."
+        },
+        {
+          "instruction": "Peel the mangoes. Cut a third of the flesh into small cubes and blend the rest with the coconut milk, evaporated milk and syrup until smooth."
+        },
+        {
+          "instruction": "Stir in the sago, the mango cubes and most of the pomelo, and chill.",
+          "duration_seconds": 5400
+        },
+        {
+          "instruction": "Serve in small bowls with the rest of the pomelo on top. Eat it the same day, before the pearls turn hard."
+        }
+      ]
+    },
+    {
+      "title": "Dan tat, egg tarts",
+      "wikipedia": "Egg tart",
+      "description": "Warm tartlets of cookie-like pastry with a trembling, shiny egg custard. Strain the custard and take the tarts out while the middle still moves a little.",
+      "servings": 12,
+      "prep_minutes": 40,
+      "cook_minutes": 25,
+      "total_minutes": 110,
+      "difficulty": "medium",
+      "course": "dessert",
+      "countries": [
+        "HK",
+        "CN",
+        "MO"
+      ],
+      "terms": [
+        {
+          "kind": "specialty",
+          "name": "Pastry"
+        },
+        {
+          "kind": "specialty",
+          "name": "Dessert"
+        }
+      ],
+      "ingredients": [
+        {
+          "name": "soft butter",
+          "ingredient": "Butter",
+          "quantity": "120",
+          "unit": "g",
+          "section": "For the pastry"
+        },
+        {
+          "name": "powdered sugar",
+          "ingredient": "Powdered sugar",
+          "quantity": "40",
+          "unit": "g",
+          "section": "For the pastry"
+        },
+        {
+          "name": "egg yolk",
+          "ingredient": "Egg",
+          "quantity": "1",
+          "section": "For the pastry"
+        },
+        {
+          "name": "plain flour",
+          "ingredient": "Wheat flour",
+          "quantity": "200",
+          "unit": "g",
+          "section": "For the pastry"
+        },
+        {
+          "name": "cold milk",
+          "ingredient": "Milk",
+          "quantity": "1",
+          "unit": "tbsp",
+          "section": "For the pastry"
+        },
+        {
+          "name": "sugar",
+          "ingredient": "Sugar",
+          "quantity": "90",
+          "unit": "g",
+          "section": "For the custard"
+        },
+        {
+          "name": "hot water",
+          "ingredient": "Water",
+          "quantity": "180",
+          "unit": "ml",
+          "section": "For the custard"
+        },
+        {
+          "name": "eggs",
+          "ingredient": "Egg",
+          "quantity": "3",
+          "section": "For the custard"
+        },
+        {
+          "name": "evaporated milk",
+          "ingredient": "Evaporated milk",
+          "quantity": "90",
+          "unit": "ml",
+          "section": "For the custard"
+        },
+        {
+          "name": "vanilla extract",
+          "ingredient": "Vanilla",
+          "quantity": "0.5",
+          "unit": "tsp",
+          "section": "For the custard"
+        }
+      ],
+      "steps": [
+        {
+          "instruction": "Beat the butter with the powdered sugar, then the egg yolk. Mix in the flour and milk until the dough holds together. Flatten it, wrap it and chill it.",
+          "duration_seconds": 1800
+        },
+        {
+          "instruction": "Dissolve the sugar in the hot water and let it cool to lukewarm."
+        },
+        {
+          "instruction": "Beat the eggs gently without making foam. Stir in the sugar water, evaporated milk and vanilla, and strain the custard twice through a fine sieve."
+        },
+        {
+          "instruction": "Cut the dough in 12 balls. Press each one with your thumbs into a tartlet mold, a little higher than the edge. Chill the molds.",
+          "duration_seconds": 900
+        },
+        {
+          "instruction": "Heat the oven to 200 °C with a rack in the low third. Pour the custard into the pastry, up to 80 % of the height."
+        },
+        {
+          "instruction": "Bake for 12 minutes, until the edges take color.",
+          "duration_seconds": 720
+        },
+        {
+          "instruction": "Lower the heat to 170 °C and bake until the custard is set at the edge and trembles only in the center.",
+          "duration_seconds": 720
+        },
+        {
+          "instruction": "Leave the tarts in their molds for 10 minutes and eat them warm. Keep what is left in the fridge.",
+          "duration_seconds": 600
+        }
+      ]
+    },
+    {
+      "title": "Gai daan jai, egg waffle with crisp bubbles",
+      "wikipedia": "Egg waffle",
+      "description": "A sheet of small round bubbles, crisp outside and soft inside, that you tear off one by one in the street. It needs the special pan with round cells, very hot and turned at once.",
+      "servings": 4,
+      "prep_minutes": 15,
+      "cook_minutes": 20,
+      "total_minutes": 95,
+      "difficulty": "easy",
+      "course": "dessert",
+      "countries": [
+        "HK"
+      ],
+      "terms": [
+        {
+          "kind": "specialty",
+          "name": "Dessert"
+        }
+      ],
+      "ingredients": [
+        {
+          "name": "plain flour",
+          "ingredient": "Wheat flour",
+          "quantity": "140",
+          "unit": "g"
+        },
+        {
+          "name": "tapioca starch",
+          "ingredient": "Tapioca starch",
+          "quantity": "30",
+          "unit": "g"
+        },
+        {
+          "name": "custard powder",
+          "ingredient": "Custard powder",
+          "quantity": "1",
+          "unit": "tbsp"
+        },
+        {
+          "name": "baking powder",
+          "ingredient": "Baking powder",
+          "quantity": "1.5",
+          "unit": "tsp"
+        },
+        {
+          "name": "eggs",
+          "ingredient": "Egg",
+          "quantity": "2"
+        },
+        {
+          "name": "sugar",
+          "ingredient": "Sugar",
+          "quantity": "110",
+          "unit": "g"
+        },
+        {
+          "name": "evaporated milk",
+          "ingredient": "Evaporated milk",
+          "quantity": "60",
+          "unit": "ml"
+        },
+        {
+          "name": "water",
+          "ingredient": "Water",
+          "quantity": "120",
+          "unit": "ml"
+        },
+        {
+          "name": "vanilla extract",
+          "ingredient": "Vanilla",
+          "quantity": "0.5",
+          "unit": "tsp"
+        },
+        {
+          "name": "neutral oil",
+          "ingredient": "Vegetable oil",
+          "quantity": "2",
+          "unit": "tbsp",
+          "note": "and a little for the pan"
+        }
+      ],
+      "steps": [
+        {
+          "instruction": "Sift the flour, tapioca starch, custard powder and baking powder together."
+        },
+        {
+          "instruction": "Whisk the eggs with the sugar until pale. Whisk in the evaporated milk, water and vanilla, then the dry mixture, and last the oil, until smooth."
+        },
+        {
+          "instruction": "Cover the batter and let it rest in the fridge.",
+          "duration_seconds": 3600
+        },
+        {
+          "instruction": "Heat both sides of the egg waffle pan over medium heat and brush them with oil. A drop of water must dance on them."
+        },
+        {
+          "instruction": "Pour in batter until the cells are almost full, close the pan, turn it over at once and cook.",
+          "duration_seconds": 120
+        },
+        {
+          "instruction": "Turn the pan again and cook until the waffle is golden and comes off easily.",
+          "duration_seconds": 90
+        },
+        {
+          "instruction": "Roll the waffle loosely or lay it on a rack for a minute, so it becomes crisp. Make three more with the rest of the batter."
+        }
+      ],
+      "pictured": false
+    },
+    {
+      "title": "Gaa lei jyu daan, curry fish balls",
+      "wikipedia": "Fish ball",
+      "description": "Bouncy fish balls in a thick, spicy curry sauce, eaten from a paper cup with a bamboo stick. The sauce tastes better after a slow simmer, and the balls soak it up off the heat.",
+      "servings": 4,
+      "prep_minutes": 15,
+      "cook_minutes": 35,
+      "total_minutes": 50,
+      "difficulty": "easy",
+      "course": "starter",
+      "countries": [
+        "HK"
+      ],
+      "terms": [
+        {
+          "kind": "specialty",
+          "name": "Curry"
+        }
+      ],
+      "ingredients": [
+        {
+          "name": "neutral oil",
+          "ingredient": "Vegetable oil",
+          "quantity": "2",
+          "unit": "tbsp"
+        },
+        {
+          "name": "shallots",
+          "ingredient": "Shallot",
+          "quantity": "3",
+          "note": "finely chopped"
+        },
+        {
+          "name": "garlic",
+          "ingredient": "Garlic",
+          "quantity": "3",
+          "unit": "clove",
+          "note": "chopped"
+        },
+        {
+          "name": "ginger",
+          "ingredient": "Ginger",
+          "quantity": "10",
+          "unit": "g",
+          "note": "grated"
+        },
+        {
+          "name": "curry powder",
+          "ingredient": "Curry powder",
+          "quantity": "2",
+          "unit": "tbsp",
+          "note": "Madras style"
+        },
+        {
+          "name": "ground turmeric",
+          "ingredient": "Turmeric",
+          "quantity": "0.5",
+          "unit": "tsp"
+        },
+        {
+          "name": "chili flakes",
+          "ingredient": "Chili flakes",
+          "quantity": "0.5",
+          "unit": "tsp"
+        },
+        {
+          "name": "Chinese satay sauce",
+          "ingredient": "Satay sauce",
+          "quantity": "2",
+          "unit": "tbsp",
+          "note": "sha cha; it contains shrimp and fish, often peanuts"
+        },
+        {
+          "name": "water",
+          "ingredient": "Water",
+          "quantity": "400",
+          "unit": "ml"
+        },
+        {
+          "name": "light soy sauce",
+          "ingredient": "Soy sauce",
+          "quantity": "1",
+          "unit": "tbsp"
+        },
+        {
+          "name": "sugar",
+          "ingredient": "Sugar",
+          "quantity": "1",
+          "unit": "tbsp"
+        },
+        {
+          "name": "fried fish balls",
+          "ingredient": "Fish ball",
+          "quantity": "500",
+          "unit": "g",
+          "note": "bought cooked, from the fridge or freezer of a Chinese shop"
+        },
+        {
+          "name": "coconut milk",
+          "ingredient": "Coconut milk",
+          "quantity": "100",
+          "unit": "ml"
+        },
+        {
+          "name": "cornstarch",
+          "ingredient": "Cornstarch",
+          "quantity": "2",
+          "unit": "tsp"
+        },
+        {
+          "name": "cold water",
+          "ingredient": "Water",
+          "quantity": "1",
+          "unit": "tbsp"
+        }
+      ],
+      "steps": [
+        {
+          "instruction": "Heat the oil in a pot over medium-low heat and cook the shallots, garlic and ginger until soft and golden.",
+          "duration_seconds": 300
+        },
+        {
+          "instruction": "Add the curry powder, turmeric, chili flakes and satay sauce and stir until the oil smells of spices.",
+          "duration_seconds": 60
+        },
+        {
+          "instruction": "Pour in the 400 ml of water, the soy sauce and sugar, and simmer gently.",
+          "duration_seconds": 600
+        },
+        {
+          "instruction": "Rinse the fish balls in hot water, add them and simmer until they are swollen and very hot in the center.",
+          "duration_seconds": 600
+        },
+        {
+          "instruction": "Stir in the coconut milk. Mix the cornstarch with the cold water, add it and stir until the sauce clings to the balls.",
+          "duration_seconds": 120
+        },
+        {
+          "instruction": "Take the pot off the heat, wait 5 minutes and serve the fish balls on bamboo sticks with their sauce.",
+          "duration_seconds": 300
+        }
+      ],
+      "pictured": false
+    },
+    {
+      "title": "Typhoon shelter crab, with mountains of fried garlic",
+      "wikipedia": "Typhoon shelter",
+      "pictured": false,
+      "description": "Fried crab buried under crisp garlic, chilies and black beans, named after the harbors where boat people cooked it. Fry the garlic slowly and stop early: it goes on browning off the heat.",
+      "servings": 4,
+      "prep_minutes": 40,
+      "cook_minutes": 25,
+      "total_minutes": 65,
+      "difficulty": "hard",
+      "course": "main",
+      "countries": [
+        "HK"
+      ],
+      "terms": [
+        {
+          "kind": "specialty",
+          "name": "Fritter"
+        }
+      ],
+      "ingredients": [
+        {
+          "name": "fresh crabs",
+          "ingredient": "Crab",
+          "quantity": "2",
+          "note": "about 700 g each, killed, cleaned and cut in pieces by the fishmonger; or 1 kg large shrimp with shells"
+        },
+        {
+          "name": "cornstarch",
+          "ingredient": "Cornstarch",
+          "quantity": "5",
+          "unit": "tbsp"
+        },
+        {
+          "name": "neutral oil for frying",
+          "ingredient": "Vegetable oil",
+          "quantity": "700",
+          "unit": "ml"
+        },
+        {
+          "name": "garlic",
+          "ingredient": "Garlic",
+          "quantity": "100",
+          "unit": "g",
+          "note": "about 2 heads, chopped evenly, rinsed and dried"
+        },
+        {
+          "name": "panko breadcrumbs",
+          "ingredient": "Breadcrumbs",
+          "quantity": "60",
+          "unit": "g"
+        },
+        {
+          "name": "dried red chilies",
+          "ingredient": "Dried chili",
+          "quantity": "6",
+          "note": "cut in pieces"
+        },
+        {
+          "name": "fermented black beans",
+          "ingredient": "Fermented black beans",
+          "quantity": "1",
+          "unit": "tbsp",
+          "note": "rinsed and chopped"
+        },
+        {
+          "name": "scallions",
+          "ingredient": "Scallion",
+          "quantity": "3",
+          "note": "sliced"
+        },
+        {
+          "name": "Shaoxing wine",
+          "ingredient": "Shaoxing wine",
+          "quantity": "1",
+          "unit": "tbsp",
+          "note": "or dry sherry"
+        },
+        {
+          "name": "sugar",
+          "ingredient": "Sugar",
+          "quantity": "1",
+          "unit": "tsp"
+        },
+        {
+          "name": "salt",
+          "ingredient": "Salt",
+          "quantity": "0.5",
+          "unit": "tsp"
+        }
+      ],
+      "steps": [
+        {
+          "instruction": "Crack the claws of the crabs with the back of a knife. Dry all the pieces very well and toss them in the cornstarch."
+        },
+        {
+          "instruction": "Heat the oil in a wok to 140 °C. Fry the garlic, stirring all the time, until it is pale gold. Lift it out at once with a fine sieve and drain it on paper.",
+          "duration_seconds": 240
+        },
+        {
+          "instruction": "Heat the oil to 180 °C. Fry the crab in batches until the shells are red and the meat is white, firm and at least 63 °C in the center.",
+          "duration_seconds": 360
+        },
+        {
+          "instruction": "Pour off all but 2 tablespoons of oil. Fry the chilies, black beans and scallions over medium heat until fragrant.",
+          "duration_seconds": 30
+        },
+        {
+          "instruction": "Add the breadcrumbs, sugar and salt and stir until the crumbs are golden and dry.",
+          "duration_seconds": 90
+        },
+        {
+          "instruction": "Return the crab, pour the Shaoxing wine around the edge and toss. Add the fried garlic, toss again and serve on a big plate.",
+          "duration_seconds": 60
+        }
+      ]
+    },
+    {
+      "title": "Swiss wings, chicken wings in sweet soy sauce",
+      "wikipedia": "Swiss wing",
+      "description": "Chicken wings simmered in a sweet, dark, spiced soy sauce, a standard of Hong Kong cafes. They have nothing to do with Switzerland. Let them rest in the sauce, so the color goes in.",
+      "servings": 4,
+      "prep_minutes": 10,
+      "cook_minutes": 30,
+      "total_minutes": 60,
+      "difficulty": "easy",
+      "course": "starter",
+      "countries": [
+        "HK"
+      ],
+      "terms": [],
+      "ingredients": [
+        {
+          "name": "chicken wings",
+          "ingredient": "Chicken",
+          "quantity": "1",
+          "unit": "kg",
+          "note": "tips cut off"
+        },
+        {
+          "name": "ginger",
+          "ingredient": "Ginger",
+          "quantity": "4",
+          "unit": "slice"
+        },
+        {
+          "name": "scallions",
+          "ingredient": "Scallion",
+          "quantity": "2",
+          "note": "cut in three"
+        },
+        {
+          "name": "star anise",
+          "ingredient": "Star anise",
+          "quantity": "2"
+        },
+        {
+          "name": "small cinnamon stick",
+          "ingredient": "Cinnamon",
+          "quantity": "1"
+        },
+        {
+          "name": "bay leaves",
+          "ingredient": "Bay leaf",
+          "quantity": "2"
+        },
+        {
+          "name": "light soy sauce",
+          "ingredient": "Soy sauce",
+          "quantity": "120",
+          "unit": "ml"
+        },
+        {
+          "name": "dark soy sauce",
+          "ingredient": "Soy sauce",
+          "quantity": "3",
+          "unit": "tbsp"
+        },
+        {
+          "name": "rock sugar",
+          "ingredient": "Sugar",
+          "quantity": "100",
+          "unit": "g",
+          "note": "or brown sugar"
+        },
+        {
+          "name": "Shaoxing wine",
+          "ingredient": "Shaoxing wine",
+          "quantity": "60",
+          "unit": "ml",
+          "note": "or dry sherry"
+        },
+        {
+          "name": "water",
+          "ingredient": "Water",
+          "quantity": "500",
+          "unit": "ml"
+        }
+      ],
+      "steps": [
+        {
+          "instruction": "Cover the chicken wings with cold water, bring them to a boil for 2 minutes, then drain and rinse them.",
+          "duration_seconds": 120
+        },
+        {
+          "instruction": "Simmer the water with both soy sauces, the rock sugar, Shaoxing wine, ginger, scallions, star anise, cinnamon and bay leaves until the sugar has melted and it smells of spices.",
+          "duration_seconds": 600
+        },
+        {
+          "instruction": "Add the wings in one layer. Simmer them gently, turning them once, until they are 74 °C in the center.",
+          "duration_seconds": 900
+        },
+        {
+          "instruction": "Turn off the heat, cover and leave the wings in the hot sauce.",
+          "duration_seconds": 900
+        },
+        {
+          "instruction": "Lift the wings out. Boil a ladle of the sauce in a small pan until it is like syrup and brush it on the wings.",
+          "duration_seconds": 240
+        },
+        {
+          "instruction": "Serve them hot with rice or noodles and a little of the sauce."
+        }
       ]
     }
   ]

@@ -11,6 +11,7 @@
       "cook_minutes": 15,
       "total_minutes": 40,
       "difficulty": "easy",
+      "course": "starter",
       "countries": ["BG", "MK", "RS"],
       "terms": [{"kind": "specialty", "name": "Salad"}],
       "ingredients": [
@@ -41,6 +42,7 @@
       "cook_minutes": null,
       "total_minutes": 75,
       "difficulty": "easy",
+      "course": "soup",
       "countries": ["BG", "MK", "AL", "RS"],
       "terms": [{"kind": "specialty", "name": "Soup"}],
       "ingredients": [
@@ -71,6 +73,7 @@
       "cook_minutes": 110,
       "total_minutes": 135,
       "difficulty": "easy",
+      "course": "main",
       "countries": ["BG"],
       "terms": [{"kind": "specialty", "name": "Stew"}],
       "ingredients": [

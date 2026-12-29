@@ -1,4 +1,4 @@
-"""Estimate the servings, the time and the difficulty that a recipe does not say."""
+"""Estimate the servings, the time, the difficulty and the kind of dish that are not said."""
 
 import logging
 from typing import Any
@@ -52,7 +52,7 @@ class EstimateWork:
 
 
 def _describe(version: RecipeVersion) -> dict[str, Any]:
-    known = ("servings", "prep_minutes", "cook_minutes", "total_minutes", "difficulty")
+    known = ("servings", "prep_minutes", "cook_minutes", "total_minutes", "difficulty", "course")
     return {
         "title": version.title,
         "description": version.description,
@@ -74,6 +74,8 @@ def _fill(version: RecipeVersion, facts: EstimatedFacts) -> None:
         version.servings = facts.servings
     if "difficulty" in missing:
         version.difficulty = facts.difficulty
+    if "course" in missing:
+        version.course = facts.course
     if "time" in missing:
         version.prep_minutes = facts.prep_minutes or None
         version.cook_minutes = facts.cook_minutes or None

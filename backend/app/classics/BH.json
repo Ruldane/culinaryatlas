@@ -11,6 +11,7 @@
       "cook_minutes": 50,
       "total_minutes": 110,
       "difficulty": "medium",
+      "course": "main",
       "countries": ["BH"],
       "terms": [{"kind": "specialty", "name": "Rice"}],
       "ingredients": [
@@ -51,6 +52,7 @@
       "cook_minutes": 60,
       "total_minutes": 85,
       "difficulty": "easy",
+      "course": "main",
       "countries": ["BH", "KW"],
       "terms": [{"kind": "specialty", "name": "Rice"}],
       "ingredients": [
@@ -90,6 +92,7 @@
       "cook_minutes": 25,
       "total_minutes": 70,
       "difficulty": "easy",
+      "course": "starter",
       "countries": ["BH", "KW", "QA"],
       "terms": [{"kind": "specialty", "name": "Fritter"}, {"kind": "specialty", "name": "Dessert"}],
       "ingredients": [

@@ -15,6 +15,7 @@ SOUP = {
     "prep_minutes": None,
     "cook_minutes": None,
     "difficulty": "medium",
+    "course": "soup",
 }
 UNTIMED = {
     "title": "Crêpes",
@@ -22,7 +23,7 @@ UNTIMED = {
     "countries": ["FR", "BE"],
     "terms": [],
     "ingredients": [{"name": "eggs", "ingredient": "Egg", "quantity": "3"}],
-    **dict.fromkeys(["total_minutes", "prep_minutes", "cook_minutes", "difficulty"]),
+    **dict.fromkeys(["total_minutes", "prep_minutes", "cook_minutes", "difficulty", "course"]),
 }
 
 
@@ -200,3 +201,68 @@ def test_one_address_cannot_search_without_end(browser: Browser) -> None:
     assert browser.get("/recipes?query=soup").status_code == 429
     # Reading the atlas costs little, and stays open.
     assert browser.get("/recipes").status_code == 200
+
+
+BREAD = {
+    "title": "Flatbread",
+    "description": "In a dry pan.",
+    "countries": ["IN"],
+    "terms": [],
+    "course": "bread",
+    "ingredients": [{"name": "flour"}, {"name": "salt"}],
+    "prep_minutes": 10,
+    "cook_minutes": 5,
+    "total_minutes": 15,
+}
+
+
+@pytest.mark.parametrize(
+    ("filters", "found"),
+    [
+        ("course=bread", ["Flatbread"]),
+        ("course=dessert", []),
+        ("min_time=60", ["Chicken tagine"]),
+        ("min_time=20&max_time=60", ["Bœuf & leek soup"]),
+        ("max_prep=15", ["Flatbread"]),
+        ("max_ingredients=2", ["Flatbread", "Crêpes", "Bœuf & leek soup"]),
+        ("without_group=meat&without_group=fish", ["Flatbread", "Crêpes", "Bœuf & leek soup"]),
+        ("without_group=eggs&course=bread", ["Flatbread"]),
+    ],
+)
+def test_narrows_by_what_a_cook_has_in_mind(
+    browser: Browser, add_recipe: AddRecipe, filters: str, found: list[str]
+) -> None:
+    add_recipe(**BREAD)
+
+    assert titles(browser, filters) == found
+
+
+def test_the_quickest_come_first_and_the_unknown_times_last(
+    browser: Browser, add_recipe: AddRecipe
+) -> None:
+    add_recipe(**BREAD)
+    found: list[str] = []
+    cursor = ""
+    while cursor is not None:
+        page = browser.get(f"/recipes?sort=quickest&limit=1{cursor}").json()
+        found += [item["title"] for item in page["items"]]
+        cursor = f"&cursor={page['next_cursor']}" if page["next_cursor"] else None
+
+    assert found == ["Flatbread", "Bœuf & leek soup", "Chicken tagine", "Crêpes"]
+
+
+def test_the_quickest_come_first_among_the_words_too(
+    browser: Browser, add_recipe: AddRecipe
+) -> None:
+    add_recipe(**BREAD | {"description": "Good with a tagine."})
+
+    assert titles(browser, "query=tagine") == ["Chicken tagine", "Flatbread"]
+    assert titles(browser, "query=tagine&sort=quickest") == ["Flatbread", "Chicken tagine"]
+
+
+def test_a_list_says_what_kind_of_dish_it_is(browser: Browser, add_recipe: AddRecipe) -> None:
+    add_recipe(**BREAD)
+
+    items = browser.get("/recipes").json()["items"]
+
+    assert [item["course"] for item in items] == ["bread", None, "soup", "main"]

@@ -9,6 +9,7 @@
       "description": "Layers of cod, potato and onion stewed slowly over salt pork, a fishermen's dish of the North Atlantic. Shake the pot and do not stir, so that the fish stays in large pieces.",
       "servings": 5, "prep_minutes": 25, "cook_minutes": 60, "total_minutes": 85,
       "difficulty": "easy",
+      "course": "main",
       "countries": ["PM", "CA"],
       "terms": [{"kind": "specialty", "name": "Stew"}],
       "ingredients": [
@@ -42,6 +43,7 @@
       "description": "Small golden cakes of salt cod, mashed potato and parsley, crisp outside and soft inside. Dry the potatoes well over the heat, so that the cakes hold their shape.",
       "servings": 4, "prep_minutes": 35, "cook_minutes": 45, "total_minutes": 1520,
       "difficulty": "easy",
+      "course": "starter",
       "countries": ["PM"],
       "terms": [{"kind": "specialty", "name": "Fritter"}],
       "ingredients": [

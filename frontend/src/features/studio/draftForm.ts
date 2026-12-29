@@ -9,6 +9,7 @@ export interface DraftValues {
   cook_minutes: string;
   total_minutes: string;
   difficulty: string;
+  course: string;
   countries: { code: string }[];
   terms: Required<DraftTerm>[];
   ingredients: LineValues[];
@@ -41,6 +42,7 @@ export function toForm(content: DraftContent): DraftValues {
     cook_minutes: write(content.cook_minutes),
     total_minutes: write(content.total_minutes),
     difficulty: content.difficulty ?? '',
+    course: content.course ?? '',
     countries: (content.countries ?? []).map((code) => ({ code })),
     terms: (content.terms ?? []).map((term) => ({
       kind: term.kind ?? 'specialty',
@@ -86,6 +88,7 @@ export function toContent(values: DraftValues): DraftContent {
     cook_minutes: read(values.cook_minutes),
     total_minutes: read(values.total_minutes),
     difficulty: (values.difficulty || null) as DraftContent['difficulty'],
+    course: (values.course || null) as DraftContent['course'],
     countries: values.countries.map(({ code }) => code),
     terms: values.terms.filter(({ name }) => name.trim()),
     ingredients: values.ingredients.filter(isWritten).map((line) => ({

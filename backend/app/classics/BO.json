@@ -8,6 +8,7 @@
       "description": "Plump, slightly sweet pastries that hold a hot beef stew with potato and pea, eaten mid-morning. The stew is chilled to a jelly and melts in the oven: bite a corner and drink the juice first.",
       "servings": 8, "prep_minutes": 90, "cook_minutes": 80, "total_minutes": 680,
       "difficulty": "hard",
+      "course": "starter",
       "countries": ["BO"],
       "terms": [{"kind": "specialty", "name": "Pastry"}],
       "ingredients": [
@@ -55,6 +56,7 @@
       "description": "A creamy pale soup from Cochabamba, thickened with ground raw peanuts and topped with thin fries. Stir it while the peanuts cook, because they catch on the bottom and foam over.",
       "servings": 6, "prep_minutes": 30, "cook_minutes": 130, "total_minutes": 160,
       "difficulty": "medium",
+      "course": "soup",
       "countries": ["BO"],
       "terms": [{"kind": "region", "name": "Cochabamba", "country": "BO"}, {"kind": "specialty", "name": "Soup"}],
       "ingredients": [
@@ -91,6 +93,7 @@
       "description": "A paper-thin breaded steak as wide as the plate, over rice and fried potatoes, with a fried egg and a fresh onion relish. Pound the meat with the crumbs, so that they stay on.",
       "servings": 4, "prep_minutes": 40, "cook_minutes": 50, "total_minutes": 90,
       "difficulty": "medium",
+      "course": "main",
       "countries": ["BO"],
       "terms": [{"kind": "region", "name": "Cochabamba", "country": "BO"}],
       "ingredients": [
@@ -126,6 +129,7 @@
       "description": "Sweet and salty parcels of ground fresh corn with anise and melting cheese, baked in corn husks. Corn sold abroad is wetter than Andean corn, so a little cornmeal gives it body.",
       "servings": 6, "prep_minutes": 45, "cook_minutes": 45, "total_minutes": 90,
       "difficulty": "medium",
+      "course": "starter",
       "countries": ["BO", "PE", "EC", "CL", "AR"],
       "terms": [],
       "ingredients": [

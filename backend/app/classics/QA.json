@@ -11,6 +11,7 @@
       "cook_minutes": 110,
       "total_minutes": 140,
       "difficulty": "easy",
+      "course": "main",
       "countries": ["QA", "BH", "OM", "AE"],
       "terms": [{"kind": "specialty", "name": "Porridge"}],
       "ingredients": [
@@ -51,6 +52,7 @@
       "cook_minutes": 110,
       "total_minutes": 135,
       "difficulty": "easy",
+      "course": "main",
       "countries": ["QA", "AE", "BH", "KW", "OM"],
       "terms": [{"kind": "specialty", "name": "Stew"}],
       "ingredients": [
@@ -92,6 +94,7 @@
       "cook_minutes": 25,
       "total_minutes": 70,
       "difficulty": "medium",
+      "course": "dessert",
       "countries": ["QA", "AE", "BH", "KW"],
       "terms": [{"kind": "specialty", "name": "Dessert"}],
       "ingredients": [

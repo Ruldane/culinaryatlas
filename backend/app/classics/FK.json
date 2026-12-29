@@ -9,6 +9,7 @@
       "description": "A leg of lamb or mutton with potatoes roasted in its fat, gravy and sharp mint sauce, the Sunday dinner of a land of sheep farms. Mutton has more taste, but needs a slower oven and an hour more.",
       "servings": 8, "prep_minutes": 35, "cook_minutes": 115, "total_minutes": 170,
       "difficulty": "easy",
+      "course": "main",
       "countries": ["FK"],
       "terms": [],
       "ingredients": [
@@ -46,6 +47,7 @@
       "description": "Tender rings of the small squid that is fished around the islands, in a thin crisp coat. One minute in hot oil is enough: longer makes them rubbery.",
       "servings": 4, "prep_minutes": 25, "cook_minutes": 10, "total_minutes": 65,
       "difficulty": "easy",
+      "course": "starter",
       "countries": ["FK"],
       "terms": [{"kind": "specialty", "name": "Fritter"}],
       "ingredients": [

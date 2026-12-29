@@ -12,6 +12,7 @@ const content: DraftContent = {
   cook_minutes: 30,
   total_minutes: null,
   difficulty: 'easy',
+  course: 'soup',
   countries: ['FR'],
   terms: [{ kind: 'specialty', name: 'Stew', country: null }],
   ingredients: [{ quantity: '1 1/2', unit: 'cup', name: 'lentils', note: '', section: '' }],

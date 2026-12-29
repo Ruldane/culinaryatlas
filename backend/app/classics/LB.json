@@ -1,6 +1,9 @@
 {
   "country": "LB",
-  "imports": ["Cookbook:Tabbouleh II"],
+  "imports": [
+    "Cookbook:Tabbouleh II",
+    "Cookbook:Toum (Lebanese Garlic Sauce)"
+  ],
   "recipes": [
     {
       "title": "Kibbeh bil sanieh, baked lamb and bulgur",
@@ -11,34 +14,149 @@
       "cook_minutes": 50,
       "total_minutes": 110,
       "difficulty": "medium",
-      "countries": ["LB", "SY"],
+      "course": "main",
+      "countries": [
+        "LB",
+        "SY"
+      ],
       "terms": [],
       "ingredients": [
-        {"name": "fine bulgur", "ingredient": "Bulgur", "quantity": "250", "unit": "g", "section": "For the shell"},
-        {"name": "lean ground lamb", "ingredient": "Lamb", "quantity": "600", "unit": "g", "note": "or beef, very cold", "section": "For the shell"},
-        {"name": "onion", "ingredient": "Onion", "quantity": "1", "note": "quartered", "section": "For the shell"},
-        {"name": "salt", "ingredient": "Salt", "quantity": "2", "unit": "tsp", "section": "For the shell"},
-        {"name": "ground allspice", "ingredient": "Allspice", "quantity": "1", "unit": "tsp", "section": "For the shell"},
-        {"name": "ground cinnamon", "ingredient": "Cinnamon", "quantity": "0.5", "unit": "tsp", "section": "For the shell"},
-        {"name": "black pepper", "ingredient": "Black pepper", "quantity": "0.5", "unit": "tsp", "section": "For the shell"},
-        {"name": "ice water", "ingredient": "Water", "quantity": "80", "unit": "ml", "section": "For the shell"},
-        {"name": "olive oil", "ingredient": "Olive oil", "quantity": "2", "unit": "tbsp", "section": "For the filling"},
-        {"name": "onions", "ingredient": "Onion", "quantity": "2", "note": "finely chopped", "section": "For the filling"},
-        {"name": "ground lamb", "ingredient": "Lamb", "quantity": "300", "unit": "g", "section": "For the filling"},
-        {"name": "pine nuts", "ingredient": "Pine nut", "quantity": "60", "unit": "g", "section": "For the filling"},
-        {"name": "ground allspice", "ingredient": "Allspice", "quantity": "1", "unit": "tsp", "section": "For the filling"},
-        {"name": "salt", "ingredient": "Salt", "quantity": "0.5", "unit": "tsp", "section": "For the filling"},
-        {"name": "olive oil", "ingredient": "Olive oil", "quantity": "100", "unit": "ml", "section": "For the tin"}
+        {
+          "name": "fine bulgur",
+          "ingredient": "Bulgur",
+          "quantity": "250",
+          "unit": "g",
+          "section": "For the shell"
+        },
+        {
+          "name": "lean ground lamb",
+          "ingredient": "Lamb",
+          "quantity": "600",
+          "unit": "g",
+          "note": "or beef, very cold",
+          "section": "For the shell"
+        },
+        {
+          "name": "onion",
+          "ingredient": "Onion",
+          "quantity": "1",
+          "note": "quartered",
+          "section": "For the shell"
+        },
+        {
+          "name": "salt",
+          "ingredient": "Salt",
+          "quantity": "2",
+          "unit": "tsp",
+          "section": "For the shell"
+        },
+        {
+          "name": "ground allspice",
+          "ingredient": "Allspice",
+          "quantity": "1",
+          "unit": "tsp",
+          "section": "For the shell"
+        },
+        {
+          "name": "ground cinnamon",
+          "ingredient": "Cinnamon",
+          "quantity": "0.5",
+          "unit": "tsp",
+          "section": "For the shell"
+        },
+        {
+          "name": "black pepper",
+          "ingredient": "Black pepper",
+          "quantity": "0.5",
+          "unit": "tsp",
+          "section": "For the shell"
+        },
+        {
+          "name": "ice water",
+          "ingredient": "Water",
+          "quantity": "80",
+          "unit": "ml",
+          "section": "For the shell"
+        },
+        {
+          "name": "olive oil",
+          "ingredient": "Olive oil",
+          "quantity": "2",
+          "unit": "tbsp",
+          "section": "For the filling"
+        },
+        {
+          "name": "onions",
+          "ingredient": "Onion",
+          "quantity": "2",
+          "note": "finely chopped",
+          "section": "For the filling"
+        },
+        {
+          "name": "ground lamb",
+          "ingredient": "Lamb",
+          "quantity": "300",
+          "unit": "g",
+          "section": "For the filling"
+        },
+        {
+          "name": "pine nuts",
+          "ingredient": "Pine nut",
+          "quantity": "60",
+          "unit": "g",
+          "section": "For the filling"
+        },
+        {
+          "name": "ground allspice",
+          "ingredient": "Allspice",
+          "quantity": "1",
+          "unit": "tsp",
+          "section": "For the filling"
+        },
+        {
+          "name": "salt",
+          "ingredient": "Salt",
+          "quantity": "0.5",
+          "unit": "tsp",
+          "section": "For the filling"
+        },
+        {
+          "name": "olive oil",
+          "ingredient": "Olive oil",
+          "quantity": "100",
+          "unit": "ml",
+          "section": "For the tin"
+        }
       ],
       "steps": [
-        {"instruction": "Rinse the bulgur, drain it well and leave it to soften.", "duration_seconds": 900},
-        {"instruction": "For the shell, grind the quartered onion in a food processor with the salt, allspice, cinnamon and pepper. Add the lean lamb, the bulgur and the ice water and blend to a smooth paste. Keep it in the fridge."},
-        {"instruction": "For the filling, cook the chopped onions in the olive oil until soft. Add the ground lamb, allspice and salt and fry until no pink is left. Stir in the pine nuts and let it cool.", "duration_seconds": 720},
-        {"instruction": "Heat the oven to 190 °C and oil a round 30 cm baking tin with 2 tablespoons of the oil."},
-        {"instruction": "With wet hands press half of the paste over the bottom of the tin. Spread the filling on it, then cover with the rest of the paste, flattened piece by piece, and smooth it."},
-        {"instruction": "Cut the top into diamonds with a wet knife, run the knife around the edge and pour the rest of the olive oil over."},
-        {"instruction": "Bake until the top is brown and crisp at the edges and the center reads 71 °C.", "duration_seconds": 2700},
-        {"instruction": "Let it rest, then cut along the lines and serve.", "duration_seconds": 600}
+        {
+          "instruction": "Rinse the bulgur, drain it well and leave it to soften.",
+          "duration_seconds": 900
+        },
+        {
+          "instruction": "For the shell, grind the quartered onion in a food processor with the salt, allspice, cinnamon and pepper. Add the lean lamb, the bulgur and the ice water and blend to a smooth paste. Keep it in the fridge."
+        },
+        {
+          "instruction": "For the filling, cook the chopped onions in the olive oil until soft. Add the ground lamb, allspice and salt and fry until no pink is left. Stir in the pine nuts and let it cool.",
+          "duration_seconds": 720
+        },
+        {
+          "instruction": "Heat the oven to 190 °C and oil a round 30 cm baking tin with 2 tablespoons of the oil."
+        },
+        {
+          "instruction": "With wet hands press half of the paste over the bottom of the tin. Spread the filling on it, then cover with the rest of the paste, flattened piece by piece, and smooth it."
+        },
+        {
+          "instruction": "Cut the top into diamonds with a wet knife, run the knife around the edge and pour the rest of the olive oil over."
+        },
+        {
+          "instruction": "Bake until the top is brown and crisp at the edges and the center reads 71 °C.",
+          "duration_seconds": 2700
+        },
+        {
+          "instruction": "Let it rest, then cut along the lines and serve.",
+          "duration_seconds": 600
+        }
       ]
     },
     {
@@ -50,28 +168,111 @@
       "cook_minutes": 24,
       "total_minutes": 125,
       "difficulty": "easy",
-      "countries": ["LB", "SY", "JO", "PS"],
-      "terms": [{"kind": "specialty", "name": "Bread"}],
+      "course": "bread",
+      "countries": [
+        "LB",
+        "SY",
+        "JO",
+        "PS"
+      ],
+      "terms": [
+        {
+          "kind": "specialty",
+          "name": "Bread"
+        }
+      ],
       "ingredients": [
-        {"name": "all-purpose flour", "ingredient": "Flour", "quantity": "500", "unit": "g"},
-        {"name": "instant yeast", "ingredient": "Yeast", "quantity": "7", "unit": "g"},
-        {"name": "sugar", "ingredient": "Sugar", "quantity": "1", "unit": "tsp"},
-        {"name": "salt", "ingredient": "Salt", "quantity": "1.5", "unit": "tsp"},
-        {"name": "lukewarm water", "ingredient": "Water", "quantity": "310", "unit": "ml"},
-        {"name": "olive oil", "ingredient": "Olive oil", "quantity": "2", "unit": "tbsp"},
-        {"name": "za'atar", "ingredient": "Za'atar", "quantity": "60", "unit": "g", "note": "the mix of dried thyme, sumac and sesame seeds", "section": "For the topping"},
-        {"name": "olive oil", "ingredient": "Olive oil", "quantity": "130", "unit": "ml", "section": "For the topping"},
-        {"name": "tomatoes", "ingredient": "Tomato", "quantity": "2", "note": "sliced", "section": "To serve"},
-        {"name": "mint", "ingredient": "Mint", "quantity": "1", "unit": "bunch", "section": "To serve"}
+        {
+          "name": "all-purpose flour",
+          "ingredient": "Flour",
+          "quantity": "500",
+          "unit": "g"
+        },
+        {
+          "name": "instant yeast",
+          "ingredient": "Yeast",
+          "quantity": "7",
+          "unit": "g"
+        },
+        {
+          "name": "sugar",
+          "ingredient": "Sugar",
+          "quantity": "1",
+          "unit": "tsp"
+        },
+        {
+          "name": "salt",
+          "ingredient": "Salt",
+          "quantity": "1.5",
+          "unit": "tsp"
+        },
+        {
+          "name": "lukewarm water",
+          "ingredient": "Water",
+          "quantity": "310",
+          "unit": "ml"
+        },
+        {
+          "name": "olive oil",
+          "ingredient": "Olive oil",
+          "quantity": "2",
+          "unit": "tbsp"
+        },
+        {
+          "name": "za'atar",
+          "ingredient": "Za'atar",
+          "quantity": "60",
+          "unit": "g",
+          "note": "the mix of dried thyme, sumac and sesame seeds",
+          "section": "For the topping"
+        },
+        {
+          "name": "olive oil",
+          "ingredient": "Olive oil",
+          "quantity": "130",
+          "unit": "ml",
+          "section": "For the topping"
+        },
+        {
+          "name": "tomatoes",
+          "ingredient": "Tomato",
+          "quantity": "2",
+          "note": "sliced",
+          "section": "To serve"
+        },
+        {
+          "name": "mint",
+          "ingredient": "Mint",
+          "quantity": "1",
+          "unit": "bunch",
+          "section": "To serve"
+        }
       ],
       "steps": [
-        {"instruction": "Mix the flour, yeast, sugar and salt, add the water and 2 tablespoons of olive oil, and knead for 8 minutes to a smooth, soft dough."},
-        {"instruction": "Cover and leave in a warm place until doubled.", "duration_seconds": 3600},
-        {"instruction": "Heat the oven to 250 °C with a heavy baking sheet inside. Stir the za'atar into the olive oil for the topping."},
-        {"instruction": "Divide the dough into 6 balls and let them rest under a cloth.", "duration_seconds": 900},
-        {"instruction": "Roll each ball into a round 20 cm wide, put it on baking paper and press the surface all over with your fingertips so it does not puff up."},
-        {"instruction": "Spread 2 tablespoons of the za'atar oil on each round, leaving a finger-wide border."},
-        {"instruction": "Bake two at a time on the hot sheet until the edges are golden and the center is still soft. Serve hot with the tomatoes and mint.", "duration_seconds": 480}
+        {
+          "instruction": "Mix the flour, yeast, sugar and salt, add the water and 2 tablespoons of olive oil, and knead for 8 minutes to a smooth, soft dough."
+        },
+        {
+          "instruction": "Cover and leave in a warm place until doubled.",
+          "duration_seconds": 3600
+        },
+        {
+          "instruction": "Heat the oven to 250 °C with a heavy baking sheet inside. Stir the za'atar into the olive oil for the topping."
+        },
+        {
+          "instruction": "Divide the dough into 6 balls and let them rest under a cloth.",
+          "duration_seconds": 900
+        },
+        {
+          "instruction": "Roll each ball into a round 20 cm wide, put it on baking paper and press the surface all over with your fingertips so it does not puff up."
+        },
+        {
+          "instruction": "Spread 2 tablespoons of the za'atar oil on each round, leaving a finger-wide border."
+        },
+        {
+          "instruction": "Bake two at a time on the hot sheet until the edges are golden and the center is still soft. Serve hot with the tomatoes and mint.",
+          "duration_seconds": 480
+        }
       ]
     },
     {
@@ -83,29 +284,1214 @@
       "cook_minutes": 35,
       "total_minutes": 90,
       "difficulty": "easy",
-      "countries": ["LB"],
-      "terms": [{"kind": "specialty", "name": "Dessert"}],
+      "course": "dessert",
+      "countries": [
+        "LB"
+      ],
+      "terms": [
+        {
+          "kind": "specialty",
+          "name": "Dessert"
+        }
+      ],
       "ingredients": [
-        {"name": "fine semolina", "ingredient": "Semolina", "quantity": "350", "unit": "g"},
-        {"name": "all-purpose flour", "ingredient": "Flour", "quantity": "130", "unit": "g"},
-        {"name": "ground turmeric", "ingredient": "Turmeric", "quantity": "1", "unit": "tbsp"},
-        {"name": "baking powder", "ingredient": "Baking powder", "quantity": "2.5", "unit": "tsp"},
-        {"name": "ground aniseed", "ingredient": "Anise", "quantity": "1", "unit": "tsp"},
-        {"name": "salt", "ingredient": "Salt", "text": "1 pinch"},
-        {"name": "milk", "ingredient": "Milk", "quantity": "350", "unit": "ml"},
-        {"name": "sugar", "ingredient": "Sugar", "quantity": "280", "unit": "g"},
-        {"name": "vegetable oil", "ingredient": "Vegetable oil", "quantity": "180", "unit": "ml"},
-        {"name": "tahini", "ingredient": "Tahini", "quantity": "2", "unit": "tbsp", "note": "for the tin"},
-        {"name": "pine nuts", "ingredient": "Pine nut", "quantity": "30", "unit": "g"}
+        {
+          "name": "fine semolina",
+          "ingredient": "Semolina",
+          "quantity": "350",
+          "unit": "g"
+        },
+        {
+          "name": "all-purpose flour",
+          "ingredient": "Flour",
+          "quantity": "130",
+          "unit": "g"
+        },
+        {
+          "name": "ground turmeric",
+          "ingredient": "Turmeric",
+          "quantity": "1",
+          "unit": "tbsp"
+        },
+        {
+          "name": "baking powder",
+          "ingredient": "Baking powder",
+          "quantity": "2.5",
+          "unit": "tsp"
+        },
+        {
+          "name": "ground aniseed",
+          "ingredient": "Anise",
+          "quantity": "1",
+          "unit": "tsp"
+        },
+        {
+          "name": "salt",
+          "ingredient": "Salt",
+          "text": "1 pinch"
+        },
+        {
+          "name": "milk",
+          "ingredient": "Milk",
+          "quantity": "350",
+          "unit": "ml"
+        },
+        {
+          "name": "sugar",
+          "ingredient": "Sugar",
+          "quantity": "280",
+          "unit": "g"
+        },
+        {
+          "name": "vegetable oil",
+          "ingredient": "Vegetable oil",
+          "quantity": "180",
+          "unit": "ml"
+        },
+        {
+          "name": "tahini",
+          "ingredient": "Tahini",
+          "quantity": "2",
+          "unit": "tbsp",
+          "note": "for the tin"
+        },
+        {
+          "name": "pine nuts",
+          "ingredient": "Pine nut",
+          "quantity": "30",
+          "unit": "g"
+        }
       ],
       "steps": [
-        {"instruction": "Heat the oven to 180 °C and spread the tahini over the bottom and sides of a 23 by 33 cm tin."},
-        {"instruction": "Mix the semolina, flour, turmeric, baking powder, aniseed and salt in a large bowl."},
-        {"instruction": "In another bowl stir the milk and sugar until the sugar dissolves, then add the oil."},
-        {"instruction": "Pour the liquid into the dry mix and stir until there are no lumps. The batter is thin."},
-        {"instruction": "Pour it into the tin and scatter the pine nuts over it."},
-        {"instruction": "Bake until the edges are brown and a skewer comes out clean.", "duration_seconds": 2100},
-        {"instruction": "Let the cake cool in the tin, then cut it into 24 squares or diamonds.", "duration_seconds": 2400}
+        {
+          "instruction": "Heat the oven to 180 °C and spread the tahini over the bottom and sides of a 23 by 33 cm tin."
+        },
+        {
+          "instruction": "Mix the semolina, flour, turmeric, baking powder, aniseed and salt in a large bowl."
+        },
+        {
+          "instruction": "In another bowl stir the milk and sugar until the sugar dissolves, then add the oil."
+        },
+        {
+          "instruction": "Pour the liquid into the dry mix and stir until there are no lumps. The batter is thin."
+        },
+        {
+          "instruction": "Pour it into the tin and scatter the pine nuts over it."
+        },
+        {
+          "instruction": "Bake until the edges are brown and a skewer comes out clean.",
+          "duration_seconds": 2100
+        },
+        {
+          "instruction": "Let the cake cool in the tin, then cut it into 24 squares or diamonds.",
+          "duration_seconds": 2400
+        }
+      ]
+    },
+    {
+      "title": "Mujaddara, lentils and rice with dark fried onions",
+      "wikipedia": "Mujaddara",
+      "description": "Lentils and rice under a pile of onions fried almost black and sweet. The onions are the whole dish: give them time.",
+      "servings": 4,
+      "prep_minutes": 15,
+      "cook_minutes": 60,
+      "total_minutes": 75,
+      "difficulty": "easy",
+      "course": "main",
+      "countries": [
+        "LB",
+        "SY",
+        "JO",
+        "PS"
+      ],
+      "terms": [
+        {
+          "kind": "specialty",
+          "name": "Rice"
+        }
+      ],
+      "ingredients": [
+        {
+          "name": "brown or green lentils",
+          "ingredient": "Lentils",
+          "quantity": "250",
+          "unit": "g"
+        },
+        {
+          "name": "water",
+          "ingredient": "Water",
+          "quantity": "1.2",
+          "unit": "l"
+        },
+        {
+          "name": "large onions",
+          "ingredient": "Onion",
+          "quantity": "4",
+          "note": "thinly sliced"
+        },
+        {
+          "name": "olive oil",
+          "ingredient": "Olive oil",
+          "quantity": "100",
+          "unit": "ml"
+        },
+        {
+          "name": "salt",
+          "ingredient": "Salt",
+          "quantity": "2",
+          "unit": "tsp"
+        },
+        {
+          "name": "long-grain rice",
+          "ingredient": "Rice",
+          "quantity": "200",
+          "unit": "g",
+          "note": "rinsed"
+        },
+        {
+          "name": "ground cumin",
+          "ingredient": "Cumin",
+          "quantity": "2",
+          "unit": "tsp"
+        },
+        {
+          "name": "ground allspice",
+          "ingredient": "Allspice",
+          "quantity": "0.5",
+          "unit": "tsp"
+        },
+        {
+          "name": "black pepper",
+          "ingredient": "Black pepper",
+          "quantity": "0.5",
+          "unit": "tsp"
+        },
+        {
+          "name": "plain yogurt",
+          "ingredient": "Yogurt",
+          "quantity": "300",
+          "unit": "g",
+          "note": "to serve"
+        }
+      ],
+      "steps": [
+        {
+          "instruction": "Rinse the lentils and boil them in the water until nearly tender.",
+          "duration_seconds": 1200
+        },
+        {
+          "instruction": "Meanwhile fry the onions in the olive oil with a pinch of the salt over medium heat. Stir often, until they are deep brown.",
+          "duration_seconds": 1800
+        },
+        {
+          "instruction": "Lift out two thirds of the onions onto paper, where they turn crisp."
+        },
+        {
+          "instruction": "Stir the rest of the onions and their oil into the lentils with the rice, cumin, allspice, black pepper and the rest of the salt. The liquid must stand 1 cm above the rice: add hot water if needed."
+        },
+        {
+          "instruction": "Cover and cook over low heat until the rice is tender and the water is gone.",
+          "duration_seconds": 1200
+        },
+        {
+          "instruction": "Let the pot stand closed off the heat.",
+          "duration_seconds": 600
+        },
+        {
+          "instruction": "Top with the crisp onions and serve with the yogurt."
+        }
+      ]
+    },
+    {
+      "title": "Shish taouk, chicken skewers with garlic and lemon",
+      "wikipedia": "Shish taouk",
+      "description": "Chicken made tender by yogurt, lemon and a lot of garlic, charred on skewers and rolled in flatbread with garlic sauce and pickles.",
+      "servings": 4,
+      "prep_minutes": 20,
+      "cook_minutes": 12,
+      "total_minutes": 272,
+      "difficulty": "easy",
+      "course": "main",
+      "countries": [
+        "LB",
+        "SY"
+      ],
+      "terms": [
+        {
+          "kind": "specialty",
+          "name": "Grill"
+        }
+      ],
+      "ingredients": [
+        {
+          "name": "chicken breast or boneless thighs",
+          "ingredient": "Chicken",
+          "quantity": "900",
+          "unit": "g",
+          "note": "in 3 cm cubes"
+        },
+        {
+          "name": "plain yogurt",
+          "ingredient": "Yogurt",
+          "quantity": "150",
+          "unit": "g"
+        },
+        {
+          "name": "lemon juice",
+          "ingredient": "Lemon",
+          "quantity": "4",
+          "unit": "tbsp"
+        },
+        {
+          "name": "olive oil",
+          "ingredient": "Olive oil",
+          "quantity": "4",
+          "unit": "tbsp"
+        },
+        {
+          "name": "garlic",
+          "ingredient": "Garlic",
+          "quantity": "6",
+          "unit": "clove",
+          "note": "crushed"
+        },
+        {
+          "name": "tomato paste",
+          "ingredient": "Tomato paste",
+          "quantity": "1.5",
+          "unit": "tbsp"
+        },
+        {
+          "name": "sweet paprika",
+          "ingredient": "Paprika",
+          "quantity": "2",
+          "unit": "tsp"
+        },
+        {
+          "name": "dried oregano",
+          "ingredient": "Oregano",
+          "quantity": "1",
+          "unit": "tsp"
+        },
+        {
+          "name": "ground cinnamon",
+          "ingredient": "Cinnamon",
+          "quantity": "0.25",
+          "unit": "tsp"
+        },
+        {
+          "name": "ground white pepper",
+          "ingredient": "White pepper",
+          "quantity": "0.5",
+          "unit": "tsp"
+        },
+        {
+          "name": "salt",
+          "ingredient": "Salt",
+          "quantity": "2",
+          "unit": "tsp"
+        },
+        {
+          "name": "flatbreads",
+          "ingredient": "Pita bread",
+          "quantity": "4"
+        },
+        {
+          "name": "garlic sauce",
+          "ingredient": "Garlic sauce",
+          "text": "Toum or another garlic sauce, to serve"
+        },
+        {
+          "name": "pickled cucumbers",
+          "ingredient": "Pickles",
+          "text": "Pickled cucumbers, to serve"
+        }
+      ],
+      "steps": [
+        {
+          "instruction": "Stir the yogurt, lemon juice, olive oil, garlic, tomato paste, paprika, oregano, cinnamon, white pepper and salt together."
+        },
+        {
+          "instruction": "Turn the chicken in the marinade and leave it covered in the fridge.",
+          "duration_seconds": 14400
+        },
+        {
+          "instruction": "Thread the chicken on skewers. Leave a little space between the cubes, so that they cook evenly."
+        },
+        {
+          "instruction": "Grill over high heat, turning often, until charred at the edges and 74 °C in the center.",
+          "duration_seconds": 720
+        },
+        {
+          "instruction": "Warm the flatbreads on the grill for a few seconds."
+        },
+        {
+          "instruction": "Pull the chicken into the flatbreads and serve with the garlic sauce and pickled cucumbers."
+        }
+      ]
+    },
+    {
+      "title": "Kafta bil saniyeh, spiced meat baked with potatoes and tomato",
+      "wikipedia": "Kofta",
+      "pictured": false,
+      "description": "Small patties of meat, parsley and onion baked between slices of potato and tomato. A tray for the whole family, with rice or bread for the sauce.",
+      "servings": 5,
+      "prep_minutes": 30,
+      "cook_minutes": 65,
+      "total_minutes": 95,
+      "difficulty": "easy",
+      "course": "main",
+      "countries": [
+        "LB",
+        "SY",
+        "JO",
+        "PS"
+      ],
+      "terms": [],
+      "ingredients": [
+        {
+          "name": "potatoes",
+          "ingredient": "Potato",
+          "quantity": "800",
+          "unit": "g",
+          "note": "peeled, in 1 cm slices"
+        },
+        {
+          "name": "olive oil",
+          "ingredient": "Olive oil",
+          "quantity": "4",
+          "unit": "tbsp"
+        },
+        {
+          "name": "salt",
+          "ingredient": "Salt",
+          "quantity": "2.5",
+          "unit": "tsp"
+        },
+        {
+          "name": "ground beef or lamb",
+          "ingredient": "Beef",
+          "quantity": "700",
+          "unit": "g",
+          "note": "not too lean"
+        },
+        {
+          "name": "onion",
+          "ingredient": "Onion",
+          "quantity": "1",
+          "note": "grated and squeezed dry"
+        },
+        {
+          "name": "flat parsley",
+          "ingredient": "Parsley",
+          "quantity": "40",
+          "unit": "g",
+          "note": "finely chopped"
+        },
+        {
+          "name": "ground allspice",
+          "ingredient": "Allspice",
+          "quantity": "1.5",
+          "unit": "tsp"
+        },
+        {
+          "name": "ground cinnamon",
+          "ingredient": "Cinnamon",
+          "quantity": "0.5",
+          "unit": "tsp"
+        },
+        {
+          "name": "black pepper",
+          "ingredient": "Black pepper",
+          "quantity": "0.5",
+          "unit": "tsp"
+        },
+        {
+          "name": "tomatoes",
+          "ingredient": "Tomato",
+          "quantity": "4",
+          "note": "sliced"
+        },
+        {
+          "name": "tomato paste",
+          "ingredient": "Tomato paste",
+          "quantity": "3",
+          "unit": "tbsp"
+        },
+        {
+          "name": "hot water",
+          "ingredient": "Water",
+          "quantity": "350",
+          "unit": "ml"
+        },
+        {
+          "name": "lemon juice",
+          "ingredient": "Lemon",
+          "quantity": "1",
+          "unit": "tbsp"
+        },
+        {
+          "name": "flatbreads",
+          "ingredient": "Pita bread",
+          "text": "Warm flatbreads, to serve"
+        }
+      ],
+      "steps": [
+        {
+          "instruction": "Heat the oven to 200 °C. Turn the potatoes in the olive oil with half a teaspoon of the salt and roast them in a deep tray until they start to brown.",
+          "duration_seconds": 1500
+        },
+        {
+          "instruction": "Mix the ground meat with the onion, parsley, allspice, cinnamon, black pepper and 1.5 teaspoons of the salt. Knead for a minute and shape flat patties of 6 cm."
+        },
+        {
+          "instruction": "Tuck the patties and the tomato slices between the potatoes, like roof tiles."
+        },
+        {
+          "instruction": "Stir the tomato paste, hot water, lemon juice and the last of the salt together and pour it into the tray."
+        },
+        {
+          "instruction": "Cover with foil and bake.",
+          "duration_seconds": 1200
+        },
+        {
+          "instruction": "Take off the foil and bake until the edges are brown and the meat is 71 °C in the center.",
+          "duration_seconds": 1200
+        },
+        {
+          "instruction": "Let it rest a few minutes and serve with the flatbreads.",
+          "duration_seconds": 300
+        }
+      ]
+    },
+    {
+      "title": "Baba ghanoush, smoky eggplant with tahini",
+      "wikipedia": "Baba ghanoush",
+      "description": "Eggplants burned over a flame until they collapse, beaten with tahini, lemon and a little garlic. Drain the flesh well, or the dip is watery.",
+      "servings": 6,
+      "prep_minutes": 20,
+      "cook_minutes": 35,
+      "total_minutes": 70,
+      "difficulty": "easy",
+      "course": "sauce",
+      "countries": [
+        "LB",
+        "SY",
+        "JO",
+        "PS"
+      ],
+      "terms": [
+        {
+          "kind": "specialty",
+          "name": "Salad"
+        }
+      ],
+      "ingredients": [
+        {
+          "name": "large eggplants",
+          "ingredient": "Eggplant",
+          "quantity": "3",
+          "note": "about 1.2 kg"
+        },
+        {
+          "name": "tahini",
+          "ingredient": "Tahini",
+          "quantity": "90",
+          "unit": "g"
+        },
+        {
+          "name": "lemon juice",
+          "ingredient": "Lemon",
+          "quantity": "4",
+          "unit": "tbsp"
+        },
+        {
+          "name": "garlic",
+          "ingredient": "Garlic",
+          "quantity": "1",
+          "unit": "clove",
+          "note": "crushed"
+        },
+        {
+          "name": "salt",
+          "ingredient": "Salt",
+          "quantity": "1",
+          "unit": "tsp"
+        },
+        {
+          "name": "olive oil",
+          "ingredient": "Olive oil",
+          "quantity": "3",
+          "unit": "tbsp"
+        },
+        {
+          "name": "pomegranate seeds",
+          "ingredient": "Pomegranate",
+          "quantity": "3",
+          "unit": "tbsp"
+        },
+        {
+          "name": "flat parsley",
+          "ingredient": "Parsley",
+          "quantity": "2",
+          "unit": "tbsp",
+          "note": "chopped"
+        },
+        {
+          "name": "pita bread",
+          "ingredient": "Pita bread",
+          "text": "Warm pita bread, to serve"
+        }
+      ],
+      "steps": [
+        {
+          "instruction": "Prick the eggplants. Char them on a gas flame, a barbecue or under a very hot grill, turning them, until the skin is black and the inside is completely soft.",
+          "duration_seconds": 2100
+        },
+        {
+          "instruction": "Let them cool a little, peel them and drain the flesh in a sieve.",
+          "duration_seconds": 900
+        },
+        {
+          "instruction": "Chop the flesh with a knife. Do not blend it, it must keep some threads."
+        },
+        {
+          "instruction": "Beat the tahini with the lemon juice, garlic and salt until it turns pale and thick. Fold in the eggplant."
+        },
+        {
+          "instruction": "Taste for salt and lemon. Spread on a plate and make a groove with a spoon."
+        },
+        {
+          "instruction": "Pour in the olive oil, scatter the pomegranate seeds and parsley, and serve with the pita bread."
+        }
+      ]
+    },
+    {
+      "title": "Sayadieh, fish on brown onion rice",
+      "wikipedia": "Sayadieh",
+      "description": "The fishermen's dish of the coast: rice cooked in a broth of dark onions and cumin, with fish and toasted pine nuts. The darker the onions, the better the rice.",
+      "servings": 5,
+      "prep_minutes": 25,
+      "cook_minutes": 70,
+      "total_minutes": 95,
+      "difficulty": "medium",
+      "course": "main",
+      "countries": [
+        "LB",
+        "SY"
+      ],
+      "terms": [
+        {
+          "kind": "specialty",
+          "name": "Rice"
+        }
+      ],
+      "ingredients": [
+        {
+          "name": "onions",
+          "ingredient": "Onion",
+          "quantity": "4",
+          "note": "thinly sliced"
+        },
+        {
+          "name": "olive oil",
+          "ingredient": "Olive oil",
+          "quantity": "120",
+          "unit": "ml"
+        },
+        {
+          "name": "fish stock",
+          "ingredient": "Fish stock",
+          "quantity": "1",
+          "unit": "l"
+        },
+        {
+          "name": "ground cumin",
+          "ingredient": "Cumin",
+          "quantity": "2.5",
+          "unit": "tsp"
+        },
+        {
+          "name": "ground caraway",
+          "ingredient": "Caraway",
+          "quantity": "0.5",
+          "unit": "tsp"
+        },
+        {
+          "name": "ground cinnamon",
+          "ingredient": "Cinnamon",
+          "quantity": "0.5",
+          "unit": "tsp"
+        },
+        {
+          "name": "salt",
+          "ingredient": "Salt",
+          "quantity": "2",
+          "unit": "tsp"
+        },
+        {
+          "name": "long-grain rice",
+          "ingredient": "Rice",
+          "quantity": "400",
+          "unit": "g",
+          "note": "rinsed and drained"
+        },
+        {
+          "name": "firm white fish fillets",
+          "ingredient": "White fish",
+          "quantity": "900",
+          "unit": "g",
+          "note": "sea bass, grouper or cod"
+        },
+        {
+          "name": "plain flour",
+          "ingredient": "Wheat flour",
+          "quantity": "3",
+          "unit": "tbsp"
+        },
+        {
+          "name": "pine nuts",
+          "ingredient": "Pine nuts",
+          "quantity": "50",
+          "unit": "g"
+        },
+        {
+          "name": "flat parsley",
+          "ingredient": "Parsley",
+          "quantity": "2",
+          "unit": "tbsp",
+          "note": "chopped"
+        },
+        {
+          "name": "lemons",
+          "ingredient": "Lemon",
+          "quantity": "2",
+          "note": "in wedges"
+        }
+      ],
+      "steps": [
+        {
+          "instruction": "Fry the onions in 80 ml of the olive oil over medium heat, stirring often, until they are dark brown but not burned. Keep a third of them on paper for the end.",
+          "duration_seconds": 1800
+        },
+        {
+          "instruction": "Pour the fish stock over the rest of the onions. Add 2 teaspoons of the cumin, the caraway, the cinnamon and 1.5 teaspoons of the salt and simmer.",
+          "duration_seconds": 900
+        },
+        {
+          "instruction": "Blend this broth until smooth. Measure 800 ml, bring it to the boil in the pot and stir in the rice."
+        },
+        {
+          "instruction": "Cover and cook over low heat until the rice is tender, then leave it closed off the heat for 10 minutes.",
+          "duration_seconds": 1080
+        },
+        {
+          "instruction": "Dry the fish, season it with the rest of the salt and cumin and dust it with the flour. Fry it in the rest of the oil until golden and 63 °C in the center.",
+          "duration_seconds": 480
+        },
+        {
+          "instruction": "Toast the pine nuts in a dry pan until golden.",
+          "duration_seconds": 120
+        },
+        {
+          "instruction": "Heap the rice on a dish and lay the fish on it. Top with the crisp onions, pine nuts and parsley and serve with the lemons."
+        }
+      ]
+    },
+    {
+      "title": "Batata harra, spicy potatoes with garlic and cilantro",
+      "wikipedia": "Batata harra",
+      "description": "Crisp potato cubes tossed at the last second with garlic, chili, cilantro and lemon. A small plate that leaves the table first.",
+      "servings": 4,
+      "prep_minutes": 15,
+      "cook_minutes": 45,
+      "total_minutes": 60,
+      "difficulty": "easy",
+      "course": "side",
+      "countries": [
+        "LB",
+        "SY"
+      ],
+      "terms": [],
+      "ingredients": [
+        {
+          "name": "waxy potatoes",
+          "ingredient": "Potato",
+          "quantity": "1",
+          "unit": "kg",
+          "note": "peeled, in 2 cm cubes"
+        },
+        {
+          "name": "olive oil",
+          "ingredient": "Olive oil",
+          "quantity": "6",
+          "unit": "tbsp"
+        },
+        {
+          "name": "salt",
+          "ingredient": "Salt",
+          "quantity": "1.5",
+          "unit": "tsp"
+        },
+        {
+          "name": "red bell pepper",
+          "ingredient": "Bell pepper",
+          "quantity": "1",
+          "note": "in small cubes"
+        },
+        {
+          "name": "garlic",
+          "ingredient": "Garlic",
+          "quantity": "6",
+          "unit": "clove",
+          "note": "finely chopped"
+        },
+        {
+          "name": "chili flakes",
+          "ingredient": "Chili",
+          "quantity": "1.5",
+          "unit": "tsp"
+        },
+        {
+          "name": "ground coriander",
+          "ingredient": "Coriander",
+          "quantity": "1",
+          "unit": "tsp"
+        },
+        {
+          "name": "cilantro",
+          "ingredient": "Cilantro",
+          "quantity": "40",
+          "unit": "g",
+          "note": "chopped"
+        },
+        {
+          "name": "lemon juice",
+          "ingredient": "Lemon",
+          "quantity": "2",
+          "unit": "tbsp"
+        }
+      ],
+      "steps": [
+        {
+          "instruction": "Heat the oven to 220 °C with a large tray in it. Boil the potatoes in salted water, drain them and let them steam dry.",
+          "duration_seconds": 300
+        },
+        {
+          "instruction": "Toss the potatoes with 4 tablespoons of the olive oil and the salt. Spread them on the hot tray and roast, turning once, until brown and crisp.",
+          "duration_seconds": 2100
+        },
+        {
+          "instruction": "Warm the rest of the oil in a wide pan. Fry the bell pepper until soft.",
+          "duration_seconds": 300
+        },
+        {
+          "instruction": "Add the garlic, chili flakes and ground coriander and stir until the garlic smells sweet, before it browns.",
+          "duration_seconds": 60
+        },
+        {
+          "instruction": "Turn off the heat. Toss in the hot potatoes, cilantro and lemon juice and serve at once."
+        }
+      ]
+    },
+    {
+      "title": "Fatayer bi sabanekh, spinach and sumac triangles",
+      "wikipedia": "Fatayer",
+      "description": "Closed triangles of soft dough around spinach, onion, lemon and sumac, good warm or cold. Squeeze the spinach hard: a wet filling opens the seams.",
+      "servings": 8,
+      "prep_minutes": 55,
+      "cook_minutes": 20,
+      "total_minutes": 135,
+      "difficulty": "medium",
+      "course": "starter",
+      "countries": [
+        "LB",
+        "SY",
+        "JO",
+        "PS"
+      ],
+      "terms": [
+        {
+          "kind": "specialty",
+          "name": "Pastry"
+        }
+      ],
+      "ingredients": [
+        {
+          "name": "plain flour",
+          "ingredient": "Wheat flour",
+          "quantity": "500",
+          "unit": "g",
+          "section": "For the dough"
+        },
+        {
+          "name": "instant yeast",
+          "ingredient": "Yeast",
+          "quantity": "7",
+          "unit": "g",
+          "section": "For the dough"
+        },
+        {
+          "name": "sugar",
+          "ingredient": "Sugar",
+          "quantity": "1",
+          "unit": "tsp",
+          "section": "For the dough"
+        },
+        {
+          "name": "salt",
+          "ingredient": "Salt",
+          "quantity": "1.5",
+          "unit": "tsp",
+          "section": "For the dough"
+        },
+        {
+          "name": "olive oil",
+          "ingredient": "Olive oil",
+          "quantity": "60",
+          "unit": "ml",
+          "section": "For the dough"
+        },
+        {
+          "name": "warm water",
+          "ingredient": "Water",
+          "quantity": "270",
+          "unit": "ml",
+          "section": "For the dough"
+        },
+        {
+          "name": "fresh spinach",
+          "ingredient": "Spinach",
+          "quantity": "700",
+          "unit": "g",
+          "note": "washed and chopped",
+          "section": "For the filling"
+        },
+        {
+          "name": "salt for the spinach",
+          "ingredient": "Salt",
+          "quantity": "1.5",
+          "unit": "tsp",
+          "section": "For the filling"
+        },
+        {
+          "name": "large onion",
+          "ingredient": "Onion",
+          "quantity": "1",
+          "note": "finely chopped",
+          "section": "For the filling"
+        },
+        {
+          "name": "sumac",
+          "ingredient": "Sumac",
+          "quantity": "2",
+          "unit": "tbsp",
+          "section": "For the filling"
+        },
+        {
+          "name": "lemon juice",
+          "ingredient": "Lemon",
+          "quantity": "3",
+          "unit": "tbsp",
+          "section": "For the filling"
+        },
+        {
+          "name": "olive oil for the filling",
+          "ingredient": "Olive oil",
+          "quantity": "3",
+          "unit": "tbsp",
+          "section": "For the filling"
+        },
+        {
+          "name": "pine nuts",
+          "ingredient": "Pine nuts",
+          "quantity": "40",
+          "unit": "g",
+          "section": "For the filling"
+        },
+        {
+          "name": "black pepper",
+          "ingredient": "Black pepper",
+          "quantity": "0.5",
+          "unit": "tsp",
+          "section": "For the filling"
+        }
+      ],
+      "steps": [
+        {
+          "instruction": "Mix the flour, yeast, sugar and salt. Add the olive oil and warm water and knead for 8 minutes. Cover and let the dough rise until doubled.",
+          "duration_seconds": 3600
+        },
+        {
+          "instruction": "Rub the spinach with its salt and leave it until it gives water. Squeeze it by the handful until dry.",
+          "duration_seconds": 900
+        },
+        {
+          "instruction": "Just before filling, mix the spinach with the onion, sumac, lemon juice, olive oil, pine nuts and black pepper."
+        },
+        {
+          "instruction": "Heat the oven to 220 °C. Roll the dough to 3 mm and cut 24 circles of 10 cm."
+        },
+        {
+          "instruction": "Put a spoon of filling on each circle. Lift three sides to the middle and pinch the seams firmly to a closed triangle."
+        },
+        {
+          "instruction": "Set them on an oiled tray, brush with a little olive oil and bake until golden.",
+          "duration_seconds": 1080
+        },
+        {
+          "instruction": "Cool them a little before you eat: the filling is very hot.",
+          "duration_seconds": 300
+        }
+      ],
+      "pictured": false
+    },
+    {
+      "title": "Kousa mahshi, zucchini stuffed with rice and meat",
+      "wikipedia": "Stuffed squash",
+      "description": "Small zucchini hollowed out, filled with spiced meat and rice and simmered in tomato with garlic and mint. Fill them loosely, the rice needs room.",
+      "servings": 5,
+      "prep_minutes": 50,
+      "cook_minutes": 65,
+      "total_minutes": 115,
+      "difficulty": "medium",
+      "course": "main",
+      "countries": [
+        "LB",
+        "SY",
+        "JO",
+        "PS"
+      ],
+      "terms": [
+        {
+          "kind": "specialty",
+          "name": "Stew"
+        }
+      ],
+      "ingredients": [
+        {
+          "name": "small pale zucchini",
+          "ingredient": "Zucchini",
+          "quantity": "1.5",
+          "unit": "kg",
+          "note": "about 12, of 12 cm"
+        },
+        {
+          "name": "short-grain rice",
+          "ingredient": "Rice",
+          "quantity": "200",
+          "unit": "g",
+          "note": "rinsed"
+        },
+        {
+          "name": "ground lamb or beef",
+          "ingredient": "Lamb",
+          "quantity": "350",
+          "unit": "g"
+        },
+        {
+          "name": "ground allspice",
+          "ingredient": "Allspice",
+          "quantity": "1.5",
+          "unit": "tsp"
+        },
+        {
+          "name": "ground cinnamon",
+          "ingredient": "Cinnamon",
+          "quantity": "0.5",
+          "unit": "tsp"
+        },
+        {
+          "name": "black pepper",
+          "ingredient": "Black pepper",
+          "quantity": "0.5",
+          "unit": "tsp"
+        },
+        {
+          "name": "salt",
+          "ingredient": "Salt",
+          "quantity": "2.5",
+          "unit": "tsp"
+        },
+        {
+          "name": "olive oil",
+          "ingredient": "Olive oil",
+          "quantity": "3",
+          "unit": "tbsp"
+        },
+        {
+          "name": "crushed tomatoes",
+          "ingredient": "Tomato",
+          "quantity": "800",
+          "unit": "g",
+          "note": "canned"
+        },
+        {
+          "name": "tomato paste",
+          "ingredient": "Tomato paste",
+          "quantity": "2",
+          "unit": "tbsp"
+        },
+        {
+          "name": "water",
+          "ingredient": "Water",
+          "quantity": "700",
+          "unit": "ml"
+        },
+        {
+          "name": "garlic",
+          "ingredient": "Garlic",
+          "quantity": "5",
+          "unit": "clove",
+          "note": "crushed"
+        },
+        {
+          "name": "dried mint",
+          "ingredient": "Mint",
+          "quantity": "1",
+          "unit": "tbsp"
+        },
+        {
+          "name": "lemon juice",
+          "ingredient": "Lemon",
+          "quantity": "3",
+          "unit": "tbsp"
+        }
+      ],
+      "steps": [
+        {
+          "instruction": "Cut off the stem ends of the zucchini. Hollow them with a corer or a thin knife and leave a wall of 5 mm. Rinse them."
+        },
+        {
+          "instruction": "Mix the rice, ground lamb, allspice, cinnamon, black pepper, 1.5 teaspoons of the salt and 1 tablespoon of the olive oil."
+        },
+        {
+          "instruction": "Fill the zucchini loosely, only three quarters full."
+        },
+        {
+          "instruction": "Bring the crushed tomatoes, tomato paste, water and the rest of the salt to the boil in a wide pot. Lay in the zucchini side by side: the sauce must cover them, so add hot water if needed."
+        },
+        {
+          "instruction": "Put a plate on top to hold them down, cover and simmer until the rice is soft and the filling is 71 °C in the center.",
+          "duration_seconds": 3000
+        },
+        {
+          "instruction": "Warm the garlic in the rest of the olive oil until it smells sweet, stir in the dried mint, and pour it into the sauce with the lemon juice.",
+          "duration_seconds": 60
+        },
+        {
+          "instruction": "Simmer without the lid until the sauce thickens a little, and serve.",
+          "duration_seconds": 480
+        }
+      ]
+    },
+    {
+      "title": "Meghli, spiced rice pudding for a birth",
+      "wikipedia": "Meghli",
+      "description": "A brown pudding of rice flour, caraway, anise and cinnamon, covered with coconut and soaked nuts. Families offer it when a child is born.",
+      "servings": 8,
+      "prep_minutes": 15,
+      "cook_minutes": 50,
+      "total_minutes": 305,
+      "difficulty": "easy",
+      "course": "dessert",
+      "countries": [
+        "LB",
+        "SY",
+        "JO",
+        "PS"
+      ],
+      "terms": [
+        {
+          "kind": "specialty",
+          "name": "Dessert"
+        }
+      ],
+      "ingredients": [
+        {
+          "name": "walnut halves",
+          "ingredient": "Walnut",
+          "quantity": "60",
+          "unit": "g"
+        },
+        {
+          "name": "blanched almonds",
+          "ingredient": "Almond",
+          "quantity": "60",
+          "unit": "g"
+        },
+        {
+          "name": "pine nuts",
+          "ingredient": "Pine nuts",
+          "quantity": "40",
+          "unit": "g"
+        },
+        {
+          "name": "rice flour",
+          "ingredient": "Rice flour",
+          "quantity": "150",
+          "unit": "g"
+        },
+        {
+          "name": "sugar",
+          "ingredient": "Sugar",
+          "quantity": "200",
+          "unit": "g"
+        },
+        {
+          "name": "ground caraway",
+          "ingredient": "Caraway",
+          "quantity": "2",
+          "unit": "tbsp"
+        },
+        {
+          "name": "ground cinnamon",
+          "ingredient": "Cinnamon",
+          "quantity": "1",
+          "unit": "tbsp"
+        },
+        {
+          "name": "ground anise",
+          "ingredient": "Anise",
+          "quantity": "1",
+          "unit": "tbsp"
+        },
+        {
+          "name": "water",
+          "ingredient": "Water",
+          "quantity": "1.8",
+          "unit": "l"
+        },
+        {
+          "name": "unsweetened grated coconut",
+          "ingredient": "Coconut",
+          "quantity": "50",
+          "unit": "g"
+        }
+      ],
+      "steps": [
+        {
+          "instruction": "Cover the walnuts, almonds and pine nuts with cold water and leave them in the fridge until the pudding is ready.",
+          "duration_seconds": 14400
+        },
+        {
+          "instruction": "Whisk the rice flour, sugar, caraway, cinnamon and anise in a heavy pot. Pour in the water little by little, so that no lumps form."
+        },
+        {
+          "instruction": "Bring to the boil over medium heat, whisking all the time.",
+          "duration_seconds": 900
+        },
+        {
+          "instruction": "Lower the heat and simmer, stirring often down to the bottom, until the pudding coats a spoon thickly and no longer tastes of raw flour.",
+          "duration_seconds": 2100
+        },
+        {
+          "instruction": "Pour it into 8 small bowls, let it cool a little and chill it in the fridge until set.",
+          "duration_seconds": 10800
+        },
+        {
+          "instruction": "Drain and dry the nuts. Cover the puddings with the coconut, then the walnuts, almonds and pine nuts, and serve cold."
+        }
       ]
     }
   ]

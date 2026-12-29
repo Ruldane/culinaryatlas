@@ -8,6 +8,7 @@
       "description": "Spiced chicken with olives, raisins and capers, baked inside a coat of Gouda. The dish began with the hollow rinds of Dutch cheeses. Slices of cheese in an oven dish do the same job today.",
       "servings": 6, "prep_minutes": 40, "cook_minutes": 75, "total_minutes": 125,
       "difficulty": "medium",
+      "course": "main",
       "countries": ["CW", "AW", "BQ"],
       "terms": [],
       "ingredients": [
@@ -44,6 +45,7 @@
       "description": "A richer cousin of funchi, the daily cornmeal of Curaçao: mashed black-eyed peas, coconut milk, a little sugar and cheese. It comes with fried fish or stew, or stands alone for lunch.",
       "servings": 6, "prep_minutes": 15, "cook_minutes": 65, "total_minutes": 560,
       "difficulty": "easy",
+      "course": "side",
       "countries": ["CW", "BQ", "AW"],
       "terms": [{"kind": "specialty", "name": "Porridge"}],
       "ingredients": [

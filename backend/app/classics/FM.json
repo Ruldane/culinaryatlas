@@ -11,6 +11,7 @@
       "cook_minutes": 45,
       "total_minutes": 65,
       "difficulty": "easy",
+      "course": "side",
       "countries": ["FM"],
       "terms": [{"kind": "region", "name": "Chuuk", "country": "FM"}],
       "ingredients": [
@@ -36,6 +37,7 @@
       "cook_minutes": 45,
       "total_minutes": 60,
       "difficulty": "easy",
+      "course": "soup",
       "countries": ["FM"],
       "terms": [{"kind": "region", "name": "Kosrae", "country": "FM"}, {"kind": "specialty", "name": "Soup"}],
       "ingredients": [

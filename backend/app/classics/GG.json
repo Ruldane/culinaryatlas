@@ -8,6 +8,7 @@
       "description": "White beans baked for hours with pork, shin of beef and onions until the liquid is thick and brown. Islanders ate it for breakfast, with bread and butter.",
       "servings": 6, "prep_minutes": 20, "cook_minutes": 380, "total_minutes": 1130,
       "difficulty": "easy",
+      "course": "main",
       "countries": ["GG"],
       "terms": [{"kind": "specialty", "name": "Stew"}],
       "ingredients": [
@@ -37,6 +38,7 @@
       "description": "A buttery yeast loaf heavy with sultanas, raisins and mixed peel, eaten in thick slices with yet more butter. It is pronounced a little like \"gosh\".",
       "servings": 12, "prep_minutes": 25, "cook_minutes": 50, "total_minutes": 225,
       "difficulty": "easy",
+      "course": "bread",
       "countries": ["GG"],
       "terms": [{"kind": "specialty", "name": "Bread"}],
       "ingredients": [

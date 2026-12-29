@@ -11,6 +11,7 @@
       "cook_minutes": 220,
       "total_minutes": 725,
       "difficulty": "medium",
+      "course": "soup",
       "countries": ["AZ"],
       "terms": [{"kind": "region", "name": "Shaki", "country": "AZ"}, {"kind": "specialty", "name": "Soup"}],
       "ingredients": [
@@ -48,6 +49,7 @@
       "cook_minutes": 20,
       "total_minutes": 95,
       "difficulty": "medium",
+      "course": "bread",
       "countries": ["AZ", "TM", "TR"],
       "terms": [{"kind": "specialty", "name": "Bread"}],
       "ingredients": [
@@ -84,6 +86,7 @@
       "cook_minutes": 22,
       "total_minutes": 170,
       "difficulty": "hard",
+      "course": "dessert",
       "countries": ["AZ"],
       "terms": [{"kind": "specialty", "name": "Pastry"}, {"kind": "specialty", "name": "Dessert"}],
       "ingredients": [

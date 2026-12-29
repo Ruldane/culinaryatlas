@@ -11,6 +11,7 @@
       "cook_minutes": 75,
       "total_minutes": 110,
       "difficulty": "medium",
+      "course": "main",
       "countries": ["SG", "MY", "TH", "CN"],
       "terms": [{"kind": "specialty", "name": "Rice"}],
       "ingredients": [
@@ -49,6 +50,7 @@
       "cook_minutes": 20,
       "total_minutes": 55,
       "difficulty": "hard",
+      "course": "main",
       "countries": ["SG", "MY"],
       "terms": [],
       "ingredients": [
@@ -90,6 +92,7 @@
       "cook_minutes": 30,
       "total_minutes": 60,
       "difficulty": "easy",
+      "course": "breakfast",
       "countries": ["SG", "MY"],
       "terms": [],
       "ingredients": [
@@ -124,6 +127,7 @@
       "cook_minutes": 65,
       "total_minutes": 215,
       "difficulty": "medium",
+      "course": "starter",
       "countries": ["SG", "MY", "CN"],
       "terms": [{"kind": "specialty", "name": "Fritter"}],
       "ingredients": [

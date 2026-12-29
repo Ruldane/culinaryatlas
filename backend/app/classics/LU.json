@@ -8,6 +8,7 @@
       "description": "Smoked pork collar simmered until tender, with broad beans in a cream sauce scented with savory. Many call it the national dish of Luxembourg. Boiled potatoes catch the sauce.",
       "servings": 6, "prep_minutes": 30, "cook_minutes": 130, "total_minutes": 880,
       "difficulty": "medium",
+      "course": "main",
       "countries": ["LU"],
       "terms": [{"kind": "specialty", "name": "Stew"}],
       "ingredients": [
@@ -43,6 +44,7 @@
       "description": "A thick everyday soup of green beans, potatoes and smoked bacon, finished with a spoon of cream. Smoked sausage often goes in as well.",
       "servings": 4, "prep_minutes": 20, "cook_minutes": 40, "total_minutes": 60,
       "difficulty": "easy",
+      "course": "soup",
       "countries": ["LU", "BE", "DE", "FR"],
       "terms": [{"kind": "specialty", "name": "Soup"}],
       "ingredients": [
@@ -73,6 +75,7 @@
       "description": "An open tart of late summer plums standing close together on a thin yeast dough. The plums stay a little sour. Sugar goes on after baking, so that they give less juice.",
       "servings": 10, "prep_minutes": 30, "cook_minutes": 40, "total_minutes": 145,
       "difficulty": "easy",
+      "course": "dessert",
       "countries": ["LU", "DE"],
       "terms": [{"kind": "specialty", "name": "Pie"}, {"kind": "specialty", "name": "Dessert"}],
       "ingredients": [

@@ -11,6 +11,7 @@
       "cook_minutes": 75,
       "total_minutes": 90,
       "difficulty": "easy",
+      "course": "main",
       "countries": ["EE"],
       "terms": [{"kind": "region", "name": "Mulgimaa", "country": "EE"}, {"kind": "specialty", "name": "Porridge"}],
       "ingredients": [
@@ -42,6 +43,7 @@
       "cook_minutes": 9,
       "total_minutes": 25,
       "difficulty": "easy",
+      "course": "starter",
       "countries": ["EE"],
       "terms": [],
       "ingredients": [
@@ -70,6 +72,7 @@
       "cook_minutes": 30,
       "total_minutes": 160,
       "difficulty": "medium",
+      "course": "bread",
       "countries": ["EE", "LV"],
       "terms": [{"kind": "specialty", "name": "Bread"}, {"kind": "specialty", "name": "Dessert"}],
       "ingredients": [
@@ -108,6 +111,7 @@
       "cook_minutes": null,
       "total_minutes": 40,
       "difficulty": "easy",
+      "course": "breakfast",
       "countries": ["EE", "FI"],
       "terms": [{"kind": "specialty", "name": "Dessert"}],
       "ingredients": [

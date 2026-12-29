@@ -11,6 +11,7 @@
       "cook_minutes": 15,
       "total_minutes": 125,
       "difficulty": "medium",
+      "course": "main",
       "countries": ["RU"],
       "terms": [{"kind": "specialty", "name": "Dumpling"}],
       "ingredients": [
@@ -48,6 +49,7 @@
       "cook_minutes": 140,
       "total_minutes": 165,
       "difficulty": "easy",
+      "course": "soup",
       "countries": ["RU", "BY"],
       "terms": [{"kind": "specialty", "name": "Soup"}],
       "ingredients": [
@@ -85,6 +87,7 @@
       "cook_minutes": 40,
       "total_minutes": 150,
       "difficulty": "medium",
+      "course": "breakfast",
       "countries": ["RU", "BY", "UA"],
       "terms": [],
       "ingredients": [

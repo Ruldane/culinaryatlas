@@ -8,6 +8,7 @@
       "description": "Large pieces of salmon in a light, creamy broth with potatoes, leek and plenty of dill. Put the fish in at the very end, so that it stays juicy.",
       "servings": 4, "prep_minutes": 20, "cook_minutes": 30, "total_minutes": 50,
       "difficulty": "easy",
+      "course": "soup",
       "countries": ["FI", "SE", "NO"],
       "terms": [{"kind": "specialty", "name": "Soup"}],
       "ingredients": [
@@ -38,6 +39,7 @@
       "description": "Beef, pork and lamb baked for hours in a covered pot with nothing but onion, allspice and water. It takes ten minutes of work, and the oven does the rest. Serve it with mashed potatoes and lingonberry jam.",
       "servings": 6, "prep_minutes": 15, "cook_minutes": 240, "total_minutes": 255,
       "difficulty": "easy",
+      "course": "main",
       "countries": ["FI"],
       "terms": [{"kind": "region", "name": "Karelia", "country": "FI"}, {"kind": "specialty", "name": "Stew"}],
       "ingredients": [
@@ -66,6 +68,7 @@
       "description": "Coffee buns with crushed cardamom in the dough and cinnamon butter in the folds. The name means a slap on the ear, after their squashed shape.",
       "servings": 16, "prep_minutes": 40, "cook_minutes": 15, "total_minutes": 145,
       "difficulty": "medium",
+      "course": "dessert",
       "countries": ["FI"],
       "terms": [{"kind": "specialty", "name": "Bread"}, {"kind": "specialty", "name": "Dessert"}],
       "ingredients": [

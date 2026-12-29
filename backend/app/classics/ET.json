@@ -1,8 +1,6 @@
 {
   "country": "ET",
-  "imports": [
-    "Cookbook:Shiro (Ethiopian Spiced Chickpea or Lentil Stew)"
-  ],
+  "imports": ["Cookbook:Shiro (Ethiopian Spiced Chickpea or Lentil Stew)", "Cookbook:Kik Alicha (Yellow Split Pea Stew)", "Cookbook:Ayib (Ethiopian Fresh Cheese)", "Cookbook:Genfo (Ethiopian Porridge)"],
   "recipes": [
     {
       "title": "Doro wat, chicken and egg stew",
@@ -13,6 +11,7 @@
       "cook_minutes": 110,
       "total_minutes": 145,
       "difficulty": "medium",
+      "course": "main",
       "countries": ["ET", "ER"],
       "terms": [{"kind": "specialty", "name": "Stew"}],
       "ingredients": [
@@ -49,6 +48,7 @@
       "cook_minutes": 30,
       "total_minutes": 90,
       "difficulty": "easy",
+      "course": "starter",
       "countries": ["ET", "ER"],
       "terms": [{"kind": "specialty", "name": "Bread"}],
       "ingredients": [
@@ -66,6 +66,110 @@
         {"instruction": "Spread the bits on two dry trays in one layer."},
         {"instruction": "Bake until brown and hard, and shake the trays every 10 minutes.", "duration_seconds": 1800},
         {"instruction": "Let them cool completely: they become crunchy as they cool.", "duration_seconds": 900}
+      ]
+    },
+    {
+      "title": "Yebeg alicha, mild lamb stew with turmeric",
+      "wikipedia": "Wat (food)",
+      "pictured": false,
+      "description": "Lamb on the bone in a soft golden sauce of onions, ginger and spiced butter, without berbere. It is the gentle stew on a feast table, next to the hot ones.",
+      "servings": 6,
+      "prep_minutes": 30,
+      "cook_minutes": 115,
+      "total_minutes": 145,
+      "difficulty": "medium",
+      "course": "main",
+      "countries": ["ET"],
+      "terms": [{"kind": "specialty", "name": "Stew"}],
+      "ingredients": [
+        {"name": "lamb shoulder with bone", "ingredient": "Lamb", "quantity": "1.2", "unit": "kg", "note": "in pieces"},
+        {"name": "onions", "ingredient": "Onion", "quantity": "4", "note": "chopped very fine"},
+        {"name": "niter kibbeh", "ingredient": "Spiced clarified butter", "quantity": "80", "unit": "g", "note": "or ghee with a pinch each of cardamom, cumin and turmeric"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "5", "unit": "clove", "note": "crushed"},
+        {"name": "fresh ginger", "ingredient": "Ginger", "quantity": "25", "unit": "g", "note": "grated"},
+        {"name": "ground turmeric", "ingredient": "Turmeric", "quantity": "1.5", "unit": "tsp"},
+        {"name": "ground korarima", "ingredient": "Ethiopian cardamom", "quantity": "0.5", "unit": "tsp", "note": "or green cardamom"},
+        {"name": "water", "ingredient": "Water", "quantity": "700", "unit": "ml", "note": "hot"},
+        {"name": "green chilies", "ingredient": "Chili pepper", "quantity": "3", "note": "slit, left whole"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1.5", "unit": "tsp"},
+        {"name": "black pepper", "ingredient": "Black pepper", "quantity": "0.5", "unit": "tsp"},
+        {"name": "injera", "ingredient": "Injera", "quantity": "6", "note": "to serve"}
+      ],
+      "steps": [
+        {"instruction": "Cook the onions in a dry heavy pot over medium-low heat, stirring often, until soft and nearly melted. Add a spoon of water if they stick.", "duration_seconds": 1200},
+        {"instruction": "Add the niter kibbeh, garlic, ginger and turmeric and stir until fragrant.", "duration_seconds": 180},
+        {"instruction": "Add the lamb and turn it until the outside is no longer pink.", "duration_seconds": 480},
+        {"instruction": "Pour in the hot water, add the salt, cover and simmer until the lamb is tender on the bone.", "duration_seconds": 4500},
+        {"instruction": "Take off the lid, add the korarima, black pepper and green chilies and cook until the sauce coats the meat.", "duration_seconds": 600},
+        {"instruction": "Taste for salt. Spoon the stew over the injera and serve the rest in the pot."}
+      ]
+    },
+    {
+      "title": "Gomen be siga, collard greens with beef",
+      "wikipedia": "Ethiopian cuisine",
+      "pictured": false,
+      "description": "Beef and collard greens cooked together until both are soft, with ginger, green chili and spiced butter at the end. Short ribs give the best broth.",
+      "servings": 6,
+      "prep_minutes": 30,
+      "cook_minutes": 120,
+      "total_minutes": 150,
+      "difficulty": "easy",
+      "course": "main",
+      "countries": ["ET"],
+      "terms": [{"kind": "specialty", "name": "Stew"}],
+      "ingredients": [
+        {"name": "beef short ribs", "ingredient": "Beef", "quantity": "1", "unit": "kg", "note": "in pieces, or 700 g of chuck"},
+        {"name": "collard greens", "ingredient": "Collard greens", "quantity": "800", "unit": "g", "note": "or kale"},
+        {"name": "onions", "ingredient": "Onion", "quantity": "2", "note": "chopped"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "5", "unit": "clove", "note": "chopped"},
+        {"name": "fresh ginger", "ingredient": "Ginger", "quantity": "25", "unit": "g", "note": "grated"},
+        {"name": "niter kibbeh", "ingredient": "Spiced clarified butter", "quantity": "60", "unit": "g", "note": "or ghee with a pinch each of cardamom, cumin and turmeric"},
+        {"name": "green chilies", "ingredient": "Chili pepper", "quantity": "3", "note": "sliced"},
+        {"name": "ground korarima", "ingredient": "Ethiopian cardamom", "quantity": "0.5", "unit": "tsp", "note": "or green cardamom"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1.5", "unit": "tsp"},
+        {"name": "black pepper", "ingredient": "Black pepper", "quantity": "0.5", "unit": "tsp"},
+        {"name": "water", "ingredient": "Water", "quantity": "1", "unit": "l"}
+      ],
+      "steps": [
+        {"instruction": "Put the beef in a pot with the water, half of the onions and the salt. Bring to a boil, skim, cover and simmer until nearly tender.", "duration_seconds": 4500},
+        {"instruction": "Wash the collard greens well, cut out the thick ribs and slice the leaves."},
+        {"instruction": "Add the greens to the beef and cook, half covered, until they are soft and most of the broth is gone.", "duration_seconds": 1800},
+        {"instruction": "Melt the niter kibbeh in a small pan and cook the other onions in it until golden. Add the garlic and ginger and stir for 2 minutes.", "duration_seconds": 600},
+        {"instruction": "Scrape this butter into the pot. Add the green chilies, korarima and black pepper."},
+        {"instruction": "Cook without a lid for 8 minutes, until the greens shine and the beef leaves the bone.", "duration_seconds": 480}
+      ]
+    },
+    {
+      "title": "Azifa, green lentil salad with mustard",
+      "wikipedia": "Ethiopian cuisine",
+      "pictured": false,
+      "description": "Cold crushed lentils with lime, sharp mustard, red onion and green chili, eaten on fasting days with injera. It tastes better after an hour in the fridge.",
+      "servings": 4,
+      "prep_minutes": 15,
+      "cook_minutes": 30,
+      "total_minutes": 120,
+      "difficulty": "easy",
+      "course": "starter",
+      "countries": ["ET"],
+      "terms": [{"kind": "specialty", "name": "Salad"}],
+      "ingredients": [
+        {"name": "green or brown lentils", "ingredient": "Lentil", "quantity": "250", "unit": "g"},
+        {"name": "red onion", "ingredient": "Red onion", "quantity": "1", "note": "small, chopped fine"},
+        {"name": "green chilies", "ingredient": "Chili pepper", "quantity": "2", "note": "without seeds, chopped fine"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "1", "unit": "clove", "note": "grated"},
+        {"name": "strong mustard", "ingredient": "Mustard", "quantity": "1.5", "unit": "tbsp"},
+        {"name": "lime juice", "ingredient": "Lime", "quantity": "4", "unit": "tbsp"},
+        {"name": "sunflower oil", "ingredient": "Sunflower oil", "quantity": "3", "unit": "tbsp"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1", "unit": "tsp"},
+        {"name": "black pepper", "ingredient": "Black pepper", "quantity": "0.5", "unit": "tsp"}
+      ],
+      "steps": [
+        {"instruction": "Rinse the lentils, cover them with plenty of cold water and boil until very tender.", "duration_seconds": 1800},
+        {"instruction": "Drain them well and spread them on a plate to cool for 15 minutes.", "duration_seconds": 900},
+        {"instruction": "Crush about half of the lentils with a fork."},
+        {"instruction": "Whisk the mustard, lime juice, garlic, salt and black pepper, then the sunflower oil."},
+        {"instruction": "Mix the lentils with this dressing, the red onion and the green chilies."},
+        {"instruction": "Chill the salad, taste it again for salt and lime, and serve cold.", "duration_seconds": 3600}
       ]
     }
   ]

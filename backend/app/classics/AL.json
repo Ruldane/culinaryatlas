@@ -11,6 +11,7 @@
       "cook_minutes": 45,
       "total_minutes": 95,
       "difficulty": "medium",
+      "course": "main",
       "countries": ["AL", "XK"],
       "terms": [{"kind": "specialty", "name": "Pie"}, {"kind": "specialty", "name": "Pastry"}],
       "ingredients": [
@@ -44,6 +45,7 @@
       "cook_minutes": 25,
       "total_minutes": 85,
       "difficulty": "medium",
+      "course": "dessert",
       "countries": ["AL"],
       "terms": [{"kind": "region", "name": "Elbasan", "country": "AL"}, {"kind": "specialty", "name": "Dessert"}],
       "ingredients": [

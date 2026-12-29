@@ -8,6 +8,7 @@
       "description": "Beef simmered for hours in cassareep, a black syrup of cooked cassava juice, with cinnamon, clove and hot pepper. It is Christmas breakfast in Guyana, with plaited bread to wipe the bowl.",
       "servings": 8, "prep_minutes": 25, "cook_minutes": 210, "total_minutes": 235,
       "difficulty": "easy",
+      "course": "main",
       "countries": ["GY"],
       "terms": [{"kind": "specialty", "name": "Stew"}],
       "ingredients": [
@@ -44,6 +45,7 @@
       "description": "Rice, black-eyed peas, chicken and greens cooked together in coconut milk, the pot for a Saturday or for New Year's Eve. Do not stir once the rice is in, so that the grains stay loose.",
       "servings": 6, "prep_minutes": 30, "cook_minutes": 90, "total_minutes": 600,
       "difficulty": "easy",
+      "course": "main",
       "countries": ["GY"],
       "terms": [{"kind": "specialty", "name": "Rice"}],
       "ingredients": [
@@ -81,6 +83,7 @@
       "description": "Three-cornered pastries with a dark, spiced pineapple jam, found in every bakery of Guyana. Cook the jam until a spoon leaves a clean path, or it will leak in the oven.",
       "servings": 14, "prep_minutes": 50, "cook_minutes": 70, "total_minutes": 190,
       "difficulty": "medium",
+      "course": "dessert",
       "countries": ["GY"],
       "terms": [{"kind": "specialty", "name": "Pastry"}, {"kind": "specialty", "name": "Dessert"}],
       "ingredients": [

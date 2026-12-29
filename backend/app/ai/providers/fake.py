@@ -98,6 +98,7 @@ class FakeModel:
             "cook_minutes": 30,
             "total_minutes": 45,
             "difficulty": "easy",
+            "course": "main",
         }
 
     def _rescue(self, data: dict[str, Any]) -> dict[str, Any]:

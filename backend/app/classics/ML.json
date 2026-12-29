@@ -8,6 +8,7 @@
       "description": "The peanut stew of the Bambara and Mandinka kitchens: beef and vegetables in a smooth, brick colored sauce over rice. It is ready when the peanut oil rises to the top.",
       "servings": 6, "prep_minutes": 20, "cook_minutes": 100, "total_minutes": 120,
       "difficulty": "easy",
+      "course": "main",
       "countries": ["ML"],
       "terms": [{"kind": "specialty", "name": "Stew"}],
       "ingredients": [
@@ -41,6 +42,7 @@
       "description": "Lamb cooked for a long time in a nearly black sauce of dried jute leaves, sweetened with dates and warmed with cinnamon. The leaf powder makes the sauce silky, so whisk it in slowly.",
       "servings": 6, "prep_minutes": 20, "cook_minutes": 140, "total_minutes": 160,
       "difficulty": "medium",
+      "course": "main",
       "countries": ["ML"],
       "terms": [{"kind": "specialty", "name": "Stew"}],
       "ingredients": [
@@ -72,6 +74,7 @@
       "description": "A golden stew with nearly as much onion as meat, sharpened with a little vinegar and mustard. Cook the onions until they collapse: they are the sauce.",
       "servings": 5, "prep_minutes": 25, "cook_minutes": 85, "total_minutes": 110,
       "difficulty": "easy",
+      "course": "main",
       "countries": ["ML"],
       "terms": [{"kind": "specialty", "name": "Stew"}],
       "ingredients": [
@@ -101,6 +104,7 @@
       "description": "Small, thick yeast pancakes with crisp edges, eaten for breakfast with sugar. A little fresh ginger in the batter wakes up the nutty taste of the millet.",
       "servings": 4, "prep_minutes": 15, "cook_minutes": 25, "total_minutes": 100,
       "difficulty": "easy",
+      "course": "bread",
       "countries": ["ML"],
       "terms": [{"kind": "specialty", "name": "Dessert"}],
       "ingredients": [

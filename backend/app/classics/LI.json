@@ -8,6 +8,7 @@
       "description": "Small egg dumplings layered with strong melting cheese and topped with crisp brown onions. Apple sauce on the side balances the cheese.",
       "servings": 4, "prep_minutes": 25, "cook_minutes": 30, "total_minutes": 55,
       "difficulty": "medium",
+      "course": "main",
       "countries": ["LI", "AT", "DE", "CH"],
       "terms": [{"kind": "specialty", "name": "Dumpling"}],
       "ingredients": [
@@ -39,6 +40,7 @@
       "description": "A filling soup: oval dumplings of cornmeal and wheat flour cooked in a smoky ham broth. Leftover dumplings are good sliced and fried in butter.",
       "servings": 4, "prep_minutes": 25, "cook_minutes": 95, "total_minutes": 135,
       "difficulty": "medium",
+      "course": "soup",
       "countries": ["LI"],
       "terms": [{"kind": "specialty", "name": "Soup"}, {"kind": "specialty", "name": "Dumpling"}],
       "ingredients": [
@@ -69,6 +71,7 @@
       "description": "Cornmeal cooked stiff in milk and water, then turned in butter until it breaks into golden crumbs. It is eaten with fruit sauce or dipped in milky coffee.",
       "servings": 4, "prep_minutes": 10, "cook_minutes": 45, "total_minutes": 85,
       "difficulty": "easy",
+      "course": "main",
       "countries": ["LI", "AT", "CH"],
       "terms": [{"kind": "specialty", "name": "Porridge"}],
       "ingredients": [

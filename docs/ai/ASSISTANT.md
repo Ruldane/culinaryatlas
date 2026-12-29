@@ -33,7 +33,7 @@ They have their own page, one call each, and the same budget, key and `AI_OPEN_T
 - **Photo of a pantry:** names foods, for a person who checks each line. `python -m app.manage evaluate-photos <folder>` measures it on your own photos.
 - **Translation of a recipe:** the code compares it with the original before anyone reads it.
 - **Family card and told recipe (F29, F30):** the model writes a draft from a photo or a story. What the cook did not say comes back as a question, and the original words stay beside the draft.
-- **Missing facts:** when a recipe is sent for approval without its servings, time or difficulty, the model estimates them. The page writes "Estimated by an AI" under each one. What the recipe says never changes. `python -m app.manage estimate` asks again for all that is still missing. Without a key, the page leaves the line out.
+- **Missing facts:** when a recipe is sent for approval without its servings, time, difficulty or kind of dish, the model estimates them. The page writes "Estimated by an AI" under each one. What the recipe says never changes. `python -m app.manage estimate` asks again for all that is still missing. Without a key, the page leaves the line out.
 - **Rescue (F31):** the model sees the recipe, the step and the problem. The fixed safety rules read its advice, and "throw it away" comes before anything else.
 
 ## Safety rules

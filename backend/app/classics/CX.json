@@ -12,6 +12,7 @@
       "cook_minutes": 12,
       "total_minutes": 32,
       "difficulty": "easy",
+      "course": "main",
       "countries": ["CX", "MY", "SG", "ID"],
       "terms": [{"kind": "specialty", "name": "Noodles"}],
       "ingredients": [
@@ -50,6 +51,7 @@
       "cook_minutes": 20,
       "total_minutes": 65,
       "difficulty": "easy",
+      "course": "main",
       "countries": ["CX", "MY", "ID", "SG"],
       "terms": [{"kind": "specialty", "name": "Grill"}],
       "ingredients": [

@@ -11,6 +11,7 @@
       "cook_minutes": 100,
       "total_minutes": 155,
       "difficulty": "medium",
+      "course": "main",
       "countries": ["VU"],
       "terms": [],
       "ingredients": [
@@ -44,6 +45,7 @@
       "cook_minutes": 75,
       "total_minutes": 115,
       "difficulty": "medium",
+      "course": "side",
       "countries": ["VU"],
       "terms": [{"kind": "specialty", "name": "Dumpling"}],
       "ingredients": [
@@ -74,6 +76,7 @@
       "cook_minutes": 25,
       "total_minutes": 155,
       "difficulty": "medium",
+      "course": "dessert",
       "countries": ["VU"],
       "terms": [{"kind": "specialty", "name": "Fritter"}, {"kind": "specialty", "name": "Dessert"}],
       "ingredients": [

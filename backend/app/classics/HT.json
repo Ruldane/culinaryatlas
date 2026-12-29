@@ -8,6 +8,7 @@
       "description": "The pumpkin soup that Haitians share on 1 January, the day of their independence: golden squash broth with beef, cabbage, root vegetables and pasta. Kabocha comes closest to the Haitian squash.",
       "servings": 8, "prep_minutes": 45, "cook_minutes": 120, "total_minutes": 165,
       "difficulty": "medium",
+      "course": "soup",
       "countries": ["HT"],
       "terms": [{"kind": "specialty", "name": "Soup"}],
       "ingredients": [
@@ -45,6 +46,7 @@
       "description": "Pork shoulder braised in citrus until tender, then crisped, with a fiery cabbage pickle beside it. This is party food in Haiti. The braising juices, boiled down, make the sauce.",
       "servings": 6, "prep_minutes": 40, "cook_minutes": 120, "total_minutes": 400,
       "difficulty": "medium",
+      "course": "main",
       "countries": ["HT"],
       "terms": [],
       "ingredients": [
@@ -80,6 +82,7 @@
       "description": "Rice cooked in the black water of djondjon, small dried mushrooms sold in Haitian shops, with green peas, thyme and a little clove. Only their water goes in the pot: the mushrooms are too tough to eat.",
       "servings": 6, "prep_minutes": 20, "cook_minutes": 45, "total_minutes": 95,
       "difficulty": "medium",
+      "course": "side",
       "countries": ["HT"],
       "terms": [{"kind": "specialty", "name": "Rice"}],
       "ingredients": [
@@ -112,6 +115,7 @@
       "description": "A dense, spiced cake of grated sweet potato, banana and coconut milk, closer to a pudding than to bread. It slices cleanly only when cold, and it is better on the second day.",
       "servings": 10, "prep_minutes": 30, "cook_minutes": 85, "total_minutes": 235,
       "difficulty": "easy",
+      "course": "dessert",
       "countries": ["HT"],
       "terms": [{"kind": "specialty", "name": "Dessert"}],
       "ingredients": [

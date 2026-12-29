@@ -6,131 +6,1203 @@
       "title": "Ackee and saltfish",
       "wikipedia": "Ackee and saltfish",
       "description": "Jamaica's national dish: buttery yellow ackee folded into flaked salt cod with peppers, tomato and thyme. Use canned ackee. Fruit that is not fully open and ripe is poisonous.",
-      "servings": 4, "prep_minutes": 20, "cook_minutes": 35, "total_minutes": 535,
+      "servings": 4,
+      "prep_minutes": 20,
+      "cook_minutes": 35,
+      "total_minutes": 535,
       "difficulty": "easy",
-      "countries": ["JM"],
+      "course": "breakfast",
+      "countries": [
+        "JM"
+      ],
       "terms": [],
       "ingredients": [
-        {"name": "boneless salt cod", "ingredient": "Salt cod", "quantity": "300", "unit": "g"},
-        {"name": "canned ackee", "ingredient": "Ackee", "quantity": "540", "unit": "g", "note": "one large can, drained; never unripe or unopened fruit"},
-        {"name": "vegetable oil", "ingredient": "Vegetable oil", "quantity": "3", "unit": "tbsp"},
-        {"name": "onion", "ingredient": "Onion", "quantity": "1", "note": "sliced"},
-        {"name": "bell pepper", "ingredient": "Bell pepper", "quantity": "1", "note": "sliced"},
-        {"name": "Scotch bonnet chili", "ingredient": "Scotch bonnet chili", "quantity": "0.5", "note": "seeded and minced"},
-        {"name": "garlic", "ingredient": "Garlic", "quantity": "2", "unit": "clove", "note": "minced"},
-        {"name": "fresh thyme", "ingredient": "Thyme", "quantity": "3", "unit": "sprig"},
-        {"name": "tomatoes", "ingredient": "Tomato", "quantity": "2", "note": "chopped"},
-        {"name": "spring onions", "ingredient": "Spring onion", "quantity": "3", "note": "sliced"},
-        {"name": "black pepper", "ingredient": "Black pepper", "quantity": "0.5", "unit": "tsp"}
+        {
+          "name": "boneless salt cod",
+          "ingredient": "Salt cod",
+          "quantity": "300",
+          "unit": "g"
+        },
+        {
+          "name": "canned ackee",
+          "ingredient": "Ackee",
+          "quantity": "540",
+          "unit": "g",
+          "note": "one large can, drained; never unripe or unopened fruit"
+        },
+        {
+          "name": "vegetable oil",
+          "ingredient": "Vegetable oil",
+          "quantity": "3",
+          "unit": "tbsp"
+        },
+        {
+          "name": "onion",
+          "ingredient": "Onion",
+          "quantity": "1",
+          "note": "sliced"
+        },
+        {
+          "name": "bell pepper",
+          "ingredient": "Bell pepper",
+          "quantity": "1",
+          "note": "sliced"
+        },
+        {
+          "name": "Scotch bonnet chili",
+          "ingredient": "Scotch bonnet chili",
+          "quantity": "0.5",
+          "note": "seeded and minced"
+        },
+        {
+          "name": "garlic",
+          "ingredient": "Garlic",
+          "quantity": "2",
+          "unit": "clove",
+          "note": "minced"
+        },
+        {
+          "name": "fresh thyme",
+          "ingredient": "Thyme",
+          "quantity": "3",
+          "unit": "sprig"
+        },
+        {
+          "name": "tomatoes",
+          "ingredient": "Tomato",
+          "quantity": "2",
+          "note": "chopped"
+        },
+        {
+          "name": "spring onions",
+          "ingredient": "Spring onion",
+          "quantity": "3",
+          "note": "sliced"
+        },
+        {
+          "name": "black pepper",
+          "ingredient": "Black pepper",
+          "quantity": "0.5",
+          "unit": "tsp"
+        }
       ],
       "steps": [
-        {"instruction": "Soak the salt cod in cold water in the fridge overnight, and change the water twice.", "duration_seconds": 28800},
-        {"instruction": "Cover the cod with fresh water, bring to a boil and simmer until it flakes. Taste a flake: if it is still very salty, simmer again in fresh water.", "duration_seconds": 900},
-        {"instruction": "Drain the cod, pull it into flakes and remove any skin and bones. Drain the canned ackee gently in a sieve."},
-        {"instruction": "Heat the oil in a wide pan. Soften the onion and bell pepper, then add the chili, garlic and thyme for 1 minute.", "duration_seconds": 360},
-        {"instruction": "Add the tomatoes and the cod and cook until the tomatoes soften.", "duration_seconds": 300},
-        {"instruction": "Add the ackee, spring onions and black pepper. Fold with a wide spatula and heat through without stirring hard, because ackee breaks easily.", "duration_seconds": 240},
-        {"instruction": "Take out the thyme stalks and serve hot. Eat only canned ackee, or fruit that opened by itself on the tree and was cleaned by someone who knows it."}
+        {
+          "instruction": "Soak the salt cod in cold water in the fridge overnight, and change the water twice.",
+          "duration_seconds": 28800
+        },
+        {
+          "instruction": "Cover the cod with fresh water, bring to a boil and simmer until it flakes. Taste a flake: if it is still very salty, simmer again in fresh water.",
+          "duration_seconds": 900
+        },
+        {
+          "instruction": "Drain the cod, pull it into flakes and remove any skin and bones. Drain the canned ackee gently in a sieve."
+        },
+        {
+          "instruction": "Heat the oil in a wide pan. Soften the onion and bell pepper, then add the chili, garlic and thyme for 1 minute.",
+          "duration_seconds": 360
+        },
+        {
+          "instruction": "Add the tomatoes and the cod and cook until the tomatoes soften.",
+          "duration_seconds": 300
+        },
+        {
+          "instruction": "Add the ackee, spring onions and black pepper. Fold with a wide spatula and heat through without stirring hard, because ackee breaks easily.",
+          "duration_seconds": 240
+        },
+        {
+          "instruction": "Take out the thyme stalks and serve hot. Eat only canned ackee, or fruit that opened by itself on the tree and was cleaned by someone who knows it."
+        }
       ]
     },
     {
       "title": "Jerk chicken",
       "wikipedia": "Jerk (cooking)",
       "description": "Chicken marinated overnight in allspice, Scotch bonnet, thyme and spring onion, then grilled slowly over smoke. Keep one side of the grill cool, so that the skin chars without burning.",
-      "servings": 4, "prep_minutes": 25, "cook_minutes": 50, "total_minutes": 795,
+      "servings": 4,
+      "prep_minutes": 25,
+      "cook_minutes": 50,
+      "total_minutes": 795,
       "difficulty": "medium",
-      "countries": ["JM"],
-      "terms": [{"kind": "specialty", "name": "Grill"}],
+      "course": "main",
+      "countries": [
+        "JM"
+      ],
+      "terms": [
+        {
+          "kind": "specialty",
+          "name": "Grill"
+        }
+      ],
       "ingredients": [
-        {"name": "chicken legs", "ingredient": "Chicken", "quantity": "1.6", "unit": "kg", "note": "thighs and drumsticks, slashed to the bone"},
-        {"name": "spring onions", "ingredient": "Spring onion", "quantity": "6", "note": "chopped"},
-        {"name": "Scotch bonnet chilies", "ingredient": "Scotch bonnet chili", "quantity": "2", "note": "seeded for less heat"},
-        {"name": "garlic", "ingredient": "Garlic", "quantity": "5", "unit": "clove"},
-        {"name": "fresh ginger", "ingredient": "Ginger", "quantity": "20", "unit": "g"},
-        {"name": "fresh thyme", "ingredient": "Thyme", "quantity": "8", "unit": "sprig", "note": "leaves only"},
-        {"name": "ground allspice", "ingredient": "Allspice", "quantity": "2", "unit": "tbsp"},
-        {"name": "black pepper", "ingredient": "Black pepper", "quantity": "2", "unit": "tsp"},
-        {"name": "ground cinnamon", "ingredient": "Cinnamon", "quantity": "0.5", "unit": "tsp"},
-        {"name": "grated nutmeg", "ingredient": "Nutmeg", "quantity": "0.5", "unit": "tsp"},
-        {"name": "brown sugar", "ingredient": "Brown sugar", "quantity": "2", "unit": "tbsp"},
-        {"name": "soy sauce", "ingredient": "Soy sauce", "quantity": "4", "unit": "tbsp"},
-        {"name": "limes", "ingredient": "Lime", "quantity": "2", "note": "juiced"},
-        {"name": "vegetable oil", "ingredient": "Vegetable oil", "quantity": "3", "unit": "tbsp"},
-        {"name": "salt", "ingredient": "Salt", "quantity": "1.5", "unit": "tsp"}
+        {
+          "name": "chicken legs",
+          "ingredient": "Chicken",
+          "quantity": "1.6",
+          "unit": "kg",
+          "note": "thighs and drumsticks, slashed to the bone"
+        },
+        {
+          "name": "spring onions",
+          "ingredient": "Spring onion",
+          "quantity": "6",
+          "note": "chopped"
+        },
+        {
+          "name": "Scotch bonnet chilies",
+          "ingredient": "Scotch bonnet chili",
+          "quantity": "2",
+          "note": "seeded for less heat"
+        },
+        {
+          "name": "garlic",
+          "ingredient": "Garlic",
+          "quantity": "5",
+          "unit": "clove"
+        },
+        {
+          "name": "fresh ginger",
+          "ingredient": "Ginger",
+          "quantity": "20",
+          "unit": "g"
+        },
+        {
+          "name": "fresh thyme",
+          "ingredient": "Thyme",
+          "quantity": "8",
+          "unit": "sprig",
+          "note": "leaves only"
+        },
+        {
+          "name": "ground allspice",
+          "ingredient": "Allspice",
+          "quantity": "2",
+          "unit": "tbsp"
+        },
+        {
+          "name": "black pepper",
+          "ingredient": "Black pepper",
+          "quantity": "2",
+          "unit": "tsp"
+        },
+        {
+          "name": "ground cinnamon",
+          "ingredient": "Cinnamon",
+          "quantity": "0.5",
+          "unit": "tsp"
+        },
+        {
+          "name": "grated nutmeg",
+          "ingredient": "Nutmeg",
+          "quantity": "0.5",
+          "unit": "tsp"
+        },
+        {
+          "name": "brown sugar",
+          "ingredient": "Brown sugar",
+          "quantity": "2",
+          "unit": "tbsp"
+        },
+        {
+          "name": "soy sauce",
+          "ingredient": "Soy sauce",
+          "quantity": "4",
+          "unit": "tbsp"
+        },
+        {
+          "name": "limes",
+          "ingredient": "Lime",
+          "quantity": "2",
+          "note": "juiced"
+        },
+        {
+          "name": "vegetable oil",
+          "ingredient": "Vegetable oil",
+          "quantity": "3",
+          "unit": "tbsp"
+        },
+        {
+          "name": "salt",
+          "ingredient": "Salt",
+          "quantity": "1.5",
+          "unit": "tsp"
+        }
       ],
       "steps": [
-        {"instruction": "Blend the spring onions, chilies, garlic, ginger, thyme, allspice, black pepper, cinnamon, nutmeg, sugar, soy sauce, lime juice, oil and salt to a rough paste."},
-        {"instruction": "Put on gloves and rub the paste into the chicken and its cuts. Cover and leave it in the fridge overnight.", "duration_seconds": 43200},
-        {"instruction": "Light a grill with hot coals on one side only, or heat the oven to 200 °C. Take the chicken out of the marinade and discard the marinade."},
-        {"instruction": "Lay the chicken on the cool side with the skin up, close the lid, and cook until nearly done, turning it once.", "duration_seconds": 2100},
-        {"instruction": "Move it over the coals and turn it often until the skin is dark and crisp in places and the meat reaches 74 °C in the center. In the oven, finish under the grill.", "duration_seconds": 600},
-        {"instruction": "Let it rest for 5 minutes, then chop each piece in two through the joint.", "duration_seconds": 300}
+        {
+          "instruction": "Blend the spring onions, chilies, garlic, ginger, thyme, allspice, black pepper, cinnamon, nutmeg, sugar, soy sauce, lime juice, oil and salt to a rough paste."
+        },
+        {
+          "instruction": "Put on gloves and rub the paste into the chicken and its cuts. Cover and leave it in the fridge overnight.",
+          "duration_seconds": 43200
+        },
+        {
+          "instruction": "Light a grill with hot coals on one side only, or heat the oven to 200 °C. Take the chicken out of the marinade and discard the marinade."
+        },
+        {
+          "instruction": "Lay the chicken on the cool side with the skin up, close the lid, and cook until nearly done, turning it once.",
+          "duration_seconds": 2100
+        },
+        {
+          "instruction": "Move it over the coals and turn it often until the skin is dark and crisp in places and the meat reaches 74 °C in the center. In the oven, finish under the grill.",
+          "duration_seconds": 600
+        },
+        {
+          "instruction": "Let it rest for 5 minutes, then chop each piece in two through the joint.",
+          "duration_seconds": 300
+        }
       ]
     },
     {
       "title": "Jamaican beef patties",
       "wikipedia": "Jamaican patty",
       "description": "Half-moons of flaky golden pastry around a moist, peppery beef filling. Breadcrumbs hold the juices. The yellow color comes from turmeric.",
-      "servings": 8, "prep_minutes": 50, "cook_minutes": 50, "total_minutes": 160,
+      "servings": 8,
+      "prep_minutes": 50,
+      "cook_minutes": 50,
+      "total_minutes": 160,
       "difficulty": "medium",
-      "countries": ["JM"],
-      "terms": [{"kind": "specialty", "name": "Pastry"}],
+      "course": "starter",
+      "countries": [
+        "JM"
+      ],
+      "terms": [
+        {
+          "kind": "specialty",
+          "name": "Pastry"
+        }
+      ],
       "ingredients": [
-        {"name": "plain flour", "ingredient": "Flour", "quantity": "450", "unit": "g", "section": "For the pastry"},
-        {"name": "ground turmeric", "ingredient": "Turmeric", "quantity": "2", "unit": "tsp", "section": "For the pastry"},
-        {"name": "salt", "ingredient": "Salt", "quantity": "1", "unit": "tsp", "section": "For the pastry"},
-        {"name": "cold butter", "ingredient": "Butter", "quantity": "220", "unit": "g", "note": "diced", "section": "For the pastry"},
-        {"name": "iced water", "ingredient": "Water", "quantity": "130", "unit": "ml", "section": "For the pastry"},
-        {"name": "vegetable oil", "ingredient": "Vegetable oil", "quantity": "1", "unit": "tbsp", "section": "For the filling"},
-        {"name": "onion", "ingredient": "Onion", "quantity": "1", "note": "finely chopped", "section": "For the filling"},
-        {"name": "spring onions", "ingredient": "Spring onion", "quantity": "3", "note": "finely chopped", "section": "For the filling"},
-        {"name": "garlic", "ingredient": "Garlic", "quantity": "3", "unit": "clove", "note": "minced", "section": "For the filling"},
-        {"name": "Scotch bonnet chili", "ingredient": "Scotch bonnet chili", "quantity": "1", "note": "seeded and minced", "section": "For the filling"},
-        {"name": "ground beef", "ingredient": "Beef", "quantity": "500", "unit": "g", "section": "For the filling"},
-        {"name": "curry powder", "ingredient": "Curry powder", "quantity": "2", "unit": "tsp", "section": "For the filling"},
-        {"name": "ground allspice", "ingredient": "Allspice", "quantity": "0.5", "unit": "tsp", "section": "For the filling"},
-        {"name": "dried thyme", "ingredient": "Thyme", "quantity": "1", "unit": "tsp", "section": "For the filling"},
-        {"name": "salt", "ingredient": "Salt", "quantity": "1.5", "unit": "tsp", "section": "For the filling"},
-        {"name": "beef stock", "ingredient": "Beef stock", "quantity": "250", "unit": "ml", "section": "For the filling"},
-        {"name": "dry breadcrumbs", "ingredient": "Breadcrumbs", "quantity": "60", "unit": "g", "section": "For the filling"},
-        {"name": "egg", "ingredient": "Egg", "quantity": "1", "note": "beaten", "section": "To finish"}
+        {
+          "name": "plain flour",
+          "ingredient": "Flour",
+          "quantity": "450",
+          "unit": "g",
+          "section": "For the pastry"
+        },
+        {
+          "name": "ground turmeric",
+          "ingredient": "Turmeric",
+          "quantity": "2",
+          "unit": "tsp",
+          "section": "For the pastry"
+        },
+        {
+          "name": "salt",
+          "ingredient": "Salt",
+          "quantity": "1",
+          "unit": "tsp",
+          "section": "For the pastry"
+        },
+        {
+          "name": "cold butter",
+          "ingredient": "Butter",
+          "quantity": "220",
+          "unit": "g",
+          "note": "diced",
+          "section": "For the pastry"
+        },
+        {
+          "name": "iced water",
+          "ingredient": "Water",
+          "quantity": "130",
+          "unit": "ml",
+          "section": "For the pastry"
+        },
+        {
+          "name": "vegetable oil",
+          "ingredient": "Vegetable oil",
+          "quantity": "1",
+          "unit": "tbsp",
+          "section": "For the filling"
+        },
+        {
+          "name": "onion",
+          "ingredient": "Onion",
+          "quantity": "1",
+          "note": "finely chopped",
+          "section": "For the filling"
+        },
+        {
+          "name": "spring onions",
+          "ingredient": "Spring onion",
+          "quantity": "3",
+          "note": "finely chopped",
+          "section": "For the filling"
+        },
+        {
+          "name": "garlic",
+          "ingredient": "Garlic",
+          "quantity": "3",
+          "unit": "clove",
+          "note": "minced",
+          "section": "For the filling"
+        },
+        {
+          "name": "Scotch bonnet chili",
+          "ingredient": "Scotch bonnet chili",
+          "quantity": "1",
+          "note": "seeded and minced",
+          "section": "For the filling"
+        },
+        {
+          "name": "ground beef",
+          "ingredient": "Beef",
+          "quantity": "500",
+          "unit": "g",
+          "section": "For the filling"
+        },
+        {
+          "name": "curry powder",
+          "ingredient": "Curry powder",
+          "quantity": "2",
+          "unit": "tsp",
+          "section": "For the filling"
+        },
+        {
+          "name": "ground allspice",
+          "ingredient": "Allspice",
+          "quantity": "0.5",
+          "unit": "tsp",
+          "section": "For the filling"
+        },
+        {
+          "name": "dried thyme",
+          "ingredient": "Thyme",
+          "quantity": "1",
+          "unit": "tsp",
+          "section": "For the filling"
+        },
+        {
+          "name": "salt",
+          "ingredient": "Salt",
+          "quantity": "1.5",
+          "unit": "tsp",
+          "section": "For the filling"
+        },
+        {
+          "name": "beef stock",
+          "ingredient": "Beef stock",
+          "quantity": "250",
+          "unit": "ml",
+          "section": "For the filling"
+        },
+        {
+          "name": "dry breadcrumbs",
+          "ingredient": "Breadcrumbs",
+          "quantity": "60",
+          "unit": "g",
+          "section": "For the filling"
+        },
+        {
+          "name": "egg",
+          "ingredient": "Egg",
+          "quantity": "1",
+          "note": "beaten",
+          "section": "To finish"
+        }
       ],
       "steps": [
-        {"instruction": "Mix the flour, turmeric and salt. Rub in the butter until the largest pieces are the size of peas, then add the iced water and press into a dough. Wrap it and chill it.", "duration_seconds": 3600},
-        {"instruction": "Heat the oil and soften the onion, spring onions, garlic and chili.", "duration_seconds": 300},
-        {"instruction": "Add the beef and break it up over high heat until no pink is left and it reaches 71 °C in the center. Stir in the curry powder, allspice, thyme and salt.", "duration_seconds": 480},
-        {"instruction": "Pour in the stock and simmer for 8 minutes. Stir in the breadcrumbs; the filling must be moist but not runny. Let it cool completely.", "duration_seconds": 480},
-        {"instruction": "Heat the oven to 200 °C. Roll the dough 3 mm thick and cut 8 circles of 16 cm."},
-        {"instruction": "Put the filling on one half of each circle, wet the edge, fold, and press shut with a fork. Brush with the egg and make a small slit on top."},
-        {"instruction": "Bake until the pastry is crisp and golden and the filling is steaming hot. Cool for 5 minutes.", "duration_seconds": 1800}
+        {
+          "instruction": "Mix the flour, turmeric and salt. Rub in the butter until the largest pieces are the size of peas, then add the iced water and press into a dough. Wrap it and chill it.",
+          "duration_seconds": 3600
+        },
+        {
+          "instruction": "Heat the oil and soften the onion, spring onions, garlic and chili.",
+          "duration_seconds": 300
+        },
+        {
+          "instruction": "Add the beef and break it up over high heat until no pink is left and it reaches 71 °C in the center. Stir in the curry powder, allspice, thyme and salt.",
+          "duration_seconds": 480
+        },
+        {
+          "instruction": "Pour in the stock and simmer for 8 minutes. Stir in the breadcrumbs; the filling must be moist but not runny. Let it cool completely.",
+          "duration_seconds": 480
+        },
+        {
+          "instruction": "Heat the oven to 200 °C. Roll the dough 3 mm thick and cut 8 circles of 16 cm."
+        },
+        {
+          "instruction": "Put the filling on one half of each circle, wet the edge, fold, and press shut with a fork. Brush with the egg and make a small slit on top."
+        },
+        {
+          "instruction": "Bake until the pastry is crisp and golden and the filling is steaming hot. Cool for 5 minutes.",
+          "duration_seconds": 1800
+        }
       ]
     },
     {
       "title": "Rice and peas",
       "wikipedia": "Rice and peas",
       "description": "The Sunday rice of Jamaica: red kidney beans, called peas here, cooked with coconut milk, thyme and allspice until the grains turn pale pink. Leave the chili whole for scent and not for heat.",
-      "servings": 6, "prep_minutes": 15, "cook_minutes": 100, "total_minutes": 595,
+      "servings": 6,
+      "prep_minutes": 15,
+      "cook_minutes": 100,
+      "total_minutes": 595,
       "difficulty": "easy",
-      "countries": ["JM"],
-      "terms": [{"kind": "specialty", "name": "Rice"}],
+      "course": "side",
+      "countries": [
+        "JM"
+      ],
+      "terms": [
+        {
+          "kind": "specialty",
+          "name": "Rice"
+        }
+      ],
       "ingredients": [
-        {"name": "dried red kidney beans", "ingredient": "Kidney bean", "quantity": "200", "unit": "g"},
-        {"name": "garlic", "ingredient": "Garlic", "quantity": "3", "unit": "clove", "note": "crushed"},
-        {"name": "coconut milk", "ingredient": "Coconut milk", "quantity": "400", "unit": "ml"},
-        {"name": "spring onions", "ingredient": "Spring onion", "quantity": "3", "note": "bruised"},
-        {"name": "fresh thyme", "ingredient": "Thyme", "quantity": "5", "unit": "sprig"},
-        {"name": "allspice berries", "ingredient": "Allspice", "quantity": "8"},
-        {"name": "salt", "ingredient": "Salt", "quantity": "1.5", "unit": "tsp"},
-        {"name": "Scotch bonnet chili", "ingredient": "Scotch bonnet chili", "quantity": "1", "note": "whole"},
-        {"name": "long-grain rice", "ingredient": "Rice", "quantity": "400", "unit": "g", "note": "rinsed"}
+        {
+          "name": "dried red kidney beans",
+          "ingredient": "Kidney bean",
+          "quantity": "200",
+          "unit": "g"
+        },
+        {
+          "name": "garlic",
+          "ingredient": "Garlic",
+          "quantity": "3",
+          "unit": "clove",
+          "note": "crushed"
+        },
+        {
+          "name": "coconut milk",
+          "ingredient": "Coconut milk",
+          "quantity": "400",
+          "unit": "ml"
+        },
+        {
+          "name": "spring onions",
+          "ingredient": "Spring onion",
+          "quantity": "3",
+          "note": "bruised"
+        },
+        {
+          "name": "fresh thyme",
+          "ingredient": "Thyme",
+          "quantity": "5",
+          "unit": "sprig"
+        },
+        {
+          "name": "allspice berries",
+          "ingredient": "Allspice",
+          "quantity": "8"
+        },
+        {
+          "name": "salt",
+          "ingredient": "Salt",
+          "quantity": "1.5",
+          "unit": "tsp"
+        },
+        {
+          "name": "Scotch bonnet chili",
+          "ingredient": "Scotch bonnet chili",
+          "quantity": "1",
+          "note": "whole"
+        },
+        {
+          "name": "long-grain rice",
+          "ingredient": "Rice",
+          "quantity": "400",
+          "unit": "g",
+          "note": "rinsed"
+        }
       ],
       "steps": [
-        {"instruction": "Soak the beans in plenty of cold water overnight.", "duration_seconds": 28800},
-        {"instruction": "Drain them, cover with 1.5 liters of fresh water, and boil hard for 10 minutes. Add the garlic, lower the heat and simmer until tender.", "duration_seconds": 3900},
-        {"instruction": "Measure the bean liquid with the beans still in the pot. Keep about 450 ml, or top it up with water."},
-        {"instruction": "Add the coconut milk, spring onions, thyme, allspice, salt and whole chili and simmer for 5 minutes.", "duration_seconds": 300},
-        {"instruction": "Stir in the rice, bring to a boil, cover tightly, and cook over very low heat until the liquid is gone. Do not stir.", "duration_seconds": 1320},
-        {"instruction": "Leave the pot closed for 10 minutes. Take out the chili, spring onions and thyme and fluff with a fork.", "duration_seconds": 600}
+        {
+          "instruction": "Soak the beans in plenty of cold water overnight.",
+          "duration_seconds": 28800
+        },
+        {
+          "instruction": "Drain them, cover with 1.5 liters of fresh water, and boil hard for 10 minutes. Add the garlic, lower the heat and simmer until tender.",
+          "duration_seconds": 3900
+        },
+        {
+          "instruction": "Measure the bean liquid with the beans still in the pot. Keep about 450 ml, or top it up with water."
+        },
+        {
+          "instruction": "Add the coconut milk, spring onions, thyme, allspice, salt and whole chili and simmer for 5 minutes.",
+          "duration_seconds": 300
+        },
+        {
+          "instruction": "Stir in the rice, bring to a boil, cover tightly, and cook over very low heat until the liquid is gone. Do not stir.",
+          "duration_seconds": 1320
+        },
+        {
+          "instruction": "Leave the pot closed for 10 minutes. Take out the chili, spring onions and thyme and fluff with a fork.",
+          "duration_seconds": 600
+        }
+      ]
+    },
+    {
+      "title": "Curry goat",
+      "wikipedia": "Goat curry",
+      "description": "Goat simmered on the bone with Jamaican curry powder, thyme, allspice and a whole Scotch bonnet. No party is complete without it, served with rice and peas.",
+      "servings": 6,
+      "prep_minutes": 30,
+      "cook_minutes": 150,
+      "total_minutes": 420,
+      "difficulty": "medium",
+      "course": "main",
+      "countries": [
+        "JM"
+      ],
+      "terms": [
+        {
+          "kind": "specialty",
+          "name": "Curry"
+        }
+      ],
+      "ingredients": [
+        {
+          "name": "goat meat with bone",
+          "ingredient": "Goat",
+          "quantity": "1.5",
+          "unit": "kg",
+          "note": "in pieces, or lamb shoulder"
+        },
+        {
+          "name": "Jamaican curry powder",
+          "ingredient": "Curry powder",
+          "quantity": "4",
+          "unit": "tbsp",
+          "note": "or a mild yellow curry powder with extra turmeric"
+        },
+        {
+          "name": "ground allspice",
+          "ingredient": "Allspice",
+          "quantity": "1",
+          "unit": "tsp"
+        },
+        {
+          "name": "salt",
+          "ingredient": "Salt",
+          "quantity": "2",
+          "unit": "tsp"
+        },
+        {
+          "name": "black pepper",
+          "ingredient": "Black pepper",
+          "quantity": "1",
+          "unit": "tsp"
+        },
+        {
+          "name": "garlic",
+          "ingredient": "Garlic",
+          "quantity": "5",
+          "unit": "clove",
+          "note": "chopped"
+        },
+        {
+          "name": "fresh ginger",
+          "ingredient": "Ginger",
+          "quantity": "20",
+          "unit": "g",
+          "note": "grated"
+        },
+        {
+          "name": "onion",
+          "ingredient": "Onion",
+          "quantity": "1",
+          "note": "large, chopped"
+        },
+        {
+          "name": "green onions",
+          "ingredient": "Green onion",
+          "quantity": "4",
+          "note": "chopped"
+        },
+        {
+          "name": "thyme",
+          "ingredient": "Thyme",
+          "quantity": "5",
+          "unit": "sprig"
+        },
+        {
+          "name": "coconut oil",
+          "ingredient": "Coconut oil",
+          "quantity": "3",
+          "unit": "tbsp",
+          "note": "or another oil"
+        },
+        {
+          "name": "water",
+          "ingredient": "Water",
+          "quantity": "1",
+          "unit": "l",
+          "note": "hot"
+        },
+        {
+          "name": "Scotch bonnet chili",
+          "ingredient": "Chili pepper",
+          "quantity": "1",
+          "note": "left whole"
+        },
+        {
+          "name": "potatoes",
+          "ingredient": "Potato",
+          "quantity": "3",
+          "note": "in cubes"
+        }
+      ],
+      "steps": [
+        {
+          "instruction": "Rub the goat with 3 tablespoons of the curry powder, the allspice, salt, black pepper, garlic, ginger, onion, green onions and thyme. Cover and leave in the fridge.",
+          "duration_seconds": 14400
+        },
+        {
+          "instruction": "Heat the coconut oil in a heavy pot. Fry the last spoon of curry powder for 1 minute, until it smells toasted.",
+          "duration_seconds": 60
+        },
+        {
+          "instruction": "Shake the seasoning off the goat and keep it. Brown the meat in batches.",
+          "duration_seconds": 900
+        },
+        {
+          "instruction": "Put all the meat and the seasoning in the pot, cover and cook on low heat in its own juice.",
+          "duration_seconds": 900
+        },
+        {
+          "instruction": "Add the hot water and the whole Scotch bonnet, cover and simmer until the goat is nearly tender. Do not let the chili burst.",
+          "duration_seconds": 5400
+        },
+        {
+          "instruction": "Add the potatoes and cook without a lid until they are soft, the goat comes off the bone and the sauce is thick.",
+          "duration_seconds": 1800
+        },
+        {
+          "instruction": "Take out the chili and the thyme stalks before you serve."
+        }
+      ]
+    },
+    {
+      "title": "Escovitch fish",
+      "wikipedia": "Jamaican cuisine",
+      "pictured": false,
+      "description": "Whole snapper fried crisp, then covered with a hot vinegar pickle of carrots, onions and Scotch bonnet. Good at once, and even better cold the next day.",
+      "servings": 4,
+      "prep_minutes": 30,
+      "cook_minutes": 35,
+      "total_minutes": 65,
+      "difficulty": "medium",
+      "course": "main",
+      "countries": [
+        "JM"
+      ],
+      "terms": [],
+      "ingredients": [
+        {
+          "name": "red snappers",
+          "ingredient": "Red snapper",
+          "quantity": "4",
+          "note": "350 g each, cleaned and scaled, or sea bream"
+        },
+        {
+          "name": "lime juice",
+          "ingredient": "Lime",
+          "quantity": "2",
+          "unit": "tbsp"
+        },
+        {
+          "name": "salt",
+          "ingredient": "Salt",
+          "quantity": "2",
+          "unit": "tsp"
+        },
+        {
+          "name": "black pepper",
+          "ingredient": "Black pepper",
+          "quantity": "1.5",
+          "unit": "tsp"
+        },
+        {
+          "name": "garlic powder",
+          "ingredient": "Garlic powder",
+          "quantity": "1",
+          "unit": "tsp"
+        },
+        {
+          "name": "vegetable oil",
+          "ingredient": "Vegetable oil",
+          "quantity": "300",
+          "unit": "ml",
+          "note": "for frying"
+        },
+        {
+          "name": "white vinegar",
+          "ingredient": "Vinegar",
+          "quantity": "250",
+          "unit": "ml",
+          "section": "For the pickle"
+        },
+        {
+          "name": "water",
+          "ingredient": "Water",
+          "quantity": "60",
+          "unit": "ml",
+          "section": "For the pickle"
+        },
+        {
+          "name": "carrots",
+          "ingredient": "Carrot",
+          "quantity": "2",
+          "note": "in thin sticks",
+          "section": "For the pickle"
+        },
+        {
+          "name": "onions",
+          "ingredient": "Onion",
+          "quantity": "2",
+          "note": "sliced in rings",
+          "section": "For the pickle"
+        },
+        {
+          "name": "red bell pepper",
+          "ingredient": "Red bell pepper",
+          "quantity": "1",
+          "note": "in thin strips",
+          "section": "For the pickle"
+        },
+        {
+          "name": "Scotch bonnet chili",
+          "ingredient": "Chili pepper",
+          "quantity": "1",
+          "note": "sliced, without seeds for less heat",
+          "section": "For the pickle"
+        },
+        {
+          "name": "allspice berries",
+          "ingredient": "Allspice",
+          "quantity": "10",
+          "section": "For the pickle"
+        },
+        {
+          "name": "thyme",
+          "ingredient": "Thyme",
+          "quantity": "3",
+          "unit": "sprig",
+          "section": "For the pickle"
+        },
+        {
+          "name": "sugar",
+          "ingredient": "Sugar",
+          "quantity": "2",
+          "unit": "tsp",
+          "section": "For the pickle"
+        }
+      ],
+      "steps": [
+        {
+          "instruction": "Rub the snappers with the lime juice and dry them very well with paper, inside too. Cut three slits in each side."
+        },
+        {
+          "instruction": "Season the fish inside and out with most of the salt, the black pepper and the garlic powder."
+        },
+        {
+          "instruction": "Heat the oil in a wide pan until a crumb of bread sizzles at once. Lay in two fish, away from you."
+        },
+        {
+          "instruction": "Fry until brown and crisp on both sides, and 63 °C in the center near the bone. Do the same with the other two.",
+          "duration_seconds": 720
+        },
+        {
+          "instruction": "Drain the fish on a rack and lay them on a dish."
+        },
+        {
+          "instruction": "Bring the vinegar, water, allspice, thyme, sugar and the rest of the salt to a boil. Add the carrots, onions, bell pepper and Scotch bonnet and simmer until just soft.",
+          "duration_seconds": 240
+        },
+        {
+          "instruction": "Pour the hot pickle over the fish and wait 10 minutes before you eat. Keep what is left in the fridge and eat it the next day.",
+          "duration_seconds": 600
+        }
+      ]
+    },
+    {
+      "title": "Jamaican oxtail with butter beans",
+      "wikipedia": "Jamaican cuisine",
+      "pictured": false,
+      "description": "Oxtail browned with sugar, then braised with allspice, thyme and soy sauce until sticky, with butter beans in the gravy. Make it a day ahead and lift off the fat.",
+      "servings": 6,
+      "prep_minutes": 30,
+      "cook_minutes": 210,
+      "total_minutes": 240,
+      "difficulty": "medium",
+      "course": "main",
+      "countries": [
+        "JM"
+      ],
+      "terms": [
+        {
+          "kind": "specialty",
+          "name": "Stew"
+        }
+      ],
+      "ingredients": [
+        {
+          "name": "oxtail",
+          "ingredient": "Oxtail",
+          "quantity": "1.5",
+          "unit": "kg",
+          "note": "cut at the joints, fat trimmed"
+        },
+        {
+          "name": "brown sugar",
+          "ingredient": "Brown sugar",
+          "quantity": "2",
+          "unit": "tbsp"
+        },
+        {
+          "name": "vegetable oil",
+          "ingredient": "Vegetable oil",
+          "quantity": "2",
+          "unit": "tbsp"
+        },
+        {
+          "name": "soy sauce",
+          "ingredient": "Soy sauce",
+          "quantity": "3",
+          "unit": "tbsp"
+        },
+        {
+          "name": "salt",
+          "ingredient": "Salt",
+          "quantity": "1",
+          "unit": "tsp"
+        },
+        {
+          "name": "black pepper",
+          "ingredient": "Black pepper",
+          "quantity": "1",
+          "unit": "tsp"
+        },
+        {
+          "name": "onion",
+          "ingredient": "Onion",
+          "quantity": "1",
+          "note": "large, chopped"
+        },
+        {
+          "name": "green onions",
+          "ingredient": "Green onion",
+          "quantity": "4",
+          "note": "chopped"
+        },
+        {
+          "name": "garlic",
+          "ingredient": "Garlic",
+          "quantity": "5",
+          "unit": "clove",
+          "note": "chopped"
+        },
+        {
+          "name": "fresh ginger",
+          "ingredient": "Ginger",
+          "quantity": "20",
+          "unit": "g",
+          "note": "grated"
+        },
+        {
+          "name": "thyme",
+          "ingredient": "Thyme",
+          "quantity": "5",
+          "unit": "sprig"
+        },
+        {
+          "name": "allspice berries",
+          "ingredient": "Allspice",
+          "quantity": "10"
+        },
+        {
+          "name": "ketchup",
+          "ingredient": "Ketchup",
+          "quantity": "2",
+          "unit": "tbsp"
+        },
+        {
+          "name": "Scotch bonnet chili",
+          "ingredient": "Chili pepper",
+          "quantity": "1",
+          "note": "left whole"
+        },
+        {
+          "name": "water",
+          "ingredient": "Water",
+          "quantity": "1.2",
+          "unit": "l",
+          "note": "hot"
+        },
+        {
+          "name": "carrots",
+          "ingredient": "Carrot",
+          "quantity": "2",
+          "note": "in thick slices"
+        },
+        {
+          "name": "butter beans",
+          "ingredient": "Butter bean",
+          "quantity": "1",
+          "unit": "can",
+          "note": "400 g, drained and rinsed"
+        }
+      ],
+      "steps": [
+        {
+          "instruction": "Rub the oxtail with the soy sauce, salt and black pepper."
+        },
+        {
+          "instruction": "Heat the oil and the brown sugar in a heavy pot until the sugar is dark and foaming. Add the oxtail at once, with care because it spits, and brown it on all sides.",
+          "duration_seconds": 900
+        },
+        {
+          "instruction": "Add the onion, green onions, garlic and ginger and cook until soft.",
+          "duration_seconds": 360
+        },
+        {
+          "instruction": "Add the thyme, allspice, ketchup, whole Scotch bonnet and hot water. Cover and simmer until the meat is tender and nearly leaves the bone. Turn it now and then.",
+          "duration_seconds": 9000
+        },
+        {
+          "instruction": "Skim the fat from the top. Add the carrots and cook without a lid.",
+          "duration_seconds": 1200
+        },
+        {
+          "instruction": "Stir in the butter beans and simmer until the gravy is thick and shiny.",
+          "duration_seconds": 900
+        },
+        {
+          "instruction": "Take out the chili and the thyme stalks and serve."
+        }
+      ]
+    },
+    {
+      "title": "Festival, sweet cornmeal fritters",
+      "wikipedia": "Festival (food)",
+      "description": "Long fried dumplings of flour and cornmeal, crisp outside and lightly sweet, made to go with jerk chicken or fried fish. Do not knead the dough for long.",
+      "servings": 4,
+      "prep_minutes": 15,
+      "cook_minutes": 20,
+      "total_minutes": 65,
+      "difficulty": "easy",
+      "course": "bread",
+      "countries": [
+        "JM"
+      ],
+      "terms": [
+        {
+          "kind": "specialty",
+          "name": "Fritter"
+        }
+      ],
+      "ingredients": [
+        {
+          "name": "plain flour",
+          "ingredient": "Wheat flour",
+          "quantity": "250",
+          "unit": "g"
+        },
+        {
+          "name": "fine cornmeal",
+          "ingredient": "Cornmeal",
+          "quantity": "100",
+          "unit": "g"
+        },
+        {
+          "name": "sugar",
+          "ingredient": "Sugar",
+          "quantity": "60",
+          "unit": "g"
+        },
+        {
+          "name": "baking powder",
+          "ingredient": "Baking powder",
+          "quantity": "2",
+          "unit": "tsp"
+        },
+        {
+          "name": "salt",
+          "ingredient": "Salt",
+          "quantity": "0.75",
+          "unit": "tsp"
+        },
+        {
+          "name": "soft butter",
+          "ingredient": "Butter",
+          "quantity": "30",
+          "unit": "g"
+        },
+        {
+          "name": "milk",
+          "ingredient": "Milk",
+          "quantity": "150",
+          "quantity_max": "170",
+          "unit": "ml"
+        },
+        {
+          "name": "vanilla extract",
+          "ingredient": "Vanilla",
+          "quantity": "1",
+          "unit": "tsp"
+        },
+        {
+          "name": "vegetable oil",
+          "ingredient": "Vegetable oil",
+          "quantity": "750",
+          "unit": "ml",
+          "note": "for frying"
+        }
+      ],
+      "steps": [
+        {
+          "instruction": "Mix the flour, cornmeal, sugar, baking powder and salt. Rub in the butter with your fingers."
+        },
+        {
+          "instruction": "Add the vanilla and enough milk to make a soft dough that hardly sticks. Knead it for 1 minute only."
+        },
+        {
+          "instruction": "Cover the dough and let it rest.",
+          "duration_seconds": 1800
+        },
+        {
+          "instruction": "Divide it into 10 pieces. Roll each one into a finger of about 12 cm and flatten it a little."
+        },
+        {
+          "instruction": "Heat the oil to 170 °C in a deep pan, filled to no more than half."
+        },
+        {
+          "instruction": "Fry the festivals in batches and turn them often, until deep golden and cooked through in the middle.",
+          "duration_seconds": 420
+        },
+        {
+          "instruction": "Drain on paper and eat hot."
+        }
+      ],
+      "pictured": false
+    },
+    {
+      "title": "Gizzada, spiced coconut tartlets",
+      "wikipedia": "Gizzada",
+      "description": "Small open tarts with a pinched edge and a filling of coconut cooked in brown sugar with ginger and nutmeg. Crisp on the first day, chewy on the next.",
+      "servings": 12,
+      "prep_minutes": 45,
+      "cook_minutes": 45,
+      "total_minutes": 130,
+      "difficulty": "medium",
+      "course": "dessert",
+      "countries": [
+        "JM"
+      ],
+      "terms": [
+        {
+          "kind": "specialty",
+          "name": "Pastry"
+        },
+        {
+          "kind": "specialty",
+          "name": "Dessert"
+        }
+      ],
+      "ingredients": [
+        {
+          "name": "plain flour",
+          "ingredient": "Wheat flour",
+          "quantity": "280",
+          "unit": "g",
+          "section": "For the pastry"
+        },
+        {
+          "name": "cold butter",
+          "ingredient": "Butter",
+          "quantity": "140",
+          "unit": "g",
+          "note": "diced",
+          "section": "For the pastry"
+        },
+        {
+          "name": "salt",
+          "ingredient": "Salt",
+          "quantity": "0.5",
+          "unit": "tsp",
+          "section": "For the pastry"
+        },
+        {
+          "name": "ice water",
+          "ingredient": "Water",
+          "quantity": "5",
+          "quantity_max": "6",
+          "unit": "tbsp",
+          "section": "For the pastry"
+        },
+        {
+          "name": "grated coconut",
+          "ingredient": "Coconut",
+          "quantity": "300",
+          "unit": "g",
+          "note": "fresh or frozen; if dried, 180 g with 100 ml more water",
+          "section": "For the filling"
+        },
+        {
+          "name": "brown sugar",
+          "ingredient": "Brown sugar",
+          "quantity": "180",
+          "unit": "g",
+          "section": "For the filling"
+        },
+        {
+          "name": "water for the filling",
+          "ingredient": "Water",
+          "quantity": "120",
+          "unit": "ml",
+          "section": "For the filling"
+        },
+        {
+          "name": "fresh ginger",
+          "ingredient": "Ginger",
+          "quantity": "1",
+          "unit": "tbsp",
+          "note": "grated",
+          "section": "For the filling"
+        },
+        {
+          "name": "grated nutmeg",
+          "ingredient": "Nutmeg",
+          "quantity": "0.5",
+          "unit": "tsp",
+          "section": "For the filling"
+        },
+        {
+          "name": "butter for the filling",
+          "ingredient": "Butter",
+          "quantity": "1",
+          "unit": "tbsp",
+          "section": "For the filling"
+        }
+      ],
+      "steps": [
+        {
+          "instruction": "Rub the cold butter into the flour and the salt until it looks like crumbs. Add just enough ice water to bring it together, wrap the pastry and chill it.",
+          "duration_seconds": 2400
+        },
+        {
+          "instruction": "Melt the brown sugar in the water for the filling. Add the coconut, ginger and nutmeg and cook, stirring, until moist but no longer runny.",
+          "duration_seconds": 1200
+        },
+        {
+          "instruction": "Stir in the butter for the filling and let it cool."
+        },
+        {
+          "instruction": "Heat the oven to 180 °C and line a tray with baking paper."
+        },
+        {
+          "instruction": "Roll out the pastry 3 mm thick and cut 12 circles of 10 cm. Turn up the edge of each one and pinch it all around to make a small wall."
+        },
+        {
+          "instruction": "Bake the empty shells until they are dry but still pale.",
+          "duration_seconds": 600
+        },
+        {
+          "instruction": "Fill them with the coconut and bake until the edges are golden. Let them cool on the tray.",
+          "duration_seconds": 1020
+        }
       ]
     }
   ]

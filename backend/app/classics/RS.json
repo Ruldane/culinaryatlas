@@ -11,6 +11,7 @@
       "cook_minutes": 12,
       "total_minutes": 520,
       "difficulty": "easy",
+      "course": "main",
       "countries": ["RS", "BA", "ME", "HR", "MK"],
       "terms": [{"kind": "specialty", "name": "Grill"}],
       "ingredients": [
@@ -47,6 +48,7 @@
       "cook_minutes": 45,
       "total_minutes": 90,
       "difficulty": "easy",
+      "course": "main",
       "countries": ["RS", "ME", "BA", "MK", "SI", "HR"],
       "terms": [{"kind": "specialty", "name": "Pie"}, {"kind": "specialty", "name": "Pastry"}],
       "ingredients": [
@@ -78,6 +80,7 @@
       "cook_minutes": 20,
       "total_minutes": 90,
       "difficulty": "medium",
+      "course": "main",
       "countries": ["RS"],
       "terms": [],
       "ingredients": [
@@ -111,6 +114,7 @@
       "cook_minutes": 35,
       "total_minutes": 55,
       "difficulty": "easy",
+      "course": "bread",
       "countries": ["RS", "BA", "ME"],
       "terms": [{"kind": "specialty", "name": "Bread"}],
       "ingredients": [

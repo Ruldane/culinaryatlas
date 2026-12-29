@@ -8,6 +8,7 @@
       "description": "Rice and beans fried together with bell pepper, onion and coriander until every grain is speckled. It is breakfast in Costa Rica. Rice from the day before, straight from the fridge, fries best.",
       "servings": 4, "prep_minutes": 10, "cook_minutes": 15, "total_minutes": 25,
       "difficulty": "easy",
+      "course": "breakfast",
       "countries": ["CR", "NI"],
       "terms": [{"kind": "specialty", "name": "Rice"}],
       "ingredients": [
@@ -38,6 +39,7 @@
       "description": "One plate with grilled beef, white rice, black beans, fried ripe plantain and a crisp cabbage salad. The parts are simple; what counts is that they all come to the table together.",
       "servings": 4, "prep_minutes": 35, "cook_minutes": 40, "total_minutes": 75,
       "difficulty": "medium",
+      "course": "main",
       "countries": ["CR"],
       "terms": [{"kind": "specialty", "name": "Rice"}],
       "ingredients": [
@@ -73,6 +75,7 @@
       "description": "A Sunday beef broth with big pieces of cassava, plantain, corn, chayote and squash. Add the vegetables by hardness, so that none falls apart. The broth goes in a bowl, the rest on a plate.",
       "servings": 6, "prep_minutes": 30, "cook_minutes": 150, "total_minutes": 180,
       "difficulty": "easy",
+      "course": "main",
       "countries": ["CR"],
       "terms": [{"kind": "specialty", "name": "Soup"}],
       "ingredients": [
@@ -107,6 +110,7 @@
       "description": "Thick, soft pancakes of ground fresh corn, a little sweet, eaten with sour cream for breakfast or coffee time. Low heat matters: the corn sugar burns before the middle is set.",
       "servings": 4, "prep_minutes": 15, "cook_minutes": 20, "total_minutes": 35,
       "difficulty": "easy",
+      "course": "breakfast",
       "countries": ["CR"],
       "terms": [{"kind": "specialty", "name": "Porridge"}],
       "ingredients": [

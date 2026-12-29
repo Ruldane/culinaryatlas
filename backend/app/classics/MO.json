@@ -11,6 +11,7 @@
       "cook_minutes": 35,
       "total_minutes": 55,
       "difficulty": "easy",
+      "course": "main",
       "countries": ["MO"],
       "terms": [{"kind": "specialty", "name": "Rice"}],
       "ingredients": [
@@ -48,6 +49,7 @@
       "cook_minutes": 60,
       "total_minutes": 210,
       "difficulty": "medium",
+      "course": "main",
       "countries": ["MO"],
       "terms": [],
       "ingredients": [
@@ -88,6 +90,7 @@
       "cook_minutes": null,
       "total_minutes": 260,
       "difficulty": "easy",
+      "course": "dessert",
       "countries": ["MO", "PT"],
       "terms": [{"kind": "specialty", "name": "Dessert"}],
       "ingredients": [

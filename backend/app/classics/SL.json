@@ -8,6 +8,7 @@
       "description": "The national dish: pounded cassava leaves cooked for a long time with beef, palm oil and peanut butter, served over rice. The leaves must boil well, so never taste them before they are cooked.",
       "servings": 6, "prep_minutes": 20, "cook_minutes": 110, "total_minutes": 130,
       "difficulty": "medium",
+      "course": "main",
       "countries": ["SL"],
       "terms": [{"kind": "specialty", "name": "Stew"}],
       "ingredients": [
@@ -37,6 +38,7 @@
       "description": "Chicken and vegetables in a peppery peanut sauce, a big family meal with rice. Fry the tomato paste before the liquid goes in, and the sauce loses its sour edge.",
       "servings": 5, "prep_minutes": 20, "cook_minutes": 60, "total_minutes": 80,
       "difficulty": "easy",
+      "course": "main",
       "countries": ["SL"],
       "terms": [{"kind": "specialty", "name": "Stew"}],
       "ingredients": [
@@ -67,6 +69,7 @@
       "description": "Black-eyed beans cooked soft and finished with palm oil, onion, chili and smoked fish. Eat them with bread, boiled sweet potato or fried plantain.",
       "servings": 5, "prep_minutes": 15, "cook_minutes": 80, "total_minutes": 215,
       "difficulty": "easy",
+      "course": "main",
       "countries": ["SL"],
       "terms": [{"kind": "specialty", "name": "Stew"}],
       "ingredients": [
@@ -93,6 +96,7 @@
       "description": "A still, strong ginger drink for parties, with no alcohol and a slow burn in the throat. It is steeped, not fermented, so it is ready the same day.",
       "servings": 8, "prep_minutes": 20, "cook_minutes": 5, "total_minutes": 215,
       "difficulty": "easy",
+      "course": "drink",
       "countries": ["SL"],
       "terms": [],
       "ingredients": [

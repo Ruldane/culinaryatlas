@@ -844,6 +844,10 @@ export type DraftContent = {
      */
     difficulty?: 'easy' | 'medium' | 'hard' | null;
     /**
+     * Course
+     */
+    course?: 'breakfast' | 'starter' | 'soup' | 'main' | 'side' | 'bread' | 'dessert' | 'sauce' | 'drink' | null;
+    /**
      * Countries
      */
     countries?: Array<string>;
@@ -2633,9 +2637,13 @@ export type RecipeDetail = {
      */
     difficulty: 'easy' | 'medium' | 'hard' | null;
     /**
+     * Course
+     */
+    course: 'breakfast' | 'starter' | 'soup' | 'main' | 'side' | 'bread' | 'dessert' | 'sauce' | 'drink' | null;
+    /**
      * Estimated
      */
-    estimated: Array<'servings' | 'time' | 'difficulty'>;
+    estimated: Array<'servings' | 'time' | 'difficulty' | 'course'>;
     /**
      * Origin
      */
@@ -2739,9 +2747,13 @@ export type RecipeSummary = {
      */
     difficulty: 'easy' | 'medium' | 'hard' | null;
     /**
+     * Course
+     */
+    course: 'breakfast' | 'starter' | 'soup' | 'main' | 'side' | 'bread' | 'dessert' | 'sauce' | 'drink' | null;
+    /**
      * Estimated
      */
-    estimated: Array<'servings' | 'time' | 'difficulty'>;
+    estimated: Array<'servings' | 'time' | 'difficulty' | 'course'>;
     /**
      * Origin
      */
@@ -3978,9 +3990,13 @@ export type RecipeDetailWritable = {
      */
     difficulty: 'easy' | 'medium' | 'hard' | null;
     /**
+     * Course
+     */
+    course: 'breakfast' | 'starter' | 'soup' | 'main' | 'side' | 'bread' | 'dessert' | 'sauce' | 'drink' | null;
+    /**
      * Estimated
      */
-    estimated: Array<'servings' | 'time' | 'difficulty'>;
+    estimated: Array<'servings' | 'time' | 'difficulty' | 'course'>;
     /**
      * Origin
      */
@@ -4818,9 +4834,29 @@ export type ListRecipesData = {
          */
         max_time?: number | null;
         /**
+         * Min Time
+         */
+        min_time?: number | null;
+        /**
+         * Max Prep
+         */
+        max_prep?: number | null;
+        /**
+         * Max Ingredients
+         */
+        max_ingredients?: number | null;
+        /**
          * Difficulty
          */
         difficulty?: 'easy' | 'medium' | 'hard' | null;
+        /**
+         * Course
+         */
+        course?: 'breakfast' | 'starter' | 'soup' | 'main' | 'side' | 'bread' | 'dessert' | 'sauce' | 'drink' | null;
+        /**
+         * Without Group
+         */
+        without_group?: Array<FoodGroup>;
         /**
          * Cook
          */
@@ -4833,6 +4869,10 @@ export type ListRecipesData = {
          * Limit
          */
         limit?: number;
+        /**
+         * Sort
+         */
+        sort?: 'quickest' | null;
     };
     url: '/api/v1/recipes';
 };

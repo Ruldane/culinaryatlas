@@ -11,6 +11,7 @@
       "cook_minutes": 35,
       "total_minutes": 50,
       "difficulty": "easy",
+      "course": "soup",
       "countries": ["TV"],
       "terms": [{"kind": "specialty", "name": "Soup"}],
       "ingredients": [
@@ -43,6 +44,7 @@
       "cook_minutes": 85,
       "total_minutes": 120,
       "difficulty": "medium",
+      "course": "side",
       "countries": ["TV", "TK"],
       "terms": [{"kind": "specialty", "name": "Dessert"}],
       "ingredients": [

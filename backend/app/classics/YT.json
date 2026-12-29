@@ -11,6 +11,7 @@
       "cook_minutes": 130,
       "total_minutes": 145,
       "difficulty": "medium",
+      "course": "main",
       "countries": ["YT", "KM"],
       "terms": [{"kind": "specialty", "name": "Stew"}],
       "ingredients": [
@@ -40,6 +41,7 @@
       "cook_minutes": 50,
       "total_minutes": 75,
       "difficulty": "medium",
+      "course": "main",
       "countries": ["YT", "KM"],
       "terms": [{"kind": "specialty", "name": "Stew"}],
       "ingredients": [

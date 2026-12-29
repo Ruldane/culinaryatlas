@@ -14,6 +14,7 @@
       "cook_minutes": 60,
       "total_minutes": 75,
       "difficulty": "easy",
+      "course": "main",
       "countries": ["SD"],
       "terms": [{"kind": "specialty", "name": "Stew"}],
       "ingredients": [
@@ -47,6 +48,7 @@
       "cook_minutes": 30,
       "total_minutes": 75,
       "difficulty": "easy",
+      "course": "starter",
       "countries": ["SD"],
       "terms": [{"kind": "specialty", "name": "Salad"}],
       "ingredients": [

@@ -8,6 +8,7 @@
       "description": "Cornmeal cooked in tomato and chicken broth until it holds the shape of a bowl, with crisp fried chicken beside it. Good broth is the whole secret, so season it well.",
       "servings": 4, "prep_minutes": 25, "cook_minutes": 75, "total_minutes": 100,
       "difficulty": "medium",
+      "course": "main",
       "countries": ["BJ", "TG"],
       "terms": [],
       "ingredients": [
@@ -39,6 +40,7 @@
       "description": "Crisp fried fish under a fresh sauce of tomato, onion and chili sharpened with lemon. The sauce is warmed for a few minutes only, so that the onion keeps some bite.",
       "servings": 4, "prep_minutes": 25, "cook_minutes": 25, "total_minutes": 50,
       "difficulty": "easy",
+      "course": "main",
       "countries": ["BJ"],
       "terms": [{"kind": "specialty", "name": "Sauce"}],
       "ingredients": [
@@ -69,6 +71,7 @@
       "description": "Fried cubes of the mild cow's milk cheese of the north, which hold their shape in a hot tomato sauce. Halloumi is a good stand-in, but it is salty: taste before you add salt.",
       "servings": 4, "prep_minutes": 15, "cook_minutes": 35, "total_minutes": 50,
       "difficulty": "easy",
+      "course": "main",
       "countries": ["BJ"],
       "terms": [{"kind": "region", "name": "Northern Benin", "country": "BJ"}, {"kind": "specialty", "name": "Sauce"}],
       "ingredients": [
@@ -98,6 +101,7 @@
       "description": "Light fritters of peeled black-eyed peas and onion, crisp outside and soft inside, eaten for breakfast. Salt goes in at the last minute, or the batter loses its air.",
       "servings": 5, "prep_minutes": 35, "cook_minutes": 25, "total_minutes": 180,
       "difficulty": "medium",
+      "course": "starter",
       "countries": ["BJ", "NG", "TG"],
       "terms": [{"kind": "specialty", "name": "Fritter"}],
       "ingredients": [

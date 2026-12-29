@@ -18,6 +18,7 @@ SUMMARY: dict[str, Any] = {
     "description": "Warm.",
     "total_minutes": 40,
     "difficulty": "easy",
+    "course": "main",
     "origin": "ai",
     "countries": [{"code": "TR", "name": "Turkey"}],
     "photo": None,

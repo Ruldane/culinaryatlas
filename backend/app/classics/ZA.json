@@ -12,6 +12,7 @@
       "description": "Carrot, bell pepper and cabbage in a hot curried tomato sauce with baked beans. It goes with grilled meat, maize porridge or bread, warm or cold.",
       "servings": 6, "prep_minutes": 20, "cook_minutes": 30, "total_minutes": 50,
       "difficulty": "easy",
+      "course": "side",
       "countries": ["ZA"],
       "terms": [{"kind": "region", "name": "Johannesburg", "country": "ZA"}],
       "ingredients": [

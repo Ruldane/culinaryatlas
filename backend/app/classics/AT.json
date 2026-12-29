@@ -8,6 +8,7 @@
       "description": "Thin veal cutlets in a loose, golden breadcrumb coat that puffs away from the meat. Fry them in plenty of hot fat and swirl the pan, so that the crust lifts. Potato salad goes well with it.",
       "servings": 4, "prep_minutes": 25, "cook_minutes": 15, "total_minutes": 40,
       "difficulty": "medium",
+      "course": "main",
       "countries": ["AT"],
       "terms": [{"kind": "region", "name": "Vienna", "country": "AT"}],
       "ingredients": [
@@ -35,6 +36,7 @@
       "description": "Beef simmered very gently in a clear vegetable broth, sliced and served with sharp apple and horseradish. The broth comes to the table first, as a soup.",
       "servings": 6, "prep_minutes": 25, "cook_minutes": 180, "total_minutes": 205,
       "difficulty": "easy",
+      "course": "main",
       "countries": ["AT"],
       "terms": [{"kind": "region", "name": "Vienna", "country": "AT"}, {"kind": "specialty", "name": "Stew"}],
       "ingredients": [
@@ -67,6 +69,7 @@
       "description": "A thick, airy pancake torn into pieces and tossed in butter and sugar until the edges caramelize. It is eaten with plum compote or apple sauce.",
       "servings": 3, "prep_minutes": 20, "cook_minutes": 15, "total_minutes": 45,
       "difficulty": "medium",
+      "course": "dessert",
       "countries": ["AT"],
       "terms": [{"kind": "specialty", "name": "Dessert"}],
       "ingredients": [
@@ -98,6 +101,7 @@
       "description": "A dense chocolate sponge with apricot jam under a dark, shiny glaze. It is not very sweet, so serve it with unsweetened whipped cream. It cuts best on the next day.",
       "servings": 12, "prep_minutes": 45, "cook_minutes": 50, "total_minutes": 260,
       "difficulty": "hard",
+      "course": "dessert",
       "countries": ["AT"],
       "terms": [{"kind": "region", "name": "Vienna", "country": "AT"}, {"kind": "specialty", "name": "Dessert"}],
       "ingredients": [

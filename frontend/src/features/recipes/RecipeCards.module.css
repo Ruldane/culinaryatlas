@@ -1,0 +1,131 @@
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 15rem), 1fr));
+  gap: var(--space-5) var(--space-4);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.cards > li {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  padding: var(--space-3) var(--space-4) var(--space-4);
+  border-radius: 1.25rem;
+  background: var(--color-surface);
+  /* The table under the upper half of the plate. */
+  background-image: linear-gradient(var(--color-warm) 7rem, transparent 7rem);
+}
+
+.cards > li:nth-child(3n + 2) {
+  background-image: linear-gradient(var(--paint-sprout) 7rem, transparent 7rem);
+}
+
+.cards > li:nth-child(3n) {
+  background-image: linear-gradient(var(--paint-rose) 7rem, transparent 7rem);
+}
+
+.plate {
+  align-self: center;
+  inline-size: min(100%, 13rem);
+  transition: transform 260ms var(--ease-serve);
+}
+
+.cards > li:hover .plate {
+  transform: rotate(6deg) scale(1.04);
+}
+
+.cards :is(h2, h3) {
+  margin: var(--space-3) 0 0;
+  font-size: 1.5rem;
+  overflow-wrap: break-word;
+}
+
+.cards a {
+  text-decoration: none;
+}
+
+/* The whole card leads to the recipe. */
+.cards a::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+}
+
+.cards > li:hover a {
+  color: var(--color-accent);
+}
+
+.about {
+  display: -webkit-box;
+  margin: var(--space-1) 0 var(--space-3);
+  overflow: hidden;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  line-height: 1.35;
+}
+
+.facts {
+  display: flex;
+  flex-wrap: wrap;
+  margin: auto 0 0;
+  padding: 0;
+  font-size: var(--text-small);
+  font-weight: 650;
+  list-style: none;
+}
+
+.facts li:not(:last-child)::after {
+  content: '·';
+  margin-inline: 0.4em;
+}
+
+.origin {
+  margin: var(--space-1) 0 0;
+  color: var(--color-muted);
+  font-size: 0.875rem;
+}
+
+.basket {
+  position: absolute;
+  inset-block-start: var(--space-3);
+  inset-inline-end: var(--space-3);
+}
+
+.basket > div {
+  flex-direction: row-reverse;
+  margin: 0;
+  color: var(--color-ink);
+}
+
+.basket button {
+  border-color: transparent;
+  background: var(--color-surface);
+}
+
+/* Two cards side by side on a phone: more dishes to see at once. */
+@media (max-width: 39.99rem) {
+  .cards {
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 9.5rem), 1fr));
+    gap: var(--space-3);
+  }
+
+  .cards > li {
+    padding: var(--space-3);
+  }
+
+  .cards :is(h2, h3) {
+    font-size: 1.25rem;
+  }
+
+  .about {
+    font-size: var(--text-small);
+  }
+
+  .basket {
+    inset-block-start: var(--space-1);
+    inset-inline-end: var(--space-1);
+  }
+}

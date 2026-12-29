@@ -11,6 +11,7 @@
       "cook_minutes": 200,
       "total_minutes": 240,
       "difficulty": "medium",
+      "course": "main",
       "countries": ["PG"],
       "terms": [],
       "ingredients": [
@@ -44,6 +45,7 @@
       "cook_minutes": 45,
       "total_minutes": 65,
       "difficulty": "easy",
+      "course": "main",
       "countries": ["PG"],
       "terms": [{"kind": "specialty", "name": "Stew"}],
       "ingredients": [
@@ -77,6 +79,7 @@
       "cook_minutes": 45,
       "total_minutes": 80,
       "difficulty": "easy",
+      "course": "side",
       "countries": ["PG"],
       "terms": [{"kind": "specialty", "name": "Dumpling"}, {"kind": "specialty", "name": "Dessert"}],
       "ingredients": [

@@ -8,6 +8,7 @@
       "description": "Guadeloupe's fried sandwich: a yeast dough that balloons in hot oil, split and filled with salt cod, chicken or ham. This one has tuna, egg and crisp vegetables, a filling of every bokit van.",
       "servings": 6, "prep_minutes": 35, "cook_minutes": 25, "total_minutes": 150,
       "difficulty": "medium",
+      "course": "main",
       "countries": ["GP"],
       "terms": [{"kind": "specialty", "name": "Bread"}],
       "ingredients": [
@@ -43,6 +44,7 @@
       "description": "The mild, golden curry of the French Antilles, with chicken, eggplant and potatoes. Ground coriander, mustard and turmeric lead, and lime wakes it up at the end.",
       "servings": 6, "prep_minutes": 30, "cook_minutes": 60, "total_minutes": 210,
       "difficulty": "easy",
+      "course": "main",
       "countries": ["GP", "MQ", "MF", "BL"],
       "terms": [{"kind": "specialty", "name": "Curry"}],
       "ingredients": [

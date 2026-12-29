@@ -9,6 +9,7 @@
       "description": "Say pah-tays: hot turnovers from roadside vans in Saint Croix and Saint Thomas, with beef, salt fish or chicken inside. The filling must be dry and cold, or the dough tears.",
       "servings": 10, "prep_minutes": 45, "cook_minutes": 35, "total_minutes": 110,
       "difficulty": "medium",
+      "course": "starter",
       "countries": ["VI", "VG"],
       "terms": [{"kind": "specialty", "name": "Fritter"}, {"kind": "specialty", "name": "Pastry"}],
       "ingredients": [
@@ -45,6 +46,7 @@
       "description": "A tart red pudding of guava and tapioca, served cold with cream. Virgin Islanders eat it around Transfer Day, 31 March. Stir until the tapioca turns clear, or it stays gritty.",
       "servings": 6, "prep_minutes": 15, "cook_minutes": 35, "total_minutes": 230,
       "difficulty": "easy",
+      "course": "dessert",
       "countries": ["VI"],
       "terms": [{"kind": "specialty", "name": "Dessert"}],
       "ingredients": [

@@ -8,6 +8,7 @@
       "description": "Small twisted cakes of rich dough, fried without filling or sugar on top, for fairs and festivals. Each strip has a slit and one end is pulled through it.",
       "servings": 24, "prep_minutes": 35, "cook_minutes": 20, "total_minutes": 90,
       "difficulty": "easy",
+      "course": "dessert",
       "countries": ["JE"],
       "terms": [{"kind": "specialty", "name": "Fritter"}, {"kind": "specialty", "name": "Dessert"}],
       "ingredients": [
@@ -34,6 +35,7 @@
       "description": "Apples cooked down in reduced cider with lemon, spice and liquorice to a dark spread for bread. This small batch is made in an afternoon and kept in the fridge.",
       "servings": 20, "prep_minutes": 30, "cook_minutes": 170, "total_minutes": 200,
       "difficulty": "easy",
+      "course": "sauce",
       "countries": ["JE"],
       "terms": [{"kind": "specialty", "name": "Sauce"}],
       "ingredients": [

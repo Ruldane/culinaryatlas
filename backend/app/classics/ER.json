@@ -11,6 +11,7 @@
       "cook_minutes": 160,
       "total_minutes": 185,
       "difficulty": "medium",
+      "course": "main",
       "countries": ["ER", "ET"],
       "terms": [{"kind": "specialty", "name": "Stew"}],
       "ingredients": [
@@ -45,6 +46,7 @@
       "cook_minutes": 30,
       "total_minutes": 165,
       "difficulty": "easy",
+      "course": "bread",
       "countries": ["ER", "ET"],
       "terms": [{"kind": "specialty", "name": "Bread"}],
       "ingredients": [
@@ -77,6 +79,7 @@
       "cook_minutes": 20,
       "total_minutes": 45,
       "difficulty": "easy",
+      "course": "breakfast",
       "countries": ["ER", "ET"],
       "terms": [{"kind": "specialty", "name": "Bread"}],
       "ingredients": [
@@ -105,6 +108,7 @@
       "cook_minutes": 40,
       "total_minutes": 60,
       "difficulty": "easy",
+      "course": "main",
       "countries": ["ER", "ET"],
       "terms": [{"kind": "specialty", "name": "Stew"}],
       "ingredients": [

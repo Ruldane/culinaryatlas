@@ -9,6 +9,7 @@
       "description": "In Anguilla crayfish means a small, sweet spiny lobster, split and grilled over charcoal on the beach. Take it off the fire as soon as the flesh turns white: a minute too long makes it tough.",
       "servings": 4, "prep_minutes": 20, "cook_minutes": 15, "total_minutes": 35,
       "difficulty": "easy",
+      "course": "main",
       "countries": ["AI"],
       "terms": [{"kind": "specialty", "name": "Grill"}],
       "ingredients": [
@@ -38,6 +39,7 @@
       "description": "Pigeon peas are the everyday pea of Anguilla. This thick soup cooks them with smoked meat, pumpkin, sweet potato and chewy little dumplings. It gets thicker as it stands.",
       "servings": 6, "prep_minutes": 30, "cook_minutes": 90, "total_minutes": 600,
       "difficulty": "easy",
+      "course": "soup",
       "countries": ["AI", "VC"],
       "terms": [{"kind": "specialty", "name": "Soup"}],
       "ingredients": [

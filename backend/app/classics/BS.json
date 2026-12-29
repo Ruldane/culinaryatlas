@@ -9,6 +9,7 @@
       "description": "A clear, peppery Bahamian breakfast: grouper simmered gently with potatoes, onion and lime, with buttered grits in the same bowl. Add the lime at the end so that it stays bright.",
       "servings": 4, "prep_minutes": 20, "cook_minutes": 40, "total_minutes": 60,
       "difficulty": "easy",
+      "course": "main",
       "countries": ["BS"],
       "terms": [{"kind": "specialty", "name": "Soup"}],
       "ingredients": [
@@ -43,6 +44,7 @@
       "description": "A light, sharp soup of chicken wings with lime, allspice and hot chili, eaten on weekend mornings in the Bahamas. The short first boil keeps the broth clear.",
       "servings": 4, "prep_minutes": 20, "cook_minutes": 50, "total_minutes": 70,
       "difficulty": "easy",
+      "course": "main",
       "countries": ["BS"],
       "terms": [{"kind": "specialty", "name": "Soup"}],
       "ingredients": [
@@ -72,6 +74,7 @@
       "description": "A soft, slightly sweet pan bread made with wheat flour, butter and coconut milk, eaten beside soups and stews. It has little in common with the thin corn cakes of the same name.",
       "servings": 8, "prep_minutes": 15, "cook_minutes": 35, "total_minutes": 60,
       "difficulty": "easy",
+      "course": "bread",
       "countries": ["BS", "TC"],
       "terms": [{"kind": "specialty", "name": "Bread"}],
       "ingredients": [
@@ -97,6 +100,7 @@
       "description": "The celebration pudding of the Bahamas: a soft dough rolled around spiced guava, steamed, sliced and covered with a warm rum and butter sauce. Drain the guava well or the roll will split.",
       "servings": 8, "prep_minutes": 40, "cook_minutes": 90, "total_minutes": 135,
       "difficulty": "medium",
+      "course": "dessert",
       "countries": ["BS"],
       "terms": [{"kind": "specialty", "name": "Dessert"}],
       "ingredients": [

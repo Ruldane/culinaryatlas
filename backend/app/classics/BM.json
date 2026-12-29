@@ -8,6 +8,7 @@
       "description": "A dark, peppery fish and tomato soup finished with black rum and sherry pepper sauce. It needs a long simmer: the fish melts into the soup and thickens it.",
       "servings": 8, "prep_minutes": 35, "cook_minutes": 120, "total_minutes": 155,
       "difficulty": "medium",
+      "course": "soup",
       "countries": ["BM"],
       "terms": [{"kind": "specialty", "name": "Soup"}],
       "ingredients": [
@@ -47,6 +48,7 @@
       "description": "The Sunday breakfast of Bermuda: salt cod and boiled potatoes with egg, banana, avocado and a warm tomato and onion sauce. Start the day before, because the cod must soak.",
       "servings": 4, "prep_minutes": 25, "cook_minutes": 45, "total_minutes": 1510,
       "difficulty": "easy",
+      "course": "breakfast",
       "countries": ["BM"],
       "terms": [],
       "ingredients": [

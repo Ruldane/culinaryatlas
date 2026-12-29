@@ -10,6 +10,7 @@
       "description": "The national dish: hominy corn and beans simmered for hours with pork, smoked sausage, cassava, sweet potato and cabbage. It is even better the next morning, fried with an egg.",
       "servings": 8, "prep_minutes": 35, "cook_minutes": 160, "total_minutes": 915,
       "difficulty": "medium",
+      "course": "main",
       "countries": ["CV"],
       "terms": [{"kind": "specialty", "name": "Stew"}],
       "ingredients": [
@@ -46,6 +47,7 @@
       "description": "A generous broth of firm fish with green banana, sweet potato and squash, eaten with rice. Add the fish at the very end so that it stays in big, juicy pieces.",
       "servings": 6, "prep_minutes": 25, "cook_minutes": 45, "total_minutes": 70,
       "difficulty": "easy",
+      "course": "soup",
       "countries": ["CV"],
       "terms": [{"kind": "specialty", "name": "Soup"}],
       "ingredients": [
@@ -80,6 +82,7 @@
       "description": "Soft fried fingers of ripe banana dough, with a crackle of cinnamon sugar. The blacker the bananas, the less sugar the dough needs.",
       "servings": 6, "prep_minutes": 15, "cook_minutes": 20, "total_minutes": 65,
       "difficulty": "easy",
+      "course": "dessert",
       "countries": ["CV", "GW"],
       "terms": [{"kind": "specialty", "name": "Fritter"}, {"kind": "specialty", "name": "Dessert"}],
       "ingredients": [

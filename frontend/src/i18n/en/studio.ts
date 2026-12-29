@@ -28,6 +28,7 @@ export const studio = {
   'studio.field.total': 'Total, min',
   'studio.field.total.hint': 'Only if there is also some waiting.',
   'studio.difficulty.none': 'Let the AI estimate it',
+  'studio.course.none': 'Let the AI choose',
   'studio.preview': 'Preview',
   'studio.save': 'Save',
   'studio.state.clean': 'Everything is saved.',

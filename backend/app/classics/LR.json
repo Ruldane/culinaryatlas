@@ -10,6 +10,7 @@
       "description": "Sweet potato leaves cut into fine ribbons and fried with onion and chili before they simmer with chicken, for a soft dark stew over rice. Never use the leaves of the white potato, which are toxic.",
       "servings": 5, "prep_minutes": 25, "cook_minutes": 50, "total_minutes": 75,
       "difficulty": "easy",
+      "course": "main",
       "countries": ["LR"],
       "terms": [{"kind": "specialty", "name": "Stew"}],
       "ingredients": [
@@ -39,6 +40,7 @@
       "description": "A moist loaf of rice flour and very ripe banana with nutmeg and ginger, halfway between bread and cake. It cuts cleanly only when it is cold.",
       "servings": 10, "prep_minutes": 15, "cook_minutes": 50, "total_minutes": 75,
       "difficulty": "easy",
+      "course": "bread",
       "countries": ["LR"],
       "terms": [{"kind": "specialty", "name": "Bread"}],
       "ingredients": [
@@ -68,6 +70,7 @@
       "description": "A slightly bitter stew of the Lorma people of Lofa: crushed eggplant, beef and smoked fish in palm oil. A pinch of baking soda gives it its soft, velvety texture.",
       "servings": 5, "prep_minutes": 20, "cook_minutes": 80, "total_minutes": 100,
       "difficulty": "easy",
+      "course": "main",
       "countries": ["LR"],
       "terms": [{"kind": "region", "name": "Lofa County", "country": "LR"}, {"kind": "specialty", "name": "Stew"}],
       "ingredients": [

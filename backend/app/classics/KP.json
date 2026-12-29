@@ -11,6 +11,7 @@
       "cook_minutes": 100,
       "total_minutes": 330,
       "difficulty": "medium",
+      "course": "main",
       "countries": ["KP", "KR"],
       "terms": [{"kind": "region", "name": "Pyongyang", "country": "KP"}, {"kind": "specialty", "name": "Noodles"}],
       "ingredients": [
@@ -52,6 +53,7 @@
       "cook_minutes": 30,
       "total_minutes": 300,
       "difficulty": "medium",
+      "course": "starter",
       "countries": ["KP", "KR"],
       "terms": [{"kind": "region", "name": "Pyongan", "country": "KP"}, {"kind": "specialty", "name": "Fritter"}],
       "ingredients": [
@@ -90,6 +92,7 @@
       "cook_minutes": 15,
       "total_minutes": 95,
       "difficulty": "medium",
+      "course": "main",
       "countries": ["KP", "KR"],
       "terms": [{"kind": "region", "name": "Kaesong", "country": "KP"}, {"kind": "specialty", "name": "Dumpling"}],
       "ingredients": [

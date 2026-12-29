@@ -8,6 +8,7 @@
       "description": "A thin, fiery fish soup scented with nutmeg, ginger and basil, the best-known dish of the country. Leave the chile whole for warmth, or chop it for real heat.",
       "servings": 4, "prep_minutes": 20, "cook_minutes": 35, "total_minutes": 55,
       "difficulty": "easy",
+      "course": "soup",
       "countries": ["GQ"],
       "terms": [{"kind": "specialty", "name": "Soup"}],
       "ingredients": [
@@ -38,6 +39,7 @@
       "description": "A creamy soup of fish, onion and tomato thickened with peanut butter. Stir the peanut base well before the fish goes in, so that you do not break the pieces later.",
       "servings": 4, "prep_minutes": 15, "cook_minutes": 40, "total_minutes": 55,
       "difficulty": "easy",
+      "course": "soup",
       "countries": ["GQ"],
       "terms": [{"kind": "specialty", "name": "Soup"}],
       "ingredients": [
@@ -67,6 +69,7 @@
       "description": "Bananas baked in butter, orange and lemon juice under a crust of coconut and brown sugar. Ready in under half an hour, and best eaten hot from the dish.",
       "servings": 4, "prep_minutes": 10, "cook_minutes": 15, "total_minutes": 25,
       "difficulty": "easy",
+      "course": "dessert",
       "countries": ["GQ", "GH"],
       "terms": [{"kind": "specialty", "name": "Dessert"}],
       "ingredients": [

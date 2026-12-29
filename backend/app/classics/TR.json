@@ -1,6 +1,8 @@
 {
   "country": "TR",
-  "imports": ["Cookbook:Baklava II"],
+  "imports": [
+    "Cookbook:Baklava II"
+  ],
   "recipes": [
     {
       "title": "Kayseri mantısı, tiny dumplings with garlic yogurt",
@@ -11,33 +13,151 @@
       "cook_minutes": 15,
       "total_minutes": 130,
       "difficulty": "hard",
-      "countries": ["TR"],
-      "terms": [{"kind": "region", "name": "Kayseri", "country": "TR"}, {"kind": "specialty", "name": "Dumpling"}],
+      "course": "main",
+      "countries": [
+        "TR"
+      ],
+      "terms": [
+        {
+          "kind": "region",
+          "name": "Kayseri",
+          "country": "TR"
+        },
+        {
+          "kind": "specialty",
+          "name": "Dumpling"
+        }
+      ],
       "ingredients": [
-        {"name": "plain flour", "ingredient": "Wheat flour", "quantity": "400", "unit": "g", "section": "For the dough"},
-        {"name": "egg", "ingredient": "Egg", "quantity": "1", "section": "For the dough"},
-        {"name": "water", "ingredient": "Water", "quantity": "150", "unit": "ml", "section": "For the dough"},
-        {"name": "salt for the dough", "ingredient": "Salt", "quantity": "1", "unit": "tsp", "section": "For the dough"},
-        {"name": "ground beef", "ingredient": "Beef", "quantity": "250", "unit": "g", "note": "or lamb", "section": "For the filling"},
-        {"name": "onion", "ingredient": "Onion", "quantity": "1", "note": "grated and squeezed", "section": "For the filling"},
-        {"name": "salt", "ingredient": "Salt", "quantity": "0.5", "unit": "tsp", "section": "For the filling"},
-        {"name": "black pepper", "ingredient": "Black pepper", "quantity": "0.5", "unit": "tsp", "section": "For the filling"},
-        {"name": "plain yogurt", "ingredient": "Yogurt", "quantity": "500", "unit": "g", "note": "at room temperature", "section": "For the sauces"},
-        {"name": "garlic", "ingredient": "Garlic", "quantity": "2", "unit": "clove", "note": "crushed", "section": "For the sauces"},
-        {"name": "butter", "ingredient": "Butter", "quantity": "60", "unit": "g", "section": "For the sauces"},
-        {"name": "tomato paste", "ingredient": "Tomato paste", "quantity": "1", "unit": "tbsp", "section": "For the sauces"},
-        {"name": "pul biber", "ingredient": "Chili", "quantity": "2", "unit": "tsp", "note": "mild red pepper flakes, or paprika with a little chili", "section": "For the sauces"},
-        {"name": "dried mint", "ingredient": "Mint", "quantity": "1", "unit": "tsp", "section": "For the sauces"}
+        {
+          "name": "plain flour",
+          "ingredient": "Wheat flour",
+          "quantity": "400",
+          "unit": "g",
+          "section": "For the dough"
+        },
+        {
+          "name": "egg",
+          "ingredient": "Egg",
+          "quantity": "1",
+          "section": "For the dough"
+        },
+        {
+          "name": "water",
+          "ingredient": "Water",
+          "quantity": "150",
+          "unit": "ml",
+          "section": "For the dough"
+        },
+        {
+          "name": "salt for the dough",
+          "ingredient": "Salt",
+          "quantity": "1",
+          "unit": "tsp",
+          "section": "For the dough"
+        },
+        {
+          "name": "ground beef",
+          "ingredient": "Beef",
+          "quantity": "250",
+          "unit": "g",
+          "note": "or lamb",
+          "section": "For the filling"
+        },
+        {
+          "name": "onion",
+          "ingredient": "Onion",
+          "quantity": "1",
+          "note": "grated and squeezed",
+          "section": "For the filling"
+        },
+        {
+          "name": "salt",
+          "ingredient": "Salt",
+          "quantity": "0.5",
+          "unit": "tsp",
+          "section": "For the filling"
+        },
+        {
+          "name": "black pepper",
+          "ingredient": "Black pepper",
+          "quantity": "0.5",
+          "unit": "tsp",
+          "section": "For the filling"
+        },
+        {
+          "name": "plain yogurt",
+          "ingredient": "Yogurt",
+          "quantity": "500",
+          "unit": "g",
+          "note": "at room temperature",
+          "section": "For the sauces"
+        },
+        {
+          "name": "garlic",
+          "ingredient": "Garlic",
+          "quantity": "2",
+          "unit": "clove",
+          "note": "crushed",
+          "section": "For the sauces"
+        },
+        {
+          "name": "butter",
+          "ingredient": "Butter",
+          "quantity": "60",
+          "unit": "g",
+          "section": "For the sauces"
+        },
+        {
+          "name": "tomato paste",
+          "ingredient": "Tomato paste",
+          "quantity": "1",
+          "unit": "tbsp",
+          "section": "For the sauces"
+        },
+        {
+          "name": "pul biber",
+          "ingredient": "Chili",
+          "quantity": "2",
+          "unit": "tsp",
+          "note": "mild red pepper flakes, or paprika with a little chili",
+          "section": "For the sauces"
+        },
+        {
+          "name": "dried mint",
+          "ingredient": "Mint",
+          "quantity": "1",
+          "unit": "tsp",
+          "section": "For the sauces"
+        }
       ],
       "steps": [
-        {"instruction": "Mix the flour, egg, water and the salt for the dough. Knead for 10 minutes to a firm dough, cover and let it rest.", "duration_seconds": 1800},
-        {"instruction": "Mix the ground beef with the onion, salt and black pepper."},
-        {"instruction": "Roll out the dough to 1 mm in two parts and cut it into 3 cm squares."},
-        {"instruction": "Put a chickpea-size bit of filling on each square, bring the four corners together and pinch the seams."},
-        {"instruction": "Stir the garlic into the yogurt."},
-        {"instruction": "Boil the dumplings in plenty of salted water until tender, and the filling is 71 °C in the center. Lift them out and drain well.", "duration_seconds": 720},
-        {"instruction": "Melt the butter, fry the tomato paste in it for 1 minute, then stir in the pul biber and take it off the heat."},
-        {"instruction": "Serve the dumplings in deep plates with the yogurt, the red butter and the dried mint on top."}
+        {
+          "instruction": "Mix the flour, egg, water and the salt for the dough. Knead for 10 minutes to a firm dough, cover and let it rest.",
+          "duration_seconds": 1800
+        },
+        {
+          "instruction": "Mix the ground beef with the onion, salt and black pepper."
+        },
+        {
+          "instruction": "Roll out the dough to 1 mm in two parts and cut it into 3 cm squares."
+        },
+        {
+          "instruction": "Put a chickpea-size bit of filling on each square, bring the four corners together and pinch the seams."
+        },
+        {
+          "instruction": "Stir the garlic into the yogurt."
+        },
+        {
+          "instruction": "Boil the dumplings in plenty of salted water until tender, and the filling is 71 °C in the center. Lift them out and drain well.",
+          "duration_seconds": 720
+        },
+        {
+          "instruction": "Melt the butter, fry the tomato paste in it for 1 minute, then stir in the pul biber and take it off the heat."
+        },
+        {
+          "instruction": "Serve the dumplings in deep plates with the yogurt, the red butter and the dried mint on top."
+        }
       ]
     },
     {
@@ -49,33 +169,2060 @@
       "cook_minutes": 55,
       "total_minutes": 245,
       "difficulty": "medium",
-      "countries": ["TR", "GR", "AM", "AZ", "SY", "LB"],
-      "terms": [{"kind": "specialty", "name": "Rice"}],
+      "course": "starter",
+      "countries": [
+        "TR",
+        "GR",
+        "AM",
+        "AZ",
+        "SY",
+        "LB"
+      ],
+      "terms": [
+        {
+          "kind": "specialty",
+          "name": "Rice"
+        }
+      ],
       "ingredients": [
-        {"name": "vine leaves in brine", "ingredient": "Vine leaf", "quantity": "300", "unit": "g"},
-        {"name": "short-grain rice", "ingredient": "Rice", "quantity": "250", "unit": "g", "note": "rinsed"},
-        {"name": "onions", "ingredient": "Onion", "quantity": "4", "note": "finely chopped"},
-        {"name": "olive oil", "ingredient": "Olive oil", "quantity": "150", "unit": "ml"},
-        {"name": "pine nuts", "ingredient": "Pine nut", "quantity": "3", "unit": "tbsp"},
-        {"name": "currants", "ingredient": "Currant", "quantity": "3", "unit": "tbsp", "note": "or raisins"},
-        {"name": "allspice", "ingredient": "Allspice", "quantity": "1", "unit": "tsp", "note": "ground"},
-        {"name": "cinnamon", "ingredient": "Cinnamon", "quantity": "0.5", "unit": "tsp"},
-        {"name": "dried mint", "ingredient": "Mint", "quantity": "1", "unit": "tsp"},
-        {"name": "sugar", "ingredient": "Sugar", "quantity": "1", "unit": "tsp"},
-        {"name": "salt", "ingredient": "Salt", "quantity": "1", "unit": "tsp"},
-        {"name": "dill", "ingredient": "Dill", "quantity": "0.5", "unit": "bunch", "note": "chopped"},
-        {"name": "lemons", "ingredient": "Lemon", "quantity": "2"},
-        {"name": "hot water", "ingredient": "Water", "quantity": "600", "unit": "ml"}
+        {
+          "name": "vine leaves in brine",
+          "ingredient": "Vine leaf",
+          "quantity": "300",
+          "unit": "g"
+        },
+        {
+          "name": "short-grain rice",
+          "ingredient": "Rice",
+          "quantity": "250",
+          "unit": "g",
+          "note": "rinsed"
+        },
+        {
+          "name": "onions",
+          "ingredient": "Onion",
+          "quantity": "4",
+          "note": "finely chopped"
+        },
+        {
+          "name": "olive oil",
+          "ingredient": "Olive oil",
+          "quantity": "150",
+          "unit": "ml"
+        },
+        {
+          "name": "pine nuts",
+          "ingredient": "Pine nut",
+          "quantity": "3",
+          "unit": "tbsp"
+        },
+        {
+          "name": "currants",
+          "ingredient": "Currant",
+          "quantity": "3",
+          "unit": "tbsp",
+          "note": "or raisins"
+        },
+        {
+          "name": "allspice",
+          "ingredient": "Allspice",
+          "quantity": "1",
+          "unit": "tsp",
+          "note": "ground"
+        },
+        {
+          "name": "cinnamon",
+          "ingredient": "Cinnamon",
+          "quantity": "0.5",
+          "unit": "tsp"
+        },
+        {
+          "name": "dried mint",
+          "ingredient": "Mint",
+          "quantity": "1",
+          "unit": "tsp"
+        },
+        {
+          "name": "sugar",
+          "ingredient": "Sugar",
+          "quantity": "1",
+          "unit": "tsp"
+        },
+        {
+          "name": "salt",
+          "ingredient": "Salt",
+          "quantity": "1",
+          "unit": "tsp"
+        },
+        {
+          "name": "dill",
+          "ingredient": "Dill",
+          "quantity": "0.5",
+          "unit": "bunch",
+          "note": "chopped"
+        },
+        {
+          "name": "lemons",
+          "ingredient": "Lemon",
+          "quantity": "2"
+        },
+        {
+          "name": "hot water",
+          "ingredient": "Water",
+          "quantity": "600",
+          "unit": "ml"
+        }
       ],
       "steps": [
-        {"instruction": "Soak the vine leaves in hot water for 20 minutes, then rinse them well to take out the salt. Cut off the stems.", "duration_seconds": 1200},
-        {"instruction": "Cook the onions slowly in half of the olive oil until soft. Add the pine nuts and stir until they are golden.", "duration_seconds": 900},
-        {"instruction": "Add the rice, currants, allspice, cinnamon, mint, sugar and salt. Pour in 150 ml of the hot water and cook until it is gone. Stir in the dill and let it cool."},
-        {"instruction": "Lay a leaf with the shiny side down, put a teaspoon of rice near the stem, fold in the sides and roll it up like a thin cigar."},
-        {"instruction": "Line a wide pot with torn leaves. Pack in the rolls, seam down, in tight rows."},
-        {"instruction": "Add the juice of 1 lemon, the rest of the olive oil and the rest of the hot water. Put a plate on top."},
-        {"instruction": "Cover and simmer over low heat until the rice is soft and the water is gone.", "duration_seconds": 2400},
-        {"instruction": "Let the pot cool a little, then chill the rolls in the fridge within two hours. Serve cool with the other lemon in wedges.", "duration_seconds": 6000}
+        {
+          "instruction": "Soak the vine leaves in hot water for 20 minutes, then rinse them well to take out the salt. Cut off the stems.",
+          "duration_seconds": 1200
+        },
+        {
+          "instruction": "Cook the onions slowly in half of the olive oil until soft. Add the pine nuts and stir until they are golden.",
+          "duration_seconds": 900
+        },
+        {
+          "instruction": "Add the rice, currants, allspice, cinnamon, mint, sugar and salt. Pour in 150 ml of the hot water and cook until it is gone. Stir in the dill and let it cool."
+        },
+        {
+          "instruction": "Lay a leaf with the shiny side down, put a teaspoon of rice near the stem, fold in the sides and roll it up like a thin cigar."
+        },
+        {
+          "instruction": "Line a wide pot with torn leaves. Pack in the rolls, seam down, in tight rows."
+        },
+        {
+          "instruction": "Add the juice of 1 lemon, the rest of the olive oil and the rest of the hot water. Put a plate on top."
+        },
+        {
+          "instruction": "Cover and simmer over low heat until the rice is soft and the water is gone.",
+          "duration_seconds": 2400
+        },
+        {
+          "instruction": "Let the pot cool a little, then chill the rolls in the fridge within two hours. Serve cool with the other lemon in wedges.",
+          "duration_seconds": 6000
+        }
+      ],
+      "pictured": false
+    },
+    {
+      "title": "İskender kebap, meat over bread with yogurt and butter",
+      "wikipedia": "İskender kebap",
+      "description": "Thin slices of meat on pieces of flatbread, with tomato sauce, yogurt and a stream of sizzling butter. At home, half-frozen beef cut very thin and a very hot pan replace the spit.",
+      "servings": 4,
+      "prep_minutes": 40,
+      "cook_minutes": 25,
+      "total_minutes": 185,
+      "difficulty": "medium",
+      "course": "main",
+      "countries": [
+        "TR"
+      ],
+      "terms": [
+        {
+          "kind": "region",
+          "name": "Bursa",
+          "country": "TR"
+        },
+        {
+          "kind": "specialty",
+          "name": "Grill"
+        }
+      ],
+      "ingredients": [
+        {
+          "name": "beef sirloin or lamb leg",
+          "ingredient": "Beef",
+          "quantity": "700",
+          "unit": "g",
+          "note": "half frozen, sliced very thin across the grain",
+          "section": "For the meat"
+        },
+        {
+          "name": "onion",
+          "ingredient": "Onion",
+          "quantity": "1",
+          "note": "grated, juice only",
+          "section": "For the meat"
+        },
+        {
+          "name": "plain yogurt",
+          "ingredient": "Yogurt",
+          "quantity": "2",
+          "unit": "tbsp",
+          "section": "For the meat"
+        },
+        {
+          "name": "olive oil",
+          "ingredient": "Olive oil",
+          "quantity": "3",
+          "unit": "tbsp",
+          "section": "For the meat"
+        },
+        {
+          "name": "dried thyme",
+          "ingredient": "Thyme",
+          "quantity": "1",
+          "unit": "tsp",
+          "section": "For the meat"
+        },
+        {
+          "name": "black pepper",
+          "ingredient": "Black pepper",
+          "quantity": "0.5",
+          "unit": "tsp",
+          "section": "For the meat"
+        },
+        {
+          "name": "salt",
+          "ingredient": "Salt",
+          "quantity": "1.5",
+          "unit": "tsp",
+          "section": "For the meat"
+        },
+        {
+          "name": "butter",
+          "ingredient": "Butter",
+          "quantity": "100",
+          "unit": "g",
+          "section": "For the sauce"
+        },
+        {
+          "name": "tomato paste",
+          "ingredient": "Tomato",
+          "quantity": "2",
+          "unit": "tbsp",
+          "section": "For the sauce"
+        },
+        {
+          "name": "tomato passata",
+          "ingredient": "Tomato",
+          "quantity": "250",
+          "unit": "g",
+          "section": "For the sauce"
+        },
+        {
+          "name": "Turkish pide bread",
+          "ingredient": "Pita",
+          "quantity": "350",
+          "unit": "g",
+          "note": "or thick pita, in cubes",
+          "section": "To serve"
+        },
+        {
+          "name": "thick yogurt",
+          "ingredient": "Yogurt",
+          "quantity": "300",
+          "unit": "g",
+          "note": "at room temperature",
+          "section": "To serve"
+        },
+        {
+          "name": "long green peppers",
+          "ingredient": "Green pepper",
+          "quantity": "4",
+          "section": "To serve"
+        },
+        {
+          "name": "tomatoes",
+          "ingredient": "Tomato",
+          "quantity": "2",
+          "note": "in wedges",
+          "section": "To serve"
+        }
+      ],
+      "steps": [
+        {
+          "instruction": "Mix the beef with the onion juice, plain yogurt, 2 tablespoons of the olive oil, the thyme and black pepper. Cover and chill.",
+          "duration_seconds": 7200
+        },
+        {
+          "instruction": "Melt 30 g of the butter, fry the tomato paste in it for 1 minute, add the passata and a pinch of the salt and simmer to a smooth sauce. Keep it hot.",
+          "duration_seconds": 480
+        },
+        {
+          "instruction": "Toast the pide bread cubes in the oven at 200 °C until warm and just crisp at the edges, then spread them on 4 warm plates.",
+          "duration_seconds": 360
+        },
+        {
+          "instruction": "Char the green peppers and tomatoes in a very hot pan with the last spoon of olive oil. Set them aside.",
+          "duration_seconds": 240
+        },
+        {
+          "instruction": "Fry the meat in the same pan in small batches over the highest heat, until the edges are brown and no pink is left, at least 63 °C. Season with the rest of the salt.",
+          "duration_seconds": 480
+        },
+        {
+          "instruction": "Spoon some tomato sauce over the bread, lay the meat on top and add the rest of the sauce. Put the thick yogurt on one side with the peppers and tomatoes."
+        },
+        {
+          "instruction": "Heat the rest of the butter until it foams and smells of nuts. Pour it sizzling over the plates at the table."
+        }
+      ]
+    },
+    {
+      "title": "Adana kebabı, spicy ground lamb on skewers",
+      "wikipedia": "Adana kebabı",
+      "description": "Long flat skewers of lamb with red pepper and chili, grilled over strong heat. The fat holds it together and keeps it juicy, so do not use lean meat.",
+      "servings": 4,
+      "prep_minutes": 35,
+      "cook_minutes": 12,
+      "total_minutes": 110,
+      "difficulty": "medium",
+      "course": "main",
+      "countries": [
+        "TR"
+      ],
+      "terms": [
+        {
+          "kind": "region",
+          "name": "Adana",
+          "country": "TR"
+        },
+        {
+          "kind": "specialty",
+          "name": "Grill"
+        }
+      ],
+      "ingredients": [
+        {
+          "name": "ground lamb",
+          "ingredient": "Lamb",
+          "quantity": "800",
+          "unit": "g",
+          "note": "20 to 25 percent fat, very cold"
+        },
+        {
+          "name": "red bell pepper",
+          "ingredient": "Bell pepper",
+          "quantity": "1",
+          "note": "large"
+        },
+        {
+          "name": "pul biber",
+          "ingredient": "Chili",
+          "quantity": "1",
+          "unit": "tbsp",
+          "note": "Aleppo pepper, or 2 tsp paprika with 1 tsp chili flakes"
+        },
+        {
+          "name": "salt",
+          "ingredient": "Salt",
+          "quantity": "2",
+          "unit": "tsp"
+        },
+        {
+          "name": "red onion",
+          "ingredient": "Onion",
+          "quantity": "1",
+          "note": "sliced thin"
+        },
+        {
+          "name": "flat parsley",
+          "ingredient": "Parsley",
+          "quantity": "1",
+          "unit": "bunch",
+          "note": "small, chopped"
+        },
+        {
+          "name": "sumac",
+          "ingredient": "Sumac",
+          "quantity": "2",
+          "unit": "tsp"
+        },
+        {
+          "name": "tomatoes",
+          "ingredient": "Tomato",
+          "quantity": "4",
+          "note": "halved"
+        },
+        {
+          "name": "long green peppers",
+          "ingredient": "Green pepper",
+          "quantity": "4"
+        },
+        {
+          "name": "lavash",
+          "ingredient": "Lavash",
+          "quantity": "4"
+        }
+      ],
+      "steps": [
+        {
+          "instruction": "Chop the red bell pepper very fine, salt it lightly and squeeze it hard in a cloth until dry."
+        },
+        {
+          "instruction": "Knead the ground lamb with the red bell pepper, pul biber and salt until it is sticky and holds to your hand. Cover and chill.",
+          "duration_seconds": 3600
+        },
+        {
+          "instruction": "Wet your hands and press the meat around 8 wide flat metal skewers, in long strips 2 cm thick. Pinch dents along them with two fingers."
+        },
+        {
+          "instruction": "Heat a charcoal grill or the broiler to its strongest heat. Grill the skewers close to the heat and turn them often, until brown outside and 71 °C in the center.",
+          "duration_seconds": 600
+        },
+        {
+          "instruction": "Grill the tomatoes and green peppers beside them until black in spots. Press the lavash on the meat for a moment to catch the fat."
+        },
+        {
+          "instruction": "Mix the red onion with the parsley and sumac. Serve the kebabs on the lavash with the onion salad and the grilled vegetables."
+        }
+      ]
+    },
+    {
+      "title": "İnegöl köfte, plain grilled meatballs",
+      "wikipedia": "İnegöl meatballs",
+      "description": "Finger-shaped meatballs with only onion, salt and pepper, springy and juicy. The baking soda and a long rest in the cold give them their special bite.",
+      "servings": 4,
+      "prep_minutes": 25,
+      "cook_minutes": 12,
+      "total_minutes": 280,
+      "difficulty": "easy",
+      "course": "main",
+      "countries": [
+        "TR"
+      ],
+      "terms": [
+        {
+          "kind": "region",
+          "name": "Bursa",
+          "country": "TR"
+        },
+        {
+          "kind": "specialty",
+          "name": "Grill"
+        }
+      ],
+      "ingredients": [
+        {
+          "name": "ground beef",
+          "ingredient": "Beef",
+          "quantity": "450",
+          "unit": "g",
+          "note": "about 20 percent fat"
+        },
+        {
+          "name": "ground lamb",
+          "ingredient": "Lamb",
+          "quantity": "250",
+          "unit": "g"
+        },
+        {
+          "name": "onion",
+          "ingredient": "Onion",
+          "quantity": "1",
+          "note": "grated"
+        },
+        {
+          "name": "fine dry breadcrumbs",
+          "ingredient": "Breadcrumbs",
+          "quantity": "40",
+          "unit": "g"
+        },
+        {
+          "name": "baking soda",
+          "ingredient": "Baking soda",
+          "quantity": "1",
+          "unit": "tsp"
+        },
+        {
+          "name": "salt",
+          "ingredient": "Salt",
+          "quantity": "1.5",
+          "unit": "tsp"
+        },
+        {
+          "name": "black pepper",
+          "ingredient": "Black pepper",
+          "quantity": "0.5",
+          "unit": "tsp"
+        },
+        {
+          "name": "vegetable oil",
+          "ingredient": "Vegetable oil",
+          "quantity": "1",
+          "unit": "tbsp"
+        },
+        {
+          "name": "tomatoes",
+          "ingredient": "Tomato",
+          "quantity": "3",
+          "note": "halved"
+        },
+        {
+          "name": "long green peppers",
+          "ingredient": "Green pepper",
+          "quantity": "4"
+        }
+      ],
+      "steps": [
+        {
+          "instruction": "Squeeze the grated onion in a sieve and keep only the juice."
+        },
+        {
+          "instruction": "Knead the ground beef, ground lamb, onion juice, breadcrumbs, baking soda, salt and black pepper until the mixture is smooth and sticky.",
+          "duration_seconds": 480
+        },
+        {
+          "instruction": "Cover and chill for at least 4 hours, or overnight.",
+          "duration_seconds": 14400
+        },
+        {
+          "instruction": "Wet your hands and shape the meat into fingers 7 cm long and 2.5 cm thick."
+        },
+        {
+          "instruction": "Heat a grill or a heavy ridged pan and brush it with the vegetable oil. Grill the meatballs and turn them often, until brown on all sides and 71 °C in the center.",
+          "duration_seconds": 600
+        },
+        {
+          "instruction": "Grill the tomatoes and green peppers beside them until soft and charred, and serve with bread."
+        }
+      ]
+    },
+    {
+      "title": "Karnıyarık, eggplants stuffed with ground meat",
+      "wikipedia": "Karnıyarık",
+      "description": "Soft fried eggplants split open and filled with beef, tomato and pepper, then baked in a light tomato sauce. Rice pilaf goes beside them.",
+      "servings": 6,
+      "prep_minutes": 35,
+      "cook_minutes": 75,
+      "total_minutes": 140,
+      "difficulty": "medium",
+      "course": "main",
+      "countries": [
+        "TR"
+      ],
+      "terms": [],
+      "ingredients": [
+        {
+          "name": "eggplants",
+          "ingredient": "Eggplant",
+          "quantity": "6"
+        },
+        {
+          "name": "vegetable oil",
+          "ingredient": "Vegetable oil",
+          "quantity": "150",
+          "unit": "ml"
+        },
+        {
+          "name": "ground beef",
+          "ingredient": "Beef",
+          "quantity": "400",
+          "unit": "g"
+        },
+        {
+          "name": "onions",
+          "ingredient": "Onion",
+          "quantity": "2",
+          "note": "chopped"
+        },
+        {
+          "name": "garlic",
+          "ingredient": "Garlic",
+          "quantity": "3",
+          "unit": "clove",
+          "note": "chopped"
+        },
+        {
+          "name": "long green peppers",
+          "ingredient": "Green pepper",
+          "quantity": "3"
+        },
+        {
+          "name": "tomatoes",
+          "ingredient": "Tomato",
+          "quantity": "3",
+          "note": "2 chopped, 1 sliced"
+        },
+        {
+          "name": "tomato paste",
+          "ingredient": "Tomato",
+          "quantity": "2",
+          "unit": "tbsp"
+        },
+        {
+          "name": "flat parsley",
+          "ingredient": "Parsley",
+          "quantity": "4",
+          "unit": "tbsp",
+          "note": "chopped"
+        },
+        {
+          "name": "salt",
+          "ingredient": "Salt",
+          "quantity": "2",
+          "unit": "tsp"
+        },
+        {
+          "name": "black pepper",
+          "ingredient": "Black pepper",
+          "quantity": "0.5",
+          "unit": "tsp"
+        }
+      ],
+      "steps": [
+        {
+          "instruction": "Peel the eggplants in stripes, leave the stems on and put them in water with half the salt. Then drain and dry them very well.",
+          "duration_seconds": 1800
+        },
+        {
+          "instruction": "Heat the vegetable oil in a wide pan and fry the eggplants on all sides until they are brown and give when pressed. Drain them on paper.",
+          "duration_seconds": 1080
+        },
+        {
+          "instruction": "Pour off all but 2 tablespoons of the oil. Cook the onions until soft, then brown the ground beef until it is crumbly and has reached 71 °C in the center.",
+          "duration_seconds": 600
+        },
+        {
+          "instruction": "Add the garlic, the chopped green pepper, the chopped tomatoes and half the tomato paste. Cook until the juice is gone. Add the parsley, black pepper and the rest of the salt.",
+          "duration_seconds": 480
+        },
+        {
+          "instruction": "Heat the oven to 190 °C. Lay the eggplants in a dish, slit each one lengthwise without cutting through, and open it into a boat with a spoon."
+        },
+        {
+          "instruction": "Fill them with the meat. Top with the tomato slices and the halved peppers."
+        },
+        {
+          "instruction": "Mix the rest of the tomato paste with 300 ml of hot water and pour it around them. Bake until the tops are brown and the sauce bubbles.",
+          "duration_seconds": 2100
+        }
+      ]
+    },
+    {
+      "title": "Hünkârbeğendi, lamb stew on smoky eggplant purée",
+      "wikipedia": "Hünkârbeğendi",
+      "description": "Tender lamb in tomato sauce on a cream of charred eggplant, milk and cheese. Burn the eggplant skin without fear, because the smoke is the soul of the purée.",
+      "servings": 4,
+      "prep_minutes": 40,
+      "cook_minutes": 120,
+      "total_minutes": 160,
+      "difficulty": "medium",
+      "course": "main",
+      "countries": [
+        "TR"
+      ],
+      "terms": [
+        {
+          "kind": "specialty",
+          "name": "Stew"
+        }
+      ],
+      "ingredients": [
+        {
+          "name": "lamb shoulder",
+          "ingredient": "Lamb",
+          "quantity": "800",
+          "unit": "g",
+          "note": "boneless, in cubes of 3 cm",
+          "section": "For the lamb"
+        },
+        {
+          "name": "butter",
+          "ingredient": "Butter",
+          "quantity": "30",
+          "unit": "g",
+          "section": "For the lamb"
+        },
+        {
+          "name": "onion",
+          "ingredient": "Onion",
+          "quantity": "1",
+          "note": "chopped",
+          "section": "For the lamb"
+        },
+        {
+          "name": "garlic",
+          "ingredient": "Garlic",
+          "quantity": "2",
+          "unit": "clove",
+          "note": "chopped",
+          "section": "For the lamb"
+        },
+        {
+          "name": "tomato paste",
+          "ingredient": "Tomato",
+          "quantity": "1",
+          "unit": "tbsp",
+          "section": "For the lamb"
+        },
+        {
+          "name": "canned tomatoes",
+          "ingredient": "Tomato",
+          "quantity": "300",
+          "unit": "g",
+          "note": "crushed",
+          "section": "For the lamb"
+        },
+        {
+          "name": "dried thyme",
+          "ingredient": "Thyme",
+          "quantity": "1",
+          "unit": "tsp",
+          "section": "For the lamb"
+        },
+        {
+          "name": "salt",
+          "ingredient": "Salt",
+          "text": "Salt, to taste",
+          "section": "For the lamb"
+        },
+        {
+          "name": "black pepper",
+          "ingredient": "Black pepper",
+          "text": "Black pepper, to taste",
+          "section": "For the lamb"
+        },
+        {
+          "name": "eggplants",
+          "ingredient": "Eggplant",
+          "quantity": "4",
+          "section": "For the purée"
+        },
+        {
+          "name": "lemon juice",
+          "ingredient": "Lemon",
+          "quantity": "1",
+          "unit": "tbsp",
+          "section": "For the purée"
+        },
+        {
+          "name": "butter for the purée",
+          "ingredient": "Butter",
+          "quantity": "50",
+          "unit": "g",
+          "section": "For the purée"
+        },
+        {
+          "name": "flour",
+          "ingredient": "Flour",
+          "quantity": "40",
+          "unit": "g",
+          "section": "For the purée"
+        },
+        {
+          "name": "whole milk",
+          "ingredient": "Milk",
+          "quantity": "400",
+          "unit": "ml",
+          "note": "warm",
+          "section": "For the purée"
+        },
+        {
+          "name": "kaşar cheese",
+          "ingredient": "Cheese",
+          "quantity": "80",
+          "unit": "g",
+          "note": "grated, or mild Gruyère",
+          "section": "For the purée"
+        },
+        {
+          "name": "nutmeg",
+          "ingredient": "Nutmeg",
+          "quantity": "0.25",
+          "unit": "tsp",
+          "note": "grated",
+          "section": "For the purée"
+        }
+      ],
+      "steps": [
+        {
+          "instruction": "Brown the lamb in the butter in a heavy pot until its juice has boiled away. Add the onion and garlic and cook until soft.",
+          "duration_seconds": 900
+        },
+        {
+          "instruction": "Stir in the tomato paste, tomatoes, thyme, salt, black pepper and 300 ml of hot water. Cover and simmer until the lamb is very tender.",
+          "duration_seconds": 5400
+        },
+        {
+          "instruction": "Meanwhile prick the eggplants and char them over a gas flame or under the broiler, and turn them until the skin is black and the inside is soft.",
+          "duration_seconds": 1500
+        },
+        {
+          "instruction": "Let them cool a little, peel them, drain the flesh in a sieve and chop it fine with the lemon juice."
+        },
+        {
+          "instruction": "Melt the butter for the purée, stir in the flour and cook for 2 minutes. Whisk in the milk and simmer until thick.",
+          "duration_seconds": 300
+        },
+        {
+          "instruction": "Beat in the eggplant, then the kaşar cheese, the nutmeg and some salt, until the purée is smooth and hot."
+        },
+        {
+          "instruction": "Spread the purée on a warm plate and spoon the lamb and its sauce into the middle."
+        }
+      ]
+    },
+    {
+      "title": "Balık ekmek, grilled mackerel sandwich",
+      "wikipedia": "Balık ekmek",
+      "description": "The sandwich sold by the water in Istanbul: hot mackerel, raw onion, lettuce and lemon in crusty bread. Pull out the small bones first and eat it at once.",
+      "servings": 4,
+      "prep_minutes": 15,
+      "cook_minutes": 10,
+      "total_minutes": 25,
+      "difficulty": "easy",
+      "course": "main",
+      "countries": [
+        "TR"
+      ],
+      "terms": [
+        {
+          "kind": "region",
+          "name": "Istanbul",
+          "country": "TR"
+        }
+      ],
+      "ingredients": [
+        {
+          "name": "mackerel fillets",
+          "ingredient": "Mackerel",
+          "quantity": "4"
+        },
+        {
+          "name": "olive oil",
+          "ingredient": "Olive oil",
+          "quantity": "2",
+          "unit": "tbsp"
+        },
+        {
+          "name": "salt",
+          "ingredient": "Salt",
+          "quantity": "1",
+          "unit": "tsp"
+        },
+        {
+          "name": "pul biber",
+          "ingredient": "Chili",
+          "quantity": "1",
+          "unit": "tsp",
+          "note": "or mild chili flakes"
+        },
+        {
+          "name": "red onion",
+          "ingredient": "Onion",
+          "quantity": "1",
+          "note": "sliced thin"
+        },
+        {
+          "name": "sumac",
+          "ingredient": "Sumac",
+          "quantity": "1",
+          "unit": "tsp"
+        },
+        {
+          "name": "half baguettes",
+          "ingredient": "Bread",
+          "quantity": "4"
+        },
+        {
+          "name": "lettuce leaves",
+          "ingredient": "Lettuce",
+          "quantity": "8"
+        },
+        {
+          "name": "tomatoes",
+          "ingredient": "Tomato",
+          "quantity": "2",
+          "note": "sliced"
+        },
+        {
+          "name": "lemon",
+          "ingredient": "Lemon",
+          "quantity": "1",
+          "note": "in halves"
+        }
+      ],
+      "steps": [
+        {
+          "instruction": "Rub the red onion with the sumac and a pinch of the salt."
+        },
+        {
+          "instruction": "Pat the mackerel dry. Brush it with the olive oil and season with the rest of the salt and the pul biber."
+        },
+        {
+          "instruction": "Heat a grill or a heavy pan until very hot. Cook the fillets skin side down until the skin is crisp.",
+          "duration_seconds": 300
+        },
+        {
+          "instruction": "Turn them and cook until the flesh flakes and reaches 63 °C.",
+          "duration_seconds": 120
+        },
+        {
+          "instruction": "Open the baguettes and toast the cut sides in the same pan for a minute."
+        },
+        {
+          "instruction": "Fill them with the lettuce, tomatoes, fish and onion. Squeeze the lemon generously over the fish and serve."
+        }
+      ]
+    },
+    {
+      "title": "İmam bayıldı, eggplant in olive oil with onions and tomato",
+      "wikipedia": "İmam bayıldı",
+      "description": "Whole eggplants filled with sweet onions, garlic and tomato and cooked in olive oil until they collapse. Serve it just warm or cold, never hot.",
+      "servings": 4,
+      "prep_minutes": 30,
+      "cook_minutes": 75,
+      "total_minutes": 165,
+      "difficulty": "medium",
+      "course": "starter",
+      "countries": [
+        "TR"
+      ],
+      "terms": [],
+      "ingredients": [
+        {
+          "name": "eggplants",
+          "ingredient": "Eggplant",
+          "quantity": "4"
+        },
+        {
+          "name": "olive oil",
+          "ingredient": "Olive oil",
+          "quantity": "130",
+          "unit": "ml"
+        },
+        {
+          "name": "onions",
+          "ingredient": "Onion",
+          "quantity": "3",
+          "note": "halved and sliced thin"
+        },
+        {
+          "name": "garlic",
+          "ingredient": "Garlic",
+          "quantity": "6",
+          "unit": "clove",
+          "note": "sliced"
+        },
+        {
+          "name": "tomatoes",
+          "ingredient": "Tomato",
+          "quantity": "3",
+          "note": "peeled and chopped"
+        },
+        {
+          "name": "flat parsley",
+          "ingredient": "Parsley",
+          "quantity": "1",
+          "unit": "bunch",
+          "note": "small, chopped"
+        },
+        {
+          "name": "sugar",
+          "ingredient": "Sugar",
+          "quantity": "1.5",
+          "unit": "tsp"
+        },
+        {
+          "name": "salt",
+          "ingredient": "Salt",
+          "quantity": "2",
+          "unit": "tsp"
+        },
+        {
+          "name": "lemon juice",
+          "ingredient": "Lemon",
+          "quantity": "1",
+          "unit": "tbsp"
+        }
+      ],
+      "steps": [
+        {
+          "instruction": "Peel the eggplants in stripes and cut a deep slit along each one, without reaching the ends. Rub them with half the salt, wait, then rinse and dry them.",
+          "duration_seconds": 1200
+        },
+        {
+          "instruction": "Brown the eggplants on all sides in 60 ml of the olive oil in a wide pan. Set them side by side in an oven dish.",
+          "duration_seconds": 600
+        },
+        {
+          "instruction": "Cook the onions gently in the same pan with 2 more tablespoons of the oil until very soft but not brown. Add the garlic for the last 2 minutes.",
+          "duration_seconds": 900
+        },
+        {
+          "instruction": "Stir in the tomatoes, sugar and the rest of the salt and cook for 5 minutes. Add the parsley off the heat.",
+          "duration_seconds": 300
+        },
+        {
+          "instruction": "Heat the oven to 180 °C. Open the slits and press in as much filling as they hold."
+        },
+        {
+          "instruction": "Pour the lemon juice, the rest of the olive oil and 150 ml of hot water around the eggplants. Cover with foil and bake until they are soft from end to end.",
+          "duration_seconds": 2700
+        },
+        {
+          "instruction": "Let them cool in their oil to just warm, then serve.",
+          "duration_seconds": 1800
+        }
+      ]
+    },
+    {
+      "title": "Mercimek köftesi, red lentil and bulgur rolls",
+      "wikipedia": "Mercimek köftesi",
+      "description": "Soft little rolls of red lentils and fine bulgur with herbs and pepper paste, eaten cold in a lettuce leaf with lemon. The hot lentils cook the bulgur, so no second pot is needed.",
+      "servings": 6,
+      "prep_minutes": 35,
+      "cook_minutes": 30,
+      "total_minutes": 95,
+      "difficulty": "easy",
+      "course": "starter",
+      "countries": [
+        "TR"
+      ],
+      "terms": [],
+      "ingredients": [
+        {
+          "name": "red lentils",
+          "ingredient": "Lentils",
+          "quantity": "200",
+          "unit": "g",
+          "note": "rinsed"
+        },
+        {
+          "name": "fine bulgur",
+          "ingredient": "Bulgur",
+          "quantity": "180",
+          "unit": "g",
+          "note": "the finest kind"
+        },
+        {
+          "name": "olive oil",
+          "ingredient": "Olive oil",
+          "quantity": "80",
+          "unit": "ml"
+        },
+        {
+          "name": "onion",
+          "ingredient": "Onion",
+          "quantity": "1",
+          "note": "chopped very fine"
+        },
+        {
+          "name": "tomato paste",
+          "ingredient": "Tomato",
+          "quantity": "1",
+          "unit": "tbsp"
+        },
+        {
+          "name": "red pepper paste",
+          "ingredient": "Pepper paste",
+          "quantity": "1",
+          "unit": "tbsp",
+          "note": "biber salçası, or tomato paste with 1 tsp paprika"
+        },
+        {
+          "name": "ground cumin",
+          "ingredient": "Cumin",
+          "quantity": "1.5",
+          "unit": "tsp"
+        },
+        {
+          "name": "salt",
+          "ingredient": "Salt",
+          "quantity": "1.5",
+          "unit": "tsp"
+        },
+        {
+          "name": "scallions",
+          "ingredient": "Scallion",
+          "quantity": "5",
+          "note": "sliced thin"
+        },
+        {
+          "name": "flat parsley",
+          "ingredient": "Parsley",
+          "quantity": "1",
+          "unit": "bunch",
+          "note": "chopped"
+        },
+        {
+          "name": "lemons",
+          "ingredient": "Lemon",
+          "quantity": "2",
+          "note": "juice of 1, 1 in wedges"
+        },
+        {
+          "name": "lettuce",
+          "ingredient": "Lettuce",
+          "quantity": "1",
+          "note": "small head, leaves apart"
+        }
+      ],
+      "steps": [
+        {
+          "instruction": "Boil the red lentils in 700 ml of water and skim the foam. Simmer until they fall apart and are still wet like a thick soup.",
+          "duration_seconds": 1200
+        },
+        {
+          "instruction": "Take the pot off the heat, stir in the bulgur and salt, cover and let the grains swell until soft.",
+          "duration_seconds": 1500
+        },
+        {
+          "instruction": "Meanwhile cook the onion in the olive oil until golden. Stir in the tomato paste, red pepper paste and cumin for 2 minutes.",
+          "duration_seconds": 480
+        },
+        {
+          "instruction": "Mix the onion and all its oil into the lentils. Let the mixture cool until you can touch it, then knead it for 3 minutes. If it is dry, add a spoon of hot water."
+        },
+        {
+          "instruction": "Knead in the scallions, parsley and lemon juice. Taste for salt."
+        },
+        {
+          "instruction": "Wet your hands, take pieces the size of a walnut and squeeze them into small rolls that show your fingers."
+        },
+        {
+          "instruction": "Serve cool on the lettuce leaves with the lemon wedges. Keep them in the fridge."
+        }
+      ]
+    },
+    {
+      "title": "Çılbır, poached eggs on garlic yogurt",
+      "wikipedia": "Çılbır",
+      "description": "Poached eggs on cool garlic yogurt with hot red butter running over the top. Take the yogurt out of the fridge early, so that it does not chill the eggs.",
+      "servings": 2,
+      "prep_minutes": 10,
+      "cook_minutes": 10,
+      "total_minutes": 30,
+      "difficulty": "easy",
+      "course": "breakfast",
+      "countries": [
+        "TR"
+      ],
+      "terms": [],
+      "ingredients": [
+        {
+          "name": "thick plain yogurt",
+          "ingredient": "Yogurt",
+          "quantity": "300",
+          "unit": "g"
+        },
+        {
+          "name": "garlic",
+          "ingredient": "Garlic",
+          "quantity": "1",
+          "unit": "clove",
+          "note": "small, grated"
+        },
+        {
+          "name": "salt",
+          "ingredient": "Salt",
+          "quantity": "0.5",
+          "unit": "tsp"
+        },
+        {
+          "name": "white vinegar",
+          "ingredient": "Vinegar",
+          "quantity": "2",
+          "unit": "tbsp"
+        },
+        {
+          "name": "eggs",
+          "ingredient": "Egg",
+          "quantity": "4"
+        },
+        {
+          "name": "butter",
+          "ingredient": "Butter",
+          "quantity": "40",
+          "unit": "g"
+        },
+        {
+          "name": "olive oil",
+          "ingredient": "Olive oil",
+          "quantity": "1",
+          "unit": "tbsp"
+        },
+        {
+          "name": "pul biber",
+          "ingredient": "Chili",
+          "quantity": "1.5",
+          "unit": "tsp",
+          "note": "Aleppo pepper, or paprika with a pinch of chili"
+        },
+        {
+          "name": "dill",
+          "ingredient": "Dill",
+          "quantity": "1",
+          "unit": "tbsp",
+          "note": "chopped"
+        },
+        {
+          "name": "crusty bread",
+          "ingredient": "Bread",
+          "quantity": "4",
+          "unit": "slice",
+          "note": "toasted"
+        }
+      ],
+      "steps": [
+        {
+          "instruction": "Beat the yogurt with the garlic and salt until smooth. Spread it in two shallow bowls and leave it at room temperature.",
+          "duration_seconds": 1200
+        },
+        {
+          "instruction": "Bring a wide pan of water with the vinegar to a bare simmer."
+        },
+        {
+          "instruction": "Break each egg into a cup and slide it into the water. Cook until the whites are set, or longer if you want firm yolks. Lift the eggs out and drain them on paper.",
+          "duration_seconds": 240
+        },
+        {
+          "instruction": "Melt the butter with the olive oil until it foams. Take it off the heat and stir in the pul biber: it must turn red, not brown."
+        },
+        {
+          "instruction": "Set two eggs on the yogurt in each bowl, pour the red butter over them, scatter the dill and serve with the crusty bread."
+        }
+      ]
+    },
+    {
+      "title": "Kuru fasulye, white beans in tomato and pepper sauce",
+      "wikipedia": "Kuru fasulye",
+      "description": "The bean stew of every Turkish home and canteen, thick with tomato and pepper paste and always served with rice pilaf and pickles. Long, slow cooking makes the sauce creamy.",
+      "servings": 6,
+      "prep_minutes": 15,
+      "cook_minutes": 110,
+      "total_minutes": 845,
+      "difficulty": "easy",
+      "course": "main",
+      "countries": [
+        "TR"
+      ],
+      "terms": [
+        {
+          "kind": "specialty",
+          "name": "Stew"
+        }
+      ],
+      "ingredients": [
+        {
+          "name": "dried white beans",
+          "ingredient": "White beans",
+          "quantity": "500",
+          "unit": "g"
+        },
+        {
+          "name": "olive oil",
+          "ingredient": "Olive oil",
+          "quantity": "80",
+          "unit": "ml"
+        },
+        {
+          "name": "onions",
+          "ingredient": "Onion",
+          "quantity": "2",
+          "note": "chopped fine"
+        },
+        {
+          "name": "garlic",
+          "ingredient": "Garlic",
+          "quantity": "2",
+          "unit": "clove",
+          "note": "chopped"
+        },
+        {
+          "name": "long green peppers",
+          "ingredient": "Green pepper",
+          "quantity": "2"
+        },
+        {
+          "name": "tomato paste",
+          "ingredient": "Tomato",
+          "quantity": "2",
+          "unit": "tbsp"
+        },
+        {
+          "name": "red pepper paste",
+          "ingredient": "Pepper paste",
+          "quantity": "1",
+          "unit": "tbsp",
+          "note": "biber salçası, or 2 tsp paprika"
+        },
+        {
+          "name": "tomato",
+          "ingredient": "Tomato",
+          "quantity": "1",
+          "note": "grated"
+        },
+        {
+          "name": "dried red chili",
+          "ingredient": "Chili",
+          "quantity": "2"
+        },
+        {
+          "name": "salt",
+          "ingredient": "Salt",
+          "quantity": "2",
+          "unit": "tsp"
+        },
+        {
+          "name": "black pepper",
+          "ingredient": "Black pepper",
+          "quantity": "0.5",
+          "unit": "tsp"
+        }
+      ],
+      "steps": [
+        {
+          "instruction": "Soak the beans in plenty of cold water overnight. Drain and rinse them.",
+          "duration_seconds": 43200
+        },
+        {
+          "instruction": "Cover them with fresh water and boil hard for 10 minutes. Lower the heat and simmer until half soft, then drain.",
+          "duration_seconds": 2100
+        },
+        {
+          "instruction": "Cook the onions in the olive oil in a heavy pot until golden. Add the garlic and green peppers for 3 minutes.",
+          "duration_seconds": 600
+        },
+        {
+          "instruction": "Stir in the tomato paste and red pepper paste and fry them for 2 minutes. Add the grated tomato and cook until the oil turns red."
+        },
+        {
+          "instruction": "Add the beans, chilies, black pepper and 1.3 liters of hot water. Cover and simmer on low heat until the beans are creamy and the sauce is thick.",
+          "duration_seconds": 3600
+        },
+        {
+          "instruction": "Stir in the salt and simmer for 5 more minutes. Let the pot stand for 10 minutes before you serve it.",
+          "duration_seconds": 300
+        }
+      ]
+    },
+    {
+      "title": "Simit, sesame bread rings",
+      "wikipedia": "Simit",
+      "description": "Crisp rings with a chewy heart under a thick coat of toasted sesame, sold on every street corner. The dip in molasses gives the brown color and the light sweetness.",
+      "servings": 8,
+      "prep_minutes": 40,
+      "cook_minutes": 20,
+      "total_minutes": 135,
+      "difficulty": "medium",
+      "course": "bread",
+      "countries": [
+        "TR"
+      ],
+      "terms": [
+        {
+          "kind": "specialty",
+          "name": "Bread"
+        }
+      ],
+      "ingredients": [
+        {
+          "name": "bread flour",
+          "ingredient": "Flour",
+          "quantity": "500",
+          "unit": "g"
+        },
+        {
+          "name": "lukewarm water",
+          "ingredient": "Water",
+          "quantity": "300",
+          "unit": "ml"
+        },
+        {
+          "name": "dried yeast",
+          "ingredient": "Yeast",
+          "quantity": "7",
+          "unit": "g"
+        },
+        {
+          "name": "sugar",
+          "ingredient": "Sugar",
+          "quantity": "1",
+          "unit": "tbsp"
+        },
+        {
+          "name": "salt",
+          "ingredient": "Salt",
+          "quantity": "1.5",
+          "unit": "tsp"
+        },
+        {
+          "name": "vegetable oil",
+          "ingredient": "Vegetable oil",
+          "quantity": "2",
+          "unit": "tbsp"
+        },
+        {
+          "name": "sesame seeds",
+          "ingredient": "Sesame seeds",
+          "quantity": "200",
+          "unit": "g"
+        },
+        {
+          "name": "grape molasses",
+          "ingredient": "Molasses",
+          "quantity": "80",
+          "unit": "ml",
+          "note": "pekmez, or 60 ml of regular molasses"
+        }
+      ],
+      "steps": [
+        {
+          "instruction": "Stir the yeast and sugar into the water. Add the flour, vegetable oil and salt and knead to a firm, smooth dough.",
+          "duration_seconds": 600
+        },
+        {
+          "instruction": "Cover and let the dough rise until doubled.",
+          "duration_seconds": 3600
+        },
+        {
+          "instruction": "Toast the sesame seeds in a dry pan until golden and put them on a wide plate. Mix the grape molasses with 100 ml of water in a deep plate.",
+          "duration_seconds": 300
+        },
+        {
+          "instruction": "Cut the dough into 16 pieces and roll each into a rope of 40 cm. Twist two ropes together and join the ends to make a ring. Make 8 rings."
+        },
+        {
+          "instruction": "Dip each ring in the molasses water, let it drip, then press it into the sesame on all sides. Lay the rings on trays with baking paper."
+        },
+        {
+          "instruction": "Heat the oven to 220 °C while the rings rest.",
+          "duration_seconds": 900
+        },
+        {
+          "instruction": "Bake until deep brown. Eat them the same day, with cheese and tea.",
+          "duration_seconds": 1080
+        }
+      ]
+    },
+    {
+      "title": "Lahmacun, thin flatbread with spiced lamb",
+      "wikipedia": "Lahmacun",
+      "description": "Paper-thin dough with a film of lamb, tomato and pepper, baked in minutes. Squeeze lemon over it, add parsley and roll it up.",
+      "servings": 4,
+      "prep_minutes": 50,
+      "cook_minutes": 30,
+      "total_minutes": 140,
+      "difficulty": "medium",
+      "course": "main",
+      "countries": [
+        "TR",
+        "LB",
+        "SY",
+        "AM"
+      ],
+      "terms": [
+        {
+          "kind": "specialty",
+          "name": "Bread"
+        }
+      ],
+      "ingredients": [
+        {
+          "name": "flour",
+          "ingredient": "Flour",
+          "quantity": "500",
+          "unit": "g",
+          "section": "For the dough"
+        },
+        {
+          "name": "lukewarm water",
+          "ingredient": "Water",
+          "quantity": "310",
+          "unit": "ml",
+          "section": "For the dough"
+        },
+        {
+          "name": "dried yeast",
+          "ingredient": "Yeast",
+          "quantity": "4",
+          "unit": "g",
+          "section": "For the dough"
+        },
+        {
+          "name": "salt",
+          "ingredient": "Salt",
+          "quantity": "1.5",
+          "unit": "tsp",
+          "section": "For the dough"
+        },
+        {
+          "name": "ground lamb",
+          "ingredient": "Lamb",
+          "quantity": "350",
+          "unit": "g",
+          "note": "or beef, not too lean",
+          "section": "For the topping"
+        },
+        {
+          "name": "onion",
+          "ingredient": "Onion",
+          "quantity": "1",
+          "note": "in quarters",
+          "section": "For the topping"
+        },
+        {
+          "name": "red bell pepper",
+          "ingredient": "Bell pepper",
+          "quantity": "1",
+          "section": "For the topping"
+        },
+        {
+          "name": "tomatoes",
+          "ingredient": "Tomato",
+          "quantity": "2",
+          "note": "seeds removed",
+          "section": "For the topping"
+        },
+        {
+          "name": "garlic",
+          "ingredient": "Garlic",
+          "quantity": "3",
+          "unit": "clove",
+          "section": "For the topping"
+        },
+        {
+          "name": "flat parsley",
+          "ingredient": "Parsley",
+          "quantity": "1",
+          "unit": "bunch",
+          "note": "half for the topping, half to serve",
+          "section": "For the topping"
+        },
+        {
+          "name": "tomato paste",
+          "ingredient": "Tomato",
+          "quantity": "1",
+          "unit": "tbsp",
+          "section": "For the topping"
+        },
+        {
+          "name": "red pepper paste",
+          "ingredient": "Pepper paste",
+          "quantity": "1",
+          "unit": "tbsp",
+          "note": "biber salçası, or 2 tsp paprika",
+          "section": "For the topping"
+        },
+        {
+          "name": "pul biber",
+          "ingredient": "Chili",
+          "quantity": "1",
+          "unit": "tsp",
+          "note": "or mild chili flakes",
+          "section": "For the topping"
+        },
+        {
+          "name": "ground cumin",
+          "ingredient": "Cumin",
+          "quantity": "1",
+          "unit": "tsp",
+          "section": "For the topping"
+        },
+        {
+          "name": "salt for the topping",
+          "ingredient": "Salt",
+          "quantity": "1.5",
+          "unit": "tsp",
+          "section": "For the topping"
+        },
+        {
+          "name": "lemons",
+          "ingredient": "Lemon",
+          "quantity": "2",
+          "note": "in wedges",
+          "section": "To serve"
+        }
+      ],
+      "steps": [
+        {
+          "instruction": "Mix the flour, water, yeast and salt and knead to a soft, smooth dough. Cover and let it rise.",
+          "duration_seconds": 3600
+        },
+        {
+          "instruction": "Chop the onion, red bell pepper, tomatoes, garlic and half the parsley very fine in a food processor. Squeeze out the extra juice in a sieve."
+        },
+        {
+          "instruction": "Knead the vegetables with the ground lamb, tomato paste, red pepper paste, pul biber, cumin and the salt for the topping to a soft paste."
+        },
+        {
+          "instruction": "Heat the oven to 250 °C with a heavy tray or a stone inside.",
+          "duration_seconds": 1800
+        },
+        {
+          "instruction": "Cut the dough into 8 balls and roll each one out on a floured table to a circle of 24 cm, as thin as you can."
+        },
+        {
+          "instruction": "Spread a thin layer of topping up to the edge and press it down with your fingers."
+        },
+        {
+          "instruction": "Bake one or two at a time on the hot tray, until the edge has brown spots and the meat is cooked, at least 71 °C in the center.",
+          "duration_seconds": 360
+        },
+        {
+          "instruction": "Stack them under a cloth to keep them soft. Serve with the lemon wedges and the rest of the parsley inside."
+        }
+      ]
+    },
+    {
+      "title": "Kıymalı pide, boat-shaped bread with ground meat",
+      "wikipedia": "İçli pide",
+      "description": "A long bread boat with a filling of beef, tomato and green pepper, brushed with butter as it leaves the oven. The dough must be soft and the oven as hot as it goes.",
+      "servings": 4,
+      "prep_minutes": 40,
+      "cook_minutes": 30,
+      "total_minutes": 145,
+      "difficulty": "medium",
+      "course": "main",
+      "countries": [
+        "TR"
+      ],
+      "terms": [
+        {
+          "kind": "specialty",
+          "name": "Bread"
+        }
+      ],
+      "ingredients": [
+        {
+          "name": "flour",
+          "ingredient": "Flour",
+          "quantity": "500",
+          "unit": "g",
+          "section": "For the dough"
+        },
+        {
+          "name": "lukewarm water",
+          "ingredient": "Water",
+          "quantity": "310",
+          "unit": "ml",
+          "section": "For the dough"
+        },
+        {
+          "name": "dried yeast",
+          "ingredient": "Yeast",
+          "quantity": "7",
+          "unit": "g",
+          "section": "For the dough"
+        },
+        {
+          "name": "sugar",
+          "ingredient": "Sugar",
+          "quantity": "1",
+          "unit": "tsp",
+          "section": "For the dough"
+        },
+        {
+          "name": "salt",
+          "ingredient": "Salt",
+          "quantity": "1.5",
+          "unit": "tsp",
+          "section": "For the dough"
+        },
+        {
+          "name": "olive oil",
+          "ingredient": "Olive oil",
+          "quantity": "2",
+          "unit": "tbsp",
+          "section": "For the dough"
+        },
+        {
+          "name": "ground beef",
+          "ingredient": "Beef",
+          "quantity": "400",
+          "unit": "g",
+          "section": "For the filling"
+        },
+        {
+          "name": "onion",
+          "ingredient": "Onion",
+          "quantity": "1",
+          "note": "chopped very fine",
+          "section": "For the filling"
+        },
+        {
+          "name": "tomatoes",
+          "ingredient": "Tomato",
+          "quantity": "2",
+          "note": "seeds removed, chopped fine",
+          "section": "For the filling"
+        },
+        {
+          "name": "long green peppers",
+          "ingredient": "Green pepper",
+          "quantity": "2",
+          "section": "For the filling"
+        },
+        {
+          "name": "flat parsley",
+          "ingredient": "Parsley",
+          "quantity": "4",
+          "unit": "tbsp",
+          "note": "chopped",
+          "section": "For the filling"
+        },
+        {
+          "name": "pul biber",
+          "ingredient": "Chili",
+          "quantity": "1",
+          "unit": "tsp",
+          "note": "or mild chili flakes",
+          "section": "For the filling"
+        },
+        {
+          "name": "salt for the filling",
+          "ingredient": "Salt",
+          "quantity": "1.5",
+          "unit": "tsp",
+          "section": "For the filling"
+        },
+        {
+          "name": "black pepper",
+          "ingredient": "Black pepper",
+          "quantity": "0.5",
+          "unit": "tsp",
+          "section": "For the filling"
+        },
+        {
+          "name": "egg",
+          "ingredient": "Egg",
+          "quantity": "1",
+          "note": "beaten",
+          "section": "To finish"
+        },
+        {
+          "name": "butter",
+          "ingredient": "Butter",
+          "quantity": "30",
+          "unit": "g",
+          "note": "melted",
+          "section": "To finish"
+        }
+      ],
+      "steps": [
+        {
+          "instruction": "Mix the flour, water, yeast, sugar, salt and olive oil and knead until soft and elastic. Cover and let the dough double.",
+          "duration_seconds": 4500
+        },
+        {
+          "instruction": "Mix the ground beef with the onion, tomatoes, green peppers, parsley, pul biber, the salt for the filling and the black pepper."
+        },
+        {
+          "instruction": "Heat the oven to 240 °C with a heavy tray inside."
+        },
+        {
+          "instruction": "Cut the dough into 4 balls and let them rest for 10 minutes. Roll each one to an oval of 35 by 15 cm on its own sheet of baking paper.",
+          "duration_seconds": 600
+        },
+        {
+          "instruction": "Spread the filling in a thin layer and leave 2 cm free all around. Fold the long sides over the edge of the filling and pinch the ends to points."
+        },
+        {
+          "instruction": "Brush the rim with the egg. Slide two boats at a time with their paper onto the hot tray."
+        },
+        {
+          "instruction": "Bake until the rim is golden and the filling is cooked, at least 71 °C in the center.",
+          "duration_seconds": 840
+        },
+        {
+          "instruction": "Brush the rims with the melted butter, cut the pides across into strips and serve."
+        }
+      ]
+    },
+    {
+      "title": "Sigara böreği, crisp cheese rolls",
+      "wikipedia": "Börek",
+      "pictured": false,
+      "description": "Thin pastry rolled like a cigar around white cheese and parsley and fried until it cracks. Roll them tight and close the ends, or the cheese runs into the oil.",
+      "servings": 6,
+      "prep_minutes": 30,
+      "cook_minutes": 20,
+      "total_minutes": 50,
+      "difficulty": "easy",
+      "course": "starter",
+      "countries": [
+        "TR"
+      ],
+      "terms": [
+        {
+          "kind": "specialty",
+          "name": "Pastry"
+        }
+      ],
+      "ingredients": [
+        {
+          "name": "feta",
+          "ingredient": "Feta",
+          "quantity": "300",
+          "unit": "g",
+          "note": "or Turkish white cheese"
+        },
+        {
+          "name": "egg",
+          "ingredient": "Egg",
+          "quantity": "1",
+          "note": "white and yolk apart"
+        },
+        {
+          "name": "flat parsley",
+          "ingredient": "Parsley",
+          "quantity": "5",
+          "unit": "tbsp",
+          "note": "chopped"
+        },
+        {
+          "name": "filo sheets",
+          "ingredient": "Filo",
+          "quantity": "10"
+        },
+        {
+          "name": "melted butter",
+          "ingredient": "Butter",
+          "quantity": "40",
+          "unit": "g"
+        },
+        {
+          "name": "vegetable oil",
+          "ingredient": "Vegetable oil",
+          "quantity": "400",
+          "unit": "ml",
+          "note": "for frying"
+        }
+      ],
+      "steps": [
+        {
+          "instruction": "Mash the feta with the egg yolk and the parsley. Taste it: most white cheese needs no salt."
+        },
+        {
+          "instruction": "Cut the filo sheets lengthwise into 2 strips each, about 15 cm wide. Keep them under a damp cloth."
+        },
+        {
+          "instruction": "Brush a strip lightly with the melted butter. Put a small spoon of cheese along the short end, fold in both sides over it and roll it up tightly to a thin cigar."
+        },
+        {
+          "instruction": "Seal the end with a little egg white. Make 20 rolls."
+        },
+        {
+          "instruction": "Heat the vegetable oil, 2 cm deep, to 175 °C. A crumb of pastry must sizzle at once."
+        },
+        {
+          "instruction": "Fry the rolls in batches and turn them, until golden all over.",
+          "duration_seconds": 180
+        },
+        {
+          "instruction": "Drain on kitchen paper and serve hot with tea."
+        }
+      ]
+    },
+    {
+      "title": "Düğün çorbası, wedding soup with lamb and lemon",
+      "wikipedia": "Düğün çorbası",
+      "description": "Lamb broth thickened with flour, egg yolk and lemon, with shreds of tender meat and a thread of red butter on top. Rich and sharp at once, it opens a feast.",
+      "servings": 6,
+      "prep_minutes": 20,
+      "cook_minutes": 135,
+      "total_minutes": 155,
+      "difficulty": "medium",
+      "course": "soup",
+      "countries": [
+        "TR"
+      ],
+      "terms": [
+        {
+          "kind": "specialty",
+          "name": "Soup"
+        }
+      ],
+      "ingredients": [
+        {
+          "name": "lamb neck or shank",
+          "ingredient": "Lamb",
+          "quantity": "900",
+          "unit": "g",
+          "note": "bone in"
+        },
+        {
+          "name": "onion",
+          "ingredient": "Onion",
+          "quantity": "1",
+          "note": "halved"
+        },
+        {
+          "name": "carrot",
+          "ingredient": "Carrot",
+          "quantity": "1",
+          "note": "in large pieces"
+        },
+        {
+          "name": "salt",
+          "ingredient": "Salt",
+          "quantity": "2",
+          "unit": "tsp"
+        },
+        {
+          "name": "butter",
+          "ingredient": "Butter",
+          "quantity": "90",
+          "unit": "g",
+          "note": "50 g for the soup, 40 g for the top"
+        },
+        {
+          "name": "flour",
+          "ingredient": "Flour",
+          "quantity": "50",
+          "unit": "g"
+        },
+        {
+          "name": "egg yolks",
+          "ingredient": "Egg",
+          "quantity": "2"
+        },
+        {
+          "name": "lemon juice",
+          "ingredient": "Lemon",
+          "quantity": "3",
+          "unit": "tbsp"
+        },
+        {
+          "name": "paprika",
+          "ingredient": "Paprika",
+          "quantity": "1.5",
+          "unit": "tsp"
+        },
+        {
+          "name": "pul biber",
+          "ingredient": "Chili",
+          "quantity": "0.5",
+          "unit": "tsp",
+          "note": "or mild chili flakes"
+        }
+      ],
+      "steps": [
+        {
+          "instruction": "Cover the lamb with 2.2 liters of cold water, bring to the boil and skim. Add the onion, carrot and salt and simmer gently until the meat leaves the bone.",
+          "duration_seconds": 6600
+        },
+        {
+          "instruction": "Lift out the lamb and pull it into fine shreds. Strain the broth and measure 1.6 liters. Add water if there is less."
+        },
+        {
+          "instruction": "Melt 50 g of the butter in a clean pot and stir the flour in it until it smells nutty but stays pale.",
+          "duration_seconds": 180
+        },
+        {
+          "instruction": "Whisk in the broth little by little and simmer until smooth. Add the lamb.",
+          "duration_seconds": 600
+        },
+        {
+          "instruction": "Beat the egg yolks with the lemon juice. Whisk in two ladles of hot soup, a little at a time, then stir this back into the pot."
+        },
+        {
+          "instruction": "Keep the soup on low heat until it steams and thickens slightly, at 71 °C or a little more. Do not let it boil.",
+          "duration_seconds": 180
+        },
+        {
+          "instruction": "Melt the last 40 g of butter with the paprika and pul biber until it foams, and pour it over each bowl."
+        }
+      ]
+    },
+    {
+      "title": "Fırın sütlaç, baked rice pudding",
+      "wikipedia": "Rice pudding",
+      "pictured": false,
+      "description": "Cold, creamy rice pudding with a skin burnt in brown spots under the broiler, and hazelnuts on top. Cook the rice until very soft before the sugar goes in, because sugar stops it from softening.",
+      "servings": 6,
+      "prep_minutes": 15,
+      "cook_minutes": 55,
+      "total_minutes": 250,
+      "difficulty": "easy",
+      "course": "dessert",
+      "countries": [
+        "TR"
+      ],
+      "terms": [
+        {
+          "kind": "specialty",
+          "name": "Dessert"
+        }
+      ],
+      "ingredients": [
+        {
+          "name": "short-grain rice",
+          "ingredient": "Rice",
+          "quantity": "100",
+          "unit": "g",
+          "note": "rinsed"
+        },
+        {
+          "name": "water",
+          "ingredient": "Water",
+          "quantity": "400",
+          "unit": "ml"
+        },
+        {
+          "name": "whole milk",
+          "ingredient": "Milk",
+          "quantity": "1",
+          "unit": "l"
+        },
+        {
+          "name": "sugar",
+          "ingredient": "Sugar",
+          "quantity": "130",
+          "unit": "g"
+        },
+        {
+          "name": "cornstarch",
+          "ingredient": "Cornstarch",
+          "quantity": "30",
+          "unit": "g"
+        },
+        {
+          "name": "egg yolk",
+          "ingredient": "Egg",
+          "quantity": "1"
+        },
+        {
+          "name": "vanilla extract",
+          "ingredient": "Vanilla",
+          "quantity": "1",
+          "unit": "tsp"
+        },
+        {
+          "name": "salt",
+          "ingredient": "Salt",
+          "text": "1 pinch of salt"
+        },
+        {
+          "name": "hazelnuts",
+          "ingredient": "Hazelnuts",
+          "quantity": "40",
+          "unit": "g",
+          "note": "toasted and chopped"
+        }
+      ],
+      "steps": [
+        {
+          "instruction": "Simmer the rice in the water over low heat until very soft and almost dry.",
+          "duration_seconds": 1200
+        },
+        {
+          "instruction": "Keep back a cup of the cold milk. Pour the rest onto the rice, bring it to a simmer and stir often.",
+          "duration_seconds": 720
+        },
+        {
+          "instruction": "Stir in the sugar and salt and cook until the sugar is gone.",
+          "duration_seconds": 180
+        },
+        {
+          "instruction": "Whisk the cornstarch and egg yolk into the cup of cold milk. Pour it into the pot in a thin stream and stir until the pudding boils softly and coats a spoon. Add the vanilla extract.",
+          "duration_seconds": 300
+        },
+        {
+          "instruction": "Fill 6 ovenproof bowls. Set them in a deep tray and pour cold water around them to half their height."
+        },
+        {
+          "instruction": "Slide the tray under a hot broiler until the tops have dark brown spots.",
+          "duration_seconds": 600
+        },
+        {
+          "instruction": "Let the bowls cool for 30 minutes, then chill them until cold. Serve with the hazelnuts.",
+          "duration_seconds": 9000
+        }
       ]
     }
   ]

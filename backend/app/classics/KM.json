@@ -11,6 +11,7 @@
       "cook_minutes": 25,
       "total_minutes": 45,
       "difficulty": "medium",
+      "course": "main",
       "countries": ["KM", "YT"],
       "terms": [{"kind": "specialty", "name": "Sauce"}],
       "ingredients": [
@@ -43,6 +44,7 @@
       "cook_minutes": 45,
       "total_minutes": 1505,
       "difficulty": "easy",
+      "course": "main",
       "countries": ["KM"],
       "terms": [{"kind": "specialty", "name": "Stew"}],
       "ingredients": [
@@ -77,6 +79,7 @@
       "cook_minutes": 40,
       "total_minutes": 150,
       "difficulty": "easy",
+      "course": "dessert",
       "countries": ["KM", "TZ"],
       "terms": [{"kind": "specialty", "name": "Dessert"}],
       "ingredients": [

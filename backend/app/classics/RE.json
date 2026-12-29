@@ -8,6 +8,7 @@
       "description": "Pork sausages cooked in a thick tomato sauce with ginger, turmeric, thyme and chile, always served with rice. Boiling the sausages first takes out extra salt and fat.",
       "servings": 4, "prep_minutes": 15, "cook_minutes": 55, "total_minutes": 70,
       "difficulty": "easy",
+      "course": "main",
       "countries": ["RE", "MU"],
       "terms": [{"kind": "specialty", "name": "Stew"}],
       "ingredients": [
@@ -38,6 +39,7 @@
       "description": "Tender chayote in a nutmeg white sauce under a crust of melted cheese. Drain the chayote very well, because it holds a lot of water.",
       "servings": 6, "prep_minutes": 25, "cook_minutes": 60, "total_minutes": 85,
       "difficulty": "easy",
+      "course": "side",
       "countries": ["RE"],
       "terms": [],
       "ingredients": [
@@ -69,6 +71,7 @@
       "description": "A dense, smooth cake of mashed sweet potato with butter, vanilla and rum, halfway between a cake and a flan. Pale sweet potatoes give the finest texture.",
       "servings": 8, "prep_minutes": 25, "cook_minutes": 85, "total_minutes": 230,
       "difficulty": "easy",
+      "course": "dessert",
       "countries": ["RE"],
       "terms": [{"kind": "specialty", "name": "Dessert"}],
       "ingredients": [

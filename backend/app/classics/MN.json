@@ -11,6 +11,7 @@
       "cook_minutes": 20,
       "total_minutes": 130,
       "difficulty": "medium",
+      "course": "main",
       "countries": ["MN"],
       "terms": [{"kind": "specialty", "name": "Dumpling"}],
       "ingredients": [
@@ -45,6 +46,7 @@
       "cook_minutes": 25,
       "total_minutes": 105,
       "difficulty": "medium",
+      "course": "main",
       "countries": ["MN"],
       "terms": [{"kind": "specialty", "name": "Pastry"}],
       "ingredients": [
@@ -76,6 +78,7 @@
       "cook_minutes": 40,
       "total_minutes": 110,
       "difficulty": "medium",
+      "course": "main",
       "countries": ["MN"],
       "terms": [{"kind": "specialty", "name": "Noodles"}],
       "ingredients": [
@@ -112,6 +115,7 @@
       "cook_minutes": 20,
       "total_minutes": 25,
       "difficulty": "easy",
+      "course": "drink",
       "countries": ["MN"],
       "terms": [],
       "ingredients": [

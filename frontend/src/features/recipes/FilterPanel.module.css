@@ -1,0 +1,84 @@
+.panel {
+  min-inline-size: 0;
+}
+
+.opener {
+  inline-size: 100%;
+}
+
+.groups,
+.closed {
+  display: grid;
+  gap: var(--space-4);
+}
+
+.groups {
+  margin-block-start: var(--space-4);
+}
+
+.group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+}
+
+.group h2 {
+  flex-basis: 100%;
+  margin: 0;
+  font-family: var(--font-body);
+  font-size: var(--text-body);
+  font-weight: 650;
+}
+
+.group button {
+  padding: var(--space-2) var(--space-3);
+  border-color: var(--color-control-border);
+  background: var(--color-surface);
+  color: var(--color-ink);
+  line-height: 1.25;
+  text-align: start;
+}
+
+.group small {
+  display: block;
+  color: var(--color-muted);
+  font-size: 0.875rem;
+}
+
+.group button[aria-pressed='true'] {
+  border-color: var(--color-ink);
+  background: var(--color-ink);
+  color: var(--color-background);
+}
+
+.group button[aria-pressed='true'] small {
+  color: inherit;
+}
+
+.ingredient {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-items: end;
+  gap: var(--space-2);
+}
+
+@media (max-width: 59.99rem) {
+  .closed {
+    display: none;
+  }
+}
+
+/* With room beside the results, the filters are always there. */
+@media (min-width: 60rem) {
+  .opener {
+    display: none;
+  }
+
+  .groups {
+    margin: 0;
+  }
+
+  .group:has(small) button {
+    inline-size: 100%;
+  }
+}

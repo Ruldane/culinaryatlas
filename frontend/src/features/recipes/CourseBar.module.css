@@ -1,0 +1,41 @@
+/* One line that slides under the finger: the tile that is cut shows that there are more. */
+.bar {
+  display: flex;
+  gap: var(--space-2);
+  margin-inline: calc(-1 * var(--page-gutter));
+  padding: var(--space-3) var(--page-gutter);
+  overflow-x: auto;
+  scroll-padding-inline: var(--page-gutter);
+  scrollbar-width: thin;
+}
+
+.bar button {
+  display: grid;
+  flex: 1 0 6.25rem;
+  align-content: start;
+  justify-items: center;
+  gap: var(--space-2);
+  max-inline-size: 9rem;
+  padding: var(--space-3) var(--space-2);
+  border-color: transparent;
+  background: var(--color-surface);
+  color: var(--color-ink);
+  font-size: var(--text-small);
+  font-weight: 650;
+  line-height: 1.2;
+}
+
+.bar svg {
+  inline-size: 2.75rem;
+  block-size: 2.75rem;
+  transition: transform 260ms var(--ease-serve);
+}
+
+.bar button:hover svg {
+  transform: rotate(-8deg) scale(1.12);
+}
+
+.bar button[aria-pressed='true'] {
+  border-color: var(--color-ink);
+  background: var(--color-warm);
+}

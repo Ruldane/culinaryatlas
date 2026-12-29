@@ -948,6 +948,60 @@
             }
           },
           {
+            "name": "min_time",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "type": "integer",
+                  "maximum": 100000,
+                  "exclusiveMinimum": 0
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "Min Time"
+            }
+          },
+          {
+            "name": "max_prep",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "type": "integer",
+                  "maximum": 100000,
+                  "exclusiveMinimum": 0
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "Max Prep"
+            }
+          },
+          {
+            "name": "max_ingredients",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "type": "integer",
+                  "maximum": 100000,
+                  "exclusiveMinimum": 0
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "Max Ingredients"
+            }
+          },
+          {
             "name": "difficulty",
             "in": "query",
             "required": false,
@@ -966,6 +1020,47 @@
                 }
               ],
               "title": "Difficulty"
+            }
+          },
+          {
+            "name": "course",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "enum": [
+                    "breakfast",
+                    "starter",
+                    "soup",
+                    "main",
+                    "side",
+                    "bread",
+                    "dessert",
+                    "sauce",
+                    "drink"
+                  ],
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "Course"
+            }
+          },
+          {
+            "name": "without_group",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "array",
+              "items": {
+                "$ref": "#/components/schemas/FoodGroup"
+              },
+              "maxItems": 18,
+              "default": [],
+              "title": "Without Group"
             }
           },
           {
@@ -1012,6 +1107,23 @@
               "minimum": 1,
               "default": 12,
               "title": "Limit"
+            }
+          },
+          {
+            "name": "sort",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "const": "quickest",
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "Sort"
             }
           }
         ],
@@ -7636,6 +7748,28 @@
             ],
             "title": "Difficulty"
           },
+          "course": {
+            "anyOf": [
+              {
+                "type": "string",
+                "enum": [
+                  "breakfast",
+                  "starter",
+                  "soup",
+                  "main",
+                  "side",
+                  "bread",
+                  "dessert",
+                  "sauce",
+                  "drink"
+                ]
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Course"
+          },
           "countries": {
             "items": {
               "type": "string",
@@ -10763,13 +10897,36 @@
             ],
             "title": "Difficulty"
           },
+          "course": {
+            "anyOf": [
+              {
+                "type": "string",
+                "enum": [
+                  "breakfast",
+                  "starter",
+                  "soup",
+                  "main",
+                  "side",
+                  "bread",
+                  "dessert",
+                  "sauce",
+                  "drink"
+                ]
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Course"
+          },
           "estimated": {
             "items": {
               "type": "string",
               "enum": [
                 "servings",
                 "time",
-                "difficulty"
+                "difficulty",
+                "course"
               ]
             },
             "type": "array",
@@ -10911,6 +11068,7 @@
           "description",
           "total_minutes",
           "difficulty",
+          "course",
           "estimated",
           "origin",
           "countries",
@@ -11011,13 +11169,36 @@
             ],
             "title": "Difficulty"
           },
+          "course": {
+            "anyOf": [
+              {
+                "type": "string",
+                "enum": [
+                  "breakfast",
+                  "starter",
+                  "soup",
+                  "main",
+                  "side",
+                  "bread",
+                  "dessert",
+                  "sauce",
+                  "drink"
+                ]
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Course"
+          },
           "estimated": {
             "items": {
               "type": "string",
               "enum": [
                 "servings",
                 "time",
-                "difficulty"
+                "difficulty",
+                "course"
               ]
             },
             "type": "array",
@@ -11057,6 +11238,7 @@
           "description",
           "total_minutes",
           "difficulty",
+          "course",
           "estimated",
           "origin",
           "countries",

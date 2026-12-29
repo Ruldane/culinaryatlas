@@ -8,6 +8,7 @@
       "description": "Crisp little fried parcels with chard, rice and ricotta, eaten above all on the national day, 19 November. Drain the chard very well, or the parcels will burst.",
       "servings": 6, "prep_minutes": 60, "cook_minutes": 25, "total_minutes": 115,
       "difficulty": "medium",
+      "course": "starter",
       "countries": ["MC", "FR", "IT"],
       "terms": [{"kind": "specialty", "name": "Fritter"}],
       "ingredients": [
@@ -43,6 +44,7 @@
       "description": "Dried cod stewed with tomatoes, peppers, potatoes and black olives, the Friday lunch of Monaco. Salt cod is easier to find and cooks faster than stockfish.",
       "servings": 6, "prep_minutes": 30, "cook_minutes": 75, "total_minutes": 1545,
       "difficulty": "medium",
+      "course": "main",
       "countries": ["MC"],
       "terms": [{"kind": "specialty", "name": "Stew"}],
       "ingredients": [
@@ -75,6 +77,7 @@
       "description": "A flat, sweet bread scented with orange blossom water and anise, with almonds on top. It is a festive bread, best on the day it is baked.",
       "servings": 10, "prep_minutes": 25, "cook_minutes": 22, "total_minutes": 170,
       "difficulty": "medium",
+      "course": "bread",
       "countries": ["MC"],
       "terms": [{"kind": "specialty", "name": "Bread"}, {"kind": "specialty", "name": "Dessert"}],
       "ingredients": [

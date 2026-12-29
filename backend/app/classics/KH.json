@@ -11,6 +11,7 @@
       "cook_minutes": 30,
       "total_minutes": 70,
       "difficulty": "medium",
+      "course": "main",
       "countries": ["KH"],
       "terms": [{"kind": "specialty", "name": "Curry"}],
       "ingredients": [
@@ -51,6 +52,7 @@
       "cook_minutes": 50,
       "total_minutes": 90,
       "difficulty": "medium",
+      "course": "soup",
       "countries": ["KH"],
       "terms": [{"kind": "specialty", "name": "Soup"}],
       "ingredients": [
@@ -92,6 +94,7 @@
       "cook_minutes": 30,
       "total_minutes": 180,
       "difficulty": "easy",
+      "course": "main",
       "countries": ["KH"],
       "terms": [{"kind": "specialty", "name": "Grill"}, {"kind": "specialty", "name": "Rice"}],
       "ingredients": [
@@ -131,6 +134,7 @@
       "cook_minutes": 60,
       "total_minutes": 205,
       "difficulty": "medium",
+      "course": "dessert",
       "countries": ["KH", "TH", "LA"],
       "terms": [{"kind": "specialty", "name": "Dessert"}],
       "ingredients": [

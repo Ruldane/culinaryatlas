@@ -14,6 +14,7 @@
       "cook_minutes": 105,
       "total_minutes": 130,
       "difficulty": "medium",
+      "course": "main",
       "countries": ["SO"],
       "terms": [{"kind": "specialty", "name": "Rice"}],
       "ingredients": [
@@ -54,6 +55,7 @@
       "cook_minutes": 50,
       "total_minutes": 240,
       "difficulty": "medium",
+      "course": "dessert",
       "countries": ["SO", "DJ"],
       "terms": [{"kind": "specialty", "name": "Dessert"}],
       "ingredients": [

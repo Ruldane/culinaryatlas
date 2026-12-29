@@ -16,6 +16,18 @@ from app.modules.studio.content import DraftContent, DraftIngredient, DraftStep
 _METHODS = ("procedure", "preparation", "method", "directions", "instructions")
 # The site counts from 1, very easy, to 5, very hard.
 _DIFFICULTY = {"1": "easy", "2": "easy", "3": "medium", "4": "hard", "5": "hard"}
+# The first words that fit. A category such as "Beef recipes" says nothing about the course.
+_COURSES = {
+    "breakfast": "breakfast",
+    "appetizer|snack|salad": "starter",
+    "soup": "soup",
+    "main course|curry|stew|casserole": "main",
+    "side dish": "side",
+    "dessert|cake|cookie|candy|confection|pastry|ice cream": "dessert",
+    "bread": "bread",
+    "sauce|dip|condiment|salsa|chutney|spice mix": "sauce",
+    "beverage|drink|cocktail": "drink",
+}
 _LONGEST_DESCRIPTION = 600
 
 
@@ -54,6 +66,7 @@ def read_page(title: str, markup: str, country: str) -> ReadPage:
         "description": _describe(opening),
         "servings": read_servings(to_text(summary.get("servings", ""))),
         "difficulty": _DIFFICULTY.get(summary.get("difficulty", "")),
+        "course": _read_course(to_text(summary.get("category", ""))),
         "countries": [country],
         "ingredients": ingredients,
         "steps": steps,
@@ -63,6 +76,12 @@ def read_page(title: str, markup: str, country: str) -> ReadPage:
     except ValueError as error:
         raise PageRefusedError("too_long") from error
     return ReadPage(content=content, photo_name=photo[1].strip() if photo else None)
+
+
+def _read_course(category: str) -> str | None:
+    """Return the kind of dish, when the category of the page says it."""
+    found = (kind for words, kind in _COURSES.items() if re.search(words, category, re.I))
+    return next(found, None)
 
 
 def _read_lines(markup: str) -> list[tuple[str, str]]:

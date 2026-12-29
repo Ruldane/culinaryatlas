@@ -11,6 +11,7 @@
       "cook_minutes": 105,
       "total_minutes": 155,
       "difficulty": "easy",
+      "course": "side",
       "countries": ["NU"],
       "terms": [],
       "ingredients": [
@@ -40,6 +41,7 @@
       "cook_minutes": 12,
       "total_minutes": 17,
       "difficulty": "easy",
+      "course": "dessert",
       "countries": ["NU"],
       "terms": [{"kind": "specialty", "name": "Porridge"}],
       "ingredients": [

@@ -8,6 +8,7 @@
       "description": "A quick loaf of wholemeal flour and buttermilk, risen with baking soda and with no yeast at all. Work fast and handle the dough as little as you can.",
       "servings": 10, "prep_minutes": 10, "cook_minutes": 45, "total_minutes": 85,
       "difficulty": "easy",
+      "course": "bread",
       "countries": ["IE"],
       "terms": [{"kind": "specialty", "name": "Bread"}],
       "ingredients": [
@@ -33,6 +34,7 @@
       "description": "A dark, moist fruit loaf baked for Halloween, full of raisins that have soaked in black tea. Slice it and spread it thickly with butter.",
       "servings": 10, "prep_minutes": 15, "cook_minutes": 60, "total_minutes": 840,
       "difficulty": "easy",
+      "course": "bread",
       "countries": ["IE"],
       "terms": [{"kind": "specialty", "name": "Bread"}, {"kind": "specialty", "name": "Dessert"}],
       "ingredients": [

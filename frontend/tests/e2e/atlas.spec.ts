@@ -33,8 +33,10 @@ test('a search combines words, a country and an ingredient', async ({ page }) =>
   await expect(page.getByRole('link', { name: 'Jollof rice' })).toBeVisible();
   await expect(page.getByRole('link', { name: 'Oyakodon' })).toBeVisible();
 
+  // A small screen keeps the filters behind a button.
+  const filters = page.getByRole('button', { name: /^Filters/ });
+  if (await filters.isVisible()) await filters.click();
   await page.getByLabel('Country').selectOption({ label: 'Japan' });
-  await page.getByRole('button', { name: 'Search' }).click();
 
   await expect(page).toHaveURL('/recipes?query=rice&country=JP');
   await expect(page.getByRole('link', { name: 'Jollof rice' })).toBeHidden();

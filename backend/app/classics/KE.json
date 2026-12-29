@@ -13,6 +13,7 @@
       "cook_minutes": 100,
       "total_minutes": 140,
       "difficulty": "medium",
+      "course": "main",
       "countries": ["KE", "TZ"],
       "terms": [{"kind": "specialty", "name": "Grill"}],
       "ingredients": [
@@ -44,6 +45,7 @@
       "cook_minutes": 15,
       "total_minutes": 30,
       "difficulty": "easy",
+      "course": "side",
       "countries": ["KE", "TZ", "UG"],
       "terms": [],
       "ingredients": [
@@ -73,6 +75,7 @@
       "cook_minutes": 20,
       "total_minutes": 125,
       "difficulty": "easy",
+      "course": "dessert",
       "countries": ["KE", "TZ", "UG", "RW", "SS", "SO", "KM"],
       "terms": [{"kind": "region", "name": "Swahili coast", "country": "KE"}, {"kind": "specialty", "name": "Fritter"}, {"kind": "specialty", "name": "Bread"}],
       "ingredients": [

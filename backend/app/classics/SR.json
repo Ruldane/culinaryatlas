@@ -8,6 +8,7 @@
       "description": "The festive bake of Suriname: grated pomtajer root with citrus around a rich chicken filling. No birthday without pom, people say, and the next day it goes cold into a bread roll.",
       "servings": 8, "prep_minutes": 45, "cook_minutes": 150, "total_minutes": 210,
       "difficulty": "medium",
+      "course": "main",
       "countries": ["SR"],
       "terms": [{"kind": "specialty", "name": "Pie"}],
       "ingredients": [
@@ -45,6 +46,7 @@
       "description": "Brown beans stewed with chicken, smoked sausage, tomato and allspice until the sauce is thick, for any day of the week. A whole Madame Jeanette pepper gives scent, not fire, if it stays closed.",
       "servings": 6, "prep_minutes": 25, "cook_minutes": 110, "total_minutes": 640,
       "difficulty": "easy",
+      "course": "main",
       "countries": ["SR"],
       "terms": [{"kind": "specialty", "name": "Stew"}],
       "ingredients": [
@@ -81,6 +83,7 @@
       "description": "A buttery yeast cake for birthdays, made of dough spirals full of raisins, almonds, cinnamon and candied peel. Pack the rolls close together, so that they rise up and not out.",
       "servings": 12, "prep_minutes": 45, "cook_minutes": 45, "total_minutes": 245,
       "difficulty": "medium",
+      "course": "dessert",
       "countries": ["SR"],
       "terms": [{"kind": "specialty", "name": "Dessert"}, {"kind": "specialty", "name": "Bread"}],
       "ingredients": [

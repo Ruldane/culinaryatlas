@@ -8,6 +8,7 @@
       "description": "Chicken simmered in palm butter with onion, garlic and chile until the sauce turns thick and brick red. Palm butter is sold in cans as palm nut cream or sauce graine.",
       "servings": 6, "prep_minutes": 20, "cook_minutes": 70, "total_minutes": 90,
       "difficulty": "medium",
+      "course": "main",
       "countries": ["CG", "CD", "AO", "GA"],
       "terms": [{"kind": "specialty", "name": "Stew"}],
       "ingredients": [
@@ -38,6 +39,7 @@
       "description": "Horse mackerel, called thomson at the market, grilled whole and covered with onions in lemon and chile. Any fresh mackerel works; dry the skin well so that it does not stick.",
       "servings": 4, "prep_minutes": 25, "cook_minutes": 20, "total_minutes": 75,
       "difficulty": "easy",
+      "course": "main",
       "countries": ["CG", "CD"],
       "terms": [{"kind": "specialty", "name": "Grill"}],
       "ingredients": [
@@ -67,6 +69,7 @@
       "description": "Finely cut okra cooked with eggplant, tomato and palm oil to a soft, stretchy sauce for scooping with a ball of fufu. Cut the okra small: that is what makes it bind.",
       "servings": 4, "prep_minutes": 20, "cook_minutes": 30, "total_minutes": 50,
       "difficulty": "easy",
+      "course": "main",
       "countries": ["CG", "CD"],
       "terms": [{"kind": "specialty", "name": "Sauce"}],
       "ingredients": [
@@ -95,6 +98,7 @@
       "description": "Sour leaves of the roselle plant cooked in palm butter with smoked fish, sharp and rich at once. Outside Africa, use garden sorrel, or spinach with lemon juice.",
       "servings": 4, "prep_minutes": 20, "cook_minutes": 45, "total_minutes": 65,
       "difficulty": "medium",
+      "course": "main",
       "countries": ["CG", "CD"],
       "terms": [{"kind": "specialty", "name": "Stew"}],
       "ingredients": [

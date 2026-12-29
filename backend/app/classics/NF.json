@@ -11,6 +11,7 @@
       "cook_minutes": 30,
       "total_minutes": 55,
       "difficulty": "easy",
+      "course": "side",
       "countries": ["NF", "PN"],
       "terms": [{"kind": "specialty", "name": "Dumpling"}],
       "ingredients": [

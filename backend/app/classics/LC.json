@@ -9,6 +9,7 @@
       "description": "Saint Lucia's national dish. Green figs are unripe bananas: boiled until tender, they come with salt cod fried with peppers, tomato and herbs. Oil on your hands keeps the banana sap off.",
       "servings": 4, "prep_minutes": 25, "cook_minutes": 45, "total_minutes": 550,
       "difficulty": "easy",
+      "course": "breakfast",
       "countries": ["LC"],
       "terms": [],
       "ingredients": [
@@ -44,6 +45,7 @@
       "description": "A hot, spiced breakfast drink from local cocoa sticks, thin on the tongue but deep in taste. The little pearls of cocoa butter on top are a good sign.",
       "servings": 4, "prep_minutes": 5, "cook_minutes": 20, "total_minutes": 25,
       "difficulty": "easy",
+      "course": "drink",
       "countries": ["LC", "DM", "GD"],
       "terms": [],
       "ingredients": [
@@ -73,6 +75,7 @@
       "description": "Whole snapper marinated in lime and garlic, then poached in a red sauce of tomato, thyme and chili. Spoon the sauce over the fish as it cooks, and do not turn it.",
       "servings": 4, "prep_minutes": 25, "cook_minutes": 30, "total_minutes": 85,
       "difficulty": "easy",
+      "course": "main",
       "countries": ["LC", "MQ", "GP", "DM"],
       "terms": [],
       "ingredients": [

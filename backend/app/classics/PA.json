@@ -9,6 +9,7 @@
       "description": "Panama's national soup is short and clear: chicken, a white yam called ñame, and a lot of culantro. The yam melts at the edges and thickens the broth by itself.",
       "servings": 6, "prep_minutes": 20, "cook_minutes": 80, "total_minutes": 100,
       "difficulty": "easy",
+      "course": "main",
       "countries": ["PA", "CO", "DO", "HN", "PR", "VE"],
       "terms": [{"kind": "specialty", "name": "Soup"}],
       "ingredients": [
@@ -37,6 +38,7 @@
       "description": "Torpedoes of mashed cassava with a savory beef filling, fried until the crust crackles. Mash the cassava while hot and dry; wet cassava bursts open in the oil.",
       "servings": 5, "prep_minutes": 45, "cook_minutes": 55, "total_minutes": 100,
       "difficulty": "medium",
+      "course": "starter",
       "countries": ["PA", "CO"],
       "terms": [{"kind": "specialty", "name": "Fritter"}],
       "ingredients": [
@@ -67,6 +69,7 @@
       "description": "Green plantain fried, flattened and fried again: crisp edges, tender middle. They go with fish, soup and almost everything in Panama. Use hard, fully green plantains.",
       "servings": 4, "prep_minutes": 15, "cook_minutes": 20, "total_minutes": 35,
       "difficulty": "easy",
+      "course": "side",
       "countries": ["PA", "CO", "CR", "EC", "PR", "DO", "HT", "VE"],
       "terms": [{"kind": "specialty", "name": "Fritter"}],
       "ingredients": [
@@ -93,6 +96,7 @@
       "description": "All the taste of a tamal without the leaves: soft corn dough baked over and under a pork and tomato stew with olives and raisins. Let it stand before serving, so that it sets.",
       "servings": 6, "prep_minutes": 30, "cook_minutes": 75, "total_minutes": 105,
       "difficulty": "medium",
+      "course": "main",
       "countries": ["PA"],
       "terms": [{"kind": "specialty", "name": "Pie"}],
       "ingredients": [

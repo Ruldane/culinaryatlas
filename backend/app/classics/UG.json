@@ -13,6 +13,7 @@
       "cook_minutes": 100,
       "total_minutes": 140,
       "difficulty": "medium",
+      "course": "main",
       "countries": ["UG"],
       "terms": [{"kind": "region", "name": "Buganda", "country": "UG"}, {"kind": "specialty", "name": "Stew"}],
       "ingredients": [
@@ -46,6 +47,7 @@
       "cook_minutes": 15,
       "total_minutes": 30,
       "difficulty": "easy",
+      "course": "breakfast",
       "countries": ["UG"],
       "terms": [],
       "ingredients": [
@@ -77,6 +79,7 @@
       "cook_minutes": 75,
       "total_minutes": 105,
       "difficulty": "medium",
+      "course": "main",
       "countries": ["UG", "RW"],
       "terms": [{"kind": "region", "name": "Central Region", "country": "UG"}, {"kind": "specialty", "name": "Sauce"}],
       "ingredients": [

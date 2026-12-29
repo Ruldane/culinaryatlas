@@ -8,6 +8,7 @@
       "description": "Pounded cassava leaves cooked for a long time, then enriched with palm oil and smoked fish. Buy the leaves frozen and already pounded, and never eat them undercooked.",
       "servings": 6, "prep_minutes": 20, "cook_minutes": 100, "total_minutes": 120,
       "difficulty": "medium",
+      "course": "main",
       "countries": ["CD", "CG"],
       "terms": [{"kind": "specialty", "name": "Stew"}],
       "ingredients": [
@@ -37,6 +38,7 @@
       "description": "Goat marinated with garlic, ginger and mustard, grilled over coals and eaten with sliced onion and hot chile. A few hours in the marinade make the meat tender.",
       "servings": 4, "prep_minutes": 25, "cook_minutes": 20, "total_minutes": 285,
       "difficulty": "easy",
+      "course": "main",
       "countries": ["CD", "CG"],
       "terms": [{"kind": "specialty", "name": "Grill"}],
       "ingredients": [
@@ -67,6 +69,7 @@
       "description": "White beans in a thick tomato sauce, served over plain rice. It is an everyday plate that needs no meat; crushing a few beans gives the sauce its body.",
       "servings": 6, "prep_minutes": 20, "cook_minutes": 125, "total_minutes": 625,
       "difficulty": "easy",
+      "course": "side",
       "countries": ["CD", "CG"],
       "terms": [{"kind": "specialty", "name": "Rice"}],
       "ingredients": [
@@ -99,6 +102,7 @@
       "description": "Mashed plantain with fried onion, rolled into balls and baked until the outside is crisp. Yellow plantains with a few black spots give the best balance of sweet and savory.",
       "servings": 4, "prep_minutes": 25, "cook_minutes": 50, "total_minutes": 75,
       "difficulty": "easy",
+      "course": "side",
       "countries": ["CD"],
       "terms": [],
       "ingredients": [

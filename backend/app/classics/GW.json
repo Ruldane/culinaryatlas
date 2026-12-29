@@ -8,6 +8,7 @@
       "description": "Chicken in a light, lemony peanut sauce, thinner than the stews of the neighboring countries and served over white rice. Add the lemon at the end to keep it fresh.",
       "servings": 5, "prep_minutes": 20, "cook_minutes": 65, "total_minutes": 85,
       "difficulty": "easy",
+      "course": "soup",
       "countries": ["GW"],
       "terms": [{"kind": "specialty", "name": "Stew"}],
       "ingredients": [
@@ -36,6 +37,7 @@
       "description": "Chicken soaked in lemon, garlic and hot chili, grilled, then turned in a buttery onion and lemon sauce. The sauce is boiled for several minutes because it starts with the marinade.",
       "servings": 4, "prep_minutes": 20, "cook_minutes": 45, "total_minutes": 185,
       "difficulty": "easy",
+      "course": "main",
       "countries": ["GW"],
       "terms": [{"kind": "specialty", "name": "Grill"}],
       "ingredients": [
@@ -63,6 +65,7 @@
       "description": "Shrimp and white fish in a red palm oil sauce that okra makes thick and silky. It cooks fast: put the shrimp in last, and stop when they turn pink.",
       "servings": 4, "prep_minutes": 20, "cook_minutes": 35, "total_minutes": 55,
       "difficulty": "easy",
+      "course": "main",
       "countries": ["GW"],
       "terms": [{"kind": "specialty", "name": "Stew"}],
       "ingredients": [
@@ -92,6 +95,7 @@
       "description": "Roasted peanuts held together by dark caramel, sold in small pieces. Work fast once the peanuts are in, and never touch the hot caramel.",
       "servings": 10, "prep_minutes": 10, "cook_minutes": 15, "total_minutes": 55,
       "difficulty": "medium",
+      "course": "dessert",
       "countries": ["GW"],
       "terms": [{"kind": "specialty", "name": "Dessert"}],
       "ingredients": [

@@ -8,6 +8,7 @@
       "description": "Whole sorghum, wheat berries and beans simmered until soft and chewy, seasoned with only butter and salt. It is a filling bowl by itself and keeps 3 days in the fridge.",
       "servings": 6, "prep_minutes": 10, "cook_minutes": 115, "total_minutes": 605,
       "difficulty": "easy",
+      "course": "main",
       "countries": ["LS"],
       "terms": [{"kind": "specialty", "name": "Stew"}],
       "ingredients": [
@@ -33,6 +34,7 @@
       "description": "Oxtail cooked for hours with carrot, onion and tomato until the meat slides off the bone. Make it a day ahead if you can: the fat sets in the fridge and lifts off easily.",
       "servings": 4, "prep_minutes": 25, "cook_minutes": 225, "total_minutes": 250,
       "difficulty": "easy",
+      "course": "main",
       "countries": ["LS"],
       "terms": [{"kind": "specialty", "name": "Stew"}],
       "ingredients": [
@@ -64,6 +66,7 @@
       "description": "Leafy greens cooked down with onion and very little water until soft, the daily partner of stiff maize porridge. Use shop greens such as Swiss chard, spinach or young kale.",
       "servings": 4, "prep_minutes": 15, "cook_minutes": 20, "total_minutes": 35,
       "difficulty": "easy",
+      "course": "side",
       "countries": ["LS", "ZA", "BW"],
       "terms": [],
       "ingredients": [
@@ -89,6 +92,7 @@
       "description": "Grated boiled beets in a sweet and sour onion dressing, a cool side dish on almost every plate. Boil the beets in their skins so that they keep their color.",
       "servings": 6, "prep_minutes": 20, "cook_minutes": 50, "total_minutes": 130,
       "difficulty": "easy",
+      "course": "side",
       "countries": ["LS", "ZA"],
       "terms": [{"kind": "specialty", "name": "Salad"}],
       "ingredients": [

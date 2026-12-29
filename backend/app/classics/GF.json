@@ -8,6 +8,7 @@
       "description": "The great Easter dish of French Guiana: smoked meats, fish and vegetables in a thick orange sauce of awara palm fruit. Families simmer it for more than a day; bought paste brings it down to an afternoon.",
       "servings": 10, "prep_minutes": 60, "cook_minutes": 220, "total_minutes": 1720,
       "difficulty": "hard",
+      "course": "main",
       "countries": ["GF"],
       "terms": [{"kind": "specialty", "name": "Stew"}],
       "ingredients": [
@@ -45,6 +46,7 @@
       "description": "Toasted cassava grains soaked in lime juice, with shrimp, cucumber, tomato and avocado, a fresh lunch from Cayenne. Give the grains time to swell, because they are as hard as gravel when dry.",
       "servings": 4, "prep_minutes": 30, "cook_minutes": 5, "total_minutes": 65,
       "difficulty": "easy",
+      "course": "starter",
       "countries": ["GF"],
       "terms": [{"kind": "specialty", "name": "Salad"}],
       "ingredients": [

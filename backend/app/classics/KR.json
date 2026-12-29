@@ -11,38 +11,170 @@
       "cook_minutes": 30,
       "total_minutes": 70,
       "difficulty": "medium",
-      "countries": ["KR", "KP"],
-      "terms": [{"kind": "specialty", "name": "Rice"}],
+      "course": "main",
+      "countries": [
+        "KR",
+        "KP"
+      ],
+      "terms": [
+        {
+          "kind": "specialty",
+          "name": "Rice"
+        }
+      ],
       "ingredients": [
-        {"name": "short-grain rice", "ingredient": "Rice", "quantity": "320", "unit": "g"},
-        {"name": "beef sirloin", "ingredient": "Beef", "quantity": "250", "unit": "g", "note": "in thin strips"},
-        {"name": "soy sauce", "ingredient": "Soy sauce", "quantity": "2", "unit": "tbsp"},
-        {"name": "sugar", "ingredient": "Sugar", "quantity": "2", "unit": "tsp"},
-        {"name": "garlic", "ingredient": "Garlic", "quantity": "3", "unit": "clove", "note": "crushed"},
-        {"name": "sesame oil", "ingredient": "Sesame oil", "quantity": "3", "unit": "tbsp"},
-        {"name": "spinach", "ingredient": "Spinach", "quantity": "250", "unit": "g"},
-        {"name": "bean sprouts", "ingredient": "Bean sprouts", "quantity": "200", "unit": "g"},
-        {"name": "carrots", "ingredient": "Carrot", "quantity": "2", "note": "in matchsticks"},
-        {"name": "zucchini", "ingredient": "Zucchini", "quantity": "1", "note": "in matchsticks"},
-        {"name": "shiitake mushrooms", "ingredient": "Shiitake mushroom", "quantity": "150", "unit": "g", "note": "sliced"},
-        {"name": "salt", "ingredient": "Salt", "quantity": "1", "unit": "tsp"},
-        {"name": "vegetable oil", "ingredient": "Vegetable oil", "quantity": "2", "unit": "tbsp"},
-        {"name": "eggs", "ingredient": "Egg", "quantity": "4"},
-        {"name": "sesame seeds", "ingredient": "Sesame seeds", "quantity": "1", "unit": "tbsp", "note": "toasted"},
-        {"name": "gochujang", "ingredient": "Gochujang", "quantity": "4", "unit": "tbsp", "note": "Korean chili paste", "section": "For the sauce"},
-        {"name": "rice vinegar", "ingredient": "Rice vinegar", "quantity": "1", "unit": "tbsp", "section": "For the sauce"},
-        {"name": "honey", "ingredient": "Honey", "quantity": "1", "unit": "tbsp", "section": "For the sauce"},
-        {"name": "water", "ingredient": "Water", "quantity": "1", "unit": "tbsp", "section": "For the sauce"}
+        {
+          "name": "short-grain rice",
+          "ingredient": "Rice",
+          "quantity": "320",
+          "unit": "g"
+        },
+        {
+          "name": "beef sirloin",
+          "ingredient": "Beef",
+          "quantity": "250",
+          "unit": "g",
+          "note": "in thin strips"
+        },
+        {
+          "name": "soy sauce",
+          "ingredient": "Soy sauce",
+          "quantity": "2",
+          "unit": "tbsp"
+        },
+        {
+          "name": "sugar",
+          "ingredient": "Sugar",
+          "quantity": "2",
+          "unit": "tsp"
+        },
+        {
+          "name": "garlic",
+          "ingredient": "Garlic",
+          "quantity": "3",
+          "unit": "clove",
+          "note": "crushed"
+        },
+        {
+          "name": "sesame oil",
+          "ingredient": "Sesame oil",
+          "quantity": "3",
+          "unit": "tbsp"
+        },
+        {
+          "name": "spinach",
+          "ingredient": "Spinach",
+          "quantity": "250",
+          "unit": "g"
+        },
+        {
+          "name": "bean sprouts",
+          "ingredient": "Bean sprouts",
+          "quantity": "200",
+          "unit": "g"
+        },
+        {
+          "name": "carrots",
+          "ingredient": "Carrot",
+          "quantity": "2",
+          "note": "in matchsticks"
+        },
+        {
+          "name": "zucchini",
+          "ingredient": "Zucchini",
+          "quantity": "1",
+          "note": "in matchsticks"
+        },
+        {
+          "name": "shiitake mushrooms",
+          "ingredient": "Shiitake mushroom",
+          "quantity": "150",
+          "unit": "g",
+          "note": "sliced"
+        },
+        {
+          "name": "salt",
+          "ingredient": "Salt",
+          "quantity": "1",
+          "unit": "tsp"
+        },
+        {
+          "name": "vegetable oil",
+          "ingredient": "Vegetable oil",
+          "quantity": "2",
+          "unit": "tbsp"
+        },
+        {
+          "name": "eggs",
+          "ingredient": "Egg",
+          "quantity": "4"
+        },
+        {
+          "name": "sesame seeds",
+          "ingredient": "Sesame seeds",
+          "quantity": "1",
+          "unit": "tbsp",
+          "note": "toasted"
+        },
+        {
+          "name": "gochujang",
+          "ingredient": "Gochujang",
+          "quantity": "4",
+          "unit": "tbsp",
+          "note": "Korean chili paste",
+          "section": "For the sauce"
+        },
+        {
+          "name": "rice vinegar",
+          "ingredient": "Rice vinegar",
+          "quantity": "1",
+          "unit": "tbsp",
+          "section": "For the sauce"
+        },
+        {
+          "name": "honey",
+          "ingredient": "Honey",
+          "quantity": "1",
+          "unit": "tbsp",
+          "section": "For the sauce"
+        },
+        {
+          "name": "water",
+          "ingredient": "Water",
+          "quantity": "1",
+          "unit": "tbsp",
+          "section": "For the sauce"
+        }
       ],
       "steps": [
-        {"instruction": "Rinse the rice, cook it and keep it covered.", "duration_seconds": 1200},
-        {"instruction": "Mix the beef with the soy sauce, sugar, a third of the garlic and 1 tablespoon of the sesame oil. Mix the gochujang, vinegar, honey and water to a sauce."},
-        {"instruction": "Boil the bean sprouts for 3 minutes and lift them out. Dip the spinach in the same water for 30 seconds, cool it in cold water and squeeze it dry.", "duration_seconds": 240},
-        {"instruction": "Season the sprouts and the spinach, each in its own bowl, with the rest of the garlic, 1 tablespoon of sesame oil and half of the salt."},
-        {"instruction": "Fry the carrots, zucchini and mushrooms one after the other in a little vegetable oil with the rest of the salt, until just soft.", "duration_seconds": 480},
-        {"instruction": "Fry the beef over high heat until brown.", "duration_seconds": 180},
-        {"instruction": "Fry the eggs until the whites are firm."},
-        {"instruction": "Put the rice in 4 wide bowls, set the vegetables and beef around the edge and an egg in the middle. Finish with the sesame seeds and the last spoon of sesame oil, and mix in the sauce at the table."}
+        {
+          "instruction": "Rinse the rice, cook it and keep it covered.",
+          "duration_seconds": 1200
+        },
+        {
+          "instruction": "Mix the beef with the soy sauce, sugar, a third of the garlic and 1 tablespoon of the sesame oil. Mix the gochujang, vinegar, honey and water to a sauce."
+        },
+        {
+          "instruction": "Boil the bean sprouts for 3 minutes and lift them out. Dip the spinach in the same water for 30 seconds, cool it in cold water and squeeze it dry.",
+          "duration_seconds": 240
+        },
+        {
+          "instruction": "Season the sprouts and the spinach, each in its own bowl, with the rest of the garlic, 1 tablespoon of sesame oil and half of the salt."
+        },
+        {
+          "instruction": "Fry the carrots, zucchini and mushrooms one after the other in a little vegetable oil with the rest of the salt, until just soft.",
+          "duration_seconds": 480
+        },
+        {
+          "instruction": "Fry the beef over high heat until brown.",
+          "duration_seconds": 180
+        },
+        {
+          "instruction": "Fry the eggs until the whites are firm."
+        },
+        {
+          "instruction": "Put the rice in 4 wide bowls, set the vegetables and beef around the edge and an egg in the middle. Finish with the sesame seeds and the last spoon of sesame oil, and mix in the sauce at the table."
+        }
       ]
     },
     {
@@ -54,29 +186,121 @@
       "cook_minutes": 35,
       "total_minutes": 45,
       "difficulty": "easy",
-      "countries": ["KR", "KP"],
-      "terms": [{"kind": "specialty", "name": "Stew"}],
+      "course": "main",
+      "countries": [
+        "KR",
+        "KP"
+      ],
+      "terms": [
+        {
+          "kind": "specialty",
+          "name": "Stew"
+        }
+      ],
       "ingredients": [
-        {"name": "pork belly", "ingredient": "Pork", "quantity": "300", "unit": "g", "note": "in bite-size slices"},
-        {"name": "ripe napa cabbage kimchi", "ingredient": "Kimchi", "quantity": "400", "unit": "g", "note": "shop-bought, chopped"},
-        {"name": "kimchi juice", "ingredient": "Kimchi", "quantity": "100", "unit": "ml", "note": "from the jar"},
-        {"name": "onion", "ingredient": "Onion", "quantity": "1", "note": "sliced"},
-        {"name": "garlic", "ingredient": "Garlic", "quantity": "3", "unit": "clove", "note": "crushed"},
-        {"name": "gochugaru", "ingredient": "Chili", "quantity": "1", "unit": "tbsp", "note": "Korean chili flakes"},
-        {"name": "sugar", "ingredient": "Sugar", "quantity": "1", "unit": "tsp"},
-        {"name": "water", "ingredient": "Water", "quantity": "800", "unit": "ml"},
-        {"name": "soy sauce", "ingredient": "Soy sauce", "quantity": "1", "unit": "tbsp"},
-        {"name": "firm tofu", "ingredient": "Tofu", "quantity": "300", "unit": "g", "note": "in thick slices"},
-        {"name": "scallions", "ingredient": "Scallion", "quantity": "2", "note": "sliced"},
-        {"name": "short-grain rice", "ingredient": "Rice", "quantity": "300", "unit": "g", "note": "cooked, to serve"}
+        {
+          "name": "pork belly",
+          "ingredient": "Pork",
+          "quantity": "300",
+          "unit": "g",
+          "note": "in bite-size slices"
+        },
+        {
+          "name": "ripe napa cabbage kimchi",
+          "ingredient": "Kimchi",
+          "quantity": "400",
+          "unit": "g",
+          "note": "shop-bought, chopped"
+        },
+        {
+          "name": "kimchi juice",
+          "ingredient": "Kimchi",
+          "quantity": "100",
+          "unit": "ml",
+          "note": "from the jar"
+        },
+        {
+          "name": "onion",
+          "ingredient": "Onion",
+          "quantity": "1",
+          "note": "sliced"
+        },
+        {
+          "name": "garlic",
+          "ingredient": "Garlic",
+          "quantity": "3",
+          "unit": "clove",
+          "note": "crushed"
+        },
+        {
+          "name": "gochugaru",
+          "ingredient": "Chili",
+          "quantity": "1",
+          "unit": "tbsp",
+          "note": "Korean chili flakes"
+        },
+        {
+          "name": "sugar",
+          "ingredient": "Sugar",
+          "quantity": "1",
+          "unit": "tsp"
+        },
+        {
+          "name": "water",
+          "ingredient": "Water",
+          "quantity": "800",
+          "unit": "ml"
+        },
+        {
+          "name": "soy sauce",
+          "ingredient": "Soy sauce",
+          "quantity": "1",
+          "unit": "tbsp"
+        },
+        {
+          "name": "firm tofu",
+          "ingredient": "Tofu",
+          "quantity": "300",
+          "unit": "g",
+          "note": "in thick slices"
+        },
+        {
+          "name": "scallions",
+          "ingredient": "Scallion",
+          "quantity": "2",
+          "note": "sliced"
+        },
+        {
+          "name": "short-grain rice",
+          "ingredient": "Rice",
+          "quantity": "300",
+          "unit": "g",
+          "note": "cooked, to serve"
+        }
       ],
       "steps": [
-        {"instruction": "Fry the pork belly in a dry heavy pot until it gives fat and turns golden.", "duration_seconds": 300},
-        {"instruction": "Add the kimchi and sugar and fry until the kimchi is soft and shiny.", "duration_seconds": 300},
-        {"instruction": "Stir in the onion, garlic and gochugaru for 1 minute."},
-        {"instruction": "Pour in the kimchi juice, water and soy sauce, bring to a boil and simmer until the pork is tender.", "duration_seconds": 1080},
-        {"instruction": "Lay the tofu on top and simmer. Taste before you add salt, because kimchi is salty.", "duration_seconds": 300},
-        {"instruction": "Scatter the scallions over it and bring the pot to the table with bowls of rice."}
+        {
+          "instruction": "Fry the pork belly in a dry heavy pot until it gives fat and turns golden.",
+          "duration_seconds": 300
+        },
+        {
+          "instruction": "Add the kimchi and sugar and fry until the kimchi is soft and shiny.",
+          "duration_seconds": 300
+        },
+        {
+          "instruction": "Stir in the onion, garlic and gochugaru for 1 minute."
+        },
+        {
+          "instruction": "Pour in the kimchi juice, water and soy sauce, bring to a boil and simmer until the pork is tender.",
+          "duration_seconds": 1080
+        },
+        {
+          "instruction": "Lay the tofu on top and simmer. Taste before you add salt, because kimchi is salty.",
+          "duration_seconds": 300
+        },
+        {
+          "instruction": "Scatter the scallions over it and bring the pot to the table with bowls of rice."
+        }
       ]
     },
     {
@@ -88,32 +312,141 @@
       "cook_minutes": 10,
       "total_minutes": 90,
       "difficulty": "easy",
-      "countries": ["KR", "KP"],
-      "terms": [{"kind": "specialty", "name": "Grill"}],
+      "course": "main",
+      "countries": [
+        "KR",
+        "KP"
+      ],
+      "terms": [
+        {
+          "kind": "specialty",
+          "name": "Grill"
+        }
+      ],
       "ingredients": [
-        {"name": "beef rib eye", "ingredient": "Beef", "quantity": "700", "unit": "g", "note": "or sirloin, sliced as thin as paper"},
-        {"name": "onion", "ingredient": "Onion", "quantity": "1", "note": "thinly sliced"},
-        {"name": "carrot", "ingredient": "Carrot", "quantity": "1", "note": "in thin strips"},
-        {"name": "vegetable oil", "ingredient": "Vegetable oil", "quantity": "1", "unit": "tbsp"},
-        {"name": "scallions", "ingredient": "Scallion", "quantity": "2", "note": "in 4 cm pieces"},
-        {"name": "sesame seeds", "ingredient": "Sesame seeds", "quantity": "1", "unit": "tbsp", "note": "toasted"},
-        {"name": "head of soft lettuce", "ingredient": "Lettuce", "quantity": "1", "note": "leaves washed"},
-        {"name": "ssamjang", "ingredient": "Ssamjang", "quantity": "4", "unit": "tbsp", "note": "or gochujang mixed with a little miso"},
-        {"name": "short-grain rice", "ingredient": "Rice", "quantity": "300", "unit": "g", "note": "cooked, to serve"},
-        {"name": "small Korean pear", "ingredient": "Pear", "quantity": "1", "note": "peeled and grated, or a ripe ordinary pear", "section": "For the marinade"},
-        {"name": "garlic", "ingredient": "Garlic", "quantity": "4", "unit": "clove", "note": "crushed", "section": "For the marinade"},
-        {"name": "soy sauce", "ingredient": "Soy sauce", "quantity": "80", "unit": "ml", "section": "For the marinade"},
-        {"name": "brown sugar", "ingredient": "Brown sugar", "quantity": "2", "unit": "tbsp", "section": "For the marinade"},
-        {"name": "sesame oil", "ingredient": "Sesame oil", "quantity": "1.5", "unit": "tbsp", "section": "For the marinade"},
-        {"name": "black pepper", "ingredient": "Black pepper", "quantity": "0.5", "unit": "tsp", "section": "For the marinade"}
+        {
+          "name": "beef rib eye",
+          "ingredient": "Beef",
+          "quantity": "700",
+          "unit": "g",
+          "note": "or sirloin, sliced as thin as paper"
+        },
+        {
+          "name": "onion",
+          "ingredient": "Onion",
+          "quantity": "1",
+          "note": "thinly sliced"
+        },
+        {
+          "name": "carrot",
+          "ingredient": "Carrot",
+          "quantity": "1",
+          "note": "in thin strips"
+        },
+        {
+          "name": "vegetable oil",
+          "ingredient": "Vegetable oil",
+          "quantity": "1",
+          "unit": "tbsp"
+        },
+        {
+          "name": "scallions",
+          "ingredient": "Scallion",
+          "quantity": "2",
+          "note": "in 4 cm pieces"
+        },
+        {
+          "name": "sesame seeds",
+          "ingredient": "Sesame seeds",
+          "quantity": "1",
+          "unit": "tbsp",
+          "note": "toasted"
+        },
+        {
+          "name": "head of soft lettuce",
+          "ingredient": "Lettuce",
+          "quantity": "1",
+          "note": "leaves washed"
+        },
+        {
+          "name": "ssamjang",
+          "ingredient": "Ssamjang",
+          "quantity": "4",
+          "unit": "tbsp",
+          "note": "or gochujang mixed with a little miso"
+        },
+        {
+          "name": "short-grain rice",
+          "ingredient": "Rice",
+          "quantity": "300",
+          "unit": "g",
+          "note": "cooked, to serve"
+        },
+        {
+          "name": "small Korean pear",
+          "ingredient": "Pear",
+          "quantity": "1",
+          "note": "peeled and grated, or a ripe ordinary pear",
+          "section": "For the marinade"
+        },
+        {
+          "name": "garlic",
+          "ingredient": "Garlic",
+          "quantity": "4",
+          "unit": "clove",
+          "note": "crushed",
+          "section": "For the marinade"
+        },
+        {
+          "name": "soy sauce",
+          "ingredient": "Soy sauce",
+          "quantity": "80",
+          "unit": "ml",
+          "section": "For the marinade"
+        },
+        {
+          "name": "brown sugar",
+          "ingredient": "Brown sugar",
+          "quantity": "2",
+          "unit": "tbsp",
+          "section": "For the marinade"
+        },
+        {
+          "name": "sesame oil",
+          "ingredient": "Sesame oil",
+          "quantity": "1.5",
+          "unit": "tbsp",
+          "section": "For the marinade"
+        },
+        {
+          "name": "black pepper",
+          "ingredient": "Black pepper",
+          "quantity": "0.5",
+          "unit": "tsp",
+          "section": "For the marinade"
+        }
       ],
       "steps": [
-        {"instruction": "Mix the grated pear, garlic, soy sauce, sugar, sesame oil and pepper in a large bowl."},
-        {"instruction": "Pull the slices of beef apart, turn them in the marinade with the onion and carrot, and leave them in the fridge.", "duration_seconds": 3600},
-        {"instruction": "Heat a wide pan or a griddle with a little of the vegetable oil until it smokes."},
-        {"instruction": "Cook the beef and vegetables in 3 batches, in one layer, until the edges are brown and no pink is left.", "duration_seconds": 480},
-        {"instruction": "Throw in the scallions with the last batch, put everything together and scatter the sesame seeds over it."},
-        {"instruction": "Serve hot with rice. Each person wraps meat in a lettuce leaf with a dab of ssamjang."}
+        {
+          "instruction": "Mix the grated pear, garlic, soy sauce, sugar, sesame oil and pepper in a large bowl."
+        },
+        {
+          "instruction": "Pull the slices of beef apart, turn them in the marinade with the onion and carrot, and leave them in the fridge.",
+          "duration_seconds": 3600
+        },
+        {
+          "instruction": "Heat a wide pan or a griddle with a little of the vegetable oil until it smokes."
+        },
+        {
+          "instruction": "Cook the beef and vegetables in 3 batches, in one layer, until the edges are brown and no pink is left.",
+          "duration_seconds": 480
+        },
+        {
+          "instruction": "Throw in the scallions with the last batch, put everything together and scatter the sesame seeds over it."
+        },
+        {
+          "instruction": "Serve hot with rice. Each person wraps meat in a lettuce leaf with a dab of ssamjang."
+        }
       ]
     },
     {
@@ -125,34 +458,146 @@
       "cook_minutes": 20,
       "total_minutes": 55,
       "difficulty": "medium",
-      "countries": ["KR"],
-      "terms": [{"kind": "specialty", "name": "Noodles"}],
+      "course": "main",
+      "countries": [
+        "KR"
+      ],
+      "terms": [
+        {
+          "kind": "specialty",
+          "name": "Noodles"
+        }
+      ],
       "ingredients": [
-        {"name": "sweet potato glass noodles", "ingredient": "Glass noodles", "quantity": "300", "unit": "g", "note": "dangmyeon"},
-        {"name": "dried shiitake mushrooms", "ingredient": "Shiitake mushroom", "quantity": "8", "note": "soaked for 30 minutes in hot water"},
-        {"name": "spinach", "ingredient": "Spinach", "quantity": "200", "unit": "g"},
-        {"name": "onion", "ingredient": "Onion", "quantity": "1", "note": "sliced"},
-        {"name": "carrots", "ingredient": "Carrot", "quantity": "2", "note": "in matchsticks"},
-        {"name": "red bell pepper", "ingredient": "Bell pepper", "quantity": "1", "note": "in thin strips"},
-        {"name": "eggs", "ingredient": "Egg", "quantity": "2", "note": "beaten"},
-        {"name": "vegetable oil", "ingredient": "Vegetable oil", "quantity": "3", "unit": "tbsp"},
-        {"name": "salt", "ingredient": "Salt", "quantity": "0.5", "unit": "tsp"},
-        {"name": "sesame seeds", "ingredient": "Sesame seeds", "quantity": "1", "unit": "tbsp", "note": "toasted"},
-        {"name": "soy sauce", "ingredient": "Soy sauce", "quantity": "6", "unit": "tbsp", "section": "For the sauce"},
-        {"name": "brown sugar", "ingredient": "Brown sugar", "quantity": "3", "unit": "tbsp", "section": "For the sauce"},
-        {"name": "garlic", "ingredient": "Garlic", "quantity": "2", "unit": "clove", "note": "crushed", "section": "For the sauce"},
-        {"name": "sesame oil", "ingredient": "Sesame oil", "quantity": "3", "unit": "tbsp", "section": "For the sauce"},
-        {"name": "black pepper", "ingredient": "Black pepper", "quantity": "0.5", "unit": "tsp", "section": "For the sauce"}
+        {
+          "name": "sweet potato glass noodles",
+          "ingredient": "Glass noodles",
+          "quantity": "300",
+          "unit": "g",
+          "note": "dangmyeon"
+        },
+        {
+          "name": "dried shiitake mushrooms",
+          "ingredient": "Shiitake mushroom",
+          "quantity": "8",
+          "note": "soaked for 30 minutes in hot water"
+        },
+        {
+          "name": "spinach",
+          "ingredient": "Spinach",
+          "quantity": "200",
+          "unit": "g"
+        },
+        {
+          "name": "onion",
+          "ingredient": "Onion",
+          "quantity": "1",
+          "note": "sliced"
+        },
+        {
+          "name": "carrots",
+          "ingredient": "Carrot",
+          "quantity": "2",
+          "note": "in matchsticks"
+        },
+        {
+          "name": "red bell pepper",
+          "ingredient": "Bell pepper",
+          "quantity": "1",
+          "note": "in thin strips"
+        },
+        {
+          "name": "eggs",
+          "ingredient": "Egg",
+          "quantity": "2",
+          "note": "beaten"
+        },
+        {
+          "name": "vegetable oil",
+          "ingredient": "Vegetable oil",
+          "quantity": "3",
+          "unit": "tbsp"
+        },
+        {
+          "name": "salt",
+          "ingredient": "Salt",
+          "quantity": "0.5",
+          "unit": "tsp"
+        },
+        {
+          "name": "sesame seeds",
+          "ingredient": "Sesame seeds",
+          "quantity": "1",
+          "unit": "tbsp",
+          "note": "toasted"
+        },
+        {
+          "name": "soy sauce",
+          "ingredient": "Soy sauce",
+          "quantity": "6",
+          "unit": "tbsp",
+          "section": "For the sauce"
+        },
+        {
+          "name": "brown sugar",
+          "ingredient": "Brown sugar",
+          "quantity": "3",
+          "unit": "tbsp",
+          "section": "For the sauce"
+        },
+        {
+          "name": "garlic",
+          "ingredient": "Garlic",
+          "quantity": "2",
+          "unit": "clove",
+          "note": "crushed",
+          "section": "For the sauce"
+        },
+        {
+          "name": "sesame oil",
+          "ingredient": "Sesame oil",
+          "quantity": "3",
+          "unit": "tbsp",
+          "section": "For the sauce"
+        },
+        {
+          "name": "black pepper",
+          "ingredient": "Black pepper",
+          "quantity": "0.5",
+          "unit": "tsp",
+          "section": "For the sauce"
+        }
       ],
       "steps": [
-        {"instruction": "Mix the soy sauce, brown sugar, garlic, sesame oil and black pepper."},
-        {"instruction": "Pour the eggs into a lightly oiled pan, cook a thin firm omelette and cut it in strips.", "duration_seconds": 120},
-        {"instruction": "Dip the spinach in boiling water for 30 seconds, cool it in cold water, squeeze it dry and cut it. Keep the water boiling."},
-        {"instruction": "Boil the noodles in it until soft and springy. Drain, rinse with cold water and cut them twice with scissors.", "duration_seconds": 420},
-        {"instruction": "Squeeze the mushrooms, slice them without the stems and fry them in a little oil with 1 tablespoon of the sauce.", "duration_seconds": 180},
-        {"instruction": "Fry the onion, carrots and bell pepper in the rest of the oil with the salt until just tender.", "duration_seconds": 240},
-        {"instruction": "Put the noodles and the rest of the sauce in the pan and turn them over medium heat until they are glossy and brown.", "duration_seconds": 180},
-        {"instruction": "Mix in all the vegetables, and finish with the omelette strips and sesame seeds."}
+        {
+          "instruction": "Mix the soy sauce, brown sugar, garlic, sesame oil and black pepper."
+        },
+        {
+          "instruction": "Pour the eggs into a lightly oiled pan, cook a thin firm omelette and cut it in strips.",
+          "duration_seconds": 120
+        },
+        {
+          "instruction": "Dip the spinach in boiling water for 30 seconds, cool it in cold water, squeeze it dry and cut it. Keep the water boiling."
+        },
+        {
+          "instruction": "Boil the noodles in it until soft and springy. Drain, rinse with cold water and cut them twice with scissors.",
+          "duration_seconds": 420
+        },
+        {
+          "instruction": "Squeeze the mushrooms, slice them without the stems and fry them in a little oil with 1 tablespoon of the sauce.",
+          "duration_seconds": 180
+        },
+        {
+          "instruction": "Fry the onion, carrots and bell pepper in the rest of the oil with the salt until just tender.",
+          "duration_seconds": 240
+        },
+        {
+          "instruction": "Put the noodles and the rest of the sauce in the pan and turn them over medium heat until they are glossy and brown.",
+          "duration_seconds": 180
+        },
+        {
+          "instruction": "Mix in all the vegetables, and finish with the omelette strips and sesame seeds."
+        }
       ]
     },
     {
@@ -164,28 +609,2278 @@
       "cook_minutes": 20,
       "total_minutes": 110,
       "difficulty": "medium",
-      "countries": ["KR"],
-      "terms": [{"kind": "specialty", "name": "Dessert"}],
+      "course": "dessert",
+      "countries": [
+        "KR"
+      ],
+      "terms": [
+        {
+          "kind": "specialty",
+          "name": "Dessert"
+        }
+      ],
       "ingredients": [
-        {"name": "plain flour", "ingredient": "Wheat flour", "quantity": "250", "unit": "g"},
-        {"name": "glutinous rice flour", "ingredient": "Glutinous rice flour", "quantity": "80", "unit": "g"},
-        {"name": "sugar", "ingredient": "Sugar", "quantity": "1", "unit": "tbsp"},
-        {"name": "instant yeast", "ingredient": "Yeast", "quantity": "5", "unit": "g"},
-        {"name": "salt", "ingredient": "Salt", "quantity": "0.5", "unit": "tsp"},
-        {"name": "warm milk", "ingredient": "Milk", "quantity": "240", "unit": "ml"},
-        {"name": "vegetable oil", "ingredient": "Vegetable oil", "quantity": "5", "unit": "tbsp"},
-        {"name": "dark brown sugar", "ingredient": "Brown sugar", "quantity": "100", "unit": "g", "section": "For the filling"},
-        {"name": "roasted peanuts", "ingredient": "Peanut", "quantity": "40", "unit": "g", "note": "finely chopped", "section": "For the filling"},
-        {"name": "ground cinnamon", "ingredient": "Cinnamon", "quantity": "1", "unit": "tsp", "section": "For the filling"}
+        {
+          "name": "plain flour",
+          "ingredient": "Wheat flour",
+          "quantity": "250",
+          "unit": "g"
+        },
+        {
+          "name": "glutinous rice flour",
+          "ingredient": "Glutinous rice flour",
+          "quantity": "80",
+          "unit": "g"
+        },
+        {
+          "name": "sugar",
+          "ingredient": "Sugar",
+          "quantity": "1",
+          "unit": "tbsp"
+        },
+        {
+          "name": "instant yeast",
+          "ingredient": "Yeast",
+          "quantity": "5",
+          "unit": "g"
+        },
+        {
+          "name": "salt",
+          "ingredient": "Salt",
+          "quantity": "0.5",
+          "unit": "tsp"
+        },
+        {
+          "name": "warm milk",
+          "ingredient": "Milk",
+          "quantity": "240",
+          "unit": "ml"
+        },
+        {
+          "name": "vegetable oil",
+          "ingredient": "Vegetable oil",
+          "quantity": "5",
+          "unit": "tbsp"
+        },
+        {
+          "name": "dark brown sugar",
+          "ingredient": "Brown sugar",
+          "quantity": "100",
+          "unit": "g",
+          "section": "For the filling"
+        },
+        {
+          "name": "roasted peanuts",
+          "ingredient": "Peanut",
+          "quantity": "40",
+          "unit": "g",
+          "note": "finely chopped",
+          "section": "For the filling"
+        },
+        {
+          "name": "ground cinnamon",
+          "ingredient": "Cinnamon",
+          "quantity": "1",
+          "unit": "tsp",
+          "section": "For the filling"
+        }
       ],
       "steps": [
-        {"instruction": "Mix both flours with the sugar, yeast and salt. Stir in the warm milk and 1 tablespoon of the oil to a soft, sticky dough."},
-        {"instruction": "Cover and let it rise until doubled.", "duration_seconds": 3600},
-        {"instruction": "Mix the brown sugar, peanuts and cinnamon."},
-        {"instruction": "Oil your hands. Take an eighth of the dough, flatten it in your palm, put a heaped tablespoon of filling in the middle and pinch it well shut."},
-        {"instruction": "Heat 2 tablespoons of oil in a pan over medium heat. Lay in the balls with the seam down and fry for 1 minute, until the bottom is light gold."},
-        {"instruction": "Turn them over and press them flat with an oiled spatula. Fry until deep golden, turn once more and cook the other side. Do the rest with the rest of the oil.", "duration_seconds": 1080},
-        {"instruction": "Let them cool for 5 minutes, because the sugar inside burns."}
+        {
+          "instruction": "Mix both flours with the sugar, yeast and salt. Stir in the warm milk and 1 tablespoon of the oil to a soft, sticky dough."
+        },
+        {
+          "instruction": "Cover and let it rise until doubled.",
+          "duration_seconds": 3600
+        },
+        {
+          "instruction": "Mix the brown sugar, peanuts and cinnamon."
+        },
+        {
+          "instruction": "Oil your hands. Take an eighth of the dough, flatten it in your palm, put a heaped tablespoon of filling in the middle and pinch it well shut."
+        },
+        {
+          "instruction": "Heat 2 tablespoons of oil in a pan over medium heat. Lay in the balls with the seam down and fry for 1 minute, until the bottom is light gold."
+        },
+        {
+          "instruction": "Turn them over and press them flat with an oiled spatula. Fry until deep golden, turn once more and cook the other side. Do the rest with the rest of the oil.",
+          "duration_seconds": 1080
+        },
+        {
+          "instruction": "Let them cool for 5 minutes, because the sugar inside burns."
+        }
+      ]
+    },
+    {
+      "title": "Tteokbokki, chewy rice cakes in spicy sauce",
+      "wikipedia": "Tteokbokki",
+      "description": "Soft, chewy rice cakes and fish cakes in a glossy red sauce, sweet first and hot after. The street snack that all of Korea eats after school. Stir often, since the rice cakes stick.",
+      "servings": 3,
+      "prep_minutes": 10,
+      "cook_minutes": 20,
+      "total_minutes": 40,
+      "difficulty": "easy",
+      "course": "main",
+      "countries": [
+        "KR"
+      ],
+      "terms": [
+        {
+          "kind": "specialty",
+          "name": "Stew"
+        }
+      ],
+      "ingredients": [
+        {
+          "name": "cylinder rice cakes",
+          "ingredient": "Rice cakes",
+          "quantity": "400",
+          "unit": "g",
+          "note": "tteokbokki-tteok, fresh or frozen"
+        },
+        {
+          "name": "fish cake sheets",
+          "ingredient": "Fish cake",
+          "quantity": "150",
+          "unit": "g",
+          "note": "eomuk, cut in triangles"
+        },
+        {
+          "name": "anchovy and kelp stock",
+          "ingredient": "Anchovy stock",
+          "quantity": "600",
+          "unit": "ml",
+          "note": "or water"
+        },
+        {
+          "name": "gochujang",
+          "ingredient": "Gochujang",
+          "quantity": "3",
+          "unit": "tbsp",
+          "note": "Korean chili paste, often contains wheat"
+        },
+        {
+          "name": "gochugaru",
+          "ingredient": "Gochugaru",
+          "quantity": "1",
+          "unit": "tbsp",
+          "note": "Korean chili flakes"
+        },
+        {
+          "name": "soy sauce",
+          "ingredient": "Soy sauce",
+          "quantity": "1",
+          "unit": "tbsp"
+        },
+        {
+          "name": "sugar",
+          "ingredient": "Sugar",
+          "quantity": "1.5",
+          "unit": "tbsp"
+        },
+        {
+          "name": "garlic",
+          "ingredient": "Garlic",
+          "quantity": "2",
+          "unit": "clove",
+          "note": "grated"
+        },
+        {
+          "name": "scallions",
+          "ingredient": "Scallion",
+          "quantity": "3",
+          "note": "in 4 cm pieces"
+        },
+        {
+          "name": "eggs",
+          "ingredient": "Egg",
+          "quantity": "2"
+        },
+        {
+          "name": "toasted sesame seeds",
+          "ingredient": "Sesame seeds",
+          "quantity": "1",
+          "unit": "tsp"
+        }
+      ],
+      "steps": [
+        {
+          "instruction": "Soak the rice cakes in lukewarm water for 10 minutes and drain them.",
+          "duration_seconds": 600
+        },
+        {
+          "instruction": "Boil the eggs for 9 minutes, cool them in cold water and peel them.",
+          "duration_seconds": 540
+        },
+        {
+          "instruction": "Bring the stock to a boil in a wide pan. Stir in the gochujang, gochugaru, soy sauce, sugar and garlic until smooth."
+        },
+        {
+          "instruction": "Add the rice cakes and simmer for 8 minutes, stirring often.",
+          "duration_seconds": 480
+        },
+        {
+          "instruction": "Add the fish cakes, scallions and eggs. Simmer for 4 to 5 minutes, until the sauce is thick and shiny and the rice cakes are soft all through.",
+          "duration_seconds": 300
+        },
+        {
+          "instruction": "Sprinkle with the sesame seeds and serve at once, before the rice cakes harden."
+        }
+      ]
+    },
+    {
+      "title": "Gimbap, seaweed rice rolls",
+      "wikipedia": "Gimbap",
+      "description": "Rice seasoned with sesame oil and rolled in seaweed with egg, spinach, carrot, ham and yellow radish. The picnic food of Korea: every slice has all the colors.",
+      "servings": 4,
+      "prep_minutes": 40,
+      "cook_minutes": 35,
+      "total_minutes": 75,
+      "difficulty": "medium",
+      "course": "main",
+      "countries": [
+        "KR"
+      ],
+      "terms": [
+        {
+          "kind": "specialty",
+          "name": "Rice"
+        }
+      ],
+      "ingredients": [
+        {
+          "name": "short-grain rice",
+          "ingredient": "Rice",
+          "quantity": "320",
+          "unit": "g"
+        },
+        {
+          "name": "water",
+          "ingredient": "Water",
+          "quantity": "390",
+          "unit": "ml"
+        },
+        {
+          "name": "sesame oil",
+          "ingredient": "Sesame oil",
+          "quantity": "2",
+          "unit": "tbsp"
+        },
+        {
+          "name": "salt",
+          "ingredient": "Salt",
+          "quantity": "1",
+          "unit": "tsp"
+        },
+        {
+          "name": "dried seaweed sheets",
+          "ingredient": "Nori",
+          "quantity": "4",
+          "note": "gim or sushi nori"
+        },
+        {
+          "name": "yellow pickled radish",
+          "ingredient": "Pickled radish",
+          "quantity": "4",
+          "note": "long strips of danmuji"
+        },
+        {
+          "name": "cooked ham",
+          "ingredient": "Ham",
+          "quantity": "120",
+          "unit": "g",
+          "note": "in long strips"
+        },
+        {
+          "name": "spinach",
+          "ingredient": "Spinach",
+          "quantity": "200",
+          "unit": "g"
+        },
+        {
+          "name": "carrots",
+          "ingredient": "Carrot",
+          "quantity": "2",
+          "note": "in thin matchsticks"
+        },
+        {
+          "name": "eggs",
+          "ingredient": "Egg",
+          "quantity": "3",
+          "note": "beaten"
+        },
+        {
+          "name": "vegetable oil",
+          "ingredient": "Vegetable oil",
+          "quantity": "1",
+          "unit": "tbsp"
+        },
+        {
+          "name": "toasted sesame seeds",
+          "ingredient": "Sesame seeds",
+          "quantity": "1",
+          "unit": "tbsp"
+        }
+      ],
+      "steps": [
+        {
+          "instruction": "Rinse the rice and cook it with the water, covered, over low heat for 12 minutes. Rest it off the heat for 10 minutes.",
+          "duration_seconds": 1320
+        },
+        {
+          "instruction": "Season the hot rice with half the sesame oil and half the salt. Let it cool until just warm."
+        },
+        {
+          "instruction": "Boil the spinach for 30 seconds, rinse it cold and squeeze it dry. Mix it with 1 teaspoon of sesame oil and a pinch of salt."
+        },
+        {
+          "instruction": "Heat a little vegetable oil in a pan. Fry the carrots with a pinch of salt for 2 minutes, then warm the ham for 1 minute. Take them out.",
+          "duration_seconds": 180
+        },
+        {
+          "instruction": "Cook the eggs as a flat omelette in the same pan, until fully set, and cut it in long strips."
+        },
+        {
+          "instruction": "Lay a seaweed sheet on a bamboo mat, shiny side down. Spread a quarter of the rice over it and leave 3 cm free at the far edge."
+        },
+        {
+          "instruction": "Lay strips of radish, ham, egg, carrot and spinach near the front edge. Roll up tightly and seal the edge with a little water."
+        },
+        {
+          "instruction": "Brush the rolls with the rest of the sesame oil, scatter the sesame seeds on top and cut them in 1.5 cm slices. Eat them the same day."
+        }
+      ]
+    },
+    {
+      "title": "Samgyetang, ginseng chicken soup",
+      "wikipedia": "Samgye-tang",
+      "description": "A small whole chicken filled with sticky rice, garlic and jujubes, simmered in a clear ginseng broth. Koreans eat it on the hottest days of summer. Season at the table with salt.",
+      "servings": 2,
+      "prep_minutes": 20,
+      "cook_minutes": 75,
+      "total_minutes": 155,
+      "difficulty": "medium",
+      "course": "soup",
+      "countries": [
+        "KR"
+      ],
+      "terms": [
+        {
+          "kind": "specialty",
+          "name": "Soup"
+        }
+      ],
+      "ingredients": [
+        {
+          "name": "small whole chickens",
+          "ingredient": "Chicken",
+          "quantity": "2",
+          "note": "about 500 g each, cleaned"
+        },
+        {
+          "name": "glutinous rice",
+          "ingredient": "Glutinous rice",
+          "quantity": "100",
+          "unit": "g"
+        },
+        {
+          "name": "ginseng roots",
+          "ingredient": "Ginseng",
+          "quantity": "2",
+          "note": "small and fresh, or 10 g dried slices"
+        },
+        {
+          "name": "garlic",
+          "ingredient": "Garlic",
+          "quantity": "8",
+          "unit": "clove",
+          "note": "peeled"
+        },
+        {
+          "name": "dried jujubes",
+          "ingredient": "Jujube",
+          "quantity": "6",
+          "note": "or dates"
+        },
+        {
+          "name": "fresh ginger",
+          "ingredient": "Ginger",
+          "quantity": "4",
+          "unit": "slice"
+        },
+        {
+          "name": "water",
+          "ingredient": "Water",
+          "quantity": "2.2",
+          "unit": "l"
+        },
+        {
+          "name": "scallions",
+          "ingredient": "Scallion",
+          "quantity": "2",
+          "note": "sliced thin"
+        },
+        {
+          "name": "salt",
+          "ingredient": "Salt",
+          "text": "Salt and black pepper, to serve"
+        }
+      ],
+      "steps": [
+        {
+          "instruction": "Rinse the glutinous rice and soak it in cold water for 1 hour. Drain it.",
+          "duration_seconds": 3600
+        },
+        {
+          "instruction": "Trim the extra fat from the chickens. Fill each one two-thirds full with rice, 2 garlic cloves and 1 jujube, because the rice swells."
+        },
+        {
+          "instruction": "Cross the legs and tie them with kitchen string, so that the filling stays inside."
+        },
+        {
+          "instruction": "Put the chickens in a pot where they fit closely. Add the water, ginseng, ginger and the rest of the garlic and jujubes."
+        },
+        {
+          "instruction": "Bring to a boil and skim off the foam. Cover and simmer for 60 to 70 minutes.",
+          "duration_seconds": 4200
+        },
+        {
+          "instruction": "Check that the thigh and the rice filling both reach 74 °C in the center, and that the rice is fully soft."
+        },
+        {
+          "instruction": "Serve each chicken in a hot bowl with its broth and the scallions. Season with salt and pepper at the table."
+        }
+      ]
+    },
+    {
+      "title": "Dak-galbi, spicy stir-fried chicken from Chuncheon",
+      "wikipedia": "Dak-galbi",
+      "description": "Chicken in a red chili marinade, fried on a big pan with cabbage, sweet potato and rice cakes. Many people fry rice in the last of the sauce to finish the meal.",
+      "servings": 4,
+      "prep_minutes": 25,
+      "cook_minutes": 25,
+      "total_minutes": 80,
+      "difficulty": "easy",
+      "course": "main",
+      "countries": [
+        "KR"
+      ],
+      "terms": [
+        {
+          "kind": "region",
+          "name": "Chuncheon",
+          "country": "KR"
+        }
+      ],
+      "ingredients": [
+        {
+          "name": "boneless chicken thighs",
+          "ingredient": "Chicken",
+          "quantity": "700",
+          "unit": "g",
+          "note": "in 3 cm pieces"
+        },
+        {
+          "name": "white cabbage",
+          "ingredient": "Cabbage",
+          "quantity": "350",
+          "unit": "g",
+          "note": "in large pieces"
+        },
+        {
+          "name": "sweet potato",
+          "ingredient": "Sweet potato",
+          "quantity": "250",
+          "unit": "g",
+          "note": "peeled, in 5 mm thick sticks"
+        },
+        {
+          "name": "cylinder rice cakes",
+          "ingredient": "Rice cakes",
+          "quantity": "200",
+          "unit": "g",
+          "note": "soaked in warm water"
+        },
+        {
+          "name": "onion",
+          "ingredient": "Onion",
+          "quantity": "1",
+          "note": "in wedges"
+        },
+        {
+          "name": "scallions",
+          "ingredient": "Scallion",
+          "quantity": "3",
+          "note": "in 4 cm pieces"
+        },
+        {
+          "name": "perilla leaves",
+          "ingredient": "Perilla",
+          "quantity": "10",
+          "note": "in strips, or Thai basil"
+        },
+        {
+          "name": "vegetable oil",
+          "ingredient": "Vegetable oil",
+          "quantity": "2",
+          "unit": "tbsp"
+        },
+        {
+          "name": "water",
+          "ingredient": "Water",
+          "quantity": "60",
+          "unit": "ml"
+        },
+        {
+          "name": "gochujang",
+          "ingredient": "Gochujang",
+          "quantity": "3",
+          "unit": "tbsp",
+          "section": "For the marinade"
+        },
+        {
+          "name": "gochugaru",
+          "ingredient": "Gochugaru",
+          "quantity": "2",
+          "unit": "tbsp",
+          "section": "For the marinade"
+        },
+        {
+          "name": "soy sauce",
+          "ingredient": "Soy sauce",
+          "quantity": "2",
+          "unit": "tbsp",
+          "section": "For the marinade"
+        },
+        {
+          "name": "rice wine",
+          "ingredient": "Rice wine",
+          "quantity": "2",
+          "unit": "tbsp",
+          "section": "For the marinade"
+        },
+        {
+          "name": "sugar",
+          "ingredient": "Sugar",
+          "quantity": "1.5",
+          "unit": "tbsp",
+          "section": "For the marinade"
+        },
+        {
+          "name": "garlic",
+          "ingredient": "Garlic",
+          "quantity": "5",
+          "unit": "clove",
+          "note": "grated",
+          "section": "For the marinade"
+        },
+        {
+          "name": "fresh ginger",
+          "ingredient": "Ginger",
+          "quantity": "1",
+          "unit": "tsp",
+          "note": "grated",
+          "section": "For the marinade"
+        },
+        {
+          "name": "sesame oil",
+          "ingredient": "Sesame oil",
+          "quantity": "1",
+          "unit": "tbsp",
+          "section": "For the marinade"
+        }
+      ],
+      "steps": [
+        {
+          "instruction": "Stir the gochujang, gochugaru, soy sauce, rice wine, sugar, garlic, ginger and sesame oil together. Mix with the chicken and leave it in the fridge for 30 minutes.",
+          "duration_seconds": 1800
+        },
+        {
+          "instruction": "Heat the oil in a very wide pan over medium heat. Spread out the sweet potato, cabbage and onion, and lay the chicken on top."
+        },
+        {
+          "instruction": "Cook for 5 minutes without stirring much, then add the water and turn everything over.",
+          "duration_seconds": 300
+        },
+        {
+          "instruction": "Stir-fry for 8 to 10 minutes, until the chicken reaches 74 °C in the center and the sweet potato is soft.",
+          "duration_seconds": 600
+        },
+        {
+          "instruction": "Add the drained rice cakes and scallions, and cook for 4 to 5 minutes, until the rice cakes are soft and the sauce clings.",
+          "duration_seconds": 300
+        },
+        {
+          "instruction": "Take the pan off the heat, stir in the perilla leaves and serve from the pan."
+        }
+      ]
+    },
+    {
+      "title": "Galbi, grilled marinated beef short ribs",
+      "wikipedia": "Galbi",
+      "description": "Thin-cut beef ribs in a sweet soy and pear marinade, grilled fast over high heat and wrapped in lettuce. The pear makes the meat tender and helps it brown.",
+      "servings": 4,
+      "prep_minutes": 30,
+      "cook_minutes": 10,
+      "total_minutes": 400,
+      "difficulty": "easy",
+      "course": "main",
+      "countries": [
+        "KR"
+      ],
+      "terms": [
+        {
+          "kind": "specialty",
+          "name": "Grill"
+        }
+      ],
+      "ingredients": [
+        {
+          "name": "beef short ribs",
+          "ingredient": "Beef",
+          "quantity": "1.4",
+          "unit": "kg",
+          "note": "cut across the bone, 8 mm thick"
+        },
+        {
+          "name": "lettuce leaves",
+          "ingredient": "Lettuce",
+          "quantity": "16"
+        },
+        {
+          "name": "ssamjang",
+          "ingredient": "Ssamjang",
+          "quantity": "4",
+          "unit": "tbsp",
+          "note": "Korean dipping paste"
+        },
+        {
+          "name": "toasted sesame seeds",
+          "ingredient": "Sesame seeds",
+          "quantity": "1",
+          "unit": "tbsp"
+        },
+        {
+          "name": "soy sauce",
+          "ingredient": "Soy sauce",
+          "quantity": "120",
+          "unit": "ml",
+          "section": "For the marinade"
+        },
+        {
+          "name": "water",
+          "ingredient": "Water",
+          "quantity": "100",
+          "unit": "ml",
+          "section": "For the marinade"
+        },
+        {
+          "name": "Asian pear",
+          "ingredient": "Pear",
+          "quantity": "1",
+          "note": "peeled, or a ripe pear",
+          "section": "For the marinade"
+        },
+        {
+          "name": "onion",
+          "ingredient": "Onion",
+          "quantity": "0.5",
+          "section": "For the marinade"
+        },
+        {
+          "name": "garlic",
+          "ingredient": "Garlic",
+          "quantity": "6",
+          "unit": "clove",
+          "section": "For the marinade"
+        },
+        {
+          "name": "fresh ginger",
+          "ingredient": "Ginger",
+          "quantity": "1",
+          "unit": "tsp",
+          "note": "grated",
+          "section": "For the marinade"
+        },
+        {
+          "name": "brown sugar",
+          "ingredient": "Brown sugar",
+          "quantity": "4",
+          "unit": "tbsp",
+          "section": "For the marinade"
+        },
+        {
+          "name": "sesame oil",
+          "ingredient": "Sesame oil",
+          "quantity": "2",
+          "unit": "tbsp",
+          "section": "For the marinade"
+        },
+        {
+          "name": "black pepper",
+          "ingredient": "Black pepper",
+          "quantity": "0.5",
+          "unit": "tsp",
+          "section": "For the marinade"
+        }
+      ],
+      "steps": [
+        {
+          "instruction": "Soak the ribs in cold water in the fridge for 20 minutes to remove the bone splinters and blood. Pat them dry.",
+          "duration_seconds": 1200
+        },
+        {
+          "instruction": "Blend the pear, onion, garlic and ginger. Stir in the soy sauce, water, brown sugar, sesame oil and pepper."
+        },
+        {
+          "instruction": "Pour the marinade over the ribs and turn them well. Leave them in the fridge for 6 hours.",
+          "duration_seconds": 21600
+        },
+        {
+          "instruction": "Heat a grill or a heavy pan until very hot. Lift the ribs out of the marinade, let them drip and throw the marinade away."
+        },
+        {
+          "instruction": "Grill for 2 to 3 minutes on each side, until dark brown at the edges and at least 63 °C in the meat.",
+          "duration_seconds": 360
+        },
+        {
+          "instruction": "Cut the meat between the bones with scissors and sprinkle with the sesame seeds. Wrap it in the lettuce with a little ssamjang."
+        }
+      ]
+    },
+    {
+      "title": "Galbi-jjim, braised short ribs for feast days",
+      "wikipedia": "Galbi-jjim",
+      "description": "Beef ribs braised in soy sauce and pear until they fall off the bone, with chestnuts, radish and jujubes. A dish for the New Year and the harvest festival, easy to make a day ahead.",
+      "servings": 6,
+      "prep_minutes": 40,
+      "cook_minutes": 160,
+      "total_minutes": 230,
+      "difficulty": "medium",
+      "course": "main",
+      "countries": [
+        "KR"
+      ],
+      "terms": [
+        {
+          "kind": "specialty",
+          "name": "Stew"
+        }
+      ],
+      "ingredients": [
+        {
+          "name": "thick beef short ribs",
+          "ingredient": "Beef",
+          "quantity": "1.8",
+          "unit": "kg",
+          "note": "in 5 cm pieces"
+        },
+        {
+          "name": "daikon radish",
+          "ingredient": "Daikon",
+          "quantity": "350",
+          "unit": "g",
+          "note": "in large chunks"
+        },
+        {
+          "name": "carrots",
+          "ingredient": "Carrot",
+          "quantity": "2",
+          "note": "in large chunks"
+        },
+        {
+          "name": "dried shiitake mushrooms",
+          "ingredient": "Shiitake",
+          "quantity": "6",
+          "note": "soaked in hot water until soft"
+        },
+        {
+          "name": "peeled chestnuts",
+          "ingredient": "Chestnut",
+          "quantity": "10",
+          "note": "cooked"
+        },
+        {
+          "name": "dried jujubes",
+          "ingredient": "Jujube",
+          "quantity": "8",
+          "note": "or dates"
+        },
+        {
+          "name": "water",
+          "ingredient": "Water",
+          "quantity": "900",
+          "unit": "ml"
+        },
+        {
+          "name": "sesame oil",
+          "ingredient": "Sesame oil",
+          "quantity": "1",
+          "unit": "tbsp"
+        },
+        {
+          "name": "soy sauce",
+          "ingredient": "Soy sauce",
+          "quantity": "130",
+          "unit": "ml",
+          "section": "For the sauce"
+        },
+        {
+          "name": "Asian pear",
+          "ingredient": "Pear",
+          "quantity": "1",
+          "note": "peeled, or a ripe pear",
+          "section": "For the sauce"
+        },
+        {
+          "name": "onion",
+          "ingredient": "Onion",
+          "quantity": "1",
+          "section": "For the sauce"
+        },
+        {
+          "name": "garlic",
+          "ingredient": "Garlic",
+          "quantity": "8",
+          "unit": "clove",
+          "section": "For the sauce"
+        },
+        {
+          "name": "fresh ginger",
+          "ingredient": "Ginger",
+          "quantity": "1",
+          "unit": "tbsp",
+          "note": "grated",
+          "section": "For the sauce"
+        },
+        {
+          "name": "rice wine",
+          "ingredient": "Rice wine",
+          "quantity": "60",
+          "unit": "ml",
+          "section": "For the sauce"
+        },
+        {
+          "name": "brown sugar",
+          "ingredient": "Brown sugar",
+          "quantity": "3",
+          "unit": "tbsp",
+          "section": "For the sauce"
+        },
+        {
+          "name": "black pepper",
+          "ingredient": "Black pepper",
+          "quantity": "0.5",
+          "unit": "tsp",
+          "section": "For the sauce"
+        }
+      ],
+      "steps": [
+        {
+          "instruction": "Soak the ribs in cold water in the fridge for 30 minutes. Drain, boil them in fresh water for 8 minutes, then rinse off the foam.",
+          "duration_seconds": 2280
+        },
+        {
+          "instruction": "Blend the pear, onion, garlic and ginger. Stir in the soy sauce, rice wine, brown sugar and pepper."
+        },
+        {
+          "instruction": "Put the ribs in a clean pot with the sauce and the 900 ml of water. Cover and simmer over low heat for 90 minutes.",
+          "duration_seconds": 5400
+        },
+        {
+          "instruction": "Add the daikon, carrots, drained shiitake mushrooms, chestnuts and jujubes. Simmer for 35 to 40 minutes, until the meat slides off the bone.",
+          "duration_seconds": 2400
+        },
+        {
+          "instruction": "Skim off the fat. Boil without the lid for 10 to 15 minutes, spooning the sauce over, until it is thick and shiny.",
+          "duration_seconds": 900
+        },
+        {
+          "instruction": "Stir in the sesame oil and serve with rice."
+        }
+      ]
+    },
+    {
+      "title": "Haemul pajeon, seafood and scallion pancake",
+      "wikipedia": "Pajeon",
+      "description": "A large, crisp pancake packed with whole scallions, shrimp and squid, a favorite on rainy days. Use plenty of oil and ice-cold batter for a crunchy edge.",
+      "servings": 4,
+      "prep_minutes": 20,
+      "cook_minutes": 20,
+      "total_minutes": 40,
+      "difficulty": "easy",
+      "course": "starter",
+      "countries": [
+        "KR"
+      ],
+      "terms": [
+        {
+          "kind": "specialty",
+          "name": "Fritter"
+        }
+      ],
+      "ingredients": [
+        {
+          "name": "scallions",
+          "ingredient": "Scallion",
+          "quantity": "200",
+          "unit": "g",
+          "note": "cut to the width of the pan"
+        },
+        {
+          "name": "shrimp",
+          "ingredient": "Shrimp",
+          "quantity": "150",
+          "unit": "g",
+          "note": "peeled, chopped"
+        },
+        {
+          "name": "cleaned squid",
+          "ingredient": "Squid",
+          "quantity": "150",
+          "unit": "g",
+          "note": "in thin strips"
+        },
+        {
+          "name": "wheat flour",
+          "ingredient": "Wheat flour",
+          "quantity": "150",
+          "unit": "g"
+        },
+        {
+          "name": "rice flour",
+          "ingredient": "Rice flour",
+          "quantity": "40",
+          "unit": "g",
+          "note": "or potato starch"
+        },
+        {
+          "name": "salt",
+          "ingredient": "Salt",
+          "quantity": "0.75",
+          "unit": "tsp"
+        },
+        {
+          "name": "ice water",
+          "ingredient": "Water",
+          "quantity": "260",
+          "unit": "ml"
+        },
+        {
+          "name": "eggs",
+          "ingredient": "Egg",
+          "quantity": "2",
+          "note": "beaten"
+        },
+        {
+          "name": "vegetable oil",
+          "ingredient": "Vegetable oil",
+          "quantity": "6",
+          "unit": "tbsp"
+        },
+        {
+          "name": "soy sauce",
+          "ingredient": "Soy sauce",
+          "quantity": "3",
+          "unit": "tbsp",
+          "section": "For the dip"
+        },
+        {
+          "name": "rice vinegar",
+          "ingredient": "Rice vinegar",
+          "quantity": "1.5",
+          "unit": "tbsp",
+          "section": "For the dip"
+        },
+        {
+          "name": "gochugaru",
+          "ingredient": "Gochugaru",
+          "quantity": "1",
+          "unit": "tsp",
+          "section": "For the dip"
+        },
+        {
+          "name": "toasted sesame seeds",
+          "ingredient": "Sesame seeds",
+          "quantity": "1",
+          "unit": "tsp",
+          "section": "For the dip"
+        }
+      ],
+      "steps": [
+        {
+          "instruction": "Mix the soy sauce, rice vinegar, gochugaru and sesame seeds for the dip."
+        },
+        {
+          "instruction": "Pat the shrimp and squid very dry."
+        },
+        {
+          "instruction": "Whisk the wheat flour, rice flour and salt with the ice water, only until there are no dry spots."
+        },
+        {
+          "instruction": "Heat 2 tablespoons of oil in a large pan over medium-high heat. Lay half the scallions side by side and pour a third of the batter over them."
+        },
+        {
+          "instruction": "Scatter half the shrimp and squid on top. Pour on a little more batter and half the eggs."
+        },
+        {
+          "instruction": "Fry for 5 minutes, until the base is deep golden. Turn it, add 1 tablespoon of oil around the edge and press it flat.",
+          "duration_seconds": 300
+        },
+        {
+          "instruction": "Fry for 4 minutes more, until crisp and the seafood is firm and white all through. Make the second one in the same way.",
+          "duration_seconds": 240
+        },
+        {
+          "instruction": "Cut in squares and serve hot with the dip."
+        }
+      ]
+    },
+    {
+      "title": "Sundubu-jjigae, soft tofu stew with clams",
+      "wikipedia": "Sundubu-jjigae",
+      "description": "Silky, barely set tofu in a fiery red broth with clams and pork, brought to the table still boiling. Fry the chili flakes gently in the oil: that makes the red color and the flavor.",
+      "servings": 2,
+      "prep_minutes": 40,
+      "cook_minutes": 20,
+      "total_minutes": 60,
+      "difficulty": "easy",
+      "course": "main",
+      "countries": [
+        "KR"
+      ],
+      "terms": [
+        {
+          "kind": "specialty",
+          "name": "Stew"
+        }
+      ],
+      "ingredients": [
+        {
+          "name": "extra soft tofu",
+          "ingredient": "Tofu",
+          "quantity": "700",
+          "unit": "g",
+          "note": "sundubu, or silken tofu"
+        },
+        {
+          "name": "small clams",
+          "ingredient": "Clams",
+          "quantity": "300",
+          "unit": "g",
+          "note": "live, in the shell"
+        },
+        {
+          "name": "pork belly",
+          "ingredient": "Pork",
+          "quantity": "100",
+          "unit": "g",
+          "note": "in thin strips"
+        },
+        {
+          "name": "onion",
+          "ingredient": "Onion",
+          "quantity": "0.5",
+          "note": "chopped"
+        },
+        {
+          "name": "garlic",
+          "ingredient": "Garlic",
+          "quantity": "3",
+          "unit": "clove",
+          "note": "chopped"
+        },
+        {
+          "name": "gochugaru",
+          "ingredient": "Gochugaru",
+          "quantity": "2",
+          "unit": "tbsp",
+          "note": "Korean chili flakes"
+        },
+        {
+          "name": "vegetable oil",
+          "ingredient": "Vegetable oil",
+          "quantity": "1.5",
+          "unit": "tbsp"
+        },
+        {
+          "name": "anchovy and kelp stock",
+          "ingredient": "Anchovy stock",
+          "quantity": "400",
+          "unit": "ml"
+        },
+        {
+          "name": "fish sauce",
+          "ingredient": "Fish sauce",
+          "quantity": "1",
+          "unit": "tbsp"
+        },
+        {
+          "name": "eggs",
+          "ingredient": "Egg",
+          "quantity": "2"
+        },
+        {
+          "name": "scallion",
+          "ingredient": "Scallion",
+          "quantity": "1",
+          "note": "sliced"
+        },
+        {
+          "name": "sesame oil",
+          "ingredient": "Sesame oil",
+          "quantity": "1",
+          "unit": "tsp"
+        }
+      ],
+      "steps": [
+        {
+          "instruction": "Leave the clams in cold salted water in the fridge for 30 minutes, then rinse them. Throw away any that are broken or stay open when tapped.",
+          "duration_seconds": 1800
+        },
+        {
+          "instruction": "Heat the oil in a heavy pot over medium heat. Fry the pork for 3 minutes, then add the onion and garlic for 2 minutes.",
+          "duration_seconds": 300
+        },
+        {
+          "instruction": "Turn the heat to low and stir in the gochugaru for 30 seconds, until the oil is red. Do not let it burn."
+        },
+        {
+          "instruction": "Add the stock and fish sauce and bring to a boil. Slide in the tofu in large spoonfuls and simmer for 5 minutes.",
+          "duration_seconds": 300
+        },
+        {
+          "instruction": "Add the clams, cover and boil for 4 to 5 minutes, until they open. Throw away any that stay closed.",
+          "duration_seconds": 300
+        },
+        {
+          "instruction": "Crack in the eggs, cover and cook for 3 to 4 minutes, until they are set.",
+          "duration_seconds": 240
+        },
+        {
+          "instruction": "Add the scallion and sesame oil, and serve boiling hot with rice."
+        }
+      ]
+    },
+    {
+      "title": "Doenjang-jjigae, soybean paste stew",
+      "wikipedia": "Doenjang-jjigae",
+      "description": "The everyday stew of Korean homes: tofu, zucchini and potato in a deep, salty broth of soybean paste. Pastes differ in salt, so start with less and add more at the end.",
+      "servings": 4,
+      "prep_minutes": 15,
+      "cook_minutes": 20,
+      "total_minutes": 35,
+      "difficulty": "easy",
+      "course": "main",
+      "countries": [
+        "KR",
+        "KP"
+      ],
+      "terms": [
+        {
+          "kind": "specialty",
+          "name": "Stew"
+        }
+      ],
+      "ingredients": [
+        {
+          "name": "doenjang",
+          "ingredient": "Doenjang",
+          "quantity": "4",
+          "unit": "tbsp",
+          "note": "Korean soybean paste, or dark miso"
+        },
+        {
+          "name": "anchovy and kelp stock",
+          "ingredient": "Anchovy stock",
+          "quantity": "1",
+          "unit": "l"
+        },
+        {
+          "name": "potato",
+          "ingredient": "Potato",
+          "quantity": "1",
+          "note": "peeled, in 1.5 cm cubes"
+        },
+        {
+          "name": "onion",
+          "ingredient": "Onion",
+          "quantity": "1",
+          "note": "in 2 cm pieces"
+        },
+        {
+          "name": "zucchini",
+          "ingredient": "Zucchini",
+          "quantity": "1",
+          "note": "in half slices"
+        },
+        {
+          "name": "fresh shiitake mushrooms",
+          "ingredient": "Shiitake",
+          "quantity": "100",
+          "unit": "g",
+          "note": "sliced"
+        },
+        {
+          "name": "firm tofu",
+          "ingredient": "Tofu",
+          "quantity": "300",
+          "unit": "g",
+          "note": "in 2 cm cubes"
+        },
+        {
+          "name": "garlic",
+          "ingredient": "Garlic",
+          "quantity": "2",
+          "unit": "clove",
+          "note": "chopped"
+        },
+        {
+          "name": "green chili",
+          "ingredient": "Green chili",
+          "quantity": "1",
+          "note": "sliced"
+        },
+        {
+          "name": "scallion",
+          "ingredient": "Scallion",
+          "quantity": "1",
+          "note": "sliced"
+        }
+      ],
+      "steps": [
+        {
+          "instruction": "Bring the stock to a boil. Rub the doenjang through a sieve into it, so that no lumps are left."
+        },
+        {
+          "instruction": "Add the potato and onion and simmer for 7 minutes.",
+          "duration_seconds": 420
+        },
+        {
+          "instruction": "Add the zucchini, shiitake mushrooms and garlic, and simmer for 5 minutes, until the potato is soft.",
+          "duration_seconds": 300
+        },
+        {
+          "instruction": "Add the tofu and green chili and simmer for 3 minutes. Taste, and add more doenjang if you like.",
+          "duration_seconds": 180
+        },
+        {
+          "instruction": "Scatter the scallion on top and serve bubbling, with rice and side dishes."
+        }
+      ]
+    },
+    {
+      "title": "Yangnyeom chicken, fried chicken in sweet chili sauce",
+      "wikipedia": "Yangnyeom chicken",
+      "description": "Twice-fried chicken wings with a thin, loud crust under a sticky glaze of chili paste, garlic and syrup. Koreans share it with cold beer and cubes of pickled radish.",
+      "servings": 4,
+      "prep_minutes": 25,
+      "cook_minutes": 35,
+      "total_minutes": 80,
+      "difficulty": "medium",
+      "course": "main",
+      "countries": [
+        "KR"
+      ],
+      "terms": [
+        {
+          "kind": "specialty",
+          "name": "Fritter"
+        }
+      ],
+      "ingredients": [
+        {
+          "name": "chicken wings and drumettes",
+          "ingredient": "Chicken",
+          "quantity": "1.2",
+          "unit": "kg"
+        },
+        {
+          "name": "salt",
+          "ingredient": "Salt",
+          "quantity": "1",
+          "unit": "tsp"
+        },
+        {
+          "name": "black pepper",
+          "ingredient": "Black pepper",
+          "quantity": "0.5",
+          "unit": "tsp"
+        },
+        {
+          "name": "rice wine",
+          "ingredient": "Rice wine",
+          "quantity": "2",
+          "unit": "tbsp"
+        },
+        {
+          "name": "potato starch",
+          "ingredient": "Potato starch",
+          "quantity": "120",
+          "unit": "g",
+          "note": "or cornstarch"
+        },
+        {
+          "name": "vegetable oil",
+          "ingredient": "Vegetable oil",
+          "quantity": "1.5",
+          "unit": "l",
+          "note": "for frying"
+        },
+        {
+          "name": "roasted peanuts",
+          "ingredient": "Peanut",
+          "quantity": "2",
+          "unit": "tbsp",
+          "note": "chopped, optional"
+        },
+        {
+          "name": "gochujang",
+          "ingredient": "Gochujang",
+          "quantity": "3",
+          "unit": "tbsp",
+          "section": "For the glaze"
+        },
+        {
+          "name": "ketchup",
+          "ingredient": "Ketchup",
+          "quantity": "4",
+          "unit": "tbsp",
+          "section": "For the glaze"
+        },
+        {
+          "name": "rice syrup",
+          "ingredient": "Rice syrup",
+          "quantity": "4",
+          "unit": "tbsp",
+          "note": "or honey",
+          "section": "For the glaze"
+        },
+        {
+          "name": "soy sauce",
+          "ingredient": "Soy sauce",
+          "quantity": "1.5",
+          "unit": "tbsp",
+          "section": "For the glaze"
+        },
+        {
+          "name": "garlic",
+          "ingredient": "Garlic",
+          "quantity": "4",
+          "unit": "clove",
+          "note": "grated",
+          "section": "For the glaze"
+        },
+        {
+          "name": "rice vinegar",
+          "ingredient": "Rice vinegar",
+          "quantity": "1",
+          "unit": "tbsp",
+          "section": "For the glaze"
+        },
+        {
+          "name": "water",
+          "ingredient": "Water",
+          "quantity": "3",
+          "unit": "tbsp",
+          "section": "For the glaze"
+        }
+      ],
+      "steps": [
+        {
+          "instruction": "Mix the chicken with the salt, pepper and rice wine. Leave it in the fridge for 20 minutes.",
+          "duration_seconds": 1200
+        },
+        {
+          "instruction": "Drain it, coat it in the potato starch and shake off the rest."
+        },
+        {
+          "instruction": "Heat the oil to 160 °C in a deep pot, filled no more than halfway. Fry the chicken in batches for 9 to 10 minutes, until light golden.",
+          "duration_seconds": 600
+        },
+        {
+          "instruction": "Rest the pieces on a rack for 5 minutes and heat the oil to 185 °C.",
+          "duration_seconds": 300
+        },
+        {
+          "instruction": "Fry again for 3 to 4 minutes, until deep golden and hard to the touch. The meat must read 74 °C in the center, beside the bone.",
+          "duration_seconds": 240
+        },
+        {
+          "instruction": "Simmer the gochujang, ketchup, rice syrup, soy sauce, garlic, rice vinegar and water in a wide pan for 3 minutes, until thick and glossy.",
+          "duration_seconds": 180
+        },
+        {
+          "instruction": "Toss the hot chicken in the glaze, scatter the peanuts on top and serve at once."
+        }
+      ]
+    },
+    {
+      "title": "Jjajangmyeon, noodles in black bean sauce",
+      "wikipedia": "Jjajangmyeon",
+      "description": "Thick wheat noodles under a dark, glossy sauce of black bean paste, pork and soft onions. The dish that Koreans order for moving day. Fry the paste first to take away its bitterness.",
+      "servings": 4,
+      "prep_minutes": 25,
+      "cook_minutes": 35,
+      "total_minutes": 60,
+      "difficulty": "medium",
+      "course": "main",
+      "countries": [
+        "KR"
+      ],
+      "terms": [
+        {
+          "kind": "region",
+          "name": "Incheon",
+          "country": "KR"
+        },
+        {
+          "kind": "specialty",
+          "name": "Noodles"
+        }
+      ],
+      "ingredients": [
+        {
+          "name": "fresh thick wheat noodles",
+          "ingredient": "Wheat noodles",
+          "quantity": "800",
+          "unit": "g",
+          "note": "or 400 g dried"
+        },
+        {
+          "name": "pork shoulder",
+          "ingredient": "Pork",
+          "quantity": "300",
+          "unit": "g",
+          "note": "in 1.5 cm cubes"
+        },
+        {
+          "name": "black bean paste",
+          "ingredient": "Black bean paste",
+          "quantity": "120",
+          "unit": "g",
+          "note": "Korean chunjang, contains wheat"
+        },
+        {
+          "name": "vegetable oil",
+          "ingredient": "Vegetable oil",
+          "quantity": "5",
+          "unit": "tbsp"
+        },
+        {
+          "name": "sugar",
+          "ingredient": "Sugar",
+          "quantity": "1.5",
+          "unit": "tbsp"
+        },
+        {
+          "name": "onions",
+          "ingredient": "Onion",
+          "quantity": "2",
+          "note": "in 1.5 cm pieces"
+        },
+        {
+          "name": "potato",
+          "ingredient": "Potato",
+          "quantity": "1",
+          "note": "peeled, in 1 cm cubes"
+        },
+        {
+          "name": "white cabbage",
+          "ingredient": "Cabbage",
+          "quantity": "200",
+          "unit": "g",
+          "note": "in 2 cm pieces"
+        },
+        {
+          "name": "zucchini",
+          "ingredient": "Zucchini",
+          "quantity": "1",
+          "note": "in 1.5 cm cubes"
+        },
+        {
+          "name": "water",
+          "ingredient": "Water",
+          "quantity": "550",
+          "unit": "ml"
+        },
+        {
+          "name": "potato starch",
+          "ingredient": "Potato starch",
+          "quantity": "2",
+          "unit": "tbsp",
+          "note": "mixed with 4 tbsp cold water"
+        },
+        {
+          "name": "cucumber",
+          "ingredient": "Cucumber",
+          "quantity": "0.5",
+          "note": "in thin strips"
+        }
+      ],
+      "steps": [
+        {
+          "instruction": "Heat 4 tablespoons of the oil in a small pan. Stir the black bean paste in it over low heat for 3 minutes, until it smells nutty. Pour off the extra oil.",
+          "duration_seconds": 180
+        },
+        {
+          "instruction": "Heat the rest of the oil in a wok. Fry the pork for 5 minutes, until browned.",
+          "duration_seconds": 300
+        },
+        {
+          "instruction": "Add the onions and potato for 4 minutes, then the cabbage and zucchini for 3 minutes.",
+          "duration_seconds": 420
+        },
+        {
+          "instruction": "Stir in the fried bean paste and sugar until everything is black. Add the water and simmer for 10 minutes, until the potato is soft.",
+          "duration_seconds": 600
+        },
+        {
+          "instruction": "Stir the potato starch mixture and pour it in slowly while you stir. Boil for 1 minute, until thick and shiny."
+        },
+        {
+          "instruction": "Boil the noodles as the package says, rinse them quickly under water and drain. Dip them in hot water again to warm them."
+        },
+        {
+          "instruction": "Pour the sauce over the noodles and top with the cucumber. Mix well before eating."
+        }
+      ]
+    },
+    {
+      "title": "Kimchi bokkeumbap, kimchi fried rice",
+      "wikipedia": "Kimchi fried rice",
+      "description": "Cold rice fried with old, sour kimchi and its juice, with a fried egg on top. The best use for kimchi that has become too strong, ready in 15 minutes.",
+      "servings": 2,
+      "prep_minutes": 8,
+      "cook_minutes": 12,
+      "total_minutes": 20,
+      "difficulty": "easy",
+      "course": "main",
+      "countries": [
+        "KR"
+      ],
+      "terms": [
+        {
+          "kind": "specialty",
+          "name": "Rice"
+        }
+      ],
+      "ingredients": [
+        {
+          "name": "ripe napa cabbage kimchi",
+          "ingredient": "Kimchi",
+          "quantity": "250",
+          "unit": "g",
+          "note": "chopped, often contains fish or shrimp"
+        },
+        {
+          "name": "kimchi juice",
+          "ingredient": "Kimchi",
+          "quantity": "3",
+          "unit": "tbsp",
+          "note": "from the jar"
+        },
+        {
+          "name": "cooked short-grain rice",
+          "ingredient": "Rice",
+          "quantity": "450",
+          "unit": "g",
+          "note": "cold from the fridge"
+        },
+        {
+          "name": "onion",
+          "ingredient": "Onion",
+          "quantity": "0.5",
+          "note": "chopped"
+        },
+        {
+          "name": "vegetable oil",
+          "ingredient": "Vegetable oil",
+          "quantity": "2",
+          "unit": "tbsp"
+        },
+        {
+          "name": "gochujang",
+          "ingredient": "Gochujang",
+          "quantity": "1",
+          "unit": "tbsp"
+        },
+        {
+          "name": "soy sauce",
+          "ingredient": "Soy sauce",
+          "quantity": "1",
+          "unit": "tsp"
+        },
+        {
+          "name": "sugar",
+          "ingredient": "Sugar",
+          "quantity": "1",
+          "unit": "tsp"
+        },
+        {
+          "name": "sesame oil",
+          "ingredient": "Sesame oil",
+          "quantity": "1",
+          "unit": "tbsp"
+        },
+        {
+          "name": "eggs",
+          "ingredient": "Egg",
+          "quantity": "2"
+        },
+        {
+          "name": "dried seaweed sheet",
+          "ingredient": "Nori",
+          "quantity": "1",
+          "note": "crumbled"
+        },
+        {
+          "name": "toasted sesame seeds",
+          "ingredient": "Sesame seeds",
+          "quantity": "1",
+          "unit": "tsp"
+        }
+      ],
+      "steps": [
+        {
+          "instruction": "Heat half the oil in a wide pan. Fry the onion for 2 minutes.",
+          "duration_seconds": 120
+        },
+        {
+          "instruction": "Add the chopped kimchi and sugar. Fry over medium-high heat for 4 to 5 minutes, until the kimchi is soft and browned at the edges.",
+          "duration_seconds": 300
+        },
+        {
+          "instruction": "Add the rice, kimchi juice, gochujang and soy sauce. Break up the lumps and fry for 4 minutes, until evenly red and steaming hot.",
+          "duration_seconds": 240
+        },
+        {
+          "instruction": "Press the rice flat and leave it for 1 minute, so that a crust forms. Stir in the sesame oil."
+        },
+        {
+          "instruction": "Fry the eggs in the rest of the oil in a second pan, until the whites are set."
+        },
+        {
+          "instruction": "Put an egg on each plate of rice, and finish with the seaweed and sesame seeds."
+        }
+      ]
+    },
+    {
+      "title": "Tteokguk, rice cake soup for the New Year",
+      "wikipedia": "Tteokguk",
+      "description": "Thin oval slices of rice cake in a clear beef broth, with egg strips and seaweed. Everyone in Korea eats a bowl on New Year's Day to become a year older.",
+      "servings": 4,
+      "prep_minutes": 20,
+      "cook_minutes": 70,
+      "total_minutes": 90,
+      "difficulty": "easy",
+      "course": "soup",
+      "countries": [
+        "KR",
+        "KP"
+      ],
+      "terms": [
+        {
+          "kind": "specialty",
+          "name": "Soup"
+        }
+      ],
+      "ingredients": [
+        {
+          "name": "sliced rice cakes",
+          "ingredient": "Rice cakes",
+          "quantity": "700",
+          "unit": "g",
+          "note": "tteokguk-tteok"
+        },
+        {
+          "name": "beef brisket",
+          "ingredient": "Beef",
+          "quantity": "300",
+          "unit": "g"
+        },
+        {
+          "name": "water",
+          "ingredient": "Water",
+          "quantity": "2.2",
+          "unit": "l"
+        },
+        {
+          "name": "onion",
+          "ingredient": "Onion",
+          "quantity": "0.5"
+        },
+        {
+          "name": "garlic",
+          "ingredient": "Garlic",
+          "quantity": "4",
+          "unit": "clove"
+        },
+        {
+          "name": "Korean soup soy sauce",
+          "ingredient": "Soy sauce",
+          "quantity": "1.5",
+          "unit": "tbsp",
+          "note": "or light soy sauce"
+        },
+        {
+          "name": "salt",
+          "ingredient": "Salt",
+          "text": "Salt and black pepper, to taste"
+        },
+        {
+          "name": "sesame oil",
+          "ingredient": "Sesame oil",
+          "quantity": "2",
+          "unit": "tsp"
+        },
+        {
+          "name": "eggs",
+          "ingredient": "Egg",
+          "quantity": "2"
+        },
+        {
+          "name": "vegetable oil",
+          "ingredient": "Vegetable oil",
+          "quantity": "1",
+          "unit": "tsp"
+        },
+        {
+          "name": "scallions",
+          "ingredient": "Scallion",
+          "quantity": "2",
+          "note": "sliced thin"
+        },
+        {
+          "name": "dried seaweed sheet",
+          "ingredient": "Nori",
+          "quantity": "1",
+          "note": "toasted, in thin strips"
+        }
+      ],
+      "steps": [
+        {
+          "instruction": "Bring the beef, water, onion and garlic to a boil and skim off the foam. Simmer for 60 minutes, until the beef is tender.",
+          "duration_seconds": 3600
+        },
+        {
+          "instruction": "Meanwhile, soak the rice cakes in cold water for 20 minutes and drain them.",
+          "duration_seconds": 1200
+        },
+        {
+          "instruction": "Take out the beef, onion and garlic. Shred the beef and mix it with the sesame oil and a pinch of salt and pepper."
+        },
+        {
+          "instruction": "Beat the eggs and cook them as a thin omelette in the oil, until set. Roll it up and slice it in thin strips."
+        },
+        {
+          "instruction": "Season the broth with the soy sauce and some salt, and bring it back to a boil. Add the rice cakes and cook for 4 to 6 minutes, until they are soft and float.",
+          "duration_seconds": 360
+        },
+        {
+          "instruction": "Ladle into bowls and top with the beef, egg strips, scallions and seaweed. Eat at once."
+        }
+      ]
+    },
+    {
+      "title": "Bossam, boiled pork belly wraps",
+      "wikipedia": "Bossam",
+      "description": "Pork belly simmered with soybean paste and ginger until soft, sliced and wrapped in cabbage with kimchi and a dab of spicy paste. Let it rest before slicing so that it stays juicy.",
+      "servings": 4,
+      "prep_minutes": 20,
+      "cook_minutes": 65,
+      "total_minutes": 95,
+      "difficulty": "easy",
+      "course": "main",
+      "countries": [
+        "KR"
+      ],
+      "terms": [],
+      "ingredients": [
+        {
+          "name": "pork belly",
+          "ingredient": "Pork",
+          "quantity": "1",
+          "unit": "kg",
+          "note": "in 2 long pieces"
+        },
+        {
+          "name": "water",
+          "ingredient": "Water",
+          "quantity": "2",
+          "unit": "l"
+        },
+        {
+          "name": "doenjang",
+          "ingredient": "Doenjang",
+          "quantity": "2",
+          "unit": "tbsp",
+          "note": "Korean soybean paste, or miso"
+        },
+        {
+          "name": "onion",
+          "ingredient": "Onion",
+          "quantity": "1",
+          "note": "halved"
+        },
+        {
+          "name": "leek",
+          "ingredient": "Leek",
+          "quantity": "1",
+          "note": "in large pieces"
+        },
+        {
+          "name": "garlic",
+          "ingredient": "Garlic",
+          "quantity": "8",
+          "unit": "clove"
+        },
+        {
+          "name": "fresh ginger",
+          "ingredient": "Ginger",
+          "quantity": "5",
+          "unit": "slice"
+        },
+        {
+          "name": "rice wine",
+          "ingredient": "Rice wine",
+          "quantity": "100",
+          "unit": "ml"
+        },
+        {
+          "name": "black peppercorns",
+          "ingredient": "Black pepper",
+          "quantity": "1",
+          "unit": "tsp"
+        },
+        {
+          "name": "napa cabbage",
+          "ingredient": "Napa cabbage",
+          "quantity": "12",
+          "note": "tender inner leaves"
+        },
+        {
+          "name": "lettuce",
+          "ingredient": "Lettuce",
+          "quantity": "12",
+          "note": "leaves"
+        },
+        {
+          "name": "napa cabbage kimchi",
+          "ingredient": "Kimchi",
+          "quantity": "300",
+          "unit": "g",
+          "note": "often contains fish or shrimp"
+        },
+        {
+          "name": "ssamjang",
+          "ingredient": "Ssamjang",
+          "quantity": "5",
+          "unit": "tbsp"
+        }
+      ],
+      "steps": [
+        {
+          "instruction": "Bring the water to a boil with the doenjang, onion, leek, garlic, ginger, rice wine and peppercorns."
+        },
+        {
+          "instruction": "Add the pork belly. Boil for 10 minutes without a lid, then cover and simmer for 45 to 50 minutes.",
+          "duration_seconds": 3600
+        },
+        {
+          "instruction": "It is ready when a skewer goes in easily and the juice runs clear. The center must be well above 63 °C."
+        },
+        {
+          "instruction": "Rest the pork in the broth off the heat for 10 minutes, then lift it out.",
+          "duration_seconds": 600
+        },
+        {
+          "instruction": "Slice it 7 mm thick and arrange it on a plate with the napa cabbage, lettuce and kimchi."
+        },
+        {
+          "instruction": "To eat, put a slice of pork, some kimchi and a little ssamjang on a leaf, fold it and eat it in one bite."
+        }
+      ]
+    },
+    {
+      "title": "Sigeumchi-namul, seasoned spinach",
+      "wikipedia": "Namul",
+      "pictured": false,
+      "description": "Tender spinach dressed by hand with garlic, soy sauce and sesame oil, one of the small dishes that come with every Korean meal. It also belongs in bibimbap and gimbap.",
+      "servings": 4,
+      "prep_minutes": 10,
+      "cook_minutes": 5,
+      "total_minutes": 15,
+      "difficulty": "easy",
+      "course": "side",
+      "countries": [
+        "KR",
+        "KP"
+      ],
+      "terms": [
+        {
+          "kind": "specialty",
+          "name": "Salad"
+        }
+      ],
+      "ingredients": [
+        {
+          "name": "spinach",
+          "ingredient": "Spinach",
+          "quantity": "500",
+          "unit": "g",
+          "note": "well washed"
+        },
+        {
+          "name": "salt",
+          "ingredient": "Salt",
+          "quantity": "1",
+          "unit": "tsp",
+          "note": "for the water"
+        },
+        {
+          "name": "garlic",
+          "ingredient": "Garlic",
+          "quantity": "1",
+          "unit": "clove",
+          "note": "grated"
+        },
+        {
+          "name": "scallion",
+          "ingredient": "Scallion",
+          "quantity": "1",
+          "note": "finely chopped"
+        },
+        {
+          "name": "Korean soup soy sauce",
+          "ingredient": "Soy sauce",
+          "quantity": "1",
+          "unit": "tbsp",
+          "note": "or light soy sauce"
+        },
+        {
+          "name": "sesame oil",
+          "ingredient": "Sesame oil",
+          "quantity": "1",
+          "unit": "tbsp"
+        },
+        {
+          "name": "toasted sesame seeds",
+          "ingredient": "Sesame seeds",
+          "quantity": "1",
+          "unit": "tbsp"
+        }
+      ],
+      "steps": [
+        {
+          "instruction": "Bring a large pot of water with the salt to a boil. Push in the spinach and cook for 30 to 40 seconds, until just wilted."
+        },
+        {
+          "instruction": "Rinse it at once in cold water until cool. Squeeze it firmly and cut it in 5 cm lengths."
+        },
+        {
+          "instruction": "Loosen the leaves in a bowl. Add the garlic, scallion, soy sauce and sesame oil."
+        },
+        {
+          "instruction": "Mix gently with your hand until every leaf is seasoned. Taste, and add a pinch of salt if needed."
+        },
+        {
+          "instruction": "Sprinkle with the sesame seeds. Keep it in the fridge for two days at most."
+        }
+      ]
+    },
+    {
+      "title": "Gyeran-jjim, fluffy steamed eggs",
+      "wikipedia": "Gyeran-jjim",
+      "description": "Eggs cooked with stock in a small clay pot until they rise like a soufflé, soft and salty. They calm the heat of spicy dishes. Serve them the moment the lid comes off.",
+      "servings": 3,
+      "prep_minutes": 5,
+      "cook_minutes": 12,
+      "total_minutes": 17,
+      "difficulty": "easy",
+      "course": "side",
+      "countries": [
+        "KR",
+        "KP"
+      ],
+      "terms": [],
+      "ingredients": [
+        {
+          "name": "eggs",
+          "ingredient": "Egg",
+          "quantity": "6"
+        },
+        {
+          "name": "anchovy and kelp stock",
+          "ingredient": "Anchovy stock",
+          "quantity": "250",
+          "unit": "ml",
+          "note": "or water"
+        },
+        {
+          "name": "salted shrimp",
+          "ingredient": "Salted shrimp",
+          "quantity": "1",
+          "unit": "tsp",
+          "note": "saeujeot, chopped, or 0.5 tsp salt"
+        },
+        {
+          "name": "scallions",
+          "ingredient": "Scallion",
+          "quantity": "2",
+          "note": "sliced thin"
+        },
+        {
+          "name": "sesame oil",
+          "ingredient": "Sesame oil",
+          "quantity": "1",
+          "unit": "tsp"
+        },
+        {
+          "name": "toasted sesame seeds",
+          "ingredient": "Sesame seeds",
+          "quantity": "1",
+          "unit": "tsp"
+        }
+      ],
+      "steps": [
+        {
+          "instruction": "Beat the eggs with the salted shrimp until smooth. Stir in half the scallions."
+        },
+        {
+          "instruction": "Bring the stock to a boil in a small clay pot or heavy saucepan of about 1 l."
+        },
+        {
+          "instruction": "Turn the heat to medium-low. Pour in the eggs slowly and stir with a spoon, scraping the bottom, for 3 to 4 minutes, until they look like soft, wet curds.",
+          "duration_seconds": 240
+        },
+        {
+          "instruction": "Turn the heat to the lowest point. Cover with a domed lid or an upside-down bowl and cook for 4 to 5 minutes, until puffed and set in the middle.",
+          "duration_seconds": 300
+        },
+        {
+          "instruction": "Add the sesame oil, sesame seeds and the rest of the scallions. Serve at once from the pot, which is very hot."
+        }
+      ]
+    },
+    {
+      "title": "Godeungeo-jorim, mackerel braised with radish",
+      "wikipedia": "Jorim",
+      "description": "Mackerel cooked in a spicy soy sauce over thick slices of radish, which drink up all the flavor. Many people think that the radish is the best part. Eat it with plain rice.",
+      "servings": 4,
+      "prep_minutes": 20,
+      "cook_minutes": 40,
+      "total_minutes": 60,
+      "difficulty": "easy",
+      "course": "main",
+      "countries": [
+        "KR"
+      ],
+      "terms": [
+        {
+          "kind": "specialty",
+          "name": "Stew"
+        }
+      ],
+      "ingredients": [
+        {
+          "name": "mackerel",
+          "ingredient": "Mackerel",
+          "quantity": "2",
+          "note": "about 800 g in all, cleaned, each cut in 4"
+        },
+        {
+          "name": "Korean radish",
+          "ingredient": "Daikon",
+          "quantity": "450",
+          "unit": "g",
+          "note": "or daikon, in 1.5 cm slices"
+        },
+        {
+          "name": "onion",
+          "ingredient": "Onion",
+          "quantity": "1",
+          "note": "sliced"
+        },
+        {
+          "name": "scallions",
+          "ingredient": "Scallion",
+          "quantity": "2",
+          "note": "in 4 cm pieces"
+        },
+        {
+          "name": "green chili",
+          "ingredient": "Green chili",
+          "quantity": "1",
+          "note": "sliced"
+        },
+        {
+          "name": "anchovy and kelp stock",
+          "ingredient": "Anchovy stock",
+          "quantity": "600",
+          "unit": "ml",
+          "note": "or water"
+        },
+        {
+          "name": "gochugaru",
+          "ingredient": "Gochugaru",
+          "quantity": "3",
+          "unit": "tbsp",
+          "note": "Korean chili flakes",
+          "section": "For the sauce"
+        },
+        {
+          "name": "soy sauce",
+          "ingredient": "Soy sauce",
+          "quantity": "4",
+          "unit": "tbsp",
+          "section": "For the sauce"
+        },
+        {
+          "name": "gochujang",
+          "ingredient": "Gochujang",
+          "quantity": "1",
+          "unit": "tbsp",
+          "section": "For the sauce"
+        },
+        {
+          "name": "rice wine",
+          "ingredient": "Rice wine",
+          "quantity": "2",
+          "unit": "tbsp",
+          "section": "For the sauce"
+        },
+        {
+          "name": "sugar",
+          "ingredient": "Sugar",
+          "quantity": "1",
+          "unit": "tbsp",
+          "section": "For the sauce"
+        },
+        {
+          "name": "garlic",
+          "ingredient": "Garlic",
+          "quantity": "5",
+          "unit": "clove",
+          "note": "grated",
+          "section": "For the sauce"
+        },
+        {
+          "name": "fresh ginger",
+          "ingredient": "Ginger",
+          "quantity": "1",
+          "unit": "tbsp",
+          "note": "grated",
+          "section": "For the sauce"
+        }
+      ],
+      "steps": [
+        {
+          "instruction": "Stir the gochugaru, soy sauce, gochujang, rice wine, sugar, garlic and ginger to a paste."
+        },
+        {
+          "instruction": "Lay the radish in a wide pot. Add the stock and a third of the paste, cover and simmer for 15 minutes, until the radish begins to soften.",
+          "duration_seconds": 900
+        },
+        {
+          "instruction": "Lay the mackerel and onion on top and spread the rest of the paste over them."
+        },
+        {
+          "instruction": "Cover and simmer for 12 minutes, spooning the sauce over the fish now and then.",
+          "duration_seconds": 720
+        },
+        {
+          "instruction": "Add the scallions and green chili. Simmer without the lid for 8 minutes, until the sauce is thick, the fish flakes easily and it is at least 63 °C in the center.",
+          "duration_seconds": 480
+        },
+        {
+          "instruction": "Serve hot with rice, and watch out for the bones."
+        }
+      ],
+      "pictured": false
+    },
+    {
+      "title": "Patbingsu, shaved milk ice with sweet red beans",
+      "wikipedia": "Bingsu",
+      "description": "A mountain of fine milk ice with sweet red beans, chewy rice cakes and condensed milk, the summer dessert of Korean cafés. Freeze the milk flat and thin, so it breaks into soft flakes.",
+      "servings": 4,
+      "prep_minutes": 20,
+      "cook_minutes": null,
+      "total_minutes": 500,
+      "difficulty": "easy",
+      "course": "dessert",
+      "countries": [
+        "KR"
+      ],
+      "terms": [
+        {
+          "kind": "specialty",
+          "name": "Dessert"
+        }
+      ],
+      "ingredients": [
+        {
+          "name": "whole milk",
+          "ingredient": "Milk",
+          "quantity": "700",
+          "unit": "ml"
+        },
+        {
+          "name": "sweetened condensed milk",
+          "ingredient": "Condensed milk",
+          "quantity": "120",
+          "unit": "ml"
+        },
+        {
+          "name": "sweet red beans",
+          "ingredient": "Red beans",
+          "quantity": "350",
+          "unit": "g",
+          "note": "cooked and sweetened, from a can, chilled"
+        },
+        {
+          "name": "small soft rice cakes",
+          "ingredient": "Rice cakes",
+          "quantity": "120",
+          "unit": "g",
+          "note": "injeolmi, or soft mochi in cubes"
+        },
+        {
+          "name": "roasted soybean powder",
+          "ingredient": "Soybean powder",
+          "quantity": "2",
+          "unit": "tbsp",
+          "note": "konggaru"
+        },
+        {
+          "name": "sliced almonds",
+          "ingredient": "Almond",
+          "quantity": "2",
+          "unit": "tbsp",
+          "note": "toasted, optional"
+        }
+      ],
+      "steps": [
+        {
+          "instruction": "Mix the milk with half the condensed milk. Pour it into two large freezer bags, close them and lay them flat in the freezer for 8 hours.",
+          "duration_seconds": 28800
+        },
+        {
+          "instruction": "Put four bowls in the freezer for 10 minutes.",
+          "duration_seconds": 600
+        },
+        {
+          "instruction": "Take out the milk ice and wait 2 minutes. Crush it in the bag with a rolling pin until it is as fine as snow, or shave it with a machine."
+        },
+        {
+          "instruction": "Pile the ice in the cold bowls. Spoon the sweet red beans on top."
+        },
+        {
+          "instruction": "Add the rice cakes, soybean powder and almonds, and pour the rest of the condensed milk over."
+        },
+        {
+          "instruction": "Serve at once. Chew the sticky rice cakes well."
+        }
       ]
     }
   ]

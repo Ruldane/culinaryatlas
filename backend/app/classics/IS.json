@@ -8,6 +8,7 @@
       "description": "Lamb on the bone simmered with rutabaga, carrots, potatoes and dried herbs. A clear, honest soup for cold days, better still when it is reheated on the next one.",
       "servings": 6, "prep_minutes": 25, "cook_minutes": 95, "total_minutes": 120,
       "difficulty": "easy",
+      "course": "soup",
       "countries": ["IS"],
       "terms": [{"kind": "specialty", "name": "Soup"}],
       "ingredients": [
@@ -39,6 +40,7 @@
       "description": "A dense, moist and slightly sweet rye loaf without a crust, once baked in the warm ground near hot springs. A covered tin and a low oven do the same job overnight. Eat it with butter and smoked fish.",
       "servings": 16, "prep_minutes": 15, "cook_minutes": 420, "total_minutes": 675,
       "difficulty": "easy",
+      "course": "bread",
       "countries": ["IS"],
       "terms": [{"kind": "specialty", "name": "Bread"}],
       "ingredients": [
@@ -65,6 +67,7 @@
       "description": "Paper-thin rounds of wheat dough, cut with leaf patterns and fried for a few seconds. Families make them together before Christmas and eat them with butter and smoked lamb.",
       "servings": 16, "prep_minutes": 60, "cook_minutes": 15, "total_minutes": 105,
       "difficulty": "medium",
+      "course": "bread",
       "countries": ["IS"],
       "terms": [{"kind": "specialty", "name": "Bread"}],
       "ingredients": [
@@ -92,6 +95,7 @@
       "description": "Thin cardamom biscuit layers with prune filling between them, cut into small slices for coffee. Wait at least one day before cutting: the layers must soften.",
       "servings": 20, "prep_minutes": 70, "cook_minutes": 40, "total_minutes": 1620,
       "difficulty": "medium",
+      "course": "dessert",
       "countries": ["IS", "CA"],
       "terms": [{"kind": "specialty", "name": "Dessert"}],
       "ingredients": [

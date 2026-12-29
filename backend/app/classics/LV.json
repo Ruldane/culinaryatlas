@@ -11,6 +11,7 @@
       "cook_minutes": 80,
       "total_minutes": 570,
       "difficulty": "easy",
+      "course": "main",
       "countries": ["LV"],
       "terms": [],
       "ingredients": [
@@ -40,6 +41,7 @@
       "cook_minutes": 50,
       "total_minutes": 130,
       "difficulty": "medium",
+      "course": "dessert",
       "countries": ["LV"],
       "terms": [{"kind": "region", "name": "Kurzeme", "country": "LV"}, {"kind": "specialty", "name": "Pie"}],
       "ingredients": [
@@ -77,6 +79,7 @@
       "cook_minutes": 10,
       "total_minutes": 155,
       "difficulty": "easy",
+      "course": "dessert",
       "countries": ["LV"],
       "terms": [{"kind": "specialty", "name": "Dessert"}],
       "ingredients": [
@@ -108,6 +111,7 @@
       "cook_minutes": 18,
       "total_minutes": 165,
       "difficulty": "medium",
+      "course": "starter",
       "countries": ["LV"],
       "terms": [{"kind": "specialty", "name": "Bread"}, {"kind": "specialty", "name": "Pastry"}],
       "ingredients": [

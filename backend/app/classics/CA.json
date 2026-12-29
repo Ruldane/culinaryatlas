@@ -11,6 +11,7 @@
       "description": "The double-crust pork and beef pie of Christmas Eve in Quebec, scented with cinnamon and clove. Cool the filling before it goes into the pastry, or the bottom crust will be soggy.",
       "servings": 8, "prep_minutes": 50, "cook_minutes": 100, "total_minutes": 210,
       "difficulty": "medium",
+      "course": "main",
       "countries": ["CA"],
       "terms": [{"kind": "region", "name": "Quebec", "country": "CA"}, {"kind": "specialty", "name": "Pie"}],
       "ingredients": [
@@ -50,6 +51,7 @@
       "description": "Whole yellow peas simmered with a smoked ham hock until they fall apart into a thick golden soup. It is even better the next day, thinned with a little water.",
       "servings": 8, "prep_minutes": 20, "cook_minutes": 170, "total_minutes": 670,
       "difficulty": "easy",
+      "course": "soup",
       "countries": ["CA"],
       "terms": [{"kind": "region", "name": "Quebec", "country": "CA"}, {"kind": "specialty", "name": "Soup"}],
       "ingredients": [

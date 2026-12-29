@@ -8,6 +8,7 @@
       "description": "Thick, soft flour tortillas folded over red beans, cream and salty white cheese. Rest the dough well and the tortillas stretch thin by hand without springing back.",
       "servings": 4, "prep_minutes": 40, "cook_minutes": 20, "total_minutes": 90,
       "difficulty": "easy",
+      "course": "breakfast",
       "countries": ["HN"],
       "terms": [{"kind": "specialty", "name": "Bread"}],
       "ingredients": [
@@ -38,6 +39,7 @@
       "description": "The Garifuna soup of the Caribbean coast: fish, shrimp and crab in coconut milk with green banana, plantain and coriander. Fry the fish first and it will stay in one piece in the broth.",
       "servings": 6, "prep_minutes": 35, "cook_minutes": 40, "total_minutes": 75,
       "difficulty": "medium",
+      "course": "soup",
       "countries": ["HN", "GT"],
       "terms": [{"kind": "specialty", "name": "Soup"}],
       "ingredients": [
@@ -74,6 +76,7 @@
       "description": "Fried chicken on a bed of crisp green banana slices, with cabbage, pink sauce and a tomato relish on top. Slice the bananas lengthwise and thin, and fry them just before serving.",
       "servings": 4, "prep_minutes": 40, "cook_minutes": 45, "total_minutes": 205,
       "difficulty": "medium",
+      "course": "main",
       "countries": ["HN"],
       "terms": [],
       "ingredients": [
@@ -110,6 +113,7 @@
       "description": "Soft white rolls with coconut milk in the dough, baked on the north coast and eaten with fish soup or beans. There is no filling: the coconut is all in the crumb.",
       "servings": 12, "prep_minutes": 30, "cook_minutes": 25, "total_minutes": 160,
       "difficulty": "easy",
+      "course": "bread",
       "countries": ["HN", "BZ", "GT"],
       "terms": [{"kind": "specialty", "name": "Bread"}],
       "ingredients": [

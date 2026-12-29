@@ -11,6 +11,7 @@
       "cook_minutes": 20,
       "total_minutes": 60,
       "difficulty": "medium",
+      "course": "main",
       "countries": ["BD", "IN"],
       "terms": [{"kind": "specialty", "name": "Curry"}],
       "ingredients": [
@@ -45,6 +46,7 @@
       "cook_minutes": 170,
       "total_minutes": 255,
       "difficulty": "medium",
+      "course": "main",
       "countries": ["BD"],
       "terms": [{"kind": "region", "name": "Chittagong", "country": "BD"}, {"kind": "specialty", "name": "Curry"}],
       "ingredients": [
@@ -86,6 +88,7 @@
       "cook_minutes": 45,
       "total_minutes": 90,
       "difficulty": "easy",
+      "course": "main",
       "countries": ["BD", "IN", "PK", "NP"],
       "terms": [{"kind": "specialty", "name": "Rice"}],
       "ingredients": [
@@ -126,6 +129,7 @@
       "cook_minutes": 40,
       "total_minutes": 760,
       "difficulty": "easy",
+      "course": "dessert",
       "countries": ["BD", "IN"],
       "terms": [{"kind": "specialty", "name": "Dessert"}],
       "ingredients": [

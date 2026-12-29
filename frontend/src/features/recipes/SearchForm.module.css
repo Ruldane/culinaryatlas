@@ -1,40 +1,16 @@
 .form {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 9.5rem), 1fr));
+  grid-template-columns: 1fr auto;
   align-items: end;
-  gap: var(--space-4);
+  gap: var(--space-2);
+  max-inline-size: 44rem;
 }
 
-.query {
-  grid-column: 1 / -1;
-}
-
-.query input {
-  min-block-size: 4rem;
+.form input {
+  min-block-size: 3.5rem;
   font-size: var(--text-lead);
 }
 
-.select {
-  display: grid;
-  gap: var(--space-1);
-  align-self: start;
-}
-
-.select label {
-  font-weight: 650;
-}
-
-.select select {
-  inline-size: 100%;
-  min-block-size: 3rem;
-  padding: var(--space-2) var(--space-3);
-  border: 2px solid var(--color-control-border);
-  border-radius: var(--radius-control);
-  background: var(--color-surface);
-  color: inherit;
-  font: inherit;
-}
-
 .form button {
-  min-block-size: 3rem;
+  min-block-size: 3.5rem;
 }

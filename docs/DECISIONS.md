@@ -95,6 +95,15 @@ The owner asked for ten more features, a basket with a PDF, classics of nearly e
 
 The owner does not want to read "Not given" on a recipe. The AI estimates the missing servings, time and difficulty, and the page says so. This replaces the earlier rule that an unknown value is never guessed. Allergens keep that rule: a food that nobody checked is never shown as safe.
 
+## Finding a recipe (2026-12-29)
+
+The owner found `/recipes` hard to read and asked for filters such as quick and slow, as other cooking sites have.
+
+- **A new optional fact, the kind of dish** (`course`), one of nine. The writer chooses it, or the AI estimates it like the other facts.
+- **Filters in the words of a cook:** quick, within the hour, slow, little work, short list, no meat or fish. Each one counts at once and lives in the address.
+- **"No meat or fish" reads the food list.** It is a help to choose, not a promise about a diet, and the page says so.
+- The API only gained optional parameters and one field, so older clients keep working.
+
 ## License (2026-12-29)
 
 The owner chose the [MIT license](../LICENSE) for the project. Imported recipes, photos, fonts and libraries keep their own: see [RIGHTS](product/RIGHTS.md).

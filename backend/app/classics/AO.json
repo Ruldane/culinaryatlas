@@ -10,6 +10,7 @@
       "description": "Fresh and smoked fish layered with okra, tomato and greens, then simmered in red palm oil. Do not stir it: shake the pot, so the fish stays in large pieces.",
       "servings": 4, "prep_minutes": 30, "cook_minutes": 35, "total_minutes": 65,
       "difficulty": "medium",
+      "course": "main",
       "countries": ["AO", "ST"],
       "terms": [{"kind": "specialty", "name": "Stew"}],
       "ingredients": [
@@ -42,6 +43,7 @@
       "description": "Goat cooked slowly in white wine with tomatoes, peppers and potatoes, a dish served with rice on independence day. Meat on the bone gives a much richer sauce.",
       "servings": 6, "prep_minutes": 30, "cook_minutes": 150, "total_minutes": 180,
       "difficulty": "medium",
+      "course": "main",
       "countries": ["AO"],
       "terms": [{"kind": "specialty", "name": "Stew"}],
       "ingredients": [
@@ -75,6 +77,7 @@
       "description": "A spoon dessert of coconut, clove syrup and many egg yolks, bright yellow and very sweet. Serve it in small cups and keep the heat low once the yolks are in.",
       "servings": 6, "prep_minutes": 20, "cook_minutes": 35, "total_minutes": 175,
       "difficulty": "medium",
+      "course": "dessert",
       "countries": ["AO", "MZ"],
       "terms": [{"kind": "specialty", "name": "Dessert"}],
       "ingredients": [

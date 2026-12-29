@@ -8,6 +8,7 @@
       "description": "A firm millet or corn dough, eaten by hand with a green okra sauce scented with soumbala. A little lemon juice keeps the dough smooth and white.",
       "servings": 4, "prep_minutes": 20, "cook_minutes": 50, "total_minutes": 70,
       "difficulty": "medium",
+      "course": "main",
       "countries": ["BF"],
       "terms": [{"kind": "specialty", "name": "Porridge"}, {"kind": "specialty", "name": "Sauce"}],
       "ingredients": [
@@ -39,6 +40,7 @@
       "description": "Rice cooked in a rich tomato and beef broth, with big pieces of cabbage, carrot and eggplant on top. The dish of parties in the towns: fry the tomato paste well for a deep color.",
       "servings": 6, "prep_minutes": 25, "cook_minutes": 105, "total_minutes": 130,
       "difficulty": "medium",
+      "course": "main",
       "countries": ["BF", "BJ", "CI", "GN", "TG"],
       "terms": [{"kind": "specialty", "name": "Rice"}],
       "ingredients": [
@@ -74,6 +76,7 @@
       "description": "Big pieces of white yam that soften in a peppery tomato and beef sauce until their edges melt and thicken it. African yam is dry and mild, not the orange sweet potato.",
       "servings": 5, "prep_minutes": 25, "cook_minutes": 85, "total_minutes": 110,
       "difficulty": "easy",
+      "course": "main",
       "countries": ["BF"],
       "terms": [{"kind": "specialty", "name": "Stew"}],
       "ingredients": [
@@ -107,6 +110,7 @@
       "description": "A cloudy, cold drink of millet flour with ginger, tamarind and lemon, sweet and sour with a hot finish. Here the flour is cooked first, which makes the drink smoother and safer.",
       "servings": 6, "prep_minutes": 20, "cook_minutes": 6, "total_minutes": 150,
       "difficulty": "easy",
+      "course": "drink",
       "countries": ["BF"],
       "terms": [],
       "ingredients": [

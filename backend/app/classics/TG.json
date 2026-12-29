@@ -8,6 +8,7 @@
       "description": "A silky okra stew with palm oil, shrimp and smoked fish, eaten with corn dough. Okra cut very small gives the long threads that people look for.",
       "servings": 4, "prep_minutes": 25, "cook_minutes": 35, "total_minutes": 60,
       "difficulty": "easy",
+      "course": "main",
       "countries": ["TG"],
       "terms": [{"kind": "specialty", "name": "Stew"}],
       "ingredients": [
@@ -38,6 +39,7 @@
       "description": "Gboma is the leaf of an African eggplant, cooked down with tomato, ginger and beef into a thick, dark green sauce. Spinach does the job well once it is squeezed very dry.",
       "servings": 5, "prep_minutes": 25, "cook_minutes": 100, "total_minutes": 125,
       "difficulty": "easy",
+      "course": "main",
       "countries": ["TG", "BJ"],
       "terms": [{"kind": "specialty", "name": "Stew"}],
       "ingredients": [
@@ -69,6 +71,7 @@
       "description": "A flattened chicken soaked in ginger, garlic and lemon, grilled slowly and served with a hot tomato sauce. Start it skin side up: the bones protect the meat.",
       "servings": 4, "prep_minutes": 25, "cook_minutes": 50, "total_minutes": 200,
       "difficulty": "easy",
+      "course": "main",
       "countries": ["TG"],
       "terms": [{"kind": "specialty", "name": "Grill"}],
       "ingredients": [
@@ -98,6 +101,7 @@
       "description": "Beans cooked until they collapse, under a nearly black sauce of peppers and onion fried slowly in palm oil. Patience makes it: the sauce must darken without burning. Eat it with soft bread.",
       "servings": 6, "prep_minutes": 20, "cook_minutes": 100, "total_minutes": 360,
       "difficulty": "medium",
+      "course": "main",
       "countries": ["TG", "BJ", "NG"],
       "terms": [{"kind": "specialty", "name": "Sauce"}],
       "ingredients": [

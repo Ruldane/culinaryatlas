@@ -11,6 +11,7 @@
       "cook_minutes": 30,
       "total_minutes": 50,
       "difficulty": "easy",
+      "course": "main",
       "countries": ["WF"],
       "terms": [{"kind": "region", "name": "Futuna", "country": "WF"}],
       "ingredients": [
@@ -40,6 +41,7 @@
       "cook_minutes": 15,
       "total_minutes": 25,
       "difficulty": "easy",
+      "course": "breakfast",
       "countries": ["WF"],
       "terms": [{"kind": "specialty", "name": "Porridge"}, {"kind": "specialty", "name": "Dessert"}],
       "ingredients": [

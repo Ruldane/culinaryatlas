@@ -11,42 +11,202 @@
       "cook_minutes": 280,
       "total_minutes": 305,
       "difficulty": "medium",
-      "countries": ["PK", "IN", "BD"],
-      "terms": [{"kind": "specialty", "name": "Stew"}],
+      "course": "main",
+      "countries": [
+        "PK",
+        "IN",
+        "BD"
+      ],
+      "terms": [
+        {
+          "kind": "specialty",
+          "name": "Stew"
+        }
+      ],
       "ingredients": [
-        {"name": "beef shank", "ingredient": "Beef", "quantity": "1.5", "unit": "kg", "note": "in large pieces, with 2 marrow bones"},
-        {"name": "ghee", "ingredient": "Ghee", "quantity": "120", "unit": "g"},
-        {"name": "onions", "ingredient": "Onion", "quantity": "2", "note": "thinly sliced"},
-        {"name": "grated ginger", "ingredient": "Ginger", "quantity": "2", "unit": "tbsp"},
-        {"name": "crushed garlic", "ingredient": "Garlic", "quantity": "2", "unit": "tbsp"},
-        {"name": "Kashmiri chili powder", "ingredient": "Chili", "quantity": "1.5", "unit": "tbsp", "note": "or sweet paprika with a little chili"},
-        {"name": "ground turmeric", "ingredient": "Turmeric", "quantity": "1", "unit": "tsp"},
-        {"name": "salt", "ingredient": "Salt", "quantity": "2.5", "unit": "tsp"},
-        {"name": "water", "ingredient": "Water", "quantity": "2.2", "unit": "l"},
-        {"name": "whole wheat flour", "ingredient": "Wheat flour", "quantity": "60", "unit": "g", "note": "toasted in a dry pan"},
-        {"name": "naan breads", "ingredient": "Naan", "quantity": "6", "note": "to serve"},
-        {"name": "fennel seeds", "ingredient": "Fennel seed", "quantity": "1", "unit": "tbsp", "section": "For the nihari spice"},
-        {"name": "cumin seeds", "ingredient": "Cumin", "quantity": "2", "unit": "tsp", "section": "For the nihari spice"},
-        {"name": "black peppercorns", "ingredient": "Black pepper", "quantity": "1", "unit": "tsp", "section": "For the nihari spice"},
-        {"name": "cardamom pods", "ingredient": "Cardamom", "quantity": "6", "section": "For the nihari spice"},
-        {"name": "cloves", "ingredient": "Clove", "quantity": "5", "note": "the spice", "section": "For the nihari spice"},
-        {"name": "cinnamon stick", "ingredient": "Cinnamon", "quantity": "1", "section": "For the nihari spice"},
-        {"name": "ground ginger", "ingredient": "Ginger", "quantity": "1", "unit": "tsp", "section": "For the nihari spice"},
-        {"name": "ground nutmeg", "ingredient": "Nutmeg", "quantity": "0.25", "unit": "tsp", "section": "For the nihari spice"},
-        {"name": "ginger", "ingredient": "Ginger", "quantity": "40", "unit": "g", "note": "in fine sticks", "section": "To serve"},
-        {"name": "green chiles", "ingredient": "Chili", "quantity": "3", "note": "sliced", "section": "To serve"},
-        {"name": "cilantro", "ingredient": "Cilantro", "quantity": "1", "unit": "bunch", "note": "chopped", "section": "To serve"},
-        {"name": "lemons", "ingredient": "Lemon", "quantity": "2", "note": "in wedges", "section": "To serve"}
+        {
+          "name": "beef shank",
+          "ingredient": "Beef",
+          "quantity": "1.5",
+          "unit": "kg",
+          "note": "in large pieces, with 2 marrow bones"
+        },
+        {
+          "name": "ghee",
+          "ingredient": "Ghee",
+          "quantity": "120",
+          "unit": "g"
+        },
+        {
+          "name": "onions",
+          "ingredient": "Onion",
+          "quantity": "2",
+          "note": "thinly sliced"
+        },
+        {
+          "name": "grated ginger",
+          "ingredient": "Ginger",
+          "quantity": "2",
+          "unit": "tbsp"
+        },
+        {
+          "name": "crushed garlic",
+          "ingredient": "Garlic",
+          "quantity": "2",
+          "unit": "tbsp"
+        },
+        {
+          "name": "Kashmiri chili powder",
+          "ingredient": "Chili",
+          "quantity": "1.5",
+          "unit": "tbsp",
+          "note": "or sweet paprika with a little chili"
+        },
+        {
+          "name": "ground turmeric",
+          "ingredient": "Turmeric",
+          "quantity": "1",
+          "unit": "tsp"
+        },
+        {
+          "name": "salt",
+          "ingredient": "Salt",
+          "quantity": "2.5",
+          "unit": "tsp"
+        },
+        {
+          "name": "water",
+          "ingredient": "Water",
+          "quantity": "2.2",
+          "unit": "l"
+        },
+        {
+          "name": "whole wheat flour",
+          "ingredient": "Wheat flour",
+          "quantity": "60",
+          "unit": "g",
+          "note": "toasted in a dry pan"
+        },
+        {
+          "name": "naan breads",
+          "ingredient": "Naan",
+          "quantity": "6",
+          "note": "to serve"
+        },
+        {
+          "name": "fennel seeds",
+          "ingredient": "Fennel seed",
+          "quantity": "1",
+          "unit": "tbsp",
+          "section": "For the nihari spice"
+        },
+        {
+          "name": "cumin seeds",
+          "ingredient": "Cumin",
+          "quantity": "2",
+          "unit": "tsp",
+          "section": "For the nihari spice"
+        },
+        {
+          "name": "black peppercorns",
+          "ingredient": "Black pepper",
+          "quantity": "1",
+          "unit": "tsp",
+          "section": "For the nihari spice"
+        },
+        {
+          "name": "cardamom pods",
+          "ingredient": "Cardamom",
+          "quantity": "6",
+          "section": "For the nihari spice"
+        },
+        {
+          "name": "cloves",
+          "ingredient": "Clove",
+          "quantity": "5",
+          "note": "the spice",
+          "section": "For the nihari spice"
+        },
+        {
+          "name": "cinnamon stick",
+          "ingredient": "Cinnamon",
+          "quantity": "1",
+          "section": "For the nihari spice"
+        },
+        {
+          "name": "ground ginger",
+          "ingredient": "Ginger",
+          "quantity": "1",
+          "unit": "tsp",
+          "section": "For the nihari spice"
+        },
+        {
+          "name": "ground nutmeg",
+          "ingredient": "Nutmeg",
+          "quantity": "0.25",
+          "unit": "tsp",
+          "section": "For the nihari spice"
+        },
+        {
+          "name": "ginger",
+          "ingredient": "Ginger",
+          "quantity": "40",
+          "unit": "g",
+          "note": "in fine sticks",
+          "section": "To serve"
+        },
+        {
+          "name": "green chiles",
+          "ingredient": "Chili",
+          "quantity": "3",
+          "note": "sliced",
+          "section": "To serve"
+        },
+        {
+          "name": "cilantro",
+          "ingredient": "Cilantro",
+          "quantity": "1",
+          "unit": "bunch",
+          "note": "chopped",
+          "section": "To serve"
+        },
+        {
+          "name": "lemons",
+          "ingredient": "Lemon",
+          "quantity": "2",
+          "note": "in wedges",
+          "section": "To serve"
+        }
       ],
       "steps": [
-        {"instruction": "Toast the fennel, cumin, peppercorns, cardamom, cloves and cinnamon in a dry pan for 2 minutes. Grind them fine with the ground ginger and nutmeg."},
-        {"instruction": "Fry the onions in the ghee until brown and crisp. Lift them out and keep them for the end.", "duration_seconds": 600},
-        {"instruction": "Brown the beef and the marrow bones in the same ghee. Stir in the grated ginger, garlic, chili powder, turmeric and salt.", "duration_seconds": 600},
-        {"instruction": "Add the ground spices and the water, bring to a boil, cover and simmer on the lowest heat until the meat is falling apart.", "duration_seconds": 13500},
-        {"instruction": "Skim the red fat from the top into a bowl and keep it."},
-        {"instruction": "Whisk the toasted flour with 200 ml of cold water, stir it into the pot and simmer until the gravy coats a spoon.", "duration_seconds": 1500},
-        {"instruction": "Pour the red fat and the fried onions back on top."},
-        {"instruction": "Serve with naan, and add the ginger sticks, chiles, cilantro and lemon at the table."}
+        {
+          "instruction": "Toast the fennel, cumin, peppercorns, cardamom, cloves and cinnamon in a dry pan for 2 minutes. Grind them fine with the ground ginger and nutmeg."
+        },
+        {
+          "instruction": "Fry the onions in the ghee until brown and crisp. Lift them out and keep them for the end.",
+          "duration_seconds": 600
+        },
+        {
+          "instruction": "Brown the beef and the marrow bones in the same ghee. Stir in the grated ginger, garlic, chili powder, turmeric and salt.",
+          "duration_seconds": 600
+        },
+        {
+          "instruction": "Add the ground spices and the water, bring to a boil, cover and simmer on the lowest heat until the meat is falling apart.",
+          "duration_seconds": 13500
+        },
+        {
+          "instruction": "Skim the red fat from the top into a bowl and keep it."
+        },
+        {
+          "instruction": "Whisk the toasted flour with 200 ml of cold water, stir it into the pot and simmer until the gravy coats a spoon.",
+          "duration_seconds": 1500
+        },
+        {
+          "instruction": "Pour the red fat and the fried onions back on top."
+        },
+        {
+          "instruction": "Serve with naan, and add the ginger sticks, chiles, cilantro and lemon at the table."
+        }
       ]
     },
     {
@@ -58,33 +218,146 @@
       "cook_minutes": 20,
       "total_minutes": 75,
       "difficulty": "easy",
-      "countries": ["PK", "AF"],
-      "terms": [{"kind": "region", "name": "Khyber Pakhtunkhwa", "country": "PK"}, {"kind": "specialty", "name": "Grill"}],
+      "course": "main",
+      "countries": [
+        "PK",
+        "AF"
+      ],
+      "terms": [
+        {
+          "kind": "region",
+          "name": "Khyber Pakhtunkhwa",
+          "country": "PK"
+        },
+        {
+          "kind": "specialty",
+          "name": "Grill"
+        }
+      ],
       "ingredients": [
-        {"name": "ground beef", "ingredient": "Beef", "quantity": "700", "unit": "g", "note": "with about 20 percent fat"},
-        {"name": "onion", "ingredient": "Onion", "quantity": "1", "note": "finely chopped and squeezed dry"},
-        {"name": "tomatoes", "ingredient": "Tomato", "quantity": "2", "note": "seeded, one chopped, one in thin slices"},
-        {"name": "green chiles", "ingredient": "Chili", "quantity": "3", "note": "finely chopped"},
-        {"name": "cilantro", "ingredient": "Cilantro", "quantity": "1", "unit": "bunch", "note": "chopped"},
-        {"name": "coriander seeds", "ingredient": "Coriander seed", "quantity": "1.5", "unit": "tbsp", "note": "coarsely crushed"},
-        {"name": "cumin seeds", "ingredient": "Cumin", "quantity": "2", "unit": "tsp", "note": "coarsely crushed"},
-        {"name": "chili flakes", "ingredient": "Chili", "quantity": "1.5", "unit": "tsp"},
-        {"name": "dried pomegranate seeds", "ingredient": "Pomegranate", "quantity": "1", "unit": "tbsp", "note": "crushed, or 1 tbsp lemon juice"},
-        {"name": "salt", "ingredient": "Salt", "quantity": "1.5", "unit": "tsp"},
-        {"name": "fine yellow cornmeal", "ingredient": "Cornmeal", "quantity": "60", "unit": "g"},
-        {"name": "egg", "ingredient": "Egg", "quantity": "1"},
-        {"name": "vegetable oil", "ingredient": "Vegetable oil", "quantity": "150", "unit": "ml"},
-        {"name": "naan breads", "ingredient": "Naan", "quantity": "4", "note": "to serve"},
-        {"name": "plain yogurt", "ingredient": "Yogurt", "quantity": "200", "unit": "g", "note": "to serve"},
-        {"name": "red onion", "ingredient": "Red onion", "quantity": "1", "note": "sliced, to serve"}
+        {
+          "name": "ground beef",
+          "ingredient": "Beef",
+          "quantity": "700",
+          "unit": "g",
+          "note": "with about 20 percent fat"
+        },
+        {
+          "name": "onion",
+          "ingredient": "Onion",
+          "quantity": "1",
+          "note": "finely chopped and squeezed dry"
+        },
+        {
+          "name": "tomatoes",
+          "ingredient": "Tomato",
+          "quantity": "2",
+          "note": "seeded, one chopped, one in thin slices"
+        },
+        {
+          "name": "green chiles",
+          "ingredient": "Chili",
+          "quantity": "3",
+          "note": "finely chopped"
+        },
+        {
+          "name": "cilantro",
+          "ingredient": "Cilantro",
+          "quantity": "1",
+          "unit": "bunch",
+          "note": "chopped"
+        },
+        {
+          "name": "coriander seeds",
+          "ingredient": "Coriander seed",
+          "quantity": "1.5",
+          "unit": "tbsp",
+          "note": "coarsely crushed"
+        },
+        {
+          "name": "cumin seeds",
+          "ingredient": "Cumin",
+          "quantity": "2",
+          "unit": "tsp",
+          "note": "coarsely crushed"
+        },
+        {
+          "name": "chili flakes",
+          "ingredient": "Chili",
+          "quantity": "1.5",
+          "unit": "tsp"
+        },
+        {
+          "name": "dried pomegranate seeds",
+          "ingredient": "Pomegranate",
+          "quantity": "1",
+          "unit": "tbsp",
+          "note": "crushed, or 1 tbsp lemon juice"
+        },
+        {
+          "name": "salt",
+          "ingredient": "Salt",
+          "quantity": "1.5",
+          "unit": "tsp"
+        },
+        {
+          "name": "fine yellow cornmeal",
+          "ingredient": "Cornmeal",
+          "quantity": "60",
+          "unit": "g"
+        },
+        {
+          "name": "egg",
+          "ingredient": "Egg",
+          "quantity": "1"
+        },
+        {
+          "name": "vegetable oil",
+          "ingredient": "Vegetable oil",
+          "quantity": "150",
+          "unit": "ml"
+        },
+        {
+          "name": "naan breads",
+          "ingredient": "Naan",
+          "quantity": "4",
+          "note": "to serve"
+        },
+        {
+          "name": "plain yogurt",
+          "ingredient": "Yogurt",
+          "quantity": "200",
+          "unit": "g",
+          "note": "to serve"
+        },
+        {
+          "name": "red onion",
+          "ingredient": "Red onion",
+          "quantity": "1",
+          "note": "sliced, to serve"
+        }
       ],
       "steps": [
-        {"instruction": "Mix the beef with the onion, chopped tomato, green chiles, cilantro, coriander, cumin, chili flakes, pomegranate seeds, salt, cornmeal and egg. Knead for 3 minutes until sticky."},
-        {"instruction": "Cover and keep the mixture in the fridge.", "duration_seconds": 1800},
-        {"instruction": "With wet hands shape 8 thin patties of about 12 cm. Press a slice of tomato into each one."},
-        {"instruction": "Heat the oil in a wide pan over medium heat."},
-        {"instruction": "Fry 2 or 3 patties at a time, tomato side up first, until the edges are dark and crisp and they are 71 °C in the center.", "duration_seconds": 1080},
-        {"instruction": "Drain them and serve hot with the naan, yogurt and red onion."}
+        {
+          "instruction": "Mix the beef with the onion, chopped tomato, green chiles, cilantro, coriander, cumin, chili flakes, pomegranate seeds, salt, cornmeal and egg. Knead for 3 minutes until sticky."
+        },
+        {
+          "instruction": "Cover and keep the mixture in the fridge.",
+          "duration_seconds": 1800
+        },
+        {
+          "instruction": "With wet hands shape 8 thin patties of about 12 cm. Press a slice of tomato into each one."
+        },
+        {
+          "instruction": "Heat the oil in a wide pan over medium heat."
+        },
+        {
+          "instruction": "Fry 2 or 3 patties at a time, tomato side up first, until the edges are dark and crisp and they are 71 °C in the center.",
+          "duration_seconds": 1080
+        },
+        {
+          "instruction": "Drain them and serve hot with the naan, yogurt and red onion."
+        }
       ]
     },
     {
@@ -96,33 +369,143 @@
       "cook_minutes": 40,
       "total_minutes": 55,
       "difficulty": "easy",
-      "countries": ["PK", "IN"],
-      "terms": [{"kind": "specialty", "name": "Curry"}],
+      "course": "main",
+      "countries": [
+        "PK",
+        "IN"
+      ],
+      "terms": [
+        {
+          "kind": "specialty",
+          "name": "Curry"
+        }
+      ],
       "ingredients": [
-        {"name": "bone-in chicken", "ingredient": "Chicken", "quantity": "1.2", "unit": "kg", "note": "skinless, in small pieces"},
-        {"name": "vegetable oil", "ingredient": "Vegetable oil", "quantity": "6", "unit": "tbsp", "note": "or ghee"},
-        {"name": "crushed garlic", "ingredient": "Garlic", "quantity": "1.5", "unit": "tbsp"},
-        {"name": "grated ginger", "ingredient": "Ginger", "quantity": "1.5", "unit": "tbsp"},
-        {"name": "salt", "ingredient": "Salt", "quantity": "1.5", "unit": "tsp"},
-        {"name": "ripe tomatoes", "ingredient": "Tomato", "quantity": "800", "unit": "g", "note": "halved"},
-        {"name": "chili flakes", "ingredient": "Chili", "quantity": "1.5", "unit": "tsp"},
-        {"name": "ground cumin", "ingredient": "Cumin", "quantity": "1", "unit": "tsp"},
-        {"name": "ground coriander", "ingredient": "Coriander seed", "quantity": "1", "unit": "tsp"},
-        {"name": "plain yogurt", "ingredient": "Yogurt", "quantity": "80", "unit": "g", "note": "whisked"},
-        {"name": "black pepper", "ingredient": "Black pepper", "quantity": "1", "unit": "tsp", "note": "coarse"},
-        {"name": "green chiles", "ingredient": "Chili", "quantity": "5", "note": "slit"},
-        {"name": "ginger for the top", "ingredient": "Ginger", "quantity": "20", "unit": "g", "note": "in fine sticks"},
-        {"name": "cilantro", "ingredient": "Cilantro", "quantity": "1", "unit": "bunch", "note": "chopped"},
-        {"name": "naan breads", "ingredient": "Naan", "quantity": "4", "note": "to serve"}
+        {
+          "name": "bone-in chicken",
+          "ingredient": "Chicken",
+          "quantity": "1.2",
+          "unit": "kg",
+          "note": "skinless, in small pieces"
+        },
+        {
+          "name": "vegetable oil",
+          "ingredient": "Vegetable oil",
+          "quantity": "6",
+          "unit": "tbsp",
+          "note": "or ghee"
+        },
+        {
+          "name": "crushed garlic",
+          "ingredient": "Garlic",
+          "quantity": "1.5",
+          "unit": "tbsp"
+        },
+        {
+          "name": "grated ginger",
+          "ingredient": "Ginger",
+          "quantity": "1.5",
+          "unit": "tbsp"
+        },
+        {
+          "name": "salt",
+          "ingredient": "Salt",
+          "quantity": "1.5",
+          "unit": "tsp"
+        },
+        {
+          "name": "ripe tomatoes",
+          "ingredient": "Tomato",
+          "quantity": "800",
+          "unit": "g",
+          "note": "halved"
+        },
+        {
+          "name": "chili flakes",
+          "ingredient": "Chili",
+          "quantity": "1.5",
+          "unit": "tsp"
+        },
+        {
+          "name": "ground cumin",
+          "ingredient": "Cumin",
+          "quantity": "1",
+          "unit": "tsp"
+        },
+        {
+          "name": "ground coriander",
+          "ingredient": "Coriander seed",
+          "quantity": "1",
+          "unit": "tsp"
+        },
+        {
+          "name": "plain yogurt",
+          "ingredient": "Yogurt",
+          "quantity": "80",
+          "unit": "g",
+          "note": "whisked"
+        },
+        {
+          "name": "black pepper",
+          "ingredient": "Black pepper",
+          "quantity": "1",
+          "unit": "tsp",
+          "note": "coarse"
+        },
+        {
+          "name": "green chiles",
+          "ingredient": "Chili",
+          "quantity": "5",
+          "note": "slit"
+        },
+        {
+          "name": "ginger for the top",
+          "ingredient": "Ginger",
+          "quantity": "20",
+          "unit": "g",
+          "note": "in fine sticks"
+        },
+        {
+          "name": "cilantro",
+          "ingredient": "Cilantro",
+          "quantity": "1",
+          "unit": "bunch",
+          "note": "chopped"
+        },
+        {
+          "name": "naan breads",
+          "ingredient": "Naan",
+          "quantity": "4",
+          "note": "to serve"
+        }
       ],
       "steps": [
-        {"instruction": "Heat the oil in a wok and fry the chicken over high heat until it is golden.", "duration_seconds": 480},
-        {"instruction": "Add the garlic, grated ginger and salt and stir for 1 minute."},
-        {"instruction": "Lay the tomatoes in with the cut side down, cover and cook until their skins come loose. Pull off the skins.", "duration_seconds": 480},
-        {"instruction": "Crush the tomatoes, add the chili flakes, cumin and coriander, and cook over high heat, stirring, until the sauce is thick and the oil shows at the edge.", "duration_seconds": 720},
-        {"instruction": "Lower the heat, stir in the yogurt a spoon at a time and cook until the chicken is 74 °C in the center.", "duration_seconds": 360},
-        {"instruction": "Add the black pepper, green chiles and ginger sticks, cover and leave over the lowest heat for 3 minutes.", "duration_seconds": 180},
-        {"instruction": "Scatter over the cilantro and serve from the pan with naan."}
+        {
+          "instruction": "Heat the oil in a wok and fry the chicken over high heat until it is golden.",
+          "duration_seconds": 480
+        },
+        {
+          "instruction": "Add the garlic, grated ginger and salt and stir for 1 minute."
+        },
+        {
+          "instruction": "Lay the tomatoes in with the cut side down, cover and cook until their skins come loose. Pull off the skins.",
+          "duration_seconds": 480
+        },
+        {
+          "instruction": "Crush the tomatoes, add the chili flakes, cumin and coriander, and cook over high heat, stirring, until the sauce is thick and the oil shows at the edge.",
+          "duration_seconds": 720
+        },
+        {
+          "instruction": "Lower the heat, stir in the yogurt a spoon at a time and cook until the chicken is 74 °C in the center.",
+          "duration_seconds": 360
+        },
+        {
+          "instruction": "Add the black pepper, green chiles and ginger sticks, cover and leave over the lowest heat for 3 minutes.",
+          "duration_seconds": 180
+        },
+        {
+          "instruction": "Scatter over the cilantro and serve from the pan with naan."
+        }
       ]
     },
     {
@@ -134,31 +517,1487 @@
       "cook_minutes": 40,
       "total_minutes": 90,
       "difficulty": "medium",
-      "countries": ["PK", "IN", "BD"],
-      "terms": [{"kind": "specialty", "name": "Rice"}, {"kind": "specialty", "name": "Dessert"}],
+      "course": "dessert",
+      "countries": [
+        "PK",
+        "IN",
+        "BD"
+      ],
+      "terms": [
+        {
+          "kind": "specialty",
+          "name": "Rice"
+        },
+        {
+          "kind": "specialty",
+          "name": "Dessert"
+        }
+      ],
       "ingredients": [
-        {"name": "basmati rice", "ingredient": "Basmati rice", "quantity": "400", "unit": "g"},
-        {"name": "ground turmeric", "ingredient": "Turmeric", "quantity": "0.5", "unit": "tsp", "note": "or yellow food coloring"},
-        {"name": "cardamom pods", "ingredient": "Cardamom", "quantity": "6", "note": "lightly crushed"},
-        {"name": "cloves", "ingredient": "Clove", "quantity": "4", "note": "the spice"},
-        {"name": "ghee", "ingredient": "Ghee", "quantity": "100", "unit": "g"},
-        {"name": "almonds", "ingredient": "Almond", "quantity": "50", "unit": "g", "note": "sliced"},
-        {"name": "pistachios", "ingredient": "Pistachio", "quantity": "30", "unit": "g", "note": "chopped"},
-        {"name": "raisins", "ingredient": "Raisin", "quantity": "50", "unit": "g"},
-        {"name": "dried coconut", "ingredient": "Coconut", "quantity": "30", "unit": "g", "note": "in thin slices"},
-        {"name": "sugar", "ingredient": "Sugar", "quantity": "280", "unit": "g"},
-        {"name": "milk", "ingredient": "Milk", "quantity": "120", "unit": "ml"},
-        {"name": "saffron", "ingredient": "Saffron", "quantity": "0.25", "unit": "tsp"},
-        {"name": "orange", "ingredient": "Orange", "quantity": "1", "note": "zest in fine strips"}
+        {
+          "name": "basmati rice",
+          "ingredient": "Basmati rice",
+          "quantity": "400",
+          "unit": "g"
+        },
+        {
+          "name": "ground turmeric",
+          "ingredient": "Turmeric",
+          "quantity": "0.5",
+          "unit": "tsp",
+          "note": "or yellow food coloring"
+        },
+        {
+          "name": "cardamom pods",
+          "ingredient": "Cardamom",
+          "quantity": "6",
+          "note": "lightly crushed"
+        },
+        {
+          "name": "cloves",
+          "ingredient": "Clove",
+          "quantity": "4",
+          "note": "the spice"
+        },
+        {
+          "name": "ghee",
+          "ingredient": "Ghee",
+          "quantity": "100",
+          "unit": "g"
+        },
+        {
+          "name": "almonds",
+          "ingredient": "Almond",
+          "quantity": "50",
+          "unit": "g",
+          "note": "sliced"
+        },
+        {
+          "name": "pistachios",
+          "ingredient": "Pistachio",
+          "quantity": "30",
+          "unit": "g",
+          "note": "chopped"
+        },
+        {
+          "name": "raisins",
+          "ingredient": "Raisin",
+          "quantity": "50",
+          "unit": "g"
+        },
+        {
+          "name": "dried coconut",
+          "ingredient": "Coconut",
+          "quantity": "30",
+          "unit": "g",
+          "note": "in thin slices"
+        },
+        {
+          "name": "sugar",
+          "ingredient": "Sugar",
+          "quantity": "280",
+          "unit": "g"
+        },
+        {
+          "name": "milk",
+          "ingredient": "Milk",
+          "quantity": "120",
+          "unit": "ml"
+        },
+        {
+          "name": "saffron",
+          "ingredient": "Saffron",
+          "quantity": "0.25",
+          "unit": "tsp"
+        },
+        {
+          "name": "orange",
+          "ingredient": "Orange",
+          "quantity": "1",
+          "note": "zest in fine strips"
+        }
       ],
       "steps": [
-        {"instruction": "Rinse the rice until the water is clear and soak it. Warm the milk and put the saffron in it.", "duration_seconds": 1800},
-        {"instruction": "Boil the rice with the turmeric and cloves in plenty of water until it is soft but still whole. Drain it.", "duration_seconds": 480},
-        {"instruction": "Fry the almonds, pistachios, raisins and coconut in the ghee until the raisins puff up. Lift them out.", "duration_seconds": 180},
-        {"instruction": "Put the cardamom, sugar, saffron milk and orange zest in the ghee and stir over low heat until the sugar melts.", "duration_seconds": 180},
-        {"instruction": "Fold in the rice gently and cook over medium heat until most of the syrup is gone.", "duration_seconds": 360},
-        {"instruction": "Cover the pot tightly, with a cloth under the lid, and leave it over the lowest heat.", "duration_seconds": 900},
-        {"instruction": "Loosen the grains with a fork, mix in most of the nuts and raisins and scatter the rest on top."}
+        {
+          "instruction": "Rinse the rice until the water is clear and soak it. Warm the milk and put the saffron in it.",
+          "duration_seconds": 1800
+        },
+        {
+          "instruction": "Boil the rice with the turmeric and cloves in plenty of water until it is soft but still whole. Drain it.",
+          "duration_seconds": 480
+        },
+        {
+          "instruction": "Fry the almonds, pistachios, raisins and coconut in the ghee until the raisins puff up. Lift them out.",
+          "duration_seconds": 180
+        },
+        {
+          "instruction": "Put the cardamom, sugar, saffron milk and orange zest in the ghee and stir over low heat until the sugar melts.",
+          "duration_seconds": 180
+        },
+        {
+          "instruction": "Fold in the rice gently and cook over medium heat until most of the syrup is gone.",
+          "duration_seconds": 360
+        },
+        {
+          "instruction": "Cover the pot tightly, with a cloth under the lid, and leave it over the lowest heat.",
+          "duration_seconds": 900
+        },
+        {
+          "instruction": "Loosen the grains with a fork, mix in most of the nuts and raisins and scatter the rest on top."
+        }
+      ]
+    },
+    {
+      "title": "Haleem, slow-cooked wheat, lentils and beef",
+      "wikipedia": "Haleem",
+      "description": "Beef, wheat and lentils cooked for hours and beaten until they become one thick, stretchy stew. The toppings are half of the dish: lemon, ginger, green chili and crisp onions.",
+      "servings": 8,
+      "prep_minutes": 35,
+      "cook_minutes": 215,
+      "total_minutes": 370,
+      "difficulty": "medium",
+      "course": "main",
+      "countries": [
+        "PK",
+        "IN",
+        "BD"
+      ],
+      "terms": [
+        {
+          "kind": "specialty",
+          "name": "Stew"
+        }
+      ],
+      "ingredients": [
+        {
+          "name": "cracked wheat",
+          "ingredient": "Wheat",
+          "quantity": "150",
+          "unit": "g",
+          "note": "or coarse bulgur"
+        },
+        {
+          "name": "pearl barley",
+          "ingredient": "Barley",
+          "quantity": "75",
+          "unit": "g"
+        },
+        {
+          "name": "split chickpeas",
+          "ingredient": "Chickpea",
+          "quantity": "75",
+          "unit": "g",
+          "note": "chana dal"
+        },
+        {
+          "name": "red lentils",
+          "ingredient": "Lentil",
+          "quantity": "75",
+          "unit": "g"
+        },
+        {
+          "name": "split mung beans",
+          "ingredient": "Mung bean",
+          "quantity": "50",
+          "unit": "g"
+        },
+        {
+          "name": "beef shank",
+          "ingredient": "Beef",
+          "quantity": "900",
+          "unit": "g",
+          "note": "boneless, in 4 cm cubes"
+        },
+        {
+          "name": "neutral oil",
+          "ingredient": "Vegetable oil",
+          "quantity": "120",
+          "unit": "ml",
+          "note": "or ghee"
+        },
+        {
+          "name": "onions",
+          "ingredient": "Onion",
+          "quantity": "4",
+          "note": "thinly sliced"
+        },
+        {
+          "name": "garlic",
+          "ingredient": "Garlic",
+          "quantity": "6",
+          "unit": "clove",
+          "note": "crushed"
+        },
+        {
+          "name": "ginger",
+          "ingredient": "Ginger",
+          "quantity": "40",
+          "unit": "g",
+          "note": "half grated, half in thin sticks"
+        },
+        {
+          "name": "ground coriander",
+          "ingredient": "Coriander seed",
+          "quantity": "1",
+          "unit": "tbsp"
+        },
+        {
+          "name": "ground cumin",
+          "ingredient": "Cumin",
+          "quantity": "2",
+          "unit": "tsp"
+        },
+        {
+          "name": "chili powder",
+          "ingredient": "Chili",
+          "quantity": "2",
+          "unit": "tsp"
+        },
+        {
+          "name": "ground turmeric",
+          "ingredient": "Turmeric",
+          "quantity": "1",
+          "unit": "tsp"
+        },
+        {
+          "name": "salt",
+          "ingredient": "Salt",
+          "quantity": "2.5",
+          "unit": "tsp"
+        },
+        {
+          "name": "water",
+          "ingredient": "Water",
+          "quantity": "2.8",
+          "unit": "l"
+        },
+        {
+          "name": "garam masala",
+          "ingredient": "Garam masala",
+          "quantity": "2",
+          "unit": "tsp"
+        },
+        {
+          "name": "lemons",
+          "ingredient": "Lemon",
+          "quantity": "2",
+          "note": "in wedges"
+        },
+        {
+          "name": "green chiles",
+          "ingredient": "Chili",
+          "quantity": "2",
+          "note": "sliced"
+        },
+        {
+          "name": "cilantro",
+          "ingredient": "Cilantro",
+          "quantity": "20",
+          "unit": "g",
+          "note": "chopped"
+        }
+      ],
+      "steps": [
+        {
+          "instruction": "Rinse the cracked wheat, barley, split chickpeas, lentils and mung beans. Soak them together in cold water for 2 hours, then drain.",
+          "duration_seconds": 7200
+        },
+        {
+          "instruction": "Heat the oil in a very large pot and fry the onions until crisp and brown. Lift out half of them for the top.",
+          "duration_seconds": 900
+        },
+        {
+          "instruction": "Add the beef, garlic, grated ginger, coriander, cumin, chili powder, turmeric and salt and fry until the beef is brown.",
+          "duration_seconds": 600
+        },
+        {
+          "instruction": "Add 1.2 liters of the water, cover and simmer until the beef falls apart.",
+          "duration_seconds": 7200
+        },
+        {
+          "instruction": "Meanwhile boil the grains and lentils in the rest of the water, stirring often, until completely soft. Blend them roughly.",
+          "duration_seconds": 5400
+        },
+        {
+          "instruction": "Pull the beef into threads in its pot. Add the grains and cook over low heat, beating with a wooden spoon, until thick and stretchy. Add hot water if it catches.",
+          "duration_seconds": 2700
+        },
+        {
+          "instruction": "Stir in the garam masala. Serve with the crisp onions, ginger sticks, green chiles, cilantro and lemons on top."
+        }
+      ]
+    },
+    {
+      "title": "Seekh kebab, spiced meat grilled on skewers",
+      "wikipedia": "Seekh kebab",
+      "description": "Ground beef kneaded with onion, green chili and roasted spices, pressed around flat skewers and grilled over charcoal. Squeeze the onion dry and keep the meat cold, or it slides off.",
+      "servings": 4,
+      "prep_minutes": 30,
+      "cook_minutes": 12,
+      "total_minutes": 105,
+      "difficulty": "medium",
+      "course": "main",
+      "countries": [
+        "PK",
+        "IN",
+        "BD"
+      ],
+      "terms": [
+        {
+          "kind": "specialty",
+          "name": "Grill"
+        }
+      ],
+      "ingredients": [
+        {
+          "name": "ground beef",
+          "ingredient": "Beef",
+          "quantity": "700",
+          "unit": "g",
+          "note": "about 20 percent fat, or lamb"
+        },
+        {
+          "name": "large onion",
+          "ingredient": "Onion",
+          "quantity": "1",
+          "note": "grated"
+        },
+        {
+          "name": "garlic",
+          "ingredient": "Garlic",
+          "quantity": "5",
+          "unit": "clove",
+          "note": "grated"
+        },
+        {
+          "name": "ginger",
+          "ingredient": "Ginger",
+          "quantity": "20",
+          "unit": "g",
+          "note": "grated"
+        },
+        {
+          "name": "green chiles",
+          "ingredient": "Chili",
+          "quantity": "3",
+          "note": "very finely chopped"
+        },
+        {
+          "name": "cilantro",
+          "ingredient": "Cilantro",
+          "quantity": "25",
+          "unit": "g",
+          "note": "finely chopped"
+        },
+        {
+          "name": "chickpea flour",
+          "ingredient": "Chickpea flour",
+          "quantity": "2",
+          "unit": "tbsp",
+          "note": "besan"
+        },
+        {
+          "name": "cumin seeds",
+          "ingredient": "Cumin",
+          "quantity": "2",
+          "unit": "tsp",
+          "note": "toasted and crushed"
+        },
+        {
+          "name": "coriander seeds",
+          "ingredient": "Coriander seed",
+          "quantity": "2",
+          "unit": "tsp",
+          "note": "toasted and crushed"
+        },
+        {
+          "name": "chili flakes",
+          "ingredient": "Chili",
+          "quantity": "1",
+          "unit": "tsp"
+        },
+        {
+          "name": "garam masala",
+          "ingredient": "Garam masala",
+          "quantity": "1.5",
+          "unit": "tsp"
+        },
+        {
+          "name": "salt",
+          "ingredient": "Salt",
+          "quantity": "1.5",
+          "unit": "tsp"
+        },
+        {
+          "name": "melted butter",
+          "ingredient": "Butter",
+          "quantity": "2",
+          "unit": "tbsp"
+        },
+        {
+          "name": "lemon",
+          "ingredient": "Lemon",
+          "quantity": "1",
+          "note": "in wedges"
+        },
+        {
+          "name": "naan",
+          "ingredient": "Flatbread",
+          "text": "Naan, to serve"
+        }
+      ],
+      "steps": [
+        {
+          "instruction": "Toast the chickpea flour in a dry pan until it smells nutty. Cool it.",
+          "duration_seconds": 120
+        },
+        {
+          "instruction": "Squeeze the grated onion in a cloth until dry."
+        },
+        {
+          "instruction": "Knead the beef with the onion, garlic, ginger, green chiles, cilantro, chickpea flour, cumin, coriander, chili flakes, garam masala and salt for 4 minutes, until sticky."
+        },
+        {
+          "instruction": "Cover and chill for 1 hour.",
+          "duration_seconds": 3600
+        },
+        {
+          "instruction": "With wet hands press the meat around 8 flat metal skewers, in long sausages about 2 cm thick."
+        },
+        {
+          "instruction": "Grill over hot coals or under a hot broiler, turning often, until browned and 71 °C in the center.",
+          "duration_seconds": 660
+        },
+        {
+          "instruction": "Brush with the melted butter and serve in the naan with the lemon wedges."
+        }
+      ]
+    },
+    {
+      "title": "Sindhi biryani, with potatoes and dried plums",
+      "wikipedia": "Sindhi biryani",
+      "description": "A hot and sour biryani from Sindh: mutton, potatoes, tomatoes, green chili and dried plums between layers of basmati. Take the rice off while it still has a hard core, because it finishes in the steam.",
+      "servings": 8,
+      "prep_minutes": 40,
+      "cook_minutes": 125,
+      "total_minutes": 185,
+      "difficulty": "hard",
+      "course": "main",
+      "countries": [
+        "PK"
+      ],
+      "terms": [
+        {
+          "kind": "region",
+          "name": "Sindh",
+          "country": "PK"
+        },
+        {
+          "kind": "specialty",
+          "name": "Rice"
+        }
+      ],
+      "ingredients": [
+        {
+          "name": "mutton or lamb shoulder",
+          "ingredient": "Lamb",
+          "quantity": "1",
+          "unit": "kg",
+          "note": "in 4 cm pieces, some on the bone"
+        },
+        {
+          "name": "basmati rice",
+          "ingredient": "Rice",
+          "quantity": "600",
+          "unit": "g"
+        },
+        {
+          "name": "neutral oil",
+          "ingredient": "Vegetable oil",
+          "quantity": "120",
+          "unit": "ml",
+          "note": "or ghee"
+        },
+        {
+          "name": "onions",
+          "ingredient": "Onion",
+          "quantity": "4",
+          "note": "thinly sliced"
+        },
+        {
+          "name": "garlic",
+          "ingredient": "Garlic",
+          "quantity": "6",
+          "unit": "clove",
+          "note": "crushed"
+        },
+        {
+          "name": "ginger",
+          "ingredient": "Ginger",
+          "quantity": "30",
+          "unit": "g",
+          "note": "grated"
+        },
+        {
+          "name": "black cardamom pods",
+          "ingredient": "Cardamom",
+          "quantity": "2",
+          "note": "or 4 green ones"
+        },
+        {
+          "name": "whole cloves",
+          "ingredient": "Clove",
+          "quantity": "6"
+        },
+        {
+          "name": "cinnamon stick",
+          "ingredient": "Cinnamon",
+          "quantity": "1"
+        },
+        {
+          "name": "bay leaves",
+          "ingredient": "Bay leaf",
+          "quantity": "2"
+        },
+        {
+          "name": "chili powder",
+          "ingredient": "Chili",
+          "quantity": "1",
+          "unit": "tbsp",
+          "note": "half for a milder dish"
+        },
+        {
+          "name": "ground coriander",
+          "ingredient": "Coriander seed",
+          "quantity": "1",
+          "unit": "tbsp"
+        },
+        {
+          "name": "ground cumin",
+          "ingredient": "Cumin",
+          "quantity": "2",
+          "unit": "tsp"
+        },
+        {
+          "name": "ground turmeric",
+          "ingredient": "Turmeric",
+          "quantity": "1",
+          "unit": "tsp"
+        },
+        {
+          "name": "salt",
+          "ingredient": "Salt",
+          "quantity": "2",
+          "unit": "tsp",
+          "note": "plus more for the rice water"
+        },
+        {
+          "name": "tomatoes",
+          "ingredient": "Tomato",
+          "quantity": "4",
+          "note": "3 chopped, 1 sliced"
+        },
+        {
+          "name": "plain yogurt",
+          "ingredient": "Yogurt",
+          "quantity": "200",
+          "unit": "g",
+          "note": "whisked"
+        },
+        {
+          "name": "water",
+          "ingredient": "Water",
+          "quantity": "300",
+          "unit": "ml"
+        },
+        {
+          "name": "potatoes",
+          "ingredient": "Potato",
+          "quantity": "500",
+          "unit": "g",
+          "note": "peeled and halved"
+        },
+        {
+          "name": "dried sour plums",
+          "ingredient": "Plum",
+          "quantity": "10",
+          "note": "aloo bukhara, or prunes with a little lemon juice"
+        },
+        {
+          "name": "green chiles",
+          "ingredient": "Chili",
+          "quantity": "6",
+          "note": "slit lengthwise"
+        },
+        {
+          "name": "mint leaves",
+          "ingredient": "Mint",
+          "quantity": "30",
+          "unit": "g",
+          "note": "chopped"
+        },
+        {
+          "name": "cilantro",
+          "ingredient": "Cilantro",
+          "quantity": "30",
+          "unit": "g",
+          "note": "chopped"
+        },
+        {
+          "name": "small pinch of saffron",
+          "ingredient": "Saffron",
+          "quantity": "1",
+          "note": "or a drop of yellow food color"
+        },
+        {
+          "name": "warm milk",
+          "ingredient": "Milk",
+          "quantity": "3",
+          "unit": "tbsp"
+        }
+      ],
+      "steps": [
+        {
+          "instruction": "Heat the oil in a large, heavy pot and fry the onions until deep brown. Lift out a third for the layers.",
+          "duration_seconds": 1080
+        },
+        {
+          "instruction": "Add the garlic, ginger, cardamom, cloves, cinnamon, bay leaves and mutton. Brown for 8 minutes.",
+          "duration_seconds": 480
+        },
+        {
+          "instruction": "Add the chili powder, coriander, cumin, turmeric, salt and chopped tomatoes and cook until the oil rises. Lower the heat and stir in the yogurt, one spoon at a time.",
+          "duration_seconds": 600
+        },
+        {
+          "instruction": "Add the water, cover and simmer until the mutton is almost tender.",
+          "duration_seconds": 3000
+        },
+        {
+          "instruction": "Add the potatoes, plums and half of the green chiles and cook until the potatoes are tender and the gravy is thick.",
+          "duration_seconds": 1200
+        },
+        {
+          "instruction": "Meanwhile rinse the rice, soak it for 20 minutes and drain. Boil it in plenty of salted water until the grains are soft outside with a hard core, and drain well.",
+          "duration_seconds": 330
+        },
+        {
+          "instruction": "Steep the saffron in the warm milk. Spread half of the rice over the mutton, then half of the mint, cilantro and brown onions, the sliced tomato and the rest of the green chiles."
+        },
+        {
+          "instruction": "Add the rest of the rice, herbs and onions and drip the saffron milk on top. Seal with foil and a lid and steam over very low heat.",
+          "duration_seconds": 1200
+        },
+        {
+          "instruction": "Rest for 10 minutes. Lift out the rice from the side of the pot, so that the layers stay visible.",
+          "duration_seconds": 600
+        }
+      ]
+    },
+    {
+      "title": "Chargha, Lahore steamed and fried chicken",
+      "wikipedia": "Chargha",
+      "description": "A whole chicken marinated in spiced yogurt, steamed until tender, then fried for a crisp red skin. Dry it well after steaming: water in hot oil spits.",
+      "servings": 4,
+      "prep_minutes": 25,
+      "cook_minutes": 70,
+      "total_minutes": 455,
+      "difficulty": "hard",
+      "course": "main",
+      "countries": [
+        "PK"
+      ],
+      "terms": [
+        {
+          "kind": "region",
+          "name": "Lahore",
+          "country": "PK"
+        }
+      ],
+      "ingredients": [
+        {
+          "name": "whole chicken",
+          "ingredient": "Chicken",
+          "quantity": "1",
+          "note": "about 1.3 kg, backbone removed and opened flat"
+        },
+        {
+          "name": "salt",
+          "ingredient": "Salt",
+          "quantity": "1.75",
+          "unit": "tsp"
+        },
+        {
+          "name": "lemon juice",
+          "ingredient": "Lemon",
+          "quantity": "3",
+          "unit": "tbsp"
+        },
+        {
+          "name": "plain yogurt",
+          "ingredient": "Yogurt",
+          "quantity": "150",
+          "unit": "g",
+          "note": "thick"
+        },
+        {
+          "name": "garlic",
+          "ingredient": "Garlic",
+          "quantity": "6",
+          "unit": "clove",
+          "note": "grated"
+        },
+        {
+          "name": "ginger",
+          "ingredient": "Ginger",
+          "quantity": "20",
+          "unit": "g",
+          "note": "grated"
+        },
+        {
+          "name": "Kashmiri chili powder",
+          "ingredient": "Chili",
+          "quantity": "1",
+          "unit": "tbsp",
+          "note": "or mild paprika with 0.5 tsp cayenne"
+        },
+        {
+          "name": "ground cumin",
+          "ingredient": "Cumin",
+          "quantity": "2",
+          "unit": "tsp"
+        },
+        {
+          "name": "ground coriander",
+          "ingredient": "Coriander seed",
+          "quantity": "2",
+          "unit": "tsp"
+        },
+        {
+          "name": "garam masala",
+          "ingredient": "Garam masala",
+          "quantity": "1",
+          "unit": "tsp"
+        },
+        {
+          "name": "ground turmeric",
+          "ingredient": "Turmeric",
+          "quantity": "0.5",
+          "unit": "tsp"
+        },
+        {
+          "name": "cornstarch",
+          "ingredient": "Cornstarch",
+          "quantity": "2",
+          "unit": "tbsp"
+        },
+        {
+          "name": "neutral oil",
+          "ingredient": "Vegetable oil",
+          "quantity": "1",
+          "unit": "l",
+          "note": "for frying"
+        },
+        {
+          "name": "chaat masala",
+          "ingredient": "Chaat masala",
+          "quantity": "2",
+          "unit": "tsp",
+          "note": "or cumin and salt"
+        },
+        {
+          "name": "lemon",
+          "ingredient": "Lemon",
+          "quantity": "1",
+          "note": "in wedges"
+        }
+      ],
+      "steps": [
+        {
+          "instruction": "Cut deep lines into the breast and legs of the chicken. Rub in the salt and lemon juice."
+        },
+        {
+          "instruction": "Mix the yogurt, garlic, ginger, chili powder, cumin, coriander, garam masala and turmeric. Rub it all over the chicken and into the cuts, cover and leave in the fridge for 6 hours or overnight.",
+          "duration_seconds": 21600
+        },
+        {
+          "instruction": "Set the chicken on a rack over simmering water, cover tightly and steam until the thickest part of the thigh is 74 °C in the center.",
+          "duration_seconds": 3000
+        },
+        {
+          "instruction": "Let it cool for 10 minutes. Pat it very dry and dust it with the cornstarch.",
+          "duration_seconds": 600
+        },
+        {
+          "instruction": "Heat the oil to 180 °C in a wide, deep pan, filled no more than a third."
+        },
+        {
+          "instruction": "Lower in the chicken with two spatulas, away from you. Fry until deep red and crisp, turning it once.",
+          "duration_seconds": 600
+        },
+        {
+          "instruction": "Drain on a rack, sprinkle with the chaat masala and serve with the lemon wedges."
+        }
+      ]
+    },
+    {
+      "title": "Sajji, Balochi roast leg of lamb",
+      "wikipedia": "Sajji",
+      "description": "Lamb with little more than salt, roasted slowly on a stick by the fire in Balochistan. This oven version stays just as plain; the sour spice mix is for dipping at the table.",
+      "servings": 8,
+      "prep_minutes": 20,
+      "cook_minutes": 240,
+      "total_minutes": 380,
+      "difficulty": "easy",
+      "course": "main",
+      "countries": [
+        "PK"
+      ],
+      "terms": [
+        {
+          "kind": "region",
+          "name": "Balochistan",
+          "country": "PK"
+        },
+        {
+          "kind": "specialty",
+          "name": "Grill"
+        }
+      ],
+      "ingredients": [
+        {
+          "name": "leg of lamb",
+          "ingredient": "Lamb",
+          "quantity": "2.2",
+          "unit": "kg",
+          "note": "on the bone"
+        },
+        {
+          "name": "salt",
+          "ingredient": "Salt",
+          "quantity": "1.5",
+          "unit": "tbsp"
+        },
+        {
+          "name": "lemon juice",
+          "ingredient": "Lemon",
+          "quantity": "3",
+          "unit": "tbsp"
+        },
+        {
+          "name": "melted ghee",
+          "ingredient": "Ghee",
+          "quantity": "3",
+          "unit": "tbsp",
+          "note": "or oil"
+        },
+        {
+          "name": "water",
+          "ingredient": "Water",
+          "quantity": "200",
+          "unit": "ml"
+        },
+        {
+          "name": "coriander seeds",
+          "ingredient": "Coriander seed",
+          "quantity": "1",
+          "unit": "tbsp"
+        },
+        {
+          "name": "cumin seeds",
+          "ingredient": "Cumin",
+          "quantity": "1",
+          "unit": "tbsp"
+        },
+        {
+          "name": "black peppercorns",
+          "ingredient": "Black pepper",
+          "quantity": "1",
+          "unit": "tsp"
+        },
+        {
+          "name": "dried mango powder",
+          "ingredient": "Mango powder",
+          "quantity": "2",
+          "unit": "tsp",
+          "note": "amchur, or sumac"
+        },
+        {
+          "name": "black salt",
+          "ingredient": "Black salt",
+          "quantity": "1",
+          "unit": "tsp",
+          "note": "kala namak, or ordinary salt"
+        },
+        {
+          "name": "lemons",
+          "ingredient": "Lemon",
+          "quantity": "2",
+          "note": "in wedges"
+        },
+        {
+          "name": "naan or steamed rice",
+          "ingredient": "Flatbread",
+          "text": "Naan or rice, to serve"
+        }
+      ],
+      "steps": [
+        {
+          "instruction": "Cut deep slits all over the lamb. Rub in the salt and lemon juice and leave in the fridge for 2 hours.",
+          "duration_seconds": 7200
+        },
+        {
+          "instruction": "Heat the oven to 160 °C. Set the lamb on a rack over a roasting pan, brush it with the ghee and pour the water into the pan."
+        },
+        {
+          "instruction": "Cover with foil and roast until the meat is soft and begins to leave the bone.",
+          "duration_seconds": 10800
+        },
+        {
+          "instruction": "Take off the foil, raise the oven to 220 °C and roast until the outside is brown and crisp.",
+          "duration_seconds": 1500
+        },
+        {
+          "instruction": "Toast the coriander, cumin and peppercorns in a dry pan until fragrant. Grind them with the mango powder and black salt.",
+          "duration_seconds": 120
+        },
+        {
+          "instruction": "Rest the lamb for 15 minutes.",
+          "duration_seconds": 900
+        },
+        {
+          "instruction": "Tear or carve it into large pieces and serve with the spice mix, the lemon wedges and the naan or rice."
+        }
+      ],
+      "pictured": false
+    },
+    {
+      "title": "Aloo gosht, lamb and potato curry",
+      "wikipedia": "Aloo gosht",
+      "description": "Meat and potatoes in a thin, red gravy meant for dipping bread, the dish of ordinary family evenings. Fry the tomato and onion base until the oil comes out: that is where the taste is made.",
+      "servings": 5,
+      "prep_minutes": 20,
+      "cook_minutes": 110,
+      "total_minutes": 130,
+      "difficulty": "easy",
+      "course": "main",
+      "countries": [
+        "PK",
+        "IN",
+        "BD"
+      ],
+      "terms": [
+        {
+          "kind": "region",
+          "name": "Punjab",
+          "country": "PK"
+        },
+        {
+          "kind": "specialty",
+          "name": "Stew"
+        }
+      ],
+      "ingredients": [
+        {
+          "name": "lamb shoulder",
+          "ingredient": "Lamb",
+          "quantity": "900",
+          "unit": "g",
+          "note": "or beef, in 4 cm pieces with some bone"
+        },
+        {
+          "name": "neutral oil",
+          "ingredient": "Vegetable oil",
+          "quantity": "80",
+          "unit": "ml"
+        },
+        {
+          "name": "onions",
+          "ingredient": "Onion",
+          "quantity": "2",
+          "note": "finely sliced"
+        },
+        {
+          "name": "garlic",
+          "ingredient": "Garlic",
+          "quantity": "5",
+          "unit": "clove",
+          "note": "crushed"
+        },
+        {
+          "name": "ginger",
+          "ingredient": "Ginger",
+          "quantity": "20",
+          "unit": "g",
+          "note": "grated"
+        },
+        {
+          "name": "tomatoes",
+          "ingredient": "Tomato",
+          "quantity": "3",
+          "note": "chopped"
+        },
+        {
+          "name": "chili powder",
+          "ingredient": "Chili",
+          "quantity": "1.5",
+          "unit": "tsp"
+        },
+        {
+          "name": "ground turmeric",
+          "ingredient": "Turmeric",
+          "quantity": "1",
+          "unit": "tsp"
+        },
+        {
+          "name": "ground coriander",
+          "ingredient": "Coriander seed",
+          "quantity": "1",
+          "unit": "tbsp"
+        },
+        {
+          "name": "salt",
+          "ingredient": "Salt",
+          "quantity": "1.75",
+          "unit": "tsp"
+        },
+        {
+          "name": "plain yogurt",
+          "ingredient": "Yogurt",
+          "quantity": "4",
+          "unit": "tbsp",
+          "note": "whisked"
+        },
+        {
+          "name": "hot water",
+          "ingredient": "Water",
+          "quantity": "1",
+          "unit": "l"
+        },
+        {
+          "name": "potatoes",
+          "ingredient": "Potato",
+          "quantity": "600",
+          "unit": "g",
+          "note": "peeled and halved"
+        },
+        {
+          "name": "green chiles",
+          "ingredient": "Chili",
+          "quantity": "3",
+          "note": "slit lengthwise"
+        },
+        {
+          "name": "garam masala",
+          "ingredient": "Garam masala",
+          "quantity": "1",
+          "unit": "tsp"
+        },
+        {
+          "name": "cilantro",
+          "ingredient": "Cilantro",
+          "quantity": "20",
+          "unit": "g",
+          "note": "chopped"
+        },
+        {
+          "name": "roti or naan",
+          "ingredient": "Flatbread",
+          "text": "Roti or naan, to serve"
+        }
+      ],
+      "steps": [
+        {
+          "instruction": "Heat the oil in a heavy pot and fry the onions until golden brown.",
+          "duration_seconds": 720
+        },
+        {
+          "instruction": "Add the lamb, garlic and ginger and brown over high heat.",
+          "duration_seconds": 480
+        },
+        {
+          "instruction": "Add the tomatoes, chili powder, turmeric, coriander and salt. Fry until the tomatoes are gone and the oil rises.",
+          "duration_seconds": 600
+        },
+        {
+          "instruction": "Stir in the yogurt, one spoon at a time, and fry for 3 minutes.",
+          "duration_seconds": 180
+        },
+        {
+          "instruction": "Pour in the hot water, cover and simmer until the lamb is nearly tender.",
+          "duration_seconds": 3000
+        },
+        {
+          "instruction": "Add the potatoes and green chiles and simmer, half covered, until both meat and potatoes are soft.",
+          "duration_seconds": 1500
+        },
+        {
+          "instruction": "Stir in the garam masala and cilantro. Rest for 5 minutes and serve with the roti or naan."
+        }
+      ]
+    },
+    {
+      "title": "Sarson ka saag with cornmeal roti",
+      "wikipedia": "Sarson ka saag",
+      "description": "Mustard greens and spinach cooked down for hours to a thick, bitter-sweet mash, eaten in the winter of Punjab with corn flatbread and butter. The spinach softens the bite of the mustard.",
+      "servings": 4,
+      "prep_minutes": 40,
+      "cook_minutes": 110,
+      "total_minutes": 150,
+      "difficulty": "medium",
+      "course": "main",
+      "countries": [
+        "PK",
+        "IN"
+      ],
+      "terms": [
+        {
+          "kind": "region",
+          "name": "Punjab",
+          "country": "PK"
+        }
+      ],
+      "ingredients": [
+        {
+          "name": "mustard greens",
+          "ingredient": "Mustard greens",
+          "quantity": "750",
+          "unit": "g",
+          "note": "chopped; or broccoli rabe or kale with 1 tsp of mustard",
+          "section": "For the greens"
+        },
+        {
+          "name": "spinach",
+          "ingredient": "Spinach",
+          "quantity": "300",
+          "unit": "g",
+          "note": "chopped",
+          "section": "For the greens"
+        },
+        {
+          "name": "green chiles",
+          "ingredient": "Chili",
+          "quantity": "3",
+          "section": "For the greens"
+        },
+        {
+          "name": "ginger",
+          "ingredient": "Ginger",
+          "quantity": "40",
+          "unit": "g",
+          "note": "half sliced, half finely chopped",
+          "section": "For the greens"
+        },
+        {
+          "name": "garlic",
+          "ingredient": "Garlic",
+          "quantity": "6",
+          "unit": "clove",
+          "note": "half whole, half chopped",
+          "section": "For the greens"
+        },
+        {
+          "name": "water",
+          "ingredient": "Water",
+          "quantity": "500",
+          "unit": "ml",
+          "section": "For the greens"
+        },
+        {
+          "name": "salt",
+          "ingredient": "Salt",
+          "quantity": "1.5",
+          "unit": "tsp",
+          "section": "For the greens"
+        },
+        {
+          "name": "cornmeal",
+          "ingredient": "Cornmeal",
+          "quantity": "2",
+          "unit": "tbsp",
+          "note": "very fine",
+          "section": "For the greens"
+        },
+        {
+          "name": "ghee",
+          "ingredient": "Ghee",
+          "quantity": "4",
+          "unit": "tbsp",
+          "section": "For the greens"
+        },
+        {
+          "name": "onion",
+          "ingredient": "Onion",
+          "quantity": "1",
+          "note": "finely chopped",
+          "section": "For the greens"
+        },
+        {
+          "name": "butter",
+          "ingredient": "Butter",
+          "quantity": "50",
+          "unit": "g",
+          "note": "to serve",
+          "section": "For the greens"
+        },
+        {
+          "name": "fine yellow cornmeal",
+          "ingredient": "Cornmeal",
+          "quantity": "300",
+          "unit": "g",
+          "note": "makki ka atta, plus more for shaping",
+          "section": "For the roti"
+        },
+        {
+          "name": "salt",
+          "ingredient": "Salt",
+          "quantity": "0.5",
+          "unit": "tsp",
+          "section": "For the roti"
+        },
+        {
+          "name": "very hot water",
+          "ingredient": "Water",
+          "quantity": "270",
+          "unit": "ml",
+          "section": "For the roti"
+        },
+        {
+          "name": "ghee",
+          "ingredient": "Ghee",
+          "quantity": "2",
+          "unit": "tbsp",
+          "note": "for the pan",
+          "section": "For the roti"
+        }
+      ],
+      "steps": [
+        {
+          "instruction": "Put the mustard greens, spinach, green chiles, sliced ginger, whole garlic, water and salt in a large pot. Cover and simmer until the stems are very soft.",
+          "duration_seconds": 3600
+        },
+        {
+          "instruction": "Mash or blend the greens coarsely. Sprinkle in the 2 tablespoons of cornmeal, stirring, and simmer until thick.",
+          "duration_seconds": 1500
+        },
+        {
+          "instruction": "Heat the ghee and fry the onion until golden. Add the chopped garlic and ginger for 1 minute and stir everything into the greens.",
+          "duration_seconds": 540
+        },
+        {
+          "instruction": "For the roti, mix the cornmeal and salt with the very hot water. When you can touch it, knead with your palm for 5 minutes until smooth, and divide into 8 balls.",
+          "duration_seconds": 300
+        },
+        {
+          "instruction": "Pat each ball between two sheets of baking paper to a disk of 14 cm. Wet your fingers to close the cracks."
+        },
+        {
+          "instruction": "Cook in a hot pan with a little ghee until brown spots cover both sides.",
+          "duration_seconds": 300
+        },
+        {
+          "instruction": "Serve the greens with the butter melting on top and the hot roti beside them."
+        }
+      ]
+    },
+    {
+      "title": "Bun kebab, spiced beef and lentil patty in a bun",
+      "wikipedia": "Bun kebab",
+      "description": "The street burger of Karachi and Lahore: a soft patty of beef and split chickpeas dipped in egg, in a toasted bun with chutney and raw onion. Cook the mix until dry, so that the patties hold.",
+      "servings": 6,
+      "prep_minutes": 35,
+      "cook_minutes": 65,
+      "total_minutes": 115,
+      "difficulty": "medium",
+      "course": "main",
+      "countries": [
+        "PK",
+        "IN"
+      ],
+      "terms": [
+        {
+          "kind": "region",
+          "name": "Karachi",
+          "country": "PK"
+        }
+      ],
+      "ingredients": [
+        {
+          "name": "split chickpeas",
+          "ingredient": "Chickpea",
+          "quantity": "150",
+          "unit": "g",
+          "note": "chana dal",
+          "section": "For the patties"
+        },
+        {
+          "name": "ground beef",
+          "ingredient": "Beef",
+          "quantity": "400",
+          "unit": "g",
+          "note": "lean",
+          "section": "For the patties"
+        },
+        {
+          "name": "onion",
+          "ingredient": "Onion",
+          "quantity": "1",
+          "note": "chopped",
+          "section": "For the patties"
+        },
+        {
+          "name": "garlic",
+          "ingredient": "Garlic",
+          "quantity": "4",
+          "unit": "clove",
+          "section": "For the patties"
+        },
+        {
+          "name": "ginger",
+          "ingredient": "Ginger",
+          "quantity": "15",
+          "unit": "g",
+          "note": "sliced",
+          "section": "For the patties"
+        },
+        {
+          "name": "dried red chiles",
+          "ingredient": "Chili",
+          "quantity": "3",
+          "section": "For the patties"
+        },
+        {
+          "name": "cumin seeds",
+          "ingredient": "Cumin",
+          "quantity": "1",
+          "unit": "tsp",
+          "section": "For the patties"
+        },
+        {
+          "name": "garam masala",
+          "ingredient": "Garam masala",
+          "quantity": "1",
+          "unit": "tsp",
+          "section": "For the patties"
+        },
+        {
+          "name": "salt",
+          "ingredient": "Salt",
+          "quantity": "1.5",
+          "unit": "tsp",
+          "section": "For the patties"
+        },
+        {
+          "name": "water",
+          "ingredient": "Water",
+          "quantity": "600",
+          "unit": "ml",
+          "section": "For the patties"
+        },
+        {
+          "name": "eggs",
+          "ingredient": "Egg",
+          "quantity": "3",
+          "section": "For the patties"
+        },
+        {
+          "name": "cilantro",
+          "ingredient": "Cilantro",
+          "quantity": "15",
+          "unit": "g",
+          "note": "chopped",
+          "section": "For the patties"
+        },
+        {
+          "name": "neutral oil",
+          "ingredient": "Vegetable oil",
+          "quantity": "5",
+          "unit": "tbsp",
+          "note": "for frying",
+          "section": "For the patties"
+        },
+        {
+          "name": "cilantro",
+          "ingredient": "Cilantro",
+          "quantity": "40",
+          "unit": "g",
+          "section": "For the chutney and buns"
+        },
+        {
+          "name": "mint leaves",
+          "ingredient": "Mint",
+          "quantity": "15",
+          "unit": "g",
+          "section": "For the chutney and buns"
+        },
+        {
+          "name": "green chile",
+          "ingredient": "Chili",
+          "quantity": "1",
+          "section": "For the chutney and buns"
+        },
+        {
+          "name": "lemon juice",
+          "ingredient": "Lemon",
+          "quantity": "1",
+          "unit": "tbsp",
+          "section": "For the chutney and buns"
+        },
+        {
+          "name": "plain yogurt",
+          "ingredient": "Yogurt",
+          "quantity": "150",
+          "unit": "g",
+          "note": "thick",
+          "section": "For the chutney and buns"
+        },
+        {
+          "name": "soft burger buns",
+          "ingredient": "Bread",
+          "quantity": "6",
+          "section": "For the chutney and buns"
+        },
+        {
+          "name": "red onion",
+          "ingredient": "Onion",
+          "quantity": "1",
+          "note": "thinly sliced",
+          "section": "For the chutney and buns"
+        },
+        {
+          "name": "tomato",
+          "ingredient": "Tomato",
+          "quantity": "1",
+          "note": "sliced",
+          "section": "For the chutney and buns"
+        }
+      ],
+      "steps": [
+        {
+          "instruction": "Rinse the split chickpeas and soak them for 15 minutes. Simmer them in the water for 25 minutes.",
+          "duration_seconds": 1500
+        },
+        {
+          "instruction": "Add the ground beef, onion, garlic, ginger, dried chiles, cumin and 1 teaspoon of the salt. Cook, breaking up the beef, until the chickpeas are soft, the pan is dry and the beef is well past 71 °C in the center.",
+          "duration_seconds": 1500
+        },
+        {
+          "instruction": "Cool a little, then grind to a smooth, firm paste. Mix in 1 of the eggs, the garam masala and the chopped cilantro and shape 6 flat patties."
+        },
+        {
+          "instruction": "Blend the cilantro, mint, green chile, lemon juice and the rest of the salt with the yogurt to a green chutney."
+        },
+        {
+          "instruction": "Beat the other 2 eggs. Heat the oil, dip each patty in the egg and fry until golden on both sides and hot through.",
+          "duration_seconds": 360
+        },
+        {
+          "instruction": "Toast the buns in the same pan, cut side down.",
+          "duration_seconds": 60
+        },
+        {
+          "instruction": "Spread the buns with the chutney and fill them with a patty, red onion and tomato."
+        }
       ]
     }
   ]

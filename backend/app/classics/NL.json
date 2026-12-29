@@ -8,6 +8,7 @@
       "description": "Potatoes and kale boiled in one pot and mashed together, with a smoked sausage and a hollow full of gravy. The winter supper of the Netherlands.",
       "servings": 4, "prep_minutes": 20, "cook_minutes": 30, "total_minutes": 50,
       "difficulty": "easy",
+      "course": "main",
       "countries": ["NL"],
       "terms": [],
       "ingredients": [
@@ -38,6 +39,7 @@
       "description": "Green split peas, pork, celeriac and smoked sausage cooked down until a spoon can stand in the pot. It thickens in the fridge, and many people prefer it on the second day, with rye bread.",
       "servings": 6, "prep_minutes": 25, "cook_minutes": 130, "total_minutes": 155,
       "difficulty": "easy",
+      "course": "soup",
       "countries": ["NL"],
       "terms": [{"kind": "specialty", "name": "Soup"}],
       "ingredients": [
@@ -70,6 +72,7 @@
       "description": "Tiny yeast pancakes with buckwheat flour, soft in the middle, under a lump of butter and a cloud of icing sugar. A cast iron pan with small hollows gives the best crust.",
       "servings": 4, "prep_minutes": 15, "cook_minutes": 20, "total_minutes": 80,
       "difficulty": "easy",
+      "course": "dessert",
       "countries": ["NL"],
       "terms": [{"kind": "specialty", "name": "Dessert"}],
       "ingredients": [

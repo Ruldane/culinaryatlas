@@ -50,6 +50,7 @@ def test_an_import_waits_for_approval_with_its_credits(
     )
     assert recipe["description"] == "Lentil soup is a soup for cold days."
     assert (recipe["prep_minutes"], recipe["cook_minutes"], recipe["servings"]) == (10, 60, 4)
+    assert recipe["course"] == "soup"
     assert recipe["source"]["license"] == "CC BY-SA 4.0"
     assert recipe["source"]["revision"] == "123"
     assert recipe["photo"]["attribution"] == "Ana & Co"

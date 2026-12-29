@@ -11,6 +11,7 @@
       "cook_minutes": 20,
       "total_minutes": 30,
       "difficulty": "easy",
+      "course": "main",
       "countries": ["BT"],
       "terms": [{"kind": "specialty", "name": "Stew"}],
       "ingredients": [
@@ -43,6 +44,7 @@
       "cook_minutes": 25,
       "total_minutes": 115,
       "difficulty": "medium",
+      "course": "main",
       "countries": ["BT"],
       "terms": [{"kind": "region", "name": "Haa", "country": "BT"}, {"kind": "specialty", "name": "Dumpling"}],
       "ingredients": [
@@ -82,6 +84,7 @@
       "cook_minutes": 30,
       "total_minutes": 45,
       "difficulty": "easy",
+      "course": "main",
       "countries": ["BT"],
       "terms": [{"kind": "specialty", "name": "Stew"}],
       "ingredients": [

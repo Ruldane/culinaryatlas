@@ -8,6 +8,7 @@
       "description": "Thick corn cakes with cheese, beans and pork sealed inside, griddled until the cheese leaks out and crisps. The sharp cabbage curtido and tomato sauce belong with them.",
       "servings": 4, "prep_minutes": 50, "cook_minutes": 30, "total_minutes": 140,
       "difficulty": "medium",
+      "course": "main",
       "countries": ["SV", "HN"],
       "terms": [{"kind": "specialty", "name": "Bread"}],
       "ingredients": [
@@ -45,6 +46,7 @@
       "description": "Long rolls that overflow with stewed chicken, watercress and pickled vegetables, soaked in a sauce of toasted seeds and tomato. Have napkins ready. Turkey replaces the chicken at Christmas.",
       "servings": 6, "prep_minutes": 35, "cook_minutes": 75, "total_minutes": 110,
       "difficulty": "medium",
+      "course": "main",
       "countries": ["SV"],
       "terms": [],
       "ingredients": [
@@ -82,6 +84,7 @@
       "description": "Not the Mexican one: this is a sweet, buttery cake with rice flour and salty cheese, topped with sesame seeds. Salvadorans have it with coffee. The cheese makes the edges chewy.",
       "servings": 12, "prep_minutes": 20, "cook_minutes": 40, "total_minutes": 60,
       "difficulty": "easy",
+      "course": "dessert",
       "countries": ["SV", "GT", "HN"],
       "terms": [{"kind": "specialty", "name": "Dessert"}],
       "ingredients": [
@@ -111,6 +114,7 @@
       "description": "A rich weekend soup of cow's foot and tripe with cassava, corn, plantain and chayote. Long simmering turns the broth silky, and lime at the table cuts the fat.",
       "servings": 8, "prep_minutes": 40, "cook_minutes": 240, "total_minutes": 280,
       "difficulty": "medium",
+      "course": "soup",
       "countries": ["SV"],
       "terms": [{"kind": "specialty", "name": "Soup"}],
       "ingredients": [

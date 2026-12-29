@@ -8,6 +8,7 @@
       "description": "Fish soaked in lime, garlic and hot chili, grilled until the skin blisters, with boiled cassava to catch the juices. Breadfruit or rice is just as usual on the side.",
       "servings": 4, "prep_minutes": 25, "cook_minutes": 40, "total_minutes": 95,
       "difficulty": "easy",
+      "course": "main",
       "countries": ["ST"],
       "terms": [{"kind": "specialty", "name": "Grill"}],
       "ingredients": [
@@ -36,6 +37,7 @@
       "description": "Browned chicken in a dark cream sauce with white wine, garlic and strong coffee from an island that grows it. The coffee tastes roasted, not sweet. Do not boil it for long, or it turns bitter.",
       "servings": 4, "prep_minutes": 15, "cook_minutes": 55, "total_minutes": 70,
       "difficulty": "easy",
+      "course": "main",
       "countries": ["ST"],
       "terms": [{"kind": "specialty", "name": "Sauce"}],
       "ingredients": [
@@ -67,6 +69,7 @@
       "description": "Creamy rice pudding with sweet corn and coconut milk, eaten at breakfast, warm or cold. Stir often in the last ten minutes, when it starts to catch.",
       "servings": 6, "prep_minutes": 10, "cook_minutes": 40, "total_minutes": 50,
       "difficulty": "easy",
+      "course": "dessert",
       "countries": ["ST"],
       "terms": [{"kind": "specialty", "name": "Porridge"}, {"kind": "specialty", "name": "Dessert"}],
       "ingredients": [

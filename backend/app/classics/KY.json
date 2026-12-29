@@ -9,6 +9,7 @@
       "description": "Beef rubbed with salt, pepper and chili and cooked for hours in its own juices until it falls into strands. Every Cayman feast has a big pot of it. Add water only by the splash.",
       "servings": 6, "prep_minutes": 20, "cook_minutes": 195, "total_minutes": 335,
       "difficulty": "easy",
+      "course": "main",
       "countries": ["KY"],
       "terms": [{"kind": "specialty", "name": "Stew"}],
       "ingredients": [
@@ -38,6 +39,7 @@
       "description": "A tender, golden ring cake with walnuts on top, soaked in butter and rum syrup. Tins of it leave the Cayman Islands in thousands of suitcases. It is best after a night of rest.",
       "servings": 14, "prep_minutes": 30, "cook_minutes": 60, "total_minutes": 360,
       "difficulty": "easy",
+      "course": "dessert",
       "countries": ["KY", "JM", "TT", "BB"],
       "terms": [{"kind": "specialty", "name": "Dessert"}],
       "ingredients": [

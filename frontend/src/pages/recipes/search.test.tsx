@@ -1,4 +1,4 @@
-import { screen, within } from '@testing-library/react';
+import { screen, waitFor, within } from '@testing-library/react';
 import userEvent from '@testing-library/user-event';
 import { http, HttpResponse } from 'msw';
 import { expect, test } from 'vitest';
@@ -24,24 +24,78 @@ function answer(respond: (query: URLSearchParams) => RecipeList) {
 
 const soup = { ...tagineSummary, slug: 'soup', title: 'Leek soup' };
 
-test('sends every filter at once and says how many recipes match', async () => {
+test('each choice counts at once, together with the others', async () => {
   const asked = answer(() => page([tagineSummary, soup]));
   renderApp('/recipes');
   await screen.findByRole('option', { name: 'Morocco' });
 
   await userEvent.type(screen.getByRole('searchbox'), 'chicken');
+  await userEvent.click(screen.getByRole('button', { name: 'Search' }));
   await userEvent.selectOptions(screen.getByLabelText('Country'), 'Morocco');
   await userEvent.type(screen.getByLabelText('Must contain'), 'Lemon');
-  await userEvent.selectOptions(screen.getByLabelText('Ready in'), '2 h or less');
-  await userEvent.selectOptions(screen.getByLabelText('Difficulty'), 'Easy');
-  await userEvent.click(screen.getByRole('button', { name: 'Search' }));
+  await userEvent.click(screen.getByRole('button', { name: 'Add' }));
+  await userEvent.click(screen.getByRole('button', { name: 'Main dishes' }));
+  await userEvent.click(screen.getByRole('button', { name: /^Little work/ }));
+  await userEvent.click(screen.getByRole('button', { name: 'Easy' }));
+  await userEvent.selectOptions(screen.getByLabelText('Order'), 'Quickest first');
 
-  expect(await screen.findByRole('link', { name: 'Remove Lemon' })).toBeInTheDocument();
-  expect(asked).toEqual([
-    '',
-    'query=chicken&country=MA&ingredient=Lemon&max_time=120&difficulty=easy',
-  ]);
+  await waitFor(() => {
+    expect(asked.at(-1)).toBe(
+      'query=chicken&country=MA&ingredient=Lemon&max_prep=15&difficulty=easy&course=main' +
+        '&sort=quickest',
+    );
+  });
   expect(screen.getByText('2 recipes')).toBeInTheDocument();
+  expect(screen.getByRole('button', { name: 'Filters (6)' })).toBeInTheDocument();
+});
+
+test('quick and slow replace each other, and a second press lets go', async () => {
+  const asked = answer(() => page([tagineSummary]));
+  renderApp('/recipes');
+  const quick = await screen.findByRole('button', { name: /^Quick/ });
+
+  await userEvent.click(quick);
+  expect(quick).toHaveAttribute('aria-pressed', 'true');
+  await userEvent.click(screen.getByRole('button', { name: /^Slow/ }));
+  await waitFor(() => {
+    expect(asked.at(-1)).toBe('min_time=120');
+  });
+  expect(quick).toHaveAttribute('aria-pressed', 'false');
+  await userEvent.click(screen.getByRole('button', { name: /^Slow/ }));
+
+  await waitFor(() => {
+    expect(screen.queryByRole('navigation', { name: 'Active filters' })).not.toBeInTheDocument();
+  });
+});
+
+test('without meat or fish leaves out every kind of both', async () => {
+  const asked = answer(() => page([soup]));
+  renderApp('/recipes');
+
+  await userEvent.click(await screen.findByRole('button', { name: /^No meat or fish/ }));
+
+  await waitFor(() => {
+    expect(new URLSearchParams(asked.at(-1)).getAll('without_group')).toEqual([
+      'meat',
+      'pork',
+      'fish',
+      'crustaceans',
+      'molluscs',
+    ]);
+  });
+});
+
+test('a card says the name first, then what it is, how long and how hard', async () => {
+  answer(() => page([{ ...tagineSummary, title: 'Tonkatsu, breaded pork with cabbage' }]));
+  renderApp('/recipes');
+
+  const link = await screen.findByRole('link', { name: 'Tonkatsu, breaded pork with cabbage' });
+
+  expect(link).toHaveTextContent(/^Tonkatsu$/);
+  expect(screen.getByText('breaded pork with cabbage')).toBeInTheDocument();
+  const card = within(link.closest('li') ?? document.body);
+  expect(card.getByText('1 h 20 min')).toBeInTheDocument();
+  expect(card.getByText('Easy')).toBeInTheDocument();
 });
 
 test('an address opens its search, and each filter can be removed', async () => {

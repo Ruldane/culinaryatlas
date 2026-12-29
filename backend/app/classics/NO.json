@@ -8,6 +8,7 @@
       "description": "A rich, slightly sour porridge for feast days, eaten in small portions with butter, sugar and cinnamon. Use sour cream with at least 35 % fat and no thickener, or no butterfat will come out.",
       "servings": 4, "prep_minutes": 5, "cook_minutes": 25, "total_minutes": 30,
       "difficulty": "medium",
+      "course": "breakfast",
       "countries": ["NO"],
       "terms": [{"kind": "specialty", "name": "Porridge"}],
       "ingredients": [
@@ -33,6 +34,7 @@
       "description": "Sponge and almond meringue baked in one layer, then folded around vanilla cream. Norwegians also call it the best in the world. The meringue softens overnight, so eat it on the same day.",
       "servings": 10, "prep_minutes": 40, "cook_minutes": 30, "total_minutes": 160,
       "difficulty": "medium",
+      "course": "dessert",
       "countries": ["NO"],
       "terms": [{"kind": "region", "name": "Troms", "country": "NO"}, {"kind": "specialty", "name": "Dessert"}],
       "ingredients": [

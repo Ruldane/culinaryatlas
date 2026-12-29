@@ -8,6 +8,7 @@
       "description": "It is called a soup, but it is a moist, savory cornbread full of cheese and soft onion. Cook the onions gently in salted water, so that they turn sweet and leave no sharpness.",
       "servings": 10, "prep_minutes": 25, "cook_minutes": 65, "total_minutes": 110,
       "difficulty": "easy",
+      "course": "bread",
       "countries": ["PY"],
       "terms": [{"kind": "specialty", "name": "Bread"}],
       "ingredients": [
@@ -35,6 +36,7 @@
       "description": "A golden chicken broth with small balls of cornmeal and fresh cheese, soft but still firm to the bite. Test one ball first: if it falls apart, knead in a little more cornmeal.",
       "servings": 6, "prep_minutes": 40, "cook_minutes": 75, "total_minutes": 115,
       "difficulty": "medium",
+      "course": "soup",
       "countries": ["PY"],
       "terms": [{"kind": "specialty", "name": "Soup"}, {"kind": "specialty", "name": "Dumpling"}],
       "ingredients": [
@@ -70,6 +72,7 @@
       "description": "Chewy rings of cassava starch, fresh cheese and anise, sold warm from baskets all over the country. Bake them in a very hot oven and eat them the same day.",
       "servings": 8, "prep_minutes": 25, "cook_minutes": 20, "total_minutes": 65,
       "difficulty": "easy",
+      "course": "bread",
       "countries": ["PY", "BO", "AR"],
       "terms": [{"kind": "specialty", "name": "Bread"}],
       "ingredients": [
@@ -98,6 +101,7 @@
       "description": "A filling soup of river fish with peppers, tomato, milk and a little cheese, served with boiled cassava. Fry the vegetables slowly first, because the taste comes from them.",
       "servings": 6, "prep_minutes": 30, "cook_minutes": 60, "total_minutes": 90,
       "difficulty": "easy",
+      "course": "soup",
       "countries": ["PY"],
       "terms": [{"kind": "specialty", "name": "Soup"}],
       "ingredients": [

@@ -11,6 +11,7 @@
       "cook_minutes": 30,
       "total_minutes": 50,
       "difficulty": "easy",
+      "course": "main",
       "countries": ["SB"],
       "terms": [{"kind": "specialty", "name": "Stew"}],
       "ingredients": [
@@ -45,6 +46,7 @@
       "cook_minutes": 80,
       "total_minutes": 135,
       "difficulty": "easy",
+      "course": "dessert",
       "countries": ["SB", "VU", "FJ"],
       "terms": [{"kind": "specialty", "name": "Dessert"}],
       "ingredients": [
@@ -74,6 +76,7 @@
       "cook_minutes": 35,
       "total_minutes": 60,
       "difficulty": "easy",
+      "course": "dessert",
       "countries": ["SB"],
       "terms": [{"kind": "specialty", "name": "Dessert"}],
       "ingredients": [

@@ -8,6 +8,7 @@
       "description": "Steamed grain tossed with green moringa leaves, onion and peanut oil, a dish of the Zarma and Songhai. It is good warm or cool, and spinach can replace the moringa.",
       "servings": 4, "prep_minutes": 20, "cook_minutes": 35, "total_minutes": 55,
       "difficulty": "easy",
+      "course": "main",
       "countries": ["NE", "BJ"],
       "terms": [{"kind": "region", "name": "Southwestern Niger", "country": "NE"}, {"kind": "specialty", "name": "Salad"}],
       "ingredients": [
@@ -35,6 +36,7 @@
       "description": "Soft balls of mashed rice with miyan taushe, a thick soup of pumpkin, lamb, peanuts and greens. Use short, sticky rice: long-grain rice does not hold together.",
       "servings": 5, "prep_minutes": 25, "cook_minutes": 95, "total_minutes": 120,
       "difficulty": "medium",
+      "course": "main",
       "countries": ["NE", "NG"],
       "terms": [{"kind": "specialty", "name": "Rice"}, {"kind": "specialty", "name": "Soup"}],
       "ingredients": [
@@ -66,6 +68,7 @@
       "description": "Boiled moringa leaves dressed with crushed peanuts, onion, tomato and lemon, a daily side dish. Boiling takes away the bitter edge of the leaves.",
       "servings": 4, "prep_minutes": 20, "cook_minutes": 12, "total_minutes": 32,
       "difficulty": "easy",
+      "course": "starter",
       "countries": ["NE"],
       "terms": [{"kind": "specialty", "name": "Salad"}],
       "ingredients": [
@@ -93,6 +96,7 @@
       "description": "Millet dumplings with ginger and cloves, boiled, crushed and stirred into cold yogurt. Something between a drink and a meal, popular in the hot afternoon.",
       "servings": 4, "prep_minutes": 25, "cook_minutes": 25, "total_minutes": 110,
       "difficulty": "medium",
+      "course": "breakfast",
       "countries": ["NE", "NG", "GH"],
       "terms": [{"kind": "specialty", "name": "Dumpling"}, {"kind": "specialty", "name": "Porridge"}],
       "ingredients": [

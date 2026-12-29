@@ -12,6 +12,7 @@
       "cook_minutes": 55,
       "total_minutes": 80,
       "difficulty": "medium",
+      "course": "main",
       "countries": ["CC", "ID", "MY"],
       "terms": [{"kind": "specialty", "name": "Curry"}],
       "ingredients": [
@@ -54,6 +55,7 @@
       "cook_minutes": 30,
       "total_minutes": 75,
       "difficulty": "easy",
+      "course": "dessert",
       "countries": ["CC", "ID", "MY", "BN"],
       "terms": [{"kind": "specialty", "name": "Dessert"}],
       "ingredients": [

@@ -9,6 +9,7 @@
       "description": "Marble-size flour dumplings simmered in a tomato and shrimp sauce until they turn silky and thicken it. Shrimp shells give the broth its strength, so do not throw them away.",
       "servings": 4, "prep_minutes": 35, "cook_minutes": 45, "total_minutes": 80,
       "difficulty": "medium",
+      "course": "main",
       "countries": ["MF", "GP", "MQ"],
       "terms": [{"kind": "specialty", "name": "Stew"}, {"kind": "specialty", "name": "Dumpling"}],
       "ingredients": [
@@ -46,6 +47,7 @@
       "description": "A Sunday dessert of the French Antilles that separates in the oven by itself: a chewy layer of coconut rises to the top, and smooth custard stays below, under dark caramel.",
       "servings": 8, "prep_minutes": 15, "cook_minutes": 55, "total_minutes": 310,
       "difficulty": "easy",
+      "course": "dessert",
       "countries": ["MF", "GP", "MQ", "BL"],
       "terms": [{"kind": "specialty", "name": "Dessert"}],
       "ingredients": [

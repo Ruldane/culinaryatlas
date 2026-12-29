@@ -33,8 +33,8 @@ The owner asked for these on 2026-12-29 and let the details be decided alone. Th
 
 ## Classics of the world
 
-- 243 countries and territories, all those of the atlas but seven without lasting inhabitants. 88 pages of Wikibooks and 735 recipes written for this site: 823 dishes.
-- An AI wrote the 735 recipes in its own words and chose the dishes. Nobody has cooked them, and each one says that an AI wrote it.
+- 243 countries and territories, all those of the atlas but seven without lasting inhabitants. 131 pages of Wikibooks and 1217 recipes written for this site: 1348 dishes. The countries known for their cooking have the most.
+- An AI wrote the 1217 recipes in its own words and chose the dishes. Nobody has cooked them, and each one says that an AI wrote it.
 - An article of Wikipedia shows that the dish exists. For about a quarter, only a general article about the cuisine of the country exists, and for a few small territories the choice rests on what the AI knows. The [report](reports/2026-12-29-living-atlas.md) names the weakest ones.
 - A dish shared by several countries is written once, for the one best known for it, and lists the others.
 - No protected animal, no raw meat, no home canning. Temperatures are written in the steps.

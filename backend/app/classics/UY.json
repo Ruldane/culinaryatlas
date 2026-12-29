@@ -8,6 +8,7 @@
       "description": "The national sandwich of Uruguay: thin steak with ham, bacon, melted mozzarella, egg, tomato and olives in a soft roll. Have everything sliced before the steak goes in the pan.",
       "servings": 4, "prep_minutes": 25, "cook_minutes": 20, "total_minutes": 45,
       "difficulty": "easy",
+      "course": "main",
       "countries": ["UY"],
       "terms": [],
       "ingredients": [
@@ -42,6 +43,7 @@
       "description": "A tall pie of chard and ricotta with whole eggs baked inside, brought by Italian families and now sold in every bakery. Squeeze the chard until no more water comes out.",
       "servings": 8, "prep_minutes": 50, "cook_minutes": 75, "total_minutes": 165,
       "difficulty": "medium",
+      "course": "main",
       "countries": ["UY", "AR"],
       "terms": [{"kind": "specialty", "name": "Pie"}],
       "ingredients": [
@@ -78,6 +80,7 @@
       "description": "Flat rounds of fried dough with a small hole in the middle, eaten with mate when it rains. Roll them thin and keep the fat hot, so that they puff and do not turn greasy.",
       "servings": 6, "prep_minutes": 25, "cook_minutes": 25, "total_minutes": 80,
       "difficulty": "easy",
+      "course": "bread",
       "countries": ["UY", "AR", "PY"],
       "terms": [{"kind": "specialty", "name": "Fritter"}, {"kind": "specialty", "name": "Bread"}],
       "ingredients": [
@@ -105,6 +108,7 @@
       "description": "A cake from Paysandú with sponge, whipped cream, peaches and a coat of crushed meringue. Add the meringue just before serving, because it softens in the fridge.",
       "servings": 10, "prep_minutes": 45, "cook_minutes": 25, "total_minutes": 250,
       "difficulty": "medium",
+      "course": "dessert",
       "countries": ["UY"],
       "terms": [{"kind": "region", "name": "Paysandú", "country": "UY"}, {"kind": "specialty", "name": "Dessert"}],
       "ingredients": [

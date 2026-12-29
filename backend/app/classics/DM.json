@@ -8,6 +8,7 @@
       "description": "A velvety green soup of dasheen leaves, okra, coconut milk and crab, chosen as the national dish of Dominica. Young spinach replaces the leaves and needs far less time.",
       "servings": 6, "prep_minutes": 25, "cook_minutes": 65, "total_minutes": 90,
       "difficulty": "easy",
+      "course": "soup",
       "countries": ["DM", "TT", "GD"],
       "terms": [{"kind": "specialty", "name": "Soup"}],
       "ingredients": [
@@ -42,6 +43,7 @@
       "description": "Everything goes in one pot: beef, green banana, yam, carrots, greens and small flour dumplings. The dish gave its name to a style of Dominican music. It should be nearly too thick to call soup.",
       "servings": 6, "prep_minutes": 35, "cook_minutes": 110, "total_minutes": 145,
       "difficulty": "easy",
+      "course": "soup",
       "countries": ["DM", "LC"],
       "terms": [{"kind": "specialty", "name": "Soup"}],
       "ingredients": [
@@ -77,6 +79,7 @@
       "description": "Spiced crab meat with lime, garlic and breadcrumbs, baked in its own shell until the top is crisp. Bought crab meat and small dishes work as well as whole crabs.",
       "servings": 4, "prep_minutes": 30, "cook_minutes": 30, "total_minutes": 60,
       "difficulty": "easy",
+      "course": "starter",
       "countries": ["DM", "GD", "LC"],
       "terms": [],
       "ingredients": [

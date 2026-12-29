@@ -11,6 +11,7 @@
       "cook_minutes": 120,
       "total_minutes": 620,
       "difficulty": "easy",
+      "course": "main",
       "countries": ["MK"],
       "terms": [],
       "ingredients": [
@@ -46,6 +47,7 @@
       "cook_minutes": 25,
       "total_minutes": 130,
       "difficulty": "medium",
+      "course": "main",
       "countries": ["MK"],
       "terms": [{"kind": "region", "name": "Štip", "country": "MK"}, {"kind": "specialty", "name": "Bread"}],
       "ingredients": [
@@ -82,6 +84,7 @@
       "cook_minutes": 95,
       "total_minutes": 170,
       "difficulty": "medium",
+      "course": "sauce",
       "countries": ["MK", "RS", "BA", "HR", "BG", "XK", "SI"],
       "terms": [{"kind": "specialty", "name": "Sauce"}],
       "ingredients": [

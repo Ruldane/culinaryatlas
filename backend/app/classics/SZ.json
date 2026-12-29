@@ -8,6 +8,7 @@
       "description": "Soft pumpkin thickened with maize meal to a sweet, bright orange porridge. Dry, dense pumpkin gives the best flavor; watery ones need a little more meal.",
       "servings": 4, "prep_minutes": 15, "cook_minutes": 45, "total_minutes": 60,
       "difficulty": "easy",
+      "course": "side",
       "countries": ["SZ"],
       "terms": [{"kind": "specialty", "name": "Porridge"}],
       "ingredients": [
@@ -32,6 +33,7 @@
       "description": "Crumbly maize meal, cooked and cooled, under cold thick sour milk. It is a refreshing meal for hot days; shop-bought amasi or plain kefir is all you need.",
       "servings": 4, "prep_minutes": 5, "cook_minutes": 30, "total_minutes": 95,
       "difficulty": "easy",
+      "course": "breakfast",
       "countries": ["SZ"],
       "terms": [{"kind": "specialty", "name": "Porridge"}],
       "ingredients": [
@@ -56,6 +58,7 @@
       "description": "Beans boiled soft, mashed and thickened with a little maize meal until they stand up on the spoon. A fried onion on top is a good addition to this very plain dish.",
       "servings": 4, "prep_minutes": 15, "cook_minutes": 110, "total_minutes": 605,
       "difficulty": "easy",
+      "course": "side",
       "countries": ["SZ"],
       "terms": [{"kind": "specialty", "name": "Porridge"}],
       "ingredients": [
@@ -82,6 +85,7 @@
       "description": "A plain market-stall stew of goat with onion, tomato, carrot and potato. Bones and slow heat do the work, so give the goat its full time before the potatoes go in.",
       "servings": 6, "prep_minutes": 25, "cook_minutes": 140, "total_minutes": 165,
       "difficulty": "easy",
+      "course": "main",
       "countries": ["SZ"],
       "terms": [{"kind": "specialty", "name": "Stew"}],
       "ingredients": [

@@ -8,6 +8,7 @@
       "description": "The national dish of Barbados: smooth cornmeal and okra, turned out in a mound beside rolled fish steamed in a lime, tomato and thyme gravy. Keep stirring and the cornmeal stays free of lumps.",
       "servings": 4, "prep_minutes": 35, "cook_minutes": 45, "total_minutes": 80,
       "difficulty": "medium",
+      "course": "main",
       "countries": ["BB"],
       "terms": [{"kind": "specialty", "name": "Porridge"}],
       "ingredients": [
@@ -46,6 +47,7 @@
       "description": "Long macaroni baked firm in a sharp cheese and mustard sauce, then cut into squares. On Sundays it stands on the table in nearly every Barbadian home. Let it rest so that it cuts cleanly.",
       "servings": 8, "prep_minutes": 20, "cook_minutes": 50, "total_minutes": 80,
       "difficulty": "easy",
+      "course": "main",
       "countries": ["BB", "TT"],
       "terms": [{"kind": "specialty", "name": "Pie"}],
       "ingredients": [
@@ -79,6 +81,7 @@
       "description": "Sweet parcels of cornmeal, pumpkin, sweet potato and coconut, steamed in banana leaves. Bajans make them in November. The leaf gives a light scent of tea; foil works, but without that taste.",
       "servings": 12, "prep_minutes": 40, "cook_minutes": 60, "total_minutes": 100,
       "difficulty": "medium",
+      "course": "dessert",
       "countries": ["BB"],
       "terms": [{"kind": "specialty", "name": "Dumpling"}, {"kind": "specialty", "name": "Dessert"}],
       "ingredients": [
@@ -113,6 +116,7 @@
       "description": "Saturday food in Barbados: tender pork in a cold pickle of lime, cucumber and chili, with a soft steamed sweet potato pudding. Here the pudding steams in a bowl and not in a casing.",
       "servings": 6, "prep_minutes": 45, "cook_minutes": 180, "total_minutes": 380,
       "difficulty": "medium",
+      "course": "main",
       "countries": ["BB"],
       "terms": [],
       "ingredients": [

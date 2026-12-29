@@ -22,6 +22,7 @@ SILENT: dict[str, Any] = {
     "cook_minutes": None,
     "total_minutes": None,
     "difficulty": None,
+    "course": None,
 }
 FACTS = {
     "servings": 6,
@@ -29,6 +30,7 @@ FACTS = {
     "cook_minutes": 90,
     "total_minutes": 110,
     "difficulty": "medium",
+    "course": "main",
 }
 TAGINE = "/recipes/chicken-tagine"
 
@@ -50,7 +52,7 @@ def test_what_is_missing_is_estimated_and_marked(
 
     recipe = browser.get(TAGINE).json()
     assert {name: recipe[name] for name in FACTS} == FACTS
-    assert recipe["estimated"] == ["servings", "time", "difficulty"]
+    assert recipe["estimated"] == ["servings", "time", "difficulty", "course"]
     ((task, data),) = model.asked
     assert (task, data["title"]) == ("estimate", "Chicken tagine")
     assert data["steps"][1] == {"instruction": "Cover and simmer.", "minutes": 60.0}

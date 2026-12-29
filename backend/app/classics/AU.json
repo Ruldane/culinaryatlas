@@ -11,6 +11,7 @@
       "cook_minutes": 20,
       "total_minutes": 75,
       "difficulty": "medium",
+      "course": "starter",
       "countries": ["AU"],
       "terms": [{"kind": "specialty", "name": "Dumpling"}],
       "ingredients": [
@@ -45,6 +46,7 @@
       "cook_minutes": 50,
       "total_minutes": 80,
       "difficulty": "easy",
+      "course": "main",
       "countries": ["AU", "NZ"],
       "terms": [],
       "ingredients": [
@@ -78,6 +80,7 @@
       "cook_minutes": 15,
       "total_minutes": 60,
       "difficulty": "easy",
+      "course": "bread",
       "countries": ["AU"],
       "terms": [{"kind": "region", "name": "Queensland", "country": "AU"}, {"kind": "specialty", "name": "Bread"}],
       "ingredients": [

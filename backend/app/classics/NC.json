@@ -11,6 +11,7 @@
       "cook_minutes": 130,
       "total_minutes": 180,
       "difficulty": "medium",
+      "course": "main",
       "countries": ["NC", "VU"],
       "terms": [],
       "ingredients": [
@@ -47,6 +48,7 @@
       "cook_minutes": 20,
       "total_minutes": 50,
       "difficulty": "easy",
+      "course": "main",
       "countries": ["NC"],
       "terms": [{"kind": "specialty", "name": "Noodles"}],
       "ingredients": [

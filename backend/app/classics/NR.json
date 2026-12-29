@@ -11,6 +11,7 @@
       "cook_minutes": 55,
       "total_minutes": 105,
       "difficulty": "easy",
+      "course": "dessert",
       "countries": ["NR"],
       "terms": [{"kind": "specialty", "name": "Dessert"}],
       "ingredients": [
@@ -46,6 +47,7 @@
       "cook_minutes": 5,
       "total_minutes": 270,
       "difficulty": "medium",
+      "course": "dessert",
       "countries": ["NR"],
       "terms": [{"kind": "specialty", "name": "Dessert"}],
       "ingredients": [

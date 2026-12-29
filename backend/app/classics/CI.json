@@ -8,6 +8,7 @@
       "description": "Chicken sealed in a pot with vegetables and left to cook in nothing but its own juice. Do not lift the lid: shake the pot instead, which is how the dish is cooked at home.",
       "servings": 5, "prep_minutes": 25, "cook_minutes": 75, "total_minutes": 100,
       "difficulty": "easy",
+      "course": "main",
       "countries": ["CI"],
       "terms": [{"kind": "specialty", "name": "Stew"}],
       "ingredients": [
@@ -38,6 +39,7 @@
       "description": "Ripe plantain fried until the edges caramelize, served with a hot onion and tomato sauce. Choose plantains that are yellow with many black spots, soft but not mushy.",
       "servings": 4, "prep_minutes": 15, "cook_minutes": 30, "total_minutes": 45,
       "difficulty": "easy",
+      "course": "side",
       "countries": ["CI"],
       "terms": [{"kind": "specialty", "name": "Fritter"}],
       "ingredients": [
@@ -63,6 +65,7 @@
       "description": "Steamed grains of cassava, light and a little sour, with a whole grilled fish and a fresh tomato and onion salad. Attiéké is sold frozen or dried, already prepared for steaming.",
       "servings": 4, "prep_minutes": 30, "cook_minutes": 25, "total_minutes": 90,
       "difficulty": "easy",
+      "course": "main",
       "countries": ["CI"],
       "terms": [{"kind": "region", "name": "Lagoons of southern Ivory Coast", "country": "CI"}, {"kind": "specialty", "name": "Grill"}],
       "ingredients": [
@@ -96,6 +99,7 @@
       "description": "A smooth, stretchy dough of plantain and cassava, to dip in a deep red stew of palm nut cream and beef. Canned palm nut concentrate saves hours of pounding.",
       "servings": 5, "prep_minutes": 40, "cook_minutes": 95, "total_minutes": 135,
       "difficulty": "hard",
+      "course": "main",
       "countries": ["CI"],
       "terms": [{"kind": "specialty", "name": "Stew"}],
       "ingredients": [

@@ -8,6 +8,7 @@
       "description": "Small beef and pork meatballs with allspice, served with mashed potatoes, brown cream sauce and lingonberry jam. Soaked breadcrumbs keep them tender.",
       "servings": 4, "prep_minutes": 30, "cook_minutes": 25, "total_minutes": 55,
       "difficulty": "easy",
+      "course": "main",
       "countries": ["SE"],
       "terms": [],
       "ingredients": [
@@ -43,6 +44,7 @@
       "description": "Potato sticks baked in cream with onion and sweet-spiced pickled sprats, which melt into the sauce. Swedish shops call the sprats ansjovis: they are not anchovies.",
       "servings": 6, "prep_minutes": 30, "cook_minutes": 65, "total_minutes": 95,
       "difficulty": "easy",
+      "course": "main",
       "countries": ["SE"],
       "terms": [],
       "ingredients": [
@@ -70,6 +72,7 @@
       "description": "Soft cardamom buns filled with almond paste and a thick layer of whipped cream, eaten before Lent. Some people serve them in a bowl of hot milk.",
       "servings": 10, "prep_minutes": 45, "cook_minutes": 12, "total_minutes": 175,
       "difficulty": "medium",
+      "course": "dessert",
       "countries": ["SE", "FI", "DK", "NO"],
       "terms": [{"kind": "specialty", "name": "Bread"}, {"kind": "specialty", "name": "Dessert"}],
       "ingredients": [

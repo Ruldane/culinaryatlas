@@ -9,6 +9,7 @@
       "description": "The national dish of Saint Vincent: breadfruit roasted black outside and creamy inside, with small crisp fish and a quick onion sauce. Wear old gloves to peel the burnt skin.",
       "servings": 4, "prep_minutes": 30, "cook_minutes": 75, "total_minutes": 105,
       "difficulty": "medium",
+      "course": "main",
       "countries": ["VC"],
       "terms": [],
       "ingredients": [
@@ -42,6 +43,7 @@
       "description": "Tri-tri are tiny fish that swim up the rivers of Saint Vincent. Seasoned with lime and chili and bound with a little batter, they fry to lacy, crisp cakes. Whitebait is the closest match.",
       "servings": 4, "prep_minutes": 20, "cook_minutes": 15, "total_minutes": 35,
       "difficulty": "easy",
+      "course": "starter",
       "countries": ["VC"],
       "terms": [{"kind": "specialty", "name": "Fritter"}],
       "ingredients": [
@@ -76,6 +78,7 @@
       "description": "Pale, crumbly cookies that melt on the tongue. Saint Vincent was long the great arrowroot island, and this fine starch gives a shorter crumb than flour alone.",
       "servings": 24, "prep_minutes": 20, "cook_minutes": 18, "total_minutes": 100,
       "difficulty": "easy",
+      "course": "dessert",
       "countries": ["VC"],
       "terms": [{"kind": "specialty", "name": "Dessert"}],
       "ingredients": [

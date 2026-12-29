@@ -16,6 +16,7 @@ TAGINE: dict[str, Any] = {
     "cook_minutes": 60,
     "total_minutes": 80,
     "difficulty": "easy",
+    "course": "main",
     "countries": ["MA"],
     "terms": [{"kind": "specialty", "name": "Tagine", "country": "MA"}],
     "ingredients": [

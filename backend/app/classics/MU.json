@@ -8,6 +8,7 @@
       "description": "Thin soft flatbreads with a layer of ground yellow split peas and cumin inside, rolled around tomato sauce, bean curry or pickles. The peas must be cooked but dry, or the dough tears.",
       "servings": 5, "prep_minutes": 60, "cook_minutes": 60, "total_minutes": 240,
       "difficulty": "hard",
+      "course": "bread",
       "countries": ["MU"],
       "terms": [{"kind": "specialty", "name": "Bread"}],
       "ingredients": [
@@ -36,6 +37,7 @@
       "description": "Fried fish coated in crushed mustard seeds, turmeric, garlic and vinegar, with whole small onions. It is better the next day, eaten cold from the fridge with bread or rice.",
       "servings": 4, "prep_minutes": 25, "cook_minutes": 25, "total_minutes": 170,
       "difficulty": "medium",
+      "course": "main",
       "countries": ["MU"],
       "terms": [],
       "ingredients": [
@@ -68,6 +70,7 @@
       "description": "A fried egg, saucy chicken, shrimp and vegetables packed under rice, then turned over like a sandcastle. Fill the bowl tightly and serve it straight away.",
       "servings": 4, "prep_minutes": 30, "cook_minutes": 35, "total_minutes": 65,
       "difficulty": "medium",
+      "course": "main",
       "countries": ["MU"],
       "terms": [{"kind": "specialty", "name": "Rice"}],
       "ingredients": [
@@ -104,6 +107,7 @@
       "description": "Soft steamed dumplings of grated chayote and shrimp, served in a clear hot broth. Squeeze the chayote hard: too much water makes them fall apart.",
       "servings": 4, "prep_minutes": 40, "cook_minutes": 35, "total_minutes": 75,
       "difficulty": "medium",
+      "course": "soup",
       "countries": ["MU"],
       "terms": [{"kind": "specialty", "name": "Dumpling"}, {"kind": "specialty", "name": "Soup"}],
       "ingredients": [

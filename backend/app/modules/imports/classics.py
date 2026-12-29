@@ -141,12 +141,19 @@ class ClassicsWork:
             enqueue(db, RUN, {})
 
     def _write(self, code: str, title: str) -> None:
-        with self._factory() as db:
-            known = select(RecipeVersion.id).join(Recipe, Recipe.id == RecipeVersion.recipe_id)
-            same = func.lower(RecipeVersion.title) == title.lower(), Recipe.owner_id.is_(None)
-            if db.scalar(known.where(*same).limit(1)):
-                return
         classic = next(one for one in read_country(code).recipes if one.title == title)
+        with self._factory.begin() as db:
+            known = select(RecipeVersion).join(Recipe, Recipe.id == RecipeVersion.recipe_id)
+            same = func.lower(RecipeVersion.title) == title.lower(), Recipe.owner_id.is_(None)
+            versions = db.scalars(known.where(*same)).all()
+            for version in versions:
+                # Loaded before the files said what kind of dish it is. They know better than
+                # an estimate.
+                if classic.course and (version.course is None or "course" in version.estimated):
+                    version.course = classic.course
+                    version.estimated = [fact for fact in version.estimated if fact != "course"]
+            if versions:
+                return
         photo = None
         if classic.pictured:
             photo = self._photos.fetch_for_article(classic.wikipedia, title)

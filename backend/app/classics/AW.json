@@ -8,6 +8,7 @@
       "description": "The Aruban breakfast on the go: half-moons of tender, slightly sweet dough around melted Gouda, fried until blistered. Seal the edge twice, because cheese finds every gap.",
       "servings": 12, "prep_minutes": 40, "cook_minutes": 20, "total_minutes": 90,
       "difficulty": "medium",
+      "course": "starter",
       "countries": ["AW", "CW", "BQ"],
       "terms": [{"kind": "specialty", "name": "Pastry"}, {"kind": "specialty", "name": "Fritter"}],
       "ingredients": [
@@ -38,6 +39,7 @@
       "description": "The flat, slightly sweet griddle bread of Aruba, somewhere between a pancake and a corn bread, eaten with fish and stews. Sorghum flour gives the old taste; fine cornmeal is the usual choice now.",
       "servings": 4, "prep_minutes": 10, "cook_minutes": 25, "total_minutes": 50,
       "difficulty": "easy",
+      "course": "bread",
       "countries": ["AW"],
       "terms": [{"kind": "specialty", "name": "Bread"}],
       "ingredients": [

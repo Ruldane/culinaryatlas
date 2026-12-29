@@ -9,6 +9,7 @@
       "description": "Fish from the charcoal grill with the sharp herb sauce of the French Antilles: chives, garlic, chili and lime, opened up with hot water. Make the sauce first, because it improves as it stands.",
       "servings": 4, "prep_minutes": 25, "cook_minutes": 10, "total_minutes": 65,
       "difficulty": "easy",
+      "course": "main",
       "countries": ["BL", "GP", "MQ", "MF"],
       "terms": [{"kind": "specialty", "name": "Grill"}],
       "ingredients": [
@@ -44,6 +45,7 @@
       "description": "Halved bananas browned in butter and cane sugar with orange, cinnamon and a flame of aged rum. The flame burns off the sharpness of the alcohol, but not all of the alcohol itself.",
       "servings": 4, "prep_minutes": 5, "cook_minutes": 12, "total_minutes": 17,
       "difficulty": "easy",
+      "course": "dessert",
       "countries": ["BL", "GP", "MQ", "MF"],
       "terms": [{"kind": "specialty", "name": "Dessert"}],
       "ingredients": [

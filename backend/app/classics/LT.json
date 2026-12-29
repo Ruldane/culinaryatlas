@@ -11,6 +11,7 @@
       "cook_minutes": 40,
       "total_minutes": 110,
       "difficulty": "hard",
+      "course": "main",
       "countries": ["LT"],
       "terms": [{"kind": "specialty", "name": "Dumpling"}],
       "ingredients": [
@@ -47,6 +48,7 @@
       "cook_minutes": 25,
       "total_minutes": 105,
       "difficulty": "easy",
+      "course": "soup",
       "countries": ["LT", "LV", "BY", "PL"],
       "terms": [{"kind": "specialty", "name": "Soup"}],
       "ingredients": [
@@ -79,6 +81,7 @@
       "cook_minutes": 5,
       "total_minutes": 260,
       "difficulty": "easy",
+      "course": "dessert",
       "countries": ["LT"],
       "terms": [{"kind": "specialty", "name": "Dessert"}],
       "ingredients": [

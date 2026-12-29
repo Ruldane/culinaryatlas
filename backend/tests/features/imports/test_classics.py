@@ -107,6 +107,20 @@ def test_asking_twice_adds_nothing(chief: Browser, mailbox: Mailbox, db: Session
     assert sorted(_waiting(chief)) == ["Ampesi", "Yam fries", "Yam pottage"]
 
 
+def test_a_dish_loaded_before_learns_its_course(
+    chief: Browser, mailbox: Mailbox, db: Session, folder: Path
+) -> None:
+    for course in (None, "side"):
+        ghana = {"country": "GH", "imports": [], "recipes": [_dish("Ampesi", course=course)]}
+        (folder / "GH.json").write_text(json.dumps(ghana), encoding="utf-8")
+        classics.request_classics(db, ["GH"])
+        db.commit()
+        mailbox.deliver()
+
+    [item] = chief.get("/admin/reviews").json()["items"]
+    assert item["card"]["course"] == "side"
+
+
 def test_a_long_run_goes_on_later(
     chief: Browser, mailbox: Mailbox, db: Session, monkeypatch: pytest.MonkeyPatch
 ) -> None:

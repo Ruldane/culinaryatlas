@@ -11,6 +11,7 @@
       "cook_minutes": 10,
       "total_minutes": 30,
       "difficulty": "easy",
+      "course": "main",
       "countries": ["LA", "TH"],
       "terms": [{"kind": "specialty", "name": "Salad"}],
       "ingredients": [
@@ -45,6 +46,7 @@
       "cook_minutes": 95,
       "total_minutes": 130,
       "difficulty": "medium",
+      "course": "main",
       "countries": ["LA"],
       "terms": [{"kind": "region", "name": "Luang Prabang", "country": "LA"}, {"kind": "specialty", "name": "Stew"}],
       "ingredients": [
@@ -84,6 +86,7 @@
       "cook_minutes": 65,
       "total_minutes": 130,
       "difficulty": "medium",
+      "course": "soup",
       "countries": ["LA"],
       "terms": [{"kind": "specialty", "name": "Noodles"}, {"kind": "specialty", "name": "Soup"}],
       "ingredients": [
@@ -123,6 +126,7 @@
       "cook_minutes": 25,
       "total_minutes": 65,
       "difficulty": "medium",
+      "course": "starter",
       "countries": ["LA", "TH"],
       "terms": [{"kind": "region", "name": "Vientiane", "country": "LA"}, {"kind": "specialty", "name": "Salad"}],
       "ingredients": [

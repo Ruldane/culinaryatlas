@@ -11,6 +11,7 @@
       "cook_minutes": 90,
       "total_minutes": 125,
       "difficulty": "easy",
+      "course": "side",
       "countries": ["WS", "AS", "FJ", "TV"],
       "terms": [],
       "ingredients": [
@@ -39,6 +40,7 @@
       "cook_minutes": 30,
       "total_minutes": 55,
       "difficulty": "easy",
+      "course": "main",
       "countries": ["WS", "AS"],
       "terms": [{"kind": "specialty", "name": "Noodles"}],
       "ingredients": [
@@ -75,6 +77,7 @@
       "cook_minutes": 40,
       "total_minutes": 45,
       "difficulty": "easy",
+      "course": "breakfast",
       "countries": ["WS", "AS"],
       "terms": [{"kind": "specialty", "name": "Porridge"}, {"kind": "specialty", "name": "Dessert"}],
       "ingredients": [

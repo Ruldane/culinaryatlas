@@ -11,6 +11,7 @@
       "cook_minutes": 110,
       "total_minutes": 155,
       "difficulty": "medium",
+      "course": "main",
       "countries": ["UZ", "TJ", "KG", "TM", "KZ"],
       "terms": [{"kind": "specialty", "name": "Rice"}],
       "ingredients": [
@@ -46,6 +47,7 @@
       "cook_minutes": 35,
       "total_minutes": 155,
       "difficulty": "medium",
+      "course": "starter",
       "countries": ["UZ", "KZ", "KG", "TJ", "TM"],
       "terms": [{"kind": "specialty", "name": "Pastry"}],
       "ingredients": [
@@ -80,6 +82,7 @@
       "cook_minutes": 130,
       "total_minutes": 165,
       "difficulty": "easy",
+      "course": "main",
       "countries": ["UZ", "KG"],
       "terms": [{"kind": "specialty", "name": "Stew"}],
       "ingredients": [
@@ -118,6 +121,7 @@
       "cook_minutes": 18,
       "total_minutes": 165,
       "difficulty": "medium",
+      "course": "bread",
       "countries": ["UZ", "TJ", "KG", "KZ"],
       "terms": [{"kind": "specialty", "name": "Bread"}],
       "ingredients": [

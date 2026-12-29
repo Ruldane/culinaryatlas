@@ -8,6 +8,7 @@
       "description": "A thick, creamy oven pancake made from semolina porridge, scented with cardamom. It is eaten warm or cold with prune jam and whipped cream.",
       "servings": 8, "prep_minutes": 15, "cook_minutes": 55, "total_minutes": 90,
       "difficulty": "easy",
+      "course": "dessert",
       "countries": ["AX", "FI"],
       "terms": [{"kind": "specialty", "name": "Dessert"}],
       "ingredients": [
@@ -37,6 +38,7 @@
       "description": "A dark, sweet and sour loaf of rye, malt and syrup, baked slowly and brushed with syrup until almost black. Wait a day before slicing, then eat it thin, with butter and cheese or herring.",
       "servings": 16, "prep_minutes": 25, "cook_minutes": 150, "total_minutes": 1720,
       "difficulty": "medium",
+      "course": "bread",
       "countries": ["AX"],
       "terms": [{"kind": "specialty", "name": "Bread"}],
       "ingredients": [

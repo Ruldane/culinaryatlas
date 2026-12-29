@@ -22,6 +22,7 @@ export const draft: Draft = {
     cook_minutes: 30,
     total_minutes: null,
     difficulty: 'easy',
+    course: 'main',
     countries: ['MA'],
     terms: [],
     ingredients: [

@@ -11,6 +11,7 @@
       "cook_minutes": 25,
       "total_minutes": 45,
       "difficulty": "easy",
+      "course": "side",
       "countries": ["BY", "UA", "RU", "LT", "PL"],
       "terms": [{"kind": "specialty", "name": "Fritter"}],
       "ingredients": [
@@ -41,6 +42,7 @@
       "cook_minutes": 100,
       "total_minutes": 125,
       "difficulty": "medium",
+      "course": "main",
       "countries": ["BY"],
       "terms": [{"kind": "specialty", "name": "Stew"}, {"kind": "specialty", "name": "Sauce"}],
       "ingredients": [
@@ -78,6 +80,7 @@
       "cook_minutes": 15,
       "total_minutes": 105,
       "difficulty": "medium",
+      "course": "main",
       "countries": ["BY", "LT", "PL"],
       "terms": [{"kind": "specialty", "name": "Dumpling"}],
       "ingredients": [
@@ -112,6 +115,7 @@
       "cook_minutes": 15,
       "total_minutes": 30,
       "difficulty": "easy",
+      "course": "dessert",
       "countries": ["BY", "RU", "UA", "LV", "LT"],
       "terms": [{"kind": "specialty", "name": "Dessert"}, {"kind": "specialty", "name": "Fritter"}],
       "ingredients": [

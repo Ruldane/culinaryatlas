@@ -8,6 +8,7 @@
       "description": "The national soup of Greenland, plain and warming: meat, onion, potatoes, a little rice, salt and bay leaf. This one uses lamb from the south of the island, or farmed reindeer.",
       "servings": 6, "prep_minutes": 20, "cook_minutes": 105, "total_minutes": 125,
       "difficulty": "easy",
+      "course": "soup",
       "countries": ["GL"],
       "terms": [{"kind": "specialty", "name": "Soup"}],
       "ingredients": [
@@ -34,6 +35,7 @@
       "description": "Strong coffee with whiskey, coffee liqueur and orange liqueur under softly whipped cream, for after dinner. In Greenland the orange liqueur is set alight at the table; this one is served without the flame.",
       "servings": 2, "prep_minutes": 5, "cook_minutes": 5, "total_minutes": 10,
       "difficulty": "easy",
+      "course": "drink",
       "countries": ["GL"],
       "terms": [{"kind": "specialty", "name": "Dessert"}],
       "ingredients": [

@@ -9,6 +9,7 @@
       "description": "Corn grits cooked in the brown gravy of pigeon peas, with bacon, onion, tomato and thyme. In these islands grits take the place of rice, and fish or shellfish goes on top.",
       "servings": 6, "prep_minutes": 10, "cook_minutes": 45, "total_minutes": 55,
       "difficulty": "easy",
+      "course": "side",
       "countries": ["TC", "BS"],
       "terms": [{"kind": "specialty", "name": "Porridge"}],
       "ingredients": [
@@ -42,6 +43,7 @@
       "description": "A red chowder with tomato, thyme, potatoes and hot pepper. The islands make it with conch, a sea snail whose trade is limited. Clams give the same firm bite and are easier to buy.",
       "servings": 6, "prep_minutes": 25, "cook_minutes": 50, "total_minutes": 75,
       "difficulty": "easy",
+      "course": "soup",
       "countries": ["TC", "BS"],
       "terms": [{"kind": "specialty", "name": "Soup"}],
       "ingredients": [

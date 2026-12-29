@@ -11,6 +11,7 @@
       "cook_minutes": 320,
       "total_minutes": 1820,
       "difficulty": "medium",
+      "course": "main",
       "countries": ["OM", "AE"],
       "terms": [],
       "ingredients": [
@@ -49,6 +50,7 @@
       "cook_minutes": 35,
       "total_minutes": 80,
       "difficulty": "easy",
+      "course": "main",
       "countries": ["OM"],
       "terms": [{"kind": "specialty", "name": "Grill"}, {"kind": "specialty", "name": "Rice"}],
       "ingredients": [
@@ -88,6 +90,7 @@
       "cook_minutes": 50,
       "total_minutes": 60,
       "difficulty": "easy",
+      "course": "soup",
       "countries": ["OM"],
       "terms": [{"kind": "specialty", "name": "Soup"}, {"kind": "specialty", "name": "Porridge"}],
       "ingredients": [

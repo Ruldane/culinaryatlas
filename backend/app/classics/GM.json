@@ -11,6 +11,7 @@
       "description": "Soft cassava and black-eyed beans under an onion and chili sauce, with crisp fried fish on top. Filling and cheap; the onions should be sweet and brown.",
       "servings": 5, "prep_minutes": 30, "cook_minutes": 90, "total_minutes": 240,
       "difficulty": "easy",
+      "course": "main",
       "countries": ["GM"],
       "terms": [{"kind": "specialty", "name": "Stew"}],
       "ingredients": [
@@ -39,6 +40,7 @@
       "description": "Cool, creamy yogurt with small grains of steamed millet, raisins and a little nutmeg. Make it two hours ahead, so that the grains swell and the cream thickens.",
       "servings": 6, "prep_minutes": 15, "cook_minutes": 10, "total_minutes": 145,
       "difficulty": "easy",
+      "course": "dessert",
       "countries": ["GM", "SN", "ML"],
       "terms": [{"kind": "specialty", "name": "Dessert"}],
       "ingredients": [

@@ -11,6 +11,7 @@
       "cook_minutes": 40,
       "total_minutes": 50,
       "difficulty": "easy",
+      "course": "side",
       "countries": ["MD", "RO"],
       "terms": [{"kind": "specialty", "name": "Porridge"}],
       "ingredients": [
@@ -40,6 +41,7 @@
       "cook_minutes": 95,
       "total_minutes": 125,
       "difficulty": "easy",
+      "course": "soup",
       "countries": ["MD", "RO"],
       "terms": [{"kind": "specialty", "name": "Soup"}],
       "ingredients": [
@@ -75,6 +77,7 @@
       "cook_minutes": 25,
       "total_minutes": 50,
       "difficulty": "easy",
+      "course": "main",
       "countries": ["MD", "RO"],
       "terms": [],
       "ingredients": [
@@ -110,6 +113,7 @@
       "cook_minutes": 30,
       "total_minutes": 105,
       "difficulty": "medium",
+      "course": "dessert",
       "countries": ["MD", "RO", "UA"],
       "terms": [{"kind": "specialty", "name": "Pie"}, {"kind": "specialty", "name": "Dessert"}],
       "ingredients": [

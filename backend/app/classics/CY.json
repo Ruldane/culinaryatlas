@@ -11,6 +11,7 @@
       "cook_minutes": 70,
       "total_minutes": 570,
       "difficulty": "easy",
+      "course": "main",
       "countries": ["CY"],
       "terms": [{"kind": "specialty", "name": "Stew"}],
       "ingredients": [
@@ -41,6 +42,7 @@
       "cook_minutes": 100,
       "total_minutes": 150,
       "difficulty": "medium",
+      "course": "main",
       "countries": ["CY"],
       "terms": [{"kind": "specialty", "name": "Grill"}],
       "ingredients": [
@@ -69,6 +71,7 @@
       "cook_minutes": 30,
       "total_minutes": 210,
       "difficulty": "hard",
+      "course": "starter",
       "countries": ["CY", "GR"],
       "terms": [{"kind": "specialty", "name": "Pastry"}, {"kind": "specialty", "name": "Bread"}],
       "ingredients": [
@@ -108,6 +111,7 @@
       "cook_minutes": 25,
       "total_minutes": 45,
       "difficulty": "easy",
+      "course": "main",
       "countries": ["CY"],
       "terms": [],
       "ingredients": [

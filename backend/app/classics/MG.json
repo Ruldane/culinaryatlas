@@ -8,6 +8,7 @@
       "description": "Beef simmered in a clear ginger broth, then filled with leafy greens at the last moment. Paracress gives the tingle; watercress and arugula bring a peppery bite instead.",
       "servings": 6, "prep_minutes": 20, "cook_minutes": 115, "total_minutes": 135,
       "difficulty": "easy",
+      "course": "soup",
       "countries": ["MG"],
       "terms": [{"kind": "specialty", "name": "Stew"}],
       "ingredients": [
@@ -38,6 +39,7 @@
       "description": "Pounded cassava leaves cooked with fatty pork and garlic until dark and rich. Use frozen pounded leaves, and boil them long and uncovered before the pork goes in.",
       "servings": 6, "prep_minutes": 15, "cook_minutes": 135, "total_minutes": 150,
       "difficulty": "medium",
+      "course": "main",
       "countries": ["MG"],
       "terms": [{"kind": "specialty", "name": "Stew"}],
       "ingredients": [
@@ -64,6 +66,7 @@
       "description": "Crisp green beans, carrot and cabbage in a warm turmeric and vinegar dressing. It keeps 3 days in the fridge and is very good in a baguette sandwich.",
       "servings": 6, "prep_minutes": 25, "cook_minutes": 10, "total_minutes": 95,
       "difficulty": "easy",
+      "course": "starter",
       "countries": ["MG"],
       "terms": [{"kind": "specialty", "name": "Salad"}],
       "ingredients": [
@@ -94,6 +97,7 @@
       "description": "Small round cakes of sweet rice batter, crisp at the edge and springy inside, eaten with coffee in the morning. A pan for round pancakes or takoyaki replaces the special mold.",
       "servings": 4, "prep_minutes": 15, "cook_minutes": 25, "total_minutes": 100,
       "difficulty": "medium",
+      "course": "breakfast",
       "countries": ["MG"],
       "terms": [{"kind": "specialty", "name": "Fritter"}],
       "ingredients": [

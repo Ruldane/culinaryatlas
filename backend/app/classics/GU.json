@@ -11,6 +11,7 @@
       "cook_minutes": 25,
       "total_minutes": 80,
       "difficulty": "easy",
+      "course": "starter",
       "countries": ["GU", "MP"],
       "terms": [{"kind": "specialty", "name": "Salad"}, {"kind": "specialty", "name": "Grill"}],
       "ingredients": [
@@ -41,6 +42,7 @@
       "cook_minutes": 15,
       "total_minutes": 215,
       "difficulty": "easy",
+      "course": "dessert",
       "countries": ["GU", "MP"],
       "terms": [{"kind": "specialty", "name": "Dessert"}],
       "ingredients": [

@@ -42,7 +42,7 @@ for (const path of [...PAGES, '/no/such/page']) {
   });
 }
 
-for (const path of ['/atlas', '/atlas/GB', '/recipes?query=soup']) {
+for (const path of ['/atlas', '/atlas/GB', '/recipes', '/recipes?query=soup']) {
   test(`${path} fits a narrow screen`, async ({ page }) => {
     await page.setViewportSize({ width: 320, height: 800 });
     await page.goto(path);
@@ -50,6 +50,8 @@ for (const path of ['/atlas', '/atlas/GB', '/recipes?query=soup']) {
     await page.waitForLoadState('networkidle');
 
     expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBe(320);
+    // clip hides an overflow from scrollWidth: the frame itself must not grow either.
+    expect((await page.getByRole('main').boundingBox())?.width).toBe(320);
   });
 }
 

@@ -8,6 +8,7 @@
       "description": "Thin shavings of reindeer browned fast, then simmered in sour cream with mushrooms and juniper. Slice the meat while it is half frozen. Use farmed reindeer, or lean beef.",
       "servings": 4, "prep_minutes": 20, "cook_minutes": 30, "total_minutes": 50,
       "difficulty": "easy",
+      "course": "main",
       "countries": ["SJ", "NO", "SE", "FI"],
       "terms": [{"kind": "specialty", "name": "Stew"}],
       "ingredients": [

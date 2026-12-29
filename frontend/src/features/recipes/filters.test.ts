@@ -3,7 +3,9 @@ import { expect, test } from 'vitest';
 import { listActive, readFilters, writeFilters } from './filters';
 
 test('reads the filters of an address and writes the same address', () => {
-  const address = 'query=soup&country=FR&term=brittany&ingredient=Leek&ingredient=Egg&max_time=30';
+  const address =
+    'query=soup&country=FR&term=brittany&ingredient=Leek&ingredient=Egg&min_time=120' +
+    '&max_prep=15&max_ingredients=7&course=soup&meatless=yes&sort=quickest';
 
   const filters = readFilters(new URLSearchParams(address));
 
@@ -12,13 +14,19 @@ test('reads the filters of an address and writes the same address', () => {
     country: 'FR',
     term: 'brittany',
     ingredient: ['Leek', 'Egg'],
-    max_time: 30,
+    min_time: 120,
+    max_prep: 15,
+    max_ingredients: 7,
+    course: 'soup',
+    meatless: true,
+    sort: 'quickest',
   });
   expect(writeFilters(filters).toString()).toBe(address);
 });
 
 test('ignores what an address cannot mean', () => {
-  const address = 'country=france&max_time=soon&difficulty=heroic&page=3&query=&ingredient=';
+  const address =
+    'country=france&max_time=soon&difficulty=heroic&course=ninth&meatless=no&sort=worst&page=3&query=&ingredient=';
 
   expect(readFilters(new URLSearchParams(address))).toEqual({});
 });

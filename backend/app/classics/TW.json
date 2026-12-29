@@ -1,6 +1,8 @@
 {
   "country": "TW",
-  "imports": ["Cookbook:Bubble Tea"],
+  "imports": [
+    "Cookbook:Bubble Tea"
+  ],
   "recipes": [
     {
       "title": "Niurou mian, red-braised beef noodle soup",
@@ -11,37 +13,168 @@
       "cook_minutes": 180,
       "total_minutes": 210,
       "difficulty": "medium",
-      "countries": ["TW"],
-      "terms": [{"kind": "specialty", "name": "Noodles"}, {"kind": "specialty", "name": "Soup"}],
+      "course": "soup",
+      "countries": [
+        "TW"
+      ],
+      "terms": [
+        {
+          "kind": "specialty",
+          "name": "Noodles"
+        },
+        {
+          "kind": "specialty",
+          "name": "Soup"
+        }
+      ],
       "ingredients": [
-        {"name": "beef shank", "ingredient": "Beef", "quantity": "1.2", "unit": "kg", "note": "in 4 cm pieces"},
-        {"name": "vegetable oil", "ingredient": "Vegetable oil", "quantity": "2", "unit": "tbsp"},
-        {"name": "onion", "ingredient": "Onion", "quantity": "1", "note": "in wedges"},
-        {"name": "ginger", "ingredient": "Ginger", "quantity": "40", "unit": "g", "note": "sliced"},
-        {"name": "garlic", "ingredient": "Garlic", "quantity": "6", "unit": "clove", "note": "crushed"},
-        {"name": "doubanjiang", "ingredient": "Chili bean paste", "quantity": "3", "unit": "tbsp", "note": "chili bean paste"},
-        {"name": "tomatoes", "ingredient": "Tomato", "quantity": "2", "note": "quartered"},
-        {"name": "Shaoxing wine", "ingredient": "Rice wine", "quantity": "100", "unit": "ml", "note": "or dry sherry"},
-        {"name": "light soy sauce", "ingredient": "Soy sauce", "quantity": "100", "unit": "ml"},
-        {"name": "dark soy sauce", "ingredient": "Soy sauce", "quantity": "2", "unit": "tbsp"},
-        {"name": "rock sugar", "ingredient": "Sugar", "quantity": "30", "unit": "g", "note": "or brown sugar"},
-        {"name": "star anise", "ingredient": "Star anise", "quantity": "3"},
-        {"name": "cinnamon stick", "ingredient": "Cinnamon", "quantity": "1"},
-        {"name": "Sichuan pepper", "ingredient": "Sichuan pepper", "quantity": "1", "unit": "tsp"},
-        {"name": "water", "ingredient": "Water", "quantity": "2.5", "unit": "l"},
-        {"name": "dried wheat noodles", "ingredient": "Wheat noodles", "quantity": "600", "unit": "g"},
-        {"name": "bok choy", "ingredient": "Bok choy", "quantity": "300", "unit": "g"},
-        {"name": "pickled mustard greens", "ingredient": "Mustard greens", "quantity": "150", "unit": "g", "note": "rinsed and chopped"},
-        {"name": "cilantro", "ingredient": "Cilantro", "quantity": "1", "unit": "bunch", "note": "chopped"}
+        {
+          "name": "beef shank",
+          "ingredient": "Beef",
+          "quantity": "1.2",
+          "unit": "kg",
+          "note": "in 4 cm pieces"
+        },
+        {
+          "name": "vegetable oil",
+          "ingredient": "Vegetable oil",
+          "quantity": "2",
+          "unit": "tbsp"
+        },
+        {
+          "name": "onion",
+          "ingredient": "Onion",
+          "quantity": "1",
+          "note": "in wedges"
+        },
+        {
+          "name": "ginger",
+          "ingredient": "Ginger",
+          "quantity": "40",
+          "unit": "g",
+          "note": "sliced"
+        },
+        {
+          "name": "garlic",
+          "ingredient": "Garlic",
+          "quantity": "6",
+          "unit": "clove",
+          "note": "crushed"
+        },
+        {
+          "name": "doubanjiang",
+          "ingredient": "Chili bean paste",
+          "quantity": "3",
+          "unit": "tbsp",
+          "note": "chili bean paste"
+        },
+        {
+          "name": "tomatoes",
+          "ingredient": "Tomato",
+          "quantity": "2",
+          "note": "quartered"
+        },
+        {
+          "name": "Shaoxing wine",
+          "ingredient": "Rice wine",
+          "quantity": "100",
+          "unit": "ml",
+          "note": "or dry sherry"
+        },
+        {
+          "name": "light soy sauce",
+          "ingredient": "Soy sauce",
+          "quantity": "100",
+          "unit": "ml"
+        },
+        {
+          "name": "dark soy sauce",
+          "ingredient": "Soy sauce",
+          "quantity": "2",
+          "unit": "tbsp"
+        },
+        {
+          "name": "rock sugar",
+          "ingredient": "Sugar",
+          "quantity": "30",
+          "unit": "g",
+          "note": "or brown sugar"
+        },
+        {
+          "name": "star anise",
+          "ingredient": "Star anise",
+          "quantity": "3"
+        },
+        {
+          "name": "cinnamon stick",
+          "ingredient": "Cinnamon",
+          "quantity": "1"
+        },
+        {
+          "name": "Sichuan pepper",
+          "ingredient": "Sichuan pepper",
+          "quantity": "1",
+          "unit": "tsp"
+        },
+        {
+          "name": "water",
+          "ingredient": "Water",
+          "quantity": "2.5",
+          "unit": "l"
+        },
+        {
+          "name": "dried wheat noodles",
+          "ingredient": "Wheat noodles",
+          "quantity": "600",
+          "unit": "g"
+        },
+        {
+          "name": "bok choy",
+          "ingredient": "Bok choy",
+          "quantity": "300",
+          "unit": "g"
+        },
+        {
+          "name": "pickled mustard greens",
+          "ingredient": "Mustard greens",
+          "quantity": "150",
+          "unit": "g",
+          "note": "rinsed and chopped"
+        },
+        {
+          "name": "cilantro",
+          "ingredient": "Cilantro",
+          "quantity": "1",
+          "unit": "bunch",
+          "note": "chopped"
+        }
       ],
       "steps": [
-        {"instruction": "Cover the beef with cold water, bring it to a boil and cook for 3 minutes. Drain and rinse off the foam.", "duration_seconds": 600},
-        {"instruction": "Heat the oil in a large pot and fry the onion, ginger and garlic until brown at the edges. Add the doubanjiang and stir until the oil is red.", "duration_seconds": 360},
-        {"instruction": "Add the tomatoes, wine, both soy sauces and sugar and let it bubble for 2 minutes."},
-        {"instruction": "Tie the star anise, cinnamon and Sichuan pepper in a piece of cloth and add it with the beef and water. Simmer half covered until a spoon cuts the beef.", "duration_seconds": 9000},
-        {"instruction": "Take out the spice bag, skim off the fat and taste for salt."},
-        {"instruction": "Boil the noodles in another pot as the packet says, with the bok choy in the last minute. Drain.", "duration_seconds": 360},
-        {"instruction": "Divide the noodles and bok choy among 6 bowls, add beef and boiling broth, and finish with the mustard greens and cilantro."}
+        {
+          "instruction": "Cover the beef with cold water, bring it to a boil and cook for 3 minutes. Drain and rinse off the foam.",
+          "duration_seconds": 600
+        },
+        {
+          "instruction": "Heat the oil in a large pot and fry the onion, ginger and garlic until brown at the edges. Add the doubanjiang and stir until the oil is red.",
+          "duration_seconds": 360
+        },
+        {
+          "instruction": "Add the tomatoes, wine, both soy sauces and sugar and let it bubble for 2 minutes."
+        },
+        {
+          "instruction": "Tie the star anise, cinnamon and Sichuan pepper in a piece of cloth and add it with the beef and water. Simmer half covered until a spoon cuts the beef.",
+          "duration_seconds": 9000
+        },
+        {
+          "instruction": "Take out the spice bag, skim off the fat and taste for salt."
+        },
+        {
+          "instruction": "Boil the noodles in another pot as the packet says, with the bok choy in the last minute. Drain.",
+          "duration_seconds": 360
+        },
+        {
+          "instruction": "Divide the noodles and bok choy among 6 bowls, add beef and boiling broth, and finish with the mustard greens and cilantro."
+        }
       ]
     },
     {
@@ -53,31 +186,128 @@
       "cook_minutes": 110,
       "total_minutes": 135,
       "difficulty": "easy",
-      "countries": ["TW"],
-      "terms": [{"kind": "specialty", "name": "Rice"}],
+      "course": "main",
+      "countries": [
+        "TW"
+      ],
+      "terms": [
+        {
+          "kind": "specialty",
+          "name": "Rice"
+        }
+      ],
       "ingredients": [
-        {"name": "skin-on pork belly", "ingredient": "Pork", "quantity": "800", "unit": "g", "note": "in strips of 5 mm"},
-        {"name": "fried shallots", "ingredient": "Shallot", "quantity": "80", "unit": "g", "note": "bought ready, crushed"},
-        {"name": "garlic", "ingredient": "Garlic", "quantity": "4", "unit": "clove", "note": "chopped"},
-        {"name": "rock sugar", "ingredient": "Sugar", "quantity": "30", "unit": "g", "note": "or brown sugar"},
-        {"name": "Taiwanese rice wine", "ingredient": "Rice wine", "quantity": "100", "unit": "ml", "note": "or dry sherry"},
-        {"name": "light soy sauce", "ingredient": "Soy sauce", "quantity": "90", "unit": "ml"},
-        {"name": "dark soy sauce", "ingredient": "Soy sauce", "quantity": "1", "unit": "tbsp"},
-        {"name": "five-spice powder", "ingredient": "Five-spice powder", "quantity": "1", "unit": "tsp"},
-        {"name": "star anise", "ingredient": "Star anise", "quantity": "2"},
-        {"name": "water", "ingredient": "Water", "quantity": "700", "unit": "ml"},
-        {"name": "eggs", "ingredient": "Egg", "quantity": "6", "note": "hard-boiled and peeled"},
-        {"name": "short-grain rice", "ingredient": "Rice", "quantity": "450", "unit": "g"},
-        {"name": "pickled daikon", "ingredient": "Pickled radish", "quantity": "100", "unit": "g", "note": "sliced, to serve"}
+        {
+          "name": "skin-on pork belly",
+          "ingredient": "Pork",
+          "quantity": "800",
+          "unit": "g",
+          "note": "in strips of 5 mm"
+        },
+        {
+          "name": "fried shallots",
+          "ingredient": "Shallot",
+          "quantity": "80",
+          "unit": "g",
+          "note": "bought ready, crushed"
+        },
+        {
+          "name": "garlic",
+          "ingredient": "Garlic",
+          "quantity": "4",
+          "unit": "clove",
+          "note": "chopped"
+        },
+        {
+          "name": "rock sugar",
+          "ingredient": "Sugar",
+          "quantity": "30",
+          "unit": "g",
+          "note": "or brown sugar"
+        },
+        {
+          "name": "Taiwanese rice wine",
+          "ingredient": "Rice wine",
+          "quantity": "100",
+          "unit": "ml",
+          "note": "or dry sherry"
+        },
+        {
+          "name": "light soy sauce",
+          "ingredient": "Soy sauce",
+          "quantity": "90",
+          "unit": "ml"
+        },
+        {
+          "name": "dark soy sauce",
+          "ingredient": "Soy sauce",
+          "quantity": "1",
+          "unit": "tbsp"
+        },
+        {
+          "name": "five-spice powder",
+          "ingredient": "Five-spice powder",
+          "quantity": "1",
+          "unit": "tsp"
+        },
+        {
+          "name": "star anise",
+          "ingredient": "Star anise",
+          "quantity": "2"
+        },
+        {
+          "name": "water",
+          "ingredient": "Water",
+          "quantity": "700",
+          "unit": "ml"
+        },
+        {
+          "name": "eggs",
+          "ingredient": "Egg",
+          "quantity": "6",
+          "note": "hard-boiled and peeled"
+        },
+        {
+          "name": "short-grain rice",
+          "ingredient": "Rice",
+          "quantity": "450",
+          "unit": "g"
+        },
+        {
+          "name": "pickled daikon",
+          "ingredient": "Pickled radish",
+          "quantity": "100",
+          "unit": "g",
+          "note": "sliced, to serve"
+        }
       ],
       "steps": [
-        {"instruction": "Put the pork belly in a dry heavy pot over medium heat and fry until it gives fat and the edges are golden.", "duration_seconds": 720},
-        {"instruction": "Add the garlic and sugar and stir until the pork is glossy and brown.", "duration_seconds": 180},
-        {"instruction": "Pour in the rice wine and let it bubble. Add both soy sauces, the five-spice powder, star anise, fried shallots and water."},
-        {"instruction": "Cover and simmer on the lowest heat, stirring now and then.", "duration_seconds": 3600},
-        {"instruction": "Add the peeled eggs and cook without a lid until the pork melts in the mouth and the sauce is thick.", "duration_seconds": 1800},
-        {"instruction": "Meanwhile rinse and cook the rice.", "duration_seconds": 1200},
-        {"instruction": "Take out the star anise. Spoon the pork and sauce over the rice and serve with an egg and the pickled daikon."}
+        {
+          "instruction": "Put the pork belly in a dry heavy pot over medium heat and fry until it gives fat and the edges are golden.",
+          "duration_seconds": 720
+        },
+        {
+          "instruction": "Add the garlic and sugar and stir until the pork is glossy and brown.",
+          "duration_seconds": 180
+        },
+        {
+          "instruction": "Pour in the rice wine and let it bubble. Add both soy sauces, the five-spice powder, star anise, fried shallots and water."
+        },
+        {
+          "instruction": "Cover and simmer on the lowest heat, stirring now and then.",
+          "duration_seconds": 3600
+        },
+        {
+          "instruction": "Add the peeled eggs and cook without a lid until the pork melts in the mouth and the sauce is thick.",
+          "duration_seconds": 1800
+        },
+        {
+          "instruction": "Meanwhile rinse and cook the rice.",
+          "duration_seconds": 1200
+        },
+        {
+          "instruction": "Take out the star anise. Spoon the pork and sauce over the rice and serve with an egg and the pickled daikon."
+        }
       ]
     },
     {
@@ -89,26 +319,1066 @@
       "cook_minutes": 30,
       "total_minutes": 45,
       "difficulty": "easy",
-      "countries": ["TW", "CN"],
+      "course": "main",
+      "countries": [
+        "TW",
+        "CN"
+      ],
       "terms": [],
       "ingredients": [
-        {"name": "bone-in chicken thighs", "ingredient": "Chicken", "quantity": "1", "unit": "kg", "note": "chopped in 4 cm pieces by the butcher, or 700 g boneless"},
-        {"name": "toasted sesame oil", "ingredient": "Sesame oil", "quantity": "4", "unit": "tbsp"},
-        {"name": "ginger", "ingredient": "Ginger", "quantity": "60", "unit": "g", "note": "in thin slices"},
-        {"name": "garlic", "ingredient": "Garlic", "quantity": "12", "unit": "clove", "note": "whole"},
-        {"name": "dried red chiles", "ingredient": "Chili", "quantity": "3"},
-        {"name": "rice wine", "ingredient": "Rice wine", "quantity": "120", "unit": "ml"},
-        {"name": "soy sauce", "ingredient": "Soy sauce", "quantity": "80", "unit": "ml"},
-        {"name": "sugar", "ingredient": "Sugar", "quantity": "1.5", "unit": "tbsp"},
-        {"name": "Thai basil leaves", "ingredient": "Thai basil", "quantity": "40", "unit": "g"}
+        {
+          "name": "bone-in chicken thighs",
+          "ingredient": "Chicken",
+          "quantity": "1",
+          "unit": "kg",
+          "note": "chopped in 4 cm pieces by the butcher, or 700 g boneless"
+        },
+        {
+          "name": "toasted sesame oil",
+          "ingredient": "Sesame oil",
+          "quantity": "4",
+          "unit": "tbsp"
+        },
+        {
+          "name": "ginger",
+          "ingredient": "Ginger",
+          "quantity": "60",
+          "unit": "g",
+          "note": "in thin slices"
+        },
+        {
+          "name": "garlic",
+          "ingredient": "Garlic",
+          "quantity": "12",
+          "unit": "clove",
+          "note": "whole"
+        },
+        {
+          "name": "dried red chiles",
+          "ingredient": "Chili",
+          "quantity": "3"
+        },
+        {
+          "name": "rice wine",
+          "ingredient": "Rice wine",
+          "quantity": "120",
+          "unit": "ml"
+        },
+        {
+          "name": "soy sauce",
+          "ingredient": "Soy sauce",
+          "quantity": "80",
+          "unit": "ml"
+        },
+        {
+          "name": "sugar",
+          "ingredient": "Sugar",
+          "quantity": "1.5",
+          "unit": "tbsp"
+        },
+        {
+          "name": "Thai basil leaves",
+          "ingredient": "Thai basil",
+          "quantity": "40",
+          "unit": "g"
+        }
       ],
       "steps": [
-        {"instruction": "Warm the sesame oil in a wok over low heat and cook the ginger until its edges curl.", "duration_seconds": 240},
-        {"instruction": "Add the garlic and dried chiles and stir until the garlic is pale gold.", "duration_seconds": 120},
-        {"instruction": "Raise the heat, add the chicken and fry until it is brown on all sides.", "duration_seconds": 420},
-        {"instruction": "Add the rice wine, soy sauce and sugar, bring to a boil, cover and simmer.", "duration_seconds": 600},
-        {"instruction": "Take off the lid and boil, turning the pieces, until the sauce is a sticky glaze and the chicken is 74 °C in the center.", "duration_seconds": 360},
-        {"instruction": "Take the wok off the heat, stir in the basil until it wilts and serve with rice."}
+        {
+          "instruction": "Warm the sesame oil in a wok over low heat and cook the ginger until its edges curl.",
+          "duration_seconds": 240
+        },
+        {
+          "instruction": "Add the garlic and dried chiles and stir until the garlic is pale gold.",
+          "duration_seconds": 120
+        },
+        {
+          "instruction": "Raise the heat, add the chicken and fry until it is brown on all sides.",
+          "duration_seconds": 420
+        },
+        {
+          "instruction": "Add the rice wine, soy sauce and sugar, bring to a boil, cover and simmer.",
+          "duration_seconds": 600
+        },
+        {
+          "instruction": "Take off the lid and boil, turning the pieces, until the sauce is a sticky glaze and the chicken is 74 °C in the center.",
+          "duration_seconds": 360
+        },
+        {
+          "instruction": "Take the wok off the heat, stir in the basil until it wilts and serve with rice."
+        }
+      ]
+    },
+    {
+      "title": "Gua bao, steamed buns with braised pork belly",
+      "wikipedia": "Gua bao",
+      "description": "A folded steamed bun around a slice of soy-braised pork belly, with pickled greens, sweet peanut powder and cilantro. The sweet, sour and fatty parts need each other, so skip none.",
+      "servings": 5,
+      "prep_minutes": 60,
+      "cook_minutes": 120,
+      "total_minutes": 200,
+      "difficulty": "medium",
+      "course": "main",
+      "countries": [
+        "TW"
+      ],
+      "terms": [
+        {
+          "kind": "specialty",
+          "name": "Bread"
+        }
+      ],
+      "ingredients": [
+        {
+          "name": "pork belly with skin",
+          "ingredient": "Pork",
+          "quantity": "800",
+          "unit": "g",
+          "note": "in 10 slices",
+          "section": "For the pork"
+        },
+        {
+          "name": "neutral oil",
+          "ingredient": "Vegetable oil",
+          "quantity": "1",
+          "unit": "tbsp",
+          "section": "For the pork"
+        },
+        {
+          "name": "rock sugar",
+          "ingredient": "Sugar",
+          "quantity": "40",
+          "unit": "g",
+          "note": "or brown sugar",
+          "section": "For the pork"
+        },
+        {
+          "name": "rice wine",
+          "ingredient": "Rice wine",
+          "quantity": "100",
+          "unit": "ml",
+          "note": "michiu, or dry sherry",
+          "section": "For the pork"
+        },
+        {
+          "name": "light soy sauce",
+          "ingredient": "Soy sauce",
+          "quantity": "5",
+          "unit": "tbsp",
+          "section": "For the pork"
+        },
+        {
+          "name": "dark soy sauce",
+          "ingredient": "Soy sauce",
+          "quantity": "1",
+          "unit": "tbsp",
+          "section": "For the pork"
+        },
+        {
+          "name": "water",
+          "ingredient": "Water",
+          "quantity": "500",
+          "unit": "ml",
+          "section": "For the pork"
+        },
+        {
+          "name": "ginger",
+          "ingredient": "Ginger",
+          "quantity": "4",
+          "unit": "slice",
+          "section": "For the pork"
+        },
+        {
+          "name": "garlic",
+          "ingredient": "Garlic",
+          "quantity": "4",
+          "unit": "clove",
+          "section": "For the pork"
+        },
+        {
+          "name": "scallions",
+          "ingredient": "Scallion",
+          "quantity": "2",
+          "section": "For the pork"
+        },
+        {
+          "name": "star anise",
+          "ingredient": "Star anise",
+          "quantity": "2",
+          "section": "For the pork"
+        },
+        {
+          "name": "five-spice powder",
+          "ingredient": "Five-spice powder",
+          "quantity": "0.5",
+          "unit": "tsp",
+          "section": "For the pork"
+        },
+        {
+          "name": "plain flour",
+          "ingredient": "Wheat flour",
+          "quantity": "350",
+          "unit": "g",
+          "section": "For the buns"
+        },
+        {
+          "name": "sugar for the buns",
+          "ingredient": "Sugar",
+          "quantity": "30",
+          "unit": "g",
+          "section": "For the buns"
+        },
+        {
+          "name": "instant yeast",
+          "ingredient": "Yeast",
+          "quantity": "4",
+          "unit": "g",
+          "section": "For the buns"
+        },
+        {
+          "name": "baking powder",
+          "ingredient": "Baking powder",
+          "quantity": "1",
+          "unit": "tsp",
+          "section": "For the buns"
+        },
+        {
+          "name": "lukewarm milk",
+          "ingredient": "Milk",
+          "quantity": "190",
+          "unit": "ml",
+          "section": "For the buns"
+        },
+        {
+          "name": "neutral oil for the buns",
+          "ingredient": "Vegetable oil",
+          "quantity": "1",
+          "unit": "tbsp",
+          "section": "For the buns"
+        },
+        {
+          "name": "pickled mustard greens",
+          "ingredient": "Preserved mustard greens",
+          "quantity": "150",
+          "unit": "g",
+          "note": "rinsed and chopped, or sauerkraut",
+          "section": "To fill"
+        },
+        {
+          "name": "roasted peanuts",
+          "ingredient": "Peanut",
+          "quantity": "60",
+          "unit": "g",
+          "note": "ground",
+          "section": "To fill"
+        },
+        {
+          "name": "sugar for the peanuts",
+          "ingredient": "Sugar",
+          "quantity": "2",
+          "unit": "tbsp",
+          "section": "To fill"
+        },
+        {
+          "name": "cilantro",
+          "ingredient": "Cilantro",
+          "quantity": "1",
+          "unit": "bunch",
+          "section": "To fill"
+        }
+      ],
+      "steps": [
+        {
+          "instruction": "Brown the pork in the oil. Add the rock sugar, rice wine, both soy sauces, water, ginger, garlic, scallions, star anise and five-spice powder. Cover and simmer until a chopstick goes through the skin.",
+          "duration_seconds": 6000
+        },
+        {
+          "instruction": "Meanwhile, knead the flour, sugar, yeast and baking powder with the milk and the oil until smooth. Cover and let the dough rise until doubled.",
+          "duration_seconds": 3600
+        },
+        {
+          "instruction": "Cut the dough in 10 balls. Roll each one to an oval 5 mm thick, brush it with oil and fold it in two on a piece of baking paper. Let the buns puff.",
+          "duration_seconds": 1800
+        },
+        {
+          "instruction": "Steam the buns over boiling water, well apart. Turn off the heat and wait 2 minutes before you open the lid.",
+          "duration_seconds": 600
+        },
+        {
+          "instruction": "Fry the pickled mustard greens in a spoon of fat from the pork until dry. Mix the peanuts with their sugar.",
+          "duration_seconds": 180
+        },
+        {
+          "instruction": "Boil the pork liquid for a few minutes without a lid, until it is shiny and coats the meat."
+        },
+        {
+          "instruction": "Open each warm bun and fill it with a slice of pork, mustard greens, peanut powder and cilantro."
+        }
+      ]
+    },
+    {
+      "title": "O-a-tsian, oyster omelette with sweet red sauce",
+      "wikipedia": "Oyster omelette",
+      "description": "A night market favorite: small oysters in a chewy, half-clear pancake with egg and greens, under a sweet red sauce. Sweet potato starch makes the chewy part.",
+      "servings": 2,
+      "prep_minutes": 20,
+      "cook_minutes": 15,
+      "total_minutes": 35,
+      "difficulty": "medium",
+      "course": "starter",
+      "countries": [
+        "TW"
+      ],
+      "terms": [
+        {
+          "kind": "specialty",
+          "name": "Fritter"
+        }
+      ],
+      "ingredients": [
+        {
+          "name": "small shucked oysters",
+          "ingredient": "Oyster",
+          "quantity": "250",
+          "unit": "g"
+        },
+        {
+          "name": "sweet potato starch",
+          "ingredient": "Sweet potato starch",
+          "quantity": "80",
+          "unit": "g",
+          "note": "or tapioca starch"
+        },
+        {
+          "name": "water",
+          "ingredient": "Water",
+          "quantity": "200",
+          "unit": "ml"
+        },
+        {
+          "name": "salt",
+          "ingredient": "Salt",
+          "quantity": "0.25",
+          "unit": "tsp"
+        },
+        {
+          "name": "ground white pepper",
+          "ingredient": "White pepper",
+          "quantity": "0.25",
+          "unit": "tsp"
+        },
+        {
+          "name": "lard or neutral oil",
+          "ingredient": "Lard",
+          "quantity": "4",
+          "unit": "tbsp"
+        },
+        {
+          "name": "garland chrysanthemum leaves",
+          "ingredient": "Chrysanthemum greens",
+          "quantity": "100",
+          "unit": "g",
+          "note": "or spinach"
+        },
+        {
+          "name": "eggs",
+          "ingredient": "Egg",
+          "quantity": "4"
+        },
+        {
+          "name": "ketchup",
+          "ingredient": "Ketchup",
+          "quantity": "3",
+          "unit": "tbsp",
+          "section": "For the sauce"
+        },
+        {
+          "name": "sweet chili sauce",
+          "ingredient": "Chili sauce",
+          "quantity": "1",
+          "unit": "tbsp",
+          "section": "For the sauce"
+        },
+        {
+          "name": "light soy sauce",
+          "ingredient": "Soy sauce",
+          "quantity": "1",
+          "unit": "tbsp",
+          "section": "For the sauce"
+        },
+        {
+          "name": "sugar",
+          "ingredient": "Sugar",
+          "quantity": "1",
+          "unit": "tbsp",
+          "section": "For the sauce"
+        },
+        {
+          "name": "water for the sauce",
+          "ingredient": "Water",
+          "quantity": "100",
+          "unit": "ml",
+          "section": "For the sauce"
+        },
+        {
+          "name": "cornstarch",
+          "ingredient": "Cornstarch",
+          "quantity": "2",
+          "unit": "tsp",
+          "section": "For the sauce"
+        }
+      ],
+      "steps": [
+        {
+          "instruction": "Simmer the ketchup, chili sauce, soy sauce, sugar, water for the sauce and cornstarch, stirring, until thick.",
+          "duration_seconds": 120
+        },
+        {
+          "instruction": "Rinse the oysters gently in salted water and drain them well. Whisk the sweet potato starch with the 200 ml of water, salt and white pepper."
+        },
+        {
+          "instruction": "Heat half of the lard in a nonstick pan over medium-high heat. Fry half of the oysters until they are firm and their edges curl.",
+          "duration_seconds": 150
+        },
+        {
+          "instruction": "Stir the starch mixture, pour half of it around and over the oysters, and cook until it turns clear and crisp underneath.",
+          "duration_seconds": 120
+        },
+        {
+          "instruction": "Break 2 eggs on top, spread them with a spatula and cover with half of the greens.",
+          "duration_seconds": 60
+        },
+        {
+          "instruction": "Turn the omelette over and cook until the eggs are set and the oysters are at least 63 °C in the center. Slide it out, greens down.",
+          "duration_seconds": 120
+        },
+        {
+          "instruction": "Make the second omelette the same way. Pour the warm sauce over both and eat them at once."
+        }
+      ],
+      "pictured": false
+    },
+    {
+      "title": "Yan su ji, popcorn chicken with fried basil",
+      "wikipedia": "Taiwanese fried chicken",
+      "description": "Bite-size pieces of marinated chicken in a craggy crust, dusted with pepper salt and tossed with crackling basil leaves. A second short fry makes them really crisp.",
+      "servings": 4,
+      "prep_minutes": 25,
+      "cook_minutes": 20,
+      "total_minutes": 105,
+      "difficulty": "medium",
+      "course": "starter",
+      "countries": [
+        "TW"
+      ],
+      "terms": [
+        {
+          "kind": "specialty",
+          "name": "Fritter"
+        }
+      ],
+      "ingredients": [
+        {
+          "name": "boneless chicken thighs",
+          "ingredient": "Chicken",
+          "quantity": "600",
+          "unit": "g",
+          "note": "in 3 cm pieces",
+          "section": "For the chicken"
+        },
+        {
+          "name": "light soy sauce",
+          "ingredient": "Soy sauce",
+          "quantity": "2",
+          "unit": "tbsp",
+          "section": "For the chicken"
+        },
+        {
+          "name": "rice wine",
+          "ingredient": "Rice wine",
+          "quantity": "1",
+          "unit": "tbsp",
+          "note": "michiu, or dry sherry",
+          "section": "For the chicken"
+        },
+        {
+          "name": "sugar",
+          "ingredient": "Sugar",
+          "quantity": "1",
+          "unit": "tsp",
+          "section": "For the chicken"
+        },
+        {
+          "name": "five-spice powder",
+          "ingredient": "Five-spice powder",
+          "quantity": "1",
+          "unit": "tsp",
+          "section": "For the chicken"
+        },
+        {
+          "name": "garlic",
+          "ingredient": "Garlic",
+          "quantity": "4",
+          "unit": "clove",
+          "note": "grated",
+          "section": "For the chicken"
+        },
+        {
+          "name": "egg",
+          "ingredient": "Egg",
+          "quantity": "1",
+          "section": "For the chicken"
+        },
+        {
+          "name": "coarse sweet potato starch",
+          "ingredient": "Sweet potato starch",
+          "quantity": "150",
+          "unit": "g",
+          "note": "or potato starch",
+          "section": "For the chicken"
+        },
+        {
+          "name": "neutral oil for frying",
+          "ingredient": "Vegetable oil",
+          "quantity": "1",
+          "unit": "l",
+          "section": "For the chicken"
+        },
+        {
+          "name": "Thai basil leaves",
+          "ingredient": "Thai basil",
+          "quantity": "30",
+          "unit": "g",
+          "note": "completely dry",
+          "section": "For the chicken"
+        },
+        {
+          "name": "salt",
+          "ingredient": "Salt",
+          "quantity": "1",
+          "unit": "tsp",
+          "section": "For the pepper salt"
+        },
+        {
+          "name": "ground white pepper",
+          "ingredient": "White pepper",
+          "quantity": "1",
+          "unit": "tsp",
+          "section": "For the pepper salt"
+        },
+        {
+          "name": "five-spice powder for the salt",
+          "ingredient": "Five-spice powder",
+          "quantity": "0.25",
+          "unit": "tsp",
+          "section": "For the pepper salt"
+        },
+        {
+          "name": "chili powder",
+          "ingredient": "Chili powder",
+          "quantity": "0.5",
+          "unit": "tsp",
+          "section": "For the pepper salt"
+        }
+      ],
+      "steps": [
+        {
+          "instruction": "Mix the chicken with the soy sauce, rice wine, sugar, five-spice powder and garlic. Keep it in the fridge.",
+          "duration_seconds": 3600
+        },
+        {
+          "instruction": "Stir the salt, white pepper, five-spice powder and chili powder together for the pepper salt."
+        },
+        {
+          "instruction": "Mix the egg into the chicken. Roll each piece in the sweet potato starch and leave the pieces on a tray until the starch looks damp.",
+          "duration_seconds": 600
+        },
+        {
+          "instruction": "Heat the oil in a deep pan to 165 °C. Fry the chicken in batches until pale gold and 74 °C in the center.",
+          "duration_seconds": 240
+        },
+        {
+          "instruction": "Heat the oil to 190 °C and fry all the chicken again until crisp and golden.",
+          "duration_seconds": 60
+        },
+        {
+          "instruction": "Drop the basil leaves in the oil, standing back because they spit, and lift them out when they are clear and crisp.",
+          "duration_seconds": 10
+        },
+        {
+          "instruction": "Toss the chicken and basil with the pepper salt and eat them hot."
+        }
+      ]
+    },
+    {
+      "title": "Danzai mian, Tainan noodles with pork and shrimp",
+      "wikipedia": "Tàⁿ-á-mī",
+      "description": "A small bowl from Tainan with a clear shrimp broth, a spoon of dark minced pork with fried shallots, and one shrimp on top. A few drops of black vinegar wake it up.",
+      "servings": 4,
+      "prep_minutes": 25,
+      "cook_minutes": 50,
+      "total_minutes": 80,
+      "difficulty": "medium",
+      "course": "main",
+      "countries": [
+        "TW"
+      ],
+      "terms": [
+        {
+          "kind": "region",
+          "name": "Tainan",
+          "country": "TW"
+        },
+        {
+          "kind": "specialty",
+          "name": "Noodles"
+        }
+      ],
+      "ingredients": [
+        {
+          "name": "neutral oil",
+          "ingredient": "Vegetable oil",
+          "quantity": "2",
+          "unit": "tbsp",
+          "section": "For the pork"
+        },
+        {
+          "name": "ground pork",
+          "ingredient": "Pork",
+          "quantity": "300",
+          "unit": "g",
+          "section": "For the pork"
+        },
+        {
+          "name": "garlic",
+          "ingredient": "Garlic",
+          "quantity": "4",
+          "unit": "clove",
+          "note": "chopped",
+          "section": "For the pork"
+        },
+        {
+          "name": "crisp fried shallots",
+          "ingredient": "Shallot",
+          "quantity": "40",
+          "unit": "g",
+          "section": "For the pork"
+        },
+        {
+          "name": "light soy sauce",
+          "ingredient": "Soy sauce",
+          "quantity": "3",
+          "unit": "tbsp",
+          "section": "For the pork"
+        },
+        {
+          "name": "rice wine",
+          "ingredient": "Rice wine",
+          "quantity": "2",
+          "unit": "tbsp",
+          "note": "michiu, or dry sherry",
+          "section": "For the pork"
+        },
+        {
+          "name": "rock sugar",
+          "ingredient": "Sugar",
+          "quantity": "1",
+          "unit": "tbsp",
+          "note": "or brown sugar",
+          "section": "For the pork"
+        },
+        {
+          "name": "five-spice powder",
+          "ingredient": "Five-spice powder",
+          "quantity": "0.5",
+          "unit": "tsp",
+          "section": "For the pork"
+        },
+        {
+          "name": "water",
+          "ingredient": "Water",
+          "quantity": "250",
+          "unit": "ml",
+          "section": "For the pork"
+        },
+        {
+          "name": "large shrimp with shells",
+          "ingredient": "Shrimp",
+          "quantity": "8",
+          "section": "For the bowls"
+        },
+        {
+          "name": "chicken stock",
+          "ingredient": "Chicken stock",
+          "quantity": "1.2",
+          "unit": "l",
+          "section": "For the bowls"
+        },
+        {
+          "name": "fresh wheat noodles",
+          "ingredient": "Wheat noodles",
+          "quantity": "400",
+          "unit": "g",
+          "note": "or 280 g dried",
+          "section": "For the bowls"
+        },
+        {
+          "name": "bean sprouts",
+          "ingredient": "Bean sprouts",
+          "quantity": "150",
+          "unit": "g",
+          "section": "For the bowls"
+        },
+        {
+          "name": "cilantro",
+          "ingredient": "Cilantro",
+          "quantity": "1",
+          "unit": "bunch",
+          "note": "small, chopped",
+          "section": "For the bowls"
+        },
+        {
+          "name": "black vinegar",
+          "ingredient": "Black vinegar",
+          "quantity": "1",
+          "unit": "tbsp",
+          "section": "For the bowls"
+        }
+      ],
+      "steps": [
+        {
+          "instruction": "Heat half of the oil in a pot and brown the ground pork until it is dry and 71 °C in the center. Add the garlic and stir for a minute.",
+          "duration_seconds": 480
+        },
+        {
+          "instruction": "Add the fried shallots, soy sauce, rice wine, rock sugar, five-spice powder and water. Simmer over low heat until thick and dark.",
+          "duration_seconds": 2400
+        },
+        {
+          "instruction": "Meanwhile, peel the shrimp. Fry the shells in the rest of the oil until red, add the stock and simmer, then strain it.",
+          "duration_seconds": 1200
+        },
+        {
+          "instruction": "Poach the shrimp in the hot stock until pink and firm.",
+          "duration_seconds": 120
+        },
+        {
+          "instruction": "Boil the noodles as the package says, with the bean sprouts for the last 30 seconds, and drain them."
+        },
+        {
+          "instruction": "Divide the noodles between 4 bowls and pour the hot stock over them. Top with the pork, shrimp and cilantro, and a few drops of black vinegar."
+        }
+      ]
+    },
+    {
+      "title": "Hujiao bing, black pepper pork buns",
+      "wikipedia": "Hujiao bing",
+      "description": "Crisp, flaky buns with sesame on top and a very peppery filling of pork and scallions. Stall cooks bake them on the wall of a clay oven; a hot home oven does it well.",
+      "servings": 5,
+      "prep_minutes": 60,
+      "cook_minutes": 28,
+      "total_minutes": 170,
+      "difficulty": "hard",
+      "course": "starter",
+      "countries": [
+        "TW"
+      ],
+      "terms": [
+        {
+          "kind": "specialty",
+          "name": "Bread"
+        }
+      ],
+      "ingredients": [
+        {
+          "name": "plain flour",
+          "ingredient": "Wheat flour",
+          "quantity": "300",
+          "unit": "g",
+          "section": "For the dough"
+        },
+        {
+          "name": "sugar",
+          "ingredient": "Sugar",
+          "quantity": "1",
+          "unit": "tbsp",
+          "section": "For the dough"
+        },
+        {
+          "name": "instant yeast",
+          "ingredient": "Yeast",
+          "quantity": "4",
+          "unit": "g",
+          "section": "For the dough"
+        },
+        {
+          "name": "lukewarm water",
+          "ingredient": "Water",
+          "quantity": "165",
+          "unit": "ml",
+          "section": "For the dough"
+        },
+        {
+          "name": "neutral oil",
+          "ingredient": "Vegetable oil",
+          "quantity": "1",
+          "unit": "tbsp",
+          "section": "For the dough"
+        },
+        {
+          "name": "flour for the paste",
+          "ingredient": "Wheat flour",
+          "quantity": "80",
+          "unit": "g",
+          "section": "For the flaky paste"
+        },
+        {
+          "name": "soft lard",
+          "ingredient": "Lard",
+          "quantity": "45",
+          "unit": "g",
+          "note": "or butter",
+          "section": "For the flaky paste"
+        },
+        {
+          "name": "ground pork",
+          "ingredient": "Pork",
+          "quantity": "400",
+          "unit": "g",
+          "section": "For the filling"
+        },
+        {
+          "name": "light soy sauce",
+          "ingredient": "Soy sauce",
+          "quantity": "2",
+          "unit": "tbsp",
+          "section": "For the filling"
+        },
+        {
+          "name": "rice wine",
+          "ingredient": "Rice wine",
+          "quantity": "1",
+          "unit": "tbsp",
+          "note": "michiu, or dry sherry",
+          "section": "For the filling"
+        },
+        {
+          "name": "sugar for the filling",
+          "ingredient": "Sugar",
+          "quantity": "2",
+          "unit": "tsp",
+          "section": "For the filling"
+        },
+        {
+          "name": "coarsely ground black pepper",
+          "ingredient": "Black pepper",
+          "quantity": "2",
+          "unit": "tsp",
+          "section": "For the filling"
+        },
+        {
+          "name": "ground white pepper",
+          "ingredient": "White pepper",
+          "quantity": "1",
+          "unit": "tsp",
+          "section": "For the filling"
+        },
+        {
+          "name": "five-spice powder",
+          "ingredient": "Five-spice powder",
+          "quantity": "0.5",
+          "unit": "tsp",
+          "section": "For the filling"
+        },
+        {
+          "name": "sesame oil",
+          "ingredient": "Sesame oil",
+          "quantity": "1",
+          "unit": "tbsp",
+          "section": "For the filling"
+        },
+        {
+          "name": "scallions",
+          "ingredient": "Scallion",
+          "quantity": "150",
+          "unit": "g",
+          "note": "finely sliced and dry",
+          "section": "For the filling"
+        },
+        {
+          "name": "white sesame seeds",
+          "ingredient": "Sesame seeds",
+          "quantity": "50",
+          "unit": "g",
+          "section": "For the filling"
+        }
+      ],
+      "steps": [
+        {
+          "instruction": "Knead the 300 g of flour, sugar, yeast, water and oil until smooth. Cover and let the dough rise.",
+          "duration_seconds": 3600
+        },
+        {
+          "instruction": "Rub the flour for the paste with the lard to a soft paste and cut it in 10."
+        },
+        {
+          "instruction": "Stir the ground pork with the soy sauce, rice wine, sugar, black pepper, white pepper, five-spice powder and sesame oil until sticky. Chill it.",
+          "duration_seconds": 1800
+        },
+        {
+          "instruction": "Cut the dough in 10. Wrap each piece around a ball of paste, roll it long, roll it up, turn it and do the same again. Let the pieces rest.",
+          "duration_seconds": 900
+        },
+        {
+          "instruction": "Roll each piece to a circle of 11 cm. Add a spoon of pork and a big pinch of scallions, and pinch the bun tightly closed."
+        },
+        {
+          "instruction": "Wet the smooth top of each bun and press it in the sesame seeds. Set the buns on a lined tray, seam down, for 15 minutes.",
+          "duration_seconds": 900
+        },
+        {
+          "instruction": "Heat the oven to 210 °C. Bake the buns until deep golden and 71 °C in the center.",
+          "duration_seconds": 1560
+        },
+        {
+          "instruction": "Wait 5 minutes before you bite, because the juice is very hot.",
+          "duration_seconds": 300
+        }
+      ],
+      "pictured": false
+    },
+    {
+      "title": "Fengli su, pineapple cakes",
+      "wikipedia": "Pineapple cake",
+      "description": "Small buttery blocks that melt around a sticky, tart pineapple jam. Cook the jam until it is really dry, or it will crack the pastry. They are best the next day.",
+      "servings": 16,
+      "prep_minutes": 60,
+      "cook_minutes": 85,
+      "total_minutes": 210,
+      "difficulty": "medium",
+      "course": "dessert",
+      "countries": [
+        "TW"
+      ],
+      "terms": [
+        {
+          "kind": "specialty",
+          "name": "Pastry"
+        },
+        {
+          "kind": "specialty",
+          "name": "Dessert"
+        }
+      ],
+      "ingredients": [
+        {
+          "name": "peeled fresh pineapple",
+          "ingredient": "Pineapple",
+          "quantity": "1",
+          "unit": "kg",
+          "note": "grated or finely chopped",
+          "section": "For the filling"
+        },
+        {
+          "name": "sugar",
+          "ingredient": "Sugar",
+          "quantity": "100",
+          "unit": "g",
+          "section": "For the filling"
+        },
+        {
+          "name": "maltose or honey",
+          "ingredient": "Honey",
+          "quantity": "60",
+          "unit": "g",
+          "section": "For the filling"
+        },
+        {
+          "name": "lemon juice",
+          "ingredient": "Lemon",
+          "quantity": "1",
+          "unit": "tbsp",
+          "section": "For the filling"
+        },
+        {
+          "name": "soft butter",
+          "ingredient": "Butter",
+          "quantity": "150",
+          "unit": "g",
+          "section": "For the pastry"
+        },
+        {
+          "name": "powdered sugar",
+          "ingredient": "Powdered sugar",
+          "quantity": "40",
+          "unit": "g",
+          "section": "For the pastry"
+        },
+        {
+          "name": "egg",
+          "ingredient": "Egg",
+          "quantity": "1",
+          "section": "For the pastry"
+        },
+        {
+          "name": "cake flour",
+          "ingredient": "Wheat flour",
+          "quantity": "220",
+          "unit": "g",
+          "note": "or plain flour",
+          "section": "For the pastry"
+        },
+        {
+          "name": "milk powder",
+          "ingredient": "Milk powder",
+          "quantity": "40",
+          "unit": "g",
+          "section": "For the pastry"
+        },
+        {
+          "name": "cornstarch",
+          "ingredient": "Cornstarch",
+          "quantity": "20",
+          "unit": "g",
+          "section": "For the pastry"
+        },
+        {
+          "name": "salt",
+          "ingredient": "Salt",
+          "quantity": "0.25",
+          "unit": "tsp",
+          "section": "For the pastry"
+        }
+      ],
+      "steps": [
+        {
+          "instruction": "Squeeze the pineapple in a cloth and keep the juice for a drink. Cook the pulp with the sugar over medium-low heat, stirring often, until it is almost dry.",
+          "duration_seconds": 2400
+        },
+        {
+          "instruction": "Add the maltose or honey and the lemon juice and stir until the jam is amber and holds together in a ball. Cool it completely.",
+          "duration_seconds": 1200
+        },
+        {
+          "instruction": "Beat the butter with the powdered sugar and salt until pale, then beat in the egg."
+        },
+        {
+          "instruction": "Fold in the flour, milk powder and cornstarch until the dough is just even. Wrap it and chill it.",
+          "duration_seconds": 1800
+        },
+        {
+          "instruction": "Divide the dough and the jam each in 16 balls. Flatten a ball of dough, wrap it around a ball of jam and close it well."
+        },
+        {
+          "instruction": "Press each cake into a small greased square or rectangular mold on a lined tray, or shape it by hand in a block."
+        },
+        {
+          "instruction": "Heat the oven to 170 °C. Bake for 12 minutes, turn the cakes over in their molds and bake until both sides are golden.",
+          "duration_seconds": 1380
+        },
+        {
+          "instruction": "Let them cool before you take off the molds, and keep them in a closed box."
+        }
       ]
     }
   ]

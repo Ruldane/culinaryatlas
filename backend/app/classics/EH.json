@@ -8,6 +8,7 @@
       "description": "Lamb simmered with a lot of onion and garlic, poured over torn unleavened bread that soaks up the broth. In the desert the bread bakes in hot sand; a heavy pan does the job at home.",
       "servings": 5, "prep_minutes": 35, "cook_minutes": 120, "total_minutes": 155,
       "difficulty": "medium",
+      "course": "main",
       "countries": ["EH"],
       "terms": [{"kind": "specialty", "name": "Stew"}, {"kind": "specialty", "name": "Bread"}],
       "ingredients": [
@@ -36,6 +37,7 @@
       "description": "A dish of the Atlantic coast: rice cooked in a tomato and garlic fish broth, with pieces of white fish steamed on top. The Spanish name stayed from colonial times.",
       "servings": 4, "prep_minutes": 20, "cook_minutes": 45, "total_minutes": 65,
       "difficulty": "easy",
+      "course": "main",
       "countries": ["EH"],
       "terms": [{"kind": "specialty", "name": "Rice"}],
       "ingredients": [

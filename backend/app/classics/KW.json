@@ -11,6 +11,7 @@
       "cook_minutes": 75,
       "total_minutes": 115,
       "difficulty": "medium",
+      "course": "main",
       "countries": ["KW", "IQ", "BH", "QA"],
       "terms": [{"kind": "specialty", "name": "Rice"}],
       "ingredients": [
@@ -52,6 +53,7 @@
       "cook_minutes": 60,
       "total_minutes": 100,
       "difficulty": "medium",
+      "course": "main",
       "countries": ["KW", "SA", "QA"],
       "terms": [{"kind": "specialty", "name": "Stew"}],
       "ingredients": [
@@ -94,6 +96,7 @@
       "cook_minutes": 35,
       "total_minutes": 85,
       "difficulty": "easy",
+      "course": "dessert",
       "countries": ["KW", "BH", "QA"],
       "terms": [{"kind": "specialty", "name": "Dessert"}],
       "ingredients": [

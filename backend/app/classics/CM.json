@@ -11,6 +11,7 @@
       "description": "Bitterleaf in a creamy peanut sauce with beef, finished with onions and shrimp fried in oil. The leaves must be boiled and squeezed well, or the stew stays harsh.",
       "servings": 6, "prep_minutes": 40, "cook_minutes": 105, "total_minutes": 145,
       "difficulty": "medium",
+      "course": "main",
       "countries": ["CM"],
       "terms": [{"kind": "specialty", "name": "Stew"}],
       "ingredients": [
@@ -44,6 +45,7 @@
       "description": "Unripe plantains simmered with goat, palm oil, ginger and fresh herbs until the sauce thickens by itself. Use hard green plantains, which hold their shape.",
       "servings": 6, "prep_minutes": 35, "cook_minutes": 110, "total_minutes": 145,
       "difficulty": "medium",
+      "course": "main",
       "countries": ["CM"],
       "terms": [{"kind": "specialty", "name": "Stew"}],
       "ingredients": [

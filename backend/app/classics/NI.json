@@ -8,6 +8,7 @@
       "description": "The big weekend tamal of Nicaragua: corn dough with sour orange, wrapped around pork, rice, potato and tomato in a banana leaf. Make many at once; they freeze well after cooking.",
       "servings": 8, "prep_minutes": 80, "cook_minutes": 240, "total_minutes": 440,
       "difficulty": "hard",
+      "course": "main",
       "countries": ["NI"],
       "terms": [{"kind": "specialty", "name": "Dumpling"}],
       "ingredients": [
@@ -43,6 +44,7 @@
       "description": "A street plate from Granada: boiled cassava, sour cabbage and tomato salad, and crackling pork, served on a banana leaf and eaten by hand. The salad juice is the dressing for everything.",
       "servings": 4, "prep_minutes": 30, "cook_minutes": 40, "total_minutes": 70,
       "difficulty": "easy",
+      "course": "main",
       "countries": ["NI"],
       "terms": [{"kind": "specialty", "name": "Salad"}],
       "ingredients": [
@@ -72,6 +74,7 @@
       "description": "Shredded beef in a thick, brick-red corn stew with sour orange and fresh mint, a very old dish of the Nicarao people. Stir until the corn no longer tastes of flour.",
       "servings": 6, "prep_minutes": 35, "cook_minutes": 130, "total_minutes": 165,
       "difficulty": "medium",
+      "course": "main",
       "countries": ["NI"],
       "terms": [{"kind": "specialty", "name": "Stew"}, {"kind": "specialty", "name": "Porridge"}],
       "ingredients": [
@@ -103,6 +106,7 @@
       "description": "A light sponge that drinks three kinds of milk and stays airy under whipped cream. Pour the milk on slowly and chill the cake well: it must be cold to the center.",
       "servings": 12, "prep_minutes": 35, "cook_minutes": 30, "total_minutes": 305,
       "difficulty": "medium",
+      "course": "dessert",
       "countries": ["NI", "MX"],
       "terms": [{"kind": "specialty", "name": "Dessert"}],
       "ingredients": [

@@ -10,6 +10,7 @@
       "description": "Two soft fried flatbreads called bara around curried chickpeas, with cucumber and pepper sauce. The dough must be sticky: oil your hands and do not add flour.",
       "servings": 6, "prep_minutes": 50, "cook_minutes": 40, "total_minutes": 160,
       "difficulty": "medium",
+      "course": "starter",
       "countries": ["TT"],
       "terms": [{"kind": "specialty", "name": "Bread"}, {"kind": "specialty", "name": "Curry"}],
       "ingredients": [
@@ -47,6 +48,7 @@
       "description": "Chicken browned in burnt sugar, then cooked with rice, pigeon peas, pumpkin and coconut milk in one pot. The sugar must smoke and turn nearly black before the chicken goes in.",
       "servings": 6, "prep_minutes": 30, "cook_minutes": 60, "total_minutes": 210,
       "difficulty": "medium",
+      "course": "main",
       "countries": ["TT", "GD", "VC"],
       "terms": [{"kind": "specialty", "name": "Rice"}],
       "ingredients": [
@@ -84,6 +86,7 @@
       "description": "The beach sandwich of Maracas Bay: seasoned fried fish in a puffed fried bread, with slaw, tamarind and garlic sauce. Many sharks are threatened, so this version takes another firm white fish.",
       "servings": 4, "prep_minutes": 40, "cook_minutes": 25, "total_minutes": 125,
       "difficulty": "medium",
+      "course": "main",
       "countries": ["TT"],
       "terms": [{"kind": "specialty", "name": "Bread"}],
       "ingredients": [

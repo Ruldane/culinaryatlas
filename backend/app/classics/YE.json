@@ -11,6 +11,7 @@
       "cook_minutes": 125,
       "total_minutes": 280,
       "difficulty": "medium",
+      "course": "main",
       "countries": ["YE"],
       "terms": [{"kind": "specialty", "name": "Stew"}],
       "ingredients": [
@@ -55,6 +56,7 @@
       "cook_minutes": 75,
       "total_minutes": 135,
       "difficulty": "medium",
+      "course": "main",
       "countries": ["YE", "SA", "OM", "AE"],
       "terms": [{"kind": "specialty", "name": "Rice"}],
       "ingredients": [
@@ -94,6 +96,7 @@
       "cook_minutes": 32,
       "total_minutes": 170,
       "difficulty": "medium",
+      "course": "dessert",
       "countries": ["YE"],
       "terms": [{"kind": "specialty", "name": "Bread"}, {"kind": "specialty", "name": "Pastry"}],
       "ingredients": [

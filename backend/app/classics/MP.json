@@ -11,6 +11,7 @@
       "cook_minutes": 30,
       "total_minutes": 45,
       "difficulty": "easy",
+      "course": "main",
       "countries": ["MP", "GU"],
       "terms": [{"kind": "specialty", "name": "Stew"}],
       "ingredients": [
@@ -45,6 +46,7 @@
       "cook_minutes": 40,
       "total_minutes": 85,
       "difficulty": "medium",
+      "course": "side",
       "countries": ["MP", "GU"],
       "terms": [{"kind": "specialty", "name": "Dessert"}],
       "ingredients": [

@@ -11,6 +11,7 @@
       "cook_minutes": 50,
       "total_minutes": 65,
       "difficulty": "easy",
+      "course": "main",
       "countries": ["ME", "RS", "BA"],
       "terms": [{"kind": "specialty", "name": "Porridge"}],
       "ingredients": [
@@ -40,6 +41,7 @@
       "cook_minutes": 100,
       "total_minutes": 120,
       "difficulty": "easy",
+      "course": "main",
       "countries": ["ME", "HR", "BA"],
       "terms": [{"kind": "specialty", "name": "Stew"}],
       "ingredients": [
@@ -72,6 +74,7 @@
       "cook_minutes": 20,
       "total_minutes": 95,
       "difficulty": "easy",
+      "course": "dessert",
       "countries": ["ME"],
       "terms": [{"kind": "specialty", "name": "Fritter"}, {"kind": "specialty", "name": "Dessert"}],
       "ingredients": [

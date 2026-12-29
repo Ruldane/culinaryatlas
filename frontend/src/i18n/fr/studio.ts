@@ -30,6 +30,7 @@ export const studio: Record<keyof typeof en, string> = {
   'studio.field.total': 'Total, min',
   'studio.field.total.hint': 'Seulement s’il y a aussi une attente.',
   'studio.difficulty.none': 'À estimer par l’IA',
+  'studio.course.none': 'À choisir par l’IA',
   'studio.preview': 'Aperçu',
   'studio.save': 'Enregistrer',
   'studio.state.clean': 'Tout est enregistré.',

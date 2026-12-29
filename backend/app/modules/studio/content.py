@@ -6,7 +6,7 @@ from uuid import UUID
 from pydantic import BaseModel, ConfigDict, Field, StringConstraints, ValidationError
 
 from app.core.errors import ApiError
-from app.modules.catalog.content import Difficulty, RecipeContent, Unit
+from app.modules.catalog.content import Course, Difficulty, RecipeContent, Unit
 from app.modules.catalog.models import RecipeVersion, TermKind
 from app.modules.catalog.quantities import read_quantity, write_quantity
 
@@ -71,6 +71,7 @@ class DraftContent(_Part):
     cook_minutes: Minutes | None = None
     total_minutes: Minutes | None = None
     difficulty: Difficulty | None = None
+    course: Course | None = None
     countries: Annotated[list[CountryCode], Field(max_length=10)] = []
     terms: Annotated[list[DraftTerm], Field(max_length=10)] = []
     ingredients: Annotated[list[DraftIngredient], Field(max_length=80)] = []
@@ -127,12 +128,14 @@ def complete(draft: DraftContent, source: dict[str, Any] | None) -> RecipeConten
 
 def from_version(version: RecipeVersion) -> DraftContent:
     """Start from what readers see."""
-    kept = ("title", "description", "servings", "prep_minutes", "cook_minutes", "total_minutes")
-    values: dict[str, Any] = {name: getattr(version, name) for name in (*kept, "difficulty")}
+    times = ("prep_minutes", "cook_minutes", "total_minutes")
+    kept = ("title", "description", "servings", *times, "difficulty", "course")
+    values: dict[str, Any] = {name: getattr(version, name) for name in kept}
     # An estimate is not a word of the recipe: the next version gets its own.
     if "time" in version.estimated:
-        values |= {"prep_minutes": None, "cook_minutes": None, "total_minutes": None}
-    values |= {name: None for name in ("servings", "difficulty") if name in version.estimated}
+        values |= dict.fromkeys(times)
+    alone = ("servings", "difficulty", "course")
+    values |= {name: None for name in alone if name in version.estimated}
     values["countries"] = [country.code for country in version.countries]
     values["terms"] = [
         {"kind": term.kind, "name": term.name, "country": term.country_code}

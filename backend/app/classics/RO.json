@@ -11,6 +11,7 @@
       "cook_minutes": 185,
       "total_minutes": 255,
       "difficulty": "medium",
+      "course": "main",
       "countries": ["RO", "MD", "RS", "BG", "BA", "HR"],
       "terms": [],
       "ingredients": [
@@ -50,6 +51,7 @@
       "cook_minutes": 12,
       "total_minutes": 525,
       "difficulty": "easy",
+      "course": "main",
       "countries": ["RO", "MD"],
       "terms": [{"kind": "specialty", "name": "Grill"}],
       "ingredients": [
@@ -85,6 +87,7 @@
       "cook_minutes": 20,
       "total_minutes": 55,
       "difficulty": "medium",
+      "course": "dessert",
       "countries": ["RO", "MD"],
       "terms": [{"kind": "specialty", "name": "Dessert"}, {"kind": "specialty", "name": "Fritter"}],
       "ingredients": [

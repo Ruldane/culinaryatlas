@@ -1,105 +1,1736 @@
 {
   "country": "DE",
-  "imports": ["Cookbook:Spaetzle"],
+  "imports": [
+    "Cookbook:Spaetzle"
+  ],
   "recipes": [
     {
       "title": "Sauerbraten, beef marinated in vinegar and wine",
       "wikipedia": "Sauerbraten",
       "description": "A pot roast that rests for three days in vinegar and red wine, then braises until tender in a sweet and sour sauce with gingerbread and raisins. Serve it with red cabbage and dumplings.",
-      "servings": 6, "prep_minutes": 40, "cook_minutes": 180, "total_minutes": 4540,
+      "servings": 6,
+      "prep_minutes": 40,
+      "cook_minutes": 180,
+      "total_minutes": 4540,
       "difficulty": "medium",
-      "countries": ["DE"],
-      "terms": [{"kind": "region", "name": "Rhineland", "country": "DE"}, {"kind": "specialty", "name": "Stew"}],
+      "course": "main",
+      "countries": [
+        "DE"
+      ],
+      "terms": [
+        {
+          "kind": "region",
+          "name": "Rhineland",
+          "country": "DE"
+        },
+        {
+          "kind": "specialty",
+          "name": "Stew"
+        }
+      ],
       "ingredients": [
-        {"name": "beef bottom round", "ingredient": "Beef", "quantity": "1.5", "unit": "kg", "note": "in one piece"},
-        {"name": "red wine vinegar", "ingredient": "Vinegar", "quantity": "400", "unit": "ml"},
-        {"name": "dry red wine", "ingredient": "Red wine", "quantity": "500", "unit": "ml"},
-        {"name": "water", "ingredient": "Water", "quantity": "300", "unit": "ml"},
-        {"name": "onions", "ingredient": "Onion", "quantity": "2", "note": "sliced"},
-        {"name": "carrots", "ingredient": "Carrot", "quantity": "2", "note": "sliced"},
-        {"name": "celeriac", "ingredient": "Celeriac", "quantity": "100", "unit": "g", "note": "in cubes"},
-        {"name": "bay leaves", "ingredient": "Bay leaf", "quantity": "2"},
-        {"name": "juniper berries", "ingredient": "Juniper berry", "quantity": "6"},
-        {"name": "cloves", "ingredient": "Clove", "quantity": "4"},
-        {"name": "black peppercorns", "ingredient": "Black pepper", "quantity": "10"},
-        {"name": "salt", "ingredient": "Salt", "quantity": "2", "unit": "tsp"},
-        {"name": "clarified butter", "ingredient": "Butter", "quantity": "2", "unit": "tbsp"},
-        {"name": "plain gingerbread", "ingredient": "Gingerbread", "quantity": "80", "unit": "g", "note": "crumbled"},
-        {"name": "raisins", "ingredient": "Raisin", "quantity": "60", "unit": "g"},
-        {"name": "sugar beet syrup", "ingredient": "Sugar beet syrup", "quantity": "1", "unit": "tbsp", "note": "or molasses"}
+        {
+          "name": "beef bottom round",
+          "ingredient": "Beef",
+          "quantity": "1.5",
+          "unit": "kg",
+          "note": "in one piece"
+        },
+        {
+          "name": "red wine vinegar",
+          "ingredient": "Vinegar",
+          "quantity": "400",
+          "unit": "ml"
+        },
+        {
+          "name": "dry red wine",
+          "ingredient": "Red wine",
+          "quantity": "500",
+          "unit": "ml"
+        },
+        {
+          "name": "water",
+          "ingredient": "Water",
+          "quantity": "300",
+          "unit": "ml"
+        },
+        {
+          "name": "onions",
+          "ingredient": "Onion",
+          "quantity": "2",
+          "note": "sliced"
+        },
+        {
+          "name": "carrots",
+          "ingredient": "Carrot",
+          "quantity": "2",
+          "note": "sliced"
+        },
+        {
+          "name": "celeriac",
+          "ingredient": "Celeriac",
+          "quantity": "100",
+          "unit": "g",
+          "note": "in cubes"
+        },
+        {
+          "name": "bay leaves",
+          "ingredient": "Bay leaf",
+          "quantity": "2"
+        },
+        {
+          "name": "juniper berries",
+          "ingredient": "Juniper berry",
+          "quantity": "6"
+        },
+        {
+          "name": "cloves",
+          "ingredient": "Clove",
+          "quantity": "4"
+        },
+        {
+          "name": "black peppercorns",
+          "ingredient": "Black pepper",
+          "quantity": "10"
+        },
+        {
+          "name": "salt",
+          "ingredient": "Salt",
+          "quantity": "2",
+          "unit": "tsp"
+        },
+        {
+          "name": "clarified butter",
+          "ingredient": "Butter",
+          "quantity": "2",
+          "unit": "tbsp"
+        },
+        {
+          "name": "plain gingerbread",
+          "ingredient": "Gingerbread",
+          "quantity": "80",
+          "unit": "g",
+          "note": "crumbled"
+        },
+        {
+          "name": "raisins",
+          "ingredient": "Raisin",
+          "quantity": "60",
+          "unit": "g"
+        },
+        {
+          "name": "sugar beet syrup",
+          "ingredient": "Sugar beet syrup",
+          "quantity": "1",
+          "unit": "tbsp",
+          "note": "or molasses"
+        }
       ],
       "steps": [
-        {"instruction": "Boil the vinegar, wine and water with the onions, carrots, celeriac, bay leaves, juniper berries, cloves and peppercorns. Cool this marinade completely.", "duration_seconds": 900},
-        {"instruction": "Lay the beef in a glass or steel bowl and pour the cold marinade over it, so that it is covered. Cover and keep in the fridge for 3 days, turning it once a day."},
-        {"instruction": "Take out the beef and dry it well. Strain the marinade and keep both the liquid and the vegetables."},
-        {"instruction": "Rub the beef with the salt and brown it on all sides in the clarified butter in a heavy pot. Take it out and brown the vegetables for 5 minutes."},
-        {"instruction": "Return the beef and add 600 ml of the marinade. Bring to the boil, cover and simmer very gently until a fork slides in easily.", "duration_seconds": 9000},
-        {"instruction": "Keep the beef warm. Strain the sauce, bring it back to the boil and stir in the gingerbread, raisins and syrup."},
-        {"instruction": "Simmer until the sauce is glossy and thick. Balance it with a little sugar beet syrup or marinade, and boil it again if you add marinade.", "duration_seconds": 600},
-        {"instruction": "Slice the beef across the grain and serve it with the sauce."}
+        {
+          "instruction": "Boil the vinegar, wine and water with the onions, carrots, celeriac, bay leaves, juniper berries, cloves and peppercorns. Cool this marinade completely.",
+          "duration_seconds": 900
+        },
+        {
+          "instruction": "Lay the beef in a glass or steel bowl and pour the cold marinade over it, so that it is covered. Cover and keep in the fridge for 3 days, turning it once a day."
+        },
+        {
+          "instruction": "Take out the beef and dry it well. Strain the marinade and keep both the liquid and the vegetables."
+        },
+        {
+          "instruction": "Rub the beef with the salt and brown it on all sides in the clarified butter in a heavy pot. Take it out and brown the vegetables for 5 minutes."
+        },
+        {
+          "instruction": "Return the beef and add 600 ml of the marinade. Bring to the boil, cover and simmer very gently until a fork slides in easily.",
+          "duration_seconds": 9000
+        },
+        {
+          "instruction": "Keep the beef warm. Strain the sauce, bring it back to the boil and stir in the gingerbread, raisins and syrup."
+        },
+        {
+          "instruction": "Simmer until the sauce is glossy and thick. Balance it with a little sugar beet syrup or marinade, and boil it again if you add marinade.",
+          "duration_seconds": 600
+        },
+        {
+          "instruction": "Slice the beef across the grain and serve it with the sauce."
+        }
       ]
     },
     {
       "title": "Frankfurter Grüne Soße, herb sauce with eggs and potatoes",
       "wikipedia": "Green sauce",
       "description": "A cold sour cream sauce, green with a large bunch of fresh herbs, over boiled potatoes and hard-boiled eggs. Seven herbs are the rule in Frankfurt: use as many as you find.",
-      "servings": 4, "prep_minutes": 30, "cook_minutes": 25, "total_minutes": 90,
+      "servings": 4,
+      "prep_minutes": 30,
+      "cook_minutes": 25,
+      "total_minutes": 90,
       "difficulty": "easy",
-      "countries": ["DE"],
-      "terms": [{"kind": "region", "name": "Hesse", "country": "DE"}, {"kind": "specialty", "name": "Sauce"}],
+      "course": "main",
+      "countries": [
+        "DE"
+      ],
+      "terms": [
+        {
+          "kind": "region",
+          "name": "Hesse",
+          "country": "DE"
+        },
+        {
+          "kind": "specialty",
+          "name": "Sauce"
+        }
+      ],
       "ingredients": [
-        {"name": "mixed fresh herbs", "ingredient": "Herbs", "quantity": "200", "unit": "g", "note": "parsley, chives, chervil, sorrel, cress, borage and salad burnet"},
-        {"name": "eggs", "ingredient": "Egg", "quantity": "8"},
-        {"name": "sour cream", "ingredient": "Sour cream", "quantity": "250", "unit": "g"},
-        {"name": "plain yogurt", "ingredient": "Yogurt", "quantity": "250", "unit": "g"},
-        {"name": "mustard", "ingredient": "Mustard", "quantity": "1", "unit": "tbsp"},
-        {"name": "sunflower oil", "ingredient": "Vegetable oil", "quantity": "2", "unit": "tbsp"},
-        {"name": "lemon juice", "ingredient": "Lemon", "quantity": "1", "unit": "tbsp"},
-        {"name": "salt", "ingredient": "Salt", "quantity": "1", "unit": "tsp"},
-        {"name": "black pepper", "ingredient": "Black pepper", "quantity": "0.5", "unit": "tsp"},
-        {"name": "small waxy potatoes", "ingredient": "Potato", "quantity": "1", "unit": "kg"}
+        {
+          "name": "mixed fresh herbs",
+          "ingredient": "Herbs",
+          "quantity": "200",
+          "unit": "g",
+          "note": "parsley, chives, chervil, sorrel, cress, borage and salad burnet"
+        },
+        {
+          "name": "eggs",
+          "ingredient": "Egg",
+          "quantity": "8"
+        },
+        {
+          "name": "sour cream",
+          "ingredient": "Sour cream",
+          "quantity": "250",
+          "unit": "g"
+        },
+        {
+          "name": "plain yogurt",
+          "ingredient": "Yogurt",
+          "quantity": "250",
+          "unit": "g"
+        },
+        {
+          "name": "mustard",
+          "ingredient": "Mustard",
+          "quantity": "1",
+          "unit": "tbsp"
+        },
+        {
+          "name": "sunflower oil",
+          "ingredient": "Vegetable oil",
+          "quantity": "2",
+          "unit": "tbsp"
+        },
+        {
+          "name": "lemon juice",
+          "ingredient": "Lemon",
+          "quantity": "1",
+          "unit": "tbsp"
+        },
+        {
+          "name": "salt",
+          "ingredient": "Salt",
+          "quantity": "1",
+          "unit": "tsp"
+        },
+        {
+          "name": "black pepper",
+          "ingredient": "Black pepper",
+          "quantity": "0.5",
+          "unit": "tsp"
+        },
+        {
+          "name": "small waxy potatoes",
+          "ingredient": "Potato",
+          "quantity": "1",
+          "unit": "kg"
+        }
       ],
       "steps": [
-        {"instruction": "Boil the eggs until hard, cool them under cold water and peel them.", "duration_seconds": 600},
-        {"instruction": "Wash the herbs, dry them very well and take off the thick stems. Chop them finely with a knife."},
-        {"instruction": "Chop two of the eggs finely. Stir them into the sour cream and yogurt with the mustard, oil, lemon juice, salt and pepper."},
-        {"instruction": "Stir in the herbs and chill the sauce, so that the taste develops.", "duration_seconds": 2700},
-        {"instruction": "Boil the potatoes in salted water until a knife slides in. Drain and peel them.", "duration_seconds": 1200},
-        {"instruction": "Halve the other eggs. Serve them with the hot potatoes under plenty of cold sauce."}
+        {
+          "instruction": "Boil the eggs until hard, cool them under cold water and peel them.",
+          "duration_seconds": 600
+        },
+        {
+          "instruction": "Wash the herbs, dry them very well and take off the thick stems. Chop them finely with a knife."
+        },
+        {
+          "instruction": "Chop two of the eggs finely. Stir them into the sour cream and yogurt with the mustard, oil, lemon juice, salt and pepper."
+        },
+        {
+          "instruction": "Stir in the herbs and chill the sauce, so that the taste develops.",
+          "duration_seconds": 2700
+        },
+        {
+          "instruction": "Boil the potatoes in salted water until a knife slides in. Drain and peel them.",
+          "duration_seconds": 1200
+        },
+        {
+          "instruction": "Halve the other eggs. Serve them with the hot potatoes under plenty of cold sauce."
+        }
       ]
     },
     {
       "title": "Schwarzwälder Kirschtorte, Black Forest cake",
       "wikipedia": "Black Forest gateau",
       "description": "Chocolate sponge soaked with kirsch, sour cherries and a lot of whipped cream. Bake the sponge the day before: it is easier to cut into layers.",
-      "servings": 12, "prep_minutes": 60, "cook_minutes": 35, "total_minutes": 360,
+      "servings": 12,
+      "prep_minutes": 60,
+      "cook_minutes": 35,
+      "total_minutes": 360,
       "difficulty": "hard",
-      "countries": ["DE"],
-      "terms": [{"kind": "region", "name": "Baden-Württemberg", "country": "DE"}, {"kind": "specialty", "name": "Dessert"}],
+      "course": "dessert",
+      "countries": [
+        "DE"
+      ],
+      "terms": [
+        {
+          "kind": "region",
+          "name": "Baden-Württemberg",
+          "country": "DE"
+        },
+        {
+          "kind": "specialty",
+          "name": "Dessert"
+        }
+      ],
       "ingredients": [
-        {"name": "eggs", "ingredient": "Egg", "quantity": "6"},
-        {"name": "sugar", "ingredient": "Sugar", "quantity": "180", "unit": "g"},
-        {"name": "plain flour", "ingredient": "Flour", "quantity": "120", "unit": "g"},
-        {"name": "cocoa powder", "ingredient": "Cocoa", "quantity": "40", "unit": "g"},
-        {"name": "cornstarch", "ingredient": "Cornstarch", "quantity": "30", "unit": "g"},
-        {"name": "baking powder", "ingredient": "Baking powder", "quantity": "1", "unit": "tsp"},
-        {"name": "butter", "ingredient": "Butter", "quantity": "50", "unit": "g", "note": "melted"},
-        {"name": "sour cherries in juice", "ingredient": "Cherry", "quantity": "700", "unit": "g", "note": "pitted, from a jar", "section": "For the filling"},
-        {"name": "cornstarch", "ingredient": "Cornstarch", "quantity": "30", "unit": "g", "section": "For the filling"},
-        {"name": "sugar", "ingredient": "Sugar", "quantity": "40", "unit": "g", "section": "For the filling"},
-        {"name": "kirsch", "ingredient": "Kirsch", "quantity": "80", "unit": "ml", "note": "or cherry juice", "section": "For the filling"},
-        {"name": "cold whipping cream", "ingredient": "Cream", "quantity": "900", "unit": "ml", "section": "For the filling"},
-        {"name": "icing sugar", "ingredient": "Sugar", "quantity": "50", "unit": "g", "section": "For the filling"},
-        {"name": "dark chocolate", "ingredient": "Chocolate", "quantity": "100", "unit": "g", "note": "in shavings", "section": "For the filling"}
+        {
+          "name": "eggs",
+          "ingredient": "Egg",
+          "quantity": "6"
+        },
+        {
+          "name": "sugar",
+          "ingredient": "Sugar",
+          "quantity": "180",
+          "unit": "g"
+        },
+        {
+          "name": "plain flour",
+          "ingredient": "Flour",
+          "quantity": "120",
+          "unit": "g"
+        },
+        {
+          "name": "cocoa powder",
+          "ingredient": "Cocoa",
+          "quantity": "40",
+          "unit": "g"
+        },
+        {
+          "name": "cornstarch",
+          "ingredient": "Cornstarch",
+          "quantity": "30",
+          "unit": "g"
+        },
+        {
+          "name": "baking powder",
+          "ingredient": "Baking powder",
+          "quantity": "1",
+          "unit": "tsp"
+        },
+        {
+          "name": "butter",
+          "ingredient": "Butter",
+          "quantity": "50",
+          "unit": "g",
+          "note": "melted"
+        },
+        {
+          "name": "sour cherries in juice",
+          "ingredient": "Cherry",
+          "quantity": "700",
+          "unit": "g",
+          "note": "pitted, from a jar",
+          "section": "For the filling"
+        },
+        {
+          "name": "cornstarch",
+          "ingredient": "Cornstarch",
+          "quantity": "30",
+          "unit": "g",
+          "section": "For the filling"
+        },
+        {
+          "name": "sugar",
+          "ingredient": "Sugar",
+          "quantity": "40",
+          "unit": "g",
+          "section": "For the filling"
+        },
+        {
+          "name": "kirsch",
+          "ingredient": "Kirsch",
+          "quantity": "80",
+          "unit": "ml",
+          "note": "or cherry juice",
+          "section": "For the filling"
+        },
+        {
+          "name": "cold whipping cream",
+          "ingredient": "Cream",
+          "quantity": "900",
+          "unit": "ml",
+          "section": "For the filling"
+        },
+        {
+          "name": "icing sugar",
+          "ingredient": "Sugar",
+          "quantity": "50",
+          "unit": "g",
+          "section": "For the filling"
+        },
+        {
+          "name": "dark chocolate",
+          "ingredient": "Chocolate",
+          "quantity": "100",
+          "unit": "g",
+          "note": "in shavings",
+          "section": "For the filling"
+        }
       ],
       "steps": [
-        {"instruction": "Heat the oven to 180 °C and line the bottom of a 26 cm springform tin. Beat the eggs with the 180 g of sugar for 10 minutes, until thick and pale."},
-        {"instruction": "Sift the flour, cocoa, 30 g of cornstarch and baking powder over the eggs and fold them in. Fold in the melted butter."},
-        {"instruction": "Bake until a skewer comes out clean. Cool completely, then cut the sponge into three layers.", "duration_seconds": 1980},
-        {"instruction": "Drain the cherries and keep the juice. Set 12 cherries aside. Stir 30 g of cornstarch and 40 g of sugar into 250 ml of the cold juice, and boil for 1 minute until thick. Fold in the cherries and let them cool."},
-        {"instruction": "Whip the cream with the icing sugar until firm."},
-        {"instruction": "Sprinkle the three layers with the kirsch. Spread the cherries on the first layer and cover them with a quarter of the cream. Lay the second layer on top, spread another quarter of the cream, and close with the third layer."},
-        {"instruction": "Cover the top and sides with the rest of the cream. Press the chocolate shavings all over, decorate with the 12 cherries and chill before cutting.", "duration_seconds": 10800}
+        {
+          "instruction": "Heat the oven to 180 °C and line the bottom of a 26 cm springform tin. Beat the eggs with the 180 g of sugar for 10 minutes, until thick and pale."
+        },
+        {
+          "instruction": "Sift the flour, cocoa, 30 g of cornstarch and baking powder over the eggs and fold them in. Fold in the melted butter."
+        },
+        {
+          "instruction": "Bake until a skewer comes out clean. Cool completely, then cut the sponge into three layers.",
+          "duration_seconds": 1980
+        },
+        {
+          "instruction": "Drain the cherries and keep the juice. Set 12 cherries aside. Stir 30 g of cornstarch and 40 g of sugar into 250 ml of the cold juice, and boil for 1 minute until thick. Fold in the cherries and let them cool."
+        },
+        {
+          "instruction": "Whip the cream with the icing sugar until firm."
+        },
+        {
+          "instruction": "Sprinkle the three layers with the kirsch. Spread the cherries on the first layer and cover them with a quarter of the cream. Lay the second layer on top, spread another quarter of the cream, and close with the third layer."
+        },
+        {
+          "instruction": "Cover the top and sides with the rest of the cream. Press the chocolate shavings all over, decorate with the 12 cherries and chill before cutting.",
+          "duration_seconds": 10800
+        }
+      ]
+    },
+    {
+      "title": "Rinderrouladen, beef rolls with bacon and gherkins",
+      "wikipedia": "Rinderroulade",
+      "description": "Thin beef rolled around mustard, bacon, onion and gherkin, then braised until soft in a dark sauce. A Sunday dish, with potato dumplings or red cabbage.",
+      "servings": 4,
+      "prep_minutes": 35,
+      "cook_minutes": 115,
+      "total_minutes": 150,
+      "difficulty": "medium",
+      "course": "main",
+      "countries": [
+        "DE"
+      ],
+      "terms": [
+        {
+          "kind": "specialty",
+          "name": "Stew"
+        }
+      ],
+      "ingredients": [
+        {
+          "name": "beef topside slices",
+          "ingredient": "Beef",
+          "quantity": "4"
+        },
+        {
+          "name": "sharp mustard",
+          "ingredient": "Mustard",
+          "quantity": "3",
+          "unit": "tbsp"
+        },
+        {
+          "name": "smoked bacon",
+          "ingredient": "Bacon",
+          "quantity": "8",
+          "unit": "slice",
+          "note": "thin"
+        },
+        {
+          "name": "onions",
+          "ingredient": "Onion",
+          "quantity": "3"
+        },
+        {
+          "name": "pickled gherkins",
+          "ingredient": "Pickle",
+          "quantity": "4"
+        },
+        {
+          "name": "salt",
+          "ingredient": "Salt",
+          "quantity": "1",
+          "unit": "tsp"
+        },
+        {
+          "name": "black pepper",
+          "ingredient": "Black pepper",
+          "quantity": "0.5",
+          "unit": "tsp"
+        },
+        {
+          "name": "oil",
+          "ingredient": "Vegetable oil",
+          "quantity": "3",
+          "unit": "tbsp"
+        },
+        {
+          "name": "carrot",
+          "ingredient": "Carrot",
+          "quantity": "1"
+        },
+        {
+          "name": "celeriac",
+          "ingredient": "Celeriac",
+          "quantity": "100",
+          "unit": "g",
+          "note": "in small cubes"
+        },
+        {
+          "name": "tomato paste",
+          "ingredient": "Tomato paste",
+          "quantity": "1",
+          "unit": "tbsp"
+        },
+        {
+          "name": "red wine",
+          "ingredient": "Red wine",
+          "quantity": "200",
+          "unit": "ml"
+        },
+        {
+          "name": "beef stock",
+          "ingredient": "Beef stock",
+          "quantity": "500",
+          "unit": "ml"
+        },
+        {
+          "name": "bay leaf",
+          "ingredient": "Bay leaf",
+          "quantity": "1"
+        },
+        {
+          "name": "cornstarch",
+          "ingredient": "Cornstarch",
+          "quantity": "1",
+          "unit": "tbsp"
+        }
+      ],
+      "steps": [
+        {
+          "instruction": "Beat the beef slices flat, about 5 mm. Season with the salt and pepper and spread with the mustard."
+        },
+        {
+          "instruction": "Slice 2 of the onions thinly and chop the third. Lay 2 slices of bacon, some sliced onion and a gherkin on each piece of beef. Fold in the sides, roll up tightly and close with string or toothpicks."
+        },
+        {
+          "instruction": "Brown the rolls on all sides in the oil in a heavy pot, then lift them out.",
+          "duration_seconds": 600
+        },
+        {
+          "instruction": "Brown the chopped onion, carrot and celeriac in the pot. Stir in the tomato paste for 1 minute.",
+          "duration_seconds": 480
+        },
+        {
+          "instruction": "Pour in a third of the wine and boil it dry. Repeat twice, so that the sauce gets dark. Add the stock and bay leaf.",
+          "duration_seconds": 480
+        },
+        {
+          "instruction": "Return the rolls, cover and simmer over low heat until a fork goes in easily. Turn them once.",
+          "duration_seconds": 5100
+        },
+        {
+          "instruction": "Lift out the rolls and take off the string or toothpicks. Strain the sauce. Mix the cornstarch with 2 tablespoons of cold water, stir it in and boil for 1 minute."
+        },
+        {
+          "instruction": "Warm the rolls in the sauce and serve."
+        }
+      ],
+      "pictured": false
+    },
+    {
+      "title": "Königsberger Klopse, meatballs in caper sauce",
+      "wikipedia": "Königsberger Klopse",
+      "description": "Tender meatballs poached in broth, in a white sauce with capers, lemon and cream. The anchovies in the meat give depth, not a taste of fish.",
+      "servings": 4,
+      "prep_minutes": 35,
+      "cook_minutes": 45,
+      "total_minutes": 80,
+      "difficulty": "medium",
+      "course": "main",
+      "countries": [
+        "DE"
+      ],
+      "terms": [],
+      "ingredients": [
+        {
+          "name": "stale bread roll",
+          "ingredient": "Bread",
+          "quantity": "1"
+        },
+        {
+          "name": "milk",
+          "ingredient": "Milk",
+          "quantity": "100",
+          "unit": "ml"
+        },
+        {
+          "name": "ground veal",
+          "ingredient": "Ground veal",
+          "quantity": "300",
+          "unit": "g",
+          "note": "or ground beef"
+        },
+        {
+          "name": "ground pork",
+          "ingredient": "Ground pork",
+          "quantity": "300",
+          "unit": "g"
+        },
+        {
+          "name": "onion",
+          "ingredient": "Onion",
+          "quantity": "1"
+        },
+        {
+          "name": "anchovy fillets",
+          "ingredient": "Anchovy",
+          "quantity": "4"
+        },
+        {
+          "name": "egg",
+          "ingredient": "Egg",
+          "quantity": "1"
+        },
+        {
+          "name": "salt",
+          "ingredient": "Salt",
+          "quantity": "1",
+          "unit": "tsp"
+        },
+        {
+          "name": "white pepper",
+          "ingredient": "White pepper",
+          "quantity": "0.25",
+          "unit": "tsp"
+        },
+        {
+          "name": "beef stock",
+          "ingredient": "Beef stock",
+          "quantity": "1.2",
+          "unit": "l"
+        },
+        {
+          "name": "bay leaf",
+          "ingredient": "Bay leaf",
+          "quantity": "1"
+        },
+        {
+          "name": "allspice berries",
+          "ingredient": "Allspice",
+          "quantity": "3"
+        },
+        {
+          "name": "potatoes",
+          "ingredient": "Potato",
+          "quantity": "900",
+          "unit": "g",
+          "note": "peeled"
+        },
+        {
+          "name": "butter",
+          "ingredient": "Butter",
+          "quantity": "40",
+          "unit": "g",
+          "section": "For the sauce"
+        },
+        {
+          "name": "plain flour",
+          "ingredient": "Flour",
+          "quantity": "40",
+          "unit": "g",
+          "section": "For the sauce"
+        },
+        {
+          "name": "whipping cream",
+          "ingredient": "Cream",
+          "quantity": "150",
+          "unit": "ml",
+          "section": "For the sauce"
+        },
+        {
+          "name": "capers",
+          "ingredient": "Capers",
+          "quantity": "3",
+          "unit": "tbsp",
+          "note": "drained",
+          "section": "For the sauce"
+        },
+        {
+          "name": "lemon juice",
+          "ingredient": "Lemon",
+          "quantity": "2",
+          "unit": "tbsp",
+          "section": "For the sauce"
+        },
+        {
+          "name": "sugar",
+          "ingredient": "Sugar",
+          "quantity": "0.5",
+          "unit": "tsp",
+          "section": "For the sauce"
+        }
+      ],
+      "steps": [
+        {
+          "instruction": "Cut up the roll and soak it in the milk for 10 minutes. Squeeze it out.",
+          "duration_seconds": 600
+        },
+        {
+          "instruction": "Mix it with the veal, pork, onion, anchovies, egg, salt and pepper. Shape 12 balls with wet hands."
+        },
+        {
+          "instruction": "Boil the potatoes in salted water until tender.",
+          "duration_seconds": 1320
+        },
+        {
+          "instruction": "Bring the stock to a boil with the bay leaf and allspice. Lower the heat, add the meatballs and poach them just below a simmer until they read 71 °C in the center.",
+          "duration_seconds": 900
+        },
+        {
+          "instruction": "Lift them out, strain the stock and measure 600 ml."
+        },
+        {
+          "instruction": "Melt the butter, stir in the flour and cook for 2 minutes without coloring. Whisk in the measured stock and simmer until smooth.",
+          "duration_seconds": 480
+        },
+        {
+          "instruction": "Add the cream, capers, lemon juice and sugar. Taste: it should be gently sour."
+        },
+        {
+          "instruction": "Warm the meatballs in the sauce for 5 minutes and serve with the potatoes.",
+          "duration_seconds": 300
+        }
+      ]
+    },
+    {
+      "title": "Currywurst, sausage in curry ketchup",
+      "wikipedia": "Currywurst",
+      "description": "The snack of Berlin: a fried sausage cut in pieces, under a warm, sweet and sharp tomato sauce, dusted with curry powder. Eat it with a roll or fries.",
+      "servings": 4,
+      "prep_minutes": 10,
+      "cook_minutes": 25,
+      "total_minutes": 35,
+      "difficulty": "easy",
+      "course": "main",
+      "countries": [
+        "DE"
+      ],
+      "terms": [
+        {
+          "kind": "region",
+          "name": "Berlin",
+          "country": "DE"
+        }
+      ],
+      "ingredients": [
+        {
+          "name": "oil",
+          "ingredient": "Vegetable oil",
+          "quantity": "3",
+          "unit": "tbsp"
+        },
+        {
+          "name": "onion",
+          "ingredient": "Onion",
+          "quantity": "1"
+        },
+        {
+          "name": "curry powder",
+          "ingredient": "Curry powder",
+          "quantity": "2",
+          "unit": "tbsp",
+          "note": "mild, plus a little to serve"
+        },
+        {
+          "name": "tomato paste",
+          "ingredient": "Tomato paste",
+          "quantity": "1",
+          "unit": "tbsp"
+        },
+        {
+          "name": "ketchup",
+          "ingredient": "Ketchup",
+          "quantity": "250",
+          "unit": "g"
+        },
+        {
+          "name": "water",
+          "ingredient": "Water",
+          "quantity": "100",
+          "unit": "ml"
+        },
+        {
+          "name": "cider vinegar",
+          "ingredient": "Vinegar",
+          "quantity": "1",
+          "unit": "tbsp"
+        },
+        {
+          "name": "brown sugar",
+          "ingredient": "Sugar",
+          "quantity": "1",
+          "unit": "tsp"
+        },
+        {
+          "name": "hot paprika",
+          "ingredient": "Paprika",
+          "quantity": "0.5",
+          "unit": "tsp"
+        },
+        {
+          "name": "bratwurst sausages",
+          "ingredient": "Sausage",
+          "quantity": "4"
+        },
+        {
+          "name": "bread rolls",
+          "ingredient": "Bread",
+          "quantity": "4"
+        }
+      ],
+      "steps": [
+        {
+          "instruction": "Soften the onion in 2 tablespoons of the oil until pale gold.",
+          "duration_seconds": 420
+        },
+        {
+          "instruction": "Stir in the curry powder and tomato paste for 1 minute, until they smell strong."
+        },
+        {
+          "instruction": "Add the ketchup, water, vinegar, brown sugar and paprika. Simmer until thick and glossy.",
+          "duration_seconds": 600
+        },
+        {
+          "instruction": "Meanwhile score the sausages lightly and fry them in the rest of the oil over medium heat, turning often, until brown all over and 71 °C in the center.",
+          "duration_seconds": 840
+        },
+        {
+          "instruction": "Cut the sausages into thick slices and pour the hot sauce over them."
+        },
+        {
+          "instruction": "Dust with more curry powder and serve with the bread rolls."
+        }
+      ]
+    },
+    {
+      "title": "Maultaschen, Swabian filled pasta in broth",
+      "wikipedia": "Maultasche",
+      "description": "Large pasta pockets with pork, smoked bacon and spinach, served in clear broth with chives. The next day, slice the leftovers and fry them in butter with egg.",
+      "servings": 6,
+      "prep_minutes": 60,
+      "cook_minutes": 35,
+      "total_minutes": 125,
+      "difficulty": "hard",
+      "course": "main",
+      "countries": [
+        "DE"
+      ],
+      "terms": [
+        {
+          "kind": "region",
+          "name": "Swabia",
+          "country": "DE"
+        },
+        {
+          "kind": "specialty",
+          "name": "Dumpling"
+        }
+      ],
+      "ingredients": [
+        {
+          "name": "plain flour",
+          "ingredient": "Flour",
+          "quantity": "350",
+          "unit": "g"
+        },
+        {
+          "name": "eggs",
+          "ingredient": "Egg",
+          "quantity": "3"
+        },
+        {
+          "name": "oil",
+          "ingredient": "Vegetable oil",
+          "quantity": "1",
+          "unit": "tbsp"
+        },
+        {
+          "name": "salt",
+          "ingredient": "Salt",
+          "quantity": "2",
+          "unit": "tsp"
+        },
+        {
+          "name": "stale bread rolls",
+          "ingredient": "Bread",
+          "quantity": "2",
+          "section": "For the filling"
+        },
+        {
+          "name": "milk",
+          "ingredient": "Milk",
+          "quantity": "120",
+          "unit": "ml",
+          "note": "hot",
+          "section": "For the filling"
+        },
+        {
+          "name": "smoked bacon",
+          "ingredient": "Bacon",
+          "quantity": "100",
+          "unit": "g",
+          "note": "very finely chopped",
+          "section": "For the filling"
+        },
+        {
+          "name": "onion",
+          "ingredient": "Onion",
+          "quantity": "1",
+          "section": "For the filling"
+        },
+        {
+          "name": "spinach",
+          "ingredient": "Spinach",
+          "quantity": "300",
+          "unit": "g",
+          "note": "washed",
+          "section": "For the filling"
+        },
+        {
+          "name": "ground pork",
+          "ingredient": "Ground pork",
+          "quantity": "350",
+          "unit": "g",
+          "section": "For the filling"
+        },
+        {
+          "name": "egg",
+          "ingredient": "Egg",
+          "quantity": "1",
+          "section": "For the filling"
+        },
+        {
+          "name": "parsley",
+          "ingredient": "Parsley",
+          "quantity": "3",
+          "unit": "tbsp",
+          "note": "chopped",
+          "section": "For the filling"
+        },
+        {
+          "name": "ground nutmeg",
+          "ingredient": "Nutmeg",
+          "quantity": "0.5",
+          "unit": "tsp",
+          "section": "For the filling"
+        },
+        {
+          "name": "black pepper",
+          "ingredient": "Black pepper",
+          "quantity": "0.5",
+          "unit": "tsp",
+          "section": "For the filling"
+        },
+        {
+          "name": "beef stock",
+          "ingredient": "Beef stock",
+          "quantity": "2",
+          "unit": "l",
+          "section": "To cook and serve"
+        },
+        {
+          "name": "chives",
+          "ingredient": "Chives",
+          "quantity": "1",
+          "unit": "bunch",
+          "note": "sliced",
+          "section": "To cook and serve"
+        }
+      ],
+      "steps": [
+        {
+          "instruction": "Knead the flour, the 3 eggs, the oil, half of the salt and 2 to 3 tablespoons of water to a firm, smooth dough. Wrap it and let it rest.",
+          "duration_seconds": 1800
+        },
+        {
+          "instruction": "Pour the hot milk over the bread. Fry the bacon until the fat runs, add the onion and cook until soft.",
+          "duration_seconds": 480
+        },
+        {
+          "instruction": "Put the wet spinach in a hot pan until it wilts. Cool it, squeeze out all the water and chop it finely."
+        },
+        {
+          "instruction": "Mash the bread and mix it with the bacon, onion, spinach, pork, egg, parsley, nutmeg, pepper and the rest of the salt."
+        },
+        {
+          "instruction": "Roll the dough very thin into two long strips, about 15 cm wide. Spread the filling along the middle, fold the dough over it twice and press the end down with a little water."
+        },
+        {
+          "instruction": "Press the roll flat every 6 cm with the handle of a spoon, cut there and seal the edges well."
+        },
+        {
+          "instruction": "Heat the stock until it just simmers. Cook the pockets in two rounds, without hard boiling, until they float and read 71 °C in the center.",
+          "duration_seconds": 840
+        },
+        {
+          "instruction": "Serve in deep plates with the hot stock and the chives."
+        }
+      ]
+    },
+    {
+      "title": "Schweinshaxe, roast pork knuckle with crackling",
+      "wikipedia": "Schweinshaxe",
+      "description": "Pork knuckle roasted slowly over beer and onions, then blasted with heat until the skin cracks like glass. Dry skin is the secret, so never pour liquid over it.",
+      "servings": 4,
+      "prep_minutes": 20,
+      "cook_minutes": 190,
+      "total_minutes": 215,
+      "difficulty": "medium",
+      "course": "main",
+      "countries": [
+        "DE"
+      ],
+      "terms": [
+        {
+          "kind": "region",
+          "name": "Bavaria",
+          "country": "DE"
+        }
+      ],
+      "ingredients": [
+        {
+          "name": "fresh pork knuckles",
+          "ingredient": "Pork",
+          "quantity": "2"
+        },
+        {
+          "name": "salt",
+          "ingredient": "Salt",
+          "quantity": "1.5",
+          "unit": "tbsp"
+        },
+        {
+          "name": "caraway seeds",
+          "ingredient": "Caraway",
+          "quantity": "1",
+          "unit": "tbsp",
+          "note": "crushed"
+        },
+        {
+          "name": "black pepper",
+          "ingredient": "Black pepper",
+          "quantity": "1",
+          "unit": "tsp"
+        },
+        {
+          "name": "garlic",
+          "ingredient": "Garlic",
+          "quantity": "3",
+          "unit": "clove",
+          "note": "crushed"
+        },
+        {
+          "name": "onions",
+          "ingredient": "Onion",
+          "quantity": "2"
+        },
+        {
+          "name": "carrots",
+          "ingredient": "Carrot",
+          "quantity": "2"
+        },
+        {
+          "name": "dark beer",
+          "ingredient": "Beer",
+          "quantity": "500",
+          "unit": "ml"
+        },
+        {
+          "name": "beef stock",
+          "ingredient": "Beef stock",
+          "quantity": "300",
+          "unit": "ml"
+        },
+        {
+          "name": "cornstarch",
+          "ingredient": "Cornstarch",
+          "quantity": "1",
+          "unit": "tbsp"
+        }
+      ],
+      "steps": [
+        {
+          "instruction": "Heat the oven to 160 °C. Score the skin of the knuckles in narrow lines, without cutting into the meat. Dry it well with paper."
+        },
+        {
+          "instruction": "Rub the salt into the skin and cuts. Mix the caraway, pepper and garlic and rub this on the meat sides."
+        },
+        {
+          "instruction": "Put the onions, carrots, beer and stock in a roasting tin. Set the knuckles on a rack over it."
+        },
+        {
+          "instruction": "Roast until the meat is soft and comes away from the bone. Add water to the tin if it gets dry.",
+          "duration_seconds": 9300
+        },
+        {
+          "instruction": "Raise the heat to 230 °C and roast until the skin puffs up and crackles. Watch it, because it burns fast.",
+          "duration_seconds": 1500
+        },
+        {
+          "instruction": "Let the knuckles rest for 10 minutes without a cover.",
+          "duration_seconds": 600
+        },
+        {
+          "instruction": "Strain the liquid into a pan and skim off the fat. Mix the cornstarch with 2 tablespoons of cold water, stir it in and boil for 2 minutes. Serve the sauce beside the meat."
+        }
+      ]
+    },
+    {
+      "title": "Reibekuchen, crisp potato pancakes with apple sauce",
+      "wikipedia": "Reibekuchen",
+      "description": "Grated potatoes fried in thin cakes until the edges are lacy, with cold apple sauce. Christmas markets sell them by the thousand. Squeeze the potatoes hard: water is the enemy of crisp.",
+      "servings": 4,
+      "prep_minutes": 25,
+      "cook_minutes": 25,
+      "total_minutes": 50,
+      "difficulty": "easy",
+      "course": "side",
+      "countries": [
+        "DE"
+      ],
+      "terms": [
+        {
+          "kind": "region",
+          "name": "Rhineland",
+          "country": "DE"
+        },
+        {
+          "kind": "specialty",
+          "name": "Fritter"
+        }
+      ],
+      "ingredients": [
+        {
+          "name": "waxy potatoes",
+          "ingredient": "Potato",
+          "quantity": "1",
+          "unit": "kg"
+        },
+        {
+          "name": "onion",
+          "ingredient": "Onion",
+          "quantity": "1"
+        },
+        {
+          "name": "eggs",
+          "ingredient": "Egg",
+          "quantity": "2"
+        },
+        {
+          "name": "plain flour",
+          "ingredient": "Flour",
+          "quantity": "3",
+          "unit": "tbsp"
+        },
+        {
+          "name": "salt",
+          "ingredient": "Salt",
+          "quantity": "1.5",
+          "unit": "tsp"
+        },
+        {
+          "name": "ground nutmeg",
+          "ingredient": "Nutmeg",
+          "quantity": "0.25",
+          "unit": "tsp"
+        },
+        {
+          "name": "frying oil",
+          "ingredient": "Vegetable oil",
+          "quantity": "150",
+          "unit": "ml"
+        },
+        {
+          "name": "apple sauce",
+          "ingredient": "Apple",
+          "quantity": "400",
+          "unit": "g"
+        }
+      ],
+      "steps": [
+        {
+          "instruction": "Peel the potatoes and grate them finely with the onion."
+        },
+        {
+          "instruction": "Squeeze them hard in a cloth over a bowl. Let the juice stand for 5 minutes, pour it off and keep the white starch on the bottom.",
+          "duration_seconds": 300
+        },
+        {
+          "instruction": "Mix the potatoes and onion with this starch, the eggs, flour, salt and nutmeg."
+        },
+        {
+          "instruction": "Heat a layer of oil, 5 mm deep, in a wide pan until a shred of potato sizzles at once."
+        },
+        {
+          "instruction": "Drop in heaped tablespoons of the mixture and press them flat and thin. Fry until deep golden, about 4 minutes on each side. Add oil between the rounds.",
+          "duration_seconds": 480
+        },
+        {
+          "instruction": "Drain on paper and serve at once with the apple sauce."
+        }
+      ]
+    },
+    {
+      "title": "Laugenbrezeln, soft pretzels",
+      "wikipedia": "Pretzel",
+      "description": "Shiny brown pretzels with thin crisp arms and a soft belly, dotted with coarse salt. A hot bath with baking soda gives the color at home. Butter them while still warm.",
+      "servings": 8,
+      "prep_minutes": 35,
+      "cook_minutes": 18,
+      "total_minutes": 145,
+      "difficulty": "medium",
+      "course": "bread",
+      "countries": [
+        "DE",
+        "AT",
+        "CH"
+      ],
+      "terms": [
+        {
+          "kind": "region",
+          "name": "Bavaria",
+          "country": "DE"
+        },
+        {
+          "kind": "specialty",
+          "name": "Bread"
+        }
+      ],
+      "ingredients": [
+        {
+          "name": "strong white flour",
+          "ingredient": "Flour",
+          "quantity": "500",
+          "unit": "g"
+        },
+        {
+          "name": "instant yeast",
+          "ingredient": "Yeast",
+          "quantity": "7",
+          "unit": "g"
+        },
+        {
+          "name": "fine salt",
+          "ingredient": "Salt",
+          "quantity": "10",
+          "unit": "g"
+        },
+        {
+          "name": "sugar",
+          "ingredient": "Sugar",
+          "quantity": "1",
+          "unit": "tsp"
+        },
+        {
+          "name": "soft butter",
+          "ingredient": "Butter",
+          "quantity": "40",
+          "unit": "g"
+        },
+        {
+          "name": "lukewarm water",
+          "ingredient": "Water",
+          "quantity": "290",
+          "unit": "ml"
+        },
+        {
+          "name": "baking soda",
+          "ingredient": "Baking soda",
+          "quantity": "50",
+          "unit": "g"
+        },
+        {
+          "name": "coarse salt",
+          "ingredient": "Salt",
+          "quantity": "1",
+          "unit": "tbsp"
+        }
+      ],
+      "steps": [
+        {
+          "instruction": "Knead the flour, yeast, fine salt, sugar, butter and lukewarm water to a firm, smooth dough.",
+          "duration_seconds": 600
+        },
+        {
+          "instruction": "Cover and let it rise.",
+          "duration_seconds": 3600
+        },
+        {
+          "instruction": "Cut the dough into 8 pieces. Roll each to a strand of 55 cm, thick in the middle and thin at the ends. Cross the ends twice and press them on the thick part."
+        },
+        {
+          "instruction": "Lay the pretzels on a lined tray and leave them in the fridge without a cover, so that they get a skin.",
+          "duration_seconds": 1500
+        },
+        {
+          "instruction": "Heat the oven to 220 °C. Bring 1.5 liters of water to a boil in a wide steel pot, not aluminum. Add the baking soda a spoon at a time, because it foams up."
+        },
+        {
+          "instruction": "Dip each pretzel in the simmering water for 30 seconds, lift it out with a skimmer and let it drain. Keep the water away from your eyes and hands."
+        },
+        {
+          "instruction": "Put them back on the tray, cut a slit in the thick part and sprinkle with the coarse salt."
+        },
+        {
+          "instruction": "Bake until chestnut brown.",
+          "duration_seconds": 1020
+        }
+      ],
+      "pictured": false
+    },
+    {
+      "title": "Linsen mit Spätzle, sour lentils with noodles and sausages",
+      "wikipedia": "Linsen mit Spätzle",
+      "description": "Brown lentils in a dark, vinegary sauce over soft egg noodles, with smoked sausages. The vinegar makes the dish, so have the bottle on the table.",
+      "servings": 4,
+      "prep_minutes": 20,
+      "cook_minutes": 60,
+      "total_minutes": 80,
+      "difficulty": "easy",
+      "course": "main",
+      "countries": [
+        "DE"
+      ],
+      "terms": [
+        {
+          "kind": "region",
+          "name": "Swabia",
+          "country": "DE"
+        },
+        {
+          "kind": "specialty",
+          "name": "Stew"
+        }
+      ],
+      "ingredients": [
+        {
+          "name": "smoked bacon",
+          "ingredient": "Bacon",
+          "quantity": "100",
+          "unit": "g",
+          "note": "in small cubes"
+        },
+        {
+          "name": "butter",
+          "ingredient": "Butter",
+          "quantity": "30",
+          "unit": "g"
+        },
+        {
+          "name": "onion",
+          "ingredient": "Onion",
+          "quantity": "1"
+        },
+        {
+          "name": "carrots",
+          "ingredient": "Carrot",
+          "quantity": "2"
+        },
+        {
+          "name": "celeriac",
+          "ingredient": "Celeriac",
+          "quantity": "100",
+          "unit": "g",
+          "note": "in small cubes"
+        },
+        {
+          "name": "plain flour",
+          "ingredient": "Flour",
+          "quantity": "2",
+          "unit": "tbsp"
+        },
+        {
+          "name": "tomato paste",
+          "ingredient": "Tomato paste",
+          "quantity": "1",
+          "unit": "tbsp"
+        },
+        {
+          "name": "beef stock",
+          "ingredient": "Beef stock",
+          "quantity": "1.2",
+          "unit": "l"
+        },
+        {
+          "name": "brown lentils",
+          "ingredient": "Lentils",
+          "quantity": "300",
+          "unit": "g",
+          "note": "rinsed"
+        },
+        {
+          "name": "bay leaf",
+          "ingredient": "Bay leaf",
+          "quantity": "1"
+        },
+        {
+          "name": "wiener sausages",
+          "ingredient": "Sausage",
+          "quantity": "8"
+        },
+        {
+          "name": "fresh spaetzle",
+          "ingredient": "Spaetzle",
+          "quantity": "600",
+          "unit": "g",
+          "note": "or 350 g dried egg noodles"
+        },
+        {
+          "name": "red wine vinegar",
+          "ingredient": "Vinegar",
+          "quantity": "3",
+          "unit": "tbsp"
+        },
+        {
+          "name": "salt",
+          "ingredient": "Salt",
+          "quantity": "1",
+          "unit": "tsp"
+        },
+        {
+          "name": "black pepper",
+          "ingredient": "Black pepper",
+          "quantity": "0.5",
+          "unit": "tsp"
+        }
+      ],
+      "steps": [
+        {
+          "instruction": "Fry the bacon in the butter until the fat runs. Add the onion, carrots and celeriac and cook until they start to brown.",
+          "duration_seconds": 600
+        },
+        {
+          "instruction": "Stir in the flour and let it turn light brown, then add the tomato paste.",
+          "duration_seconds": 180
+        },
+        {
+          "instruction": "Pour in the stock while you stir. Add the lentils and bay leaf, bring to a boil, then simmer, half covered, until soft but whole. Add water if they get dry.",
+          "duration_seconds": 2400
+        },
+        {
+          "instruction": "Heat the wiener sausages in hot water that does not boil until they read 71 °C in the center.",
+          "duration_seconds": 600
+        },
+        {
+          "instruction": "Boil the spaetzle in salted water, following the packet, and drain."
+        },
+        {
+          "instruction": "Stir the vinegar, salt and pepper into the lentils and take out the bay leaf. They should taste clearly sour."
+        },
+        {
+          "instruction": "Serve the lentils over the spaetzle with the sausages on top."
+        }
+      ]
+    },
+    {
+      "title": "Zwiebelkuchen, onion tart with bacon and caraway",
+      "wikipedia": "Zwiebelkuchen",
+      "description": "A deep tart of yeast dough with soft onions, bacon and sour cream, baked in autumn and eaten warm with young wine. Cook the onions slowly, without browning.",
+      "servings": 8,
+      "prep_minutes": 35,
+      "cook_minutes": 70,
+      "total_minutes": 170,
+      "difficulty": "medium",
+      "course": "main",
+      "countries": [
+        "DE"
+      ],
+      "terms": [
+        {
+          "kind": "specialty",
+          "name": "Pie"
+        }
+      ],
+      "ingredients": [
+        {
+          "name": "plain flour",
+          "ingredient": "Flour",
+          "quantity": "300",
+          "unit": "g"
+        },
+        {
+          "name": "instant yeast",
+          "ingredient": "Yeast",
+          "quantity": "5",
+          "unit": "g"
+        },
+        {
+          "name": "salt",
+          "ingredient": "Salt",
+          "quantity": "1.5",
+          "unit": "tsp"
+        },
+        {
+          "name": "lukewarm milk",
+          "ingredient": "Milk",
+          "quantity": "170",
+          "unit": "ml"
+        },
+        {
+          "name": "soft butter",
+          "ingredient": "Butter",
+          "quantity": "70",
+          "unit": "g"
+        },
+        {
+          "name": "onions",
+          "ingredient": "Onion",
+          "quantity": "1.2",
+          "unit": "kg",
+          "note": "in thin half rings"
+        },
+        {
+          "name": "smoked bacon",
+          "ingredient": "Bacon",
+          "quantity": "150",
+          "unit": "g",
+          "note": "in small cubes"
+        },
+        {
+          "name": "sour cream",
+          "ingredient": "Sour cream",
+          "quantity": "250",
+          "unit": "g"
+        },
+        {
+          "name": "eggs",
+          "ingredient": "Egg",
+          "quantity": "3"
+        },
+        {
+          "name": "caraway seeds",
+          "ingredient": "Caraway",
+          "quantity": "1.5",
+          "unit": "tsp"
+        },
+        {
+          "name": "black pepper",
+          "ingredient": "Black pepper",
+          "quantity": "0.25",
+          "unit": "tsp"
+        }
+      ],
+      "steps": [
+        {
+          "instruction": "Knead the flour, yeast, 0.5 teaspoon of the salt, the milk and 40 g of the butter to a soft dough. Cover and let it rise.",
+          "duration_seconds": 3600
+        },
+        {
+          "instruction": "Meanwhile fry the bacon in the rest of the butter until the fat runs. Add the onions and cook over low heat, stirring often, until soft and pale. Let them cool.",
+          "duration_seconds": 1800
+        },
+        {
+          "instruction": "Heat the oven to 200 °C. Roll out the dough and line a buttered 28 cm springform tin, with an edge of 4 cm."
+        },
+        {
+          "instruction": "Whisk the sour cream with the eggs, pepper and the rest of the salt. Mix in the onions and bacon."
+        },
+        {
+          "instruction": "Fill the dough and sprinkle with the caraway."
+        },
+        {
+          "instruction": "Bake low in the oven until the filling is set and golden.",
+          "duration_seconds": 2400
+        },
+        {
+          "instruction": "Let it stand for 15 minutes, then cut it and serve warm.",
+          "duration_seconds": 900
+        }
+      ]
+    },
+    {
+      "title": "Bienenstich, almond and honey cake with custard",
+      "wikipedia": "Bienenstich",
+      "description": "Soft yeast cake under a crackling layer of honeyed almonds, filled with vanilla cream. The name means bee sting. Cut the top into slices before you lay it on the cream.",
+      "servings": 12,
+      "prep_minutes": 50,
+      "cook_minutes": 45,
+      "total_minutes": 300,
+      "difficulty": "medium",
+      "course": "dessert",
+      "countries": [
+        "DE"
+      ],
+      "terms": [
+        {
+          "kind": "specialty",
+          "name": "Dessert"
+        }
+      ],
+      "ingredients": [
+        {
+          "name": "plain flour",
+          "ingredient": "Flour",
+          "quantity": "300",
+          "unit": "g"
+        },
+        {
+          "name": "instant yeast",
+          "ingredient": "Yeast",
+          "quantity": "6",
+          "unit": "g"
+        },
+        {
+          "name": "sugar",
+          "ingredient": "Sugar",
+          "quantity": "40",
+          "unit": "g"
+        },
+        {
+          "name": "salt",
+          "ingredient": "Salt",
+          "quantity": "0.25",
+          "unit": "tsp"
+        },
+        {
+          "name": "lukewarm milk",
+          "ingredient": "Milk",
+          "quantity": "130",
+          "unit": "ml"
+        },
+        {
+          "name": "egg",
+          "ingredient": "Egg",
+          "quantity": "1"
+        },
+        {
+          "name": "soft butter",
+          "ingredient": "Butter",
+          "quantity": "50",
+          "unit": "g"
+        },
+        {
+          "name": "butter",
+          "ingredient": "Butter",
+          "quantity": "70",
+          "unit": "g",
+          "section": "For the almond top"
+        },
+        {
+          "name": "sugar",
+          "ingredient": "Sugar",
+          "quantity": "60",
+          "unit": "g",
+          "section": "For the almond top"
+        },
+        {
+          "name": "honey",
+          "ingredient": "Honey",
+          "quantity": "2",
+          "unit": "tbsp",
+          "section": "For the almond top"
+        },
+        {
+          "name": "whipping cream",
+          "ingredient": "Cream",
+          "quantity": "2",
+          "unit": "tbsp",
+          "section": "For the almond top"
+        },
+        {
+          "name": "flaked almonds",
+          "ingredient": "Almond",
+          "quantity": "130",
+          "unit": "g",
+          "section": "For the almond top"
+        },
+        {
+          "name": "milk",
+          "ingredient": "Milk",
+          "quantity": "400",
+          "unit": "ml",
+          "section": "For the filling"
+        },
+        {
+          "name": "egg yolks",
+          "ingredient": "Egg",
+          "quantity": "3",
+          "section": "For the filling"
+        },
+        {
+          "name": "sugar",
+          "ingredient": "Sugar",
+          "quantity": "70",
+          "unit": "g",
+          "section": "For the filling"
+        },
+        {
+          "name": "cornstarch",
+          "ingredient": "Cornstarch",
+          "quantity": "45",
+          "unit": "g",
+          "section": "For the filling"
+        },
+        {
+          "name": "vanilla extract",
+          "ingredient": "Vanilla",
+          "quantity": "2",
+          "unit": "tsp",
+          "section": "For the filling"
+        },
+        {
+          "name": "cold whipping cream",
+          "ingredient": "Cream",
+          "quantity": "200",
+          "unit": "ml",
+          "section": "For the filling"
+        }
+      ],
+      "steps": [
+        {
+          "instruction": "Knead the flour, yeast, sugar, salt, milk, egg and soft butter to a smooth dough. Cover and let it double in size.",
+          "duration_seconds": 4200
+        },
+        {
+          "instruction": "For the top, melt the butter with the sugar, honey and 2 tablespoons of cream. Boil for 1 minute, stir in the almonds and let it cool until lukewarm."
+        },
+        {
+          "instruction": "Press the dough into a buttered 26 cm springform tin. Spread the almonds over it and let it rise again.",
+          "duration_seconds": 1500
+        },
+        {
+          "instruction": "Bake at 180 °C until the top is golden brown. Cool completely in the tin on a rack.",
+          "duration_seconds": 1620
+        },
+        {
+          "instruction": "For the filling, whisk the egg yolks with the sugar, cornstarch, vanilla and a little of the milk. Boil the rest of the milk, pour it in while you whisk, return to the pan and boil for 1 minute, until very thick."
+        },
+        {
+          "instruction": "Press cling film on the custard and chill until cold. Whip the cold cream to firm peaks. Beat the custard smooth and fold in the cream.",
+          "duration_seconds": 5400
+        },
+        {
+          "instruction": "Cut the cake in two layers. Cut the almond layer into 12 slices. Spread the filling on the bottom and put the slices on top."
+        },
+        {
+          "instruction": "Chill for 1 hour before serving. Keep it in the fridge and eat it within 2 days.",
+          "duration_seconds": 3600
+        }
       ]
     }
   ]

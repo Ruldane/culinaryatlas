@@ -13,6 +13,7 @@ _COLUMNS: dict[Fact, str] = {
     "servings": "servings",
     "time": "total_minutes",
     "difficulty": "difficulty",
+    "course": "course",
 }
 
 

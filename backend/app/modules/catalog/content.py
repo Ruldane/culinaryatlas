@@ -26,8 +26,20 @@ Unit = Literal[
     "can",
 ]
 Difficulty = Literal["easy", "medium", "hard"]
+# What kind of dish it is. "main" is a dish that makes the meal.
+Course = Literal[
+    "breakfast",
+    "starter",
+    "soup",
+    "main",
+    "side",
+    "bread",
+    "dessert",
+    "sauce",
+    "drink",
+]
 # What an AI may estimate when a recipe does not say it.
-Fact = Literal["servings", "time", "difficulty"]
+Fact = Literal["servings", "time", "difficulty", "course"]
 
 
 def _text(maximum: int) -> StringConstraints:
@@ -133,6 +145,7 @@ class RecipeContent(_Part):
     cook_minutes: Minutes | None = None
     total_minutes: Minutes | None = None
     difficulty: Difficulty | None = None
+    course: Course | None = None
     countries: Annotated[
         list[Annotated[str, StringConstraints(pattern=r"^[A-Z]{2}$")]], Field(max_length=10)
     ] = []

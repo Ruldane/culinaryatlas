@@ -39,7 +39,7 @@ Every send checks again that the follower still follows, that the recipient stil
 | countries | ISO code, name, continent; filled by the migrations |
 | terms | kind (cuisine, region, specialty), slug, name, country_code; one table, because the three are searched and linked in the same way |
 | recipes | id, owner_id nullable for licensed source, unique slug that never changes, published_version_id, published_at, retracted_at |
-| recipe_versions | recipe_id, revision, title, description, language, origin; servings, prep/cook/total minutes and difficulty are null when unknown, until an AI estimates them: `estimated` then names servings, time or difficulty; parent_version_id is the version that this one adapts |
+| recipe_versions | recipe_id, revision, title, description, language, origin; servings, prep/cook/total minutes, difficulty and course (the kind of dish) are null when unknown, until an AI estimates them: `estimated` then names servings, time, difficulty or course; parent_version_id is the version that this one adapts |
 | recipe_sources | version_id, title, url, attribution, license, license_url, revision, retrieved_at, changes; required for an import, refused otherwise |
 | ingredients | slug, common name; allergens are read from `app/modules/catalog/foods.txt` |
 | recipe_ingredients | version_id, position, section, ingredient_id, quantity and quantity_max (decimals), unit, name, note, text; without a quantity only the text is shown |

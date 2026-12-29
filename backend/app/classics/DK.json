@@ -8,6 +8,7 @@
       "description": "Thick slices of pork belly roasted until crackling crisp, with boiled potatoes and a white sauce full of parsley. Danes voted it their national dish in 2014.",
       "servings": 4, "prep_minutes": 15, "cook_minutes": 45, "total_minutes": 60,
       "difficulty": "easy",
+      "course": "main",
       "countries": ["DK"],
       "terms": [],
       "ingredients": [
@@ -36,6 +37,7 @@
       "description": "Oval meatballs of pork and veal, soft inside and brown from butter. Sparkling water keeps the mixture light. Eat them hot with potatoes, or cold on rye bread.",
       "servings": 4, "prep_minutes": 20, "cook_minutes": 25, "total_minutes": 75,
       "difficulty": "easy",
+      "course": "main",
       "countries": ["DK"],
       "terms": [],
       "ingredients": [
@@ -66,6 +68,7 @@
       "description": "An open sandwich on buttered rye bread, piled with egg, cold shrimp, mayonnaise and dill. It is eaten with a knife and fork. Butter the bread to the edge, so that it stays dry.",
       "servings": 4, "prep_minutes": 20, "cook_minutes": 9, "total_minutes": 30,
       "difficulty": "easy",
+      "course": "starter",
       "countries": ["DK"],
       "terms": [],
       "ingredients": [
@@ -93,6 +96,7 @@
       "description": "Little pancake balls baked in a pan with round hollows and eaten in December with jam and icing sugar. Turn them early, by a quarter at a time, to get a full ball.",
       "servings": 5, "prep_minutes": 20, "cook_minutes": 25, "total_minutes": 45,
       "difficulty": "medium",
+      "course": "dessert",
       "countries": ["DK"],
       "terms": [{"kind": "specialty", "name": "Dessert"}],
       "ingredients": [

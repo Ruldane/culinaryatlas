@@ -8,6 +8,7 @@
       "description": "A summer bake with a savory beef and onion base, chicken, egg and olives under a sweet basil and corn purée. Sugar on top gives the brown crust that everybody wants.",
       "servings": 6, "prep_minutes": 45, "cook_minutes": 95, "total_minutes": 140,
       "difficulty": "medium",
+      "course": "main",
       "countries": ["CL", "AR", "BO", "PE"],
       "terms": [{"kind": "specialty", "name": "Pie"}],
       "ingredients": [
@@ -49,6 +50,7 @@
       "description": "The fisherman's soup that Pablo Neruda put into a poem: firm white fish, potatoes and tomato in a wine broth with a little cream. Put the fish in last, because it cooks in minutes.",
       "servings": 4, "prep_minutes": 30, "cook_minutes": 50, "total_minutes": 80,
       "difficulty": "easy",
+      "course": "soup",
       "countries": ["CL"],
       "terms": [{"kind": "specialty", "name": "Soup"}],
       "ingredients": [
@@ -85,6 +87,7 @@
       "description": "A thick summer stew of cranberry beans, sweet squash and corn with plenty of basil and no meat. Half of the corn is blended, which makes the sauce creamy.",
       "servings": 6, "prep_minutes": 30, "cook_minutes": 95, "total_minutes": 610,
       "difficulty": "easy",
+      "course": "side",
       "countries": ["CL"],
       "terms": [{"kind": "specialty", "name": "Stew"}],
       "ingredients": [
@@ -116,6 +119,7 @@
       "description": "Half drink, half dessert: dried peaches in cold cinnamon syrup over chewy wheat, sold from carts all summer. Drink the syrup first and eat the rest with a spoon.",
       "servings": 6, "prep_minutes": 15, "cook_minutes": 60, "total_minutes": 740,
       "difficulty": "easy",
+      "course": "dessert",
       "countries": ["CL"],
       "terms": [{"kind": "specialty", "name": "Dessert"}],
       "ingredients": [

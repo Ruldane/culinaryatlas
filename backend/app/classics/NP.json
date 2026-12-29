@@ -11,6 +11,7 @@
       "cook_minutes": 50,
       "total_minutes": 75,
       "difficulty": "easy",
+      "course": "main",
       "countries": ["NP", "IN", "BD"],
       "terms": [],
       "ingredients": [
@@ -56,6 +57,7 @@
       "cook_minutes": 30,
       "total_minutes": 125,
       "difficulty": "medium",
+      "course": "main",
       "countries": ["NP", "BT", "IN", "CN"],
       "terms": [{"kind": "specialty", "name": "Dumpling"}],
       "ingredients": [
@@ -100,6 +102,7 @@
       "cook_minutes": 30,
       "total_minutes": 355,
       "difficulty": "medium",
+      "course": "dessert",
       "countries": ["NP", "IN"],
       "terms": [{"kind": "specialty", "name": "Bread"}, {"kind": "specialty", "name": "Fritter"}],
       "ingredients": [

@@ -15,6 +15,7 @@
       "cook_minutes": 110,
       "total_minutes": 140,
       "difficulty": "medium",
+      "course": "main",
       "countries": ["TZ", "KE", "KM", "YT"],
       "terms": [{"kind": "region", "name": "Zanzibar", "country": "TZ"}, {"kind": "specialty", "name": "Rice"}],
       "ingredients": [

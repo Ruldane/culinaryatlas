@@ -11,6 +11,7 @@
       "cook_minutes": 18,
       "total_minutes": 60,
       "difficulty": "easy",
+      "course": "side",
       "countries": ["MH"],
       "terms": [{"kind": "specialty", "name": "Rice"}],
       "ingredients": [
@@ -37,6 +38,7 @@
       "cook_minutes": 20,
       "total_minutes": 40,
       "difficulty": "easy",
+      "course": "main",
       "countries": ["MH"],
       "terms": [],
       "ingredients": [

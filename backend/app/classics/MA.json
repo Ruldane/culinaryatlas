@@ -11,31 +11,130 @@
       "cook_minutes": 75,
       "total_minutes": 100,
       "difficulty": "medium",
-      "countries": ["MA"],
-      "terms": [{"kind": "specialty", "name": "Stew"}],
+      "course": "main",
+      "countries": [
+        "MA"
+      ],
+      "terms": [
+        {
+          "kind": "specialty",
+          "name": "Stew"
+        }
+      ],
       "ingredients": [
-        {"name": "chicken legs", "ingredient": "Chicken", "quantity": "1.4", "unit": "kg", "note": "bone in, cut at the joint"},
-        {"name": "onions", "ingredient": "Onion", "quantity": "3", "note": "grated or finely sliced"},
-        {"name": "garlic", "ingredient": "Garlic", "quantity": "4", "unit": "clove", "note": "crushed"},
-        {"name": "olive oil", "ingredient": "Olive oil", "quantity": "4", "unit": "tbsp"},
-        {"name": "ground ginger", "ingredient": "Ginger", "quantity": "1.5", "unit": "tsp"},
-        {"name": "ground turmeric", "ingredient": "Turmeric", "quantity": "1", "unit": "tsp"},
-        {"name": "ground black pepper", "ingredient": "Black pepper", "quantity": "0.5", "unit": "tsp"},
-        {"name": "salt", "ingredient": "Salt", "quantity": "1", "unit": "tsp"},
-        {"name": "saffron threads", "ingredient": "Saffron", "quantity": "0.25", "unit": "tsp"},
-        {"name": "fresh coriander", "ingredient": "Coriander", "quantity": "0.5", "unit": "bunch", "note": "chopped"},
-        {"name": "parsley", "ingredient": "Parsley", "quantity": "0.5", "unit": "bunch", "note": "chopped"},
-        {"name": "water", "ingredient": "Water", "quantity": "350", "unit": "ml"},
-        {"name": "preserved lemons", "ingredient": "Preserved lemon", "quantity": "2", "note": "store-bought"},
-        {"name": "green or purple olives", "ingredient": "Olives", "quantity": "150", "unit": "g", "note": "rinsed"}
+        {
+          "name": "chicken legs",
+          "ingredient": "Chicken",
+          "quantity": "1.4",
+          "unit": "kg",
+          "note": "bone in, cut at the joint"
+        },
+        {
+          "name": "onions",
+          "ingredient": "Onion",
+          "quantity": "3",
+          "note": "grated or finely sliced"
+        },
+        {
+          "name": "garlic",
+          "ingredient": "Garlic",
+          "quantity": "4",
+          "unit": "clove",
+          "note": "crushed"
+        },
+        {
+          "name": "olive oil",
+          "ingredient": "Olive oil",
+          "quantity": "4",
+          "unit": "tbsp"
+        },
+        {
+          "name": "ground ginger",
+          "ingredient": "Ginger",
+          "quantity": "1.5",
+          "unit": "tsp"
+        },
+        {
+          "name": "ground turmeric",
+          "ingredient": "Turmeric",
+          "quantity": "1",
+          "unit": "tsp"
+        },
+        {
+          "name": "ground black pepper",
+          "ingredient": "Black pepper",
+          "quantity": "0.5",
+          "unit": "tsp"
+        },
+        {
+          "name": "salt",
+          "ingredient": "Salt",
+          "quantity": "1",
+          "unit": "tsp"
+        },
+        {
+          "name": "saffron threads",
+          "ingredient": "Saffron",
+          "quantity": "0.25",
+          "unit": "tsp"
+        },
+        {
+          "name": "fresh coriander",
+          "ingredient": "Coriander",
+          "quantity": "0.5",
+          "unit": "bunch",
+          "note": "chopped"
+        },
+        {
+          "name": "parsley",
+          "ingredient": "Parsley",
+          "quantity": "0.5",
+          "unit": "bunch",
+          "note": "chopped"
+        },
+        {
+          "name": "water",
+          "ingredient": "Water",
+          "quantity": "350",
+          "unit": "ml"
+        },
+        {
+          "name": "preserved lemons",
+          "ingredient": "Preserved lemon",
+          "quantity": "2",
+          "note": "store-bought"
+        },
+        {
+          "name": "green or purple olives",
+          "ingredient": "Olives",
+          "quantity": "150",
+          "unit": "g",
+          "note": "rinsed"
+        }
       ],
       "steps": [
-        {"instruction": "Mix the garlic, ginger, turmeric, pepper, salt and half of the olive oil. Rub this over the chicken."},
-        {"instruction": "Heat the rest of the oil in a tagine or a heavy pot. Turn the chicken in it for 8 minutes over medium heat, until it is golden.", "duration_seconds": 480},
-        {"instruction": "Add the onions, saffron, coriander, parsley and water. Bring to a simmer, cover and cook gently. Turn the chicken once.", "duration_seconds": 2700},
-        {"instruction": "Cut the preserved lemons into quarters. Scrape out the pulp and slice the peel."},
-        {"instruction": "Lift out the chicken when it is tender and reads 74 °C in the center. Boil the sauce uncovered until the onions melt and it coats a spoon.", "duration_seconds": 600},
-        {"instruction": "Return the chicken with the lemon peel and the olives, and simmer for 5 minutes. Taste before you add any salt.", "duration_seconds": 300}
+        {
+          "instruction": "Mix the garlic, ginger, turmeric, pepper, salt and half of the olive oil. Rub this over the chicken."
+        },
+        {
+          "instruction": "Heat the rest of the oil in a tagine or a heavy pot. Turn the chicken in it for 8 minutes over medium heat, until it is golden.",
+          "duration_seconds": 480
+        },
+        {
+          "instruction": "Add the onions, saffron, coriander, parsley and water. Bring to a simmer, cover and cook gently. Turn the chicken once.",
+          "duration_seconds": 2700
+        },
+        {
+          "instruction": "Cut the preserved lemons into quarters. Scrape out the pulp and slice the peel."
+        },
+        {
+          "instruction": "Lift out the chicken when it is tender and reads 74 °C in the center. Boil the sauce uncovered until the onions melt and it coats a spoon.",
+          "duration_seconds": 600
+        },
+        {
+          "instruction": "Return the chicken with the lemon peel and the olives, and simmer for 5 minutes. Taste before you add any salt.",
+          "duration_seconds": 300
+        }
       ]
     },
     {
@@ -47,36 +146,158 @@
       "cook_minutes": 65,
       "total_minutes": 90,
       "difficulty": "easy",
-      "countries": ["MA", "DZ"],
-      "terms": [{"kind": "specialty", "name": "Soup"}],
+      "course": "soup",
+      "countries": [
+        "MA",
+        "DZ"
+      ],
+      "terms": [
+        {
+          "kind": "specialty",
+          "name": "Soup"
+        }
+      ],
       "ingredients": [
-        {"name": "olive oil", "ingredient": "Olive oil", "quantity": "3", "unit": "tbsp"},
-        {"name": "onion", "ingredient": "Onion", "quantity": "1", "note": "finely chopped"},
-        {"name": "celery stalks", "ingredient": "Celery", "quantity": "3", "note": "with their leaves, finely chopped"},
-        {"name": "fresh coriander", "ingredient": "Coriander", "quantity": "1", "unit": "bunch", "note": "finely chopped"},
-        {"name": "parsley", "ingredient": "Parsley", "quantity": "0.5", "unit": "bunch", "note": "finely chopped"},
-        {"name": "ground ginger", "ingredient": "Ginger", "quantity": "1", "unit": "tsp"},
-        {"name": "ground turmeric", "ingredient": "Turmeric", "quantity": "1", "unit": "tsp"},
-        {"name": "ground cinnamon", "ingredient": "Cinnamon", "quantity": "0.5", "unit": "tsp"},
-        {"name": "ground black pepper", "ingredient": "Black pepper", "quantity": "0.5", "unit": "tsp"},
-        {"name": "salt", "ingredient": "Salt", "quantity": "2", "unit": "tsp"},
-        {"name": "brown lentils", "ingredient": "Lentils", "quantity": "120", "unit": "g", "note": "rinsed"},
-        {"name": "tomato purée", "ingredient": "Tomato", "quantity": "500", "unit": "g"},
-        {"name": "tomato paste", "ingredient": "Tomato paste", "quantity": "2", "unit": "tbsp"},
-        {"name": "water", "ingredient": "Water", "quantity": "2", "unit": "l"},
-        {"name": "cooked chickpeas", "ingredient": "Chickpeas", "quantity": "240", "unit": "g", "note": "drained weight, from a can"},
-        {"name": "thin vermicelli", "ingredient": "Pasta", "quantity": "50", "unit": "g", "note": "broken"},
-        {"name": "wheat flour", "ingredient": "Flour", "quantity": "50", "unit": "g"},
-        {"name": "lemon", "ingredient": "Lemon", "quantity": "1", "note": "in wedges"}
+        {
+          "name": "olive oil",
+          "ingredient": "Olive oil",
+          "quantity": "3",
+          "unit": "tbsp"
+        },
+        {
+          "name": "onion",
+          "ingredient": "Onion",
+          "quantity": "1",
+          "note": "finely chopped"
+        },
+        {
+          "name": "celery stalks",
+          "ingredient": "Celery",
+          "quantity": "3",
+          "note": "with their leaves, finely chopped"
+        },
+        {
+          "name": "fresh coriander",
+          "ingredient": "Coriander",
+          "quantity": "1",
+          "unit": "bunch",
+          "note": "finely chopped"
+        },
+        {
+          "name": "parsley",
+          "ingredient": "Parsley",
+          "quantity": "0.5",
+          "unit": "bunch",
+          "note": "finely chopped"
+        },
+        {
+          "name": "ground ginger",
+          "ingredient": "Ginger",
+          "quantity": "1",
+          "unit": "tsp"
+        },
+        {
+          "name": "ground turmeric",
+          "ingredient": "Turmeric",
+          "quantity": "1",
+          "unit": "tsp"
+        },
+        {
+          "name": "ground cinnamon",
+          "ingredient": "Cinnamon",
+          "quantity": "0.5",
+          "unit": "tsp"
+        },
+        {
+          "name": "ground black pepper",
+          "ingredient": "Black pepper",
+          "quantity": "0.5",
+          "unit": "tsp"
+        },
+        {
+          "name": "salt",
+          "ingredient": "Salt",
+          "quantity": "2",
+          "unit": "tsp"
+        },
+        {
+          "name": "brown lentils",
+          "ingredient": "Lentils",
+          "quantity": "120",
+          "unit": "g",
+          "note": "rinsed"
+        },
+        {
+          "name": "tomato purée",
+          "ingredient": "Tomato",
+          "quantity": "500",
+          "unit": "g"
+        },
+        {
+          "name": "tomato paste",
+          "ingredient": "Tomato paste",
+          "quantity": "2",
+          "unit": "tbsp"
+        },
+        {
+          "name": "water",
+          "ingredient": "Water",
+          "quantity": "2",
+          "unit": "l"
+        },
+        {
+          "name": "cooked chickpeas",
+          "ingredient": "Chickpeas",
+          "quantity": "240",
+          "unit": "g",
+          "note": "drained weight, from a can"
+        },
+        {
+          "name": "thin vermicelli",
+          "ingredient": "Pasta",
+          "quantity": "50",
+          "unit": "g",
+          "note": "broken"
+        },
+        {
+          "name": "wheat flour",
+          "ingredient": "Flour",
+          "quantity": "50",
+          "unit": "g"
+        },
+        {
+          "name": "lemon",
+          "ingredient": "Lemon",
+          "quantity": "1",
+          "note": "in wedges"
+        }
       ],
       "steps": [
-        {"instruction": "Warm the olive oil in a large pot. Cook the onion, celery, parsley and half of the coriander until soft.", "duration_seconds": 480},
-        {"instruction": "Stir in the ginger, turmeric, cinnamon, pepper and salt for 1 minute. Add the lentils, tomato purée, tomato paste and 1.7 l of the water."},
-        {"instruction": "Bring to a boil, cover and simmer until the lentils are soft.", "duration_seconds": 2100},
-        {"instruction": "Whisk the flour with the other 300 ml of water until there is no lump left."},
-        {"instruction": "Add the chickpeas to the pot. Pour in the flour mixture in a thin stream while you stir, and simmer until the soup is velvety. Keep stirring, because it catches easily.", "duration_seconds": 600},
-        {"instruction": "Add the vermicelli and cook until tender.", "duration_seconds": 300},
-        {"instruction": "Stir in the rest of the coriander, and serve very hot with the lemon wedges."}
+        {
+          "instruction": "Warm the olive oil in a large pot. Cook the onion, celery, parsley and half of the coriander until soft.",
+          "duration_seconds": 480
+        },
+        {
+          "instruction": "Stir in the ginger, turmeric, cinnamon, pepper and salt for 1 minute. Add the lentils, tomato purée, tomato paste and 1.7 l of the water."
+        },
+        {
+          "instruction": "Bring to a boil, cover and simmer until the lentils are soft.",
+          "duration_seconds": 2100
+        },
+        {
+          "instruction": "Whisk the flour with the other 300 ml of water until there is no lump left."
+        },
+        {
+          "instruction": "Add the chickpeas to the pot. Pour in the flour mixture in a thin stream while you stir, and simmer until the soup is velvety. Keep stirring, because it catches easily.",
+          "duration_seconds": 600
+        },
+        {
+          "instruction": "Add the vermicelli and cook until tender.",
+          "duration_seconds": 300
+        },
+        {
+          "instruction": "Stir in the rest of the coriander, and serve very hot with the lemon wedges."
+        }
       ]
     },
     {
@@ -88,39 +309,196 @@
       "cook_minutes": 120,
       "total_minutes": 180,
       "difficulty": "hard",
-      "countries": ["MA", "DZ", "TN"],
-      "terms": [{"kind": "specialty", "name": "Pie"}],
+      "course": "main",
+      "countries": [
+        "MA",
+        "DZ",
+        "TN"
+      ],
+      "terms": [
+        {
+          "kind": "specialty",
+          "name": "Pie"
+        }
+      ],
       "ingredients": [
-        {"name": "chicken thighs", "ingredient": "Chicken", "quantity": "1.2", "unit": "kg", "note": "bone in, without skin", "section": "For the chicken"},
-        {"name": "onions", "ingredient": "Onion", "quantity": "3", "note": "finely chopped", "section": "For the chicken"},
-        {"name": "olive oil", "ingredient": "Olive oil", "quantity": "2", "unit": "tbsp", "section": "For the chicken"},
-        {"name": "ground ginger", "ingredient": "Ginger", "quantity": "1", "unit": "tsp", "section": "For the chicken"},
-        {"name": "ground cinnamon", "ingredient": "Cinnamon", "quantity": "1", "unit": "tsp", "section": "For the chicken"},
-        {"name": "ground turmeric", "ingredient": "Turmeric", "quantity": "0.5", "unit": "tsp", "section": "For the chicken"},
-        {"name": "saffron threads", "ingredient": "Saffron", "quantity": "0.25", "unit": "tsp", "section": "For the chicken"},
-        {"name": "salt", "ingredient": "Salt", "quantity": "1.5", "unit": "tsp", "section": "For the chicken"},
-        {"name": "water", "ingredient": "Water", "quantity": "350", "unit": "ml", "section": "For the chicken"},
-        {"name": "fresh coriander", "ingredient": "Coriander", "quantity": "0.5", "unit": "bunch", "note": "chopped", "section": "For the chicken"},
-        {"name": "parsley", "ingredient": "Parsley", "quantity": "0.5", "unit": "bunch", "note": "chopped", "section": "For the chicken"},
-        {"name": "eggs", "ingredient": "Egg", "quantity": "6", "note": "beaten", "section": "For the chicken"},
-        {"name": "blanched almonds", "ingredient": "Almond", "quantity": "200", "unit": "g", "section": "For the almonds"},
-        {"name": "powdered sugar", "ingredient": "Powdered sugar", "quantity": "40", "unit": "g", "section": "For the almonds"},
-        {"name": "ground cinnamon", "ingredient": "Cinnamon", "quantity": "1", "unit": "tsp", "section": "For the almonds"},
-        {"name": "orange blossom water", "ingredient": "Orange blossom water", "quantity": "1", "unit": "tbsp", "section": "For the almonds"},
-        {"name": "filo sheets", "ingredient": "Filo pastry", "quantity": "12", "note": "they replace warqa, the Moroccan pastry sheets", "section": "For the pie"},
-        {"name": "butter", "ingredient": "Butter", "quantity": "120", "unit": "g", "note": "melted", "section": "For the pie"},
-        {"name": "powdered sugar", "ingredient": "Powdered sugar", "quantity": "2", "unit": "tbsp", "note": "for the top", "section": "For the pie"},
-        {"name": "ground cinnamon", "ingredient": "Cinnamon", "quantity": "0.5", "unit": "tsp", "note": "for the top", "section": "For the pie"}
+        {
+          "name": "chicken thighs",
+          "ingredient": "Chicken",
+          "quantity": "1.2",
+          "unit": "kg",
+          "note": "bone in, without skin",
+          "section": "For the chicken"
+        },
+        {
+          "name": "onions",
+          "ingredient": "Onion",
+          "quantity": "3",
+          "note": "finely chopped",
+          "section": "For the chicken"
+        },
+        {
+          "name": "olive oil",
+          "ingredient": "Olive oil",
+          "quantity": "2",
+          "unit": "tbsp",
+          "section": "For the chicken"
+        },
+        {
+          "name": "ground ginger",
+          "ingredient": "Ginger",
+          "quantity": "1",
+          "unit": "tsp",
+          "section": "For the chicken"
+        },
+        {
+          "name": "ground cinnamon",
+          "ingredient": "Cinnamon",
+          "quantity": "1",
+          "unit": "tsp",
+          "section": "For the chicken"
+        },
+        {
+          "name": "ground turmeric",
+          "ingredient": "Turmeric",
+          "quantity": "0.5",
+          "unit": "tsp",
+          "section": "For the chicken"
+        },
+        {
+          "name": "saffron threads",
+          "ingredient": "Saffron",
+          "quantity": "0.25",
+          "unit": "tsp",
+          "section": "For the chicken"
+        },
+        {
+          "name": "salt",
+          "ingredient": "Salt",
+          "quantity": "1.5",
+          "unit": "tsp",
+          "section": "For the chicken"
+        },
+        {
+          "name": "water",
+          "ingredient": "Water",
+          "quantity": "350",
+          "unit": "ml",
+          "section": "For the chicken"
+        },
+        {
+          "name": "fresh coriander",
+          "ingredient": "Coriander",
+          "quantity": "0.5",
+          "unit": "bunch",
+          "note": "chopped",
+          "section": "For the chicken"
+        },
+        {
+          "name": "parsley",
+          "ingredient": "Parsley",
+          "quantity": "0.5",
+          "unit": "bunch",
+          "note": "chopped",
+          "section": "For the chicken"
+        },
+        {
+          "name": "eggs",
+          "ingredient": "Egg",
+          "quantity": "6",
+          "note": "beaten",
+          "section": "For the chicken"
+        },
+        {
+          "name": "blanched almonds",
+          "ingredient": "Almond",
+          "quantity": "200",
+          "unit": "g",
+          "section": "For the almonds"
+        },
+        {
+          "name": "powdered sugar",
+          "ingredient": "Powdered sugar",
+          "quantity": "40",
+          "unit": "g",
+          "section": "For the almonds"
+        },
+        {
+          "name": "ground cinnamon",
+          "ingredient": "Cinnamon",
+          "quantity": "1",
+          "unit": "tsp",
+          "section": "For the almonds"
+        },
+        {
+          "name": "orange blossom water",
+          "ingredient": "Orange blossom water",
+          "quantity": "1",
+          "unit": "tbsp",
+          "section": "For the almonds"
+        },
+        {
+          "name": "filo sheets",
+          "ingredient": "Filo pastry",
+          "quantity": "12",
+          "note": "they replace warqa, the Moroccan pastry sheets",
+          "section": "For the pie"
+        },
+        {
+          "name": "butter",
+          "ingredient": "Butter",
+          "quantity": "120",
+          "unit": "g",
+          "note": "melted",
+          "section": "For the pie"
+        },
+        {
+          "name": "powdered sugar",
+          "ingredient": "Powdered sugar",
+          "quantity": "2",
+          "unit": "tbsp",
+          "note": "for the top",
+          "section": "For the pie"
+        },
+        {
+          "name": "ground cinnamon",
+          "ingredient": "Cinnamon",
+          "quantity": "0.5",
+          "unit": "tsp",
+          "note": "for the top",
+          "section": "For the pie"
+        }
       ],
       "steps": [
-        {"instruction": "Put the chicken, onions, olive oil, ginger, cinnamon, turmeric, saffron, salt and water in a pot. Cover and simmer until the meat leaves the bone and reads 74 °C in the center.", "duration_seconds": 2700},
-        {"instruction": "Take out the chicken, bone it and shred it. Boil the sauce until almost no liquid is left and the onions look like jam.", "duration_seconds": 900},
-        {"instruction": "Lower the heat and stir in the coriander, parsley and beaten eggs. Stir until the eggs are fully set and dry, then let them cool in a wide dish.", "duration_seconds": 480},
-        {"instruction": "Toast the almonds in a dry pan until golden, then chop them. Mix them with the powdered sugar, cinnamon and orange blossom water."},
-        {"instruction": "Heat the oven to 190 °C. Brush a 28 cm round pan with melted butter. Lay in 8 filo sheets, each one buttered and turned a little, with the ends hanging over the rim."},
-        {"instruction": "Spread half of the eggs in the pan, then the chicken, the rest of the eggs, and the almonds. Fold the ends over, and tuck the last 4 buttered sheets around the top."},
-        {"instruction": "Bake until crisp and deep golden.", "duration_seconds": 2100},
-        {"instruction": "Rest the pie for 10 minutes. Dust it with the powdered sugar and cinnamon, and serve it warm.", "duration_seconds": 600}
+        {
+          "instruction": "Put the chicken, onions, olive oil, ginger, cinnamon, turmeric, saffron, salt and water in a pot. Cover and simmer until the meat leaves the bone and reads 74 °C in the center.",
+          "duration_seconds": 2700
+        },
+        {
+          "instruction": "Take out the chicken, bone it and shred it. Boil the sauce until almost no liquid is left and the onions look like jam.",
+          "duration_seconds": 900
+        },
+        {
+          "instruction": "Lower the heat and stir in the coriander, parsley and beaten eggs. Stir until the eggs are fully set and dry, then let them cool in a wide dish.",
+          "duration_seconds": 480
+        },
+        {
+          "instruction": "Toast the almonds in a dry pan until golden, then chop them. Mix them with the powdered sugar, cinnamon and orange blossom water."
+        },
+        {
+          "instruction": "Heat the oven to 190 °C. Brush a 28 cm round pan with melted butter. Lay in 8 filo sheets, each one buttered and turned a little, with the ends hanging over the rim."
+        },
+        {
+          "instruction": "Spread half of the eggs in the pan, then the chicken, the rest of the eggs, and the almonds. Fold the ends over, and tuck the last 4 buttered sheets around the top."
+        },
+        {
+          "instruction": "Bake until crisp and deep golden.",
+          "duration_seconds": 2100
+        },
+        {
+          "instruction": "Rest the pie for 10 minutes. Dust it with the powdered sugar and cinnamon, and serve it warm.",
+          "duration_seconds": 600
+        }
       ]
     },
     {
@@ -132,28 +510,1683 @@
       "cook_minutes": 15,
       "total_minutes": 150,
       "difficulty": "hard",
-      "countries": ["MA", "DZ", "TN"],
-      "terms": [{"kind": "specialty", "name": "Pastry"}, {"kind": "specialty", "name": "Dessert"}],
+      "course": "dessert",
+      "countries": [
+        "MA",
+        "DZ",
+        "TN"
+      ],
+      "terms": [
+        {
+          "kind": "specialty",
+          "name": "Pastry"
+        },
+        {
+          "kind": "specialty",
+          "name": "Dessert"
+        }
+      ],
       "ingredients": [
-        {"name": "ground almonds", "ingredient": "Almond", "quantity": "300", "unit": "g", "section": "For the filling"},
-        {"name": "powdered sugar", "ingredient": "Powdered sugar", "quantity": "130", "unit": "g", "section": "For the filling"},
-        {"name": "ground cinnamon", "ingredient": "Cinnamon", "quantity": "0.5", "unit": "tsp", "section": "For the filling"},
-        {"name": "butter", "ingredient": "Butter", "quantity": "30", "unit": "g", "note": "melted", "section": "For the filling"},
-        {"name": "orange blossom water", "ingredient": "Orange blossom water", "quantity": "4", "unit": "tbsp", "section": "For the filling"},
-        {"name": "wheat flour", "ingredient": "Flour", "quantity": "250", "unit": "g", "section": "For the dough"},
-        {"name": "salt", "ingredient": "Salt", "text": "A pinch of salt", "section": "For the dough"},
-        {"name": "butter", "ingredient": "Butter", "quantity": "60", "unit": "g", "note": "melted", "section": "For the dough"},
-        {"name": "orange blossom water", "ingredient": "Orange blossom water", "quantity": "2", "unit": "tbsp", "section": "For the dough"},
-        {"name": "water", "ingredient": "Water", "quantity": "80", "unit": "ml", "section": "For the dough"}
+        {
+          "name": "ground almonds",
+          "ingredient": "Almond",
+          "quantity": "300",
+          "unit": "g",
+          "section": "For the filling"
+        },
+        {
+          "name": "powdered sugar",
+          "ingredient": "Powdered sugar",
+          "quantity": "130",
+          "unit": "g",
+          "section": "For the filling"
+        },
+        {
+          "name": "ground cinnamon",
+          "ingredient": "Cinnamon",
+          "quantity": "0.5",
+          "unit": "tsp",
+          "section": "For the filling"
+        },
+        {
+          "name": "butter",
+          "ingredient": "Butter",
+          "quantity": "30",
+          "unit": "g",
+          "note": "melted",
+          "section": "For the filling"
+        },
+        {
+          "name": "orange blossom water",
+          "ingredient": "Orange blossom water",
+          "quantity": "4",
+          "unit": "tbsp",
+          "section": "For the filling"
+        },
+        {
+          "name": "wheat flour",
+          "ingredient": "Flour",
+          "quantity": "250",
+          "unit": "g",
+          "section": "For the dough"
+        },
+        {
+          "name": "salt",
+          "ingredient": "Salt",
+          "text": "A pinch of salt",
+          "section": "For the dough"
+        },
+        {
+          "name": "butter",
+          "ingredient": "Butter",
+          "quantity": "60",
+          "unit": "g",
+          "note": "melted",
+          "section": "For the dough"
+        },
+        {
+          "name": "orange blossom water",
+          "ingredient": "Orange blossom water",
+          "quantity": "2",
+          "unit": "tbsp",
+          "section": "For the dough"
+        },
+        {
+          "name": "water",
+          "ingredient": "Water",
+          "quantity": "80",
+          "unit": "ml",
+          "section": "For the dough"
+        }
       ],
       "steps": [
-        {"instruction": "Knead the ground almonds, powdered sugar, cinnamon, melted butter and orange blossom water into a smooth paste. Shape 24 small logs, 6 cm long and thinner at the ends."},
-        {"instruction": "Mix the flour, salt and melted butter. Add the orange blossom water, then the water little by little, and knead for 10 minutes into a silky dough.", "duration_seconds": 600},
-        {"instruction": "Wrap the dough and let it rest.", "duration_seconds": 2700},
-        {"instruction": "Roll out a quarter of the dough at a time, until it is as thin as you can make it."},
-        {"instruction": "Lay the almond logs on the dough with space between them. Fold the dough over, press it tightly around the filling and cut close to it with a pastry wheel."},
-        {"instruction": "Bend each piece into a crescent and set it on a lined tray. Prick it with a needle, and chill the tray.", "duration_seconds": 900},
-        {"instruction": "Bake at 180 °C until the pastry is dry but still pale. The crescents firm up as they cool.", "duration_seconds": 780}
+        {
+          "instruction": "Knead the ground almonds, powdered sugar, cinnamon, melted butter and orange blossom water into a smooth paste. Shape 24 small logs, 6 cm long and thinner at the ends."
+        },
+        {
+          "instruction": "Mix the flour, salt and melted butter. Add the orange blossom water, then the water little by little, and knead for 10 minutes into a silky dough.",
+          "duration_seconds": 600
+        },
+        {
+          "instruction": "Wrap the dough and let it rest.",
+          "duration_seconds": 2700
+        },
+        {
+          "instruction": "Roll out a quarter of the dough at a time, until it is as thin as you can make it."
+        },
+        {
+          "instruction": "Lay the almond logs on the dough with space between them. Fold the dough over, press it tightly around the filling and cut close to it with a pastry wheel."
+        },
+        {
+          "instruction": "Bend each piece into a crescent and set it on a lined tray. Prick it with a needle, and chill the tray.",
+          "duration_seconds": 900
+        },
+        {
+          "instruction": "Bake at 180 °C until the pastry is dry but still pale. The crescents firm up as they cool.",
+          "duration_seconds": 780
+        }
+      ]
+    },
+    {
+      "title": "Couscous with seven vegetables",
+      "wikipedia": "Couscous",
+      "description": "The Friday meal of Moroccan families: steamed semolina, lamb and seven vegetables in a golden broth. Steaming the grain twice makes it light, and no packet instructions come close.",
+      "servings": 6,
+      "prep_minutes": 45,
+      "cook_minutes": 110,
+      "total_minutes": 160,
+      "difficulty": "medium",
+      "course": "main",
+      "countries": [
+        "MA"
+      ],
+      "terms": [
+        {
+          "kind": "specialty",
+          "name": "Stew"
+        }
+      ],
+      "ingredients": [
+        {
+          "name": "lamb shoulder",
+          "ingredient": "Lamb",
+          "quantity": "800",
+          "unit": "g",
+          "note": "on the bone, in large pieces"
+        },
+        {
+          "name": "olive oil",
+          "ingredient": "Olive oil",
+          "quantity": "4",
+          "unit": "tbsp"
+        },
+        {
+          "name": "onions",
+          "ingredient": "Onion",
+          "quantity": "2",
+          "note": "sliced"
+        },
+        {
+          "name": "ground ginger",
+          "ingredient": "Ginger",
+          "quantity": "1",
+          "unit": "tsp"
+        },
+        {
+          "name": "ground turmeric",
+          "ingredient": "Turmeric",
+          "quantity": "1",
+          "unit": "tsp"
+        },
+        {
+          "name": "black pepper",
+          "ingredient": "Black pepper",
+          "quantity": "1",
+          "unit": "tsp"
+        },
+        {
+          "name": "saffron",
+          "ingredient": "Saffron",
+          "quantity": "1",
+          "note": "a pinch"
+        },
+        {
+          "name": "salt",
+          "ingredient": "Salt",
+          "quantity": "1",
+          "unit": "tbsp"
+        },
+        {
+          "name": "fresh coriander",
+          "ingredient": "Coriander",
+          "quantity": "1",
+          "unit": "bunch",
+          "note": "tied together"
+        },
+        {
+          "name": "water",
+          "ingredient": "Water",
+          "quantity": "2.5",
+          "unit": "l",
+          "note": "plus 350 ml for the couscous"
+        },
+        {
+          "name": "medium couscous",
+          "ingredient": "Couscous",
+          "quantity": "500",
+          "unit": "g",
+          "note": "not the instant kind"
+        },
+        {
+          "name": "carrots",
+          "ingredient": "Carrot",
+          "quantity": "4",
+          "note": "halved lengthwise"
+        },
+        {
+          "name": "turnips",
+          "ingredient": "Turnip",
+          "quantity": "3",
+          "note": "quartered"
+        },
+        {
+          "name": "cabbage",
+          "ingredient": "Cabbage",
+          "quantity": "300",
+          "unit": "g",
+          "note": "in wedges"
+        },
+        {
+          "name": "tomatoes",
+          "ingredient": "Tomato",
+          "quantity": "2",
+          "note": "quartered"
+        },
+        {
+          "name": "eggplant",
+          "ingredient": "Eggplant",
+          "quantity": "1",
+          "note": "small, in large pieces"
+        },
+        {
+          "name": "zucchini",
+          "ingredient": "Zucchini",
+          "quantity": "3",
+          "note": "halved"
+        },
+        {
+          "name": "pumpkin",
+          "ingredient": "Pumpkin",
+          "quantity": "500",
+          "unit": "g",
+          "note": "in large chunks"
+        },
+        {
+          "name": "canned chickpeas",
+          "ingredient": "Chickpeas",
+          "quantity": "240",
+          "unit": "g",
+          "note": "drained"
+        },
+        {
+          "name": "butter",
+          "ingredient": "Butter",
+          "quantity": "50",
+          "unit": "g",
+          "note": "or smen, the aged butter of Morocco"
+        }
+      ],
+      "steps": [
+        {
+          "instruction": "Brown the lamb in 2 spoons of the olive oil in the bottom of a couscous steamer or large pot. Add the onions, ginger, turmeric, black pepper, saffron and salt.",
+          "duration_seconds": 600
+        },
+        {
+          "instruction": "Add the coriander and the 2.5 l of water, bring to a boil, cover and simmer.",
+          "duration_seconds": 2400
+        },
+        {
+          "instruction": "Rub the couscous with the rest of the oil, then with 150 ml of cold water, until every grain is separate and damp. Rest it for 10 minutes.",
+          "duration_seconds": 600
+        },
+        {
+          "instruction": "Add the carrots, turnips and cabbage to the broth. Put the couscous in the steamer on top, uncovered, and steam for 20 minutes from the moment steam comes through.",
+          "duration_seconds": 1200
+        },
+        {
+          "instruction": "Tip the couscous into a wide dish. Break the lumps, sprinkle it with 200 ml of water and a pinch of salt, and let it swell for 5 minutes.",
+          "duration_seconds": 300
+        },
+        {
+          "instruction": "Add the tomatoes, eggplant, zucchini, pumpkin and chickpeas to the pot. Steam the couscous over it again until light and tender, and the vegetables are soft.",
+          "duration_seconds": 1500
+        },
+        {
+          "instruction": "Rub the butter into the hot couscous with a fork. Take the coriander out of the broth and taste it for salt. The lamb must come off the bone."
+        },
+        {
+          "instruction": "Heap the couscous on a large plate with the lamb in the middle and the vegetables around. Moisten it with broth and pass the rest in a bowl."
+        }
+      ]
+    },
+    {
+      "title": "Lamb tagine with prunes and almonds",
+      "wikipedia": "Tajine",
+      "pictured": false,
+      "description": "Lamb that melts in a dark onion sauce with saffron, topped with honeyed prunes and crisp almonds. The dish of weddings and feasts, sweet and savory at once.",
+      "servings": 6,
+      "prep_minutes": 25,
+      "cook_minutes": 145,
+      "total_minutes": 170,
+      "difficulty": "easy",
+      "course": "main",
+      "countries": [
+        "MA"
+      ],
+      "terms": [
+        {
+          "kind": "specialty",
+          "name": "Stew"
+        }
+      ],
+      "ingredients": [
+        {
+          "name": "lamb shoulder",
+          "ingredient": "Lamb",
+          "quantity": "1.2",
+          "unit": "kg",
+          "note": "in large pieces"
+        },
+        {
+          "name": "olive oil",
+          "ingredient": "Olive oil",
+          "quantity": "4",
+          "unit": "tbsp"
+        },
+        {
+          "name": "onions",
+          "ingredient": "Onion",
+          "quantity": "3",
+          "note": "grated or finely chopped"
+        },
+        {
+          "name": "garlic",
+          "ingredient": "Garlic",
+          "quantity": "3",
+          "unit": "clove",
+          "note": "crushed"
+        },
+        {
+          "name": "ground ginger",
+          "ingredient": "Ginger",
+          "quantity": "1.5",
+          "unit": "tsp"
+        },
+        {
+          "name": "ground turmeric",
+          "ingredient": "Turmeric",
+          "quantity": "0.5",
+          "unit": "tsp"
+        },
+        {
+          "name": "black pepper",
+          "ingredient": "Black pepper",
+          "quantity": "1",
+          "unit": "tsp"
+        },
+        {
+          "name": "saffron",
+          "ingredient": "Saffron",
+          "quantity": "1",
+          "note": "a pinch"
+        },
+        {
+          "name": "cinnamon stick",
+          "ingredient": "Cinnamon",
+          "quantity": "1"
+        },
+        {
+          "name": "salt",
+          "ingredient": "Salt",
+          "quantity": "2",
+          "unit": "tsp"
+        },
+        {
+          "name": "water",
+          "ingredient": "Water",
+          "quantity": "700",
+          "unit": "ml"
+        },
+        {
+          "name": "prunes",
+          "ingredient": "Prunes",
+          "quantity": "250",
+          "unit": "g",
+          "note": "pitted"
+        },
+        {
+          "name": "honey",
+          "ingredient": "Honey",
+          "quantity": "3",
+          "unit": "tbsp"
+        },
+        {
+          "name": "ground cinnamon",
+          "ingredient": "Cinnamon",
+          "quantity": "1",
+          "unit": "tsp"
+        },
+        {
+          "name": "blanched almonds",
+          "ingredient": "Almond",
+          "quantity": "100",
+          "unit": "g"
+        },
+        {
+          "name": "sesame seeds",
+          "ingredient": "Sesame",
+          "quantity": "1",
+          "unit": "tbsp",
+          "note": "toasted"
+        }
+      ],
+      "steps": [
+        {
+          "instruction": "Mix the lamb with 3 spoons of the olive oil, the garlic, ginger, turmeric, black pepper, saffron and salt in a heavy pot. Stir over medium heat until the meat colors.",
+          "duration_seconds": 600
+        },
+        {
+          "instruction": "Add the onions and cook until they soften.",
+          "duration_seconds": 480
+        },
+        {
+          "instruction": "Pour in the water, add the cinnamon stick, cover and simmer over low heat until the lamb comes apart with a spoon. Add water if the pot gets dry.",
+          "duration_seconds": 6300
+        },
+        {
+          "instruction": "Put the prunes in a small pan with a ladle of the sauce, the honey and the ground cinnamon. Simmer until they are swollen and shiny.",
+          "duration_seconds": 720
+        },
+        {
+          "instruction": "Meanwhile fry the almonds in the last spoon of oil until golden."
+        },
+        {
+          "instruction": "Take the lid off the lamb and boil the sauce until it is thick and the oil shows. Take out the cinnamon stick.",
+          "duration_seconds": 480
+        },
+        {
+          "instruction": "Put the lamb on a hot dish, lay the prunes and their syrup on top, and scatter the almonds and sesame seeds. Serve with bread."
+        }
+      ]
+    },
+    {
+      "title": "Kefta mkaouara, meatballs and eggs in tomato sauce",
+      "wikipedia": "Tajine",
+      "pictured": false,
+      "description": "Tiny spiced meatballs simmered in a thick tomato sauce, with eggs cracked in at the end. Bring the pan to the table and eat from it with bread.",
+      "servings": 4,
+      "prep_minutes": 25,
+      "cook_minutes": 40,
+      "total_minutes": 65,
+      "difficulty": "easy",
+      "course": "main",
+      "countries": [
+        "MA"
+      ],
+      "terms": [
+        {
+          "kind": "specialty",
+          "name": "Stew"
+        }
+      ],
+      "ingredients": [
+        {
+          "name": "ground beef",
+          "ingredient": "Beef",
+          "quantity": "500",
+          "unit": "g",
+          "note": "or lamb, not too lean"
+        },
+        {
+          "name": "onion",
+          "ingredient": "Onion",
+          "quantity": "1",
+          "note": "grated"
+        },
+        {
+          "name": "ground cumin",
+          "ingredient": "Cumin",
+          "quantity": "2",
+          "unit": "tsp"
+        },
+        {
+          "name": "sweet paprika",
+          "ingredient": "Paprika",
+          "quantity": "3",
+          "unit": "tsp"
+        },
+        {
+          "name": "ground cinnamon",
+          "ingredient": "Cinnamon",
+          "quantity": "0.25",
+          "unit": "tsp"
+        },
+        {
+          "name": "cayenne pepper",
+          "ingredient": "Chili pepper",
+          "quantity": "0.25",
+          "unit": "tsp"
+        },
+        {
+          "name": "parsley",
+          "ingredient": "Parsley",
+          "quantity": "4",
+          "unit": "tbsp",
+          "note": "chopped"
+        },
+        {
+          "name": "fresh coriander",
+          "ingredient": "Coriander",
+          "quantity": "4",
+          "unit": "tbsp",
+          "note": "chopped"
+        },
+        {
+          "name": "salt",
+          "ingredient": "Salt",
+          "quantity": "2",
+          "unit": "tsp"
+        },
+        {
+          "name": "ripe tomatoes",
+          "ingredient": "Tomato",
+          "quantity": "900",
+          "unit": "g",
+          "note": "grated, or crushed from a can"
+        },
+        {
+          "name": "olive oil",
+          "ingredient": "Olive oil",
+          "quantity": "4",
+          "unit": "tbsp"
+        },
+        {
+          "name": "garlic",
+          "ingredient": "Garlic",
+          "quantity": "3",
+          "unit": "clove",
+          "note": "crushed"
+        },
+        {
+          "name": "eggs",
+          "ingredient": "Egg",
+          "quantity": "4"
+        }
+      ],
+      "steps": [
+        {
+          "instruction": "Mix the ground beef with the onion, half of the cumin, half of the paprika, the cinnamon, the cayenne pepper, half of the parsley and coriander, and 1 teaspoon of the salt. Knead for 2 minutes."
+        },
+        {
+          "instruction": "Roll meatballs as small as a cherry, with wet hands. Keep them in the fridge."
+        },
+        {
+          "instruction": "Put the tomatoes, olive oil and garlic in a wide pan or tagine with the rest of the cumin, paprika and salt. Simmer until thick.",
+          "duration_seconds": 1080
+        },
+        {
+          "instruction": "Add the meatballs in one layer, cover, and simmer, turning them once, until they are 71 °C in the center.",
+          "duration_seconds": 840
+        },
+        {
+          "instruction": "Make four hollows and break the eggs into them. Cover and cook over low heat until the whites are firm.",
+          "duration_seconds": 360
+        },
+        {
+          "instruction": "Scatter the rest of the parsley and coriander over, and serve bubbling hot."
+        }
+      ]
+    },
+    {
+      "title": "Tanjia marrakchia, slow-cooked beef in a jar",
+      "wikipedia": "Tanjia",
+      "description": "Meat, preserved lemon, garlic and cumin sealed in a clay jar and left for hours in the ashes of a bathhouse fire. A closed pot in a low oven gives nearly the same melting meat.",
+      "servings": 6,
+      "prep_minutes": 15,
+      "cook_minutes": 270,
+      "total_minutes": 290,
+      "difficulty": "easy",
+      "course": "main",
+      "countries": [
+        "MA"
+      ],
+      "terms": [
+        {
+          "kind": "region",
+          "name": "Marrakesh",
+          "country": "MA"
+        },
+        {
+          "kind": "specialty",
+          "name": "Stew"
+        }
+      ],
+      "ingredients": [
+        {
+          "name": "beef shank",
+          "ingredient": "Beef",
+          "quantity": "1.5",
+          "unit": "kg",
+          "note": "in very large pieces, or lamb shank"
+        },
+        {
+          "name": "preserved lemon",
+          "ingredient": "Preserved lemon",
+          "quantity": "1",
+          "note": "seeds removed, in pieces"
+        },
+        {
+          "name": "garlic",
+          "ingredient": "Garlic",
+          "quantity": "10",
+          "unit": "clove",
+          "note": "peeled"
+        },
+        {
+          "name": "ground cumin",
+          "ingredient": "Cumin",
+          "quantity": "1",
+          "unit": "tbsp"
+        },
+        {
+          "name": "ras el hanout",
+          "ingredient": "Ras el hanout",
+          "quantity": "1",
+          "unit": "tsp"
+        },
+        {
+          "name": "saffron",
+          "ingredient": "Saffron",
+          "quantity": "1",
+          "note": "a large pinch"
+        },
+        {
+          "name": "butter",
+          "ingredient": "Butter",
+          "quantity": "40",
+          "unit": "g",
+          "note": "or smen, the aged butter of Morocco"
+        },
+        {
+          "name": "olive oil",
+          "ingredient": "Olive oil",
+          "quantity": "60",
+          "unit": "ml"
+        },
+        {
+          "name": "salt",
+          "ingredient": "Salt",
+          "quantity": "1.5",
+          "unit": "tsp"
+        },
+        {
+          "name": "water",
+          "ingredient": "Water",
+          "quantity": "200",
+          "unit": "ml"
+        }
+      ],
+      "steps": [
+        {
+          "instruction": "Heat the oven to 150 °C."
+        },
+        {
+          "instruction": "Mix the beef in a bowl with the garlic, cumin, ras el hanout, saffron, salt, olive oil and the preserved lemon."
+        },
+        {
+          "instruction": "Pack everything into a clay jar or a heavy pot that just holds it. Add the butter and pour in the water."
+        },
+        {
+          "instruction": "Cover with two layers of baking paper, tie them or press them down, and put on the lid."
+        },
+        {
+          "instruction": "Cook in the oven without opening it for 4 hours.",
+          "duration_seconds": 14400
+        },
+        {
+          "instruction": "Check the meat: it must fall apart at the touch of a spoon. If not, close the pot and cook it for 30 minutes more.",
+          "duration_seconds": 1800
+        },
+        {
+          "instruction": "Shake the pot to mix the sauce, tip it onto a dish, and eat it with bread."
+        }
+      ]
+    },
+    {
+      "title": "Rfissa, chicken and lentils over torn flatbread",
+      "wikipedia": "Rfissa",
+      "description": "Shredded msemen soaked in a broth of chicken, lentils and fenugreek, perfumed with ras el hanout. A dish of family celebrations, cooked above all for a mother after a birth.",
+      "servings": 6,
+      "prep_minutes": 35,
+      "cook_minutes": 95,
+      "total_minutes": 850,
+      "difficulty": "medium",
+      "course": "main",
+      "countries": [
+        "MA"
+      ],
+      "terms": [
+        {
+          "kind": "specialty",
+          "name": "Stew"
+        }
+      ],
+      "ingredients": [
+        {
+          "name": "fenugreek seeds",
+          "ingredient": "Fenugreek",
+          "quantity": "2",
+          "unit": "tbsp"
+        },
+        {
+          "name": "chicken",
+          "ingredient": "Chicken",
+          "quantity": "1.6",
+          "unit": "kg",
+          "note": "on the bone, in 8 pieces"
+        },
+        {
+          "name": "onions",
+          "ingredient": "Onion",
+          "quantity": "4",
+          "note": "sliced"
+        },
+        {
+          "name": "olive oil",
+          "ingredient": "Olive oil",
+          "quantity": "5",
+          "unit": "tbsp"
+        },
+        {
+          "name": "ras el hanout",
+          "ingredient": "Ras el hanout",
+          "quantity": "1",
+          "unit": "tbsp"
+        },
+        {
+          "name": "ground ginger",
+          "ingredient": "Ginger",
+          "quantity": "2",
+          "unit": "tsp"
+        },
+        {
+          "name": "ground turmeric",
+          "ingredient": "Turmeric",
+          "quantity": "1",
+          "unit": "tsp"
+        },
+        {
+          "name": "black pepper",
+          "ingredient": "Black pepper",
+          "quantity": "1",
+          "unit": "tsp"
+        },
+        {
+          "name": "saffron",
+          "ingredient": "Saffron",
+          "quantity": "1",
+          "note": "a pinch"
+        },
+        {
+          "name": "salt",
+          "ingredient": "Salt",
+          "quantity": "2.5",
+          "unit": "tsp"
+        },
+        {
+          "name": "fresh coriander",
+          "ingredient": "Coriander",
+          "quantity": "1",
+          "unit": "bunch",
+          "note": "tied together"
+        },
+        {
+          "name": "water",
+          "ingredient": "Water",
+          "quantity": "2",
+          "unit": "l"
+        },
+        {
+          "name": "brown lentils",
+          "ingredient": "Lentils",
+          "quantity": "200",
+          "unit": "g",
+          "note": "rinsed"
+        },
+        {
+          "name": "butter",
+          "ingredient": "Butter",
+          "quantity": "40",
+          "unit": "g",
+          "note": "or smen, the aged butter of Morocco"
+        },
+        {
+          "name": "msemen",
+          "ingredient": "Flatbread",
+          "quantity": "6",
+          "note": "or flaky parathas"
+        }
+      ],
+      "steps": [
+        {
+          "instruction": "Soak the fenugreek seeds in cold water in the fridge for 12 hours, then drain them.",
+          "duration_seconds": 43200
+        },
+        {
+          "instruction": "Mix the chicken, onions, olive oil, ras el hanout, ginger, turmeric, black pepper, saffron and salt in a large pot. Cook over medium heat, turning the pieces, until the onions soften.",
+          "duration_seconds": 900
+        },
+        {
+          "instruction": "Add the fenugreek, coriander and water. Cover and simmer until the chicken is tender and 74 °C in the center.",
+          "duration_seconds": 2700
+        },
+        {
+          "instruction": "Lift out the chicken and keep it hot, covered, in the oven at 90 °C."
+        },
+        {
+          "instruction": "Add the lentils to the broth and simmer until soft. Take out the coriander, stir in the butter and taste for salt. The broth must stay thin.",
+          "duration_seconds": 1800
+        },
+        {
+          "instruction": "Tear the msemen into strips and warm them in a steamer or a covered pan.",
+          "duration_seconds": 300
+        },
+        {
+          "instruction": "Spread the msemen on a large deep dish and ladle on enough broth, onions and lentils to soak it."
+        },
+        {
+          "instruction": "Put the chicken in the middle, pour a little more broth over, and serve at once."
+        }
+      ]
+    },
+    {
+      "title": "Fish tagine with chermoula",
+      "wikipedia": "Chermoula",
+      "description": "Fish marinated in a green paste of herbs, garlic, cumin and lemon, cooked over potatoes and peppers. The vegetables below drink the juices of the fish.",
+      "servings": 4,
+      "prep_minutes": 30,
+      "cook_minutes": 55,
+      "total_minutes": 145,
+      "difficulty": "easy",
+      "course": "main",
+      "countries": [
+        "MA"
+      ],
+      "terms": [
+        {
+          "kind": "specialty",
+          "name": "Stew"
+        }
+      ],
+      "ingredients": [
+        {
+          "name": "white fish steaks",
+          "ingredient": "Fish",
+          "quantity": "800",
+          "unit": "g",
+          "note": "thick, such as sea bass, hake or monkfish"
+        },
+        {
+          "name": "potatoes",
+          "ingredient": "Potato",
+          "quantity": "500",
+          "unit": "g",
+          "note": "in slices of 5 mm"
+        },
+        {
+          "name": "carrots",
+          "ingredient": "Carrot",
+          "quantity": "2",
+          "note": "in thin slices"
+        },
+        {
+          "name": "tomatoes",
+          "ingredient": "Tomato",
+          "quantity": "3",
+          "note": "sliced"
+        },
+        {
+          "name": "green pepper",
+          "ingredient": "Bell pepper",
+          "quantity": "1",
+          "note": "in strips"
+        },
+        {
+          "name": "preserved lemon",
+          "ingredient": "Preserved lemon",
+          "quantity": "1",
+          "note": "in strips, pulp removed"
+        },
+        {
+          "name": "green or red olives",
+          "ingredient": "Olives",
+          "quantity": "80",
+          "unit": "g"
+        },
+        {
+          "name": "water",
+          "ingredient": "Water",
+          "quantity": "150",
+          "unit": "ml"
+        },
+        {
+          "name": "fresh coriander",
+          "ingredient": "Coriander",
+          "quantity": "1",
+          "unit": "bunch",
+          "note": "chopped",
+          "section": "For the chermoula"
+        },
+        {
+          "name": "parsley",
+          "ingredient": "Parsley",
+          "quantity": "0.5",
+          "unit": "bunch",
+          "note": "chopped",
+          "section": "For the chermoula"
+        },
+        {
+          "name": "garlic",
+          "ingredient": "Garlic",
+          "quantity": "4",
+          "unit": "clove",
+          "note": "crushed",
+          "section": "For the chermoula"
+        },
+        {
+          "name": "ground cumin",
+          "ingredient": "Cumin",
+          "quantity": "2",
+          "unit": "tsp",
+          "section": "For the chermoula"
+        },
+        {
+          "name": "sweet paprika",
+          "ingredient": "Paprika",
+          "quantity": "2",
+          "unit": "tsp",
+          "section": "For the chermoula"
+        },
+        {
+          "name": "cayenne pepper",
+          "ingredient": "Chili pepper",
+          "quantity": "0.25",
+          "unit": "tsp",
+          "section": "For the chermoula"
+        },
+        {
+          "name": "lemon juice",
+          "ingredient": "Lemon",
+          "quantity": "3",
+          "unit": "tbsp",
+          "section": "For the chermoula"
+        },
+        {
+          "name": "olive oil",
+          "ingredient": "Olive oil",
+          "quantity": "80",
+          "unit": "ml",
+          "section": "For the chermoula"
+        },
+        {
+          "name": "salt",
+          "ingredient": "Salt",
+          "quantity": "1.5",
+          "unit": "tsp",
+          "section": "For the chermoula"
+        }
+      ],
+      "steps": [
+        {
+          "instruction": "Mix the coriander, parsley, garlic, cumin, paprika, cayenne pepper, lemon juice, olive oil and salt. This is the chermoula."
+        },
+        {
+          "instruction": "Rub the fish with half of it and leave it in the fridge for 1 hour.",
+          "duration_seconds": 3600
+        },
+        {
+          "instruction": "Lay the carrots in a tagine or wide pan so that nothing sticks, then the potatoes. Spread half of the remaining chermoula over them."
+        },
+        {
+          "instruction": "Add the tomatoes, green pepper and water. Cover and cook over medium-low heat until the potatoes are nearly tender.",
+          "duration_seconds": 2100
+        },
+        {
+          "instruction": "Lay the fish on top with the rest of the chermoula, the preserved lemon and the olives."
+        },
+        {
+          "instruction": "Cover and cook gently until the fish flakes and is 63 °C in the center.",
+          "duration_seconds": 900
+        },
+        {
+          "instruction": "If the sauce is thin, tilt the pan and boil the juice for a few minutes. Serve with bread."
+        }
+      ],
+      "pictured": false
+    },
+    {
+      "title": "Zaalouk, smoky eggplant and tomato salad",
+      "wikipedia": "Zaalouk",
+      "description": "Eggplant and tomato cooked down with garlic, cumin and paprika into a soft, smoky salad for bread. Cook it until the oil comes out: a wet zaalouk is not finished.",
+      "servings": 4,
+      "prep_minutes": 15,
+      "cook_minutes": 50,
+      "total_minutes": 75,
+      "difficulty": "easy",
+      "course": "starter",
+      "countries": [
+        "MA"
+      ],
+      "terms": [
+        {
+          "kind": "specialty",
+          "name": "Salad"
+        }
+      ],
+      "ingredients": [
+        {
+          "name": "eggplants",
+          "ingredient": "Eggplant",
+          "quantity": "2",
+          "note": "large"
+        },
+        {
+          "name": "ripe tomatoes",
+          "ingredient": "Tomato",
+          "quantity": "500",
+          "unit": "g",
+          "note": "peeled and chopped"
+        },
+        {
+          "name": "garlic",
+          "ingredient": "Garlic",
+          "quantity": "4",
+          "unit": "clove",
+          "note": "crushed"
+        },
+        {
+          "name": "olive oil",
+          "ingredient": "Olive oil",
+          "quantity": "5",
+          "unit": "tbsp"
+        },
+        {
+          "name": "sweet paprika",
+          "ingredient": "Paprika",
+          "quantity": "2",
+          "unit": "tsp"
+        },
+        {
+          "name": "ground cumin",
+          "ingredient": "Cumin",
+          "quantity": "1.5",
+          "unit": "tsp"
+        },
+        {
+          "name": "cayenne pepper",
+          "ingredient": "Chili pepper",
+          "quantity": "0.25",
+          "unit": "tsp"
+        },
+        {
+          "name": "salt",
+          "ingredient": "Salt",
+          "quantity": "1",
+          "unit": "tsp"
+        },
+        {
+          "name": "fresh coriander",
+          "ingredient": "Coriander",
+          "quantity": "3",
+          "unit": "tbsp",
+          "note": "chopped"
+        },
+        {
+          "name": "parsley",
+          "ingredient": "Parsley",
+          "quantity": "3",
+          "unit": "tbsp",
+          "note": "chopped"
+        },
+        {
+          "name": "lemon juice",
+          "ingredient": "Lemon",
+          "quantity": "1",
+          "unit": "tbsp"
+        }
+      ],
+      "steps": [
+        {
+          "instruction": "Prick the eggplants and char them over a flame or under a hot grill, turning them, until the skin is black and the inside collapses.",
+          "duration_seconds": 1500
+        },
+        {
+          "instruction": "Let them cool in a covered bowl, peel them, and chop the flesh.",
+          "duration_seconds": 600
+        },
+        {
+          "instruction": "Heat 4 spoons of the olive oil in a pan. Cook the tomatoes with the garlic, paprika, cumin, cayenne pepper and salt until thick.",
+          "duration_seconds": 720
+        },
+        {
+          "instruction": "Add the eggplants and crush them with a fork or masher. Cook over low heat, stirring often, until no liquid is left and the oil shows.",
+          "duration_seconds": 780
+        },
+        {
+          "instruction": "Stir in the coriander, parsley and lemon juice. Taste for salt."
+        },
+        {
+          "instruction": "Serve warm or cold with the last spoon of oil on top and plenty of bread."
+        }
+      ]
+    },
+    {
+      "title": "Bissara, fava bean soup with cumin and oil",
+      "wikipedia": "Bissara",
+      "description": "A thick green-gold soup of split fava beans and garlic, the cheap hot breakfast of winter mornings. Olive oil, cumin and paprika at the table do half the work.",
+      "servings": 4,
+      "prep_minutes": 10,
+      "cook_minutes": 65,
+      "total_minutes": 75,
+      "difficulty": "easy",
+      "course": "soup",
+      "countries": [
+        "MA",
+        "EG"
+      ],
+      "terms": [
+        {
+          "kind": "specialty",
+          "name": "Soup"
+        }
+      ],
+      "ingredients": [
+        {
+          "name": "split dried fava beans",
+          "ingredient": "Fava beans",
+          "quantity": "400",
+          "unit": "g",
+          "note": "without skins"
+        },
+        {
+          "name": "garlic",
+          "ingredient": "Garlic",
+          "quantity": "6",
+          "unit": "clove",
+          "note": "peeled"
+        },
+        {
+          "name": "olive oil",
+          "ingredient": "Olive oil",
+          "quantity": "100",
+          "unit": "ml"
+        },
+        {
+          "name": "water",
+          "ingredient": "Water",
+          "quantity": "1.6",
+          "unit": "l"
+        },
+        {
+          "name": "salt",
+          "ingredient": "Salt",
+          "quantity": "2",
+          "unit": "tsp"
+        },
+        {
+          "name": "ground cumin",
+          "ingredient": "Cumin",
+          "quantity": "3",
+          "unit": "tsp"
+        },
+        {
+          "name": "sweet paprika",
+          "ingredient": "Paprika",
+          "quantity": "1",
+          "unit": "tsp"
+        },
+        {
+          "name": "cayenne pepper",
+          "ingredient": "Chili pepper",
+          "quantity": "1",
+          "note": "a pinch"
+        },
+        {
+          "name": "lemon",
+          "ingredient": "Lemon",
+          "quantity": "1",
+          "note": "in wedges"
+        }
+      ],
+      "steps": [
+        {
+          "instruction": "Rinse the fava beans in several waters until it runs clear. Pick out any with a dark skin."
+        },
+        {
+          "instruction": "Put them in a pot with the garlic, water and 2 spoons of the olive oil. Boil hard for 10 minutes and skim the foam.",
+          "duration_seconds": 600
+        },
+        {
+          "instruction": "Cover and simmer, stirring now and then, until the beans fall apart.",
+          "duration_seconds": 2700
+        },
+        {
+          "instruction": "Blend until very smooth. Add the salt and 2 teaspoons of the cumin."
+        },
+        {
+          "instruction": "Simmer for 5 minutes more. Add hot water if it is thicker than cream, because it sets as it cools.",
+          "duration_seconds": 300
+        },
+        {
+          "instruction": "Pour into bowls. Finish with the rest of the olive oil and cumin, the paprika and the cayenne pepper, and serve with the lemon and bread."
+        }
+      ]
+    },
+    {
+      "title": "Msemen, square flaky flatbread",
+      "wikipedia": "Msemen",
+      "description": "Folded flatbread with thin buttery layers, crisp outside and chewy inside, for breakfast or tea with honey. Oil your hands and the table well, and the dough stretches like cloth.",
+      "servings": 5,
+      "prep_minutes": 50,
+      "cook_minutes": 40,
+      "total_minutes": 120,
+      "difficulty": "medium",
+      "course": "bread",
+      "countries": [
+        "MA",
+        "DZ"
+      ],
+      "terms": [
+        {
+          "kind": "specialty",
+          "name": "Bread"
+        }
+      ],
+      "ingredients": [
+        {
+          "name": "flour",
+          "ingredient": "Flour",
+          "quantity": "350",
+          "unit": "g"
+        },
+        {
+          "name": "fine semolina",
+          "ingredient": "Semolina",
+          "quantity": "150",
+          "unit": "g",
+          "note": "for the dough"
+        },
+        {
+          "name": "salt",
+          "ingredient": "Salt",
+          "quantity": "1.5",
+          "unit": "tsp"
+        },
+        {
+          "name": "sugar",
+          "ingredient": "Sugar",
+          "quantity": "1",
+          "unit": "tsp"
+        },
+        {
+          "name": "dry yeast",
+          "ingredient": "Yeast",
+          "quantity": "0.25",
+          "unit": "tsp"
+        },
+        {
+          "name": "lukewarm water",
+          "ingredient": "Water",
+          "quantity": "320",
+          "unit": "ml"
+        },
+        {
+          "name": "vegetable oil",
+          "ingredient": "Oil",
+          "quantity": "100",
+          "unit": "ml",
+          "note": "for shaping"
+        },
+        {
+          "name": "butter",
+          "ingredient": "Butter",
+          "quantity": "70",
+          "unit": "g",
+          "note": "very soft"
+        },
+        {
+          "name": "fine semolina",
+          "ingredient": "Semolina",
+          "quantity": "4",
+          "unit": "tbsp",
+          "note": "for the folds"
+        },
+        {
+          "name": "honey",
+          "ingredient": "Honey",
+          "quantity": "100",
+          "unit": "g",
+          "note": "warm, to serve"
+        }
+      ],
+      "steps": [
+        {
+          "instruction": "Mix the flour, the semolina for the dough, salt, sugar and yeast. Add the water and knead for 12 minutes, until the dough is very soft and elastic.",
+          "duration_seconds": 720
+        },
+        {
+          "instruction": "Divide it into 10 balls, coat them with some of the oil, cover, and rest them.",
+          "duration_seconds": 1500
+        },
+        {
+          "instruction": "On a well-oiled table, flatten one ball with oiled fingers and stretch it from the middle until you can nearly see through it."
+        },
+        {
+          "instruction": "Dab it with butter and sprinkle it with a little semolina. Fold it in three like a letter, then in three again, to make a square."
+        },
+        {
+          "instruction": "Shape the others in the same way. Rest the squares, then press each one flat to about 12 cm, starting with the first.",
+          "duration_seconds": 600
+        },
+        {
+          "instruction": "Cook them on a dry griddle over medium heat, turning several times, until golden on both sides and cooked inside.",
+          "duration_seconds": 360
+        },
+        {
+          "instruction": "Serve warm with the honey, or with cheese."
+        }
+      ]
+    },
+    {
+      "title": "Baghrir, pancakes with a thousand holes",
+      "wikipedia": "Baghrir",
+      "description": "Spongy semolina pancakes cooked on one side only, full of little holes that drink melted butter and honey. If the first has no holes, thin the batter with a spoon of water.",
+      "servings": 4,
+      "prep_minutes": 15,
+      "cook_minutes": 40,
+      "total_minutes": 100,
+      "difficulty": "easy",
+      "course": "breakfast",
+      "countries": [
+        "MA",
+        "DZ",
+        "TN"
+      ],
+      "terms": [
+        {
+          "kind": "specialty",
+          "name": "Bread"
+        }
+      ],
+      "ingredients": [
+        {
+          "name": "fine semolina",
+          "ingredient": "Semolina",
+          "quantity": "250",
+          "unit": "g"
+        },
+        {
+          "name": "flour",
+          "ingredient": "Flour",
+          "quantity": "60",
+          "unit": "g"
+        },
+        {
+          "name": "dry yeast",
+          "ingredient": "Yeast",
+          "quantity": "1.5",
+          "unit": "tsp"
+        },
+        {
+          "name": "sugar",
+          "ingredient": "Sugar",
+          "quantity": "1",
+          "unit": "tsp"
+        },
+        {
+          "name": "salt",
+          "ingredient": "Salt",
+          "quantity": "0.5",
+          "unit": "tsp"
+        },
+        {
+          "name": "lukewarm water",
+          "ingredient": "Water",
+          "quantity": "580",
+          "unit": "ml"
+        },
+        {
+          "name": "baking powder",
+          "ingredient": "Baking powder",
+          "quantity": "2",
+          "unit": "tsp"
+        },
+        {
+          "name": "butter",
+          "ingredient": "Butter",
+          "quantity": "80",
+          "unit": "g"
+        },
+        {
+          "name": "honey",
+          "ingredient": "Honey",
+          "quantity": "100",
+          "unit": "g"
+        }
+      ],
+      "steps": [
+        {
+          "instruction": "Blend the semolina, flour, yeast, sugar, salt and water for 2 full minutes, until the batter is smooth and thin as cream."
+        },
+        {
+          "instruction": "Add the baking powder and blend for a few seconds more."
+        },
+        {
+          "instruction": "Cover and rest until the surface is full of small bubbles.",
+          "duration_seconds": 2400
+        },
+        {
+          "instruction": "Heat a nonstick pan over medium heat, without oil. Stir the batter and pour in a small ladle."
+        },
+        {
+          "instruction": "Cook on one side only, until the top is dry and covered with holes. Do not turn it.",
+          "duration_seconds": 180
+        },
+        {
+          "instruction": "Lay the pancakes side by side on a towel, not in a pile, until they cool. Wipe the pan with a damp cloth between two pancakes."
+        },
+        {
+          "instruction": "Melt the butter with the honey and pour it over the pancakes."
+        }
+      ]
+    },
+    {
+      "title": "Chebakia, sesame flowers in honey",
+      "wikipedia": "Chebakia",
+      "description": "Crisp ribbons of sesame dough folded into flowers, fried, and soaked in warm honey. They stand beside the harira on every Ramadan table, and one batch lasts for weeks.",
+      "servings": 20,
+      "prep_minutes": 90,
+      "cook_minutes": 45,
+      "total_minutes": 180,
+      "difficulty": "hard",
+      "course": "dessert",
+      "countries": [
+        "MA"
+      ],
+      "terms": [
+        {
+          "kind": "specialty",
+          "name": "Dessert"
+        }
+      ],
+      "ingredients": [
+        {
+          "name": "sesame seeds",
+          "ingredient": "Sesame",
+          "quantity": "200",
+          "unit": "g",
+          "note": "toasted"
+        },
+        {
+          "name": "flour",
+          "ingredient": "Flour",
+          "quantity": "500",
+          "unit": "g"
+        },
+        {
+          "name": "ground cinnamon",
+          "ingredient": "Cinnamon",
+          "quantity": "2",
+          "unit": "tsp"
+        },
+        {
+          "name": "ground anise",
+          "ingredient": "Anise",
+          "quantity": "2",
+          "unit": "tsp"
+        },
+        {
+          "name": "salt",
+          "ingredient": "Salt",
+          "quantity": "0.5",
+          "unit": "tsp"
+        },
+        {
+          "name": "dry yeast",
+          "ingredient": "Yeast",
+          "quantity": "1",
+          "unit": "tsp"
+        },
+        {
+          "name": "saffron",
+          "ingredient": "Saffron",
+          "quantity": "1",
+          "note": "a pinch, crumbled"
+        },
+        {
+          "name": "egg",
+          "ingredient": "Egg",
+          "quantity": "1"
+        },
+        {
+          "name": "butter",
+          "ingredient": "Butter",
+          "quantity": "80",
+          "unit": "g",
+          "note": "melted"
+        },
+        {
+          "name": "olive oil",
+          "ingredient": "Olive oil",
+          "quantity": "60",
+          "unit": "ml"
+        },
+        {
+          "name": "vinegar",
+          "ingredient": "Vinegar",
+          "quantity": "2",
+          "unit": "tbsp"
+        },
+        {
+          "name": "orange blossom water",
+          "ingredient": "Orange blossom water",
+          "quantity": "80",
+          "unit": "ml"
+        },
+        {
+          "name": "water",
+          "ingredient": "Water",
+          "quantity": "60",
+          "unit": "ml",
+          "note": "lukewarm, about"
+        },
+        {
+          "name": "honey",
+          "ingredient": "Honey",
+          "quantity": "1",
+          "unit": "kg"
+        },
+        {
+          "name": "frying oil",
+          "ingredient": "Oil",
+          "quantity": "1",
+          "unit": "l"
+        }
+      ],
+      "steps": [
+        {
+          "instruction": "Grind 150 g of the sesame seeds to a powder. Mix it with the flour, cinnamon, anise, salt, yeast and saffron."
+        },
+        {
+          "instruction": "Add the egg, butter, olive oil, vinegar and 60 ml of the orange blossom water. Knead with as much of the water as you need for a firm, smooth dough.",
+          "duration_seconds": 600
+        },
+        {
+          "instruction": "Divide it into 4 balls, cover, and rest them.",
+          "duration_seconds": 1800
+        },
+        {
+          "instruction": "Roll each ball out 2 mm thick and cut rectangles of 8 x 10 cm. Cut four slits lengthwise in each, without reaching the edges."
+        },
+        {
+          "instruction": "Pass a finger under every second strip, lift, and pinch two opposite corners together while you turn the piece through itself, like a loose flower."
+        },
+        {
+          "instruction": "Warm the honey with the rest of the orange blossom water in a wide pot, and keep it warm on very low heat."
+        },
+        {
+          "instruction": "Heat the frying oil to 165 °C. Fry the flowers in batches, turning them, until deep brown and crisp.",
+          "duration_seconds": 420
+        },
+        {
+          "instruction": "Drain them for a few seconds and push them straight into the warm honey for 5 minutes.",
+          "duration_seconds": 300
+        },
+        {
+          "instruction": "Lift them into a sieve, sprinkle with the other sesame seeds, and cool. They keep for 3 weeks in a closed box."
+        }
+      ]
+    },
+    {
+      "title": "Sfenj, Moroccan doughnuts",
+      "wikipedia": "Sfenj",
+      "description": "Rings of very wet dough, crisp outside and full of air inside, sold on a loop of palm leaf in the morning. The dough must stick to your hands: a dry one gives heavy rings.",
+      "servings": 6,
+      "prep_minutes": 25,
+      "cook_minutes": 30,
+      "total_minutes": 160,
+      "difficulty": "medium",
+      "course": "dessert",
+      "countries": [
+        "MA",
+        "DZ",
+        "TN",
+        "LY"
+      ],
+      "terms": [
+        {
+          "kind": "specialty",
+          "name": "Fritter"
+        }
+      ],
+      "ingredients": [
+        {
+          "name": "flour",
+          "ingredient": "Flour",
+          "quantity": "500",
+          "unit": "g"
+        },
+        {
+          "name": "dry yeast",
+          "ingredient": "Yeast",
+          "quantity": "7",
+          "unit": "g"
+        },
+        {
+          "name": "salt",
+          "ingredient": "Salt",
+          "quantity": "1.5",
+          "unit": "tsp"
+        },
+        {
+          "name": "sugar",
+          "ingredient": "Sugar",
+          "quantity": "1",
+          "unit": "tsp",
+          "note": "for the dough"
+        },
+        {
+          "name": "lukewarm water",
+          "ingredient": "Water",
+          "quantity": "390",
+          "unit": "ml"
+        },
+        {
+          "name": "frying oil",
+          "ingredient": "Oil",
+          "quantity": "1.5",
+          "unit": "l"
+        },
+        {
+          "name": "sugar",
+          "ingredient": "Sugar",
+          "quantity": "100",
+          "unit": "g",
+          "note": "to serve"
+        }
+      ],
+      "steps": [
+        {
+          "instruction": "Mix the flour, yeast, salt and the sugar for the dough. Pour in the water and beat with your hand for 10 minutes, slapping the dough against the bowl, until it is sticky and elastic.",
+          "duration_seconds": 600
+        },
+        {
+          "instruction": "Cover and let it rise until it is more than double and full of bubbles.",
+          "duration_seconds": 6300
+        },
+        {
+          "instruction": "Heat the frying oil to 180 °C. Keep a bowl of water beside you."
+        },
+        {
+          "instruction": "Wet your hands and pull off a piece as big as a small egg. Push your thumb through the middle and stretch it into a ring."
+        },
+        {
+          "instruction": "Lower it into the oil. Fry three or four at a time, turning once, until golden and light.",
+          "duration_seconds": 300
+        },
+        {
+          "instruction": "Drain on paper and eat hot, with the sugar."
+        }
       ]
     }
   ]

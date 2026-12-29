@@ -8,6 +8,7 @@
       "description": "Diamond-shaped pastries with crackling leaves around hot ricotta, sold on every street in Malta. The dough is stretched very thin, spread with fat and rolled up.",
       "servings": 16, "prep_minutes": 75, "cook_minutes": 35, "total_minutes": 230,
       "difficulty": "hard",
+      "course": "starter",
       "countries": ["MT"],
       "terms": [{"kind": "specialty", "name": "Pastry"}],
       "ingredients": [
@@ -39,6 +40,7 @@
       "description": "Rabbit marinated in red wine and garlic, then simmered with tomato and peas until it leaves the bone. It is often named as the national dish. The sauce goes over spaghetti first.",
       "servings": 4, "prep_minutes": 25, "cook_minutes": 105, "total_minutes": 370,
       "difficulty": "easy",
+      "course": "main",
       "countries": ["MT"],
       "terms": [{"kind": "specialty", "name": "Stew"}],
       "ingredients": [
@@ -72,6 +74,7 @@
       "description": "Pastry diamonds filled with dates, anise and orange, fried until crisp and sold hot at village feasts. Vanilla ice cream melts well over them.",
       "servings": 20, "prep_minutes": 45, "cook_minutes": 20, "total_minutes": 110,
       "difficulty": "medium",
+      "course": "dessert",
       "countries": ["MT"],
       "terms": [{"kind": "specialty", "name": "Pastry"}, {"kind": "specialty", "name": "Dessert"}, {"kind": "specialty", "name": "Fritter"}],
       "ingredients": [

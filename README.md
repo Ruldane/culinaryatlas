@@ -4,7 +4,7 @@
 
 **Cook your way around the world, one plate at a time.**
 
-243 countries and territories. 823 classic dishes. A pantry that plans dinner, an assistant that quotes its sources, and a kitchen where everything moves.
+243 countries and territories. 1348 classic dishes. A pantry that plans dinner, an assistant that quotes its sources, and a kitchen where everything moves.
 
 ![A recipe page: the foods turn around the plate, then fly to the basket](docs/images/alive.webp)
 
@@ -29,6 +29,7 @@ Prefer stillness? One button at the foot of every page calms everything, and the
 
 **Discover**
 - Browse by country on an atlas, or search by words, spelling mistakes, meaning, time, diet and foods to avoid.
+- Filter as a cook thinks: quick or slow, little work, a short list, no meat or fish, and nine kinds of dishes.
 - Meet the *cousins* of a dish: recipes from elsewhere that share its main foods.
 - Collect a stamp in your *culinary passport* for each country you cook.
 
@@ -155,7 +156,7 @@ python scripts/rehearse_production.py
 ## Honest limits
 
 - The site runs on one computer. It has never met the public.
-- An AI wrote 735 of the 823 classics, and nobody has cooked them. The other 88 come from Wikibooks. All of them stay hidden until an administrator approves them.
+- An AI wrote 1217 of the 1348 classics, and nobody has cooked them. The other 131 come from Wikibooks. All of them stay hidden until an administrator approves them.
 - An AI also wrote the food safety rules, the list of allergens and the French texts. A specialist should read them before anyone relies on them.
 - "Culinary Atlas" is a working title.
 

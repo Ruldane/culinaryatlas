@@ -8,6 +8,7 @@
       "description": "Beef on the bone boiled with nothing but salt until it falls apart, then pounded into rich threads. Shank and neck, with their marrow and gelatin, taste best.",
       "servings": 6, "prep_minutes": 10, "cook_minutes": 240, "total_minutes": 250,
       "difficulty": "easy",
+      "course": "main",
       "countries": ["BW", "ZA"],
       "terms": [{"kind": "specialty", "name": "Stew"}],
       "ingredients": [
@@ -32,6 +33,7 @@
       "description": "Cracked white maize and beans cooked together until creamy, served at weddings and other big gatherings. An overnight soak saves more than an hour of cooking.",
       "servings": 6, "prep_minutes": 10, "cook_minutes": 130, "total_minutes": 620,
       "difficulty": "easy",
+      "course": "side",
       "countries": ["BW", "ZA"],
       "terms": [{"kind": "specialty", "name": "Porridge"}],
       "ingredients": [
@@ -56,6 +58,7 @@
       "description": "Free-range chicken stewed in an iron pot, with soft yeast dumplings steamed on top of the sauce. Keep the lid shut while the dumplings cook, or they turn heavy.",
       "servings": 6, "prep_minutes": 30, "cook_minutes": 110, "total_minutes": 140,
       "difficulty": "medium",
+      "course": "main",
       "countries": ["BW"],
       "terms": [{"kind": "specialty", "name": "Stew"}, {"kind": "specialty", "name": "Dumpling"}],
       "ingredients": [
@@ -88,6 +91,7 @@
       "description": "Thick round breads baked slowly in a dry pan until they sound hollow. Keep the heat low, so that the middle is done before the crust gets dark.",
       "servings": 4, "prep_minutes": 25, "cook_minutes": 30, "total_minutes": 115,
       "difficulty": "easy",
+      "course": "bread",
       "countries": ["BW"],
       "terms": [{"kind": "specialty", "name": "Bread"}],
       "ingredients": [

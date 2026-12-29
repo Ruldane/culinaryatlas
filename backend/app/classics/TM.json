@@ -11,6 +11,7 @@
       "cook_minutes": 50,
       "total_minutes": 135,
       "difficulty": "medium",
+      "course": "main",
       "countries": ["TM"],
       "terms": [{"kind": "specialty", "name": "Pie"}],
       "ingredients": [
@@ -47,6 +48,7 @@
       "cook_minutes": 100,
       "total_minutes": 120,
       "difficulty": "easy",
+      "course": "main",
       "countries": ["TM"],
       "terms": [{"kind": "specialty", "name": "Stew"}],
       "ingredients": [
@@ -80,6 +82,7 @@
       "cook_minutes": 85,
       "total_minutes": 620,
       "difficulty": "easy",
+      "course": "soup",
       "countries": ["TM"],
       "terms": [{"kind": "specialty", "name": "Soup"}, {"kind": "specialty", "name": "Noodles"}],
       "ingredients": [
@@ -115,6 +118,7 @@
       "cook_minutes": 25,
       "total_minutes": 150,
       "difficulty": "easy",
+      "course": "dessert",
       "countries": ["TM"],
       "terms": [{"kind": "specialty", "name": "Fritter"}, {"kind": "specialty", "name": "Dessert"}],
       "ingredients": [

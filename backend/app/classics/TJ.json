@@ -11,6 +11,7 @@
       "cook_minutes": 20,
       "total_minutes": 45,
       "difficulty": "easy",
+      "course": "main",
       "countries": ["TJ"],
       "terms": [],
       "ingredients": [
@@ -45,6 +46,7 @@
       "cook_minutes": 110,
       "total_minutes": 630,
       "difficulty": "medium",
+      "course": "soup",
       "countries": ["TJ"],
       "terms": [{"kind": "specialty", "name": "Soup"}, {"kind": "specialty", "name": "Noodles"}],
       "ingredients": [
@@ -83,6 +85,7 @@
       "cook_minutes": 35,
       "total_minutes": 130,
       "difficulty": "medium",
+      "course": "starter",
       "countries": ["TJ", "UZ"],
       "terms": [{"kind": "specialty", "name": "Pastry"}],
       "ingredients": [
@@ -119,6 +122,7 @@
       "cook_minutes": 20,
       "total_minutes": 150,
       "difficulty": "easy",
+      "course": "bread",
       "countries": ["TJ"],
       "terms": [{"kind": "specialty", "name": "Bread"}],
       "ingredients": [

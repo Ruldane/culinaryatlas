@@ -6,96 +6,1934 @@
       "title": "Coxinha, chicken croquettes",
       "wikipedia": "Coxinha",
       "description": "Teardrop-shaped snacks from São Paulo with creamy shredded chicken in a soft dough and a crisp crust. Work the dough while it is still warm, because it cracks when it is cold.",
-      "servings": 6, "prep_minutes": 70, "cook_minutes": 60, "total_minutes": 160,
+      "servings": 6,
+      "prep_minutes": 70,
+      "cook_minutes": 60,
+      "total_minutes": 160,
       "difficulty": "hard",
-      "countries": ["BR"],
-      "terms": [{"kind": "region", "name": "São Paulo", "country": "BR"}, {"kind": "specialty", "name": "Fritter"}],
+      "course": "starter",
+      "countries": [
+        "BR"
+      ],
+      "terms": [
+        {
+          "kind": "region",
+          "name": "São Paulo",
+          "country": "BR"
+        },
+        {
+          "kind": "specialty",
+          "name": "Fritter"
+        }
+      ],
       "ingredients": [
-        {"name": "boneless chicken breasts", "ingredient": "Chicken", "quantity": "600", "unit": "g"},
-        {"name": "water", "ingredient": "Water", "quantity": "1.2", "unit": "l"},
-        {"name": "salt", "ingredient": "Salt", "quantity": "2", "unit": "tsp"},
-        {"name": "bay leaf", "ingredient": "Bay leaf", "quantity": "1"},
-        {"name": "butter", "ingredient": "Butter", "quantity": "70", "unit": "g"},
-        {"name": "onion", "ingredient": "Onion", "quantity": "1", "note": "finely chopped"},
-        {"name": "garlic", "ingredient": "Garlic", "quantity": "2", "unit": "clove", "note": "chopped"},
-        {"name": "tomato paste", "ingredient": "Tomato paste", "quantity": "1", "unit": "tbsp"},
-        {"name": "cream cheese", "ingredient": "Cream cheese", "quantity": "150", "unit": "g", "note": "or requeijão"},
-        {"name": "parsley", "ingredient": "Parsley", "quantity": "3", "unit": "tbsp", "note": "chopped"},
-        {"name": "wheat flour", "ingredient": "Flour", "quantity": "420", "unit": "g"},
-        {"name": "eggs", "ingredient": "Egg", "quantity": "2"},
-        {"name": "milk", "ingredient": "Milk", "quantity": "50", "unit": "ml"},
-        {"name": "fine dry breadcrumbs", "ingredient": "Breadcrumbs", "quantity": "200", "unit": "g"},
-        {"name": "vegetable oil", "ingredient": "Vegetable oil", "quantity": "1.5", "unit": "l", "note": "for frying"}
+        {
+          "name": "boneless chicken breasts",
+          "ingredient": "Chicken",
+          "quantity": "600",
+          "unit": "g"
+        },
+        {
+          "name": "water",
+          "ingredient": "Water",
+          "quantity": "1.2",
+          "unit": "l"
+        },
+        {
+          "name": "salt",
+          "ingredient": "Salt",
+          "quantity": "2",
+          "unit": "tsp"
+        },
+        {
+          "name": "bay leaf",
+          "ingredient": "Bay leaf",
+          "quantity": "1"
+        },
+        {
+          "name": "butter",
+          "ingredient": "Butter",
+          "quantity": "70",
+          "unit": "g"
+        },
+        {
+          "name": "onion",
+          "ingredient": "Onion",
+          "quantity": "1",
+          "note": "finely chopped"
+        },
+        {
+          "name": "garlic",
+          "ingredient": "Garlic",
+          "quantity": "2",
+          "unit": "clove",
+          "note": "chopped"
+        },
+        {
+          "name": "tomato paste",
+          "ingredient": "Tomato paste",
+          "quantity": "1",
+          "unit": "tbsp"
+        },
+        {
+          "name": "cream cheese",
+          "ingredient": "Cream cheese",
+          "quantity": "150",
+          "unit": "g",
+          "note": "or requeijão"
+        },
+        {
+          "name": "parsley",
+          "ingredient": "Parsley",
+          "quantity": "3",
+          "unit": "tbsp",
+          "note": "chopped"
+        },
+        {
+          "name": "wheat flour",
+          "ingredient": "Flour",
+          "quantity": "420",
+          "unit": "g"
+        },
+        {
+          "name": "eggs",
+          "ingredient": "Egg",
+          "quantity": "2"
+        },
+        {
+          "name": "milk",
+          "ingredient": "Milk",
+          "quantity": "50",
+          "unit": "ml"
+        },
+        {
+          "name": "fine dry breadcrumbs",
+          "ingredient": "Breadcrumbs",
+          "quantity": "200",
+          "unit": "g"
+        },
+        {
+          "name": "vegetable oil",
+          "ingredient": "Vegetable oil",
+          "quantity": "1.5",
+          "unit": "l",
+          "note": "for frying"
+        }
       ],
       "steps": [
-        {"instruction": "Simmer the chicken in the water with the salt and bay leaf until it reads 74 °C in the center. Keep the broth and shred the chicken finely.", "duration_seconds": 1200},
-        {"instruction": "Soften the onion and garlic in 20 g of the butter. Stir in the tomato paste and chicken and cook until dry, then add the cream cheese and parsley off the heat. Chill this filling.", "duration_seconds": 1200},
-        {"instruction": "Measure 850 ml of the broth into a pot, add the rest of the butter and bring to a boil. Tip in all the flour at once and stir hard over low heat until the dough is a smooth ball that leaves the pot clean.", "duration_seconds": 240},
-        {"instruction": "Knead the dough on an oiled surface as soon as you can touch it, until it is silky. Keep it covered."},
-        {"instruction": "Press a piece the size of an egg into a cup in your palm, add a spoonful of filling and close it to a point, like a pear. Make about 24."},
-        {"instruction": "Beat the eggs with the milk. Dip the coxinhas in the egg, then roll them in the breadcrumbs."},
-        {"instruction": "Heat the vegetable oil in a deep pot, no more than half full, to 175 °C. Fry 5 or 6 at a time until deep golden and hot in the middle, about 5 minutes.", "duration_seconds": 1500},
-        {"instruction": "Drain on kitchen paper and serve hot."}
+        {
+          "instruction": "Simmer the chicken in the water with the salt and bay leaf until it reads 74 °C in the center. Keep the broth and shred the chicken finely.",
+          "duration_seconds": 1200
+        },
+        {
+          "instruction": "Soften the onion and garlic in 20 g of the butter. Stir in the tomato paste and chicken and cook until dry, then add the cream cheese and parsley off the heat. Chill this filling.",
+          "duration_seconds": 1200
+        },
+        {
+          "instruction": "Measure 850 ml of the broth into a pot, add the rest of the butter and bring to a boil. Tip in all the flour at once and stir hard over low heat until the dough is a smooth ball that leaves the pot clean.",
+          "duration_seconds": 240
+        },
+        {
+          "instruction": "Knead the dough on an oiled surface as soon as you can touch it, until it is silky. Keep it covered."
+        },
+        {
+          "instruction": "Press a piece the size of an egg into a cup in your palm, add a spoonful of filling and close it to a point, like a pear. Make about 24."
+        },
+        {
+          "instruction": "Beat the eggs with the milk. Dip the coxinhas in the egg, then roll them in the breadcrumbs."
+        },
+        {
+          "instruction": "Heat the vegetable oil in a deep pot, no more than half full, to 175 °C. Fry 5 or 6 at a time until deep golden and hot in the middle, about 5 minutes.",
+          "duration_seconds": 1500
+        },
+        {
+          "instruction": "Drain on kitchen paper and serve hot."
+        }
       ]
     },
     {
       "title": "Feijão tropeiro, beans with sausage and cassava flour",
       "wikipedia": "Feijão tropeiro",
       "description": "Whole beans tossed with bacon, sausage, egg, greens and toasted cassava flour, once the food of mule drivers. Keep the beans a little firm, so that they stay whole in the pan.",
-      "servings": 6, "prep_minutes": 30, "cook_minutes": 85, "total_minutes": 595,
+      "servings": 6,
+      "prep_minutes": 30,
+      "cook_minutes": 85,
+      "total_minutes": 595,
       "difficulty": "easy",
-      "countries": ["BR"],
-      "terms": [{"kind": "region", "name": "Minas Gerais", "country": "BR"}],
+      "course": "side",
+      "countries": [
+        "BR"
+      ],
+      "terms": [
+        {
+          "kind": "region",
+          "name": "Minas Gerais",
+          "country": "BR"
+        }
+      ],
       "ingredients": [
-        {"name": "dried pinto beans", "ingredient": "Pinto bean", "quantity": "350", "unit": "g", "note": "or feijão carioca"},
-        {"name": "bay leaf", "ingredient": "Bay leaf", "quantity": "1"},
-        {"name": "bacon in one piece", "ingredient": "Bacon", "quantity": "200", "unit": "g", "note": "diced"},
-        {"name": "fresh pork sausage", "ingredient": "Sausage", "quantity": "350", "unit": "g", "note": "linguiça, sliced"},
-        {"name": "eggs", "ingredient": "Egg", "quantity": "4", "note": "beaten"},
-        {"name": "onion", "ingredient": "Onion", "quantity": "1", "note": "chopped"},
-        {"name": "garlic", "ingredient": "Garlic", "quantity": "4", "unit": "clove", "note": "chopped"},
-        {"name": "collard greens", "ingredient": "Collard greens", "quantity": "200", "unit": "g", "note": "stalks removed, in fine strips, or kale"},
-        {"name": "toasted cassava flour", "ingredient": "Cassava flour", "quantity": "180", "unit": "g", "note": "farinha de mandioca torrada, not the raw starch or fufu flour"},
-        {"name": "salt", "ingredient": "Salt", "quantity": "1.5", "unit": "tsp"},
-        {"name": "black pepper", "ingredient": "Black pepper", "quantity": "0.5", "unit": "tsp"},
-        {"name": "spring onions", "ingredient": "Spring onion", "quantity": "4", "note": "sliced"},
-        {"name": "parsley", "ingredient": "Parsley", "quantity": "4", "unit": "tbsp", "note": "chopped"}
+        {
+          "name": "dried pinto beans",
+          "ingredient": "Pinto bean",
+          "quantity": "350",
+          "unit": "g",
+          "note": "or feijão carioca"
+        },
+        {
+          "name": "bay leaf",
+          "ingredient": "Bay leaf",
+          "quantity": "1"
+        },
+        {
+          "name": "bacon in one piece",
+          "ingredient": "Bacon",
+          "quantity": "200",
+          "unit": "g",
+          "note": "diced"
+        },
+        {
+          "name": "fresh pork sausage",
+          "ingredient": "Sausage",
+          "quantity": "350",
+          "unit": "g",
+          "note": "linguiça, sliced"
+        },
+        {
+          "name": "eggs",
+          "ingredient": "Egg",
+          "quantity": "4",
+          "note": "beaten"
+        },
+        {
+          "name": "onion",
+          "ingredient": "Onion",
+          "quantity": "1",
+          "note": "chopped"
+        },
+        {
+          "name": "garlic",
+          "ingredient": "Garlic",
+          "quantity": "4",
+          "unit": "clove",
+          "note": "chopped"
+        },
+        {
+          "name": "collard greens",
+          "ingredient": "Collard greens",
+          "quantity": "200",
+          "unit": "g",
+          "note": "stalks removed, in fine strips, or kale"
+        },
+        {
+          "name": "toasted cassava flour",
+          "ingredient": "Cassava flour",
+          "quantity": "180",
+          "unit": "g",
+          "note": "farinha de mandioca torrada, not the raw starch or fufu flour"
+        },
+        {
+          "name": "salt",
+          "ingredient": "Salt",
+          "quantity": "1.5",
+          "unit": "tsp"
+        },
+        {
+          "name": "black pepper",
+          "ingredient": "Black pepper",
+          "quantity": "0.5",
+          "unit": "tsp"
+        },
+        {
+          "name": "spring onions",
+          "ingredient": "Spring onion",
+          "quantity": "4",
+          "note": "sliced"
+        },
+        {
+          "name": "parsley",
+          "ingredient": "Parsley",
+          "quantity": "4",
+          "unit": "tbsp",
+          "note": "chopped"
+        }
       ],
       "steps": [
-        {"instruction": "Soak the beans in cold water overnight and drain them.", "duration_seconds": 28800},
-        {"instruction": "Cover them with fresh water, add the bay leaf and boil hard for 10 minutes. Simmer until tender but whole, then drain well.", "duration_seconds": 3000},
-        {"instruction": "Fry the bacon slowly in a very wide pan until crisp and lift it out. Keep the fat in the pan.", "duration_seconds": 600},
-        {"instruction": "Fry the sausage in this fat until brown and 71 °C in the center. Set it aside with the bacon.", "duration_seconds": 600},
-        {"instruction": "Pour in the eggs, let them set and break them into large, fully cooked pieces. Take them out.", "duration_seconds": 180},
-        {"instruction": "Soften the onion and garlic in the pan, then add the collard greens and turn them until they wilt.", "duration_seconds": 420},
-        {"instruction": "Add the beans, salt and pepper and heat through. Rain in the cassava flour while you stir, until it has taken up the fat but the mixture is still moist.", "duration_seconds": 180},
-        {"instruction": "Fold in the bacon, sausage, eggs, spring onions and parsley. Serve at once."}
+        {
+          "instruction": "Soak the beans in cold water overnight and drain them.",
+          "duration_seconds": 28800
+        },
+        {
+          "instruction": "Cover them with fresh water, add the bay leaf and boil hard for 10 minutes. Simmer until tender but whole, then drain well.",
+          "duration_seconds": 3000
+        },
+        {
+          "instruction": "Fry the bacon slowly in a very wide pan until crisp and lift it out. Keep the fat in the pan.",
+          "duration_seconds": 600
+        },
+        {
+          "instruction": "Fry the sausage in this fat until brown and 71 °C in the center. Set it aside with the bacon.",
+          "duration_seconds": 600
+        },
+        {
+          "instruction": "Pour in the eggs, let them set and break them into large, fully cooked pieces. Take them out.",
+          "duration_seconds": 180
+        },
+        {
+          "instruction": "Soften the onion and garlic in the pan, then add the collard greens and turn them until they wilt.",
+          "duration_seconds": 420
+        },
+        {
+          "instruction": "Add the beans, salt and pepper and heat through. Rain in the cassava flour while you stir, until it has taken up the fat but the mixture is still moist.",
+          "duration_seconds": 180
+        },
+        {
+          "instruction": "Fold in the bacon, sausage, eggs, spring onions and parsley. Serve at once."
+        }
       ]
     },
     {
       "title": "Quindim, coconut and egg yolk custards",
       "wikipedia": "Quindim",
       "description": "Glossy yellow custards with a layer of coconut at the bottom, very sweet and very small. Strain the yolks and do not beat them, because foam spoils the mirror surface.",
-      "servings": 10, "prep_minutes": 20, "cook_minutes": 45, "total_minutes": 275,
+      "servings": 10,
+      "prep_minutes": 20,
+      "cook_minutes": 45,
+      "total_minutes": 275,
       "difficulty": "medium",
-      "countries": ["BR"],
-      "terms": [{"kind": "specialty", "name": "Dessert"}],
+      "course": "dessert",
+      "countries": [
+        "BR"
+      ],
+      "terms": [
+        {
+          "kind": "specialty",
+          "name": "Dessert"
+        }
+      ],
       "ingredients": [
-        {"name": "soft butter", "ingredient": "Butter", "quantity": "50", "unit": "g", "note": "plus a little for the molds"},
-        {"name": "sugar", "ingredient": "Sugar", "quantity": "240", "unit": "g", "note": "plus 2 tablespoons for the molds"},
-        {"name": "unsweetened desiccated coconut", "ingredient": "Coconut", "quantity": "120", "unit": "g"},
-        {"name": "coconut milk", "ingredient": "Coconut milk", "quantity": "200", "unit": "ml"},
-        {"name": "egg yolks", "ingredient": "Egg", "quantity": "11"},
-        {"name": "salt", "ingredient": "Salt", "text": "A pinch of salt"}
+        {
+          "name": "soft butter",
+          "ingredient": "Butter",
+          "quantity": "50",
+          "unit": "g",
+          "note": "plus a little for the molds"
+        },
+        {
+          "name": "sugar",
+          "ingredient": "Sugar",
+          "quantity": "240",
+          "unit": "g",
+          "note": "plus 2 tablespoons for the molds"
+        },
+        {
+          "name": "unsweetened desiccated coconut",
+          "ingredient": "Coconut",
+          "quantity": "120",
+          "unit": "g"
+        },
+        {
+          "name": "coconut milk",
+          "ingredient": "Coconut milk",
+          "quantity": "200",
+          "unit": "ml"
+        },
+        {
+          "name": "egg yolks",
+          "ingredient": "Egg",
+          "quantity": "11"
+        },
+        {
+          "name": "salt",
+          "ingredient": "Salt",
+          "text": "A pinch of salt"
+        }
       ],
       "steps": [
-        {"instruction": "Mix the coconut with the coconut milk and let it swell.", "duration_seconds": 900},
-        {"instruction": "Heat the oven to 170 °C. Butter 10 small metal or glass molds well and coat them with sugar."},
-        {"instruction": "Press the egg yolks through a sieve without rubbing the skins. Stir in the sugar, soft butter, salt and coconut with a spoon, gently, until even."},
-        {"instruction": "Fill the molds and let them stand for 10 minutes, so that the coconut rises. It becomes the base when you turn them out.", "duration_seconds": 600},
-        {"instruction": "Set the molds in a deep tray, pour in hot water to half their height and bake until they are firm, golden on top and at least 71 °C in the center.", "duration_seconds": 2700},
-        {"instruction": "Cool them, then chill them until cold.", "duration_seconds": 10800},
-        {"instruction": "Dip the molds in hot water for a few seconds, run a thin knife around the edge and turn the quindins out."}
+        {
+          "instruction": "Mix the coconut with the coconut milk and let it swell.",
+          "duration_seconds": 900
+        },
+        {
+          "instruction": "Heat the oven to 170 °C. Butter 10 small metal or glass molds well and coat them with sugar."
+        },
+        {
+          "instruction": "Press the egg yolks through a sieve without rubbing the skins. Stir in the sugar, soft butter, salt and coconut with a spoon, gently, until even."
+        },
+        {
+          "instruction": "Fill the molds and let them stand for 10 minutes, so that the coconut rises. It becomes the base when you turn them out.",
+          "duration_seconds": 600
+        },
+        {
+          "instruction": "Set the molds in a deep tray, pour in hot water to half their height and bake until they are firm, golden on top and at least 71 °C in the center.",
+          "duration_seconds": 2700
+        },
+        {
+          "instruction": "Cool them, then chill them until cold.",
+          "duration_seconds": 10800
+        },
+        {
+          "instruction": "Dip the molds in hot water for a few seconds, run a thin knife around the edge and turn the quindins out."
+        }
+      ]
+    },
+    {
+      "title": "Picanha na brasa, grilled rump cap",
+      "wikipedia": "Picanha",
+      "description": "The star of the Brazilian barbecue: thick slices of rump cap bent on skewers, seasoned with coarse salt only. The fat outside melts over the meat while it cooks.",
+      "servings": 6,
+      "prep_minutes": 25,
+      "cook_minutes": 25,
+      "total_minutes": 55,
+      "difficulty": "easy",
+      "course": "main",
+      "countries": [
+        "BR"
+      ],
+      "terms": [
+        {
+          "kind": "specialty",
+          "name": "Grill"
+        }
+      ],
+      "ingredients": [
+        {
+          "name": "picanha",
+          "ingredient": "Beef",
+          "quantity": "1.3",
+          "unit": "kg",
+          "note": "rump cap, with its layer of fat"
+        },
+        {
+          "name": "coarse sea salt",
+          "ingredient": "Salt",
+          "quantity": "2",
+          "unit": "tbsp"
+        },
+        {
+          "name": "tomatoes",
+          "ingredient": "Tomato",
+          "quantity": "3",
+          "note": "in small cubes",
+          "section": "For the tomato vinaigrette"
+        },
+        {
+          "name": "onion",
+          "ingredient": "Onion",
+          "quantity": "1",
+          "note": "finely chopped",
+          "section": "For the tomato vinaigrette"
+        },
+        {
+          "name": "green pepper",
+          "ingredient": "Bell pepper",
+          "quantity": "0.5",
+          "note": "finely chopped",
+          "section": "For the tomato vinaigrette"
+        },
+        {
+          "name": "flat parsley",
+          "ingredient": "Parsley",
+          "quantity": "3",
+          "unit": "tbsp",
+          "note": "chopped",
+          "section": "For the tomato vinaigrette"
+        },
+        {
+          "name": "white vinegar",
+          "ingredient": "Vinegar",
+          "quantity": "4",
+          "unit": "tbsp",
+          "section": "For the tomato vinaigrette"
+        },
+        {
+          "name": "olive oil",
+          "ingredient": "Olive oil",
+          "quantity": "4",
+          "unit": "tbsp",
+          "section": "For the tomato vinaigrette"
+        },
+        {
+          "name": "fine salt",
+          "ingredient": "Salt",
+          "quantity": "0.5",
+          "unit": "tsp",
+          "section": "For the tomato vinaigrette"
+        }
+      ],
+      "steps": [
+        {
+          "instruction": "Mix the tomatoes, onion, green pepper, parsley, vinegar, olive oil and fine salt. Keep the vinaigrette cold."
+        },
+        {
+          "instruction": "Light a charcoal fire and wait until the coals are covered with grey ash."
+        },
+        {
+          "instruction": "Score the fat of the picanha lightly. Cut the meat along the grain in slices 4 cm thick, so that each guest can cut across it."
+        },
+        {
+          "instruction": "Bend each slice into a C with the fat outside and push it onto strong skewers. Rub it with the coarse salt."
+        },
+        {
+          "instruction": "Grill the fat side first until golden, moving the skewers when the fire flares.",
+          "duration_seconds": 360
+        },
+        {
+          "instruction": "Turn and grill the other sides for 12 to 18 minutes, until the meat has 63 °C in the center for medium.",
+          "duration_seconds": 900
+        },
+        {
+          "instruction": "Rest it for 5 minutes, knock off the extra salt and carve thin slices. Serve with the vinaigrette.",
+          "duration_seconds": 300
+        }
+      ],
+      "pictured": false
+    },
+    {
+      "title": "Bobó de camarão, shrimp in cassava cream",
+      "wikipedia": "Bobó de camarão",
+      "description": "Shrimp in a thick cream of cassava and coconut milk, colored by red palm oil. Serve it with white rice. Frozen peeled cassava works very well.",
+      "servings": 6,
+      "prep_minutes": 35,
+      "cook_minutes": 55,
+      "total_minutes": 90,
+      "difficulty": "medium",
+      "course": "main",
+      "countries": [
+        "BR"
+      ],
+      "terms": [
+        {
+          "kind": "region",
+          "name": "Bahia",
+          "country": "BR"
+        },
+        {
+          "kind": "specialty",
+          "name": "Stew"
+        }
+      ],
+      "ingredients": [
+        {
+          "name": "cassava",
+          "ingredient": "Cassava",
+          "quantity": "800",
+          "unit": "g",
+          "note": "peeled, in pieces"
+        },
+        {
+          "name": "raw shrimp",
+          "ingredient": "Shrimp",
+          "quantity": "800",
+          "unit": "g",
+          "note": "peeled and cleaned"
+        },
+        {
+          "name": "lime",
+          "ingredient": "Lime",
+          "quantity": "1"
+        },
+        {
+          "name": "garlic",
+          "ingredient": "Garlic",
+          "quantity": "4",
+          "unit": "clove",
+          "note": "finely chopped"
+        },
+        {
+          "name": "salt",
+          "ingredient": "Salt",
+          "quantity": "2",
+          "unit": "tsp"
+        },
+        {
+          "name": "olive oil",
+          "ingredient": "Olive oil",
+          "quantity": "2",
+          "unit": "tbsp"
+        },
+        {
+          "name": "onions",
+          "ingredient": "Onion",
+          "quantity": "2",
+          "note": "finely chopped"
+        },
+        {
+          "name": "red pepper",
+          "ingredient": "Bell pepper",
+          "quantity": "1",
+          "note": "finely chopped"
+        },
+        {
+          "name": "tomatoes",
+          "ingredient": "Tomato",
+          "quantity": "3",
+          "note": "peeled and chopped"
+        },
+        {
+          "name": "ginger",
+          "ingredient": "Ginger",
+          "quantity": "15",
+          "unit": "g",
+          "note": "grated"
+        },
+        {
+          "name": "hot chile",
+          "ingredient": "Chile",
+          "quantity": "1",
+          "note": "finely chopped"
+        },
+        {
+          "name": "coconut milk",
+          "ingredient": "Coconut milk",
+          "quantity": "400",
+          "unit": "ml"
+        },
+        {
+          "name": "red palm oil",
+          "ingredient": "Palm oil",
+          "quantity": "3",
+          "unit": "tbsp",
+          "note": "dendê, or vegetable oil with 1 tsp paprika"
+        },
+        {
+          "name": "cilantro",
+          "ingredient": "Cilantro",
+          "quantity": "0.5",
+          "unit": "bunch",
+          "note": "chopped"
+        }
+      ],
+      "steps": [
+        {
+          "instruction": "Boil the cassava in plenty of water with half of the salt until it is completely soft and starts to open. Drain it and pull out the hard strings.",
+          "duration_seconds": 1800
+        },
+        {
+          "instruction": "Mix the shrimp with the lime juice, half of the garlic and the rest of the salt. Keep them in the fridge."
+        },
+        {
+          "instruction": "Blend the hot cassava with the coconut milk until smooth."
+        },
+        {
+          "instruction": "Heat the olive oil and cook the onions, red pepper, ginger, chile and the rest of the garlic until soft. Add the tomatoes and cook until thick.",
+          "duration_seconds": 900
+        },
+        {
+          "instruction": "Stir in the cassava cream. Simmer on low heat, stirring often, and thin it with hot water until it falls slowly from the spoon.",
+          "duration_seconds": 480
+        },
+        {
+          "instruction": "Add the shrimp and the palm oil. Cook until the shrimp are pink and firm.",
+          "duration_seconds": 300
+        },
+        {
+          "instruction": "Stir in the cilantro and serve at once."
+        }
+      ]
+    },
+    {
+      "title": "Acarajé com vatapá, bean fritters with shrimp cream",
+      "wikipedia": "Acarajé",
+      "description": "Fritters of ground black-eyed peas fried in red palm oil, split and filled with vatapá, shrimp and tomato salad. Whip the batter well: the air makes them light.",
+      "servings": 6,
+      "prep_minutes": 70,
+      "cook_minutes": 50,
+      "total_minutes": 600,
+      "difficulty": "hard",
+      "course": "starter",
+      "countries": [
+        "BR"
+      ],
+      "terms": [
+        {
+          "kind": "region",
+          "name": "Bahia",
+          "country": "BR"
+        },
+        {
+          "kind": "specialty",
+          "name": "Fritter"
+        }
+      ],
+      "ingredients": [
+        {
+          "name": "dried black-eyed peas",
+          "ingredient": "Black-eyed peas",
+          "quantity": "500",
+          "unit": "g",
+          "section": "For the fritters"
+        },
+        {
+          "name": "onion",
+          "ingredient": "Onion",
+          "quantity": "1",
+          "note": "in pieces",
+          "section": "For the fritters"
+        },
+        {
+          "name": "salt",
+          "ingredient": "Salt",
+          "quantity": "1.5",
+          "unit": "tsp",
+          "section": "For the fritters"
+        },
+        {
+          "name": "vegetable oil",
+          "ingredient": "Vegetable oil",
+          "quantity": "800",
+          "unit": "ml",
+          "note": "for frying",
+          "section": "For the fritters"
+        },
+        {
+          "name": "red palm oil",
+          "ingredient": "Palm oil",
+          "quantity": "200",
+          "unit": "ml",
+          "note": "dendê",
+          "section": "For the fritters"
+        },
+        {
+          "name": "white bread",
+          "ingredient": "Bread",
+          "quantity": "150",
+          "unit": "g",
+          "note": "without the crust",
+          "section": "For the vatapá"
+        },
+        {
+          "name": "coconut milk",
+          "ingredient": "Coconut milk",
+          "quantity": "400",
+          "unit": "ml",
+          "section": "For the vatapá"
+        },
+        {
+          "name": "dried shrimp",
+          "ingredient": "Dried shrimp",
+          "quantity": "40",
+          "unit": "g",
+          "note": "rinsed",
+          "section": "For the vatapá"
+        },
+        {
+          "name": "roasted peanuts",
+          "ingredient": "Peanut",
+          "quantity": "50",
+          "unit": "g",
+          "note": "unsalted",
+          "section": "For the vatapá"
+        },
+        {
+          "name": "roasted cashews",
+          "ingredient": "Cashew",
+          "quantity": "50",
+          "unit": "g",
+          "note": "unsalted",
+          "section": "For the vatapá"
+        },
+        {
+          "name": "ginger",
+          "ingredient": "Ginger",
+          "quantity": "15",
+          "unit": "g",
+          "section": "For the vatapá"
+        },
+        {
+          "name": "small onion",
+          "ingredient": "Onion",
+          "quantity": "1",
+          "note": "chopped",
+          "section": "For the vatapá"
+        },
+        {
+          "name": "small raw shrimp",
+          "ingredient": "Shrimp",
+          "quantity": "300",
+          "unit": "g",
+          "note": "peeled",
+          "section": "To fill"
+        },
+        {
+          "name": "tomatoes",
+          "ingredient": "Tomato",
+          "quantity": "3",
+          "note": "in small cubes",
+          "section": "To fill"
+        },
+        {
+          "name": "cilantro",
+          "ingredient": "Cilantro",
+          "quantity": "0.5",
+          "unit": "bunch",
+          "note": "chopped",
+          "section": "To fill"
+        },
+        {
+          "name": "lime",
+          "ingredient": "Lime",
+          "quantity": "1",
+          "section": "To fill"
+        },
+        {
+          "name": "hot pepper sauce",
+          "ingredient": "Hot sauce",
+          "text": "Hot pepper sauce, to taste",
+          "section": "To fill"
+        }
+      ],
+      "steps": [
+        {
+          "instruction": "Soak the black-eyed peas in cold water in the fridge overnight. Rub them between your hands and pour off the skins that float. Drain very well.",
+          "duration_seconds": 28800
+        },
+        {
+          "instruction": "For the vatapá, soak the bread in the coconut milk. Blend it with the dried shrimp, peanuts, cashews, ginger and small onion until smooth."
+        },
+        {
+          "instruction": "Cook this cream with 3 tablespoons of the palm oil on low heat, stirring, until it leaves the sides of the pan. Keep it hot.",
+          "duration_seconds": 900
+        },
+        {
+          "instruction": "Fry the small shrimp in 1 tablespoon of palm oil until pink and firm. Mix the tomatoes with the cilantro and lime juice.",
+          "duration_seconds": 240
+        },
+        {
+          "instruction": "Grind the raw peas with the onion to a thick paste, with as little water as possible. Add the salt and beat hard with a wooden spoon or a mixer until white and fluffy.",
+          "duration_seconds": 480
+        },
+        {
+          "instruction": "Heat the vegetable oil with the rest of the palm oil to 170 °C in a deep pan, no more than half full."
+        },
+        {
+          "instruction": "Shape the paste with two large spoons and fry a few at a time for 8 to 10 minutes, turning, until dark orange outside and dry inside.",
+          "duration_seconds": 540
+        },
+        {
+          "instruction": "Drain and split the fritters. Fill them with vatapá, shrimp, tomatoes and a little hot sauce. Eat at once."
+        }
+      ]
+    },
+    {
+      "title": "Escondidinho de carne seca, salted beef under cassava",
+      "wikipedia": "Escondidinho",
+      "description": "Shredded salted beef hidden under a creamy cassava mash with a crust of cheese. Soak the beef well and taste it before you add any salt.",
+      "servings": 6,
+      "prep_minutes": 40,
+      "cook_minutes": 130,
+      "total_minutes": 890,
+      "difficulty": "medium",
+      "course": "main",
+      "countries": [
+        "BR"
+      ],
+      "terms": [
+        {
+          "kind": "specialty",
+          "name": "Pie"
+        }
+      ],
+      "ingredients": [
+        {
+          "name": "carne seca",
+          "ingredient": "Beef",
+          "quantity": "800",
+          "unit": "g",
+          "note": "Brazilian salted beef, or chuck with 2 tsp salt and no soaking"
+        },
+        {
+          "name": "cassava",
+          "ingredient": "Cassava",
+          "quantity": "1.2",
+          "unit": "kg",
+          "note": "peeled, in pieces"
+        },
+        {
+          "name": "butter",
+          "ingredient": "Butter",
+          "quantity": "50",
+          "unit": "g"
+        },
+        {
+          "name": "milk",
+          "ingredient": "Milk",
+          "quantity": "200",
+          "unit": "ml",
+          "note": "hot"
+        },
+        {
+          "name": "requeijão",
+          "ingredient": "Cream cheese",
+          "quantity": "150",
+          "unit": "g",
+          "note": "or cream cheese"
+        },
+        {
+          "name": "vegetable oil",
+          "ingredient": "Vegetable oil",
+          "quantity": "2",
+          "unit": "tbsp"
+        },
+        {
+          "name": "onions",
+          "ingredient": "Onion",
+          "quantity": "2",
+          "note": "thinly sliced"
+        },
+        {
+          "name": "garlic",
+          "ingredient": "Garlic",
+          "quantity": "4",
+          "unit": "clove",
+          "note": "finely chopped"
+        },
+        {
+          "name": "tomatoes",
+          "ingredient": "Tomato",
+          "quantity": "2",
+          "note": "chopped"
+        },
+        {
+          "name": "flat parsley",
+          "ingredient": "Parsley",
+          "quantity": "3",
+          "unit": "tbsp",
+          "note": "chopped"
+        },
+        {
+          "name": "coalho cheese",
+          "ingredient": "Coalho cheese",
+          "quantity": "150",
+          "unit": "g",
+          "note": "grated, or mozzarella"
+        }
+      ],
+      "steps": [
+        {
+          "instruction": "Cut the carne seca in large cubes. Soak it in cold water in the fridge for 12 hours and change the water three times.",
+          "duration_seconds": 43200
+        },
+        {
+          "instruction": "Cover the beef with fresh water and simmer until it falls apart. Drain and shred it.",
+          "duration_seconds": 5400
+        },
+        {
+          "instruction": "Boil the cassava in water until completely soft. Drain it and pull out the hard strings.",
+          "duration_seconds": 1800
+        },
+        {
+          "instruction": "Mash the hot cassava with the butter, milk and half of the requeijão until creamy. Taste for salt."
+        },
+        {
+          "instruction": "Fry the onions in the oil until golden. Add the garlic, then the beef, and brown it. Add the tomatoes and cook until nearly dry, then stir in the parsley.",
+          "duration_seconds": 900
+        },
+        {
+          "instruction": "Heat the oven to 200 °C. Spread half of the mash in an oven dish, then the beef and the rest of the requeijão. Cover with the rest of the mash."
+        },
+        {
+          "instruction": "Scatter with the coalho cheese and bake until bubbling and golden.",
+          "duration_seconds": 1500
+        },
+        {
+          "instruction": "Let it stand for 10 minutes and serve.",
+          "duration_seconds": 600
+        }
+      ]
+    },
+    {
+      "title": "Baião de dois, rice and beans with cheese",
+      "wikipedia": "Baião de dois",
+      "description": "Rice cooked in the broth of the beans, with bacon and cubes of grilled cheese. A dish from Ceará that needs only a green salad beside it.",
+      "servings": 6,
+      "prep_minutes": 20,
+      "cook_minutes": 80,
+      "total_minutes": 580,
+      "difficulty": "easy",
+      "course": "side",
+      "countries": [
+        "BR"
+      ],
+      "terms": [
+        {
+          "kind": "region",
+          "name": "Ceará",
+          "country": "BR"
+        },
+        {
+          "kind": "specialty",
+          "name": "Rice"
+        }
+      ],
+      "ingredients": [
+        {
+          "name": "dried black-eyed peas",
+          "ingredient": "Black-eyed peas",
+          "quantity": "250",
+          "unit": "g",
+          "note": "or feijão verde"
+        },
+        {
+          "name": "water",
+          "ingredient": "Water",
+          "quantity": "1.8",
+          "unit": "l"
+        },
+        {
+          "name": "bay leaf",
+          "ingredient": "Bay leaf",
+          "quantity": "1"
+        },
+        {
+          "name": "smoked bacon",
+          "ingredient": "Bacon",
+          "quantity": "200",
+          "unit": "g",
+          "note": "in small cubes"
+        },
+        {
+          "name": "coalho cheese",
+          "ingredient": "Coalho cheese",
+          "quantity": "250",
+          "unit": "g",
+          "note": "in cubes, or halloumi"
+        },
+        {
+          "name": "butter",
+          "ingredient": "Butter",
+          "quantity": "2",
+          "unit": "tbsp",
+          "note": "melted, for bottled butter"
+        },
+        {
+          "name": "onion",
+          "ingredient": "Onion",
+          "quantity": "1",
+          "note": "finely chopped"
+        },
+        {
+          "name": "garlic",
+          "ingredient": "Garlic",
+          "quantity": "4",
+          "unit": "clove",
+          "note": "finely chopped"
+        },
+        {
+          "name": "tomatoes",
+          "ingredient": "Tomato",
+          "quantity": "2",
+          "note": "chopped"
+        },
+        {
+          "name": "long-grain rice",
+          "ingredient": "Rice",
+          "quantity": "300",
+          "unit": "g",
+          "note": "rinsed"
+        },
+        {
+          "name": "salt",
+          "ingredient": "Salt",
+          "quantity": "1.5",
+          "unit": "tsp"
+        },
+        {
+          "name": "cilantro",
+          "ingredient": "Cilantro",
+          "quantity": "0.5",
+          "unit": "bunch",
+          "note": "chopped"
+        }
+      ],
+      "steps": [
+        {
+          "instruction": "Soak the black-eyed peas in cold water in the fridge overnight, then drain.",
+          "duration_seconds": 28800
+        },
+        {
+          "instruction": "Boil them hard in the measured water with the bay leaf for 10 minutes. Lower the heat and simmer until just tender.",
+          "duration_seconds": 2400
+        },
+        {
+          "instruction": "Drain the peas and keep the broth. Remove the bay leaf."
+        },
+        {
+          "instruction": "Fry the bacon in a wide pot until crisp. Take it out and brown the coalho cheese in the fat. Take it out too.",
+          "duration_seconds": 600
+        },
+        {
+          "instruction": "Add the butter, onion and garlic and cook until soft. Stir in the tomatoes, then the rice.",
+          "duration_seconds": 480
+        },
+        {
+          "instruction": "Add the peas, the salt and 650 ml of the hot broth. Cover and cook on low heat until the rice is tender and the liquid is gone.",
+          "duration_seconds": 1080
+        },
+        {
+          "instruction": "Fold in the bacon, cheese and cilantro. Cover for 5 minutes and serve hot.",
+          "duration_seconds": 300
+        }
+      ]
+    },
+    {
+      "title": "Arroz carreteiro, wagoner's rice with salted beef",
+      "wikipedia": "Arroz carreteiro",
+      "description": "Rice cooked in one pot with salted beef, bacon, onion and tomato, as the wagon drivers of the south made it. Leftover barbecue is a good filling too.",
+      "servings": 6,
+      "prep_minutes": 25,
+      "cook_minutes": 85,
+      "total_minutes": 830,
+      "difficulty": "easy",
+      "course": "main",
+      "countries": [
+        "BR"
+      ],
+      "terms": [
+        {
+          "kind": "region",
+          "name": "Rio Grande do Sul",
+          "country": "BR"
+        },
+        {
+          "kind": "specialty",
+          "name": "Rice"
+        }
+      ],
+      "ingredients": [
+        {
+          "name": "charque",
+          "ingredient": "Beef",
+          "quantity": "600",
+          "unit": "g",
+          "note": "salted dried beef, or chuck with 2 tsp salt and no soaking"
+        },
+        {
+          "name": "smoked bacon",
+          "ingredient": "Bacon",
+          "quantity": "100",
+          "unit": "g",
+          "note": "in small cubes"
+        },
+        {
+          "name": "vegetable oil",
+          "ingredient": "Vegetable oil",
+          "quantity": "1",
+          "unit": "tbsp"
+        },
+        {
+          "name": "onions",
+          "ingredient": "Onion",
+          "quantity": "2",
+          "note": "chopped"
+        },
+        {
+          "name": "garlic",
+          "ingredient": "Garlic",
+          "quantity": "4",
+          "unit": "clove",
+          "note": "finely chopped"
+        },
+        {
+          "name": "green pepper",
+          "ingredient": "Bell pepper",
+          "quantity": "1",
+          "note": "chopped"
+        },
+        {
+          "name": "tomatoes",
+          "ingredient": "Tomato",
+          "quantity": "3",
+          "note": "peeled and chopped"
+        },
+        {
+          "name": "long-grain rice",
+          "ingredient": "Rice",
+          "quantity": "400",
+          "unit": "g"
+        },
+        {
+          "name": "hot water",
+          "ingredient": "Water",
+          "quantity": "900",
+          "unit": "ml"
+        },
+        {
+          "name": "flat parsley",
+          "ingredient": "Parsley",
+          "quantity": "0.5",
+          "unit": "bunch",
+          "note": "chopped"
+        },
+        {
+          "name": "spring onions",
+          "ingredient": "Spring onion",
+          "quantity": "3",
+          "note": "sliced"
+        }
+      ],
+      "steps": [
+        {
+          "instruction": "Cut the charque in cubes of 1 cm. Soak it in cold water in the fridge for 12 hours and change the water three times.",
+          "duration_seconds": 43200
+        },
+        {
+          "instruction": "Cover it with fresh water, simmer until tender and drain.",
+          "duration_seconds": 2700
+        },
+        {
+          "instruction": "Fry the bacon in the oil in a heavy pot until its fat runs. Add the charque and brown it well.",
+          "duration_seconds": 720
+        },
+        {
+          "instruction": "Add the onions, garlic and green pepper and cook until soft. Add the tomatoes and cook until they break down.",
+          "duration_seconds": 600
+        },
+        {
+          "instruction": "Stir in the rice for 2 minutes, then pour in the hot water. Taste the liquid and add salt only if it needs some.",
+          "duration_seconds": 120
+        },
+        {
+          "instruction": "Cover and cook on low heat until the rice is tender and still a little moist.",
+          "duration_seconds": 1080
+        },
+        {
+          "instruction": "Stir in the parsley and spring onions and serve straight from the pot."
+        }
+      ]
+    },
+    {
+      "title": "Galinhada, chicken and rice with turmeric",
+      "wikipedia": "Galinhada",
+      "description": "Golden rice cooked with browned chicken, corn and peas in one pot. Brown the chicken well, since the crust on the bottom gives the taste.",
+      "servings": 6,
+      "prep_minutes": 25,
+      "cook_minutes": 55,
+      "total_minutes": 80,
+      "difficulty": "easy",
+      "course": "main",
+      "countries": [
+        "BR"
+      ],
+      "terms": [
+        {
+          "kind": "region",
+          "name": "Goiás",
+          "country": "BR"
+        },
+        {
+          "kind": "specialty",
+          "name": "Rice"
+        }
+      ],
+      "ingredients": [
+        {
+          "name": "chicken thighs and drumsticks",
+          "ingredient": "Chicken",
+          "quantity": "1.4",
+          "unit": "kg",
+          "note": "on the bone"
+        },
+        {
+          "name": "limes",
+          "ingredient": "Lime",
+          "quantity": "2"
+        },
+        {
+          "name": "garlic",
+          "ingredient": "Garlic",
+          "quantity": "5",
+          "unit": "clove",
+          "note": "crushed"
+        },
+        {
+          "name": "salt",
+          "ingredient": "Salt",
+          "quantity": "2",
+          "unit": "tsp"
+        },
+        {
+          "name": "ground turmeric",
+          "ingredient": "Turmeric",
+          "quantity": "2",
+          "unit": "tsp"
+        },
+        {
+          "name": "vegetable oil",
+          "ingredient": "Vegetable oil",
+          "quantity": "3",
+          "unit": "tbsp"
+        },
+        {
+          "name": "onions",
+          "ingredient": "Onion",
+          "quantity": "2",
+          "note": "chopped"
+        },
+        {
+          "name": "yellow pepper",
+          "ingredient": "Bell pepper",
+          "quantity": "1",
+          "note": "chopped"
+        },
+        {
+          "name": "tomatoes",
+          "ingredient": "Tomato",
+          "quantity": "2",
+          "note": "chopped"
+        },
+        {
+          "name": "long-grain rice",
+          "ingredient": "Rice",
+          "quantity": "400",
+          "unit": "g",
+          "note": "rinsed and drained"
+        },
+        {
+          "name": "hot water",
+          "ingredient": "Water",
+          "quantity": "1",
+          "unit": "l"
+        },
+        {
+          "name": "corn kernels",
+          "ingredient": "Corn",
+          "quantity": "200",
+          "unit": "g"
+        },
+        {
+          "name": "peas",
+          "ingredient": "Peas",
+          "quantity": "100",
+          "unit": "g"
+        },
+        {
+          "name": "spring onions",
+          "ingredient": "Spring onion",
+          "quantity": "4",
+          "note": "sliced"
+        },
+        {
+          "name": "flat parsley",
+          "ingredient": "Parsley",
+          "quantity": "3",
+          "unit": "tbsp",
+          "note": "chopped"
+        }
+      ],
+      "steps": [
+        {
+          "instruction": "Rub the chicken with the juice of one lime, the garlic, salt and turmeric. Leave it in the fridge for 20 minutes if you have the time."
+        },
+        {
+          "instruction": "Heat the oil in a wide heavy pot. Brown the chicken on all sides, in two rounds.",
+          "duration_seconds": 900
+        },
+        {
+          "instruction": "Add the onions and yellow pepper and scrape the bottom. Cook until soft, then stir in the tomatoes.",
+          "duration_seconds": 480
+        },
+        {
+          "instruction": "Add 300 ml of the hot water, cover and simmer for 15 minutes.",
+          "duration_seconds": 900
+        },
+        {
+          "instruction": "Stir in the rice, corn, peas and the rest of the hot water. Cover and cook on low heat for about 18 minutes, until the rice is tender and the chicken has 74 °C in the center.",
+          "duration_seconds": 1080
+        },
+        {
+          "instruction": "Wait 5 minutes with the lid on.",
+          "duration_seconds": 300
+        },
+        {
+          "instruction": "Top with spring onions and parsley. Serve with the other lime in wedges."
+        }
+      ]
+    },
+    {
+      "title": "Xinxim de galinha, chicken with shrimp, peanuts and palm oil",
+      "wikipedia": "Xinxim de galinha",
+      "description": "A stew from Bahia that joins chicken, two kinds of shrimp, ground nuts and red palm oil in one deep orange sauce. Serve it with white rice.",
+      "servings": 6,
+      "prep_minutes": 35,
+      "cook_minutes": 55,
+      "total_minutes": 90,
+      "difficulty": "medium",
+      "course": "main",
+      "countries": [
+        "BR"
+      ],
+      "terms": [
+        {
+          "kind": "region",
+          "name": "Bahia",
+          "country": "BR"
+        },
+        {
+          "kind": "specialty",
+          "name": "Stew"
+        }
+      ],
+      "ingredients": [
+        {
+          "name": "chicken thighs",
+          "ingredient": "Chicken",
+          "quantity": "1.2",
+          "unit": "kg",
+          "note": "boneless, without skin, in large pieces"
+        },
+        {
+          "name": "lime",
+          "ingredient": "Lime",
+          "quantity": "1"
+        },
+        {
+          "name": "garlic",
+          "ingredient": "Garlic",
+          "quantity": "4",
+          "unit": "clove",
+          "note": "crushed"
+        },
+        {
+          "name": "salt",
+          "ingredient": "Salt",
+          "quantity": "1.5",
+          "unit": "tsp"
+        },
+        {
+          "name": "onions",
+          "ingredient": "Onion",
+          "quantity": "2",
+          "note": "chopped"
+        },
+        {
+          "name": "ginger",
+          "ingredient": "Ginger",
+          "quantity": "20",
+          "unit": "g",
+          "note": "chopped"
+        },
+        {
+          "name": "dried shrimp",
+          "ingredient": "Dried shrimp",
+          "quantity": "50",
+          "unit": "g",
+          "note": "rinsed"
+        },
+        {
+          "name": "roasted peanuts",
+          "ingredient": "Peanut",
+          "quantity": "60",
+          "unit": "g",
+          "note": "unsalted"
+        },
+        {
+          "name": "roasted cashews",
+          "ingredient": "Cashew",
+          "quantity": "60",
+          "unit": "g",
+          "note": "unsalted"
+        },
+        {
+          "name": "vegetable oil",
+          "ingredient": "Vegetable oil",
+          "quantity": "2",
+          "unit": "tbsp"
+        },
+        {
+          "name": "hot chile",
+          "ingredient": "Chile",
+          "quantity": "1",
+          "note": "finely chopped"
+        },
+        {
+          "name": "tomatoes",
+          "ingredient": "Tomato",
+          "quantity": "2",
+          "note": "chopped"
+        },
+        {
+          "name": "chicken stock",
+          "ingredient": "Chicken stock",
+          "quantity": "300",
+          "unit": "ml"
+        },
+        {
+          "name": "coconut milk",
+          "ingredient": "Coconut milk",
+          "quantity": "200",
+          "unit": "ml"
+        },
+        {
+          "name": "raw shrimp",
+          "ingredient": "Shrimp",
+          "quantity": "300",
+          "unit": "g",
+          "note": "peeled and cleaned"
+        },
+        {
+          "name": "red palm oil",
+          "ingredient": "Palm oil",
+          "quantity": "3",
+          "unit": "tbsp",
+          "note": "dendê, or vegetable oil with 1 tsp paprika"
+        },
+        {
+          "name": "cilantro",
+          "ingredient": "Cilantro",
+          "quantity": "0.5",
+          "unit": "bunch",
+          "note": "chopped"
+        }
+      ],
+      "steps": [
+        {
+          "instruction": "Mix the chicken with the lime juice, garlic and salt. Leave it in the fridge.",
+          "duration_seconds": 1200
+        },
+        {
+          "instruction": "Grind the dried shrimp, peanuts, cashews and ginger to a coarse paste, with a little of the stock."
+        },
+        {
+          "instruction": "Heat the vegetable oil in a pot and brown the chicken. Take it out.",
+          "duration_seconds": 600
+        },
+        {
+          "instruction": "Cook the onions and chile in the same pot until soft. Add the tomatoes and cook until they break down.",
+          "duration_seconds": 600
+        },
+        {
+          "instruction": "Stir in the nut paste, the rest of the stock and the chicken. Simmer, stirring now and then, until the chicken has 74 °C in the center.",
+          "duration_seconds": 1200
+        },
+        {
+          "instruction": "Add the coconut milk, raw shrimp and palm oil. Simmer until the shrimp are pink and firm and the sauce is thick.",
+          "duration_seconds": 360
+        },
+        {
+          "instruction": "Stir in the cilantro and serve hot."
+        }
+      ]
+    },
+    {
+      "title": "Vaca atolada, beef ribs stewed with cassava",
+      "wikipedia": "Vaca atolada",
+      "description": "Beef ribs simmered until they leave the bone, in a sauce that cassava turns thick and silky. The name means a cow stuck in the mud.",
+      "servings": 6,
+      "prep_minutes": 30,
+      "cook_minutes": 190,
+      "total_minutes": 220,
+      "difficulty": "easy",
+      "course": "main",
+      "countries": [
+        "BR"
+      ],
+      "terms": [
+        {
+          "kind": "region",
+          "name": "Minas Gerais",
+          "country": "BR"
+        },
+        {
+          "kind": "specialty",
+          "name": "Stew"
+        }
+      ],
+      "ingredients": [
+        {
+          "name": "beef short ribs",
+          "ingredient": "Beef",
+          "quantity": "1.8",
+          "unit": "kg",
+          "note": "on the bone, in pieces"
+        },
+        {
+          "name": "salt",
+          "ingredient": "Salt",
+          "quantity": "2",
+          "unit": "tsp"
+        },
+        {
+          "name": "black pepper",
+          "ingredient": "Black pepper",
+          "quantity": "1",
+          "unit": "tsp"
+        },
+        {
+          "name": "vegetable oil",
+          "ingredient": "Vegetable oil",
+          "quantity": "2",
+          "unit": "tbsp"
+        },
+        {
+          "name": "onions",
+          "ingredient": "Onion",
+          "quantity": "2",
+          "note": "chopped"
+        },
+        {
+          "name": "garlic",
+          "ingredient": "Garlic",
+          "quantity": "5",
+          "unit": "clove",
+          "note": "chopped"
+        },
+        {
+          "name": "tomatoes",
+          "ingredient": "Tomato",
+          "quantity": "4",
+          "note": "chopped"
+        },
+        {
+          "name": "sweet paprika",
+          "ingredient": "Paprika",
+          "quantity": "1",
+          "unit": "tbsp",
+          "note": "for ground annatto"
+        },
+        {
+          "name": "bay leaves",
+          "ingredient": "Bay leaf",
+          "quantity": "2"
+        },
+        {
+          "name": "water",
+          "ingredient": "Water",
+          "quantity": "1.5",
+          "unit": "l"
+        },
+        {
+          "name": "cassava",
+          "ingredient": "Cassava",
+          "quantity": "1",
+          "unit": "kg",
+          "note": "peeled, in pieces of 5 cm"
+        },
+        {
+          "name": "flat parsley",
+          "ingredient": "Parsley",
+          "quantity": "0.5",
+          "unit": "bunch",
+          "note": "chopped"
+        },
+        {
+          "name": "spring onions",
+          "ingredient": "Spring onion",
+          "quantity": "3",
+          "note": "sliced"
+        }
+      ],
+      "steps": [
+        {
+          "instruction": "Season the beef ribs with the salt and pepper. Brown them on all sides in the oil in a large pot. Pour off most of the fat.",
+          "duration_seconds": 900
+        },
+        {
+          "instruction": "Add the onions and garlic and cook until soft. Stir in the tomatoes, paprika and bay leaves.",
+          "duration_seconds": 600
+        },
+        {
+          "instruction": "Add the water, bring to a boil, cover and simmer for 2 hours, until the meat is tender.",
+          "duration_seconds": 7200
+        },
+        {
+          "instruction": "Add the cassava, with hot water if it is not covered. Simmer until the pieces are completely soft and break at the edges.",
+          "duration_seconds": 2400
+        },
+        {
+          "instruction": "Remove the bay leaves and the hard strings of the cassava. Crush a few pieces into the sauce to thicken it and skim the fat."
+        },
+        {
+          "instruction": "Stir in the parsley and spring onions and serve with rice."
+        }
+      ]
+    },
+    {
+      "title": "Pastel de feira, crisp fried cheese pastry",
+      "wikipedia": "Pastel (food)",
+      "pictured": false,
+      "description": "Large, thin, blistered pastries full of melted cheese, sold at street markets with sugar cane juice. A spoon of cachaça in the dough makes the crust bubble.",
+      "servings": 6,
+      "prep_minutes": 50,
+      "cook_minutes": 20,
+      "total_minutes": 100,
+      "difficulty": "medium",
+      "course": "starter",
+      "countries": [
+        "BR"
+      ],
+      "terms": [
+        {
+          "kind": "specialty",
+          "name": "Pastry"
+        }
+      ],
+      "ingredients": [
+        {
+          "name": "flour",
+          "ingredient": "Flour",
+          "quantity": "500",
+          "unit": "g"
+        },
+        {
+          "name": "salt",
+          "ingredient": "Salt",
+          "quantity": "1.5",
+          "unit": "tsp"
+        },
+        {
+          "name": "vegetable oil",
+          "ingredient": "Vegetable oil",
+          "quantity": "3",
+          "unit": "tbsp"
+        },
+        {
+          "name": "cachaça",
+          "ingredient": "Cachaça",
+          "quantity": "2",
+          "unit": "tbsp",
+          "note": "or vodka or white vinegar"
+        },
+        {
+          "name": "warm water",
+          "ingredient": "Water",
+          "quantity": "220",
+          "unit": "ml"
+        },
+        {
+          "name": "mozzarella",
+          "ingredient": "Mozzarella",
+          "quantity": "400",
+          "unit": "g",
+          "note": "low-moisture, grated"
+        },
+        {
+          "name": "tomatoes",
+          "ingredient": "Tomato",
+          "quantity": "2",
+          "note": "seeds removed, in small cubes"
+        },
+        {
+          "name": "dried oregano",
+          "ingredient": "Oregano",
+          "quantity": "1",
+          "unit": "tsp"
+        },
+        {
+          "name": "oil for frying",
+          "ingredient": "Vegetable oil",
+          "quantity": "1",
+          "unit": "l"
+        }
+      ],
+      "steps": [
+        {
+          "instruction": "Mix the flour and salt. Add the vegetable oil, cachaça and most of the warm water and knead to a firm, smooth dough. Add the last water only if it is dry.",
+          "duration_seconds": 480
+        },
+        {
+          "instruction": "Wrap the dough and let it rest.",
+          "duration_seconds": 1800
+        },
+        {
+          "instruction": "Dry the tomato cubes with paper. Mix them with the mozzarella and oregano."
+        },
+        {
+          "instruction": "Roll the dough as thin as you can, about 1 mm, best with a pasta machine. Cut 12 rectangles of 12 by 18 cm."
+        },
+        {
+          "instruction": "Put filling on one half of each, leave 2 cm free, wet the edge and fold. Press out the air and seal hard with a fork."
+        },
+        {
+          "instruction": "Heat the oil for frying to 180 °C in a deep pan, no more than half full. Fry one or two at a time, spooning hot oil over them, until blistered and golden.",
+          "duration_seconds": 150
+        },
+        {
+          "instruction": "Drain upright on paper and wait a few minutes before you bite: the cheese is very hot."
+        }
+      ]
+    },
+    {
+      "title": "Bolo de fubá, cornmeal cake with fennel seeds",
+      "wikipedia": "Bolo de fubá",
+      "description": "A soft yellow cake of fine cornmeal with a hint of fennel seeds, eaten in the afternoon with coffee. Fine cornmeal, not polenta, keeps it tender.",
+      "servings": 10,
+      "prep_minutes": 15,
+      "cook_minutes": 45,
+      "total_minutes": 75,
+      "difficulty": "easy",
+      "course": "dessert",
+      "countries": [
+        "BR"
+      ],
+      "terms": [
+        {
+          "kind": "specialty",
+          "name": "Dessert"
+        }
+      ],
+      "ingredients": [
+        {
+          "name": "eggs",
+          "ingredient": "Egg",
+          "quantity": "3"
+        },
+        {
+          "name": "sugar",
+          "ingredient": "Sugar",
+          "quantity": "250",
+          "unit": "g"
+        },
+        {
+          "name": "vegetable oil",
+          "ingredient": "Vegetable oil",
+          "quantity": "120",
+          "unit": "ml"
+        },
+        {
+          "name": "milk",
+          "ingredient": "Milk",
+          "quantity": "250",
+          "unit": "ml"
+        },
+        {
+          "name": "fine cornmeal",
+          "ingredient": "Cornmeal",
+          "quantity": "200",
+          "unit": "g"
+        },
+        {
+          "name": "flour",
+          "ingredient": "Flour",
+          "quantity": "130",
+          "unit": "g"
+        },
+        {
+          "name": "baking powder",
+          "ingredient": "Baking powder",
+          "quantity": "1",
+          "unit": "tbsp"
+        },
+        {
+          "name": "fennel seeds",
+          "ingredient": "Fennel seed",
+          "quantity": "1",
+          "unit": "tsp"
+        },
+        {
+          "name": "salt",
+          "ingredient": "Salt",
+          "quantity": "0.25",
+          "unit": "tsp"
+        },
+        {
+          "name": "butter",
+          "ingredient": "Butter",
+          "quantity": "1",
+          "unit": "tbsp",
+          "note": "for the tin"
+        },
+        {
+          "name": "icing sugar",
+          "ingredient": "Icing sugar",
+          "quantity": "1",
+          "unit": "tbsp"
+        }
+      ],
+      "steps": [
+        {
+          "instruction": "Heat the oven to 180 °C. Grease a ring tin of 24 cm with the butter and dust it with a little of the cornmeal."
+        },
+        {
+          "instruction": "Blend the eggs, sugar, vegetable oil and milk until pale and light.",
+          "duration_seconds": 120
+        },
+        {
+          "instruction": "Mix the rest of the cornmeal with the flour, salt and fennel seeds. Pour in the liquid and stir until smooth."
+        },
+        {
+          "instruction": "Stir in the baking powder last. The batter is thin, and this is right."
+        },
+        {
+          "instruction": "Pour it into the tin and bake for 40 to 45 minutes, until a skewer comes out clean.",
+          "duration_seconds": 2550
+        },
+        {
+          "instruction": "Cool for 15 minutes in the tin, turn the cake out and dust it with the icing sugar.",
+          "duration_seconds": 900
+        }
+      ]
+    },
+    {
+      "title": "Beijinho, coconut fudge balls",
+      "wikipedia": "Beijinho",
+      "description": "Little balls of condensed milk and coconut that stand beside the brigadeiros at every birthday party. The clove on top is for the scent: take it off before you eat.",
+      "servings": 12,
+      "prep_minutes": 25,
+      "cook_minutes": 12,
+      "total_minutes": 100,
+      "difficulty": "easy",
+      "course": "dessert",
+      "countries": [
+        "BR"
+      ],
+      "terms": [
+        {
+          "kind": "specialty",
+          "name": "Dessert"
+        }
+      ],
+      "ingredients": [
+        {
+          "name": "sweetened condensed milk",
+          "ingredient": "Condensed milk",
+          "quantity": "395",
+          "unit": "g"
+        },
+        {
+          "name": "butter",
+          "ingredient": "Butter",
+          "quantity": "1",
+          "unit": "tbsp"
+        },
+        {
+          "name": "desiccated coconut",
+          "ingredient": "Coconut",
+          "quantity": "150",
+          "unit": "g",
+          "note": "unsweetened"
+        },
+        {
+          "name": "soft butter",
+          "ingredient": "Butter",
+          "quantity": "1",
+          "unit": "tbsp",
+          "note": "for the plate and hands"
+        },
+        {
+          "name": "cloves",
+          "ingredient": "Clove",
+          "quantity": "24",
+          "note": "optional"
+        }
+      ],
+      "steps": [
+        {
+          "instruction": "Put the condensed milk, the tablespoon of butter and 90 g of the coconut in a heavy pan."
+        },
+        {
+          "instruction": "Stir on low heat without stopping, until the mixture pulls away from the bottom in one piece.",
+          "duration_seconds": 600
+        },
+        {
+          "instruction": "Spread it on a plate greased with some of the soft butter and let it cool completely.",
+          "duration_seconds": 3600
+        },
+        {
+          "instruction": "Grease your hands. Roll the mixture in 24 small balls."
+        },
+        {
+          "instruction": "Roll them in the rest of the coconut and press a clove in each one. Remove the cloves before you eat."
+        }
       ]
     }
   ]

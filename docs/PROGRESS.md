@@ -50,7 +50,8 @@ For each feature, check only after implementation, required tests, docs and acce
 
 ## Latest evidence
 
-- [Living atlas report](delivery/reports/2026-12-29-living-atlas.md): F27 to F36, the basket, 823 classics and the animations.
+- [More recipes and filters](delivery/reports/2026-12-29-more-recipes.md): 525 more dishes, estimates and the new recipe search.
+- [Living atlas report](delivery/reports/2026-12-29-living-atlas.md): F27 to F36, the basket, the first 823 classics and the animations.
 - [Launch report](delivery/LAUNCH.md): what is ready, what is not, and what only the owner can do.
 - [First real answers](delivery/reports/2026-12-29-real-answers.md): what the real model gave, its time and its cost.
 - [Phase 5 report](delivery/reports/2026-12-29-phase-5.md): security, production, measures, browsers and scans.

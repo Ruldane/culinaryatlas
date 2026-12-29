@@ -4,7 +4,7 @@ from typing import Annotated, Literal
 
 from pydantic import BaseModel, ConfigDict, Field
 
-from app.modules.catalog.content import Difficulty, Unit
+from app.modules.catalog.content import Course, Difficulty, Unit
 from app.modules.catalog.foods import FoodGroup
 
 
@@ -97,6 +97,7 @@ class EstimatedFacts(_Output):
     cook_minutes: Annotated[int, Field(ge=0, le=10080)]
     total_minutes: Annotated[int, Field(gt=0, le=20160)]
     difficulty: Difficulty
+    course: Course
 
 
 class RescuePlan(_Output):

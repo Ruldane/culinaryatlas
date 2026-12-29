@@ -8,6 +8,7 @@
       "description": "Winter cabbage and potatoes boiled, chopped together and fried in bacon fat with garlic until a brown crust forms. Drain the cabbage very well, or it will not brown.",
       "servings": 4, "prep_minutes": 15, "cook_minutes": 50, "total_minutes": 65,
       "difficulty": "easy",
+      "course": "main",
       "countries": ["AD", "ES"],
       "terms": [],
       "ingredients": [
@@ -34,6 +35,7 @@
       "description": "The big winter pot of the Pyrenees: beans, meats, cabbage and one large meatball called pilota, with rice and noodles cooked in the broth. A meal in one bowl.",
       "servings": 8, "prep_minutes": 40, "cook_minutes": 170, "total_minutes": 930,
       "difficulty": "medium",
+      "course": "soup",
       "countries": ["AD", "ES"],
       "terms": [{"kind": "specialty", "name": "Soup"}, {"kind": "specialty", "name": "Stew"}],
       "ingredients": [
@@ -72,6 +74,7 @@
       "description": "Trout with a slice of dry ham inside, fried in a pan and covered with toasted almonds, garlic and lemon. Dry the fish well for a crisp skin.",
       "servings": 4, "prep_minutes": 15, "cook_minutes": 20, "total_minutes": 35,
       "difficulty": "easy",
+      "course": "main",
       "countries": ["AD"],
       "terms": [],
       "ingredients": [

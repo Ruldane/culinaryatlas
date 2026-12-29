@@ -1,6 +1,6 @@
 {
   "country": "HU",
-  "imports": ["Cookbook:Goulash", "Cookbook:Paprika Chicken", "Cookbook:Potato Casserole (Rakott Krumpli)"],
+  "imports": ["Cookbook:Goulash", "Cookbook:Paprika Chicken", "Cookbook:Potato Casserole (Rakott Krumpli)", "Cookbook:Szegedin Goulash"],
   "recipes": [
     {
       "title": "Dobos torte, layered cake with caramel top",
@@ -11,6 +11,7 @@
       "cook_minutes": 45,
       "total_minutes": 245,
       "difficulty": "hard",
+      "course": "dessert",
       "countries": ["HU"],
       "terms": [{"kind": "region", "name": "Budapest", "country": "HU"}, {"kind": "specialty", "name": "Dessert"}],
       "ingredients": [
@@ -35,6 +36,178 @@
         {"instruction": "Melt the sugar for the caramel in a dry pan until amber and stir in the butter. The caramel is very hot, so keep your fingers away."},
         {"instruction": "Pour the caramel over the last layer on baking paper and spread it with an oiled knife. Mark 12 slices right away with an oiled blade, then cut through when it is firm."},
         {"instruction": "Set the caramel slices on the cake at a slight angle. Keep in the fridge and take out 20 minutes before serving."}
+      ]
+    },
+    {
+      "title": "Halászlé, fisherman's soup with paprika",
+      "wikipedia": "Fisherman's soup",
+      "description": "A blazing red soup of carp and onions, coloured with a lot of paprika. The heads and bones make the base, and the fine pieces cook in it for the last minutes only.",
+      "servings": 6,
+      "prep_minutes": 40,
+      "cook_minutes": 105,
+      "total_minutes": 145,
+      "difficulty": "medium",
+      "course": "soup",
+      "countries": ["HU"],
+      "terms": [{"kind": "region", "name": "Szeged", "country": "HU"}, {"kind": "specialty", "name": "Soup"}],
+      "ingredients": [
+        {"name": "whole carp", "ingredient": "Carp", "quantity": "2", "unit": "kg", "note": "cleaned and filleted by the fishmonger, with head and bones; or other river fish"},
+        {"name": "onions", "ingredient": "Onion", "quantity": "4", "note": "sliced thin"},
+        {"name": "water", "ingredient": "Water", "quantity": "2.2", "unit": "l"},
+        {"name": "sweet Hungarian paprika", "ingredient": "Paprika", "quantity": "3", "unit": "tbsp"},
+        {"name": "hot paprika", "ingredient": "Hot paprika", "quantity": "1", "unit": "tsp", "note": "more if you like"},
+        {"name": "tomato", "ingredient": "Tomato", "quantity": "1", "note": "chopped"},
+        {"name": "green pepper", "ingredient": "Green bell pepper", "quantity": "1", "note": "sliced"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1", "unit": "tbsp"},
+        {"name": "hot fresh chili", "ingredient": "Chili pepper", "quantity": "1", "note": "sliced, to serve"},
+        {"name": "white bread", "ingredient": "Bread", "quantity": "6", "unit": "slice"}
+      ],
+      "steps": [
+        {"instruction": "Cut the carp fillets into pieces of 4 cm, sprinkle them with a third of the salt and keep them in the fridge. Take the gills out of the head."},
+        {"instruction": "Put the head, bones and tail in a pot with the onions and the water. Bring to a boil, skim, and simmer without stirring until everything falls apart.", "duration_seconds": 3600},
+        {"instruction": "Pass the broth and the onions through a sieve or a food mill and press hard. Throw away every bone."},
+        {"instruction": "Bring the thick broth back to a boil. Stir in the sweet and the hot paprika, the tomato, green pepper and the rest of the salt. Simmer.", "duration_seconds": 1200},
+        {"instruction": "Slide in the carp pieces and keep the soup at a gentle boil. Shake the pot and do not stir. The fish is ready when it flakes, at 63 °C in the center.", "duration_seconds": 600},
+        {"instruction": "Serve very hot, with the sliced chili and the white bread. Watch out for small bones."}
+      ]
+    },
+    {
+      "title": "Lángos, fried flatbread with garlic and cheese",
+      "wikipedia": "Lángos",
+      "description": "A disc of soft yeast dough fried until it puffs, rubbed with garlic water and covered with sour cream and cheese. Eat it with your hands, as at a market stall.",
+      "servings": 6,
+      "prep_minutes": 25,
+      "cook_minutes": 25,
+      "total_minutes": 110,
+      "difficulty": "easy",
+      "course": "bread",
+      "countries": ["HU"],
+      "terms": [{"kind": "specialty", "name": "Bread"}],
+      "ingredients": [
+        {"name": "plain flour", "ingredient": "Wheat flour", "quantity": "500", "unit": "g"},
+        {"name": "dry yeast", "ingredient": "Yeast", "quantity": "2", "unit": "tsp"},
+        {"name": "sugar", "ingredient": "Sugar", "quantity": "1", "unit": "tsp"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "2", "unit": "tsp"},
+        {"name": "lukewarm milk", "ingredient": "Milk", "quantity": "150", "unit": "ml"},
+        {"name": "lukewarm water", "ingredient": "Water", "quantity": "200", "unit": "ml"},
+        {"name": "sunflower oil", "ingredient": "Sunflower oil", "quantity": "1", "unit": "l", "note": "for frying"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "4", "unit": "clove", "note": "crushed", "section": "For the top"},
+        {"name": "warm water for the garlic", "ingredient": "Water", "quantity": "60", "unit": "ml", "section": "For the top"},
+        {"name": "sour cream", "ingredient": "Sour cream", "quantity": "250", "unit": "g", "section": "For the top"},
+        {"name": "Trappista cheese", "ingredient": "Trappista cheese", "quantity": "200", "unit": "g", "note": "grated, or Edam", "section": "For the top"}
+      ],
+      "steps": [
+        {"instruction": "Mix the flour, yeast, sugar and salt. Add the milk and the 200 ml of water and work it to a soft, slightly sticky dough.", "duration_seconds": 480},
+        {"instruction": "Cover and leave in a warm place until doubled.", "duration_seconds": 3600},
+        {"instruction": "Stir the garlic into the warm water for the garlic with a pinch of salt."},
+        {"instruction": "Oil your hands and divide the dough into 6 balls. Pull each one into a disc of 18 cm, thinner in the middle than at the edge."},
+        {"instruction": "Heat 3 cm of sunflower oil to 180 °C in a wide deep pan."},
+        {"instruction": "Fry one disc at a time, about 2 minutes on each side, until golden and puffed. Drain on paper.", "duration_seconds": 240},
+        {"instruction": "Brush at once with the garlic water, spread with sour cream and cover with the cheese."}
+      ]
+    },
+    {
+      "title": "Lecsó, pepper and tomato stew with eggs",
+      "wikipedia": "Lecsó",
+      "description": "Pale summer peppers cooked down with onion, tomato and paprika, here with eggs stirred in at the end. Take the pan off the heat for the paprika, because it burns fast.",
+      "servings": 4,
+      "prep_minutes": 20,
+      "cook_minutes": 45,
+      "total_minutes": 65,
+      "difficulty": "easy",
+      "course": "main",
+      "countries": ["HU"],
+      "terms": [{"kind": "specialty", "name": "Stew"}],
+      "ingredients": [
+        {"name": "pale yellow Hungarian peppers", "ingredient": "Sweet pepper", "quantity": "1", "unit": "kg", "note": "or a mix of yellow and red pointed peppers"},
+        {"name": "ripe tomatoes", "ingredient": "Tomato", "quantity": "500", "unit": "g"},
+        {"name": "onions", "ingredient": "Onion", "quantity": "2", "note": "sliced"},
+        {"name": "sunflower oil", "ingredient": "Sunflower oil", "quantity": "3", "unit": "tbsp", "note": "or lard"},
+        {"name": "sweet paprika", "ingredient": "Paprika", "quantity": "1.5", "unit": "tbsp"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1.5", "unit": "tsp"},
+        {"name": "eggs", "ingredient": "Egg", "quantity": "4"},
+        {"name": "white bread", "ingredient": "Bread", "quantity": "4", "unit": "slice"}
+      ],
+      "steps": [
+        {"instruction": "Pour boiling water over the tomatoes, wait 1 minute, peel and chop them. Cut the peppers into rings or strips.", "duration_seconds": 60},
+        {"instruction": "Cook the onions slowly in the oil until soft and glassy.", "duration_seconds": 600},
+        {"instruction": "Take the pan off the heat and stir in the paprika. Add the peppers and the salt at once and put the pan back on the heat."},
+        {"instruction": "Cover and cook until the peppers give their juice.", "duration_seconds": 600},
+        {"instruction": "Add the tomatoes and simmer without a lid until the peppers are soft and the juice is thick.", "duration_seconds": 1080},
+        {"instruction": "Beat the eggs, pour them in and stir gently until they are fully set.", "duration_seconds": 180},
+        {"instruction": "Serve at once with the white bread."}
+      ]
+    },
+    {
+      "title": "Marhapörkölt, beef in paprika gravy with nokedli",
+      "wikipedia": "Pörkölt",
+      "description": "What the world often calls goulash: beef braised in onions and paprika with hardly any water, until the gravy is short and dark. Small egg dumplings go under it.",
+      "servings": 6,
+      "prep_minutes": 40,
+      "cook_minutes": 170,
+      "total_minutes": 210,
+      "difficulty": "medium",
+      "course": "main",
+      "countries": ["HU"],
+      "terms": [{"kind": "specialty", "name": "Stew"}],
+      "ingredients": [
+        {"name": "beef shank", "ingredient": "Beef", "quantity": "1.2", "unit": "kg", "note": "in cubes of 3 cm"},
+        {"name": "onions", "ingredient": "Onion", "quantity": "4", "note": "chopped very fine"},
+        {"name": "lard", "ingredient": "Lard", "quantity": "60", "unit": "g", "note": "or oil"},
+        {"name": "sweet Hungarian paprika", "ingredient": "Paprika", "quantity": "3", "unit": "tbsp"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "3", "unit": "clove", "note": "crushed"},
+        {"name": "ground caraway", "ingredient": "Caraway", "quantity": "0.5", "unit": "tsp"},
+        {"name": "tomato", "ingredient": "Tomato", "quantity": "1", "note": "chopped"},
+        {"name": "green pepper", "ingredient": "Green bell pepper", "quantity": "1", "note": "chopped"},
+        {"name": "water", "ingredient": "Water", "quantity": "250", "unit": "ml"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "2", "unit": "tsp"},
+        {"name": "plain flour", "ingredient": "Wheat flour", "quantity": "400", "unit": "g", "section": "For the nokedli"},
+        {"name": "eggs", "ingredient": "Egg", "quantity": "3", "section": "For the nokedli"},
+        {"name": "water for the dough", "ingredient": "Water", "quantity": "200", "unit": "ml", "section": "For the nokedli"},
+        {"name": "salt for the dough", "ingredient": "Salt", "quantity": "1", "unit": "tsp", "section": "For the nokedli"},
+        {"name": "butter", "ingredient": "Butter", "quantity": "30", "unit": "g", "section": "For the nokedli"}
+      ],
+      "steps": [
+        {"instruction": "Cook the onions in the lard over low heat until golden and nearly melted.", "duration_seconds": 1200},
+        {"instruction": "Take the pot off the heat and stir in the paprika. Add the beef, garlic, caraway and salt at once and stir until every piece is red."},
+        {"instruction": "Put the pot back on the heat and cook until the meat is no longer pink outside. Add the tomato, green pepper and half of the water.", "duration_seconds": 480},
+        {"instruction": "Cover and simmer on low heat. Add the rest of the water a little at a time, only when the pot is nearly dry, until the beef is very tender.", "duration_seconds": 8100},
+        {"instruction": "Take off the lid and cook until the gravy is thick and the fat shows red at the edge.", "duration_seconds": 600},
+        {"instruction": "Stir the flour, eggs, water for the dough and salt for the dough to a thick sticky batter. Do not beat it for long."},
+        {"instruction": "Push the batter through a spaetzle maker or a coarse grater into a wide pot of boiling salted water. When the nokedli float, wait 1 minute, drain them and toss them in the butter.", "duration_seconds": 180},
+        {"instruction": "Serve the beef and its gravy over the nokedli."}
+      ]
+    },
+    {
+      "title": "Meggyleves, cold sour cherry soup",
+      "wikipedia": "Sour cherry soup",
+      "description": "A pink summer soup of sour cherries, cinnamon and sour cream, served very cold before the main course. Sweet cherries are too mild for it, so use sour ones, also frozen.",
+      "servings": 5,
+      "prep_minutes": 20,
+      "cook_minutes": 20,
+      "total_minutes": 220,
+      "difficulty": "easy",
+      "course": "soup",
+      "countries": ["HU"],
+      "terms": [{"kind": "specialty", "name": "Soup"}],
+      "ingredients": [
+        {"name": "sour cherries", "ingredient": "Sour cherry", "quantity": "700", "unit": "g", "note": "without stones, fresh or frozen"},
+        {"name": "water", "ingredient": "Water", "quantity": "1", "unit": "l"},
+        {"name": "sugar", "ingredient": "Sugar", "quantity": "110", "unit": "g"},
+        {"name": "cinnamon stick", "ingredient": "Cinnamon", "quantity": "1"},
+        {"name": "cloves", "ingredient": "Cloves", "quantity": "3"},
+        {"name": "lemon zest", "ingredient": "Lemon", "quantity": "1", "note": "one wide strip"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "0.25", "unit": "tsp"},
+        {"name": "sour cream", "ingredient": "Sour cream", "quantity": "250", "unit": "g"},
+        {"name": "flour", "ingredient": "Wheat flour", "quantity": "1.5", "unit": "tbsp"}
+      ],
+      "steps": [
+        {"instruction": "Bring the water to a boil with the sugar, cinnamon, cloves, lemon zest and salt. Simmer.", "duration_seconds": 300},
+        {"instruction": "Add the sour cherries and cook until soft but still whole.", "duration_seconds": 480},
+        {"instruction": "Whisk the sour cream with the flour until smooth, then whisk in two ladles of the hot juice."},
+        {"instruction": "Pour this back into the pot, stirring, and simmer gently until the soup is lightly thick. Do not let it boil hard.", "duration_seconds": 240},
+        {"instruction": "Take out the cinnamon, cloves and lemon zest."},
+        {"instruction": "Cool the pot quickly in a sink of cold water, then chill the soup in the fridge until very cold.", "duration_seconds": 10800}
       ]
     }
   ]

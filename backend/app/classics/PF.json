@@ -11,6 +11,7 @@
       "cook_minutes": 50,
       "total_minutes": 75,
       "difficulty": "easy",
+      "course": "main",
       "countries": ["PF"],
       "terms": [{"kind": "specialty", "name": "Stew"}],
       "ingredients": [
@@ -46,6 +47,7 @@
       "cook_minutes": 50,
       "total_minutes": 250,
       "difficulty": "easy",
+      "course": "dessert",
       "countries": ["PF", "CK"],
       "terms": [{"kind": "specialty", "name": "Dessert"}],
       "ingredients": [

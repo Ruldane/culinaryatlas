@@ -25,6 +25,7 @@ def test_a_country_can_be_loaded(code: str) -> None:
     for classic in country.recipes:
         draft = to_draft(classic)
         assert code in classic.countries, classic.title
+        assert classic.course, classic.title
         assert complete(draft, None).title == classic.title
         assert words_to_remove(draft) == [], classic.title
         words = " ".join([classic.description, *(step.instruction for step in classic.steps)])
@@ -39,14 +40,9 @@ def test_no_dish_comes_twice(world: list[CountryClassics]) -> None:
     assert [name for name, count in (titles + pages).items() if count > 1] == []
 
 
-def test_an_article_about_several_dishes_gives_no_photo(world: list[CountryClassics]) -> None:
-    recipes = [classic for one in world for classic in one.recipes]
-    uses = Counter(classic.wikipedia.lower() for classic in recipes)
+def test_an_article_gives_its_photo_to_one_dish_only(world: list[CountryClassics]) -> None:
+    pictured = [classic for one in world for classic in one.recipes if classic.pictured]
+    uses = Counter(classic.wikipedia.lower() for classic in pictured)
 
-    wrong = [
-        classic.title
-        for classic in recipes
-        if classic.pictured
-        and (uses[classic.wikipedia.lower()] > 1 or "cuisine" in classic.wikipedia.lower())
-    ]
+    wrong = [name for name, count in uses.items() if count > 1 or "cuisine" in name]
     assert wrong == []

@@ -8,6 +8,7 @@
       "description": "The tender piece from under the jaw of the cod, in a breadcrumb coat, fried in butter. Cod cheeks or thick cubes of cod fillet cook in just the same way.",
       "servings": 4, "prep_minutes": 15, "cook_minutes": 25, "total_minutes": 40,
       "difficulty": "easy",
+      "course": "starter",
       "countries": ["FO", "NO", "IS", "CA"],
       "terms": [],
       "ingredients": [
@@ -36,6 +37,7 @@
       "description": "Poached haddock and boiled potatoes under hot melted sheep fat, the plainest dinner of the islands. The matured tallow is hard to find abroad: fresh lamb fat with onion is a mild stand-in.",
       "servings": 4, "prep_minutes": 15, "cook_minutes": 40, "total_minutes": 55,
       "difficulty": "easy",
+      "course": "main",
       "countries": ["FO"],
       "terms": [],
       "ingredients": [

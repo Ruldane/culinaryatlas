@@ -8,6 +8,7 @@
       "description": "Chicken in a thick, dark sauce of toasted pumpkin seeds, sesame, chilies and charred tomatoes. Toast each ingredient until it smells nutty, but never black: burnt seeds make the sauce bitter.",
       "servings": 6, "prep_minutes": 35, "cook_minutes": 70, "total_minutes": 105,
       "difficulty": "medium",
+      "course": "main",
       "countries": ["GT"],
       "terms": [{"kind": "specialty", "name": "Stew"}],
       "ingredients": [
@@ -45,6 +46,7 @@
       "description": "A red, minty turkey soup of the Q'eqchi' people of Alta Verapaz, colored by achiote and dried chilies. Each bowl gets a whole piece of turkey, with rice beside it.",
       "servings": 6, "prep_minutes": 30, "cook_minutes": 105, "total_minutes": 135,
       "difficulty": "medium",
+      "course": "soup",
       "countries": ["GT"],
       "terms": [{"kind": "specialty", "name": "Soup"}],
       "ingredients": [
@@ -77,6 +79,7 @@
       "description": "Ovals of mashed ripe plantain with sweet black beans, chocolate and cinnamon inside, fried and dusted with sugar. Plantains with yellow skin and black spots hold their shape best.",
       "servings": 4, "prep_minutes": 30, "cook_minutes": 35, "total_minutes": 85,
       "difficulty": "medium",
+      "course": "dessert",
       "countries": ["GT", "SV"],
       "terms": [{"kind": "specialty", "name": "Dessert"}, {"kind": "specialty", "name": "Fritter"}],
       "ingredients": [
@@ -105,6 +108,7 @@
       "description": "Beef pulled into rags in a mild red sauce of tomato, tomatillo and guajillo chili, with potatoes and carrots. Cook the beef slowly: only tender meat gives long threads.",
       "servings": 6, "prep_minutes": 25, "cook_minutes": 135, "total_minutes": 160,
       "difficulty": "easy",
+      "course": "main",
       "countries": ["GT"],
       "terms": [{"kind": "specialty", "name": "Stew"}],
       "ingredients": [

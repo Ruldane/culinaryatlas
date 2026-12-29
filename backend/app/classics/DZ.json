@@ -14,6 +14,7 @@
       "cook_minutes": 75,
       "total_minutes": 105,
       "difficulty": "medium",
+      "course": "main",
       "countries": ["DZ"],
       "terms": [{"kind": "region", "name": "Algiers", "country": "DZ"}, {"kind": "specialty", "name": "Noodles"}],
       "ingredients": [
@@ -49,6 +50,7 @@
       "cook_minutes": 50,
       "total_minutes": 385,
       "difficulty": "medium",
+      "course": "dessert",
       "countries": ["DZ"],
       "terms": [{"kind": "specialty", "name": "Dessert"}],
       "ingredients": [

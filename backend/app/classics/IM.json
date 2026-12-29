@@ -8,6 +8,7 @@
       "description": "New potatoes boiled in their skins with herring steamed on top, butter and raw onion on the side. The old dinner of Manx farmers who also fished.",
       "servings": 4, "prep_minutes": 10, "cook_minutes": 30, "total_minutes": 40,
       "difficulty": "easy",
+      "course": "main",
       "countries": ["IM"],
       "terms": [],
       "ingredients": [
@@ -32,6 +33,7 @@
       "description": "Small, sweet queen scallops tossed in a very hot pan with bacon, garlic and lemon. They need two minutes: any longer and they turn to rubber.",
       "servings": 4, "prep_minutes": 10, "cook_minutes": 10, "total_minutes": 20,
       "difficulty": "easy",
+      "course": "starter",
       "countries": ["IM"],
       "terms": [],
       "ingredients": [

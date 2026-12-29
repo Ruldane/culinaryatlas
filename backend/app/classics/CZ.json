@@ -11,6 +11,7 @@
       "cook_minutes": 190,
       "total_minutes": 960,
       "difficulty": "hard",
+      "course": "main",
       "countries": ["CZ", "SK"],
       "terms": [{"kind": "specialty", "name": "Stew"}],
       "ingredients": [
@@ -56,6 +57,7 @@
       "cook_minutes": 150,
       "total_minutes": 200,
       "difficulty": "medium",
+      "course": "main",
       "countries": ["CZ", "SK"],
       "terms": [],
       "ingredients": [
@@ -96,6 +98,7 @@
       "cook_minutes": 35,
       "total_minutes": 55,
       "difficulty": "easy",
+      "course": "soup",
       "countries": ["CZ"],
       "terms": [{"kind": "specialty", "name": "Soup"}],
       "ingredients": [
@@ -133,6 +136,7 @@
       "cook_minutes": 18,
       "total_minutes": 170,
       "difficulty": "medium",
+      "course": "dessert",
       "countries": ["CZ", "SK"],
       "terms": [{"kind": "specialty", "name": "Pastry"}, {"kind": "specialty", "name": "Dessert"}],
       "ingredients": [

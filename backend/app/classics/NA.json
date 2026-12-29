@@ -8,6 +8,7 @@
       "description": "Strips of beef grilled over open fire and eaten hot off the grate with chile salt and a raw tomato and onion salsa. The meat stalls of Katutura in Windhoek are famous for it.",
       "servings": 4, "prep_minutes": 25, "cook_minutes": 12, "total_minutes": 37,
       "difficulty": "easy",
+      "course": "main",
       "countries": ["NA"],
       "terms": [{"kind": "region", "name": "Windhoek", "country": "NA"}, {"kind": "specialty", "name": "Grill"}],
       "ingredients": [
@@ -36,6 +37,7 @@
       "description": "Yeast dough fried into golden balls, crisp outside and fluffy inside, split and filled with jam, cheese or curried meat. Oil that is not too hot lets the middle cook through.",
       "servings": 6, "prep_minutes": 25, "cook_minutes": 25, "total_minutes": 110,
       "difficulty": "medium",
+      "course": "bread",
       "countries": ["NA", "ZA", "BW", "ZW"],
       "terms": [{"kind": "specialty", "name": "Bread"}, {"kind": "specialty", "name": "Fritter"}],
       "ingredients": [
@@ -62,6 +64,7 @@
       "description": "Buttered bread with cheese, tomato, onion and chutney, toasted slowly over the last coals of a barbecue. Butter goes on the outside, so the bread turns crisp and does not stick.",
       "servings": 4, "prep_minutes": 15, "cook_minutes": 10, "total_minutes": 25,
       "difficulty": "easy",
+      "course": "main",
       "countries": ["NA", "ZA"],
       "terms": [{"kind": "specialty", "name": "Grill"}],
       "ingredients": [

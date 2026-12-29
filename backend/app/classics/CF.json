@@ -10,6 +10,7 @@
       "description": "River fish with tomato, onion and chile, closed in a leaf parcel and cooked in its own steam. Without banana leaves, use baking paper with foil around it.",
       "servings": 4, "prep_minutes": 25, "cook_minutes": 30, "total_minutes": 55,
       "difficulty": "easy",
+      "course": "main",
       "countries": ["CF", "CD", "CG"],
       "terms": [],
       "ingredients": [
@@ -41,6 +42,7 @@
       "description": "Beef meatballs with onion and chile, simmered in a tomato and peanut sauce. Chilling them first keeps them round in the pot.",
       "servings": 4, "prep_minutes": 30, "cook_minutes": 40, "total_minutes": 85,
       "difficulty": "medium",
+      "course": "main",
       "countries": ["CF"],
       "terms": [{"kind": "specialty", "name": "Stew"}],
       "ingredients": [
@@ -73,6 +75,7 @@
       "description": "Shrimp in a quick tomato, ginger and chile sauce, spooned over thick slices of plain yam. Add the shrimp last: they need only a few minutes.",
       "servings": 4, "prep_minutes": 25, "cook_minutes": 35, "total_minutes": 60,
       "difficulty": "easy",
+      "course": "main",
       "countries": ["CF"],
       "terms": [],
       "ingredients": [

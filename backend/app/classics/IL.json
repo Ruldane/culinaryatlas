@@ -11,6 +11,7 @@
       "cook_minutes": 30,
       "total_minutes": 60,
       "difficulty": "easy",
+      "course": "main",
       "countries": ["IL"],
       "terms": [{"kind": "region", "name": "Jerusalem", "country": "IL"}, {"kind": "specialty", "name": "Grill"}],
       "ingredients": [
@@ -50,6 +51,7 @@
       "cook_minutes": 25,
       "total_minutes": 35,
       "difficulty": "easy",
+      "course": "side",
       "countries": ["IL"],
       "terms": [],
       "ingredients": [

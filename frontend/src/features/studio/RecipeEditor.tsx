@@ -5,6 +5,7 @@ import { useNavigate } from 'react-router';
 
 import { Field } from '@/components/forms/Field';
 import { describeProblem, RefusedFields } from '@/components/forms/problems';
+import { COURSES } from '@/features/recipes/filters';
 import { t } from '@/i18n';
 import { ApiFailure, dataOf, type Draft, saveDraft, submitDraft } from '@/lib/api';
 
@@ -23,6 +24,10 @@ const DIFFICULTIES = [
   ['medium', t('recipe.difficulty.medium')],
   ['hard', t('recipe.difficulty.hard')],
 ] as const;
+const KINDS = [
+  ['', t('studio.course.none')] as const,
+  ...COURSES.map((course) => [course, t(`recipe.course.${course}`)] as const),
+];
 
 type Wish = 'save' | 'preview' | 'submit';
 
@@ -123,6 +128,7 @@ export function RecipeEditor({ draft }: { draft: Draft }) {
                   choices={DIFFICULTIES}
                   {...register('difficulty')}
                 />
+                <Field label={t('recipe.course')} choices={KINDS} {...register('course')} />
               </div>
             </div>
             <PhotoField seed={draft.id} />

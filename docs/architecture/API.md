@@ -20,7 +20,7 @@ All endpoints are under /api/v1 except health/readiness and generated documentat
 |---|---|
 | F01 (built) | POST /auth/register, /auth/login, /auth/logout, /auth/verify, /auth/verification, /auth/recover, /auth/reset; GET /auth/session; GET/PATCH /me; GET /profiles/{handle}; GET/POST /admin/invitations |
 | F02 | GET /countries, /countries/{code}, /cuisines, /regions, /specialties |
-| F03 | GET /recipes?query=&country=&term=&ingredient=&max_time=&difficulty=&cursor=&limit=, GET /ingredients; `ingredient` can be repeated and all must be present; an unknown time never passes `max_time`; `approximate` says that only close spellings were found. With words, 240 requests a minute for each address |
+| F03 | GET /recipes?query=&country=&term=&ingredient=&max_time=&min_time=&max_prep=&max_ingredients=&difficulty=&course=&without_group=&sort=&cursor=&limit=, GET /ingredients; `ingredient` can be repeated and all must be present; `without_group` can be repeated and leaves out the recipes with a food of that group; `sort=quickest` puts the unknown times last; an unknown fact never passes its filter; `approximate` says that only close spellings were found. With words, 240 requests a minute for each address |
 | F04 | GET /recipes/{slug}; the browser scales the quantities, without AI |
 | F05 | GET/POST /studio/recipes; GET/PATCH/DELETE /studio/recipes/{id}; GET /studio/recipes/{id}/preview; POST /studio/recipes/{id}/submit, /withdraw; GET /admin/reviews, /admin/reviews/{id}; POST /admin/reviews/{id}/approve, /return; GET /admin/recipes/hidden; POST /admin/recipes/{slug}/visibility. A save carries the `revision` it started from; a decision carries the `version_id` that was read |
 | F06 | POST /media; GET /media/{id}; GET /media/{id}/{small, medium or large} |

@@ -11,6 +11,7 @@
       "cook_minutes": 80,
       "total_minutes": 95,
       "difficulty": "easy",
+      "course": "side",
       "countries": ["AS", "WS"],
       "terms": [],
       "ingredients": [
@@ -38,6 +39,7 @@
       "cook_minutes": 25,
       "total_minutes": 45,
       "difficulty": "easy",
+      "course": "side",
       "countries": ["AS", "WS"],
       "terms": [{"kind": "specialty", "name": "Rice"}],
       "ingredients": [

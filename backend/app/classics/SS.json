@@ -11,6 +11,7 @@
       "cook_minutes": 30,
       "total_minutes": 45,
       "difficulty": "easy",
+      "course": "main",
       "countries": ["SS"],
       "terms": [{"kind": "specialty", "name": "Stew"}],
       "ingredients": [
@@ -42,6 +43,7 @@
       "cook_minutes": 45,
       "total_minutes": 65,
       "difficulty": "easy",
+      "course": "main",
       "countries": ["SS", "SD"],
       "terms": [{"kind": "specialty", "name": "Stew"}],
       "ingredients": [
@@ -76,6 +78,7 @@
       "cook_minutes": 40,
       "total_minutes": 110,
       "difficulty": "easy",
+      "course": "bread",
       "countries": ["SS", "SD"],
       "terms": [{"kind": "specialty", "name": "Bread"}],
       "ingredients": [
@@ -104,6 +107,7 @@
       "cook_minutes": 20,
       "total_minutes": 70,
       "difficulty": "easy",
+      "course": "dessert",
       "countries": ["SS", "SD"],
       "terms": [{"kind": "specialty", "name": "Dessert"}],
       "ingredients": [

@@ -11,6 +11,7 @@
       "cook_minutes": 210,
       "total_minutes": 950,
       "difficulty": "easy",
+      "course": "main",
       "countries": ["AE", "BH", "KW", "QA", "OM", "SA"],
       "terms": [{"kind": "specialty", "name": "Porridge"}],
       "ingredients": [
@@ -42,6 +43,7 @@
       "cook_minutes": 25,
       "total_minutes": 105,
       "difficulty": "medium",
+      "course": "dessert",
       "countries": ["AE", "BH", "KW", "QA"],
       "terms": [{"kind": "specialty", "name": "Fritter"}, {"kind": "specialty", "name": "Dessert"}],
       "ingredients": [
@@ -77,6 +79,7 @@
       "cook_minutes": 20,
       "total_minutes": 30,
       "difficulty": "easy",
+      "course": "breakfast",
       "countries": ["AE", "BH", "KW", "QA", "SA", "OM"],
       "terms": [{"kind": "specialty", "name": "Noodles"}],
       "ingredients": [

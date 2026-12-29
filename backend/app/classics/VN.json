@@ -1,6 +1,9 @@
 {
   "country": "VN",
-  "imports": [],
+  "imports": [
+    "Cookbook:Bò bía",
+    "Cookbook:Phở Gà (Vietnamese Chicken Noodle Soup)"
+  ],
   "recipes": [
     {
       "title": "Phở bò, beef noodle soup",
@@ -11,39 +14,194 @@
       "cook_minutes": 270,
       "total_minutes": 310,
       "difficulty": "medium",
-      "countries": ["VN"],
-      "terms": [{"kind": "specialty", "name": "Noodles"}, {"kind": "specialty", "name": "Soup"}],
+      "course": "soup",
+      "countries": [
+        "VN"
+      ],
+      "terms": [
+        {
+          "kind": "specialty",
+          "name": "Noodles"
+        },
+        {
+          "kind": "specialty",
+          "name": "Soup"
+        }
+      ],
       "ingredients": [
-        {"name": "beef bones", "ingredient": "Beef", "quantity": "2", "unit": "kg", "note": "knuckle and marrow", "section": "For the broth"},
-        {"name": "beef brisket", "ingredient": "Beef", "quantity": "800", "unit": "g", "section": "For the broth"},
-        {"name": "water", "ingredient": "Water", "quantity": "4", "unit": "l", "section": "For the broth"},
-        {"name": "onions", "ingredient": "Onion", "quantity": "2", "note": "halved", "section": "For the broth"},
-        {"name": "ginger", "ingredient": "Ginger", "quantity": "80", "unit": "g", "note": "halved along its length", "section": "For the broth"},
-        {"name": "star anise", "ingredient": "Star anise", "quantity": "5", "section": "For the broth"},
-        {"name": "cinnamon stick", "ingredient": "Cinnamon", "quantity": "1", "section": "For the broth"},
-        {"name": "cloves", "ingredient": "Clove", "quantity": "4", "note": "the spice", "section": "For the broth"},
-        {"name": "coriander seeds", "ingredient": "Coriander seed", "quantity": "1", "unit": "tbsp", "section": "For the broth"},
-        {"name": "salt", "ingredient": "Salt", "quantity": "2", "unit": "tsp", "section": "For the broth"},
-        {"name": "rock sugar", "ingredient": "Sugar", "quantity": "30", "unit": "g", "note": "or 1.5 tbsp sugar", "section": "For the broth"},
-        {"name": "fish sauce", "ingredient": "Fish sauce", "quantity": "80", "unit": "ml", "section": "For the broth"},
-        {"name": "dried flat rice noodles", "ingredient": "Rice noodles", "quantity": "500", "unit": "g", "section": "For the bowls"},
-        {"name": "onion for the bowls", "ingredient": "Onion", "quantity": "1", "note": "in paper-thin slices", "section": "For the bowls"},
-        {"name": "scallions", "ingredient": "Scallion", "quantity": "4", "note": "sliced", "section": "For the bowls"},
-        {"name": "bean sprouts", "ingredient": "Bean sprouts", "quantity": "200", "unit": "g", "section": "For the bowls"},
-        {"name": "Thai basil", "ingredient": "Thai basil", "quantity": "1", "unit": "bunch", "section": "For the bowls"},
-        {"name": "cilantro", "ingredient": "Cilantro", "quantity": "1", "unit": "bunch", "note": "chopped", "section": "For the bowls"},
-        {"name": "limes", "ingredient": "Lime", "quantity": "2", "note": "in wedges", "section": "For the bowls"},
-        {"name": "red chiles", "ingredient": "Chili", "quantity": "2", "note": "sliced", "section": "For the bowls"}
+        {
+          "name": "beef bones",
+          "ingredient": "Beef",
+          "quantity": "2",
+          "unit": "kg",
+          "note": "knuckle and marrow",
+          "section": "For the broth"
+        },
+        {
+          "name": "beef brisket",
+          "ingredient": "Beef",
+          "quantity": "800",
+          "unit": "g",
+          "section": "For the broth"
+        },
+        {
+          "name": "water",
+          "ingredient": "Water",
+          "quantity": "4",
+          "unit": "l",
+          "section": "For the broth"
+        },
+        {
+          "name": "onions",
+          "ingredient": "Onion",
+          "quantity": "2",
+          "note": "halved",
+          "section": "For the broth"
+        },
+        {
+          "name": "ginger",
+          "ingredient": "Ginger",
+          "quantity": "80",
+          "unit": "g",
+          "note": "halved along its length",
+          "section": "For the broth"
+        },
+        {
+          "name": "star anise",
+          "ingredient": "Star anise",
+          "quantity": "5",
+          "section": "For the broth"
+        },
+        {
+          "name": "cinnamon stick",
+          "ingredient": "Cinnamon",
+          "quantity": "1",
+          "section": "For the broth"
+        },
+        {
+          "name": "cloves",
+          "ingredient": "Clove",
+          "quantity": "4",
+          "note": "the spice",
+          "section": "For the broth"
+        },
+        {
+          "name": "coriander seeds",
+          "ingredient": "Coriander seed",
+          "quantity": "1",
+          "unit": "tbsp",
+          "section": "For the broth"
+        },
+        {
+          "name": "salt",
+          "ingredient": "Salt",
+          "quantity": "2",
+          "unit": "tsp",
+          "section": "For the broth"
+        },
+        {
+          "name": "rock sugar",
+          "ingredient": "Sugar",
+          "quantity": "30",
+          "unit": "g",
+          "note": "or 1.5 tbsp sugar",
+          "section": "For the broth"
+        },
+        {
+          "name": "fish sauce",
+          "ingredient": "Fish sauce",
+          "quantity": "80",
+          "unit": "ml",
+          "section": "For the broth"
+        },
+        {
+          "name": "dried flat rice noodles",
+          "ingredient": "Rice noodles",
+          "quantity": "500",
+          "unit": "g",
+          "section": "For the bowls"
+        },
+        {
+          "name": "onion for the bowls",
+          "ingredient": "Onion",
+          "quantity": "1",
+          "note": "in paper-thin slices",
+          "section": "For the bowls"
+        },
+        {
+          "name": "scallions",
+          "ingredient": "Scallion",
+          "quantity": "4",
+          "note": "sliced",
+          "section": "For the bowls"
+        },
+        {
+          "name": "bean sprouts",
+          "ingredient": "Bean sprouts",
+          "quantity": "200",
+          "unit": "g",
+          "section": "For the bowls"
+        },
+        {
+          "name": "Thai basil",
+          "ingredient": "Thai basil",
+          "quantity": "1",
+          "unit": "bunch",
+          "section": "For the bowls"
+        },
+        {
+          "name": "cilantro",
+          "ingredient": "Cilantro",
+          "quantity": "1",
+          "unit": "bunch",
+          "note": "chopped",
+          "section": "For the bowls"
+        },
+        {
+          "name": "limes",
+          "ingredient": "Lime",
+          "quantity": "2",
+          "note": "in wedges",
+          "section": "For the bowls"
+        },
+        {
+          "name": "red chiles",
+          "ingredient": "Chili",
+          "quantity": "2",
+          "note": "sliced",
+          "section": "For the bowls"
+        }
       ],
       "steps": [
-        {"instruction": "Cover the bones with cold water, boil hard for 5 minutes, drain and rinse them well.", "duration_seconds": 600},
-        {"instruction": "Char the halved onions and the ginger under the grill or in a dry pan until black in spots. Rinse off the loose black bits.", "duration_seconds": 600},
-        {"instruction": "Toast the star anise, cinnamon, cloves and coriander seeds in a dry pan until fragrant and tie them in a cloth."},
-        {"instruction": "Bring the bones, brisket, onions, ginger, spice bag, salt and sugar to a simmer in the measured water. Skim it. When the brisket is tender, after about 2 hours, lift it out, cover it and keep it in the fridge.", "duration_seconds": 7200},
-        {"instruction": "Simmer the broth gently for 2 hours more. Strain it, skim off the fat and season it with the fish sauce.", "duration_seconds": 7200},
-        {"instruction": "Boil the noodles as the packet says and rinse them. Dip the bean sprouts in boiling water for 30 seconds.", "duration_seconds": 300},
-        {"instruction": "Slice the brisket thinly. Divide the noodles, brisket, sliced onion and scallions among 6 bowls."},
-        {"instruction": "Pour in the broth at a full boil, so the meat is hot again. Add the bean sprouts, basil, cilantro, lime and chiles at the table."}
+        {
+          "instruction": "Cover the bones with cold water, boil hard for 5 minutes, drain and rinse them well.",
+          "duration_seconds": 600
+        },
+        {
+          "instruction": "Char the halved onions and the ginger under the grill or in a dry pan until black in spots. Rinse off the loose black bits.",
+          "duration_seconds": 600
+        },
+        {
+          "instruction": "Toast the star anise, cinnamon, cloves and coriander seeds in a dry pan until fragrant and tie them in a cloth."
+        },
+        {
+          "instruction": "Bring the bones, brisket, onions, ginger, spice bag, salt and sugar to a simmer in the measured water. Skim it. When the brisket is tender, after about 2 hours, lift it out, cover it and keep it in the fridge.",
+          "duration_seconds": 7200
+        },
+        {
+          "instruction": "Simmer the broth gently for 2 hours more. Strain it, skim off the fat and season it with the fish sauce.",
+          "duration_seconds": 7200
+        },
+        {
+          "instruction": "Boil the noodles as the packet says and rinse them. Dip the bean sprouts in boiling water for 30 seconds.",
+          "duration_seconds": 300
+        },
+        {
+          "instruction": "Slice the brisket thinly. Divide the noodles, brisket, sliced onion and scallions among 6 bowls."
+        },
+        {
+          "instruction": "Pour in the broth at a full boil, so the meat is hot again. Add the bean sprouts, basil, cilantro, lime and chiles at the table."
+        }
       ]
     },
     {
@@ -55,38 +213,182 @@
       "cook_minutes": 15,
       "total_minutes": 100,
       "difficulty": "medium",
-      "countries": ["VN"],
-      "terms": [{"kind": "region", "name": "Hanoi", "country": "VN"}, {"kind": "specialty", "name": "Grill"}],
+      "course": "main",
+      "countries": [
+        "VN"
+      ],
+      "terms": [
+        {
+          "kind": "region",
+          "name": "Hanoi",
+          "country": "VN"
+        },
+        {
+          "kind": "specialty",
+          "name": "Grill"
+        }
+      ],
       "ingredients": [
-        {"name": "ground pork", "ingredient": "Pork", "quantity": "400", "unit": "g", "note": "not too lean"},
-        {"name": "pork belly", "ingredient": "Pork", "quantity": "400", "unit": "g", "note": "skinless, in thin slices"},
-        {"name": "shallots", "ingredient": "Shallot", "quantity": "4", "note": "finely chopped"},
-        {"name": "garlic", "ingredient": "Garlic", "quantity": "3", "unit": "clove", "note": "crushed"},
-        {"name": "fish sauce", "ingredient": "Fish sauce", "quantity": "3", "unit": "tbsp"},
-        {"name": "sugar", "ingredient": "Sugar", "quantity": "2", "unit": "tbsp"},
-        {"name": "caramel sauce", "ingredient": "Caramel", "quantity": "1", "unit": "tbsp", "note": "nuoc mau, or dark soy sauce"},
-        {"name": "black pepper", "ingredient": "Black pepper", "quantity": "0.5", "unit": "tsp"},
-        {"name": "dried rice vermicelli", "ingredient": "Rice vermicelli", "quantity": "300", "unit": "g"},
-        {"name": "head of soft lettuce", "ingredient": "Lettuce", "quantity": "1"},
-        {"name": "mint", "ingredient": "Mint", "quantity": "1", "unit": "bunch"},
-        {"name": "cilantro", "ingredient": "Cilantro", "quantity": "1", "unit": "bunch"},
-        {"name": "fish sauce for the dip", "ingredient": "Fish sauce", "quantity": "80", "unit": "ml", "section": "For the dipping sauce"},
-        {"name": "sugar for the dip", "ingredient": "Sugar", "quantity": "70", "unit": "g", "section": "For the dipping sauce"},
-        {"name": "rice vinegar", "ingredient": "Rice vinegar", "quantity": "80", "unit": "ml", "section": "For the dipping sauce"},
-        {"name": "warm water", "ingredient": "Water", "quantity": "400", "unit": "ml", "section": "For the dipping sauce"},
-        {"name": "carrot", "ingredient": "Carrot", "quantity": "1", "note": "in thin slices", "section": "For the dipping sauce"},
-        {"name": "green papaya", "ingredient": "Papaya", "quantity": "200", "unit": "g", "note": "in thin slices, or kohlrabi", "section": "For the dipping sauce"},
-        {"name": "garlic for the dip", "ingredient": "Garlic", "quantity": "2", "unit": "clove", "note": "chopped", "section": "For the dipping sauce"},
-        {"name": "red chile", "ingredient": "Chili", "quantity": "1", "note": "chopped", "section": "For the dipping sauce"}
+        {
+          "name": "ground pork",
+          "ingredient": "Pork",
+          "quantity": "400",
+          "unit": "g",
+          "note": "not too lean"
+        },
+        {
+          "name": "pork belly",
+          "ingredient": "Pork",
+          "quantity": "400",
+          "unit": "g",
+          "note": "skinless, in thin slices"
+        },
+        {
+          "name": "shallots",
+          "ingredient": "Shallot",
+          "quantity": "4",
+          "note": "finely chopped"
+        },
+        {
+          "name": "garlic",
+          "ingredient": "Garlic",
+          "quantity": "3",
+          "unit": "clove",
+          "note": "crushed"
+        },
+        {
+          "name": "fish sauce",
+          "ingredient": "Fish sauce",
+          "quantity": "3",
+          "unit": "tbsp"
+        },
+        {
+          "name": "sugar",
+          "ingredient": "Sugar",
+          "quantity": "2",
+          "unit": "tbsp"
+        },
+        {
+          "name": "caramel sauce",
+          "ingredient": "Caramel",
+          "quantity": "1",
+          "unit": "tbsp",
+          "note": "nuoc mau, or dark soy sauce"
+        },
+        {
+          "name": "black pepper",
+          "ingredient": "Black pepper",
+          "quantity": "0.5",
+          "unit": "tsp"
+        },
+        {
+          "name": "dried rice vermicelli",
+          "ingredient": "Rice vermicelli",
+          "quantity": "300",
+          "unit": "g"
+        },
+        {
+          "name": "head of soft lettuce",
+          "ingredient": "Lettuce",
+          "quantity": "1"
+        },
+        {
+          "name": "mint",
+          "ingredient": "Mint",
+          "quantity": "1",
+          "unit": "bunch"
+        },
+        {
+          "name": "cilantro",
+          "ingredient": "Cilantro",
+          "quantity": "1",
+          "unit": "bunch"
+        },
+        {
+          "name": "fish sauce for the dip",
+          "ingredient": "Fish sauce",
+          "quantity": "80",
+          "unit": "ml",
+          "section": "For the dipping sauce"
+        },
+        {
+          "name": "sugar for the dip",
+          "ingredient": "Sugar",
+          "quantity": "70",
+          "unit": "g",
+          "section": "For the dipping sauce"
+        },
+        {
+          "name": "rice vinegar",
+          "ingredient": "Rice vinegar",
+          "quantity": "80",
+          "unit": "ml",
+          "section": "For the dipping sauce"
+        },
+        {
+          "name": "warm water",
+          "ingredient": "Water",
+          "quantity": "400",
+          "unit": "ml",
+          "section": "For the dipping sauce"
+        },
+        {
+          "name": "carrot",
+          "ingredient": "Carrot",
+          "quantity": "1",
+          "note": "in thin slices",
+          "section": "For the dipping sauce"
+        },
+        {
+          "name": "green papaya",
+          "ingredient": "Papaya",
+          "quantity": "200",
+          "unit": "g",
+          "note": "in thin slices, or kohlrabi",
+          "section": "For the dipping sauce"
+        },
+        {
+          "name": "garlic for the dip",
+          "ingredient": "Garlic",
+          "quantity": "2",
+          "unit": "clove",
+          "note": "chopped",
+          "section": "For the dipping sauce"
+        },
+        {
+          "name": "red chile",
+          "ingredient": "Chili",
+          "quantity": "1",
+          "note": "chopped",
+          "section": "For the dipping sauce"
+        }
       ],
       "steps": [
-        {"instruction": "Mix the shallots, garlic, 3 tablespoons of fish sauce, 2 tablespoons of sugar, caramel sauce and pepper. Work half into the ground pork and turn the pork belly in the rest. Leave both in the fridge.", "duration_seconds": 2400},
-        {"instruction": "Stir the fish sauce, sugar and vinegar for the dip with the warm water. Add the carrot and papaya, and the garlic and chile.", "duration_seconds": 900},
-        {"instruction": "Boil the vermicelli as the packet says, rinse them in cold water and drain well.", "duration_seconds": 300},
-        {"instruction": "Shape the ground pork into 16 small flat patties."},
-        {"instruction": "Grill the patties and the pork belly over strong heat, turning, until they are charred at the edges and the patties are 71 °C in the center.", "duration_seconds": 600},
-        {"instruction": "Warm the dipping sauce and divide it among 4 bowls. Put the hot pork straight into it."},
-        {"instruction": "Serve with the noodles, lettuce, mint and cilantro on a platter in the middle."}
+        {
+          "instruction": "Mix the shallots, garlic, 3 tablespoons of fish sauce, 2 tablespoons of sugar, caramel sauce and pepper. Work half into the ground pork and turn the pork belly in the rest. Leave both in the fridge.",
+          "duration_seconds": 2400
+        },
+        {
+          "instruction": "Stir the fish sauce, sugar and vinegar for the dip with the warm water. Add the carrot and papaya, and the garlic and chile.",
+          "duration_seconds": 900
+        },
+        {
+          "instruction": "Boil the vermicelli as the packet says, rinse them in cold water and drain well.",
+          "duration_seconds": 300
+        },
+        {
+          "instruction": "Shape the ground pork into 16 small flat patties."
+        },
+        {
+          "instruction": "Grill the patties and the pork belly over strong heat, turning, until they are charred at the edges and the patties are 71 °C in the center.",
+          "duration_seconds": 600
+        },
+        {
+          "instruction": "Warm the dipping sauce and divide it among 4 bowls. Put the hot pork straight into it."
+        },
+        {
+          "instruction": "Serve with the noodles, lettuce, mint and cilantro on a platter in the middle."
+        }
       ]
     },
     {
@@ -98,37 +400,165 @@
       "cook_minutes": 35,
       "total_minutes": 100,
       "difficulty": "medium",
-      "countries": ["VN"],
-      "terms": [{"kind": "specialty", "name": "Fritter"}],
+      "course": "main",
+      "countries": [
+        "VN"
+      ],
+      "terms": [
+        {
+          "kind": "specialty",
+          "name": "Fritter"
+        }
+      ],
       "ingredients": [
-        {"name": "rice flour", "ingredient": "Rice flour", "quantity": "250", "unit": "g"},
-        {"name": "ground turmeric", "ingredient": "Turmeric", "quantity": "1.5", "unit": "tsp"},
-        {"name": "salt", "ingredient": "Salt", "quantity": "0.75", "unit": "tsp"},
-        {"name": "coconut milk", "ingredient": "Coconut milk", "quantity": "250", "unit": "ml"},
-        {"name": "cold water", "ingredient": "Water", "quantity": "400", "unit": "ml"},
-        {"name": "scallions", "ingredient": "Scallion", "quantity": "3", "note": "sliced"},
-        {"name": "pork belly", "ingredient": "Pork", "quantity": "250", "unit": "g", "note": "very thinly sliced"},
-        {"name": "peeled shrimp", "ingredient": "Shrimp", "quantity": "250", "unit": "g", "note": "halved along their length"},
-        {"name": "onion", "ingredient": "Onion", "quantity": "1", "note": "thinly sliced"},
-        {"name": "bean sprouts", "ingredient": "Bean sprouts", "quantity": "250", "unit": "g"},
-        {"name": "vegetable oil", "ingredient": "Vegetable oil", "quantity": "100", "unit": "ml"},
-        {"name": "head of lettuce", "ingredient": "Lettuce", "quantity": "1"},
-        {"name": "mint", "ingredient": "Mint", "quantity": "1", "unit": "bunch"},
-        {"name": "fish sauce", "ingredient": "Fish sauce", "quantity": "4", "unit": "tbsp", "section": "For the dip"},
-        {"name": "sugar", "ingredient": "Sugar", "quantity": "3", "unit": "tbsp", "section": "For the dip"},
-        {"name": "lime juice", "ingredient": "Lime", "quantity": "4", "unit": "tbsp", "section": "For the dip"},
-        {"name": "warm water", "ingredient": "Water", "quantity": "120", "unit": "ml", "section": "For the dip"},
-        {"name": "garlic", "ingredient": "Garlic", "quantity": "1", "unit": "clove", "note": "chopped", "section": "For the dip"},
-        {"name": "red chile", "ingredient": "Chili", "quantity": "1", "note": "chopped", "section": "For the dip"}
+        {
+          "name": "rice flour",
+          "ingredient": "Rice flour",
+          "quantity": "250",
+          "unit": "g"
+        },
+        {
+          "name": "ground turmeric",
+          "ingredient": "Turmeric",
+          "quantity": "1.5",
+          "unit": "tsp"
+        },
+        {
+          "name": "salt",
+          "ingredient": "Salt",
+          "quantity": "0.75",
+          "unit": "tsp"
+        },
+        {
+          "name": "coconut milk",
+          "ingredient": "Coconut milk",
+          "quantity": "250",
+          "unit": "ml"
+        },
+        {
+          "name": "cold water",
+          "ingredient": "Water",
+          "quantity": "400",
+          "unit": "ml"
+        },
+        {
+          "name": "scallions",
+          "ingredient": "Scallion",
+          "quantity": "3",
+          "note": "sliced"
+        },
+        {
+          "name": "pork belly",
+          "ingredient": "Pork",
+          "quantity": "250",
+          "unit": "g",
+          "note": "very thinly sliced"
+        },
+        {
+          "name": "peeled shrimp",
+          "ingredient": "Shrimp",
+          "quantity": "250",
+          "unit": "g",
+          "note": "halved along their length"
+        },
+        {
+          "name": "onion",
+          "ingredient": "Onion",
+          "quantity": "1",
+          "note": "thinly sliced"
+        },
+        {
+          "name": "bean sprouts",
+          "ingredient": "Bean sprouts",
+          "quantity": "250",
+          "unit": "g"
+        },
+        {
+          "name": "vegetable oil",
+          "ingredient": "Vegetable oil",
+          "quantity": "100",
+          "unit": "ml"
+        },
+        {
+          "name": "head of lettuce",
+          "ingredient": "Lettuce",
+          "quantity": "1"
+        },
+        {
+          "name": "mint",
+          "ingredient": "Mint",
+          "quantity": "1",
+          "unit": "bunch"
+        },
+        {
+          "name": "fish sauce",
+          "ingredient": "Fish sauce",
+          "quantity": "4",
+          "unit": "tbsp",
+          "section": "For the dip"
+        },
+        {
+          "name": "sugar",
+          "ingredient": "Sugar",
+          "quantity": "3",
+          "unit": "tbsp",
+          "section": "For the dip"
+        },
+        {
+          "name": "lime juice",
+          "ingredient": "Lime",
+          "quantity": "4",
+          "unit": "tbsp",
+          "section": "For the dip"
+        },
+        {
+          "name": "warm water",
+          "ingredient": "Water",
+          "quantity": "120",
+          "unit": "ml",
+          "section": "For the dip"
+        },
+        {
+          "name": "garlic",
+          "ingredient": "Garlic",
+          "quantity": "1",
+          "unit": "clove",
+          "note": "chopped",
+          "section": "For the dip"
+        },
+        {
+          "name": "red chile",
+          "ingredient": "Chili",
+          "quantity": "1",
+          "note": "chopped",
+          "section": "For the dip"
+        }
       ],
       "steps": [
-        {"instruction": "Whisk the rice flour, turmeric, salt, coconut milk and cold water until smooth. Stir in the scallions and let the batter rest.", "duration_seconds": 1800},
-        {"instruction": "Stir the fish sauce, sugar, lime juice and warm water until the sugar is gone, and add the garlic and chile."},
-        {"instruction": "Heat a tablespoon of oil in a wide pan. Fry an eighth of the pork and onion until the pork is brown, then add an eighth of the shrimp for 1 minute, until pink.", "duration_seconds": 120},
-        {"instruction": "Stir the batter, pour a thin layer around the filling and swirl the pan. It must hiss."},
-        {"instruction": "Add a handful of bean sprouts, cover for 1 minute, then uncover and cook until the edge lifts and the bottom is brown and crisp.", "duration_seconds": 180},
-        {"instruction": "Fold it in half and slide it out. Make 7 more in the same way, and serve each one as soon as it is ready."},
-        {"instruction": "Wrap pieces of pancake in lettuce with mint and dip them in the sauce."}
+        {
+          "instruction": "Whisk the rice flour, turmeric, salt, coconut milk and cold water until smooth. Stir in the scallions and let the batter rest.",
+          "duration_seconds": 1800
+        },
+        {
+          "instruction": "Stir the fish sauce, sugar, lime juice and warm water until the sugar is gone, and add the garlic and chile."
+        },
+        {
+          "instruction": "Heat a tablespoon of oil in a wide pan. Fry an eighth of the pork and onion until the pork is brown, then add an eighth of the shrimp for 1 minute, until pink.",
+          "duration_seconds": 120
+        },
+        {
+          "instruction": "Stir the batter, pour a thin layer around the filling and swirl the pan. It must hiss."
+        },
+        {
+          "instruction": "Add a handful of bean sprouts, cover for 1 minute, then uncover and cook until the edge lifts and the bottom is brown and crisp.",
+          "duration_seconds": 180
+        },
+        {
+          "instruction": "Fold it in half and slide it out. Make 7 more in the same way, and serve each one as soon as it is ready."
+        },
+        {
+          "instruction": "Wrap pieces of pancake in lettuce with mint and dip them in the sauce."
+        }
       ]
     },
     {
@@ -140,33 +570,138 @@
       "cook_minutes": 30,
       "total_minutes": 75,
       "difficulty": "easy",
-      "countries": ["VN"],
+      "course": "starter",
+      "countries": [
+        "VN"
+      ],
       "terms": [],
       "ingredients": [
-        {"name": "pork belly", "ingredient": "Pork", "quantity": "250", "unit": "g", "note": "skinless"},
-        {"name": "salt", "ingredient": "Salt", "quantity": "1", "unit": "tsp"},
-        {"name": "medium shrimp", "ingredient": "Shrimp", "quantity": "16", "note": "in their shells"},
-        {"name": "dried rice vermicelli", "ingredient": "Rice vermicelli", "quantity": "120", "unit": "g"},
-        {"name": "sheets of rice paper", "ingredient": "Rice paper", "quantity": "12", "note": "22 cm"},
-        {"name": "head of soft lettuce", "ingredient": "Lettuce", "quantity": "1"},
-        {"name": "mint", "ingredient": "Mint", "quantity": "1", "unit": "bunch"},
-        {"name": "garlic chives", "ingredient": "Garlic chives", "quantity": "1", "unit": "bunch", "note": "or chives"},
-        {"name": "cucumber", "ingredient": "Cucumber", "quantity": "1", "note": "in thin sticks"},
-        {"name": "vegetable oil", "ingredient": "Vegetable oil", "quantity": "1", "unit": "tsp", "section": "For the sauce"},
-        {"name": "garlic", "ingredient": "Garlic", "quantity": "2", "unit": "clove", "note": "chopped", "section": "For the sauce"},
-        {"name": "hoisin sauce", "ingredient": "Hoisin sauce", "quantity": "5", "unit": "tbsp", "section": "For the sauce"},
-        {"name": "smooth peanut butter", "ingredient": "Peanut butter", "quantity": "3", "unit": "tbsp", "section": "For the sauce"},
-        {"name": "water", "ingredient": "Water", "quantity": "120", "unit": "ml", "section": "For the sauce"},
-        {"name": "roasted peanuts", "ingredient": "Peanut", "quantity": "1", "unit": "tbsp", "note": "crushed", "section": "For the sauce"}
+        {
+          "name": "pork belly",
+          "ingredient": "Pork",
+          "quantity": "250",
+          "unit": "g",
+          "note": "skinless"
+        },
+        {
+          "name": "salt",
+          "ingredient": "Salt",
+          "quantity": "1",
+          "unit": "tsp"
+        },
+        {
+          "name": "medium shrimp",
+          "ingredient": "Shrimp",
+          "quantity": "16",
+          "note": "in their shells"
+        },
+        {
+          "name": "dried rice vermicelli",
+          "ingredient": "Rice vermicelli",
+          "quantity": "120",
+          "unit": "g"
+        },
+        {
+          "name": "sheets of rice paper",
+          "ingredient": "Rice paper",
+          "quantity": "12",
+          "note": "22 cm"
+        },
+        {
+          "name": "head of soft lettuce",
+          "ingredient": "Lettuce",
+          "quantity": "1"
+        },
+        {
+          "name": "mint",
+          "ingredient": "Mint",
+          "quantity": "1",
+          "unit": "bunch"
+        },
+        {
+          "name": "garlic chives",
+          "ingredient": "Garlic chives",
+          "quantity": "1",
+          "unit": "bunch",
+          "note": "or chives"
+        },
+        {
+          "name": "cucumber",
+          "ingredient": "Cucumber",
+          "quantity": "1",
+          "note": "in thin sticks"
+        },
+        {
+          "name": "vegetable oil",
+          "ingredient": "Vegetable oil",
+          "quantity": "1",
+          "unit": "tsp",
+          "section": "For the sauce"
+        },
+        {
+          "name": "garlic",
+          "ingredient": "Garlic",
+          "quantity": "2",
+          "unit": "clove",
+          "note": "chopped",
+          "section": "For the sauce"
+        },
+        {
+          "name": "hoisin sauce",
+          "ingredient": "Hoisin sauce",
+          "quantity": "5",
+          "unit": "tbsp",
+          "section": "For the sauce"
+        },
+        {
+          "name": "smooth peanut butter",
+          "ingredient": "Peanut butter",
+          "quantity": "3",
+          "unit": "tbsp",
+          "section": "For the sauce"
+        },
+        {
+          "name": "water",
+          "ingredient": "Water",
+          "quantity": "120",
+          "unit": "ml",
+          "section": "For the sauce"
+        },
+        {
+          "name": "roasted peanuts",
+          "ingredient": "Peanut",
+          "quantity": "1",
+          "unit": "tbsp",
+          "note": "crushed",
+          "section": "For the sauce"
+        }
       ],
       "steps": [
-        {"instruction": "Simmer the pork belly in salted water until a stick goes in easily and the center is above 63 °C. Take it out and let it cool.", "duration_seconds": 1500},
-        {"instruction": "Boil the shrimp in the same water until pink and firm. Peel them and cut them in half along the back.", "duration_seconds": 120},
-        {"instruction": "Boil the vermicelli as the packet says, rinse in cold water and drain. Slice the pork thinly.", "duration_seconds": 240},
-        {"instruction": "Fry the garlic in the oil for 30 seconds. Stir in the hoisin sauce, peanut butter and water and simmer until smooth. Top with the crushed peanuts.", "duration_seconds": 120},
-        {"instruction": "Dip a sheet of rice paper in warm water and lay it flat. Put lettuce, noodles, mint, cucumber and pork on the lower third and roll once."},
-        {"instruction": "Lay 2 or 3 shrimp halves with the pink side down and some chives in front, fold in the sides and roll up tightly."},
-        {"instruction": "Make the other rolls. Keep them in the fridge under a damp cloth, eat them within 2 hours, and dip them in the sauce."}
+        {
+          "instruction": "Simmer the pork belly in salted water until a stick goes in easily and the center is above 63 °C. Take it out and let it cool.",
+          "duration_seconds": 1500
+        },
+        {
+          "instruction": "Boil the shrimp in the same water until pink and firm. Peel them and cut them in half along the back.",
+          "duration_seconds": 120
+        },
+        {
+          "instruction": "Boil the vermicelli as the packet says, rinse in cold water and drain. Slice the pork thinly.",
+          "duration_seconds": 240
+        },
+        {
+          "instruction": "Fry the garlic in the oil for 30 seconds. Stir in the hoisin sauce, peanut butter and water and simmer until smooth. Top with the crushed peanuts.",
+          "duration_seconds": 120
+        },
+        {
+          "instruction": "Dip a sheet of rice paper in warm water and lay it flat. Put lettuce, noodles, mint, cucumber and pork on the lower third and roll once."
+        },
+        {
+          "instruction": "Lay 2 or 3 shrimp halves with the pink side down and some chives in front, fold in the sides and roll up tightly."
+        },
+        {
+          "instruction": "Make the other rolls. Keep them in the fridge under a damp cloth, eat them within 2 hours, and dip them in the sauce."
+        }
       ]
     },
     {
@@ -178,28 +713,2705 @@
       "cook_minutes": 65,
       "total_minutes": 345,
       "difficulty": "medium",
-      "countries": ["VN"],
-      "terms": [{"kind": "region", "name": "Southern Vietnam", "country": "VN"}, {"kind": "specialty", "name": "Dessert"}],
+      "course": "dessert",
+      "countries": [
+        "VN"
+      ],
+      "terms": [
+        {
+          "kind": "region",
+          "name": "Southern Vietnam",
+          "country": "VN"
+        },
+        {
+          "kind": "specialty",
+          "name": "Dessert"
+        }
+      ],
       "ingredients": [
-        {"name": "peeled split mung beans", "ingredient": "Mung bean", "quantity": "150", "unit": "g"},
-        {"name": "coconut milk", "ingredient": "Coconut milk", "quantity": "600", "unit": "ml"},
-        {"name": "sugar", "ingredient": "Sugar", "quantity": "220", "unit": "g"},
-        {"name": "tapioca starch", "ingredient": "Tapioca starch", "quantity": "200", "unit": "g"},
-        {"name": "rice flour", "ingredient": "Rice flour", "quantity": "60", "unit": "g"},
-        {"name": "water", "ingredient": "Water", "quantity": "200", "unit": "ml"},
-        {"name": "salt", "ingredient": "Salt", "quantity": "0.25", "unit": "tsp"},
-        {"name": "pandan extract", "ingredient": "Pandan", "quantity": "1.5", "unit": "tsp", "note": "or vanilla and a drop of green coloring"},
-        {"name": "vegetable oil", "ingredient": "Vegetable oil", "quantity": "1", "unit": "tbsp"}
+        {
+          "name": "peeled split mung beans",
+          "ingredient": "Mung bean",
+          "quantity": "150",
+          "unit": "g"
+        },
+        {
+          "name": "coconut milk",
+          "ingredient": "Coconut milk",
+          "quantity": "600",
+          "unit": "ml"
+        },
+        {
+          "name": "sugar",
+          "ingredient": "Sugar",
+          "quantity": "220",
+          "unit": "g"
+        },
+        {
+          "name": "tapioca starch",
+          "ingredient": "Tapioca starch",
+          "quantity": "200",
+          "unit": "g"
+        },
+        {
+          "name": "rice flour",
+          "ingredient": "Rice flour",
+          "quantity": "60",
+          "unit": "g"
+        },
+        {
+          "name": "water",
+          "ingredient": "Water",
+          "quantity": "200",
+          "unit": "ml"
+        },
+        {
+          "name": "salt",
+          "ingredient": "Salt",
+          "quantity": "0.25",
+          "unit": "tsp"
+        },
+        {
+          "name": "pandan extract",
+          "ingredient": "Pandan",
+          "quantity": "1.5",
+          "unit": "tsp",
+          "note": "or vanilla and a drop of green coloring"
+        },
+        {
+          "name": "vegetable oil",
+          "ingredient": "Vegetable oil",
+          "quantity": "1",
+          "unit": "tbsp"
+        }
       ],
       "steps": [
-        {"instruction": "Soak the mung beans in hot water for 1 hour and drain them. Steam or boil them until they crush between two fingers.", "duration_seconds": 5100},
-        {"instruction": "Warm the coconut milk with the sugar and salt until the sugar melts, and let it cool."},
-        {"instruction": "Whisk the tapioca starch and rice flour with the water, then with the sweet coconut milk, until there are no lumps."},
-        {"instruction": "Take a third of the batter and blend it with the drained mung beans until smooth. Color the rest green with the pandan extract."},
-        {"instruction": "Oil a 20 cm tin and heat it in a steamer. Tie a cloth around the lid, so no water drops on the cake."},
-        {"instruction": "Pour in a third of the green batter and steam until set. Add half of the yellow batter and steam again. Go on, green, yellow, green, stirring each batter before you pour.", "duration_seconds": 2100},
-        {"instruction": "Steam the whole cake until it is clear and firm in the center.", "duration_seconds": 600},
-        {"instruction": "Let it cool completely, then cut it with an oiled knife. Eat it within a day.", "duration_seconds": 10800}
+        {
+          "instruction": "Soak the mung beans in hot water for 1 hour and drain them. Steam or boil them until they crush between two fingers.",
+          "duration_seconds": 5100
+        },
+        {
+          "instruction": "Warm the coconut milk with the sugar and salt until the sugar melts, and let it cool."
+        },
+        {
+          "instruction": "Whisk the tapioca starch and rice flour with the water, then with the sweet coconut milk, until there are no lumps."
+        },
+        {
+          "instruction": "Take a third of the batter and blend it with the drained mung beans until smooth. Color the rest green with the pandan extract."
+        },
+        {
+          "instruction": "Oil a 20 cm tin and heat it in a steamer. Tie a cloth around the lid, so no water drops on the cake."
+        },
+        {
+          "instruction": "Pour in a third of the green batter and steam until set. Add half of the yellow batter and steam again. Go on, green, yellow, green, stirring each batter before you pour.",
+          "duration_seconds": 2100
+        },
+        {
+          "instruction": "Steam the whole cake until it is clear and firm in the center.",
+          "duration_seconds": 600
+        },
+        {
+          "instruction": "Let it cool completely, then cut it with an oiled knife. Eat it within a day.",
+          "duration_seconds": 10800
+        }
+      ]
+    },
+    {
+      "title": "Bánh mì thịt nướng, baguette with lemongrass pork",
+      "wikipedia": "Bánh mì",
+      "description": "A light, crackling baguette with pâté, mayonnaise, grilled lemongrass pork, sour pickles, cilantro and chili. Heat the bread first: the crust must break into crumbs.",
+      "servings": 4,
+      "prep_minutes": 35,
+      "cook_minutes": 12,
+      "total_minutes": 110,
+      "difficulty": "easy",
+      "course": "main",
+      "countries": [
+        "VN"
+      ],
+      "terms": [
+        {
+          "kind": "specialty",
+          "name": "Bread"
+        }
+      ],
+      "ingredients": [
+        {
+          "name": "pork shoulder",
+          "ingredient": "Pork",
+          "quantity": "500",
+          "unit": "g",
+          "note": "in slices 5 mm thick",
+          "section": "For the pork"
+        },
+        {
+          "name": "lemongrass stalks",
+          "ingredient": "Lemongrass",
+          "quantity": "2",
+          "note": "tender part, finely chopped",
+          "section": "For the pork"
+        },
+        {
+          "name": "garlic",
+          "ingredient": "Garlic",
+          "quantity": "3",
+          "unit": "clove",
+          "note": "chopped",
+          "section": "For the pork"
+        },
+        {
+          "name": "fish sauce",
+          "ingredient": "Fish sauce",
+          "quantity": "2",
+          "unit": "tbsp",
+          "section": "For the pork"
+        },
+        {
+          "name": "light soy sauce",
+          "ingredient": "Soy sauce",
+          "quantity": "1",
+          "unit": "tbsp",
+          "section": "For the pork"
+        },
+        {
+          "name": "sugar",
+          "ingredient": "Sugar",
+          "quantity": "2",
+          "unit": "tbsp",
+          "section": "For the pork"
+        },
+        {
+          "name": "neutral oil",
+          "ingredient": "Vegetable oil",
+          "quantity": "1",
+          "unit": "tbsp",
+          "section": "For the pork"
+        },
+        {
+          "name": "carrots",
+          "ingredient": "Carrot",
+          "quantity": "2",
+          "note": "in thin strips",
+          "section": "For the pickles"
+        },
+        {
+          "name": "daikon",
+          "ingredient": "Daikon",
+          "quantity": "200",
+          "unit": "g",
+          "note": "in thin strips",
+          "section": "For the pickles"
+        },
+        {
+          "name": "salt",
+          "ingredient": "Salt",
+          "quantity": "1",
+          "unit": "tsp",
+          "section": "For the pickles"
+        },
+        {
+          "name": "sugar for the pickles",
+          "ingredient": "Sugar",
+          "quantity": "3",
+          "unit": "tbsp",
+          "section": "For the pickles"
+        },
+        {
+          "name": "rice vinegar",
+          "ingredient": "Rice vinegar",
+          "quantity": "120",
+          "unit": "ml",
+          "section": "For the pickles"
+        },
+        {
+          "name": "warm water",
+          "ingredient": "Water",
+          "quantity": "120",
+          "unit": "ml",
+          "section": "For the pickles"
+        },
+        {
+          "name": "small light baguettes",
+          "ingredient": "Baguette",
+          "quantity": "4",
+          "section": "For the sandwiches"
+        },
+        {
+          "name": "pork liver pâté",
+          "ingredient": "Pâté",
+          "quantity": "100",
+          "unit": "g",
+          "section": "For the sandwiches"
+        },
+        {
+          "name": "mayonnaise",
+          "ingredient": "Mayonnaise",
+          "quantity": "4",
+          "unit": "tbsp",
+          "section": "For the sandwiches"
+        },
+        {
+          "name": "cucumber",
+          "ingredient": "Cucumber",
+          "quantity": "0.5",
+          "note": "in long sticks",
+          "section": "For the sandwiches"
+        },
+        {
+          "name": "cilantro",
+          "ingredient": "Cilantro",
+          "quantity": "1",
+          "unit": "bunch",
+          "section": "For the sandwiches"
+        },
+        {
+          "name": "fresh red chili",
+          "ingredient": "Chili pepper",
+          "quantity": "1",
+          "note": "sliced",
+          "section": "For the sandwiches"
+        }
+      ],
+      "steps": [
+        {
+          "instruction": "Mix the pork with the lemongrass, garlic, fish sauce, soy sauce, sugar and oil. Keep it in the fridge.",
+          "duration_seconds": 3600
+        },
+        {
+          "instruction": "Rub the carrots and daikon with the salt for a minute, then rinse and squeeze them. Cover them with the rice vinegar, sugar for the pickles and warm water.",
+          "duration_seconds": 1800
+        },
+        {
+          "instruction": "Grill the pork on a very hot grill pan or under the oven grill, turning it, until charred at the edges and at least 63 °C in the center.",
+          "duration_seconds": 480
+        },
+        {
+          "instruction": "Heat the baguettes in the oven at 200 °C until the crust crackles.",
+          "duration_seconds": 240
+        },
+        {
+          "instruction": "Split the baguettes along one side. Spread one half with pâté and the other with mayonnaise."
+        },
+        {
+          "instruction": "Fill them with the pork, cucumber, drained pickles, cilantro and chili, and eat them at once."
+        }
+      ]
+    },
+    {
+      "title": "Bún bò Huế, spicy beef and lemongrass noodle soup",
+      "wikipedia": "Bún bò Huế",
+      "description": "The noodle soup of Huế: round rice noodles in a broth red with annatto, strong with lemongrass and a little shrimp paste. Let the shrimp paste settle in water and use only the clear part.",
+      "servings": 6,
+      "prep_minutes": 40,
+      "cook_minutes": 170,
+      "total_minutes": 220,
+      "difficulty": "hard",
+      "course": "soup",
+      "countries": [
+        "VN"
+      ],
+      "terms": [
+        {
+          "kind": "region",
+          "name": "Huế",
+          "country": "VN"
+        },
+        {
+          "kind": "specialty",
+          "name": "Soup"
+        },
+        {
+          "kind": "specialty",
+          "name": "Noodles"
+        }
+      ],
+      "ingredients": [
+        {
+          "name": "beef shank",
+          "ingredient": "Beef",
+          "quantity": "800",
+          "unit": "g",
+          "note": "in one or two pieces",
+          "section": "For the broth"
+        },
+        {
+          "name": "pork hock",
+          "ingredient": "Pork",
+          "quantity": "800",
+          "unit": "g",
+          "note": "in slices 3 cm thick",
+          "section": "For the broth"
+        },
+        {
+          "name": "water",
+          "ingredient": "Water",
+          "quantity": "3",
+          "unit": "l",
+          "section": "For the broth"
+        },
+        {
+          "name": "lemongrass stalks",
+          "ingredient": "Lemongrass",
+          "quantity": "5",
+          "note": "bruised",
+          "section": "For the broth"
+        },
+        {
+          "name": "onion",
+          "ingredient": "Onion",
+          "quantity": "1",
+          "note": "cut in two",
+          "section": "For the broth"
+        },
+        {
+          "name": "salt",
+          "ingredient": "Salt",
+          "quantity": "2",
+          "unit": "tsp",
+          "section": "For the broth"
+        },
+        {
+          "name": "rock sugar",
+          "ingredient": "Sugar",
+          "quantity": "30",
+          "unit": "g",
+          "note": "or 2 tbsp sugar",
+          "section": "For the broth"
+        },
+        {
+          "name": "fermented shrimp paste",
+          "ingredient": "Shrimp paste",
+          "quantity": "2",
+          "unit": "tbsp",
+          "note": "mắm ruốc",
+          "section": "For the broth"
+        },
+        {
+          "name": "cold water",
+          "ingredient": "Water",
+          "quantity": "250",
+          "unit": "ml",
+          "section": "For the broth"
+        },
+        {
+          "name": "fish sauce",
+          "ingredient": "Fish sauce",
+          "quantity": "3",
+          "unit": "tbsp",
+          "section": "For the broth"
+        },
+        {
+          "name": "neutral oil",
+          "ingredient": "Vegetable oil",
+          "quantity": "4",
+          "unit": "tbsp",
+          "section": "For the red chili oil"
+        },
+        {
+          "name": "annatto seeds",
+          "ingredient": "Annatto",
+          "quantity": "1",
+          "unit": "tbsp",
+          "note": "or 2 tsp sweet paprika",
+          "section": "For the red chili oil"
+        },
+        {
+          "name": "lemongrass stalks for the oil",
+          "ingredient": "Lemongrass",
+          "quantity": "2",
+          "note": "tender part, finely chopped",
+          "section": "For the red chili oil"
+        },
+        {
+          "name": "shallots",
+          "ingredient": "Shallot",
+          "quantity": "3",
+          "note": "chopped",
+          "section": "For the red chili oil"
+        },
+        {
+          "name": "garlic",
+          "ingredient": "Garlic",
+          "quantity": "4",
+          "unit": "clove",
+          "note": "chopped",
+          "section": "For the red chili oil"
+        },
+        {
+          "name": "chili flakes",
+          "ingredient": "Chili flakes",
+          "quantity": "2",
+          "unit": "tbsp",
+          "section": "For the red chili oil"
+        },
+        {
+          "name": "thick round rice noodles",
+          "ingredient": "Rice noodles",
+          "quantity": "500",
+          "unit": "g",
+          "note": "dried",
+          "section": "For the bowls"
+        },
+        {
+          "name": "chả lụa",
+          "ingredient": "Vietnamese pork roll",
+          "quantity": "250",
+          "unit": "g",
+          "note": "cooked Vietnamese pork roll, sliced",
+          "section": "For the bowls"
+        },
+        {
+          "name": "bean sprouts",
+          "ingredient": "Bean sprouts",
+          "quantity": "200",
+          "unit": "g",
+          "section": "For the bowls"
+        },
+        {
+          "name": "scallions",
+          "ingredient": "Scallion",
+          "quantity": "4",
+          "note": "sliced",
+          "section": "For the bowls"
+        },
+        {
+          "name": "Thai basil",
+          "ingredient": "Thai basil",
+          "quantity": "1",
+          "unit": "bunch",
+          "section": "For the bowls"
+        },
+        {
+          "name": "limes",
+          "ingredient": "Lime",
+          "quantity": "2",
+          "note": "in wedges",
+          "section": "For the bowls"
+        }
+      ],
+      "steps": [
+        {
+          "instruction": "Stir the shrimp paste into the 250 ml of cold water and leave it until the solids sink.",
+          "duration_seconds": 1800
+        },
+        {
+          "instruction": "Cover the beef and pork hock with cold water, boil for 5 minutes, then drain and rinse them.",
+          "duration_seconds": 300
+        },
+        {
+          "instruction": "Put the meat back with the 3 liters of water, bruised lemongrass, onion, salt and rock sugar. Simmer gently and skim the foam.",
+          "duration_seconds": 5400
+        },
+        {
+          "instruction": "Take out the beef when a chopstick goes in easily. Let the pork hock go on until tender. Pour in the clear shrimp paste water and leave the solids behind.",
+          "duration_seconds": 2700
+        },
+        {
+          "instruction": "Warm the oil with the annatto seeds over low heat until it is red, and take out the seeds. Fry the chopped lemongrass, shallots and garlic in it until golden, then add the chili flakes off the heat.",
+          "duration_seconds": 300
+        },
+        {
+          "instruction": "Stir half of the chili oil and the fish sauce into the broth and taste it. Slice the beef thin across the grain."
+        },
+        {
+          "instruction": "Boil the noodles as the package says and drain them."
+        },
+        {
+          "instruction": "Fill the bowls with noodles, beef, pork hock and chả lụa. Pour boiling broth over them and serve with the scallions, bean sprouts, basil, limes and the rest of the chili oil."
+        }
+      ]
+    },
+    {
+      "title": "Cao lầu, Hội An noodles with pork and crisp squares",
+      "wikipedia": "Cao lầu",
+      "description": "Thick chewy noodles with five-spice pork, a lot of herbs, crunchy fried squares and only a few spoons of dark sauce. It is a bowl to toss, not a soup.",
+      "servings": 4,
+      "prep_minutes": 30,
+      "cook_minutes": 65,
+      "total_minutes": 160,
+      "difficulty": "medium",
+      "course": "main",
+      "countries": [
+        "VN"
+      ],
+      "terms": [
+        {
+          "kind": "region",
+          "name": "Hội An",
+          "country": "VN"
+        },
+        {
+          "kind": "specialty",
+          "name": "Noodles"
+        }
+      ],
+      "ingredients": [
+        {
+          "name": "pork shoulder",
+          "ingredient": "Pork",
+          "quantity": "700",
+          "unit": "g",
+          "note": "in two long pieces",
+          "section": "For the pork"
+        },
+        {
+          "name": "light soy sauce",
+          "ingredient": "Soy sauce",
+          "quantity": "4",
+          "unit": "tbsp",
+          "section": "For the pork"
+        },
+        {
+          "name": "fish sauce",
+          "ingredient": "Fish sauce",
+          "quantity": "1",
+          "unit": "tbsp",
+          "section": "For the pork"
+        },
+        {
+          "name": "sugar",
+          "ingredient": "Sugar",
+          "quantity": "2",
+          "unit": "tbsp",
+          "section": "For the pork"
+        },
+        {
+          "name": "five-spice powder",
+          "ingredient": "Five-spice powder",
+          "quantity": "1.5",
+          "unit": "tsp",
+          "section": "For the pork"
+        },
+        {
+          "name": "garlic",
+          "ingredient": "Garlic",
+          "quantity": "5",
+          "unit": "clove",
+          "note": "chopped",
+          "section": "For the pork"
+        },
+        {
+          "name": "neutral oil",
+          "ingredient": "Vegetable oil",
+          "quantity": "2",
+          "unit": "tbsp",
+          "section": "For the pork"
+        },
+        {
+          "name": "shallots",
+          "ingredient": "Shallot",
+          "quantity": "3",
+          "note": "sliced",
+          "section": "For the pork"
+        },
+        {
+          "name": "water",
+          "ingredient": "Water",
+          "quantity": "400",
+          "unit": "ml",
+          "section": "For the pork"
+        },
+        {
+          "name": "wonton wrappers",
+          "ingredient": "Wonton wrapper",
+          "quantity": "8",
+          "note": "cut in squares",
+          "section": "For the bowls"
+        },
+        {
+          "name": "neutral oil for frying",
+          "ingredient": "Vegetable oil",
+          "quantity": "150",
+          "unit": "ml",
+          "section": "For the bowls"
+        },
+        {
+          "name": "thick fresh rice noodles",
+          "ingredient": "Rice noodles",
+          "quantity": "600",
+          "unit": "g",
+          "note": "or udon noodles, which have a similar bite",
+          "section": "For the bowls"
+        },
+        {
+          "name": "bean sprouts",
+          "ingredient": "Bean sprouts",
+          "quantity": "200",
+          "unit": "g",
+          "section": "For the bowls"
+        },
+        {
+          "name": "small head of lettuce",
+          "ingredient": "Lettuce",
+          "quantity": "1",
+          "note": "in strips",
+          "section": "For the bowls"
+        },
+        {
+          "name": "mint",
+          "ingredient": "Mint",
+          "quantity": "1",
+          "unit": "bunch",
+          "note": "mixed with cilantro or Thai basil",
+          "section": "For the bowls"
+        },
+        {
+          "name": "lime",
+          "ingredient": "Lime",
+          "quantity": "1",
+          "note": "in wedges",
+          "section": "For the bowls"
+        }
+      ],
+      "steps": [
+        {
+          "instruction": "Rub the pork with the soy sauce, fish sauce, sugar, five-spice powder and garlic. Keep it in the fridge.",
+          "duration_seconds": 3600
+        },
+        {
+          "instruction": "Lift the pork out of its marinade. Brown it on all sides in the oil, add the shallots and stir until soft.",
+          "duration_seconds": 420
+        },
+        {
+          "instruction": "Add the marinade and the water, cover and simmer until a chopstick goes in easily.",
+          "duration_seconds": 3000
+        },
+        {
+          "instruction": "Meanwhile, fry the squares of wonton wrapper in the oil for frying until golden and drain them on paper.",
+          "duration_seconds": 60
+        },
+        {
+          "instruction": "Slice the pork thin. Boil the sauce without a lid until about 200 ml is left.",
+          "duration_seconds": 300
+        },
+        {
+          "instruction": "Dip the bean sprouts and then the noodles in boiling water until hot, and drain them well.",
+          "duration_seconds": 60
+        },
+        {
+          "instruction": "Put lettuce, mint and bean sprouts in each bowl, then noodles and pork. Add 3 spoons of sauce and the crisp squares, and toss with a little lime."
+        }
+      ]
+    },
+    {
+      "title": "Cơm tấm, broken rice with grilled pork chop",
+      "wikipedia": "Cơm tấm",
+      "description": "The plate of Saigon: tender broken rice, a sticky lemongrass pork chop, a fried egg and scallion oil, with sweet fish sauce over everything. Thin chops take the marinade best.",
+      "servings": 4,
+      "prep_minutes": 35,
+      "cook_minutes": 30,
+      "total_minutes": 125,
+      "difficulty": "easy",
+      "course": "main",
+      "countries": [
+        "VN"
+      ],
+      "terms": [
+        {
+          "kind": "region",
+          "name": "Ho Chi Minh City",
+          "country": "VN"
+        },
+        {
+          "kind": "specialty",
+          "name": "Rice"
+        }
+      ],
+      "ingredients": [
+        {
+          "name": "thin pork chops on the bone",
+          "ingredient": "Pork",
+          "quantity": "4",
+          "note": "about 180 g each",
+          "section": "For the pork"
+        },
+        {
+          "name": "lemongrass stalks",
+          "ingredient": "Lemongrass",
+          "quantity": "2",
+          "note": "tender part, finely chopped",
+          "section": "For the pork"
+        },
+        {
+          "name": "garlic",
+          "ingredient": "Garlic",
+          "quantity": "4",
+          "unit": "clove",
+          "note": "chopped",
+          "section": "For the pork"
+        },
+        {
+          "name": "shallots",
+          "ingredient": "Shallot",
+          "quantity": "2",
+          "note": "chopped",
+          "section": "For the pork"
+        },
+        {
+          "name": "fish sauce",
+          "ingredient": "Fish sauce",
+          "quantity": "3",
+          "unit": "tbsp",
+          "section": "For the pork"
+        },
+        {
+          "name": "sugar",
+          "ingredient": "Sugar",
+          "quantity": "3",
+          "unit": "tbsp",
+          "section": "For the pork"
+        },
+        {
+          "name": "neutral oil",
+          "ingredient": "Vegetable oil",
+          "quantity": "2",
+          "unit": "tbsp",
+          "section": "For the pork"
+        },
+        {
+          "name": "ground black pepper",
+          "ingredient": "Black pepper",
+          "quantity": "0.5",
+          "unit": "tsp",
+          "section": "For the pork"
+        },
+        {
+          "name": "fish sauce for the sauce",
+          "ingredient": "Fish sauce",
+          "quantity": "4",
+          "unit": "tbsp",
+          "section": "For the sauce"
+        },
+        {
+          "name": "sugar for the sauce",
+          "ingredient": "Sugar",
+          "quantity": "3",
+          "unit": "tbsp",
+          "section": "For the sauce"
+        },
+        {
+          "name": "lime juice",
+          "ingredient": "Lime",
+          "quantity": "3",
+          "unit": "tbsp",
+          "section": "For the sauce"
+        },
+        {
+          "name": "warm water",
+          "ingredient": "Water",
+          "quantity": "120",
+          "unit": "ml",
+          "section": "For the sauce"
+        },
+        {
+          "name": "garlic for the sauce",
+          "ingredient": "Garlic",
+          "quantity": "1",
+          "unit": "clove",
+          "note": "finely chopped",
+          "section": "For the sauce"
+        },
+        {
+          "name": "fresh red chili",
+          "ingredient": "Chili pepper",
+          "quantity": "1",
+          "note": "sliced",
+          "section": "For the sauce"
+        },
+        {
+          "name": "broken rice",
+          "ingredient": "Rice",
+          "quantity": "400",
+          "unit": "g",
+          "note": "or jasmine rice, crushed a little in a bag",
+          "section": "For the plate"
+        },
+        {
+          "name": "scallions",
+          "ingredient": "Scallion",
+          "quantity": "4",
+          "note": "finely sliced",
+          "section": "For the plate"
+        },
+        {
+          "name": "neutral oil for the scallions and eggs",
+          "ingredient": "Vegetable oil",
+          "quantity": "5",
+          "unit": "tbsp",
+          "section": "For the plate"
+        },
+        {
+          "name": "eggs",
+          "ingredient": "Egg",
+          "quantity": "4",
+          "section": "For the plate"
+        },
+        {
+          "name": "cucumber",
+          "ingredient": "Cucumber",
+          "quantity": "1",
+          "note": "sliced",
+          "section": "For the plate"
+        },
+        {
+          "name": "tomatoes",
+          "ingredient": "Tomato",
+          "quantity": "2",
+          "note": "sliced",
+          "section": "For the plate"
+        },
+        {
+          "name": "salt",
+          "ingredient": "Salt",
+          "text": "A pinch of salt, for the scallion oil",
+          "section": "For the plate"
+        }
+      ],
+      "steps": [
+        {
+          "instruction": "Mix the pork chops with the lemongrass, garlic, shallots, fish sauce, sugar, oil and pepper. Keep them in the fridge.",
+          "duration_seconds": 3600
+        },
+        {
+          "instruction": "Dissolve the sugar for the sauce in the warm water. Stir in the fish sauce, lime juice, garlic and chili."
+        },
+        {
+          "instruction": "Rinse the broken rice, cook it with 500 ml of water and leave it covered for 10 minutes.",
+          "duration_seconds": 1500
+        },
+        {
+          "instruction": "Heat 4 tablespoons of oil until hot but not smoking and pour it over the scallions with a pinch of salt."
+        },
+        {
+          "instruction": "Scrape the bits off the chops, so they do not burn. Grill the chops on high heat, turning them often, until charred at the edges and at least 63 °C in the center.",
+          "duration_seconds": 480
+        },
+        {
+          "instruction": "Fry the eggs in the last tablespoon of oil until the whites are firm and the yolks are set."
+        },
+        {
+          "instruction": "Serve the rice with a chop, an egg, cucumber and tomatoes. Spoon the scallion oil over it and pass the sauce around."
+        }
+      ]
+    },
+    {
+      "title": "Chả giò, crisp fried spring rolls",
+      "wikipedia": "Chả giò",
+      "description": "Thin rolls of pork, shrimp, mushrooms and glass noodles in rice paper that turns to glass in the oil. Wrap a hot one in lettuce with mint and dip it in the sauce.",
+      "servings": 6,
+      "prep_minutes": 60,
+      "cook_minutes": 30,
+      "total_minutes": 100,
+      "difficulty": "medium",
+      "course": "starter",
+      "countries": [
+        "VN"
+      ],
+      "terms": [
+        {
+          "kind": "specialty",
+          "name": "Fritter"
+        }
+      ],
+      "ingredients": [
+        {
+          "name": "dried wood ear mushrooms",
+          "ingredient": "Wood ear mushroom",
+          "quantity": "15",
+          "unit": "g",
+          "section": "For the filling"
+        },
+        {
+          "name": "mung bean glass noodles",
+          "ingredient": "Glass noodles",
+          "quantity": "50",
+          "unit": "g",
+          "section": "For the filling"
+        },
+        {
+          "name": "ground pork",
+          "ingredient": "Pork",
+          "quantity": "400",
+          "unit": "g",
+          "section": "For the filling"
+        },
+        {
+          "name": "peeled shrimp",
+          "ingredient": "Shrimp",
+          "quantity": "150",
+          "unit": "g",
+          "note": "chopped",
+          "section": "For the filling"
+        },
+        {
+          "name": "large carrot",
+          "ingredient": "Carrot",
+          "quantity": "1",
+          "note": "finely grated",
+          "section": "For the filling"
+        },
+        {
+          "name": "jicama",
+          "ingredient": "Jicama",
+          "quantity": "150",
+          "unit": "g",
+          "note": "or sweet potato, finely grated and squeezed dry",
+          "section": "For the filling"
+        },
+        {
+          "name": "shallots",
+          "ingredient": "Shallot",
+          "quantity": "3",
+          "note": "finely chopped",
+          "section": "For the filling"
+        },
+        {
+          "name": "egg",
+          "ingredient": "Egg",
+          "quantity": "1",
+          "section": "For the filling"
+        },
+        {
+          "name": "fish sauce",
+          "ingredient": "Fish sauce",
+          "quantity": "1",
+          "unit": "tbsp",
+          "section": "For the filling"
+        },
+        {
+          "name": "sugar",
+          "ingredient": "Sugar",
+          "quantity": "1",
+          "unit": "tsp",
+          "section": "For the filling"
+        },
+        {
+          "name": "ground black pepper",
+          "ingredient": "Black pepper",
+          "quantity": "0.5",
+          "unit": "tsp",
+          "section": "For the filling"
+        },
+        {
+          "name": "small rice paper rounds",
+          "ingredient": "Rice paper",
+          "quantity": "30",
+          "note": "16 cm",
+          "section": "For the filling"
+        },
+        {
+          "name": "neutral oil for frying",
+          "ingredient": "Vegetable oil",
+          "quantity": "1",
+          "unit": "l",
+          "section": "For the filling"
+        },
+        {
+          "name": "fish sauce for the dip",
+          "ingredient": "Fish sauce",
+          "quantity": "5",
+          "unit": "tbsp",
+          "section": "To serve"
+        },
+        {
+          "name": "sugar for the dip",
+          "ingredient": "Sugar",
+          "quantity": "4",
+          "unit": "tbsp",
+          "section": "To serve"
+        },
+        {
+          "name": "lime juice",
+          "ingredient": "Lime",
+          "quantity": "4",
+          "unit": "tbsp",
+          "section": "To serve"
+        },
+        {
+          "name": "warm water",
+          "ingredient": "Water",
+          "quantity": "150",
+          "unit": "ml",
+          "section": "To serve"
+        },
+        {
+          "name": "garlic",
+          "ingredient": "Garlic",
+          "quantity": "1",
+          "unit": "clove",
+          "note": "finely chopped",
+          "section": "To serve"
+        },
+        {
+          "name": "fresh red chili",
+          "ingredient": "Chili pepper",
+          "quantity": "1",
+          "note": "sliced",
+          "section": "To serve"
+        },
+        {
+          "name": "head of lettuce",
+          "ingredient": "Lettuce",
+          "quantity": "1",
+          "section": "To serve"
+        },
+        {
+          "name": "mint",
+          "ingredient": "Mint",
+          "quantity": "1",
+          "unit": "bunch",
+          "section": "To serve"
+        }
+      ],
+      "steps": [
+        {
+          "instruction": "Soak the wood ear mushrooms in hot water until soft, and the glass noodles in cold water. Drain both very well and chop them.",
+          "duration_seconds": 1200
+        },
+        {
+          "instruction": "Mix them with the ground pork, shrimp, carrot, jicama, shallots, egg, fish sauce, sugar and black pepper until sticky."
+        },
+        {
+          "instruction": "Wipe a rice paper with a damp cloth until it bends. Put a spoon of filling near the edge, fold in the sides and roll it up, not too tight."
+        },
+        {
+          "instruction": "Stir the sugar for the dip into the warm water, then add the fish sauce, lime juice, garlic and chili."
+        },
+        {
+          "instruction": "Heat the oil in a deep pan to 150 °C. Fry the rolls in batches, apart from each other because they stick, until firm and 71 °C in the center.",
+          "duration_seconds": 480
+        },
+        {
+          "instruction": "Heat the oil to 180 °C and fry the rolls again until golden and crisp. Drain them upright.",
+          "duration_seconds": 90
+        },
+        {
+          "instruction": "Serve them hot with the lettuce, mint and dip."
+        }
+      ]
+    },
+    {
+      "title": "Canh chua cá, sour fish soup with pineapple and tamarind",
+      "wikipedia": "Canh chua",
+      "description": "A light soup of the Mekong Delta, sour from tamarind and sweet from pineapple, with fish, tomatoes and okra. The bean sprouts go in last and must stay crunchy.",
+      "servings": 4,
+      "prep_minutes": 25,
+      "cook_minutes": 25,
+      "total_minutes": 50,
+      "difficulty": "easy",
+      "course": "soup",
+      "countries": [
+        "VN"
+      ],
+      "terms": [
+        {
+          "kind": "region",
+          "name": "Mekong Delta",
+          "country": "VN"
+        },
+        {
+          "kind": "specialty",
+          "name": "Soup"
+        }
+      ],
+      "ingredients": [
+        {
+          "name": "tamarind pulp",
+          "ingredient": "Tamarind",
+          "quantity": "60",
+          "unit": "g",
+          "note": "or 3 tbsp tamarind paste"
+        },
+        {
+          "name": "water",
+          "ingredient": "Water",
+          "quantity": "1.4",
+          "unit": "l"
+        },
+        {
+          "name": "catfish steaks",
+          "ingredient": "Catfish",
+          "quantity": "600",
+          "unit": "g",
+          "note": "or another firm white fish"
+        },
+        {
+          "name": "fish sauce",
+          "ingredient": "Fish sauce",
+          "quantity": "4",
+          "unit": "tbsp"
+        },
+        {
+          "name": "neutral oil",
+          "ingredient": "Vegetable oil",
+          "quantity": "2",
+          "unit": "tbsp"
+        },
+        {
+          "name": "garlic",
+          "ingredient": "Garlic",
+          "quantity": "5",
+          "unit": "clove",
+          "note": "chopped"
+        },
+        {
+          "name": "pineapple",
+          "ingredient": "Pineapple",
+          "quantity": "250",
+          "unit": "g",
+          "note": "in small slices"
+        },
+        {
+          "name": "tomatoes",
+          "ingredient": "Tomato",
+          "quantity": "3",
+          "note": "in wedges"
+        },
+        {
+          "name": "sugar",
+          "ingredient": "Sugar",
+          "quantity": "3",
+          "unit": "tbsp"
+        },
+        {
+          "name": "okra",
+          "ingredient": "Okra",
+          "quantity": "150",
+          "unit": "g",
+          "note": "sliced on the diagonal"
+        },
+        {
+          "name": "bean sprouts",
+          "ingredient": "Bean sprouts",
+          "quantity": "150",
+          "unit": "g"
+        },
+        {
+          "name": "fresh red chili",
+          "ingredient": "Chili pepper",
+          "quantity": "1",
+          "note": "sliced"
+        },
+        {
+          "name": "rice paddy herb",
+          "ingredient": "Rice paddy herb",
+          "quantity": "1",
+          "unit": "bunch",
+          "note": "small, chopped; or cilantro with a pinch of cumin"
+        }
+      ],
+      "steps": [
+        {
+          "instruction": "Soak the tamarind pulp in 200 ml of the water, hot, for 10 minutes. Press it through a sieve and throw away the seeds.",
+          "duration_seconds": 600
+        },
+        {
+          "instruction": "Season the fish with 1 tablespoon of the fish sauce."
+        },
+        {
+          "instruction": "Fry the garlic in the oil in a soup pot until golden. Take out half of the garlic and keep it.",
+          "duration_seconds": 60
+        },
+        {
+          "instruction": "Add the pineapple and tomatoes and stir for 2 minutes. Pour in the rest of the water and the tamarind and bring to a boil.",
+          "duration_seconds": 120
+        },
+        {
+          "instruction": "Slide in the fish and simmer gently until it flakes and is 63 °C in the center.",
+          "duration_seconds": 480
+        },
+        {
+          "instruction": "Lift the fish into a bowl. Add the sugar, the rest of the fish sauce and the okra to the soup and simmer until the okra is tender. Taste: it must be sour, sweet and salty.",
+          "duration_seconds": 180
+        },
+        {
+          "instruction": "Return the fish, add the bean sprouts and chili, and turn off the heat at once."
+        },
+        {
+          "instruction": "Scatter the rice paddy herb and the fried garlic, and serve with rice."
+        }
+      ]
+    },
+    {
+      "title": "Thịt kho tàu, caramel pork with eggs",
+      "wikipedia": "Caramelized pork and eggs",
+      "description": "Pork belly and whole eggs braised in coconut water until amber and very tender, the big pot of the Tết holiday. It tastes better the next day; the fat is then easy to lift off.",
+      "servings": 6,
+      "prep_minutes": 25,
+      "cook_minutes": 115,
+      "total_minutes": 145,
+      "difficulty": "easy",
+      "course": "main",
+      "countries": [
+        "VN"
+      ],
+      "terms": [
+        {
+          "kind": "specialty",
+          "name": "Stew"
+        }
+      ],
+      "ingredients": [
+        {
+          "name": "eggs",
+          "ingredient": "Egg",
+          "quantity": "6"
+        },
+        {
+          "name": "pork belly",
+          "ingredient": "Pork",
+          "quantity": "1",
+          "unit": "kg",
+          "note": "in 4 cm cubes"
+        },
+        {
+          "name": "garlic",
+          "ingredient": "Garlic",
+          "quantity": "4",
+          "unit": "clove",
+          "note": "chopped"
+        },
+        {
+          "name": "shallots",
+          "ingredient": "Shallot",
+          "quantity": "3",
+          "note": "chopped"
+        },
+        {
+          "name": "fish sauce",
+          "ingredient": "Fish sauce",
+          "quantity": "5",
+          "unit": "tbsp"
+        },
+        {
+          "name": "ground black pepper",
+          "ingredient": "Black pepper",
+          "quantity": "0.5",
+          "unit": "tsp"
+        },
+        {
+          "name": "sugar",
+          "ingredient": "Sugar",
+          "quantity": "4",
+          "unit": "tbsp"
+        },
+        {
+          "name": "coconut water",
+          "ingredient": "Coconut water",
+          "quantity": "1",
+          "unit": "l",
+          "note": "without added sugar"
+        },
+        {
+          "name": "fresh red chilies",
+          "ingredient": "Chili pepper",
+          "quantity": "2",
+          "note": "whole"
+        }
+      ],
+      "steps": [
+        {
+          "instruction": "Boil the eggs, cool them in cold water and peel them.",
+          "duration_seconds": 540
+        },
+        {
+          "instruction": "Mix the pork with the garlic, shallots, fish sauce and black pepper while you make the caramel."
+        },
+        {
+          "instruction": "Melt the sugar with a spoon of water in a heavy pot over medium heat until it is the color of dark tea.",
+          "duration_seconds": 360
+        },
+        {
+          "instruction": "Add the pork at once, away from your face, and turn it in the caramel until it is no longer pink outside.",
+          "duration_seconds": 300
+        },
+        {
+          "instruction": "Pour in the coconut water, bring to a boil and skim the foam. Simmer gently without a lid.",
+          "duration_seconds": 3600
+        },
+        {
+          "instruction": "Add the peeled eggs and the chilies and simmer until the pork is very tender and the eggs are brown. Add a little water if the meat is no longer covered.",
+          "duration_seconds": 2100
+        },
+        {
+          "instruction": "Skim off some of the fat and serve with rice and pickled vegetables. Put what is left in the fridge within two hours."
+        }
+      ]
+    },
+    {
+      "title": "Chả cá Lã Vọng, turmeric fish with dill",
+      "wikipedia": "Chả cá Lã Vọng",
+      "description": "Golden pieces of fish that finish cooking at the table in a hot pan with handfuls of dill and scallions. Eat them over cold noodles with peanuts and a sour dip.",
+      "servings": 4,
+      "prep_minutes": 35,
+      "cook_minutes": 20,
+      "total_minutes": 115,
+      "difficulty": "medium",
+      "course": "main",
+      "countries": [
+        "VN"
+      ],
+      "terms": [
+        {
+          "kind": "region",
+          "name": "Hanoi",
+          "country": "VN"
+        }
+      ],
+      "ingredients": [
+        {
+          "name": "catfish or monkfish fillets",
+          "ingredient": "Catfish",
+          "quantity": "800",
+          "unit": "g",
+          "note": "in 4 cm pieces, or another firm white fish",
+          "section": "For the fish"
+        },
+        {
+          "name": "galangal",
+          "ingredient": "Galangal",
+          "quantity": "30",
+          "unit": "g",
+          "note": "grated, or ginger",
+          "section": "For the fish"
+        },
+        {
+          "name": "ground turmeric",
+          "ingredient": "Turmeric",
+          "quantity": "2",
+          "unit": "tsp",
+          "section": "For the fish"
+        },
+        {
+          "name": "plain yogurt",
+          "ingredient": "Yogurt",
+          "quantity": "3",
+          "unit": "tbsp",
+          "note": "in place of the fermented rice of Hanoi",
+          "section": "For the fish"
+        },
+        {
+          "name": "fish sauce",
+          "ingredient": "Fish sauce",
+          "quantity": "2",
+          "unit": "tbsp",
+          "section": "For the fish"
+        },
+        {
+          "name": "fermented shrimp paste",
+          "ingredient": "Shrimp paste",
+          "quantity": "1",
+          "unit": "tsp",
+          "section": "For the fish"
+        },
+        {
+          "name": "sugar",
+          "ingredient": "Sugar",
+          "quantity": "1",
+          "unit": "tsp",
+          "section": "For the fish"
+        },
+        {
+          "name": "neutral oil",
+          "ingredient": "Vegetable oil",
+          "quantity": "6",
+          "unit": "tbsp",
+          "section": "For the fish"
+        },
+        {
+          "name": "thin rice noodles",
+          "ingredient": "Rice noodles",
+          "quantity": "350",
+          "unit": "g",
+          "note": "dried",
+          "section": "For the table"
+        },
+        {
+          "name": "dill",
+          "ingredient": "Dill",
+          "quantity": "100",
+          "unit": "g",
+          "note": "in 5 cm pieces",
+          "section": "For the table"
+        },
+        {
+          "name": "scallions",
+          "ingredient": "Scallion",
+          "quantity": "8",
+          "note": "in 5 cm pieces",
+          "section": "For the table"
+        },
+        {
+          "name": "roasted peanuts",
+          "ingredient": "Peanut",
+          "quantity": "80",
+          "unit": "g",
+          "section": "For the table"
+        },
+        {
+          "name": "fish sauce for the dip",
+          "ingredient": "Fish sauce",
+          "quantity": "3",
+          "unit": "tbsp",
+          "section": "For the dip"
+        },
+        {
+          "name": "lime juice",
+          "ingredient": "Lime",
+          "quantity": "3",
+          "unit": "tbsp",
+          "section": "For the dip"
+        },
+        {
+          "name": "sugar for the dip",
+          "ingredient": "Sugar",
+          "quantity": "2",
+          "unit": "tbsp",
+          "section": "For the dip"
+        },
+        {
+          "name": "warm water",
+          "ingredient": "Water",
+          "quantity": "90",
+          "unit": "ml",
+          "section": "For the dip"
+        },
+        {
+          "name": "fresh red chili",
+          "ingredient": "Chili pepper",
+          "quantity": "1",
+          "note": "sliced",
+          "section": "For the dip"
+        }
+      ],
+      "steps": [
+        {
+          "instruction": "Mix the galangal, turmeric, yogurt, fish sauce, shrimp paste, sugar and 2 tablespoons of the oil. Coat the fish and keep it in the fridge.",
+          "duration_seconds": 3600
+        },
+        {
+          "instruction": "Stir the fish sauce for the dip with the lime juice, sugar, warm water and chili."
+        },
+        {
+          "instruction": "Cook the rice noodles as the package says, rinse them in cold water and drain them."
+        },
+        {
+          "instruction": "Lay the fish on an oiled tray and grill it close to the heat, turning it once, until golden and almost cooked.",
+          "duration_seconds": 480
+        },
+        {
+          "instruction": "Heat the rest of the oil in a wide pan, at the table if you can. Fry the fish until crisp at the edges and 63 °C in the center.",
+          "duration_seconds": 180
+        },
+        {
+          "instruction": "Add the scallions and dill in handfuls and turn them in the oil until they just wilt.",
+          "duration_seconds": 45
+        },
+        {
+          "instruction": "Serve at once over the noodles, with the peanuts and the dip."
+        }
+      ]
+    },
+    {
+      "title": "Bò kho, beef stew with lemongrass and carrots",
+      "wikipedia": "Bò kho",
+      "description": "Beef and carrots in a thin, fragrant red sauce with star anise, cinnamon and lemongrass. Eat it for breakfast or dinner, with a baguette to dip or over noodles.",
+      "servings": 6,
+      "prep_minutes": 30,
+      "cook_minutes": 140,
+      "total_minutes": 200,
+      "difficulty": "easy",
+      "course": "main",
+      "countries": [
+        "VN"
+      ],
+      "terms": [
+        {
+          "kind": "specialty",
+          "name": "Stew"
+        }
+      ],
+      "ingredients": [
+        {
+          "name": "beef shank or chuck",
+          "ingredient": "Beef",
+          "quantity": "1.2",
+          "unit": "kg",
+          "note": "in 4 cm cubes",
+          "section": "For the beef"
+        },
+        {
+          "name": "fish sauce",
+          "ingredient": "Fish sauce",
+          "quantity": "3",
+          "unit": "tbsp",
+          "section": "For the beef"
+        },
+        {
+          "name": "sugar",
+          "ingredient": "Sugar",
+          "quantity": "1",
+          "unit": "tbsp",
+          "section": "For the beef"
+        },
+        {
+          "name": "five-spice powder",
+          "ingredient": "Five-spice powder",
+          "quantity": "2",
+          "unit": "tsp",
+          "section": "For the beef"
+        },
+        {
+          "name": "ginger",
+          "ingredient": "Ginger",
+          "quantity": "30",
+          "unit": "g",
+          "note": "grated",
+          "section": "For the beef"
+        },
+        {
+          "name": "garlic",
+          "ingredient": "Garlic",
+          "quantity": "5",
+          "unit": "clove",
+          "note": "chopped",
+          "section": "For the beef"
+        },
+        {
+          "name": "neutral oil",
+          "ingredient": "Vegetable oil",
+          "quantity": "3",
+          "unit": "tbsp",
+          "section": "For the stew"
+        },
+        {
+          "name": "annatto seeds",
+          "ingredient": "Annatto",
+          "quantity": "1",
+          "unit": "tbsp",
+          "note": "or 2 tsp sweet paprika",
+          "section": "For the stew"
+        },
+        {
+          "name": "onion",
+          "ingredient": "Onion",
+          "quantity": "1",
+          "note": "chopped",
+          "section": "For the stew"
+        },
+        {
+          "name": "tomato paste",
+          "ingredient": "Tomato paste",
+          "quantity": "2",
+          "unit": "tbsp",
+          "section": "For the stew"
+        },
+        {
+          "name": "lemongrass stalks",
+          "ingredient": "Lemongrass",
+          "quantity": "3",
+          "note": "bruised and cut in three",
+          "section": "For the stew"
+        },
+        {
+          "name": "star anise",
+          "ingredient": "Star anise",
+          "quantity": "3",
+          "section": "For the stew"
+        },
+        {
+          "name": "cinnamon stick",
+          "ingredient": "Cinnamon",
+          "quantity": "1",
+          "section": "For the stew"
+        },
+        {
+          "name": "coconut water",
+          "ingredient": "Coconut water",
+          "quantity": "500",
+          "unit": "ml",
+          "section": "For the stew"
+        },
+        {
+          "name": "water",
+          "ingredient": "Water",
+          "quantity": "750",
+          "unit": "ml",
+          "section": "For the stew"
+        },
+        {
+          "name": "carrots",
+          "ingredient": "Carrot",
+          "quantity": "600",
+          "unit": "g",
+          "note": "in thick pieces",
+          "section": "For the stew"
+        },
+        {
+          "name": "salt",
+          "ingredient": "Salt",
+          "text": "Salt, to taste",
+          "section": "For the stew"
+        },
+        {
+          "name": "Thai basil",
+          "ingredient": "Thai basil",
+          "quantity": "1",
+          "unit": "bunch",
+          "section": "For the stew"
+        },
+        {
+          "name": "lime",
+          "ingredient": "Lime",
+          "quantity": "1",
+          "note": "in wedges",
+          "section": "For the stew"
+        },
+        {
+          "name": "baguettes",
+          "ingredient": "Baguette",
+          "quantity": "4",
+          "note": "or rice noodles",
+          "section": "For the stew"
+        }
+      ],
+      "steps": [
+        {
+          "instruction": "Mix the beef with the fish sauce, sugar, five-spice powder, ginger and garlic. Keep it in the fridge.",
+          "duration_seconds": 1800
+        },
+        {
+          "instruction": "Warm the oil with the annatto seeds over low heat until it is red, then take out the seeds.",
+          "duration_seconds": 180
+        },
+        {
+          "instruction": "Brown the beef in the red oil in batches over high heat.",
+          "duration_seconds": 600
+        },
+        {
+          "instruction": "Add the onion and tomato paste and stir until the paste darkens. Add the lemongrass, star anise and cinnamon.",
+          "duration_seconds": 240
+        },
+        {
+          "instruction": "Pour in the coconut water and the water, bring to a boil, skim, cover and simmer.",
+          "duration_seconds": 5400
+        },
+        {
+          "instruction": "Add the carrots and simmer until they are soft and the beef gives way to a spoon.",
+          "duration_seconds": 1800
+        },
+        {
+          "instruction": "Take out the lemongrass, star anise and cinnamon. Taste for salt, and serve with the basil, lime and warm baguettes."
+        }
+      ]
+    },
+    {
+      "title": "Bò lúc lắc, shaking beef with watercress",
+      "wikipedia": "Shaking beef",
+      "description": "Cubes of tender beef seared so fast that you shake the pan, on a bed of peppery watercress. The dip is only lime, salt and pepper, and it changes everything.",
+      "servings": 4,
+      "prep_minutes": 20,
+      "cook_minutes": 8,
+      "total_minutes": 60,
+      "difficulty": "easy",
+      "course": "main",
+      "countries": [
+        "VN"
+      ],
+      "terms": [
+        {
+          "kind": "region",
+          "name": "Southern Vietnam",
+          "country": "VN"
+        }
+      ],
+      "ingredients": [
+        {
+          "name": "beef sirloin or tenderloin",
+          "ingredient": "Beef",
+          "quantity": "600",
+          "unit": "g",
+          "note": "in 2.5 cm cubes",
+          "section": "For the beef"
+        },
+        {
+          "name": "oyster sauce",
+          "ingredient": "Oyster sauce",
+          "quantity": "2",
+          "unit": "tbsp",
+          "section": "For the beef"
+        },
+        {
+          "name": "light soy sauce",
+          "ingredient": "Soy sauce",
+          "quantity": "1",
+          "unit": "tbsp",
+          "section": "For the beef"
+        },
+        {
+          "name": "fish sauce",
+          "ingredient": "Fish sauce",
+          "quantity": "1",
+          "unit": "tbsp",
+          "section": "For the beef"
+        },
+        {
+          "name": "sugar",
+          "ingredient": "Sugar",
+          "quantity": "1",
+          "unit": "tbsp",
+          "section": "For the beef"
+        },
+        {
+          "name": "garlic",
+          "ingredient": "Garlic",
+          "quantity": "4",
+          "unit": "clove",
+          "note": "chopped",
+          "section": "For the beef"
+        },
+        {
+          "name": "ground black pepper",
+          "ingredient": "Black pepper",
+          "quantity": "0.5",
+          "unit": "tsp",
+          "section": "For the beef"
+        },
+        {
+          "name": "neutral oil",
+          "ingredient": "Vegetable oil",
+          "quantity": "2",
+          "unit": "tbsp",
+          "section": "For the beef"
+        },
+        {
+          "name": "red onion",
+          "ingredient": "Red onion",
+          "quantity": "1",
+          "note": "in wedges",
+          "section": "For the beef"
+        },
+        {
+          "name": "red pepper",
+          "ingredient": "Bell pepper",
+          "quantity": "1",
+          "note": "in squares",
+          "section": "For the beef"
+        },
+        {
+          "name": "butter",
+          "ingredient": "Butter",
+          "quantity": "20",
+          "unit": "g",
+          "section": "For the beef"
+        },
+        {
+          "name": "watercress",
+          "ingredient": "Watercress",
+          "quantity": "100",
+          "unit": "g",
+          "note": "or lettuce",
+          "section": "For the plate"
+        },
+        {
+          "name": "tomatoes",
+          "ingredient": "Tomato",
+          "quantity": "2",
+          "note": "sliced",
+          "section": "For the plate"
+        },
+        {
+          "name": "cucumber",
+          "ingredient": "Cucumber",
+          "quantity": "0.5",
+          "note": "sliced",
+          "section": "For the plate"
+        },
+        {
+          "name": "rice vinegar",
+          "ingredient": "Rice vinegar",
+          "quantity": "1",
+          "unit": "tbsp",
+          "section": "For the plate"
+        },
+        {
+          "name": "limes",
+          "ingredient": "Lime",
+          "quantity": "2",
+          "note": "juice only",
+          "section": "For the dip"
+        },
+        {
+          "name": "salt",
+          "ingredient": "Salt",
+          "quantity": "1",
+          "unit": "tsp",
+          "section": "For the dip"
+        },
+        {
+          "name": "ground black pepper for the dip",
+          "ingredient": "Black pepper",
+          "quantity": "1",
+          "unit": "tsp",
+          "section": "For the dip"
+        }
+      ],
+      "steps": [
+        {
+          "instruction": "Mix the beef with the oyster sauce, soy sauce, fish sauce, sugar, half of the garlic and the pepper.",
+          "duration_seconds": 1800
+        },
+        {
+          "instruction": "Arrange the watercress, tomatoes and cucumber on a large plate and sprinkle them with the rice vinegar."
+        },
+        {
+          "instruction": "Heat a wok until it smokes. Add half of the oil and half of the beef in one layer and leave it for a minute, then shake the pan until the cubes are brown on all sides and 63 °C in the center.",
+          "duration_seconds": 180
+        },
+        {
+          "instruction": "Take the beef out and cook the other half in the same way.",
+          "duration_seconds": 180
+        },
+        {
+          "instruction": "Stir-fry the red onion and red pepper with the rest of the garlic for a minute. Return all the beef, add the butter and shake until it melts.",
+          "duration_seconds": 75
+        },
+        {
+          "instruction": "Pour the beef and its juices over the salad."
+        },
+        {
+          "instruction": "Mix the lime juice with the salt and pepper in a small dish, dip the beef in it, and serve with rice."
+        }
+      ]
+    },
+    {
+      "title": "Bún riêu cua, crab and tomato noodle soup",
+      "wikipedia": "Bún riêu",
+      "description": "Rice noodles in a sour tomato broth with soft floating clouds of crab, pork and egg. Cooks in Vietnam pound small field crabs; crab meat with dried shrimp comes close.",
+      "servings": 6,
+      "prep_minutes": 40,
+      "cook_minutes": 50,
+      "total_minutes": 95,
+      "difficulty": "medium",
+      "course": "soup",
+      "countries": [
+        "VN"
+      ],
+      "terms": [
+        {
+          "kind": "region",
+          "name": "Northern Vietnam",
+          "country": "VN"
+        },
+        {
+          "kind": "specialty",
+          "name": "Soup"
+        },
+        {
+          "kind": "specialty",
+          "name": "Noodles"
+        }
+      ],
+      "ingredients": [
+        {
+          "name": "dried shrimp",
+          "ingredient": "Dried shrimp",
+          "quantity": "40",
+          "unit": "g",
+          "section": "For the crab clouds"
+        },
+        {
+          "name": "cooked crab meat",
+          "ingredient": "Crab",
+          "quantity": "200",
+          "unit": "g",
+          "note": "with its juices",
+          "section": "For the crab clouds"
+        },
+        {
+          "name": "ground pork",
+          "ingredient": "Pork",
+          "quantity": "200",
+          "unit": "g",
+          "section": "For the crab clouds"
+        },
+        {
+          "name": "eggs",
+          "ingredient": "Egg",
+          "quantity": "4",
+          "section": "For the crab clouds"
+        },
+        {
+          "name": "fish sauce",
+          "ingredient": "Fish sauce",
+          "quantity": "1",
+          "unit": "tbsp",
+          "section": "For the crab clouds"
+        },
+        {
+          "name": "ground black pepper",
+          "ingredient": "Black pepper",
+          "quantity": "0.5",
+          "unit": "tsp",
+          "section": "For the crab clouds"
+        },
+        {
+          "name": "neutral oil",
+          "ingredient": "Vegetable oil",
+          "quantity": "3",
+          "unit": "tbsp",
+          "section": "For the broth"
+        },
+        {
+          "name": "annatto seeds",
+          "ingredient": "Annatto",
+          "quantity": "1",
+          "unit": "tbsp",
+          "note": "or 2 tsp sweet paprika",
+          "section": "For the broth"
+        },
+        {
+          "name": "shallots",
+          "ingredient": "Shallot",
+          "quantity": "4",
+          "note": "sliced",
+          "section": "For the broth"
+        },
+        {
+          "name": "tomatoes",
+          "ingredient": "Tomato",
+          "quantity": "6",
+          "note": "in wedges",
+          "section": "For the broth"
+        },
+        {
+          "name": "chicken stock",
+          "ingredient": "Chicken stock",
+          "quantity": "2",
+          "unit": "l",
+          "note": "or pork stock",
+          "section": "For the broth"
+        },
+        {
+          "name": "tamarind paste",
+          "ingredient": "Tamarind",
+          "quantity": "2",
+          "unit": "tbsp",
+          "section": "For the broth"
+        },
+        {
+          "name": "fermented shrimp paste",
+          "ingredient": "Shrimp paste",
+          "quantity": "1",
+          "unit": "tbsp",
+          "section": "For the broth"
+        },
+        {
+          "name": "fish sauce for the broth",
+          "ingredient": "Fish sauce",
+          "quantity": "2",
+          "unit": "tbsp",
+          "section": "For the broth"
+        },
+        {
+          "name": "sugar",
+          "ingredient": "Sugar",
+          "quantity": "1",
+          "unit": "tbsp",
+          "section": "For the broth"
+        },
+        {
+          "name": "fried tofu",
+          "ingredient": "Tofu",
+          "quantity": "250",
+          "unit": "g",
+          "note": "in cubes",
+          "section": "For the broth"
+        },
+        {
+          "name": "thin rice noodles",
+          "ingredient": "Rice noodles",
+          "quantity": "400",
+          "unit": "g",
+          "note": "dried",
+          "section": "For the bowls"
+        },
+        {
+          "name": "bean sprouts",
+          "ingredient": "Bean sprouts",
+          "quantity": "200",
+          "unit": "g",
+          "section": "For the bowls"
+        },
+        {
+          "name": "small head of lettuce",
+          "ingredient": "Lettuce",
+          "quantity": "1",
+          "note": "in thin strips",
+          "section": "For the bowls"
+        },
+        {
+          "name": "mint",
+          "ingredient": "Mint",
+          "quantity": "1",
+          "unit": "bunch",
+          "note": "or perilla",
+          "section": "For the bowls"
+        },
+        {
+          "name": "lime",
+          "ingredient": "Lime",
+          "quantity": "1",
+          "note": "in wedges",
+          "section": "For the bowls"
+        }
+      ],
+      "steps": [
+        {
+          "instruction": "Soak the dried shrimp in 200 ml of hot water until soft. Keep the water and chop the shrimp very fine.",
+          "duration_seconds": 1200
+        },
+        {
+          "instruction": "Mix the shrimp with the crab meat, ground pork, eggs, fish sauce and black pepper to a loose paste."
+        },
+        {
+          "instruction": "Warm the oil with the annatto seeds over low heat until red, and take out the seeds. Fry the shallots in it until soft, then half of the tomatoes until they fall apart.",
+          "duration_seconds": 420
+        },
+        {
+          "instruction": "Add the stock, shrimp water, tamarind, shrimp paste, fish sauce for the broth and sugar, and simmer.",
+          "duration_seconds": 900
+        },
+        {
+          "instruction": "Turn the heat down until the broth barely moves. Drop in the crab paste by large spoons and do not stir. Cook until the clouds float, are firm and 71 °C in the center.",
+          "duration_seconds": 600
+        },
+        {
+          "instruction": "Add the tofu and the rest of the tomatoes and simmer very gently. Taste: the broth must be sour and salty.",
+          "duration_seconds": 300
+        },
+        {
+          "instruction": "Cook the noodles as the package says and drain them. Fill the bowls with noodles, clouds, tofu and broth."
+        },
+        {
+          "instruction": "Serve with the bean sprouts, lettuce, mint and lime."
+        }
+      ]
+    },
+    {
+      "title": "Bánh cuốn, steamed rice rolls with pork and mushrooms",
+      "wikipedia": "Bánh cuốn",
+      "description": "Rice sheets as thin as silk around a little pork and wood ear mushroom, under crisp shallots. A covered nonstick pan replaces the steaming cloth. The first sheet is for practice.",
+      "servings": 4,
+      "prep_minutes": 40,
+      "cook_minutes": 40,
+      "total_minutes": 110,
+      "difficulty": "hard",
+      "course": "starter",
+      "countries": [
+        "VN"
+      ],
+      "terms": [
+        {
+          "kind": "region",
+          "name": "Northern Vietnam",
+          "country": "VN"
+        }
+      ],
+      "ingredients": [
+        {
+          "name": "rice flour",
+          "ingredient": "Rice flour",
+          "quantity": "160",
+          "unit": "g",
+          "note": "not the glutinous kind",
+          "section": "For the batter"
+        },
+        {
+          "name": "tapioca starch",
+          "ingredient": "Tapioca starch",
+          "quantity": "70",
+          "unit": "g",
+          "section": "For the batter"
+        },
+        {
+          "name": "water",
+          "ingredient": "Water",
+          "quantity": "650",
+          "unit": "ml",
+          "section": "For the batter"
+        },
+        {
+          "name": "salt",
+          "ingredient": "Salt",
+          "quantity": "0.5",
+          "unit": "tsp",
+          "section": "For the batter"
+        },
+        {
+          "name": "neutral oil",
+          "ingredient": "Vegetable oil",
+          "quantity": "1",
+          "unit": "tbsp",
+          "note": "and a little for the pan",
+          "section": "For the batter"
+        },
+        {
+          "name": "dried wood ear mushrooms",
+          "ingredient": "Wood ear mushroom",
+          "quantity": "15",
+          "unit": "g",
+          "section": "For the filling"
+        },
+        {
+          "name": "neutral oil for the filling",
+          "ingredient": "Vegetable oil",
+          "quantity": "1",
+          "unit": "tbsp",
+          "section": "For the filling"
+        },
+        {
+          "name": "shallots",
+          "ingredient": "Shallot",
+          "quantity": "3",
+          "note": "chopped",
+          "section": "For the filling"
+        },
+        {
+          "name": "ground pork",
+          "ingredient": "Pork",
+          "quantity": "250",
+          "unit": "g",
+          "section": "For the filling"
+        },
+        {
+          "name": "fish sauce",
+          "ingredient": "Fish sauce",
+          "quantity": "1",
+          "unit": "tbsp",
+          "section": "For the filling"
+        },
+        {
+          "name": "ground black pepper",
+          "ingredient": "Black pepper",
+          "quantity": "0.5",
+          "unit": "tsp",
+          "section": "For the filling"
+        },
+        {
+          "name": "fish sauce for the dip",
+          "ingredient": "Fish sauce",
+          "quantity": "4",
+          "unit": "tbsp",
+          "section": "To serve"
+        },
+        {
+          "name": "sugar",
+          "ingredient": "Sugar",
+          "quantity": "3",
+          "unit": "tbsp",
+          "section": "To serve"
+        },
+        {
+          "name": "lime juice",
+          "ingredient": "Lime",
+          "quantity": "3",
+          "unit": "tbsp",
+          "section": "To serve"
+        },
+        {
+          "name": "warm water",
+          "ingredient": "Water",
+          "quantity": "160",
+          "unit": "ml",
+          "section": "To serve"
+        },
+        {
+          "name": "fresh red chili",
+          "ingredient": "Chili pepper",
+          "quantity": "1",
+          "note": "sliced",
+          "section": "To serve"
+        },
+        {
+          "name": "bean sprouts",
+          "ingredient": "Bean sprouts",
+          "quantity": "150",
+          "unit": "g",
+          "section": "To serve"
+        },
+        {
+          "name": "cucumber",
+          "ingredient": "Cucumber",
+          "quantity": "1",
+          "note": "in thin strips",
+          "section": "To serve"
+        },
+        {
+          "name": "crisp fried shallots",
+          "ingredient": "Shallot",
+          "quantity": "40",
+          "unit": "g",
+          "section": "To serve"
+        },
+        {
+          "name": "mint",
+          "ingredient": "Mint",
+          "quantity": "1",
+          "unit": "bunch",
+          "note": "or Thai basil",
+          "section": "To serve"
+        }
+      ],
+      "steps": [
+        {
+          "instruction": "Whisk the rice flour, tapioca starch, water, salt and tablespoon of oil until smooth. Let the batter rest.",
+          "duration_seconds": 2700
+        },
+        {
+          "instruction": "Soak the wood ear mushrooms in hot water until soft, and chop them fine.",
+          "duration_seconds": 1200
+        },
+        {
+          "instruction": "Fry the chopped shallots in the oil for the filling, add the ground pork and break it up until it is 71 °C in the center. Add the mushrooms, fish sauce and black pepper and cook until dry.",
+          "duration_seconds": 480
+        },
+        {
+          "instruction": "Stir the fish sauce for the dip with the sugar, lime juice, warm water and chili. Dip the bean sprouts in boiling water for 30 seconds and drain them."
+        },
+        {
+          "instruction": "Oil a nonstick pan of 22 cm lightly and warm it over medium heat. Stir the batter, pour in a thin layer, turn the pan to spread it and cover it until the sheet is clear and puffs up.",
+          "duration_seconds": 60
+        },
+        {
+          "instruction": "Turn the pan over an oiled tray, so the sheet falls out. Put a spoon of filling on it and fold or roll it up. Go on until the batter is finished."
+        },
+        {
+          "instruction": "Serve warm with the fried shallots, bean sprouts, cucumber, mint and dip."
+        }
+      ]
+    },
+    {
+      "title": "Gỏi gà bắp cải, chicken and cabbage salad",
+      "wikipedia": "Nộm",
+      "pictured": false,
+      "description": "Torn chicken and crunchy cabbage in a dressing of lime, fish sauce and sugar, with herbs, peanuts and fried shallots. Dress it ten minutes before you eat, not sooner.",
+      "servings": 4,
+      "prep_minutes": 30,
+      "cook_minutes": 25,
+      "total_minutes": 60,
+      "difficulty": "easy",
+      "course": "starter",
+      "countries": [
+        "VN"
+      ],
+      "terms": [
+        {
+          "kind": "specialty",
+          "name": "Salad"
+        }
+      ],
+      "ingredients": [
+        {
+          "name": "chicken breasts",
+          "ingredient": "Chicken",
+          "quantity": "500",
+          "unit": "g"
+        },
+        {
+          "name": "ginger",
+          "ingredient": "Ginger",
+          "quantity": "3",
+          "unit": "slice"
+        },
+        {
+          "name": "salt",
+          "ingredient": "Salt",
+          "quantity": "1",
+          "unit": "tsp"
+        },
+        {
+          "name": "small red onion",
+          "ingredient": "Red onion",
+          "quantity": "1",
+          "note": "in very thin slices"
+        },
+        {
+          "name": "rice vinegar",
+          "ingredient": "Rice vinegar",
+          "quantity": "2",
+          "unit": "tbsp"
+        },
+        {
+          "name": "white cabbage",
+          "ingredient": "Cabbage",
+          "quantity": "500",
+          "unit": "g",
+          "note": "in very thin strips"
+        },
+        {
+          "name": "large carrot",
+          "ingredient": "Carrot",
+          "quantity": "1",
+          "note": "in thin strips"
+        },
+        {
+          "name": "Vietnamese coriander",
+          "ingredient": "Vietnamese coriander",
+          "quantity": "1",
+          "unit": "bunch",
+          "note": "or mint with cilantro, torn"
+        },
+        {
+          "name": "roasted peanuts",
+          "ingredient": "Peanut",
+          "quantity": "60",
+          "unit": "g",
+          "note": "crushed"
+        },
+        {
+          "name": "crisp fried shallots",
+          "ingredient": "Shallot",
+          "quantity": "3",
+          "unit": "tbsp"
+        },
+        {
+          "name": "fish sauce",
+          "ingredient": "Fish sauce",
+          "quantity": "4",
+          "unit": "tbsp",
+          "section": "For the dressing"
+        },
+        {
+          "name": "lime juice",
+          "ingredient": "Lime",
+          "quantity": "4",
+          "unit": "tbsp",
+          "section": "For the dressing"
+        },
+        {
+          "name": "sugar",
+          "ingredient": "Sugar",
+          "quantity": "3",
+          "unit": "tbsp",
+          "section": "For the dressing"
+        },
+        {
+          "name": "garlic",
+          "ingredient": "Garlic",
+          "quantity": "2",
+          "unit": "clove",
+          "note": "finely chopped",
+          "section": "For the dressing"
+        },
+        {
+          "name": "fresh red chili",
+          "ingredient": "Chili pepper",
+          "quantity": "1",
+          "note": "finely chopped",
+          "section": "For the dressing"
+        }
+      ],
+      "steps": [
+        {
+          "instruction": "Put the chicken, ginger and salt in a pot, cover with cold water and simmer gently until the chicken is 74 °C in the center.",
+          "duration_seconds": 1200
+        },
+        {
+          "instruction": "Let the chicken cool until you can touch it, and tear it in thin strips."
+        },
+        {
+          "instruction": "Cover the red onion with the rice vinegar while you prepare the rest, then drain it.",
+          "duration_seconds": 900
+        },
+        {
+          "instruction": "Stir the fish sauce, lime juice and sugar until the sugar dissolves. Add the garlic and chili."
+        },
+        {
+          "instruction": "Toss the cabbage, carrot, red onion and chicken with the dressing and leave the salad so the cabbage softens a little.",
+          "duration_seconds": 600
+        },
+        {
+          "instruction": "Mix in the Vietnamese coriander, and scatter the peanuts and fried shallots on top."
+        }
+      ]
+    },
+    {
+      "title": "Xôi xéo, turmeric sticky rice with mung beans",
+      "wikipedia": "Xôi",
+      "pictured": false,
+      "description": "A Hanoi breakfast: yellow sticky rice under shavings of soft mung bean paste and a lot of fried shallots with their oil. It is filling, cheap and has no meat.",
+      "servings": 4,
+      "prep_minutes": 25,
+      "cook_minutes": 50,
+      "total_minutes": 440,
+      "difficulty": "medium",
+      "course": "breakfast",
+      "countries": [
+        "VN"
+      ],
+      "terms": [
+        {
+          "kind": "region",
+          "name": "Hanoi",
+          "country": "VN"
+        },
+        {
+          "kind": "specialty",
+          "name": "Rice"
+        }
+      ],
+      "ingredients": [
+        {
+          "name": "glutinous rice",
+          "ingredient": "Glutinous rice",
+          "quantity": "400",
+          "unit": "g"
+        },
+        {
+          "name": "ground turmeric",
+          "ingredient": "Turmeric",
+          "quantity": "1",
+          "unit": "tsp"
+        },
+        {
+          "name": "split peeled mung beans",
+          "ingredient": "Mung bean",
+          "quantity": "200",
+          "unit": "g"
+        },
+        {
+          "name": "salt",
+          "ingredient": "Salt",
+          "quantity": "1",
+          "unit": "tsp"
+        },
+        {
+          "name": "sugar",
+          "ingredient": "Sugar",
+          "quantity": "1",
+          "unit": "tsp"
+        },
+        {
+          "name": "shallots",
+          "ingredient": "Shallot",
+          "quantity": "150",
+          "unit": "g",
+          "note": "in thin even slices"
+        },
+        {
+          "name": "neutral oil",
+          "ingredient": "Vegetable oil",
+          "quantity": "150",
+          "unit": "ml"
+        }
+      ],
+      "steps": [
+        {
+          "instruction": "Rinse the glutinous rice, cover it well with cold water, stir in the turmeric and leave it to soak in the fridge.",
+          "duration_seconds": 21600
+        },
+        {
+          "instruction": "Rinse the mung beans until the water is clear. Boil them hard for 10 minutes in water that covers them by 2 cm, then cook them over low heat until soft and dry.",
+          "duration_seconds": 1500
+        },
+        {
+          "instruction": "Mash the mung beans with half of the salt. Press the paste in a tight ball and let it cool."
+        },
+        {
+          "instruction": "Put the shallots in the cold oil and heat it slowly. Stir until they are pale gold, lift them out at once and keep the oil.",
+          "duration_seconds": 600
+        },
+        {
+          "instruction": "Drain the rice, mix it with the rest of the salt and steam it in a lined steamer over boiling water. Sprinkle it with a little water halfway.",
+          "duration_seconds": 1800
+        },
+        {
+          "instruction": "Mix the hot rice with the sugar and 3 tablespoons of the shallot oil."
+        },
+        {
+          "instruction": "Serve the rice in bowls. Shave the mung bean paste over it with a knife and finish with the fried shallots and a spoon of their oil."
+        }
+      ]
+    },
+    {
+      "title": "Bánh chuối nướng, baked banana bread cake",
+      "wikipedia": "Bánh chuối",
+      "description": "A dense, moist cake of ripe bananas and bread soaked in coconut milk, with a caramel-brown top. Use bananas with black spots, and cut it only when it is cold.",
+      "servings": 8,
+      "prep_minutes": 25,
+      "cook_minutes": 65,
+      "total_minutes": 210,
+      "difficulty": "easy",
+      "course": "dessert",
+      "countries": [
+        "VN"
+      ],
+      "terms": [
+        {
+          "kind": "specialty",
+          "name": "Dessert"
+        }
+      ],
+      "ingredients": [
+        {
+          "name": "very ripe bananas",
+          "ingredient": "Banana",
+          "quantity": "900",
+          "unit": "g",
+          "note": "weighed without skin"
+        },
+        {
+          "name": "sugar",
+          "ingredient": "Sugar",
+          "quantity": "100",
+          "unit": "g"
+        },
+        {
+          "name": "salt",
+          "ingredient": "Salt",
+          "quantity": "0.25",
+          "unit": "tsp"
+        },
+        {
+          "name": "coconut milk",
+          "ingredient": "Coconut milk",
+          "quantity": "400",
+          "unit": "ml"
+        },
+        {
+          "name": "sweetened condensed milk",
+          "ingredient": "Condensed milk",
+          "quantity": "100",
+          "unit": "g"
+        },
+        {
+          "name": "eggs",
+          "ingredient": "Egg",
+          "quantity": "2"
+        },
+        {
+          "name": "vanilla extract",
+          "ingredient": "Vanilla",
+          "quantity": "1",
+          "unit": "tsp"
+        },
+        {
+          "name": "white sandwich bread",
+          "ingredient": "Bread",
+          "quantity": "250",
+          "unit": "g",
+          "note": "without crust"
+        },
+        {
+          "name": "butter",
+          "ingredient": "Butter",
+          "quantity": "50",
+          "unit": "g",
+          "note": "melted"
+        }
+      ],
+      "steps": [
+        {
+          "instruction": "Slice the bananas lengthwise. Mix them gently with half of the sugar and the salt and leave them until juicy.",
+          "duration_seconds": 1200
+        },
+        {
+          "instruction": "Whisk the coconut milk with the condensed milk, eggs, vanilla and the rest of the sugar. Tear the bread in it and let it soak.",
+          "duration_seconds": 600
+        },
+        {
+          "instruction": "Mash the bread with a fork and stir in most of the melted butter. Heat the oven to 175 °C."
+        },
+        {
+          "instruction": "Grease a 22 cm cake tin and line it with baking paper. Layer the bread mixture and bananas, and finish with the best slices of banana."
+        },
+        {
+          "instruction": "Brush the top with the rest of the butter and bake until the cake is deep golden and a skewer comes out clean.",
+          "duration_seconds": 3900
+        },
+        {
+          "instruction": "Let the cake cool completely in its tin, so it becomes firm enough to cut.",
+          "duration_seconds": 5400
+        }
+      ],
+      "pictured": false
+    },
+    {
+      "title": "Cà phê trứng, Hanoi egg coffee",
+      "wikipedia": "Egg coffee",
+      "description": "Strong dark coffee under a thick, sweet cream of egg yolk and condensed milk, like a drink of tiramisu. Warming the yolks over hot water makes them safe and helps the foam to hold.",
+      "servings": 2,
+      "prep_minutes": 10,
+      "cook_minutes": 8,
+      "total_minutes": 18,
+      "difficulty": "easy",
+      "course": "drink",
+      "countries": [
+        "VN"
+      ],
+      "terms": [
+        {
+          "kind": "region",
+          "name": "Hanoi",
+          "country": "VN"
+        },
+        {
+          "kind": "specialty",
+          "name": "Dessert"
+        }
+      ],
+      "ingredients": [
+        {
+          "name": "ground dark-roast robusta coffee",
+          "ingredient": "Coffee",
+          "quantity": "30",
+          "unit": "g",
+          "note": "or any strong dark coffee"
+        },
+        {
+          "name": "boiling water",
+          "ingredient": "Water",
+          "quantity": "200",
+          "unit": "ml"
+        },
+        {
+          "name": "egg yolks",
+          "ingredient": "Egg",
+          "quantity": "3"
+        },
+        {
+          "name": "sweetened condensed milk",
+          "ingredient": "Condensed milk",
+          "quantity": "3",
+          "unit": "tbsp"
+        },
+        {
+          "name": "sugar",
+          "ingredient": "Sugar",
+          "quantity": "1",
+          "unit": "tbsp"
+        }
+      ],
+      "steps": [
+        {
+          "instruction": "Brew the coffee with the boiling water in a Vietnamese phin filter or a small French press, very strong. Keep it hot.",
+          "duration_seconds": 300
+        },
+        {
+          "instruction": "Whisk the egg yolks, condensed milk and sugar in a heatproof bowl over a pot of barely simmering water, without a stop, until the mixture is 71 °C and thick.",
+          "duration_seconds": 240
+        },
+        {
+          "instruction": "Take the bowl off the heat and beat with an electric whisk until the cream is pale, thick and three times as high.",
+          "duration_seconds": 180
+        },
+        {
+          "instruction": "Pour the hot coffee into two small warm cups and spoon the egg cream on top."
+        },
+        {
+          "instruction": "Drink it at once, with a spoon for the cream."
+        }
       ]
     }
   ]

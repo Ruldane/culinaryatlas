@@ -14,6 +14,7 @@
       "cook_minutes": 110,
       "total_minutes": 130,
       "difficulty": "medium",
+      "course": "main",
       "countries": ["RW", "BI"],
       "terms": [{"kind": "specialty", "name": "Stew"}],
       "ingredients": [
@@ -46,6 +47,7 @@
       "cook_minutes": 100,
       "total_minutes": 600,
       "difficulty": "easy",
+      "course": "side",
       "countries": ["RW", "BI"],
       "terms": [{"kind": "specialty", "name": "Stew"}],
       "ingredients": [

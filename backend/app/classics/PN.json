@@ -11,6 +11,7 @@
       "cook_minutes": 75,
       "total_minutes": 125,
       "difficulty": "easy",
+      "course": "side",
       "countries": ["PN", "NF"],
       "terms": [],
       "ingredients": [

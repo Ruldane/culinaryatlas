@@ -1,6 +1,6 @@
 {
   "country": "PH",
-  "imports": ["Cookbook:Adobo Chicken (Philippine)", "Cookbook:Halo-Halo (Filipino Layered Dessert)"],
+  "imports": ["Cookbook:Adobo Chicken (Philippine)", "Cookbook:Halo-Halo (Filipino Layered Dessert)", "Cookbook:Turon (Filipino Plantain Spring Rolls)", "Cookbook:Filipino-style Spaghetti"],
   "recipes": [
     {
       "title": "Sinigang na baboy, sour pork soup with tamarind",
@@ -11,6 +11,7 @@
       "cook_minutes": 95,
       "total_minutes": 120,
       "difficulty": "easy",
+      "course": "soup",
       "countries": ["PH"],
       "terms": [{"kind": "specialty", "name": "Soup"}],
       "ingredients": [
@@ -48,6 +49,7 @@
       "cook_minutes": 220,
       "total_minutes": 250,
       "difficulty": "medium",
+      "course": "main",
       "countries": ["PH"],
       "terms": [{"kind": "specialty", "name": "Stew"}],
       "ingredients": [
@@ -86,6 +88,7 @@
       "cook_minutes": 25,
       "total_minutes": 55,
       "difficulty": "easy",
+      "course": "main",
       "countries": ["PH"],
       "terms": [{"kind": "specialty", "name": "Noodles"}],
       "ingredients": [
@@ -113,6 +116,216 @@
         {"instruction": "Pour the stock, soy sauce, fish sauce and pepper into the wok and bring to a boil. Add the noodles and lift and turn them until they have taken all the liquid.", "duration_seconds": 360},
         {"instruction": "Put back the chicken, vegetables and shrimp and toss until hot.", "duration_seconds": 120},
         {"instruction": "Heap it on a platter, scatter over the scallions and serve with the calamansi."}
+      ]
+    },
+    {
+      "title": "Lumpiang Shanghai, thin pork spring rolls",
+      "wikipedia": "Lumpiang Shanghai",
+      "description": "Finger-thin rolls of seasoned pork, fried until they snap, first to vanish at any Filipino party. Roll them tight and thin, so that the meat cooks before the wrapper burns.",
+      "servings": 6,
+      "prep_minutes": 45,
+      "cook_minutes": 25,
+      "total_minutes": 70,
+      "difficulty": "medium",
+      "course": "starter",
+      "countries": ["PH"],
+      "terms": [{"kind": "specialty", "name": "Fritter"}],
+      "ingredients": [
+        {"name": "ground pork", "ingredient": "Pork", "quantity": "500", "unit": "g"},
+        {"name": "carrot", "ingredient": "Carrot", "quantity": "1", "note": "finely grated"},
+        {"name": "onion", "ingredient": "Onion", "quantity": "1", "note": "very finely chopped"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "4", "unit": "clove", "note": "finely chopped"},
+        {"name": "scallions", "ingredient": "Scallion", "quantity": "2", "note": "finely chopped"},
+        {"name": "egg", "ingredient": "Egg", "quantity": "1"},
+        {"name": "soy sauce", "ingredient": "Soy sauce", "quantity": "1", "unit": "tbsp"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1", "unit": "tsp"},
+        {"name": "black pepper", "ingredient": "Black pepper", "quantity": "0.5", "unit": "tsp"},
+        {"name": "spring roll wrappers", "ingredient": "Spring roll wrappers", "quantity": "20", "note": "20 cm wide, made of wheat, halved"},
+        {"name": "vegetable oil", "ingredient": "Vegetable oil", "quantity": "750", "unit": "ml", "note": "for frying"},
+        {"name": "sweet chili sauce", "ingredient": "Sweet chili sauce", "quantity": "150", "unit": "ml"}
+      ],
+      "steps": [
+        {"instruction": "Mix the ground pork with the carrot, onion, garlic, scallions, egg, soy sauce, salt and pepper until sticky."},
+        {"instruction": "Keep the wrappers under a damp cloth. Lay a line of filling, as thick as a finger, along the long side of one piece."},
+        {"instruction": "Roll it up tightly and seal the edge with a little water. Repeat with the rest to make 40 small rolls."},
+        {"instruction": "Heat the oil to 170 °C in a deep pan, filled no more than halfway."},
+        {"instruction": "Fry 8 to 10 rolls at a time for 5 to 6 minutes, turning them, until deep golden. The filling must reach 71 °C in the center.", "duration_seconds": 360},
+        {"instruction": "Drain them standing up on paper towels, and serve hot with the sweet chili sauce."}
+      ]
+    },
+    {
+      "title": "Chicken inasal, grilled chicken with lemongrass and annatto",
+      "wikipedia": "Chicken inasal",
+      "description": "The grilled chicken of Bacolod: sour with calamansi and vinegar, fragrant with lemongrass and orange from annatto oil. Baste often, and serve it with rice and a vinegar dip.",
+      "servings": 4,
+      "prep_minutes": 25,
+      "cook_minutes": 40,
+      "total_minutes": 245,
+      "difficulty": "medium",
+      "course": "main",
+      "countries": ["PH"],
+      "terms": [{"kind": "region", "name": "Western Visayas", "country": "PH"}, {"kind": "specialty", "name": "Grill"}],
+      "ingredients": [
+        {"name": "chicken legs", "ingredient": "Chicken", "quantity": "4", "note": "whole, about 1.2 kg"},
+        {"name": "calamansi juice", "ingredient": "Calamansi", "quantity": "80", "unit": "ml", "note": "or half lime, half lemon juice"},
+        {"name": "coconut vinegar", "ingredient": "Vinegar", "quantity": "80", "unit": "ml", "note": "or rice vinegar"},
+        {"name": "lemongrass", "ingredient": "Lemongrass", "quantity": "3", "note": "stalks, crushed and chopped"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "8", "unit": "clove", "note": "crushed"},
+        {"name": "fresh ginger", "ingredient": "Ginger", "quantity": "2", "unit": "tbsp", "note": "grated"},
+        {"name": "brown sugar", "ingredient": "Brown sugar", "quantity": "1.5", "unit": "tbsp"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "2", "unit": "tsp"},
+        {"name": "black pepper", "ingredient": "Black pepper", "quantity": "1", "unit": "tsp"},
+        {"name": "vegetable oil", "ingredient": "Vegetable oil", "quantity": "80", "unit": "ml", "section": "For the annatto oil"},
+        {"name": "annatto seeds", "ingredient": "Annatto", "quantity": "1.5", "unit": "tbsp", "note": "or 2 tsp paprika", "section": "For the annatto oil"},
+        {"name": "soy sauce", "ingredient": "Soy sauce", "quantity": "3", "unit": "tbsp", "section": "For the dip"},
+        {"name": "coconut vinegar", "ingredient": "Vinegar", "quantity": "3", "unit": "tbsp", "section": "For the dip"},
+        {"name": "bird's eye chili", "ingredient": "Chili", "quantity": "1", "note": "sliced", "section": "For the dip"}
+      ],
+      "steps": [
+        {"instruction": "Cut two deep slits in each chicken leg. Mix with the calamansi juice, vinegar, lemongrass, garlic, ginger, brown sugar, salt and pepper. Leave it in the fridge for 3 hours.", "duration_seconds": 10800},
+        {"instruction": "Warm the oil with the annatto seeds over low heat for 4 minutes, until deep orange, and strain it. If you use paprika, do not strain.", "duration_seconds": 240},
+        {"instruction": "Heat a grill to medium. Lift the chicken out of the marinade, throw the marinade away and brush the chicken with the annatto oil."},
+        {"instruction": "Grill for 35 to 40 minutes, turning and brushing with the oil every 5 minutes, until charred in spots. It must reach 74 °C in the center, beside the bone.", "duration_seconds": 2400},
+        {"instruction": "Stop brushing for the last 5 minutes, and rest the chicken for 5 minutes off the grill.", "duration_seconds": 300},
+        {"instruction": "Mix the soy sauce, vinegar and chili for the dip, and serve with the chicken."}
+      ]
+    },
+    {
+      "title": "Sisig, sizzling chopped pork with calamansi",
+      "wikipedia": "Sisig",
+      "description": "Pork boiled, grilled and chopped small, then tossed with liver, onion, chili and calamansi on a smoking hot plate. Crisp, fatty and sour all at once, and made to go with cold beer.",
+      "servings": 4,
+      "prep_minutes": 30,
+      "cook_minutes": 95,
+      "total_minutes": 130,
+      "difficulty": "medium",
+      "course": "main",
+      "countries": ["PH"],
+      "terms": [{"kind": "region", "name": "Pampanga", "country": "PH"}],
+      "ingredients": [
+        {"name": "pork belly", "ingredient": "Pork", "quantity": "600", "unit": "g", "note": "in one piece"},
+        {"name": "pig ears", "ingredient": "Pork", "quantity": "300", "unit": "g", "note": "cleaned, or more pork belly"},
+        {"name": "bay leaves", "ingredient": "Bay leaf", "quantity": "2"},
+        {"name": "black peppercorns", "ingredient": "Black pepper", "quantity": "1", "unit": "tsp"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "1.5", "unit": "tsp"},
+        {"name": "chicken livers", "ingredient": "Chicken liver", "quantity": "150", "unit": "g"},
+        {"name": "vegetable oil", "ingredient": "Vegetable oil", "quantity": "1", "unit": "tbsp"},
+        {"name": "red onions", "ingredient": "Red onion", "quantity": "2", "note": "finely chopped"},
+        {"name": "bird's eye chilies", "ingredient": "Chili", "quantity": "3", "note": "sliced"},
+        {"name": "calamansi juice", "ingredient": "Calamansi", "quantity": "60", "unit": "ml", "note": "or lime juice"},
+        {"name": "soy sauce", "ingredient": "Soy sauce", "quantity": "2", "unit": "tbsp"}
+      ],
+      "steps": [
+        {"instruction": "Cover the pork belly and pig ears with water. Add the bay leaves, peppercorns and salt, and simmer for 60 minutes, until tender.", "duration_seconds": 3600},
+        {"instruction": "Drain the pork and pat it very dry."},
+        {"instruction": "Grill or broil it over high heat for 15 to 20 minutes, turning it, until brown and blistered. Let it cool a little and chop it in 1 cm pieces.", "duration_seconds": 1200},
+        {"instruction": "Fry the chicken livers in the oil for 6 to 8 minutes, until no pink is left and they read 74 °C in the center. Chop them finely.", "duration_seconds": 480},
+        {"instruction": "Heat a cast-iron pan until it smokes. Add the pork and leave it for 3 minutes, until the bottom is crisp.", "duration_seconds": 180},
+        {"instruction": "Stir in the livers, soy sauce and half the onions for 1 minute. Take the pan off the heat."},
+        {"instruction": "Add the calamansi juice, chilies and the rest of the onions. Serve sizzling, with rice."}
+      ]
+    },
+    {
+      "title": "Bicol Express, pork in coconut milk with chilies",
+      "wikipedia": "Bicol express",
+      "description": "Pork belly simmered in coconut milk with shrimp paste and plenty of green chilies, until the sauce turns to oil and cream. Seed some of the chilies if you want less heat.",
+      "servings": 4,
+      "prep_minutes": 20,
+      "cook_minutes": 65,
+      "total_minutes": 85,
+      "difficulty": "easy",
+      "course": "main",
+      "countries": ["PH"],
+      "terms": [{"kind": "region", "name": "Bicol", "country": "PH"}, {"kind": "specialty", "name": "Stew"}],
+      "ingredients": [
+        {"name": "pork belly", "ingredient": "Pork", "quantity": "700", "unit": "g", "note": "in 2 cm strips"},
+        {"name": "vegetable oil", "ingredient": "Vegetable oil", "quantity": "1", "unit": "tbsp"},
+        {"name": "onion", "ingredient": "Onion", "quantity": "1", "note": "sliced"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "5", "unit": "clove", "note": "chopped"},
+        {"name": "fresh ginger", "ingredient": "Ginger", "quantity": "1", "unit": "tbsp", "note": "chopped"},
+        {"name": "shrimp paste", "ingredient": "Shrimp paste", "quantity": "2", "unit": "tbsp", "note": "bagoong alamang, or 1.5 tbsp fish sauce"},
+        {"name": "coconut milk", "ingredient": "Coconut milk", "quantity": "400", "unit": "ml"},
+        {"name": "water", "ingredient": "Water", "quantity": "150", "unit": "ml"},
+        {"name": "long green chilies", "ingredient": "Green chili", "quantity": "8", "note": "sliced on the slant"},
+        {"name": "bird's eye chilies", "ingredient": "Chili", "quantity": "3", "note": "sliced"},
+        {"name": "coconut cream", "ingredient": "Coconut cream", "quantity": "200", "unit": "ml"}
+      ],
+      "steps": [
+        {"instruction": "Heat the oil in a wide pot. Brown the pork for 8 minutes, until some of its fat runs out.", "duration_seconds": 480},
+        {"instruction": "Add the onion, garlic and ginger and cook for 3 minutes. Stir in the shrimp paste for 1 minute.", "duration_seconds": 240},
+        {"instruction": "Pour in the coconut milk and water. Simmer without a lid over low heat for 35 to 40 minutes, stirring now and then, until the pork is tender.", "duration_seconds": 2400},
+        {"instruction": "Add the green chilies, bird's eye chilies and coconut cream."},
+        {"instruction": "Simmer for 10 to 12 minutes, until the sauce is thick and beads of oil appear on top.", "duration_seconds": 720},
+        {"instruction": "Taste before you add any salt, because the shrimp paste is salty. Serve with rice."}
+      ]
+    },
+    {
+      "title": "Arroz caldo, ginger rice porridge with chicken",
+      "wikipedia": "Arroz caldo",
+      "description": "A thick, golden rice porridge full of ginger, with chicken, crisp garlic and boiled egg. Filipinos cook it for rainy days and sick children. Squeeze calamansi on top.",
+      "servings": 5,
+      "prep_minutes": 20,
+      "cook_minutes": 60,
+      "total_minutes": 80,
+      "difficulty": "easy",
+      "course": "breakfast",
+      "countries": ["PH"],
+      "terms": [{"kind": "specialty", "name": "Porridge"}],
+      "ingredients": [
+        {"name": "chicken thighs with bone", "ingredient": "Chicken", "quantity": "800", "unit": "g", "note": "skin removed"},
+        {"name": "jasmine rice", "ingredient": "Rice", "quantity": "150", "unit": "g"},
+        {"name": "glutinous rice", "ingredient": "Glutinous rice", "quantity": "60", "unit": "g", "note": "or more jasmine rice"},
+        {"name": "vegetable oil", "ingredient": "Vegetable oil", "quantity": "4", "unit": "tbsp"},
+        {"name": "garlic", "ingredient": "Garlic", "quantity": "10", "unit": "clove", "note": "finely chopped"},
+        {"name": "onion", "ingredient": "Onion", "quantity": "1", "note": "chopped"},
+        {"name": "fresh ginger", "ingredient": "Ginger", "quantity": "60", "unit": "g", "note": "peeled, in thin strips"},
+        {"name": "fish sauce", "ingredient": "Fish sauce", "quantity": "2", "unit": "tbsp"},
+        {"name": "water", "ingredient": "Water", "quantity": "2.2", "unit": "l"},
+        {"name": "safflower threads", "ingredient": "Safflower", "quantity": "1", "unit": "tbsp", "note": "kasubha, or 0.25 tsp turmeric"},
+        {"name": "eggs", "ingredient": "Egg", "quantity": "5"},
+        {"name": "scallions", "ingredient": "Scallion", "quantity": "3", "note": "sliced"},
+        {"name": "calamansi", "ingredient": "Calamansi", "quantity": "5", "note": "halved, or 2 limes"},
+        {"name": "black pepper", "ingredient": "Black pepper", "text": "Black pepper, to taste"}
+      ],
+      "steps": [
+        {"instruction": "Fry the garlic in the oil over low heat for 4 to 5 minutes, until light gold. Lift out half of it with a slotted spoon and keep it for the top.", "duration_seconds": 300},
+        {"instruction": "Add the onion and ginger to the pot and cook for 4 minutes. Add the chicken and fish sauce, and turn the pieces for 5 minutes.", "duration_seconds": 540},
+        {"instruction": "Stir in the jasmine rice and glutinous rice for 1 minute. Add the water and safflower and bring to a boil."},
+        {"instruction": "Simmer for 40 minutes, stirring often so that the rice does not stick, until the porridge is thick and creamy.", "duration_seconds": 2400},
+        {"instruction": "Meanwhile, boil the eggs for 9 minutes, cool them, peel them and cut them in half.", "duration_seconds": 540},
+        {"instruction": "Check that the chicken reads 74 °C in the center. Take out the bones and put the meat back in pieces."},
+        {"instruction": "Season with pepper. Serve in bowls with the eggs, fried garlic, scallions and calamansi."}
+      ]
+    },
+    {
+      "title": "Tortang talong, grilled eggplant omelette",
+      "wikipedia": "Tortang talong",
+      "description": "A whole eggplant, charred and peeled, pressed flat in beaten egg and fried with its stem on. Smoky and soft inside, crisp at the edges, and cheap enough for every day.",
+      "servings": 4,
+      "prep_minutes": 15,
+      "cook_minutes": 35,
+      "total_minutes": 50,
+      "difficulty": "easy",
+      "course": "main",
+      "countries": ["PH"],
+      "terms": [],
+      "ingredients": [
+        {"name": "long thin eggplants", "ingredient": "Eggplant", "quantity": "4", "note": "with stems, about 150 g each"},
+        {"name": "eggs", "ingredient": "Egg", "quantity": "4"},
+        {"name": "shallot", "ingredient": "Shallot", "quantity": "1", "note": "very finely chopped"},
+        {"name": "salt", "ingredient": "Salt", "quantity": "0.75", "unit": "tsp"},
+        {"name": "black pepper", "ingredient": "Black pepper", "quantity": "0.25", "unit": "tsp"},
+        {"name": "vegetable oil", "ingredient": "Vegetable oil", "quantity": "5", "unit": "tbsp"},
+        {"name": "banana ketchup", "ingredient": "Banana ketchup", "quantity": "4", "unit": "tbsp", "note": "or tomato ketchup"}
+      ],
+      "steps": [
+        {"instruction": "Prick the eggplants with a fork. Char them over a flame or under a hot broiler for 12 to 15 minutes, turning, until the skin is black and the inside is soft.", "duration_seconds": 900},
+        {"instruction": "Cover them in a bowl for 5 minutes, then peel off the skin and keep the stems on.", "duration_seconds": 300},
+        {"instruction": "Beat the eggs with the shallot, salt and pepper in a wide, shallow dish."},
+        {"instruction": "Lay an eggplant in the eggs and flatten it with a fork into a fan. Leave it for a minute to drink up some egg."},
+        {"instruction": "Heat a quarter of the oil in a pan over medium heat. Slide in the eggplant and spoon a little more egg over it."},
+        {"instruction": "Fry for 2 to 3 minutes on each side, until golden and the egg is set. Repeat with the others.", "duration_seconds": 360},
+        {"instruction": "Serve hot with rice and the banana ketchup."}
       ]
     }
   ]

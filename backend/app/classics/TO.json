@@ -11,6 +11,7 @@
       "cook_minutes": null,
       "total_minutes": 50,
       "difficulty": "easy",
+      "course": "starter",
       "countries": ["TO", "FJ", "WS", "AS", "CK", "PF", "NU", "TK", "TV", "NR"],
       "terms": [{"kind": "specialty", "name": "Salad"}],
       "ingredients": [
@@ -42,6 +43,7 @@
       "cook_minutes": 180,
       "total_minutes": 215,
       "difficulty": "easy",
+      "course": "main",
       "countries": ["TO"],
       "terms": [],
       "ingredients": [
@@ -70,6 +72,7 @@
       "cook_minutes": null,
       "total_minutes": 20,
       "difficulty": "easy",
+      "course": "drink",
       "countries": ["TO", "WS", "NU", "TK", "TV", "WF"],
       "terms": [],
       "ingredients": [

@@ -11,6 +11,7 @@
       "cook_minutes": 90,
       "total_minutes": 130,
       "difficulty": "hard",
+      "course": "main",
       "countries": ["XK", "AL"],
       "terms": [{"kind": "specialty", "name": "Pie"}],
       "ingredients": [
@@ -42,6 +43,7 @@
       "cook_minutes": 130,
       "total_minutes": 160,
       "difficulty": "easy",
+      "course": "main",
       "countries": ["XK", "AL"],
       "terms": [{"kind": "region", "name": "Prizren", "country": "XK"}, {"kind": "specialty", "name": "Stew"}],
       "ingredients": [
@@ -78,6 +80,7 @@
       "cook_minutes": 40,
       "total_minutes": 315,
       "difficulty": "medium",
+      "course": "dessert",
       "countries": ["XK", "AL", "TR", "MK", "BA", "RS"],
       "terms": [{"kind": "specialty", "name": "Dessert"}],
       "ingredients": [

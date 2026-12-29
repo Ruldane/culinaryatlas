@@ -11,6 +11,7 @@
       "cook_minutes": 200,
       "total_minutes": 980,
       "difficulty": "hard",
+      "course": "main",
       "countries": ["HR"],
       "terms": [{"kind": "region", "name": "Dalmatia", "country": "HR"}, {"kind": "specialty", "name": "Stew"}],
       "ingredients": [
@@ -55,6 +56,7 @@
       "cook_minutes": 35,
       "total_minutes": 115,
       "difficulty": "medium",
+      "course": "main",
       "countries": ["HR", "SI"],
       "terms": [{"kind": "region", "name": "Hrvatsko Zagorje", "country": "HR"}, {"kind": "specialty", "name": "Pastry"}],
       "ingredients": [
@@ -90,6 +92,7 @@
       "cook_minutes": 45,
       "total_minutes": 70,
       "difficulty": "easy",
+      "course": "main",
       "countries": ["HR", "ME"],
       "terms": [{"kind": "region", "name": "Dalmatia", "country": "HR"}, {"kind": "specialty", "name": "Stew"}],
       "ingredients": [
@@ -127,6 +130,7 @@
       "cook_minutes": 20,
       "total_minutes": 100,
       "difficulty": "medium",
+      "course": "dessert",
       "countries": ["HR"],
       "terms": [{"kind": "region", "name": "Dalmatia", "country": "HR"}, {"kind": "specialty", "name": "Fritter"}, {"kind": "specialty", "name": "Dessert"}],
       "ingredients": [

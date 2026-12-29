@@ -9,6 +9,7 @@
       "description": "Half of the national dish: a thick green stew of spinach, okra, eggplant, squash and salted meat. The other half is fungee, a firm cornmeal mush, given here in its simplest form.",
       "servings": 6, "prep_minutes": 40, "cook_minutes": 110, "total_minutes": 160,
       "difficulty": "medium",
+      "course": "main",
       "countries": ["AG"],
       "terms": [{"kind": "specialty", "name": "Stew"}],
       "ingredients": [
@@ -46,6 +47,7 @@
       "description": "Sweet potato and coconut dumplings, wrapped and boiled, a little sweet and scented with nutmeg. Antiguans eat them on Good Friday beside salt fish and greens, but they are good alone.",
       "servings": 8, "prep_minutes": 35, "cook_minutes": 45, "total_minutes": 80,
       "difficulty": "easy",
+      "course": "dessert",
       "countries": ["AG", "KN", "VC"],
       "terms": [{"kind": "specialty", "name": "Dumpling"}],
       "ingredients": [
@@ -78,6 +80,7 @@
       "description": "White loaves with a tight, soft crumb and a strip of dough twisted on top, baked for Sunday breakfast. A little lard or butter in the dough keeps them tender until Monday.",
       "servings": 12, "prep_minutes": 35, "cook_minutes": 30, "total_minutes": 170,
       "difficulty": "medium",
+      "course": "bread",
       "countries": ["AG"],
       "terms": [{"kind": "specialty", "name": "Bread"}],
       "ingredients": [

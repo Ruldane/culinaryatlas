@@ -11,6 +11,7 @@
       "cook_minutes": 30,
       "total_minutes": 85,
       "difficulty": "easy",
+      "course": "sauce",
       "countries": ["SY"],
       "terms": [{"kind": "region", "name": "Aleppo", "country": "SY"}, {"kind": "specialty", "name": "Sauce"}],
       "ingredients": [
@@ -43,6 +44,7 @@
       "cook_minutes": 10,
       "total_minutes": 35,
       "difficulty": "easy",
+      "course": "starter",
       "countries": ["SY", "LB", "JO", "PS"],
       "terms": [{"kind": "specialty", "name": "Salad"}],
       "ingredients": [
@@ -78,6 +80,7 @@
       "cook_minutes": 115,
       "total_minutes": 135,
       "difficulty": "medium",
+      "course": "main",
       "countries": ["SY", "LB", "JO", "PS"],
       "terms": [{"kind": "specialty", "name": "Stew"}],
       "ingredients": [
@@ -114,6 +117,7 @@
       "cook_minutes": 20,
       "total_minutes": 120,
       "difficulty": "hard",
+      "course": "dessert",
       "countries": ["SY", "LB"],
       "terms": [{"kind": "region", "name": "Hama", "country": "SY"}, {"kind": "specialty", "name": "Dessert"}],
       "ingredients": [

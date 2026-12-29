@@ -11,6 +11,7 @@
       "description": "A pot of whole maize, black-eyed peas, ground beans and peanuts boiled until soft and seasoned with salt. It keeps for 3 days in the fridge and fills a lunch box well.",
       "servings": 6, "prep_minutes": 15, "cook_minutes": 130, "total_minutes": 625,
       "difficulty": "easy",
+      "course": "side",
       "countries": ["ZW"],
       "terms": [],
       "ingredients": [
@@ -36,6 +37,7 @@
       "description": "Rice cooked very soft and beaten with peanut butter until creamy, served next to a stew with plenty of gravy. Stir firmly at the end so that no streaks are left.",
       "servings": 4, "prep_minutes": 5, "cook_minutes": 30, "total_minutes": 35,
       "difficulty": "easy",
+      "course": "side",
       "countries": ["ZW"],
       "terms": [{"kind": "specialty", "name": "Rice"}],
       "ingredients": [

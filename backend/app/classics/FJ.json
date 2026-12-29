@@ -11,6 +11,7 @@
       "cook_minutes": 30,
       "total_minutes": 50,
       "difficulty": "easy",
+      "course": "main",
       "countries": ["FJ"],
       "terms": [{"kind": "specialty", "name": "Curry"}],
       "ingredients": [
@@ -51,6 +52,7 @@
       "cook_minutes": 130,
       "total_minutes": 285,
       "difficulty": "medium",
+      "course": "main",
       "countries": ["FJ"],
       "terms": [],
       "ingredients": [
@@ -88,6 +90,7 @@
       "cook_minutes": 105,
       "total_minutes": 145,
       "difficulty": "medium",
+      "course": "dessert",
       "countries": ["FJ"],
       "terms": [{"kind": "specialty", "name": "Dessert"}],
       "ingredients": [

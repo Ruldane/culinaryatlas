@@ -8,6 +8,7 @@
       "description": "Avocado mashed with salt cod, cassava meal, lime and enough chili to earn its name, which means ferocious. Eat it the same hour, on toast or from a spoon.",
       "servings": 4, "prep_minutes": 20, "cook_minutes": 15, "total_minutes": 515,
       "difficulty": "easy",
+      "course": "starter",
       "countries": ["MQ", "GP"],
       "terms": [],
       "ingredients": [
@@ -38,6 +39,7 @@
       "description": "Small, crisp, airy fritters with flakes of salt cod, chives and chili, the start of every Martinican party. Keep the batter thick and the oil hot, and they turn themselves over.",
       "servings": 6, "prep_minutes": 25, "cook_minutes": 20, "total_minutes": 545,
       "difficulty": "easy",
+      "course": "starter",
       "countries": ["MQ", "GP", "MF", "BL", "GF"],
       "terms": [{"kind": "specialty", "name": "Fritter"}],
       "ingredients": [

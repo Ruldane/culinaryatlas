@@ -11,6 +11,7 @@
       "description": "The Dominican breakfast: green plantains mashed smooth with butter, under pickled red onions, with fried cheese, fried salami and an egg. Mash with the cooking water while it is hot.",
       "servings": 4, "prep_minutes": 20, "cook_minutes": 35, "total_minutes": 55,
       "difficulty": "easy",
+      "course": "breakfast",
       "countries": ["DO"],
       "terms": [{"kind": "specialty", "name": "Porridge"}],
       "ingredients": [
@@ -42,6 +43,7 @@
       "description": "Layers of sweet mashed ripe plantain with a beef, olive and raisin filling and melted cheese. Choose plantains with nearly black skins: yellow ones are too starchy and dry.",
       "servings": 8, "prep_minutes": 40, "cook_minutes": 65, "total_minutes": 115,
       "difficulty": "medium",
+      "course": "main",
       "countries": ["DO", "PR"],
       "terms": [{"kind": "specialty", "name": "Pie"}],
       "ingredients": [

@@ -11,6 +11,7 @@
       "cook_minutes": 30,
       "total_minutes": 130,
       "difficulty": "medium",
+      "course": "dessert",
       "countries": ["TK"],
       "terms": [{"kind": "specialty", "name": "Fritter"}],
       "ingredients": [
@@ -41,6 +42,7 @@
       "cook_minutes": 15,
       "total_minutes": 60,
       "difficulty": "easy",
+      "course": "dessert",
       "countries": ["TK", "TV"],
       "terms": [{"kind": "specialty", "name": "Dessert"}],
       "ingredients": [

@@ -8,6 +8,7 @@
       "description": "Montserrat's national dish: a thin, dark, clove-scented goat stew from a big pot, drunk from a cup with crusty bread. The broth stays loose on purpose, with only a little flour.",
       "servings": 6, "prep_minutes": 25, "cook_minutes": 165, "total_minutes": 190,
       "difficulty": "easy",
+      "course": "main",
       "countries": ["MS", "KN", "AG"],
       "terms": [{"kind": "specialty", "name": "Stew"}],
       "ingredients": [
@@ -45,6 +46,7 @@
       "description": "Yesterday's bread, coconut milk, raisins and nutmeg, baked until firm and served warm with a buttery rum sauce. A thrifty sweet of the Leeward Islands, where no loaf goes to waste.",
       "servings": 8, "prep_minutes": 20, "cook_minutes": 55, "total_minutes": 105,
       "difficulty": "easy",
+      "course": "dessert",
       "countries": ["MS", "AG", "KN", "VG"],
       "terms": [{"kind": "specialty", "name": "Dessert"}],
       "ingredients": [

@@ -8,6 +8,7 @@
       "description": "Grenada's national dish: breadfruit, salted meat, dumplings and greens steamed in turmeric and coconut milk until only the coconut oil is left at the bottom. Pack the pot in layers and do not stir.",
       "servings": 8, "prep_minutes": 45, "cook_minutes": 80, "total_minutes": 125,
       "difficulty": "medium",
+      "course": "main",
       "countries": ["GD"],
       "terms": [{"kind": "specialty", "name": "Stew"}],
       "ingredients": [
@@ -46,6 +47,7 @@
       "description": "A rich custard ice cream with the spice that is on Grenada's flag. Grate the nutmeg yourself just before you use it: ready-ground nutmeg has lost most of its perfume.",
       "servings": 8, "prep_minutes": 20, "cook_minutes": 15, "total_minutes": 455,
       "difficulty": "medium",
+      "course": "dessert",
       "countries": ["GD"],
       "terms": [{"kind": "specialty", "name": "Dessert"}],
       "ingredients": [
@@ -74,6 +76,7 @@
       "description": "A chewy, dark golden pudding cake of grated cassava, coconut and spice, with a crisp top. Use frozen grated cassava if you can find it. The center is done when it is no longer white.",
       "servings": 12, "prep_minutes": 30, "cook_minutes": 70, "total_minutes": 190,
       "difficulty": "easy",
+      "course": "dessert",
       "countries": ["GD", "TT", "VC", "BB"],
       "terms": [{"kind": "specialty", "name": "Dessert"}],
       "ingredients": [
