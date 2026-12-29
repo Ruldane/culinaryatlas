@@ -1,0 +1,57 @@
+.page {
+  display: grid;
+  gap: var(--space-6);
+  padding: var(--space-5) var(--page-gutter) var(--space-7);
+}
+
+.page > * {
+  min-inline-size: 0;
+}
+
+.page h1 {
+  margin: 0;
+  font-size: var(--text-title);
+}
+
+.page h2 {
+  margin: 0;
+}
+
+.page header p {
+  max-inline-size: 60ch;
+}
+
+.sealing {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 21rem), 1fr));
+  gap: var(--space-5) var(--space-6);
+  align-items: start;
+}
+
+/* The shelf of the pantry. */
+.jar {
+  display: grid;
+  place-items: center;
+  padding: var(--space-5) var(--space-4) 0;
+  background: linear-gradient(var(--color-warm) 90%, var(--color-ink) 90%);
+}
+
+.jar svg {
+  margin-block-end: 1.25rem;
+}
+
+.form {
+  display: grid;
+  gap: var(--space-4);
+  max-inline-size: 38rem;
+  min-inline-size: 0;
+}
+
+.form p {
+  margin: 0;
+}
+
+.days {
+  font-family: var(--font-display);
+  font-size: clamp(1.5rem, 5vw, 2.25rem);
+}

@@ -50,6 +50,9 @@ test('a program with a token searches and adapts, and publishes nothing', async 
     weather: 4,
     dinner: expect.stringContaining('/together#token='),
     card: expect.stringContaining('/card#token='),
+    restaurant: expect.stringContaining('/table-for-you#token='),
+    ghost: [1, null, 'no'],
+    capsule: expect.stringContaining('/capsule#token='),
     past: expect.arrayContaining(['Potato']),
   });
 

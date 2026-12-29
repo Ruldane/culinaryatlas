@@ -1,0 +1,74 @@
+.open,
+.closed {
+  inline-size: min(100%, 15rem);
+}
+
+.glass {
+  fill: var(--color-surface);
+  stroke: var(--color-ink);
+  stroke-width: 4;
+}
+
+.letter {
+  fill: var(--color-warm);
+  stroke: var(--color-ink);
+  stroke-width: 3;
+  stroke-linejoin: round;
+}
+
+.letter path {
+  fill: none;
+}
+
+.label {
+  fill: var(--color-background);
+  stroke: var(--color-ink);
+  stroke-width: 2;
+}
+
+.open text,
+.closed text {
+  fill: var(--color-ink);
+  font-family: var(--font-display);
+  font-size: 20px;
+}
+
+.lid {
+  fill: var(--color-accent);
+  stroke: var(--color-ink);
+  stroke-width: 3;
+  stroke-linejoin: round;
+}
+
+/* The lid presses down once. */
+.closed .lid {
+  animation: press 700ms var(--ease-serve) both;
+}
+
+.open .lid {
+  transform-origin: 190px 60px;
+  animation: lift 1000ms var(--ease-serve) 200ms both;
+}
+
+.open .letter {
+  animation: rise 1200ms var(--ease-serve) 600ms both;
+}
+
+@keyframes press {
+  from {
+    transform: translateY(-46px);
+  }
+}
+
+@keyframes lift {
+  to {
+    opacity: 0;
+    transform: translate(40px, -30px) rotate(38deg);
+  }
+}
+
+@keyframes rise {
+  to {
+    transform: translateY(-84px);
+  }
+}

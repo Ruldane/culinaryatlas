@@ -32,6 +32,25 @@ async def _wonders(client: Client, slug: str) -> dict[str, Any]:
     journey = await _use(client, "cook_journey_stop", slug=slug, cooked_on=today.isoformat())
     duels = await _use(client, "list_duels")
     weather = await _use(client, "cook_for_weather", temperature=8, sky="rain", month=11)
+    evening = await _use(
+        client,
+        "open_restaurant",
+        name="Chez Rose",
+        opens_at=serve_at,
+        seats=4,
+        coin="songs",
+        dishes=[{"slug": slug, "price": 2}],
+    )
+    ghost = await _use(client, "meet_ghost_recipe")
+    guess = await _use(client, "guess_ghost_recipe", title="A shoe")
+    capsule = await _use(
+        client,
+        "seal_capsule",
+        to="Rose",
+        words="Salt the potatoes first.",
+        opens_on=(today + timedelta(days=30)).isoformat(),
+        slug=slug,
+    )
     past = await _use(client, "travel_in_time", country="ES", year=1400)
     case = await _use(client, "find_lost_dish", memory="My aunt cut thick wedges of potato.")
     deadline = time.monotonic() + 30
@@ -45,6 +64,9 @@ async def _wonders(client: Client, slug: str) -> dict[str, Any]:
         "cooked": journey["journey"]["cooked"],
         "duels": isinstance(duels["items"], list),
         "weather": len(weather["countries"]),
+        "restaurant": evening["link"],
+        "ghost": [len(ghost["clues"]), ghost["recipe"], guess["answer"]],
+        "capsule": capsule["link"],
         "past": [food["name"] for food in past["missing"]],
     }
 

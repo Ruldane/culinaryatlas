@@ -1,0 +1,28 @@
+/** Texts about the recipe without its name. */
+export const ghosts = {
+  'kitchen.ghosts': 'The ghost recipe',
+  'kitchen.ghosts.text': 'It gives its ingredients one by one. Find its name.',
+  'ghost.title': 'The ghost recipe',
+  'ghost.text':
+    'A dish has lost its name. It whispers what it is made of, from the vaguest clue to the clearest. Name it to free it.',
+  'ghost.score': 'Named: {found}. Escaped: {escaped}.',
+  'ghost.meet': 'Call a ghost',
+  'ghost.next': 'Call another ghost',
+  'ghost.clues': 'What the ghost says',
+  'ghost.kind.ingredient': 'Inside',
+  'ghost.kind.country': 'From',
+  'ghost.kind.step': 'How',
+  'ghost.clue': 'One more clue ({left} left)',
+  'ghost.silent': 'The ghost has said everything.',
+  'ghost.name': 'What is its name?',
+  'ghost.guess': 'Say the name',
+  'ghost.answer.close': '“{title}”: The ghost shivers. You are close.',
+  'ghost.answer.no': '“{title}”: The ghost does not move.',
+  'ghost.release': 'Give up',
+  'ghost.release.question': 'It says its name and leaves. Give up?',
+  'ghost.found': 'You named it: {title}',
+  'ghost.escaped': 'It was: {title}',
+  'problem.ghost_waiting': 'A ghost is already here.',
+  'problem.no_ghost': 'You have met every recipe that you can eat. More will come.',
+  'problem.no_more_clues': 'The ghost has said everything.',
+} as const;

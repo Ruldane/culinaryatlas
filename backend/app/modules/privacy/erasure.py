@@ -9,6 +9,7 @@ from sqlalchemy.orm import Session
 from app.core.errors import ApiError
 from app.modules.accounts.emails import DELETED
 from app.modules.accounts.models import Role, User
+from app.modules.capsules.service import delete_all as delete_capsules
 from app.modules.catalog.models import Recipe
 from app.modules.media.models import MediaAsset
 from app.modules.media.service import remove_assets
@@ -30,7 +31,7 @@ def erase_account(db: Session, user: User) -> None:
 
 
 def erase(db: Session, user_id: UUID) -> bool:
-    """Delete the rows and the photos. Also used to repeat a deletion after a restore."""
+    """Delete the rows, photos and voices. Also used to repeat a deletion after a restore."""
     own = select(RecipeDraft).join(Recipe, Recipe.id == RecipeDraft.recipe_id)
     for draft in db.scalars(own.where(Recipe.owner_id == user_id)).all():
         delete_recipe(db, draft)
@@ -41,6 +42,7 @@ def erase(db: Session, user_id: UUID) -> bool:
     db.execute(delete(Appeal).where(Appeal.action_id.in_(decided)))
     db.execute(update(ModerationAction).where(about).values(excerpt=""))
     remove_assets(db, list(db.scalars(select(MediaAsset).where(MediaAsset.owner_id == user_id))))
+    delete_capsules(db, user_id)
     db.flush()
     # The rest follows through the foreign keys.
     found = db.execute(delete(User).where(User.id == user_id).returning(User.id)).first()

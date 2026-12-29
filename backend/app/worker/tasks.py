@@ -22,6 +22,8 @@ from app.infrastructure.storage import FileStore
 from app.infrastructure.wikimedia import Wikimedia
 from app.modules.accounts.emails import AccountEmails
 from app.modules.accounts.service import purge_expired
+from app.modules.capsules.service import announce
+from app.modules.capsules.voice import VoiceWork
 from app.modules.imports.classics import ClassicsWork
 from app.modules.imports.photos import PhotoFinder
 from app.modules.imports.work import ImportWork
@@ -34,6 +36,7 @@ DISPATCH_OUTBOX = "outbox.dispatch"
 PURGE_ACCOUNTS = "accounts.purge_expired"
 PURGE_MEDIA = "media.purge_unused"
 FORGET = "privacy.forget_old"
+ANNOUNCE = "capsules.announce"
 
 
 def register_tasks(celery: Celery, settings: Settings) -> None:
@@ -66,7 +69,7 @@ def register_tasks(celery: Celery, settings: Settings) -> None:
             translations = TranslationWork(factory, meter)
             estimates = EstimateWork(factory, meter)
             models = (assistant, photos, kitchen, translations, estimates)
-            workers = (emails, media, imports, classics, vectors, *models)
+            workers = (emails, media, VoiceWork(store), imports, classics, vectors, *models)
             process_outbox(factory, {k: do for w in workers for k, do in w.handlers().items()})
 
     @celery.task(name=PURGE_ACCOUNTS, shared=False, ignore_result=True)
@@ -89,3 +92,9 @@ def register_tasks(celery: Celery, settings: Settings) -> None:
         """Delete what is older than the delays of the privacy page."""
         with open_sessions(settings) as factory, factory.begin() as db:
             forget_old(db)
+
+    @celery.task(name=ANNOUNCE, shared=False, ignore_result=True)
+    def announce_capsules() -> None:
+        """Tell the authors whose capsule opens today."""
+        with open_sessions(settings) as factory, factory.begin() as db:
+            announce(db)

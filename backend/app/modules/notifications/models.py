@@ -27,6 +27,10 @@ class Kind(StrEnum):
     DINNER = "dinner"
     # Someone opened a postcard for the first time.
     POSTCARD = "postcard"
+    # Someone booked a table for an evening.
+    BOOKING = "booking"
+    # The day of a capsule has come.
+    CAPSULE = "capsule"
 
 
 # A person can refuse these. The others are about their own recipes and rights.

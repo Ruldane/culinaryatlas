@@ -23,6 +23,9 @@ export const TOOLS = {
   journey: '/journey',
   duels: '/duels',
   weather: '/weather',
+  suppers: '/restaurant',
+  ghosts: '/ghost',
+  capsules: '/capsules',
   preferences: '/preferences',
 } as const;
 

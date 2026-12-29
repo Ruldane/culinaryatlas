@@ -1,0 +1,103 @@
+.page {
+  display: grid;
+  gap: var(--space-6);
+  padding: var(--space-5) var(--page-gutter) var(--space-7);
+}
+
+.page > * {
+  min-inline-size: 0;
+}
+
+.page h1 {
+  margin: 0;
+  font-size: var(--text-title);
+}
+
+.page header p {
+  max-inline-size: 60ch;
+}
+
+.room {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 21rem), 1fr));
+  gap: var(--space-5) var(--space-6);
+  align-items: start;
+}
+
+.stage {
+  display: grid;
+  place-items: center;
+  padding: var(--space-6) var(--space-4) var(--space-4);
+  background: var(--paint-sprout);
+}
+
+.talk {
+  display: grid;
+  gap: var(--space-4);
+  max-inline-size: 36rem;
+}
+
+.talk > button {
+  justify-self: start;
+}
+
+.talk p {
+  margin: 0;
+}
+
+.contains small {
+  display: block;
+  color: var(--color-muted);
+}
+
+.clues {
+  display: grid;
+  gap: var(--space-2);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+/* Each clue comes out of the mist. */
+.clues li {
+  padding: var(--space-2) var(--space-3);
+  border-inline-start: 6px solid var(--color-warm);
+  background: var(--color-surface);
+  font-size: 1.125rem;
+  animation: appear 900ms ease-out both;
+}
+
+.clues small {
+  display: block;
+  color: var(--color-muted);
+  font-size: var(--text-small);
+}
+
+.answer:empty {
+  display: none;
+}
+
+.answer {
+  font-family: var(--font-display);
+  font-size: 1.25rem;
+}
+
+.tools {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+  align-items: center;
+}
+
+@keyframes appear {
+  from {
+    opacity: 0;
+    filter: blur(8px);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .clues li {
+    animation: none;
+  }
+}

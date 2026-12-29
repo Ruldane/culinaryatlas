@@ -147,16 +147,16 @@ def list_erased(settings: Settings, _: Namespace) -> None:
 
 
 def export_files(settings: Settings, _: Namespace) -> None:
-    """Write the photos on the standard output."""
+    """Write the photos and voices on the standard output."""
     count = write_archive(FileStore(settings), sys.stdout.buffer)
-    print(f"{count} photos", file=sys.stderr)
+    print(f"{count} files", file=sys.stderr)
 
 
 def import_files(settings: Settings, _: Namespace) -> None:
-    """Read the photos from the standard input."""
+    """Read the photos and voices from the standard input."""
     store = FileStore(settings)
     store.prepare()
-    print(f"{read_archive(store, sys.stdin.buffer)} photos")
+    print(f"{read_archive(store, sys.stdin.buffer)} files")
 
 
 def status(settings: Settings, _: Namespace) -> None:

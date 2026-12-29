@@ -6,10 +6,12 @@ from app.ai.photos import models as photos
 from app.ai.retrieval import models as retrieval
 from app.ai.translation import models as translation
 from app.modules.accounts import models as accounts
+from app.modules.capsules import models as capsules
 from app.modules.catalog import models as catalog
 from app.modules.community import models as community
 from app.modules.dinners import models as dinners
 from app.modules.duels import models as duels
+from app.modules.ghosts import models as ghosts
 from app.modules.household import models as household
 from app.modules.imports import models as imports
 from app.modules.journal import models as journal
@@ -24,14 +26,17 @@ from app.modules.planning import models as planning
 from app.modules.postcards import models as postcards
 from app.modules.privacy import models as privacy
 from app.modules.studio import models as studio
+from app.modules.suppers import models as suppers
 
 __all__ = [
     "accounts",
     "assistant",
+    "capsules",
     "catalog",
     "community",
     "dinners",
     "duels",
+    "ghosts",
     "household",
     "imports",
     "journal",
@@ -49,5 +54,6 @@ __all__ = [
     "privacy",
     "retrieval",
     "studio",
+    "suppers",
     "translation",
 ]

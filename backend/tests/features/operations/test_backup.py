@@ -15,20 +15,23 @@ from tests.features.operations.test_status import run
 from tests.features.people import PASSWORD, Join
 
 
-def test_photos_travel_in_one_file(feature_settings: Settings) -> None:
+def test_photos_and_voices_travel_in_one_file(feature_settings: Settings) -> None:
     store = FileStore(feature_settings)
     store.put("photos/backup-1/large.webp", b"first", "image/webp")
     store.put("photos/backup-1/small.webp", b"second", "image/webp")
+    store.put("capsules/backup-1", b"a voice", "application/octet-stream")
     store.put("pantry/backup-1", b"a private shelf", "image/jpeg")
     archive = io.BytesIO()
 
-    assert write_archive(store, archive) >= 2
-    store.delete("photos/backup-1/large.webp", "photos/backup-1/small.webp", "pantry/backup-1")
+    assert write_archive(store, archive) >= 3
+    store.delete("photos/backup-1/large.webp", "photos/backup-1/small.webp", "capsules/backup-1")
+    store.delete("pantry/backup-1")
     archive.seek(0)
     read_archive(store, archive)
 
     assert store.get("photos/backup-1/large.webp") == b"first"
     assert store.get("photos/backup-1/small.webp") == b"second"
+    assert store.get("capsules/backup-1") == b"a voice"
     assert store.get("pantry/backup-1") is None
 
 

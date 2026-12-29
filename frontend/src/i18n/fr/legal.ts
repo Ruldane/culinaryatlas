@@ -12,7 +12,7 @@ export const legal: Record<keyof typeof en, string> = {
   'privacy.keep.account':
     'Votre adresse e-mail, pour vous connecter et vous écrire au sujet de votre compte. Personne d’autre ne la voit. Votre mot de passe est gardé sous une forme impossible à relire.',
   'privacy.keep.words':
-    'Ce que vous écrivez ou choisissez : profil, recettes, photos, commentaires, réactions, messages, listes, garde-manger, repas, carnet de cuisine, goûts, dîners partagés, cartes postales, votre voyage, duels et votes, et questions à l’assistant.',
+    'Ce que vous écrivez ou choisissez : profil, recettes, photos, commentaires, réactions, messages, listes, garde-manger, repas, carnet de cuisine, goûts, dîners partagés, cartes postales, votre voyage, duels et votes, restaurants d’un soir avec les réservations de vos invités, recettes fantômes, capsules avec leurs mots et leur voix, et questions à l’assistant.',
   'privacy.keep.cookie':
     'Un seul cookie, qui vous garde connecté pendant 30 jours. Votre langue, votre panier et vos préférences d’affichage restent dans votre navigateur. Pas de publicité, pas de mesure des visites, aucune autre entreprise dans les pages.',
   'privacy.keep.photo': 'Les photos perdent le lieu et la date que l’appareil y cache.',
@@ -28,12 +28,12 @@ export const legal: Record<keyof typeof en, string> = {
     'Une question à l’assistant, une photo de votre étagère ou d’une fiche de recette, une recette racontée, une recette envoyée sans son temps, ses portions ou sa difficulté, ou un appel à l’aide en cuisine part chez Anthropic, l’entreprise qui fait le modèle, avec ce que vous écartez de vos repas, le nombre de personnes et les recettes trouvées. Votre nom, votre adresse et vos messages ne sont jamais envoyés. Anthropic peut garder ces demandes 30 jours, pour la sécurité.',
   'privacy.time.title': 'Combien de temps',
   'privacy.time.account':
-    'Votre compte et ce que vous avez écrit : jusqu’à ce que vous les supprimiez.',
+    'Votre compte et ce que vous avez écrit : jusqu’à ce que vous les supprimiez. C’est aussi vrai d’une capsule, quel que soit son jour, et de la voix qu’elle contient.',
   'privacy.time.shelf': 'Les photos de votre étagère : le temps de les lire, un jour au plus.',
   'privacy.time.kitchen':
     'Les recettes racontées ou photographiées, les souvenirs d’un plat perdu, et les appels à l’aide en cuisine : 7 jours. La photo d’une fiche part dès qu’elle est lue.',
   'privacy.time.links':
-    'Dîners partagés, avec le prénom donné par un invité : 30 jours après le dîner. Cartes postales : 90 jours. La personne qui en reçoit une peut la supprimer.',
+    'Dîners partagés, avec le prénom donné par un invité : 30 jours après le dîner. Restaurants d’un soir, avec ce que chaque invité a donné (prénom, nombre, aliments à éviter) : 30 jours après la soirée. Cartes postales : 90 jours. La personne qui en reçoit une peut la supprimer.',
   'privacy.time.assistant':
     'Les conversations avec l’assistant : 180 jours après la dernière question.',
   'privacy.time.news': 'Les nouvelles sur votre page : 90 jours.',

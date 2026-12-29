@@ -15,13 +15,16 @@ from culinary_mcp.schemas import ServiceStatus
 from culinary_mcp.settings import Settings
 from culinary_mcp.tools.annotations import READS
 from culinary_mcp.tools.assistant import add_assistant
+from culinary_mcp.tools.capsules import add_capsules
 from culinary_mcp.tools.dinners import add_dinners
 from culinary_mcp.tools.discovery import add_discovery
 from culinary_mcp.tools.duels import add_duels
+from culinary_mcp.tools.ghosts import add_ghosts
 from culinary_mcp.tools.journeys import add_journeys
 from culinary_mcp.tools.memories import add_memories
 from culinary_mcp.tools.postcards import add_postcards
 from culinary_mcp.tools.recipes import add_recipes
+from culinary_mcp.tools.restaurants import add_restaurants
 from culinary_mcp.tools.timetravel import add_timetravel
 from culinary_mcp.tools.weather import add_weather
 
@@ -56,6 +59,9 @@ def create_server(
     add_journeys(server, api)
     add_duels(server, api)
     add_weather(server, api)
+    add_restaurants(server, api)
+    add_ghosts(server, api)
+    add_capsules(server, api)
     add_catalog(server, api)
     return server
 

@@ -14,6 +14,7 @@ from app.modules.outbox.models import OutboxEvent
 from app.modules.postcards.models import Postcard
 from app.modules.postcards.service import LIFETIME as POSTCARDS
 from app.modules.privacy.models import ErasedAccount
+from app.modules.suppers.models import Supper
 
 ASSISTANT = timedelta(days=180)
 NEWS = timedelta(days=90)
@@ -39,6 +40,7 @@ def forget_old(db: Session) -> None:
         delete(Report).where(Report.closed_at < now - CLOSED_REPORTS),
         delete(ModerationAction).where(ModerationAction.created_at < now - DECISIONS),
         delete(Dinner).where(Dinner.serve_at < now - PAST_DINNERS),
+        delete(Supper).where(Supper.opens_at < now - PAST_DINNERS),
         delete(Postcard).where(Postcard.created_at < now - POSTCARDS),
         delete(AiCall).where(AiCall.created_at < now - MODEL_CALLS),
         # Its payload can hold an address.

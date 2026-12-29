@@ -53,10 +53,14 @@ For each feature, check only after implementation, required tests, docs and acce
 - [ ] F41 Around the world in 80 dinners, built: [API tests](../backend/tests/features/journeys), [screen tests](../frontend/src/pages/journeys/journeys.test.tsx), [MCP tests](../mcp/tests/test_journeys.py), [browser journey](../frontend/tests/e2e/wonders.spec.ts).
 - [ ] F42 The duel of the grandmothers, built: [API tests](../backend/tests/features/duels), [screen tests](../frontend/src/pages/duels/duels.test.tsx), [MCP tests](../mcp/tests/test_duels.py), [browser journey](../frontend/tests/e2e/wonders.spec.ts).
 - [ ] F43 The weather on the plate, built: [climate table](../backend/app/modules/weather/climate.LICENSE.md), [API tests](../backend/tests/features/weather), [screen tests](../frontend/src/pages/weather/weather.test.tsx), [MCP tests](../mcp/tests/test_weather.py), [browser journey](../frontend/tests/e2e/wonders.spec.ts).
+- [ ] F44 A restaurant for one evening, built: [API tests](../backend/tests/features/suppers), [screen tests](../frontend/src/pages/suppers/suppers.test.tsx), [MCP tests](../mcp/tests/test_restaurants.py), [browser journey](../frontend/tests/e2e/evenings.spec.ts).
+- [ ] F45 The ghost recipe, built: [API tests](../backend/tests/features/ghosts), [screen tests](../frontend/src/pages/ghosts/ghosts.test.tsx), [MCP tests](../mcp/tests/test_ghosts.py), [browser journey](../frontend/tests/e2e/evenings.spec.ts).
+- [ ] F46 The capsule, built: [API tests](../backend/tests/features/capsules), [screen tests](../frontend/src/pages/capsules/capsules.test.tsx), [MCP tests](../mcp/tests/test_capsules.py), [browser journey](../frontend/tests/e2e/evenings.spec.ts).
 - [ ] Basket and PDF, classics of the world, living site, built: [screen tests](../frontend/src/pages/basket/basket.test.tsx), [classics tests](../backend/tests/unit/test_classics.py), [browser journey](../frontend/tests/e2e/living.spec.ts).
 
 ## Latest evidence
 
+- F44 to F46: API, screen, MCP and browser journeys passed on 2026-12-29, on desktop and phone. Choices and limits: [CHOICES-3](delivery/CHOICES-3.md).
 - F41 to F43: API, screen, MCP and browser journeys passed on 2026-12-29, on desktop and phone. Choices and limits: [CHOICES-3](delivery/CHOICES-3.md).
 - F39: dates read twice for the most visible ones, tests and browser journeys passed. Choices and limits: [CHOICES-3](delivery/CHOICES-3.md).
 - F37 and F38: every check of `scripts/check.py` and `scripts/check_security.py` passed on 2026-12-29, browser journeys on desktop and phone included. Choices: [CHOICES-3](delivery/CHOICES-3.md).

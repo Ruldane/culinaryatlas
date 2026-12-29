@@ -277,19 +277,93 @@ export type BasketRecipe = {
 };
 
 /**
- * Clue
+ * Booking
  *
- * A question that was answered.
+ * A table, for the host.
  */
-export type Clue = {
+export type Booking = {
     /**
-     * Question
+     * Id
      */
-    question: string;
+    id: string;
     /**
-     * Answer
+     * Name
      */
-    answer: string;
+    name: string;
+    /**
+     * Guests
+     */
+    guests: number;
+    /**
+     * Avoids
+     */
+    avoids: string;
+};
+
+/**
+ * CapsuleItem
+ *
+ * A capsule in the list of its author. They wait for the day too.
+ */
+export type CapsuleItem = {
+    /**
+     * To
+     */
+    to: string;
+    /**
+     * Sender
+     */
+    sender: string;
+    /**
+     * Opens On
+     */
+    opens_on: string;
+    /**
+     * Sealed At
+     */
+    sealed_at: string;
+    /**
+     * Open
+     */
+    open: boolean;
+    /**
+     * Has Voice
+     */
+    has_voice: boolean;
+    /**
+     * Words
+     */
+    words: string | null;
+    recipe: RecipeSummary | null;
+    /**
+     * Id
+     */
+    id: string;
+};
+
+/**
+ * CapsuleSealed
+ *
+ * The capsule, and the secret of its link. It is shown once.
+ */
+export type CapsuleSealed = {
+    capsule: CapsuleItem;
+    /**
+     * Secret
+     */
+    secret: string;
+};
+
+/**
+ * Capsules
+ *
+ * The next one to open first.
+ */
+export type Capsules = {
+    /**
+     * Items
+     */
+    items: Array<CapsuleItem>;
 };
 
 /**
@@ -1380,6 +1454,56 @@ export type FoundFood = {
 };
 
 /**
+ * GhostPage
+ *
+ * The open ghost, and how many were named.
+ */
+export type GhostPage = {
+    ghost: GhostView | null;
+    /**
+     * Found
+     */
+    found: number;
+    /**
+     * Escaped
+     */
+    escaped: number;
+};
+
+/**
+ * GhostView
+ *
+ * A ghost, as far as it has shown itself.
+ */
+export type GhostView = {
+    /**
+     * Id
+     */
+    id: string;
+    /**
+     * Status
+     */
+    status: 'open' | 'found' | 'escaped';
+    /**
+     * Contains
+     */
+    contains: Array<FoodGroup>;
+    /**
+     * Clues
+     */
+    clues: Array<AppModulesGhostsSchemasClue>;
+    /**
+     * Clues Left
+     */
+    clues_left: number;
+    /**
+     * Guesses
+     */
+    guesses: number;
+    recipe: RecipeSummary | null;
+};
+
+/**
  * Guess
  *
  * A dish that it may be. An AI proposes it: nothing proves it.
@@ -1402,6 +1526,19 @@ export type Guess = {
      */
     confidence: 'strong' | 'possible' | 'faint';
     recipe: RecipeSummary | null;
+};
+
+/**
+ * GuessAnswer
+ *
+ * Whether the name is right.
+ */
+export type GuessAnswer = {
+    /**
+     * Answer
+     */
+    answer: 'found' | 'close' | 'no';
+    ghost: GhostView;
 };
 
 /**
@@ -1450,6 +1587,43 @@ export type Health = {
      * Status
      */
     status?: 'ok';
+};
+
+/**
+ * HeldCapsule
+ *
+ * A capsule. Before its day, the server gives neither the words nor the dish.
+ */
+export type HeldCapsule = {
+    /**
+     * To
+     */
+    to: string;
+    /**
+     * Sender
+     */
+    sender: string;
+    /**
+     * Opens On
+     */
+    opens_on: string;
+    /**
+     * Sealed At
+     */
+    sealed_at: string;
+    /**
+     * Open
+     */
+    open: boolean;
+    /**
+     * Has Voice
+     */
+    has_voice: boolean;
+    /**
+     * Words
+     */
+    words: string | null;
+    recipe: RecipeSummary | null;
 };
 
 /**
@@ -1902,7 +2076,7 @@ export type KeptState = {
  *
  * What happened.
  */
-export type Kind = 'follow' | 'comment' | 'message' | 'approved' | 'returned' | 'moderation' | 'dinner' | 'postcard';
+export type Kind = 'follow' | 'comment' | 'message' | 'approved' | 'returned' | 'moderation' | 'dinner' | 'postcard' | 'booking' | 'capsule';
 
 /**
  * KitchenHelp
@@ -2235,8 +2409,73 @@ export type MemoryRound = {
     /**
      * Clues
      */
-    clues: Array<Clue>;
+    clues: Array<AppApiV1MemoriesClue>;
     answer: MemoryAnswer | null;
+};
+
+/**
+ * Menu
+ *
+ * What the holder of the link reads.
+ */
+export type Menu = {
+    /**
+     * Name
+     */
+    name: string;
+    /**
+     * Host
+     */
+    host: string;
+    /**
+     * Opens At
+     */
+    opens_at: string;
+    /**
+     * Coin
+     */
+    coin: 'smiles' | 'songs' | 'hugs' | 'stories';
+    /**
+     * Dishes
+     */
+    dishes: Array<MenuLine>;
+    /**
+     * Seats Left
+     */
+    seats_left: number;
+    /**
+     * Can Book
+     */
+    can_book: boolean;
+};
+
+/**
+ * MenuDish
+ *
+ * A dish and its price in play money.
+ */
+export type MenuDish = {
+    /**
+     * Slug
+     */
+    slug: string;
+    /**
+     * Price
+     */
+    price: number;
+};
+
+/**
+ * MenuLine
+ *
+ * A dish of the menu that is still public.
+ */
+export type MenuLine = {
+    recipe: RecipeSummary;
+    /**
+     * Price
+     */
+    price: number;
 };
 
 /**
@@ -2361,6 +2600,50 @@ export type Move = {
 };
 
 /**
+ * NewBooking
+ *
+ * A table, without an account.
+ */
+export type NewBooking = {
+    /**
+     * Name
+     */
+    name: string;
+    /**
+     * Guests
+     */
+    guests: number;
+    /**
+     * Avoids
+     */
+    avoids?: string;
+};
+
+/**
+ * NewCapsule
+ *
+ * What the person closes in the jar.
+ */
+export type NewCapsule = {
+    /**
+     * To
+     */
+    to: string;
+    /**
+     * Words
+     */
+    words: string;
+    /**
+     * Opens On
+     */
+    opens_on: string;
+    /**
+     * Slug
+     */
+    slug?: string | null;
+};
+
+/**
  * NewCookedMeal
  *
  * A recipe that was cooked.
@@ -2434,6 +2717,18 @@ export type NewDuel = {
      * Closes On
      */
     closes_on: string;
+};
+
+/**
+ * NewGuess
+ *
+ * The name that the person thinks of.
+ */
+export type NewGuess = {
+    /**
+     * Title
+     */
+    title: string;
 };
 
 /**
@@ -2589,6 +2884,34 @@ export type NewReport = {
      * Note
      */
     note?: string;
+};
+
+/**
+ * NewSupper
+ *
+ * A restaurant that opens for one evening.
+ */
+export type NewSupper = {
+    /**
+     * Name
+     */
+    name: string;
+    /**
+     * Opens At
+     */
+    opens_at: string;
+    /**
+     * Seats
+     */
+    seats: number;
+    /**
+     * Coin
+     */
+    coin?: 'smiles' | 'songs' | 'hugs' | 'stories';
+    /**
+     * Dishes
+     */
+    dishes: Array<MenuDish>;
 };
 
 /**
@@ -3236,6 +3559,22 @@ export type PreferencesChange = {
      * Personal Suggestions
      */
     personal_suggestions?: boolean;
+};
+
+/**
+ * PrintOrder
+ *
+ * The language of the page.
+ */
+export type PrintOrder = {
+    /**
+     * Language
+     */
+    language?: 'en' | 'fr';
+    /**
+     * Timezone
+     */
+    timezone?: string;
 };
 
 /**
@@ -4294,6 +4633,79 @@ export type Suggestions = {
 };
 
 /**
+ * SupperCreated
+ *
+ * The restaurant, and the secret of its link. It is shown once.
+ */
+export type SupperCreated = {
+    supper: SupperItem;
+    /**
+     * Secret
+     */
+    secret: string;
+};
+
+/**
+ * SupperItem
+ *
+ * A restaurant in the list of its host.
+ */
+export type SupperItem = {
+    /**
+     * Name
+     */
+    name: string;
+    /**
+     * Host
+     */
+    host: string;
+    /**
+     * Opens At
+     */
+    opens_at: string;
+    /**
+     * Coin
+     */
+    coin: 'smiles' | 'songs' | 'hugs' | 'stories';
+    /**
+     * Dishes
+     */
+    dishes: Array<MenuLine>;
+    /**
+     * Seats Left
+     */
+    seats_left: number;
+    /**
+     * Can Book
+     */
+    can_book: boolean;
+    /**
+     * Id
+     */
+    id: string;
+    /**
+     * Seats
+     */
+    seats: number;
+    /**
+     * Bookings
+     */
+    bookings: Array<Booking>;
+};
+
+/**
+ * Suppers
+ *
+ * The restaurants of a person, the latest evening first.
+ */
+export type Suppers = {
+    /**
+     * Items
+     */
+    items: Array<SupperItem>;
+};
+
+/**
  * Table
  *
  * The guests, in the order of the page.
@@ -4896,6 +5308,38 @@ export type AppAiOrchestrationReadingSuggestedRecipe = {
      * Why
      */
     why: string;
+};
+
+/**
+ * Clue
+ *
+ * A question that was answered.
+ */
+export type AppApiV1MemoriesClue = {
+    /**
+     * Question
+     */
+    question: string;
+    /**
+     * Answer
+     */
+    answer: string;
+};
+
+/**
+ * Clue
+ *
+ * One thing that the ghost says. Words of its name are replaced by "…".
+ */
+export type AppModulesGhostsSchemasClue = {
+    /**
+     * Kind
+     */
+    kind: 'ingredient' | 'country' | 'step';
+    /**
+     * Text
+     */
+    text: string;
 };
 
 /**
@@ -7888,6 +8332,629 @@ export type NoteGuestProgressResponses = {
 };
 
 export type NoteGuestProgressResponse = NoteGuestProgressResponses[keyof NoteGuestProgressResponses];
+
+export type ListCapsulesData = {
+    body?: never;
+    path?: never;
+    query?: never;
+    url: '/api/v1/me/capsules';
+};
+
+export type ListCapsulesErrors = {
+    /**
+     * The request was refused
+     */
+    '4XX': ErrorResponse;
+};
+
+export type ListCapsulesError = ListCapsulesErrors[keyof ListCapsulesErrors];
+
+export type ListCapsulesResponses = {
+    /**
+     * Successful Response
+     */
+    200: Capsules;
+};
+
+export type ListCapsulesResponse = ListCapsulesResponses[keyof ListCapsulesResponses];
+
+export type SealCapsuleData = {
+    body: NewCapsule;
+    path?: never;
+    query?: never;
+    url: '/api/v1/me/capsules';
+};
+
+export type SealCapsuleErrors = {
+    /**
+     * The request was refused
+     */
+    '4XX': ErrorResponse;
+};
+
+export type SealCapsuleError = SealCapsuleErrors[keyof SealCapsuleErrors];
+
+export type SealCapsuleResponses = {
+    /**
+     * Successful Response
+     */
+    201: CapsuleSealed;
+};
+
+export type SealCapsuleResponse = SealCapsuleResponses[keyof SealCapsuleResponses];
+
+export type HearCapsuleData = {
+    body?: never;
+    path: {
+        /**
+         * Capsule Id
+         */
+        capsule_id: string;
+    };
+    query?: never;
+    url: '/api/v1/me/capsules/{capsule_id}/voice';
+};
+
+export type HearCapsuleErrors = {
+    /**
+     * The request was refused
+     */
+    '4XX': ErrorResponse;
+};
+
+export type HearCapsuleError = HearCapsuleErrors[keyof HearCapsuleErrors];
+
+export type HearCapsuleResponses = {
+    /**
+     * Successful Response
+     */
+    200: Blob | File;
+};
+
+export type HearCapsuleResponse = HearCapsuleResponses[keyof HearCapsuleResponses];
+
+export type AddCapsuleVoiceData = {
+    body: Blob | File;
+    path: {
+        /**
+         * Capsule Id
+         */
+        capsule_id: string;
+    };
+    query?: never;
+    url: '/api/v1/me/capsules/{capsule_id}/voice';
+};
+
+export type AddCapsuleVoiceErrors = {
+    /**
+     * The request was refused
+     */
+    '4XX': ErrorResponse;
+};
+
+export type AddCapsuleVoiceError = AddCapsuleVoiceErrors[keyof AddCapsuleVoiceErrors];
+
+export type AddCapsuleVoiceResponses = {
+    /**
+     * Successful Response
+     */
+    200: CapsuleItem;
+};
+
+export type AddCapsuleVoiceResponse = AddCapsuleVoiceResponses[keyof AddCapsuleVoiceResponses];
+
+export type RenewCapsuleLinkData = {
+    body?: never;
+    path: {
+        /**
+         * Capsule Id
+         */
+        capsule_id: string;
+    };
+    query?: never;
+    url: '/api/v1/me/capsules/{capsule_id}/link';
+};
+
+export type RenewCapsuleLinkErrors = {
+    /**
+     * The request was refused
+     */
+    '4XX': ErrorResponse;
+};
+
+export type RenewCapsuleLinkError = RenewCapsuleLinkErrors[keyof RenewCapsuleLinkErrors];
+
+export type RenewCapsuleLinkResponses = {
+    /**
+     * Successful Response
+     */
+    200: CapsuleSealed;
+};
+
+export type RenewCapsuleLinkResponse = RenewCapsuleLinkResponses[keyof RenewCapsuleLinkResponses];
+
+export type DeleteCapsuleData = {
+    body?: never;
+    path: {
+        /**
+         * Capsule Id
+         */
+        capsule_id: string;
+    };
+    query?: never;
+    url: '/api/v1/me/capsules/{capsule_id}';
+};
+
+export type DeleteCapsuleErrors = {
+    /**
+     * The request was refused
+     */
+    '4XX': ErrorResponse;
+};
+
+export type DeleteCapsuleError = DeleteCapsuleErrors[keyof DeleteCapsuleErrors];
+
+export type DeleteCapsuleResponses = {
+    /**
+     * Successful Response
+     */
+    204: void;
+};
+
+export type DeleteCapsuleResponse = DeleteCapsuleResponses[keyof DeleteCapsuleResponses];
+
+export type ReadCapsuleData = {
+    body?: never;
+    headers: {
+        /**
+         * X-Link-Secret
+         */
+        'X-Link-Secret': string;
+    };
+    path?: never;
+    query?: never;
+    url: '/api/v1/capsules/held';
+};
+
+export type ReadCapsuleErrors = {
+    /**
+     * The request was refused
+     */
+    '4XX': ErrorResponse;
+};
+
+export type ReadCapsuleError = ReadCapsuleErrors[keyof ReadCapsuleErrors];
+
+export type ReadCapsuleResponses = {
+    /**
+     * Successful Response
+     */
+    200: HeldCapsule;
+};
+
+export type ReadCapsuleResponse = ReadCapsuleResponses[keyof ReadCapsuleResponses];
+
+export type HearHeldCapsuleData = {
+    body?: never;
+    headers: {
+        /**
+         * X-Link-Secret
+         */
+        'X-Link-Secret': string;
+    };
+    path?: never;
+    query?: never;
+    url: '/api/v1/capsules/held/voice';
+};
+
+export type HearHeldCapsuleErrors = {
+    /**
+     * The request was refused
+     */
+    '4XX': ErrorResponse;
+};
+
+export type HearHeldCapsuleError = HearHeldCapsuleErrors[keyof HearHeldCapsuleErrors];
+
+export type HearHeldCapsuleResponses = {
+    /**
+     * Successful Response
+     */
+    200: Blob | File;
+};
+
+export type HearHeldCapsuleResponse = HearHeldCapsuleResponses[keyof HearHeldCapsuleResponses];
+
+export type GetGhostData = {
+    body?: never;
+    path?: never;
+    query?: never;
+    url: '/api/v1/me/ghost';
+};
+
+export type GetGhostErrors = {
+    /**
+     * The request was refused
+     */
+    '4XX': ErrorResponse;
+};
+
+export type GetGhostError = GetGhostErrors[keyof GetGhostErrors];
+
+export type GetGhostResponses = {
+    /**
+     * Successful Response
+     */
+    200: GhostPage;
+};
+
+export type GetGhostResponse = GetGhostResponses[keyof GetGhostResponses];
+
+export type MeetGhostData = {
+    body?: never;
+    path?: never;
+    query?: never;
+    url: '/api/v1/me/ghost';
+};
+
+export type MeetGhostErrors = {
+    /**
+     * The request was refused
+     */
+    '4XX': ErrorResponse;
+};
+
+export type MeetGhostError = MeetGhostErrors[keyof MeetGhostErrors];
+
+export type MeetGhostResponses = {
+    /**
+     * Successful Response
+     */
+    201: GhostView;
+};
+
+export type MeetGhostResponse = MeetGhostResponses[keyof MeetGhostResponses];
+
+export type AskClueData = {
+    body?: never;
+    path?: never;
+    query?: never;
+    url: '/api/v1/me/ghost/clue';
+};
+
+export type AskClueErrors = {
+    /**
+     * The request was refused
+     */
+    '4XX': ErrorResponse;
+};
+
+export type AskClueError = AskClueErrors[keyof AskClueErrors];
+
+export type AskClueResponses = {
+    /**
+     * Successful Response
+     */
+    200: GhostView;
+};
+
+export type AskClueResponse = AskClueResponses[keyof AskClueResponses];
+
+export type GuessGhostData = {
+    body: NewGuess;
+    path?: never;
+    query?: never;
+    url: '/api/v1/me/ghost/guess';
+};
+
+export type GuessGhostErrors = {
+    /**
+     * The request was refused
+     */
+    '4XX': ErrorResponse;
+};
+
+export type GuessGhostError = GuessGhostErrors[keyof GuessGhostErrors];
+
+export type GuessGhostResponses = {
+    /**
+     * Successful Response
+     */
+    200: GuessAnswer;
+};
+
+export type GuessGhostResponse = GuessGhostResponses[keyof GuessGhostResponses];
+
+export type ReleaseGhostData = {
+    body?: never;
+    path?: never;
+    query?: never;
+    url: '/api/v1/me/ghost/give-up';
+};
+
+export type ReleaseGhostErrors = {
+    /**
+     * The request was refused
+     */
+    '4XX': ErrorResponse;
+};
+
+export type ReleaseGhostError = ReleaseGhostErrors[keyof ReleaseGhostErrors];
+
+export type ReleaseGhostResponses = {
+    /**
+     * Successful Response
+     */
+    200: GhostView;
+};
+
+export type ReleaseGhostResponse = ReleaseGhostResponses[keyof ReleaseGhostResponses];
+
+export type ListRestaurantsData = {
+    body?: never;
+    path?: never;
+    query?: never;
+    url: '/api/v1/me/restaurants';
+};
+
+export type ListRestaurantsErrors = {
+    /**
+     * The request was refused
+     */
+    '4XX': ErrorResponse;
+};
+
+export type ListRestaurantsError = ListRestaurantsErrors[keyof ListRestaurantsErrors];
+
+export type ListRestaurantsResponses = {
+    /**
+     * Successful Response
+     */
+    200: Suppers;
+};
+
+export type ListRestaurantsResponse = ListRestaurantsResponses[keyof ListRestaurantsResponses];
+
+export type OpenRestaurantData = {
+    body: NewSupper;
+    path?: never;
+    query?: never;
+    url: '/api/v1/me/restaurants';
+};
+
+export type OpenRestaurantErrors = {
+    /**
+     * The request was refused
+     */
+    '4XX': ErrorResponse;
+};
+
+export type OpenRestaurantError = OpenRestaurantErrors[keyof OpenRestaurantErrors];
+
+export type OpenRestaurantResponses = {
+    /**
+     * Successful Response
+     */
+    201: SupperCreated;
+};
+
+export type OpenRestaurantResponse = OpenRestaurantResponses[keyof OpenRestaurantResponses];
+
+export type RenewRestaurantLinkData = {
+    body?: never;
+    path: {
+        /**
+         * Supper Id
+         */
+        supper_id: string;
+    };
+    query?: never;
+    url: '/api/v1/me/restaurants/{supper_id}/link';
+};
+
+export type RenewRestaurantLinkErrors = {
+    /**
+     * The request was refused
+     */
+    '4XX': ErrorResponse;
+};
+
+export type RenewRestaurantLinkError = RenewRestaurantLinkErrors[keyof RenewRestaurantLinkErrors];
+
+export type RenewRestaurantLinkResponses = {
+    /**
+     * Successful Response
+     */
+    200: SupperCreated;
+};
+
+export type RenewRestaurantLinkResponse = RenewRestaurantLinkResponses[keyof RenewRestaurantLinkResponses];
+
+export type CloseRestaurantData = {
+    body?: never;
+    path: {
+        /**
+         * Supper Id
+         */
+        supper_id: string;
+    };
+    query?: never;
+    url: '/api/v1/me/restaurants/{supper_id}';
+};
+
+export type CloseRestaurantErrors = {
+    /**
+     * The request was refused
+     */
+    '4XX': ErrorResponse;
+};
+
+export type CloseRestaurantError = CloseRestaurantErrors[keyof CloseRestaurantErrors];
+
+export type CloseRestaurantResponses = {
+    /**
+     * Successful Response
+     */
+    204: void;
+};
+
+export type CloseRestaurantResponse = CloseRestaurantResponses[keyof CloseRestaurantResponses];
+
+export type CancelBookingData = {
+    body?: never;
+    path: {
+        /**
+         * Booking Id
+         */
+        booking_id: string;
+        /**
+         * Supper Id
+         */
+        supper_id: string;
+    };
+    query?: never;
+    url: '/api/v1/me/restaurants/{supper_id}/bookings/{booking_id}';
+};
+
+export type CancelBookingErrors = {
+    /**
+     * The request was refused
+     */
+    '4XX': ErrorResponse;
+};
+
+export type CancelBookingError = CancelBookingErrors[keyof CancelBookingErrors];
+
+export type CancelBookingResponses = {
+    /**
+     * Successful Response
+     */
+    204: void;
+};
+
+export type CancelBookingResponse = CancelBookingResponses[keyof CancelBookingResponses];
+
+export type PrintMenuData = {
+    body: PrintOrder;
+    path: {
+        /**
+         * Supper Id
+         */
+        supper_id: string;
+    };
+    query?: never;
+    url: '/api/v1/me/restaurants/{supper_id}/menu';
+};
+
+export type PrintMenuErrors = {
+    /**
+     * The request was refused
+     */
+    '4XX': ErrorResponse;
+};
+
+export type PrintMenuError = PrintMenuErrors[keyof PrintMenuErrors];
+
+export type PrintMenuResponses = {
+    /**
+     * Successful Response
+     */
+    200: Blob | File;
+};
+
+export type PrintMenuResponse = PrintMenuResponses[keyof PrintMenuResponses];
+
+export type PrintBillsData = {
+    body: PrintOrder;
+    path: {
+        /**
+         * Supper Id
+         */
+        supper_id: string;
+    };
+    query?: never;
+    url: '/api/v1/me/restaurants/{supper_id}/bills';
+};
+
+export type PrintBillsErrors = {
+    /**
+     * The request was refused
+     */
+    '4XX': ErrorResponse;
+};
+
+export type PrintBillsError = PrintBillsErrors[keyof PrintBillsErrors];
+
+export type PrintBillsResponses = {
+    /**
+     * Successful Response
+     */
+    200: Blob | File;
+};
+
+export type PrintBillsResponse = PrintBillsResponses[keyof PrintBillsResponses];
+
+export type ReadMenuData = {
+    body?: never;
+    headers: {
+        /**
+         * X-Link-Secret
+         */
+        'X-Link-Secret': string;
+    };
+    path?: never;
+    query?: never;
+    url: '/api/v1/restaurants/held';
+};
+
+export type ReadMenuErrors = {
+    /**
+     * The request was refused
+     */
+    '4XX': ErrorResponse;
+};
+
+export type ReadMenuError = ReadMenuErrors[keyof ReadMenuErrors];
+
+export type ReadMenuResponses = {
+    /**
+     * Successful Response
+     */
+    200: Menu;
+};
+
+export type ReadMenuResponse = ReadMenuResponses[keyof ReadMenuResponses];
+
+export type BookTableData = {
+    body: NewBooking;
+    headers: {
+        /**
+         * X-Link-Secret
+         */
+        'X-Link-Secret': string;
+    };
+    path?: never;
+    query?: never;
+    url: '/api/v1/restaurants/held/bookings';
+};
+
+export type BookTableErrors = {
+    /**
+     * The request was refused
+     */
+    '4XX': ErrorResponse;
+};
+
+export type BookTableError = BookTableErrors[keyof BookTableErrors];
+
+export type BookTableResponses = {
+    /**
+     * Successful Response
+     */
+    201: Menu;
+};
+
+export type BookTableResponse = BookTableResponses[keyof BookTableResponses];
 
 export type CookForWeatherData = {
     body?: never;

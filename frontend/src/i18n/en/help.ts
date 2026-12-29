@@ -138,4 +138,23 @@ export const help = {
   'help.weather.asks': 'Choose the sky, the temperature and the month.',
   'help.weather.gives':
     'Warm bowls first when it is cold, lighter dishes when it is hot. The site does not ask where you are.',
+
+  'help.suppers.does': 'It turns a dinner at home into a restaurant for one evening.',
+  'help.suppers.asks':
+    'Name it, write a menu, choose the money of the evening (smiles, songs, hugs). Then send the link: your friends book, without an account.',
+  'help.suppers.gives':
+    'Bookings with what each guest avoids, a menu to print, and a playful bill for each table. Nobody pays anything.',
+
+  'help.ghosts.does': 'It hides the name of a recipe, and you find it.',
+  'help.ghosts.asks':
+    'Call a ghost. It first says which allergens it holds, then gives clues: ingredients, the country, the steps. Say a name when you think you know.',
+  'help.ghosts.gives':
+    'The recipe, once you name it or give up. Your tastes are respected, and a recipe never comes twice.',
+
+  'help.capsules.does':
+    'It keeps words, a voice and a dish for someone, until a day that you choose.',
+  'help.capsules.asks':
+    'Write a first name, your words and a day, up to 30 years away. Record your voice if you like. Then close the jar.',
+  'help.capsules.gives':
+    'A link to give. Before the day, it only counts the days: you cannot read the capsule either. You can delete it at any time. It lives as long as this site and your account.',
 } as const;

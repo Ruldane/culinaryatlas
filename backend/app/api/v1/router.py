@@ -7,9 +7,11 @@ from app.api.v1 import (
     assistant,
     auth,
     basket,
+    capsules,
     community,
     dinners,
     duels,
+    ghosts,
     household,
     ideas,
     imports,
@@ -33,6 +35,7 @@ from app.api.v1 import (
     second_factor,
     studio,
     suggestions,
+    suppers,
     timetravel,
     tokens,
     translations,
@@ -65,6 +68,9 @@ router.include_router(moderation.admin_router)
 router.include_router(household.router)
 router.include_router(ideas.router)
 router.include_router(dinners.router)
+router.include_router(capsules.router)
+router.include_router(ghosts.router)
+router.include_router(suppers.router)
 router.include_router(weather.router)
 router.include_router(duels.router)
 router.include_router(journeys.router)

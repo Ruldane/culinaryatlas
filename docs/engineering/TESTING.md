@@ -61,6 +61,9 @@ U = unit; I = integration/API; C = frontend component; E = Playwright end-to-end
 | F41 | U/I/C/E | Road without a double, journal counted from the departure, one journey each, notebook at any point, exclusions kept |
 | F42 | U/I/C/E | Vote only with both dishes in the journal, hidden score, one vote each, closing day, two dishes meet once |
 | F43 | U/I/C/E | Each sky finds a country that knows it, source always shown, values out of range refused |
+| F44 | U/I/C/E | Seats never overbooked, no booking after the opening, guests read by the host alone, nothing to pay |
+| F45 | U/I/C/E | The name never leaves the server before the end, spelling forgiven, exclusions respected, one ghost at a time |
+| F46 | U/I/C/E | Nothing given before the day by the clock of the server, voice recognized by its bytes, file erased with the capsule and the account |
 | Basket | U/I/C/E | Units added, scaled servings, pantry left out, PDF in both languages, withdrawn recipe |
 | Motion | C/E | Calm button kept, reduced motion of the device, contrast while things move |
 

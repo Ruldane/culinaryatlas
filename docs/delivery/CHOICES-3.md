@@ -62,3 +62,27 @@ The owner asked for these ten ideas on 2026-12-29, in this order, each one on th
 - The table holds the usual months of whole countries, from 1991 to 2020. A large country has many climates, and only their mean is here.
 - The climate data has its own license (ODbL), written next to the file.
 - "Rain" means a month of 100 mm or more, "sun" a month under 50 mm. These limits are my choice.
+
+## A restaurant for one evening (F44)
+
+- Prices are smiles, songs, hugs or stories. No real money can be written, and no payment exists.
+- What a guest must avoid can say something about their health. Only the host reads it, the page says so before they write it, and it goes 30 days after the evening.
+- The MCP tool gives the number of seats left, but neither the names of the guests nor what they avoid.
+- The site writes to nobody. The host sends the link, and warns the guests when a table is cancelled.
+
+## The ghost recipe (F45)
+
+- No AI: the clues come from the recipe itself. The foods that most recipes share come first, then the country, then the steps.
+- The words of the name are hidden in the clues. A clue can still give much away: that is the game.
+- The allergens are shown before the first clue. They are read from the names of the ingredients, like everywhere on the site, and are not a guarantee.
+- One wrong letter or a plural is forgiven. A translation or another name of the same dish is not.
+- Over MCP the assistant does not know the name either.
+
+## The capsule (F46)
+
+- The author cannot read a closed capsule on the site either. The copy of their data (privacy page) does hold the words, because the law gives them that copy.
+- A capsule is not encrypted with the key of a person: whoever runs the server could read it. The page does not promise more.
+- It lives as long as the site and the account. A capsule for 30 years needs a site that lasts 30 years.
+- The voice is recorded by the browser: two minutes, 5 MB at most, in a private store. The database backup holds the words; the store of files has its own backup.
+- A voice cannot be recorded over MCP. The tool closes words, and the site adds the voice.
+- The words are required, so that someone who does not hear can read the capsule.

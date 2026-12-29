@@ -41,6 +41,11 @@ _REFUSALS = {
     "duel_exists": "These two dishes have already met. Read list_duels.",
     "duel_closed": "The vote is over.",
     "cook_both_first": "The person must cook both dishes and have them in their journal first.",
+    "too_many_suppers": "The person has ten restaurants. They close an old one on the site first.",
+    "ghost_waiting": "A ghost already waits for a name: read it with get_ghost_recipe.",
+    "no_ghost": "The person has met every recipe that they can eat.",
+    "no_more_clues": "The ghost has given every clue.",
+    "too_many_capsules": "The person has fifty capsules. They delete an old one on the site first.",
     "invalid_request": "The API refused these values.",
 }
 

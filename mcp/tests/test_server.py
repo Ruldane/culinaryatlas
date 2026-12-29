@@ -41,9 +41,24 @@ TOOLS = {
     "start_duel",
     "vote_in_duel",
     "cook_for_weather",
+    "list_restaurants",
+    "open_restaurant",
+    "get_ghost_recipe",
+    "meet_ghost_recipe",
+    "ask_ghost_clue",
+    "guess_ghost_recipe",
+    "release_ghost_recipe",
+    "list_capsules",
+    "seal_capsule",
 }
 # None of them can publish, send, or delete.
 CHANGING = {
+    "seal_capsule",
+    "release_ghost_recipe",
+    "guess_ghost_recipe",
+    "ask_ghost_clue",
+    "meet_ghost_recipe",
+    "open_restaurant",
     "vote_in_duel",
     "start_duel",
     "cook_journey_stop",
@@ -58,6 +73,9 @@ CHANGING = {
 # The routes behind the tools, as the contract writes them.
 ROUTES = {
     "get": [
+        "me/capsules",
+        "me/ghost",
+        "me/restaurants",
         "weather",
         "duels",
         "me/journey",
@@ -74,6 +92,12 @@ ROUTES = {
         "me/dinners/{dinner_id}",
     ],
     "post": [
+        "me/capsules",
+        "me/ghost",
+        "me/ghost/clue",
+        "me/ghost/guess",
+        "me/ghost/give-up",
+        "me/restaurants",
         "duels",
         "duels/{duel_id}/vote",
         "me/journey",

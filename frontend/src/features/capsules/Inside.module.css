@@ -1,0 +1,18 @@
+.inside {
+  display: grid;
+  gap: var(--space-4);
+  justify-items: start;
+}
+
+.inside > ul {
+  inline-size: 100%;
+}
+
+.inside blockquote {
+  max-inline-size: 60ch;
+  margin: 0;
+  font-size: 1.25rem;
+  line-height: 1.6;
+  overflow-wrap: anywhere;
+  white-space: pre-line;
+}

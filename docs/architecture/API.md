@@ -50,6 +50,9 @@ All endpoints are under /api/v1 except health/readiness and generated documentat
 | F41 (built) | GET, POST and DELETE /me/journey; POST /me/journey/dinners, /me/journey/notebook (PDF) |
 | F42 (built) | GET and POST /duels; POST /duels/{id}/vote; DELETE /duels/{id} |
 | F43 (built) | GET /weather?temperature=&sky=&month=; public |
+| F44 (built) | GET, POST /me/restaurants; POST /me/restaurants/{id}/link, /menu, /bills; DELETE /me/restaurants/{id}, /bookings/{id}; GET /restaurants/held, POST /restaurants/held/bookings with X-Link-Secret |
+| F45 (built) | GET, POST /me/ghost; POST /me/ghost/clue, /guess, /give-up |
+| F46 (built) | GET, POST /me/capsules; PUT, GET /me/capsules/{id}/voice; POST /me/capsules/{id}/link; DELETE /me/capsules/{id}; GET /capsules/held, /capsules/held/voice with X-Link-Secret |
 | Basket (built) | POST /basket answers the lines by aisle, POST /basket/pdf?today&language the same on paper; public, and nothing is stored. POST /me/shopping-lists/from-basket keeps it as a list |
 | Review queue (built) | GET /admin/reviews?country= with a card and the count of each country; POST /admin/reviews/approve takes up to 200 recipes, each with the version that was shown, and answers those that changed meanwhile |
 | Accounts, Phase 5 (built) | `code` in /auth/login: 401 `code_required` only after a right password. POST /me/second-factor (password, answers a secret), /me/second-factor/confirm (first code, answers 10 recovery codes), /me/second-factor/remove (password and code). GET /me/export; POST /me/delete (password, and a code when it is on) |

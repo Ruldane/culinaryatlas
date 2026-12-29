@@ -2,11 +2,13 @@ import { accounts } from './accounts';
 import { assistant } from './assistant';
 import { atlas } from './atlas';
 import { basket } from './basket';
+import { capsules } from './capsules';
 import { common } from './common';
 import { community } from './community';
 import { cooking } from './cooking';
 import { dinners } from './dinners';
 import { duels } from './duels';
+import { ghosts } from './ghosts';
 import { help } from './help';
 import { household } from './household';
 import { ideas } from './ideas';
@@ -23,6 +25,7 @@ import { reading } from './reading';
 import { recipes } from './recipes';
 import { security } from './security';
 import { studio } from './studio';
+import { suppers } from './suppers';
 import { time } from './time';
 import { weather } from './weather';
 
@@ -79,4 +82,7 @@ export const texts = {
   ...journeys,
   ...duels,
   ...weather,
+  ...suppers,
+  ...ghosts,
+  ...capsules,
 };

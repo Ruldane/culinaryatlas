@@ -62,6 +62,11 @@ import { LostDishPage } from '@/pages/memories/LostDishPage';
 import { JourneyPage } from '@/pages/journeys/JourneyPage';
 import { DuelsPage } from '@/pages/duels/DuelsPage';
 import { WeatherPage } from '@/pages/weather/WeatherPage';
+import { MenuPage } from '@/pages/suppers/MenuPage';
+import { RestaurantPage } from '@/pages/suppers/RestaurantPage';
+import { GhostPage } from '@/pages/ghosts/GhostPage';
+import { CapsulesPage } from '@/pages/capsules/CapsulesPage';
+import { CapsulePage } from '@/pages/capsules/CapsulePage';
 
 import { Layout } from './Layout';
 import { RouteError } from './RouteError';
@@ -122,6 +127,11 @@ export const routes: RouteObject[] = [
       { path: '/journey', element: <JourneyPage /> },
       { path: '/duels', element: <DuelsPage /> },
       { path: '/weather', element: <WeatherPage /> },
+      { path: '/restaurant', element: <RestaurantPage /> },
+      { path: '/table-for-you', element: <MenuPage /> },
+      { path: '/ghost', element: <GhostPage /> },
+      { path: '/capsules', element: <CapsulesPage /> },
+      { path: '/capsule', element: <CapsulePage /> },
       { path: '/preferences', element: <PreferencesPage /> },
       { path: '/saved', element: <SavedPage /> },
       { path: '/saved/:id', element: <CollectionPage /> },

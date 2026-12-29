@@ -30,6 +30,15 @@ The server calls the API with the access token of one person. It holds no busine
 | list_duels | The duels, and whether the person can vote (F42) | kitchen:read |
 | start_duel, vote_in_duel | Start one, or vote for the choice of the person | kitchen:write |
 | cook_for_weather | What people cook under the same sky (F43) | recipe:read |
+| open_restaurant | Opens a restaurant for one evening and gives its link (F44) | kitchen:write |
+| list_restaurants | The restaurants of the person and the seats left, without the guests (F44) | kitchen:read |
+| get_ghost_recipe | The recipe that waits for a name, its clues and the score (F45) | kitchen:read |
+| meet_ghost_recipe | Starts the game with a first clue (F45) | kitchen:write |
+| ask_ghost_clue | One more clue (F45) | kitchen:write |
+| guess_ghost_recipe | Compares a name with the answer (F45) | kitchen:write |
+| release_ghost_recipe | Gives up and reads the name (F45) | kitchen:write |
+| seal_capsule | Closes the words of the person until a day and gives the link (F46) | kitchen:write |
+| list_capsules | The capsules and their days, never what they say (F46) | kitchen:read |
 
 Resources: `culinary://recipes/{slug}` and `culinary://cuisines`, with the scope recipe:read.
 

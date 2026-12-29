@@ -1,0 +1,85 @@
+.ghost,
+.named {
+  inline-size: min(100%, 24rem);
+}
+
+.shadow {
+  fill: var(--color-ink);
+  opacity: 0.16;
+}
+
+.plate {
+  fill: var(--color-surface);
+  stroke: var(--color-ink);
+  stroke-width: 3;
+}
+
+.cloth path,
+.cloth circle {
+  transition: opacity 600ms;
+}
+
+.cloth > path:first-child {
+  fill: var(--color-background);
+  stroke: var(--color-ink);
+  stroke-width: 4;
+  stroke-linejoin: round;
+}
+
+.cloth circle {
+  fill: var(--color-ink);
+}
+
+.mouth {
+  fill: none;
+  stroke: var(--color-ink);
+  stroke-width: 4;
+  stroke-linecap: round;
+}
+
+.steam {
+  fill: none;
+  stroke: var(--color-ink);
+  stroke-width: 4;
+  stroke-linecap: round;
+  opacity: 0.4;
+}
+
+.ghost .cloth {
+  animation: float 4s ease-in-out infinite;
+}
+
+.ghost .shadow {
+  transform-origin: 160px 278px;
+  animation: shrink 4s ease-in-out infinite;
+}
+
+.named .cloth {
+  animation: leave 1100ms var(--ease-serve) both;
+}
+
+@keyframes float {
+  50% {
+    transform: translateY(-14px) rotate(-1.5deg);
+  }
+}
+
+@keyframes shrink {
+  50% {
+    transform: scaleX(0.8);
+  }
+}
+
+@keyframes leave {
+  to {
+    opacity: 0;
+    transform: translateY(-120px) rotate(12deg);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ghost .cloth,
+  .ghost .shadow {
+    animation: none;
+  }
+}

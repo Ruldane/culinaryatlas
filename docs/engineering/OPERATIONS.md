@@ -59,7 +59,7 @@ Also watch from another place that `https://your-domain/ready` answers 200, and 
 
 ## Backups
 
-`backup.py create` writes `backups/DATE/`: the database, the photos and their sums. Backups older than 30 days are deleted, except the last three. Copy each one to the second place, encrypted: it holds the messages and the addresses of real people. Photos of pantries and the queue of jobs are not saved.
+`backup.py create` writes `backups/DATE/`: the database, the photos, the voices of the capsules and their sums. Backups older than 30 days are deleted, except the last three. Copy each one to the second place, encrypted: it holds the messages and the addresses of real people. Photos of pantries and the queue of jobs are not saved.
 
 To restore, on this server or a new one:
 

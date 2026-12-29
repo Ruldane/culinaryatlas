@@ -2,7 +2,7 @@
 
 import type { Client, ClientMeta, Options as Options2, RequestResult, TDataShape } from './client';
 import { client } from './client.gen';
-import type { AddCommentData, AddCommentErrors, AddCommentResponses, AddCookedMealData, AddCookedMealErrors, AddCookedMealResponses, AddFavoriteData, AddFavoriteErrors, AddFavoriteResponses, AddJourneyDinnerData, AddJourneyDinnerErrors, AddJourneyDinnerResponses, AddMealData, AddMealErrors, AddMealResponses, AddShoppingItemData, AddShoppingItemErrors, AddShoppingItemResponses, AddToCollectionData, AddToCollectionErrors, AddToCollectionResponses, AddToPantryData, AddToPantryErrors, AddToPantryResponses, AnswerAppealData, AnswerAppealErrors, AnswerAppealResponses, AnswerMemoryData, AnswerMemoryErrors, AnswerMemoryResponses, AppealData, AppealErrors, AppealResponses, ApproveRecipeData, ApproveRecipeErrors, ApproveRecipeResponses, ApproveRecipesData, ApproveRecipesErrors, ApproveRecipesResponses, AskRescueData, AskRescueErrors, AskRescueResponses, BlockData, BlockErrors, BlockResponses, CancelRunData, CancelRunErrors, CancelRunResponses, ChangeCommunityChoicesData, ChangeCommunityChoicesErrors, ChangeCommunityChoicesResponses, ChangeCookedMealData, ChangeCookedMealErrors, ChangeCookedMealResponses, ChangeMealData, ChangeMealErrors, ChangeMealResponses, ChangePantryItemData, ChangePantryItemErrors, ChangePantryItemResponses, ChangePreferencesData, ChangePreferencesErrors, ChangePreferencesResponses, ChangeShoppingItemData, ChangeShoppingItemErrors, ChangeShoppingItemResponses, ChangeVisibilityData, ChangeVisibilityErrors, ChangeVisibilityResponses, ConfirmSecondFactorData, ConfirmSecondFactorErrors, ConfirmSecondFactorResponses, CookForWeatherData, CookForWeatherErrors, CookForWeatherResponses, CountUnreadData, CountUnreadErrors, CountUnreadResponses, CreateCollectionData, CreateCollectionErrors, CreateCollectionResponses, CreateInvitationData, CreateInvitationErrors, CreateInvitationResponses, CreateShoppingListData, CreateShoppingListErrors, CreateShoppingListResponses, CreateTokenData, CreateTokenErrors, CreateTokenResponses, DecideReportData, DecideReportErrors, DecideReportResponses, DeleteCollectionData, DeleteCollectionErrors, DeleteCollectionResponses, DeleteCommentData, DeleteCommentErrors, DeleteCommentResponses, DeleteCookedMealData, DeleteCookedMealErrors, DeleteCookedMealResponses, DeleteDinnerData, DeleteDinnerErrors, DeleteDinnerResponses, DeleteMyAccountData, DeleteMyAccountErrors, DeleteMyAccountResponses, DeletePostcardData, DeletePostcardErrors, DeletePostcardResponses, DeleteRecipeData, DeleteRecipeErrors, DeleteRecipeResponses, DeleteShoppingListData, DeleteShoppingListErrors, DeleteShoppingListResponses, DeleteThreadData, DeleteThreadErrors, DeleteThreadResponses, EditCommentData, EditCommentErrors, EditCommentResponses, EndJourneyData, EndJourneyErrors, EndJourneyResponses, ExportMyDataData, ExportMyDataErrors, ExportMyDataResponses, FillBasketData, FillBasketErrors, FillBasketResponses, FindNextBuysData, FindNextBuysErrors, FindNextBuysResponses, FollowData, FollowErrors, FollowResponses, GetCollectionData, GetCollectionErrors, GetCollectionResponses, GetCommunityChoicesData, GetCommunityChoicesErrors, GetCommunityChoicesResponses, GetConversationData, GetConversationErrors, GetConversationResponses, GetCountryData, GetCountryErrors, GetCountryPastData, GetCountryPastErrors, GetCountryPastResponses, GetCountryResponses, GetCousinsData, GetCousinsErrors, GetCousinsResponses, GetDinnerData, GetDinnerErrors, GetDinnerResponses, GetDraftData, GetDraftErrors, GetDraftResponses, GetFeedData, GetFeedErrors, GetFeedResponses, GetFoodPhotoData, GetFoodPhotoErrors, GetFoodPhotoResponses, GetGuestDinnerData, GetGuestDinnerErrors, GetGuestDinnerResponses, GetHealthData, GetHealthResponses, GetJournalData, GetJournalErrors, GetJournalResponses, GetJourneyData, GetJourneyErrors, GetJourneyResponses, GetKeptData, GetKeptErrors, GetKeptResponses, GetKitchenHelpData, GetKitchenHelpErrors, GetKitchenHelpResponses, GetMealPlanData, GetMealPlanErrors, GetMealPlanResponses, GetMeData, GetMeErrors, GetMemoryData, GetMemoryErrors, GetMemoryResponses, GetMeResponses, GetPassportData, GetPassportErrors, GetPassportResponses, GetPhotoData, GetPhotoErrors, GetPhotoFileData, GetPhotoFileErrors, GetPhotoFileResponses, GetPhotoResponses, GetPreferencesData, GetPreferencesErrors, GetPreferencesResponses, GetProfileData, GetProfileErrors, GetProfileResponses, GetReactionsData, GetReactionsErrors, GetReactionsResponses, GetReadinessData, GetReadinessErrors, GetReadinessResponses, GetRecipeData, GetRecipeErrors, GetRecipeHistoryData, GetRecipeHistoryErrors, GetRecipeHistoryResponses, GetRecipeResponses, GetRelationData, GetRelationErrors, GetRelationResponses, GetReviewData, GetReviewErrors, GetReviewResponses, GetRunData, GetRunErrors, GetRunResponses, GetSessionData, GetSessionErrors, GetSessionResponses, GetShoppingListData, GetShoppingListErrors, GetShoppingListResponses, GetThreadData, GetThreadErrors, GetThreadResponses, GetTimelineData, GetTimelineErrors, GetTimelineResponses, GetTranslationData, GetTranslationErrors, GetTranslationResponses, GetWorldPastData, GetWorldPastErrors, GetWorldPastResponses, KeepBasketData, KeepBasketErrors, KeepBasketResponses, ListBlocksData, ListBlocksErrors, ListBlocksResponses, ListCollectionsData, ListCollectionsErrors, ListCollectionsResponses, ListCommentsData, ListCommentsErrors, ListCommentsResponses, ListConversationsData, ListConversationsErrors, ListConversationsResponses, ListCountriesData, ListCountriesErrors, ListCountriesResponses, ListCuisinesData, ListCuisinesErrors, ListCuisinesResponses, ListDinnersData, ListDinnersErrors, ListDinnersResponses, ListDuelsData, ListDuelsErrors, ListDuelsResponses, ListFavoritesData, ListFavoritesErrors, ListFavoritesResponses, ListFollowingData, ListFollowingErrors, ListFollowingResponses, ListHiddenRecipesData, ListHiddenRecipesErrors, ListHiddenRecipesResponses, ListImportsData, ListImportsErrors, ListImportsResponses, ListIngredientsData, ListIngredientsErrors, ListIngredientsResponses, ListInvitationsData, ListInvitationsErrors, ListInvitationsResponses, ListNotificationsData, ListNotificationsErrors, ListNotificationsResponses, ListOwnDecisionsData, ListOwnDecisionsErrors, ListOwnDecisionsResponses, ListOwnRecipesData, ListOwnRecipesErrors, ListOwnRecipesResponses, ListPantryData, ListPantryErrors, ListPantryResponses, ListPostcardsData, ListPostcardsErrors, ListPostcardsResponses, ListRecipesData, ListRecipesErrors, ListRecipesResponses, ListRegionsData, ListRegionsErrors, ListRegionsResponses, ListReviewsData, ListReviewsErrors, ListReviewsResponses, ListShoppingListsData, ListShoppingListsErrors, ListShoppingListsResponses, ListSpecialtiesData, ListSpecialtiesErrors, ListSpecialtiesResponses, ListSuggestionsData, ListSuggestionsErrors, ListSuggestionsResponses, ListThreadsData, ListThreadsErrors, ListThreadsResponses, ListTokensData, ListTokensErrors, ListTokensResponses, MatchIngredientsData, MatchIngredientsErrors, MatchIngredientsResponses, MatchPantryData, MatchPantryErrors, MatchPantryResponses, MoveDinnerData, MoveDinnerErrors, MoveDinnerResponses, NoteDinnerProgressData, NoteDinnerProgressErrors, NoteDinnerProgressResponses, NoteGuestProgressData, NoteGuestProgressErrors, NoteGuestProgressResponses, OpenModerationDeskData, OpenModerationDeskErrors, OpenModerationDeskResponses, OpenPostcardData, OpenPostcardErrors, OpenPostcardResponses, PlanAgainstWasteData, PlanAgainstWasteErrors, PlanAgainstWasteResponses, PlanDinnerData, PlanDinnerErrors, PlanDinnerResponses, PreviewDraftData, PreviewDraftErrors, PreviewDraftResponses, PrintBasketData, PrintBasketErrors, PrintBasketResponses, PrintJourneyData, PrintJourneyErrors, PrintJourneyResponses, PutAwayData, PutAwayErrors, PutAwayResponses, ReactData, ReactErrors, ReactResponses, ReadConversationData, ReadConversationErrors, ReadConversationResponses, ReadFoodPhotoData, ReadFoodPhotoErrors, ReadFoodPhotoResponses, ReadNotificationsData, ReadNotificationsErrors, ReadNotificationsResponses, ReadRecipeCardData, ReadRecipeCardErrors, ReadRecipeCardResponses, ReadSiteStatusData, ReadSiteStatusErrors, ReadSiteStatusResponses, RegisterData, RegisterErrors, RegisterResponses, RemoveFavoriteData, RemoveFavoriteErrors, RemoveFavoriteResponses, RemoveFromCollectionData, RemoveFromCollectionErrors, RemoveFromCollectionResponses, RemoveMealData, RemoveMealErrors, RemoveMealResponses, RemovePantryItemData, RemovePantryItemErrors, RemovePantryItemResponses, RemoveSecondFactorData, RemoveSecondFactorErrors, RemoveSecondFactorResponses, RemoveShoppingItemData, RemoveShoppingItemErrors, RemoveShoppingItemResponses, RenameCollectionData, RenameCollectionErrors, RenameCollectionResponses, RenameShoppingListData, RenameShoppingListErrors, RenameShoppingListResponses, RenewDinnerLinkData, RenewDinnerLinkErrors, RenewDinnerLinkResponses, ReportData, ReportErrors, ReportResponses, RequestImportsData, RequestImportsErrors, RequestImportsResponses, RequestRecoveryData, RequestRecoveryErrors, RequestRecoveryResponses, RequestTranslationData, RequestTranslationErrors, RequestTranslationResponses, RequestVerificationData, RequestVerificationErrors, RequestVerificationResponses, ResetPasswordData, ResetPasswordErrors, ResetPasswordResponses, ReturnRecipeData, ReturnRecipeErrors, ReturnRecipeResponses, RevokeTokenData, RevokeTokenErrors, RevokeTokenResponses, SaveDraftData, SaveDraftErrors, SaveDraftResponses, SaveKeptRecipeData, SaveKeptRecipeErrors, SaveKeptRecipeResponses, SaveRunRecipeData, SaveRunRecipeErrors, SaveRunRecipeResponses, SendMessageData, SendMessageErrors, SendMessageResponses, SetTableData, SetTableErrors, SetTableResponses, ShopForPlanData, ShopForPlanErrors, ShopForPlanResponses, SignInData, SignInErrors, SignInResponses, SignOutData, SignOutErrors, SignOutResponses, StartDuelData, StartDuelErrors, StartDuelResponses, StartJourneyData, StartJourneyErrors, StartJourneyResponses, StartRecipeData, StartRecipeErrors, StartRecipeResponses, StartRunData, StartRunErrors, StartRunResponses, StartSecondFactorData, StartSecondFactorErrors, StartSecondFactorResponses, SubmitDraftData, SubmitDraftErrors, SubmitDraftResponses, TakeReactionBackData, TakeReactionBackErrors, TakeReactionBackResponses, TellMemoryData, TellMemoryErrors, TellMemoryResponses, TellRecipeData, TellRecipeErrors, TellRecipeResponses, ThrowPostcardAwayData, ThrowPostcardAwayErrors, ThrowPostcardAwayResponses, UnblockData, UnblockErrors, UnblockResponses, UndoDecisionData, UndoDecisionErrors, UndoDecisionResponses, UnfollowData, UnfollowErrors, UnfollowResponses, UpdateMeData, UpdateMeErrors, UpdateMeResponses, UploadPhotoData, UploadPhotoErrors, UploadPhotoResponses, VerifyEmailData, VerifyEmailErrors, VerifyEmailResponses, VoteInDuelData, VoteInDuelErrors, VoteInDuelResponses, WithdrawDraftData, WithdrawDraftErrors, WithdrawDraftResponses, WithdrawDuelData, WithdrawDuelErrors, WithdrawDuelResponses, WritePostcardData, WritePostcardErrors, WritePostcardResponses } from './types.gen';
+import type { AddCapsuleVoiceData, AddCapsuleVoiceErrors, AddCapsuleVoiceResponses, AddCommentData, AddCommentErrors, AddCommentResponses, AddCookedMealData, AddCookedMealErrors, AddCookedMealResponses, AddFavoriteData, AddFavoriteErrors, AddFavoriteResponses, AddJourneyDinnerData, AddJourneyDinnerErrors, AddJourneyDinnerResponses, AddMealData, AddMealErrors, AddMealResponses, AddShoppingItemData, AddShoppingItemErrors, AddShoppingItemResponses, AddToCollectionData, AddToCollectionErrors, AddToCollectionResponses, AddToPantryData, AddToPantryErrors, AddToPantryResponses, AnswerAppealData, AnswerAppealErrors, AnswerAppealResponses, AnswerMemoryData, AnswerMemoryErrors, AnswerMemoryResponses, AppealData, AppealErrors, AppealResponses, ApproveRecipeData, ApproveRecipeErrors, ApproveRecipeResponses, ApproveRecipesData, ApproveRecipesErrors, ApproveRecipesResponses, AskClueData, AskClueErrors, AskClueResponses, AskRescueData, AskRescueErrors, AskRescueResponses, BlockData, BlockErrors, BlockResponses, BookTableData, BookTableErrors, BookTableResponses, CancelBookingData, CancelBookingErrors, CancelBookingResponses, CancelRunData, CancelRunErrors, CancelRunResponses, ChangeCommunityChoicesData, ChangeCommunityChoicesErrors, ChangeCommunityChoicesResponses, ChangeCookedMealData, ChangeCookedMealErrors, ChangeCookedMealResponses, ChangeMealData, ChangeMealErrors, ChangeMealResponses, ChangePantryItemData, ChangePantryItemErrors, ChangePantryItemResponses, ChangePreferencesData, ChangePreferencesErrors, ChangePreferencesResponses, ChangeShoppingItemData, ChangeShoppingItemErrors, ChangeShoppingItemResponses, ChangeVisibilityData, ChangeVisibilityErrors, ChangeVisibilityResponses, CloseRestaurantData, CloseRestaurantErrors, CloseRestaurantResponses, ConfirmSecondFactorData, ConfirmSecondFactorErrors, ConfirmSecondFactorResponses, CookForWeatherData, CookForWeatherErrors, CookForWeatherResponses, CountUnreadData, CountUnreadErrors, CountUnreadResponses, CreateCollectionData, CreateCollectionErrors, CreateCollectionResponses, CreateInvitationData, CreateInvitationErrors, CreateInvitationResponses, CreateShoppingListData, CreateShoppingListErrors, CreateShoppingListResponses, CreateTokenData, CreateTokenErrors, CreateTokenResponses, DecideReportData, DecideReportErrors, DecideReportResponses, DeleteCapsuleData, DeleteCapsuleErrors, DeleteCapsuleResponses, DeleteCollectionData, DeleteCollectionErrors, DeleteCollectionResponses, DeleteCommentData, DeleteCommentErrors, DeleteCommentResponses, DeleteCookedMealData, DeleteCookedMealErrors, DeleteCookedMealResponses, DeleteDinnerData, DeleteDinnerErrors, DeleteDinnerResponses, DeleteMyAccountData, DeleteMyAccountErrors, DeleteMyAccountResponses, DeletePostcardData, DeletePostcardErrors, DeletePostcardResponses, DeleteRecipeData, DeleteRecipeErrors, DeleteRecipeResponses, DeleteShoppingListData, DeleteShoppingListErrors, DeleteShoppingListResponses, DeleteThreadData, DeleteThreadErrors, DeleteThreadResponses, EditCommentData, EditCommentErrors, EditCommentResponses, EndJourneyData, EndJourneyErrors, EndJourneyResponses, ExportMyDataData, ExportMyDataErrors, ExportMyDataResponses, FillBasketData, FillBasketErrors, FillBasketResponses, FindNextBuysData, FindNextBuysErrors, FindNextBuysResponses, FollowData, FollowErrors, FollowResponses, GetCollectionData, GetCollectionErrors, GetCollectionResponses, GetCommunityChoicesData, GetCommunityChoicesErrors, GetCommunityChoicesResponses, GetConversationData, GetConversationErrors, GetConversationResponses, GetCountryData, GetCountryErrors, GetCountryPastData, GetCountryPastErrors, GetCountryPastResponses, GetCountryResponses, GetCousinsData, GetCousinsErrors, GetCousinsResponses, GetDinnerData, GetDinnerErrors, GetDinnerResponses, GetDraftData, GetDraftErrors, GetDraftResponses, GetFeedData, GetFeedErrors, GetFeedResponses, GetFoodPhotoData, GetFoodPhotoErrors, GetFoodPhotoResponses, GetGhostData, GetGhostErrors, GetGhostResponses, GetGuestDinnerData, GetGuestDinnerErrors, GetGuestDinnerResponses, GetHealthData, GetHealthResponses, GetJournalData, GetJournalErrors, GetJournalResponses, GetJourneyData, GetJourneyErrors, GetJourneyResponses, GetKeptData, GetKeptErrors, GetKeptResponses, GetKitchenHelpData, GetKitchenHelpErrors, GetKitchenHelpResponses, GetMealPlanData, GetMealPlanErrors, GetMealPlanResponses, GetMeData, GetMeErrors, GetMemoryData, GetMemoryErrors, GetMemoryResponses, GetMeResponses, GetPassportData, GetPassportErrors, GetPassportResponses, GetPhotoData, GetPhotoErrors, GetPhotoFileData, GetPhotoFileErrors, GetPhotoFileResponses, GetPhotoResponses, GetPreferencesData, GetPreferencesErrors, GetPreferencesResponses, GetProfileData, GetProfileErrors, GetProfileResponses, GetReactionsData, GetReactionsErrors, GetReactionsResponses, GetReadinessData, GetReadinessErrors, GetReadinessResponses, GetRecipeData, GetRecipeErrors, GetRecipeHistoryData, GetRecipeHistoryErrors, GetRecipeHistoryResponses, GetRecipeResponses, GetRelationData, GetRelationErrors, GetRelationResponses, GetReviewData, GetReviewErrors, GetReviewResponses, GetRunData, GetRunErrors, GetRunResponses, GetSessionData, GetSessionErrors, GetSessionResponses, GetShoppingListData, GetShoppingListErrors, GetShoppingListResponses, GetThreadData, GetThreadErrors, GetThreadResponses, GetTimelineData, GetTimelineErrors, GetTimelineResponses, GetTranslationData, GetTranslationErrors, GetTranslationResponses, GetWorldPastData, GetWorldPastErrors, GetWorldPastResponses, GuessGhostData, GuessGhostErrors, GuessGhostResponses, HearCapsuleData, HearCapsuleErrors, HearCapsuleResponses, HearHeldCapsuleData, HearHeldCapsuleErrors, HearHeldCapsuleResponses, KeepBasketData, KeepBasketErrors, KeepBasketResponses, ListBlocksData, ListBlocksErrors, ListBlocksResponses, ListCapsulesData, ListCapsulesErrors, ListCapsulesResponses, ListCollectionsData, ListCollectionsErrors, ListCollectionsResponses, ListCommentsData, ListCommentsErrors, ListCommentsResponses, ListConversationsData, ListConversationsErrors, ListConversationsResponses, ListCountriesData, ListCountriesErrors, ListCountriesResponses, ListCuisinesData, ListCuisinesErrors, ListCuisinesResponses, ListDinnersData, ListDinnersErrors, ListDinnersResponses, ListDuelsData, ListDuelsErrors, ListDuelsResponses, ListFavoritesData, ListFavoritesErrors, ListFavoritesResponses, ListFollowingData, ListFollowingErrors, ListFollowingResponses, ListHiddenRecipesData, ListHiddenRecipesErrors, ListHiddenRecipesResponses, ListImportsData, ListImportsErrors, ListImportsResponses, ListIngredientsData, ListIngredientsErrors, ListIngredientsResponses, ListInvitationsData, ListInvitationsErrors, ListInvitationsResponses, ListNotificationsData, ListNotificationsErrors, ListNotificationsResponses, ListOwnDecisionsData, ListOwnDecisionsErrors, ListOwnDecisionsResponses, ListOwnRecipesData, ListOwnRecipesErrors, ListOwnRecipesResponses, ListPantryData, ListPantryErrors, ListPantryResponses, ListPostcardsData, ListPostcardsErrors, ListPostcardsResponses, ListRecipesData, ListRecipesErrors, ListRecipesResponses, ListRegionsData, ListRegionsErrors, ListRegionsResponses, ListRestaurantsData, ListRestaurantsErrors, ListRestaurantsResponses, ListReviewsData, ListReviewsErrors, ListReviewsResponses, ListShoppingListsData, ListShoppingListsErrors, ListShoppingListsResponses, ListSpecialtiesData, ListSpecialtiesErrors, ListSpecialtiesResponses, ListSuggestionsData, ListSuggestionsErrors, ListSuggestionsResponses, ListThreadsData, ListThreadsErrors, ListThreadsResponses, ListTokensData, ListTokensErrors, ListTokensResponses, MatchIngredientsData, MatchIngredientsErrors, MatchIngredientsResponses, MatchPantryData, MatchPantryErrors, MatchPantryResponses, MeetGhostData, MeetGhostErrors, MeetGhostResponses, MoveDinnerData, MoveDinnerErrors, MoveDinnerResponses, NoteDinnerProgressData, NoteDinnerProgressErrors, NoteDinnerProgressResponses, NoteGuestProgressData, NoteGuestProgressErrors, NoteGuestProgressResponses, OpenModerationDeskData, OpenModerationDeskErrors, OpenModerationDeskResponses, OpenPostcardData, OpenPostcardErrors, OpenPostcardResponses, OpenRestaurantData, OpenRestaurantErrors, OpenRestaurantResponses, PlanAgainstWasteData, PlanAgainstWasteErrors, PlanAgainstWasteResponses, PlanDinnerData, PlanDinnerErrors, PlanDinnerResponses, PreviewDraftData, PreviewDraftErrors, PreviewDraftResponses, PrintBasketData, PrintBasketErrors, PrintBasketResponses, PrintBillsData, PrintBillsErrors, PrintBillsResponses, PrintJourneyData, PrintJourneyErrors, PrintJourneyResponses, PrintMenuData, PrintMenuErrors, PrintMenuResponses, PutAwayData, PutAwayErrors, PutAwayResponses, ReactData, ReactErrors, ReactResponses, ReadCapsuleData, ReadCapsuleErrors, ReadCapsuleResponses, ReadConversationData, ReadConversationErrors, ReadConversationResponses, ReadFoodPhotoData, ReadFoodPhotoErrors, ReadFoodPhotoResponses, ReadMenuData, ReadMenuErrors, ReadMenuResponses, ReadNotificationsData, ReadNotificationsErrors, ReadNotificationsResponses, ReadRecipeCardData, ReadRecipeCardErrors, ReadRecipeCardResponses, ReadSiteStatusData, ReadSiteStatusErrors, ReadSiteStatusResponses, RegisterData, RegisterErrors, RegisterResponses, ReleaseGhostData, ReleaseGhostErrors, ReleaseGhostResponses, RemoveFavoriteData, RemoveFavoriteErrors, RemoveFavoriteResponses, RemoveFromCollectionData, RemoveFromCollectionErrors, RemoveFromCollectionResponses, RemoveMealData, RemoveMealErrors, RemoveMealResponses, RemovePantryItemData, RemovePantryItemErrors, RemovePantryItemResponses, RemoveSecondFactorData, RemoveSecondFactorErrors, RemoveSecondFactorResponses, RemoveShoppingItemData, RemoveShoppingItemErrors, RemoveShoppingItemResponses, RenameCollectionData, RenameCollectionErrors, RenameCollectionResponses, RenameShoppingListData, RenameShoppingListErrors, RenameShoppingListResponses, RenewCapsuleLinkData, RenewCapsuleLinkErrors, RenewCapsuleLinkResponses, RenewDinnerLinkData, RenewDinnerLinkErrors, RenewDinnerLinkResponses, RenewRestaurantLinkData, RenewRestaurantLinkErrors, RenewRestaurantLinkResponses, ReportData, ReportErrors, ReportResponses, RequestImportsData, RequestImportsErrors, RequestImportsResponses, RequestRecoveryData, RequestRecoveryErrors, RequestRecoveryResponses, RequestTranslationData, RequestTranslationErrors, RequestTranslationResponses, RequestVerificationData, RequestVerificationErrors, RequestVerificationResponses, ResetPasswordData, ResetPasswordErrors, ResetPasswordResponses, ReturnRecipeData, ReturnRecipeErrors, ReturnRecipeResponses, RevokeTokenData, RevokeTokenErrors, RevokeTokenResponses, SaveDraftData, SaveDraftErrors, SaveDraftResponses, SaveKeptRecipeData, SaveKeptRecipeErrors, SaveKeptRecipeResponses, SaveRunRecipeData, SaveRunRecipeErrors, SaveRunRecipeResponses, SealCapsuleData, SealCapsuleErrors, SealCapsuleResponses, SendMessageData, SendMessageErrors, SendMessageResponses, SetTableData, SetTableErrors, SetTableResponses, ShopForPlanData, ShopForPlanErrors, ShopForPlanResponses, SignInData, SignInErrors, SignInResponses, SignOutData, SignOutErrors, SignOutResponses, StartDuelData, StartDuelErrors, StartDuelResponses, StartJourneyData, StartJourneyErrors, StartJourneyResponses, StartRecipeData, StartRecipeErrors, StartRecipeResponses, StartRunData, StartRunErrors, StartRunResponses, StartSecondFactorData, StartSecondFactorErrors, StartSecondFactorResponses, SubmitDraftData, SubmitDraftErrors, SubmitDraftResponses, TakeReactionBackData, TakeReactionBackErrors, TakeReactionBackResponses, TellMemoryData, TellMemoryErrors, TellMemoryResponses, TellRecipeData, TellRecipeErrors, TellRecipeResponses, ThrowPostcardAwayData, ThrowPostcardAwayErrors, ThrowPostcardAwayResponses, UnblockData, UnblockErrors, UnblockResponses, UndoDecisionData, UndoDecisionErrors, UndoDecisionResponses, UnfollowData, UnfollowErrors, UnfollowResponses, UpdateMeData, UpdateMeErrors, UpdateMeResponses, UploadPhotoData, UploadPhotoErrors, UploadPhotoResponses, VerifyEmailData, VerifyEmailErrors, VerifyEmailResponses, VoteInDuelData, VoteInDuelErrors, VoteInDuelResponses, WithdrawDraftData, WithdrawDraftErrors, WithdrawDraftResponses, WithdrawDuelData, WithdrawDuelErrors, WithdrawDuelResponses, WritePostcardData, WritePostcardErrors, WritePostcardResponses } from './types.gen';
 
 export type Options<TData extends TDataShape = TDataShape, ThrowOnError extends boolean = boolean, TResponse = unknown> = Options2<TData, ThrowOnError, TResponse> & {
     /**
@@ -909,6 +909,210 @@ export const getGuestDinner = <ThrowOnError extends boolean = false>(options: Op
  */
 export const noteGuestProgress = <ThrowOnError extends boolean = false>(options: Options<NoteGuestProgressData, ThrowOnError>): RequestResult<NoteGuestProgressResponses, NoteGuestProgressErrors, ThrowOnError> => (options.client ?? client).post<NoteGuestProgressResponses, NoteGuestProgressErrors, ThrowOnError>({
     url: '/api/v1/dinners/guest/progress',
+    ...options,
+    headers: {
+        'Content-Type': 'application/json',
+        ...options.headers
+    }
+});
+
+/**
+ * List Capsules
+ *
+ * Return the capsules of the person. The words are there from the opening day.
+ */
+export const listCapsules = <ThrowOnError extends boolean = false>(options?: Options<ListCapsulesData, ThrowOnError>): RequestResult<ListCapsulesResponses, ListCapsulesErrors, ThrowOnError> => (options?.client ?? client).get<ListCapsulesResponses, ListCapsulesErrors, ThrowOnError>({ url: '/api/v1/me/capsules', ...options });
+
+/**
+ * Seal Capsule
+ *
+ * Close a capsule. The person sends its link themself.
+ */
+export const sealCapsule = <ThrowOnError extends boolean = false>(options: Options<SealCapsuleData, ThrowOnError>): RequestResult<SealCapsuleResponses, SealCapsuleErrors, ThrowOnError> => (options.client ?? client).post<SealCapsuleResponses, SealCapsuleErrors, ThrowOnError>({
+    url: '/api/v1/me/capsules',
+    ...options,
+    headers: {
+        'Content-Type': 'application/json',
+        ...options.headers
+    }
+});
+
+/**
+ * Hear Capsule
+ *
+ * Return the recording, from the opening day.
+ */
+export const hearCapsule = <ThrowOnError extends boolean = false>(options: Options<HearCapsuleData, ThrowOnError>): RequestResult<HearCapsuleResponses, HearCapsuleErrors, ThrowOnError> => (options.client ?? client).get<HearCapsuleResponses, HearCapsuleErrors, ThrowOnError>({ url: '/api/v1/me/capsules/{capsule_id}/voice', ...options });
+
+/**
+ * Add Voice
+ *
+ * Add a recording to a capsule that was just closed. Once.
+ */
+export const addCapsuleVoice = <ThrowOnError extends boolean = false>(options: Options<AddCapsuleVoiceData, ThrowOnError>): RequestResult<AddCapsuleVoiceResponses, AddCapsuleVoiceErrors, ThrowOnError> => (options.client ?? client).put<AddCapsuleVoiceResponses, AddCapsuleVoiceErrors, ThrowOnError>({
+    bodySerializer: null,
+    url: '/api/v1/me/capsules/{capsule_id}/voice',
+    ...options,
+    headers: {
+        'Content-Type': 'application/octet-stream',
+        ...options.headers
+    }
+});
+
+/**
+ * Renew Link
+ *
+ * Give another link. The old one stops.
+ */
+export const renewCapsuleLink = <ThrowOnError extends boolean = false>(options: Options<RenewCapsuleLinkData, ThrowOnError>): RequestResult<RenewCapsuleLinkResponses, RenewCapsuleLinkErrors, ThrowOnError> => (options.client ?? client).post<RenewCapsuleLinkResponses, RenewCapsuleLinkErrors, ThrowOnError>({ url: '/api/v1/me/capsules/{capsule_id}/link', ...options });
+
+/**
+ * Delete Capsule
+ *
+ * Forget a capsule and its voice, open or not.
+ */
+export const deleteCapsule = <ThrowOnError extends boolean = false>(options: Options<DeleteCapsuleData, ThrowOnError>): RequestResult<DeleteCapsuleResponses, DeleteCapsuleErrors, ThrowOnError> => (options.client ?? client).delete<DeleteCapsuleResponses, DeleteCapsuleErrors, ThrowOnError>({ url: '/api/v1/me/capsules/{capsule_id}', ...options });
+
+/**
+ * Read Capsule
+ *
+ * Read the capsule of the link: its day, then what it holds.
+ */
+export const readCapsule = <ThrowOnError extends boolean = false>(options: Options<ReadCapsuleData, ThrowOnError>): RequestResult<ReadCapsuleResponses, ReadCapsuleErrors, ThrowOnError> => (options.client ?? client).get<ReadCapsuleResponses, ReadCapsuleErrors, ThrowOnError>({ url: '/api/v1/capsules/held', ...options });
+
+/**
+ * Hear Held Capsule
+ *
+ * Return the recording to the holder of the link, from the opening day.
+ */
+export const hearHeldCapsule = <ThrowOnError extends boolean = false>(options: Options<HearHeldCapsuleData, ThrowOnError>): RequestResult<HearHeldCapsuleResponses, HearHeldCapsuleErrors, ThrowOnError> => (options.client ?? client).get<HearHeldCapsuleResponses, HearHeldCapsuleErrors, ThrowOnError>({ url: '/api/v1/capsules/held/voice', ...options });
+
+/**
+ * Get Ghost
+ *
+ * Return the ghost that waits for a name, and the score.
+ */
+export const getGhost = <ThrowOnError extends boolean = false>(options?: Options<GetGhostData, ThrowOnError>): RequestResult<GetGhostResponses, GetGhostErrors, ThrowOnError> => (options?.client ?? client).get<GetGhostResponses, GetGhostErrors, ThrowOnError>({ url: '/api/v1/me/ghost', ...options });
+
+/**
+ * Meet Ghost
+ *
+ * Call a ghost: a recipe that the person has not met yet.
+ */
+export const meetGhost = <ThrowOnError extends boolean = false>(options?: Options<MeetGhostData, ThrowOnError>): RequestResult<MeetGhostResponses, MeetGhostErrors, ThrowOnError> => (options?.client ?? client).post<MeetGhostResponses, MeetGhostErrors, ThrowOnError>({ url: '/api/v1/me/ghost', ...options });
+
+/**
+ * Ask Clue
+ *
+ * Show one more clue.
+ */
+export const askClue = <ThrowOnError extends boolean = false>(options?: Options<AskClueData, ThrowOnError>): RequestResult<AskClueResponses, AskClueErrors, ThrowOnError> => (options?.client ?? client).post<AskClueResponses, AskClueErrors, ThrowOnError>({ url: '/api/v1/me/ghost/clue', ...options });
+
+/**
+ * Guess Ghost
+ *
+ * Say a name.
+ */
+export const guessGhost = <ThrowOnError extends boolean = false>(options: Options<GuessGhostData, ThrowOnError>): RequestResult<GuessGhostResponses, GuessGhostErrors, ThrowOnError> => (options.client ?? client).post<GuessGhostResponses, GuessGhostErrors, ThrowOnError>({
+    url: '/api/v1/me/ghost/guess',
+    ...options,
+    headers: {
+        'Content-Type': 'application/json',
+        ...options.headers
+    }
+});
+
+/**
+ * Release Ghost
+ *
+ * Let it go. It says its name.
+ */
+export const releaseGhost = <ThrowOnError extends boolean = false>(options?: Options<ReleaseGhostData, ThrowOnError>): RequestResult<ReleaseGhostResponses, ReleaseGhostErrors, ThrowOnError> => (options?.client ?? client).post<ReleaseGhostResponses, ReleaseGhostErrors, ThrowOnError>({ url: '/api/v1/me/ghost/give-up', ...options });
+
+/**
+ * List Restaurants
+ *
+ * Return the restaurants of the person, with the bookings.
+ */
+export const listRestaurants = <ThrowOnError extends boolean = false>(options?: Options<ListRestaurantsData, ThrowOnError>): RequestResult<ListRestaurantsResponses, ListRestaurantsErrors, ThrowOnError> => (options?.client ?? client).get<ListRestaurantsResponses, ListRestaurantsErrors, ThrowOnError>({ url: '/api/v1/me/restaurants', ...options });
+
+/**
+ * Open Restaurant
+ *
+ * Open a restaurant for one evening. The person sends the link themself.
+ */
+export const openRestaurant = <ThrowOnError extends boolean = false>(options: Options<OpenRestaurantData, ThrowOnError>): RequestResult<OpenRestaurantResponses, OpenRestaurantErrors, ThrowOnError> => (options.client ?? client).post<OpenRestaurantResponses, OpenRestaurantErrors, ThrowOnError>({
+    url: '/api/v1/me/restaurants',
+    ...options,
+    headers: {
+        'Content-Type': 'application/json',
+        ...options.headers
+    }
+});
+
+/**
+ * Renew Link
+ *
+ * Give another link. The old one stops, the bookings stay.
+ */
+export const renewRestaurantLink = <ThrowOnError extends boolean = false>(options: Options<RenewRestaurantLinkData, ThrowOnError>): RequestResult<RenewRestaurantLinkResponses, RenewRestaurantLinkErrors, ThrowOnError> => (options.client ?? client).post<RenewRestaurantLinkResponses, RenewRestaurantLinkErrors, ThrowOnError>({ url: '/api/v1/me/restaurants/{supper_id}/link', ...options });
+
+/**
+ * Close Restaurant
+ *
+ * Forget a restaurant and its bookings.
+ */
+export const closeRestaurant = <ThrowOnError extends boolean = false>(options: Options<CloseRestaurantData, ThrowOnError>): RequestResult<CloseRestaurantResponses, CloseRestaurantErrors, ThrowOnError> => (options.client ?? client).delete<CloseRestaurantResponses, CloseRestaurantErrors, ThrowOnError>({ url: '/api/v1/me/restaurants/{supper_id}', ...options });
+
+/**
+ * Cancel Booking
+ *
+ * Free a table.
+ */
+export const cancelBooking = <ThrowOnError extends boolean = false>(options: Options<CancelBookingData, ThrowOnError>): RequestResult<CancelBookingResponses, CancelBookingErrors, ThrowOnError> => (options.client ?? client).delete<CancelBookingResponses, CancelBookingErrors, ThrowOnError>({ url: '/api/v1/me/restaurants/{supper_id}/bookings/{booking_id}', ...options });
+
+/**
+ * Print Menu
+ *
+ * Return the menu as a PDF.
+ */
+export const printMenu = <ThrowOnError extends boolean = false>(options: Options<PrintMenuData, ThrowOnError>): RequestResult<PrintMenuResponses, PrintMenuErrors, ThrowOnError> => (options.client ?? client).post<PrintMenuResponses, PrintMenuErrors, ThrowOnError>({
+    url: '/api/v1/me/restaurants/{supper_id}/menu',
+    ...options,
+    headers: {
+        'Content-Type': 'application/json',
+        ...options.headers
+    }
+});
+
+/**
+ * Print Bills
+ *
+ * Return one playful bill for each table.
+ */
+export const printBills = <ThrowOnError extends boolean = false>(options: Options<PrintBillsData, ThrowOnError>): RequestResult<PrintBillsResponses, PrintBillsErrors, ThrowOnError> => (options.client ?? client).post<PrintBillsResponses, PrintBillsErrors, ThrowOnError>({
+    url: '/api/v1/me/restaurants/{supper_id}/bills',
+    ...options,
+    headers: {
+        'Content-Type': 'application/json',
+        ...options.headers
+    }
+});
+
+/**
+ * Read Menu
+ *
+ * Read the menu of the link. The other guests are not named.
+ */
+export const readMenu = <ThrowOnError extends boolean = false>(options: Options<ReadMenuData, ThrowOnError>): RequestResult<ReadMenuResponses, ReadMenuErrors, ThrowOnError> => (options.client ?? client).get<ReadMenuResponses, ReadMenuErrors, ThrowOnError>({ url: '/api/v1/restaurants/held', ...options });
+
+/**
+ * Book Table
+ *
+ * Book a table without an account.
+ */
+export const bookTable = <ThrowOnError extends boolean = false>(options: Options<BookTableData, ThrowOnError>): RequestResult<BookTableResponses, BookTableErrors, ThrowOnError> => (options.client ?? client).post<BookTableResponses, BookTableErrors, ThrowOnError>({
+    url: '/api/v1/restaurants/held/bookings',
     ...options,
     headers: {
         'Content-Type': 'application/json',

@@ -4200,6 +4200,926 @@
         }
       }
     },
+    "/api/v1/me/capsules": {
+      "get": {
+        "tags": [
+          "capsules"
+        ],
+        "summary": "List Capsules",
+        "description": "Return the capsules of the person. The words are there from the opening day.",
+        "operationId": "listCapsules",
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Capsules"
+                }
+              }
+            }
+          },
+          "4XX": {
+            "description": "The request was refused",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "tags": [
+          "capsules"
+        ],
+        "summary": "Seal Capsule",
+        "description": "Close a capsule. The person sends its link themself.",
+        "operationId": "sealCapsule",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/NewCapsule"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "201": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/CapsuleSealed"
+                }
+              }
+            }
+          },
+          "4XX": {
+            "description": "The request was refused",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/me/capsules/{capsule_id}/voice": {
+      "put": {
+        "tags": [
+          "capsules"
+        ],
+        "summary": "Add Voice",
+        "description": "Add a recording to a capsule that was just closed. Once.",
+        "operationId": "addCapsuleVoice",
+        "parameters": [
+          {
+            "name": "capsule_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "uuid",
+              "title": "Capsule Id"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/CapsuleItem"
+                }
+              }
+            }
+          },
+          "4XX": {
+            "description": "The request was refused",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/octet-stream": {
+              "schema": {
+                "type": "string",
+                "format": "binary"
+              }
+            }
+          }
+        }
+      },
+      "get": {
+        "tags": [
+          "capsules"
+        ],
+        "summary": "Hear Capsule",
+        "description": "Return the recording, from the opening day.",
+        "operationId": "hearCapsule",
+        "parameters": [
+          {
+            "name": "capsule_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "uuid",
+              "title": "Capsule Id"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "audio/webm": {
+                "schema": {
+                  "type": "string",
+                  "format": "binary"
+                }
+              }
+            }
+          },
+          "4XX": {
+            "description": "The request was refused",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/me/capsules/{capsule_id}/link": {
+      "post": {
+        "tags": [
+          "capsules"
+        ],
+        "summary": "Renew Link",
+        "description": "Give another link. The old one stops.",
+        "operationId": "renewCapsuleLink",
+        "parameters": [
+          {
+            "name": "capsule_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "uuid",
+              "title": "Capsule Id"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/CapsuleSealed"
+                }
+              }
+            }
+          },
+          "4XX": {
+            "description": "The request was refused",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/me/capsules/{capsule_id}": {
+      "delete": {
+        "tags": [
+          "capsules"
+        ],
+        "summary": "Delete Capsule",
+        "description": "Forget a capsule and its voice, open or not.",
+        "operationId": "deleteCapsule",
+        "parameters": [
+          {
+            "name": "capsule_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "uuid",
+              "title": "Capsule Id"
+            }
+          }
+        ],
+        "responses": {
+          "204": {
+            "description": "Successful Response"
+          },
+          "4XX": {
+            "description": "The request was refused",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/capsules/held": {
+      "get": {
+        "tags": [
+          "capsules"
+        ],
+        "summary": "Read Capsule",
+        "description": "Read the capsule of the link: its day, then what it holds.",
+        "operationId": "readCapsule",
+        "parameters": [
+          {
+            "name": "X-Link-Secret",
+            "in": "header",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "minLength": 20,
+              "maxLength": 100,
+              "title": "X-Link-Secret"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HeldCapsule"
+                }
+              }
+            }
+          },
+          "4XX": {
+            "description": "The request was refused",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/capsules/held/voice": {
+      "get": {
+        "tags": [
+          "capsules"
+        ],
+        "summary": "Hear Held Capsule",
+        "description": "Return the recording to the holder of the link, from the opening day.",
+        "operationId": "hearHeldCapsule",
+        "parameters": [
+          {
+            "name": "X-Link-Secret",
+            "in": "header",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "minLength": 20,
+              "maxLength": 100,
+              "title": "X-Link-Secret"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "audio/webm": {
+                "schema": {
+                  "type": "string",
+                  "format": "binary"
+                }
+              }
+            }
+          },
+          "4XX": {
+            "description": "The request was refused",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/me/ghost": {
+      "get": {
+        "tags": [
+          "ghosts"
+        ],
+        "summary": "Get Ghost",
+        "description": "Return the ghost that waits for a name, and the score.",
+        "operationId": "getGhost",
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/GhostPage"
+                }
+              }
+            }
+          },
+          "4XX": {
+            "description": "The request was refused",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "tags": [
+          "ghosts"
+        ],
+        "summary": "Meet Ghost",
+        "description": "Call a ghost: a recipe that the person has not met yet.",
+        "operationId": "meetGhost",
+        "responses": {
+          "201": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/GhostView"
+                }
+              }
+            }
+          },
+          "4XX": {
+            "description": "The request was refused",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/me/ghost/clue": {
+      "post": {
+        "tags": [
+          "ghosts"
+        ],
+        "summary": "Ask Clue",
+        "description": "Show one more clue.",
+        "operationId": "askClue",
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/GhostView"
+                }
+              }
+            }
+          },
+          "4XX": {
+            "description": "The request was refused",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/me/ghost/guess": {
+      "post": {
+        "tags": [
+          "ghosts"
+        ],
+        "summary": "Guess Ghost",
+        "description": "Say a name.",
+        "operationId": "guessGhost",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/NewGuess"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/GuessAnswer"
+                }
+              }
+            }
+          },
+          "4XX": {
+            "description": "The request was refused",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/me/ghost/give-up": {
+      "post": {
+        "tags": [
+          "ghosts"
+        ],
+        "summary": "Release Ghost",
+        "description": "Let it go. It says its name.",
+        "operationId": "releaseGhost",
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/GhostView"
+                }
+              }
+            }
+          },
+          "4XX": {
+            "description": "The request was refused",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/me/restaurants": {
+      "get": {
+        "tags": [
+          "restaurants"
+        ],
+        "summary": "List Restaurants",
+        "description": "Return the restaurants of the person, with the bookings.",
+        "operationId": "listRestaurants",
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Suppers"
+                }
+              }
+            }
+          },
+          "4XX": {
+            "description": "The request was refused",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "tags": [
+          "restaurants"
+        ],
+        "summary": "Open Restaurant",
+        "description": "Open a restaurant for one evening. The person sends the link themself.",
+        "operationId": "openRestaurant",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/NewSupper"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "201": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/SupperCreated"
+                }
+              }
+            }
+          },
+          "4XX": {
+            "description": "The request was refused",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/me/restaurants/{supper_id}/link": {
+      "post": {
+        "tags": [
+          "restaurants"
+        ],
+        "summary": "Renew Link",
+        "description": "Give another link. The old one stops, the bookings stay.",
+        "operationId": "renewRestaurantLink",
+        "parameters": [
+          {
+            "name": "supper_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "uuid",
+              "title": "Supper Id"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/SupperCreated"
+                }
+              }
+            }
+          },
+          "4XX": {
+            "description": "The request was refused",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/me/restaurants/{supper_id}": {
+      "delete": {
+        "tags": [
+          "restaurants"
+        ],
+        "summary": "Close Restaurant",
+        "description": "Forget a restaurant and its bookings.",
+        "operationId": "closeRestaurant",
+        "parameters": [
+          {
+            "name": "supper_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "uuid",
+              "title": "Supper Id"
+            }
+          }
+        ],
+        "responses": {
+          "204": {
+            "description": "Successful Response"
+          },
+          "4XX": {
+            "description": "The request was refused",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/me/restaurants/{supper_id}/bookings/{booking_id}": {
+      "delete": {
+        "tags": [
+          "restaurants"
+        ],
+        "summary": "Cancel Booking",
+        "description": "Free a table.",
+        "operationId": "cancelBooking",
+        "parameters": [
+          {
+            "name": "booking_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "uuid",
+              "title": "Booking Id"
+            }
+          },
+          {
+            "name": "supper_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "uuid",
+              "title": "Supper Id"
+            }
+          }
+        ],
+        "responses": {
+          "204": {
+            "description": "Successful Response"
+          },
+          "4XX": {
+            "description": "The request was refused",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/me/restaurants/{supper_id}/menu": {
+      "post": {
+        "tags": [
+          "restaurants"
+        ],
+        "summary": "Print Menu",
+        "description": "Return the menu as a PDF.",
+        "operationId": "printMenu",
+        "parameters": [
+          {
+            "name": "supper_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "uuid",
+              "title": "Supper Id"
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/PrintOrder"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/pdf": {
+                "schema": {
+                  "type": "string",
+                  "format": "binary"
+                }
+              }
+            }
+          },
+          "4XX": {
+            "description": "The request was refused",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/me/restaurants/{supper_id}/bills": {
+      "post": {
+        "tags": [
+          "restaurants"
+        ],
+        "summary": "Print Bills",
+        "description": "Return one playful bill for each table.",
+        "operationId": "printBills",
+        "parameters": [
+          {
+            "name": "supper_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "uuid",
+              "title": "Supper Id"
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/PrintOrder"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/pdf": {
+                "schema": {
+                  "type": "string",
+                  "format": "binary"
+                }
+              }
+            }
+          },
+          "4XX": {
+            "description": "The request was refused",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/restaurants/held": {
+      "get": {
+        "tags": [
+          "restaurants"
+        ],
+        "summary": "Read Menu",
+        "description": "Read the menu of the link. The other guests are not named.",
+        "operationId": "readMenu",
+        "parameters": [
+          {
+            "name": "X-Link-Secret",
+            "in": "header",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "minLength": 20,
+              "maxLength": 100,
+              "title": "X-Link-Secret"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Menu"
+                }
+              }
+            }
+          },
+          "4XX": {
+            "description": "The request was refused",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/restaurants/held/bookings": {
+      "post": {
+        "tags": [
+          "restaurants"
+        ],
+        "summary": "Book Table",
+        "description": "Book a table without an account.",
+        "operationId": "bookTable",
+        "parameters": [
+          {
+            "name": "X-Link-Secret",
+            "in": "header",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "minLength": 20,
+              "maxLength": 100,
+              "title": "X-Link-Secret"
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/NewBooking"
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Menu"
+                }
+              }
+            }
+          },
+          "4XX": {
+            "description": "The request was refused",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
     "/api/v1/weather": {
       "get": {
         "tags": [
@@ -8142,24 +9062,140 @@
         "title": "BasketRecipe",
         "description": "A recipe, and for how many people."
       },
-      "Clue": {
+      "Booking": {
         "properties": {
-          "question": {
+          "id": {
             "type": "string",
-            "title": "Question"
+            "format": "uuid",
+            "title": "Id"
           },
-          "answer": {
+          "name": {
             "type": "string",
-            "title": "Answer"
+            "title": "Name"
+          },
+          "guests": {
+            "type": "integer",
+            "title": "Guests"
+          },
+          "avoids": {
+            "type": "string",
+            "title": "Avoids"
           }
         },
         "type": "object",
         "required": [
-          "question",
-          "answer"
+          "id",
+          "name",
+          "guests",
+          "avoids"
         ],
-        "title": "Clue",
-        "description": "A question that was answered."
+        "title": "Booking",
+        "description": "A table, for the host."
+      },
+      "CapsuleItem": {
+        "properties": {
+          "to": {
+            "type": "string",
+            "title": "To"
+          },
+          "sender": {
+            "type": "string",
+            "title": "Sender"
+          },
+          "opens_on": {
+            "type": "string",
+            "format": "date",
+            "title": "Opens On"
+          },
+          "sealed_at": {
+            "type": "string",
+            "format": "date-time",
+            "title": "Sealed At"
+          },
+          "open": {
+            "type": "boolean",
+            "title": "Open"
+          },
+          "has_voice": {
+            "type": "boolean",
+            "title": "Has Voice"
+          },
+          "words": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Words"
+          },
+          "recipe": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/RecipeSummary"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "id": {
+            "type": "string",
+            "format": "uuid",
+            "title": "Id"
+          }
+        },
+        "type": "object",
+        "required": [
+          "to",
+          "sender",
+          "opens_on",
+          "sealed_at",
+          "open",
+          "has_voice",
+          "words",
+          "recipe",
+          "id"
+        ],
+        "title": "CapsuleItem",
+        "description": "A capsule in the list of its author. They wait for the day too."
+      },
+      "CapsuleSealed": {
+        "properties": {
+          "capsule": {
+            "$ref": "#/components/schemas/CapsuleItem"
+          },
+          "secret": {
+            "type": "string",
+            "title": "Secret"
+          }
+        },
+        "type": "object",
+        "required": [
+          "capsule",
+          "secret"
+        ],
+        "title": "CapsuleSealed",
+        "description": "The capsule, and the secret of its link. It is shown once."
+      },
+      "Capsules": {
+        "properties": {
+          "items": {
+            "items": {
+              "$ref": "#/components/schemas/CapsuleItem"
+            },
+            "type": "array",
+            "title": "Items"
+          }
+        },
+        "type": "object",
+        "required": [
+          "items"
+        ],
+        "title": "Capsules",
+        "description": "The next one to open first."
       },
       "CollectionChoice": {
         "properties": {
@@ -9926,6 +10962,98 @@
         "title": "FoundFood",
         "description": "What a model believes it saw."
       },
+      "GhostPage": {
+        "properties": {
+          "ghost": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/GhostView"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "found": {
+            "type": "integer",
+            "title": "Found"
+          },
+          "escaped": {
+            "type": "integer",
+            "title": "Escaped"
+          }
+        },
+        "type": "object",
+        "required": [
+          "ghost",
+          "found",
+          "escaped"
+        ],
+        "title": "GhostPage",
+        "description": "The open ghost, and how many were named."
+      },
+      "GhostView": {
+        "properties": {
+          "id": {
+            "type": "string",
+            "format": "uuid",
+            "title": "Id"
+          },
+          "status": {
+            "type": "string",
+            "enum": [
+              "open",
+              "found",
+              "escaped"
+            ],
+            "title": "Status"
+          },
+          "contains": {
+            "items": {
+              "$ref": "#/components/schemas/FoodGroup"
+            },
+            "type": "array",
+            "title": "Contains"
+          },
+          "clues": {
+            "items": {
+              "$ref": "#/components/schemas/app__modules__ghosts__schemas__Clue"
+            },
+            "type": "array",
+            "title": "Clues"
+          },
+          "clues_left": {
+            "type": "integer",
+            "title": "Clues Left"
+          },
+          "guesses": {
+            "type": "integer",
+            "title": "Guesses"
+          },
+          "recipe": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/RecipeSummary"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          }
+        },
+        "type": "object",
+        "required": [
+          "id",
+          "status",
+          "contains",
+          "clues",
+          "clues_left",
+          "guesses",
+          "recipe"
+        ],
+        "title": "GhostView",
+        "description": "A ghost, as far as it has shown itself."
+      },
       "Guess": {
         "properties": {
           "name": {
@@ -9977,6 +11105,29 @@
         ],
         "title": "Guess",
         "description": "A dish that it may be. An AI proposes it: nothing proves it."
+      },
+      "GuessAnswer": {
+        "properties": {
+          "answer": {
+            "type": "string",
+            "enum": [
+              "found",
+              "close",
+              "no"
+            ],
+            "title": "Answer"
+          },
+          "ghost": {
+            "$ref": "#/components/schemas/GhostView"
+          }
+        },
+        "type": "object",
+        "required": [
+          "answer",
+          "ghost"
+        ],
+        "title": "GuessAnswer",
+        "description": "Whether the name is right."
       },
       "Guest": {
         "properties": {
@@ -10065,6 +11216,70 @@
         "type": "object",
         "title": "Health",
         "description": "The process is alive."
+      },
+      "HeldCapsule": {
+        "properties": {
+          "to": {
+            "type": "string",
+            "title": "To"
+          },
+          "sender": {
+            "type": "string",
+            "title": "Sender"
+          },
+          "opens_on": {
+            "type": "string",
+            "format": "date",
+            "title": "Opens On"
+          },
+          "sealed_at": {
+            "type": "string",
+            "format": "date-time",
+            "title": "Sealed At"
+          },
+          "open": {
+            "type": "boolean",
+            "title": "Open"
+          },
+          "has_voice": {
+            "type": "boolean",
+            "title": "Has Voice"
+          },
+          "words": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Words"
+          },
+          "recipe": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/RecipeSummary"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          }
+        },
+        "type": "object",
+        "required": [
+          "to",
+          "sender",
+          "opens_on",
+          "sealed_at",
+          "open",
+          "has_voice",
+          "words",
+          "recipe"
+        ],
+        "title": "HeldCapsule",
+        "description": "A capsule. Before its day, the server gives neither the words nor the dish."
       },
       "HiddenList": {
         "properties": {
@@ -10849,7 +12064,9 @@
           "returned",
           "moderation",
           "dinner",
-          "postcard"
+          "postcard",
+          "booking",
+          "capsule"
         ],
         "title": "Kind",
         "description": "What happened."
@@ -11388,7 +12605,7 @@
           },
           "clues": {
             "items": {
-              "$ref": "#/components/schemas/Clue"
+              "$ref": "#/components/schemas/app__api__v1__memories__Clue"
             },
             "type": "array",
             "title": "Clues"
@@ -11416,6 +12633,101 @@
         ],
         "title": "MemoryRound",
         "description": "One round of the search. Ask again until `status` is final."
+      },
+      "Menu": {
+        "properties": {
+          "name": {
+            "type": "string",
+            "title": "Name"
+          },
+          "host": {
+            "type": "string",
+            "title": "Host"
+          },
+          "opens_at": {
+            "type": "string",
+            "format": "date-time",
+            "title": "Opens At"
+          },
+          "coin": {
+            "type": "string",
+            "enum": [
+              "smiles",
+              "songs",
+              "hugs",
+              "stories"
+            ],
+            "title": "Coin"
+          },
+          "dishes": {
+            "items": {
+              "$ref": "#/components/schemas/MenuLine"
+            },
+            "type": "array",
+            "title": "Dishes"
+          },
+          "seats_left": {
+            "type": "integer",
+            "title": "Seats Left"
+          },
+          "can_book": {
+            "type": "boolean",
+            "title": "Can Book"
+          }
+        },
+        "type": "object",
+        "required": [
+          "name",
+          "host",
+          "opens_at",
+          "coin",
+          "dishes",
+          "seats_left",
+          "can_book"
+        ],
+        "title": "Menu",
+        "description": "What the holder of the link reads."
+      },
+      "MenuDish": {
+        "properties": {
+          "slug": {
+            "type": "string",
+            "maxLength": 200,
+            "title": "Slug"
+          },
+          "price": {
+            "type": "integer",
+            "maximum": 99.0,
+            "minimum": 0.0,
+            "title": "Price"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "slug",
+          "price"
+        ],
+        "title": "MenuDish",
+        "description": "A dish and its price in play money."
+      },
+      "MenuLine": {
+        "properties": {
+          "recipe": {
+            "$ref": "#/components/schemas/RecipeSummary"
+          },
+          "price": {
+            "type": "integer",
+            "title": "Price"
+          }
+        },
+        "type": "object",
+        "required": [
+          "recipe",
+          "price"
+        ],
+        "title": "MenuLine",
+        "description": "A dish of the menu that is still public."
       },
       "MessageItem": {
         "properties": {
@@ -11592,6 +12904,82 @@
         "title": "Move",
         "description": "Later, or earlier with a negative number."
       },
+      "NewBooking": {
+        "properties": {
+          "name": {
+            "type": "string",
+            "maxLength": 40,
+            "minLength": 1,
+            "pattern": "^[^\\x00-\\x1f]*$",
+            "title": "Name"
+          },
+          "guests": {
+            "type": "integer",
+            "maximum": 8.0,
+            "minimum": 1.0,
+            "title": "Guests"
+          },
+          "avoids": {
+            "type": "string",
+            "maxLength": 200,
+            "pattern": "^[^\\x00-\\x1f]*$",
+            "title": "Avoids",
+            "default": ""
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "name",
+          "guests"
+        ],
+        "title": "NewBooking",
+        "description": "A table, without an account."
+      },
+      "NewCapsule": {
+        "properties": {
+          "to": {
+            "type": "string",
+            "maxLength": 40,
+            "minLength": 1,
+            "pattern": "^[^\\x00-\\x1f]*$",
+            "title": "To"
+          },
+          "words": {
+            "type": "string",
+            "maxLength": 4000,
+            "minLength": 1,
+            "pattern": "^[^\\x00]*$",
+            "title": "Words"
+          },
+          "opens_on": {
+            "type": "string",
+            "format": "date",
+            "title": "Opens On"
+          },
+          "slug": {
+            "anyOf": [
+              {
+                "type": "string",
+                "maxLength": 200
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Slug"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "to",
+          "words",
+          "opens_on"
+        ],
+        "title": "NewCapsule",
+        "description": "What the person closes in the jar."
+      },
       "NewCookedMeal": {
         "properties": {
           "slug": {
@@ -11708,6 +13096,24 @@
         ],
         "title": "NewDuel",
         "description": "Two public recipes, and the last day of the vote."
+      },
+      "NewGuess": {
+        "properties": {
+          "title": {
+            "type": "string",
+            "maxLength": 120,
+            "minLength": 1,
+            "pattern": "^[^\\x00-\\x1f]*$",
+            "title": "Title"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "title"
+        ],
+        "title": "NewGuess",
+        "description": "The name that the person thinks of."
       },
       "NewInvitation": {
         "properties": {
@@ -12028,6 +13434,58 @@
         ],
         "title": "NewReport",
         "description": "What to look at. The name is an address: a recipe or a person; else an identifier."
+      },
+      "NewSupper": {
+        "properties": {
+          "name": {
+            "type": "string",
+            "maxLength": 40,
+            "minLength": 1,
+            "pattern": "^[^\\x00-\\x1f]*$",
+            "title": "Name"
+          },
+          "opens_at": {
+            "type": "string",
+            "format": "date-time",
+            "title": "Opens At"
+          },
+          "seats": {
+            "type": "integer",
+            "maximum": 30.0,
+            "minimum": 1.0,
+            "title": "Seats"
+          },
+          "coin": {
+            "type": "string",
+            "enum": [
+              "smiles",
+              "songs",
+              "hugs",
+              "stories"
+            ],
+            "title": "Coin",
+            "default": "smiles"
+          },
+          "dishes": {
+            "items": {
+              "$ref": "#/components/schemas/MenuDish"
+            },
+            "type": "array",
+            "maxItems": 8,
+            "minItems": 1,
+            "title": "Dishes"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "name",
+          "opens_at",
+          "seats",
+          "dishes"
+        ],
+        "title": "NewSupper",
+        "description": "A restaurant that opens for one evening."
       },
       "NewToken": {
         "properties": {
@@ -13145,6 +14603,29 @@
         "type": "object",
         "title": "PreferencesChange",
         "description": "The fields to change. Those left out stay as they are."
+      },
+      "PrintOrder": {
+        "properties": {
+          "language": {
+            "type": "string",
+            "enum": [
+              "en",
+              "fr"
+            ],
+            "title": "Language",
+            "default": "en"
+          },
+          "timezone": {
+            "type": "string",
+            "maxLength": 64,
+            "title": "Timezone",
+            "default": "UTC"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "title": "PrintOrder",
+        "description": "The language of the page."
       },
       "PrintedNotebook": {
         "properties": {
@@ -15001,6 +16482,114 @@
         "title": "Suggestions",
         "description": "Recipes to discover. Not personal: only the newest."
       },
+      "SupperCreated": {
+        "properties": {
+          "supper": {
+            "$ref": "#/components/schemas/SupperItem"
+          },
+          "secret": {
+            "type": "string",
+            "title": "Secret"
+          }
+        },
+        "type": "object",
+        "required": [
+          "supper",
+          "secret"
+        ],
+        "title": "SupperCreated",
+        "description": "The restaurant, and the secret of its link. It is shown once."
+      },
+      "SupperItem": {
+        "properties": {
+          "name": {
+            "type": "string",
+            "title": "Name"
+          },
+          "host": {
+            "type": "string",
+            "title": "Host"
+          },
+          "opens_at": {
+            "type": "string",
+            "format": "date-time",
+            "title": "Opens At"
+          },
+          "coin": {
+            "type": "string",
+            "enum": [
+              "smiles",
+              "songs",
+              "hugs",
+              "stories"
+            ],
+            "title": "Coin"
+          },
+          "dishes": {
+            "items": {
+              "$ref": "#/components/schemas/MenuLine"
+            },
+            "type": "array",
+            "title": "Dishes"
+          },
+          "seats_left": {
+            "type": "integer",
+            "title": "Seats Left"
+          },
+          "can_book": {
+            "type": "boolean",
+            "title": "Can Book"
+          },
+          "id": {
+            "type": "string",
+            "format": "uuid",
+            "title": "Id"
+          },
+          "seats": {
+            "type": "integer",
+            "title": "Seats"
+          },
+          "bookings": {
+            "items": {
+              "$ref": "#/components/schemas/Booking"
+            },
+            "type": "array",
+            "title": "Bookings"
+          }
+        },
+        "type": "object",
+        "required": [
+          "name",
+          "host",
+          "opens_at",
+          "coin",
+          "dishes",
+          "seats_left",
+          "can_book",
+          "id",
+          "seats",
+          "bookings"
+        ],
+        "title": "SupperItem",
+        "description": "A restaurant in the list of its host."
+      },
+      "Suppers": {
+        "properties": {
+          "items": {
+            "items": {
+              "$ref": "#/components/schemas/SupperItem"
+            },
+            "type": "array",
+            "title": "Items"
+          }
+        },
+        "type": "object",
+        "required": [
+          "items"
+        ],
+        "title": "Suppers",
+        "description": "The restaurants of a person, the latest evening first."
+      },
       "Table": {
         "properties": {
           "guests": {
@@ -15897,6 +17486,49 @@
         ],
         "title": "SuggestedRecipe",
         "description": "A recipe of the atlas. `why` is empty when no model wrote it."
+      },
+      "app__api__v1__memories__Clue": {
+        "properties": {
+          "question": {
+            "type": "string",
+            "title": "Question"
+          },
+          "answer": {
+            "type": "string",
+            "title": "Answer"
+          }
+        },
+        "type": "object",
+        "required": [
+          "question",
+          "answer"
+        ],
+        "title": "Clue",
+        "description": "A question that was answered."
+      },
+      "app__modules__ghosts__schemas__Clue": {
+        "properties": {
+          "kind": {
+            "type": "string",
+            "enum": [
+              "ingredient",
+              "country",
+              "step"
+            ],
+            "title": "Kind"
+          },
+          "text": {
+            "type": "string",
+            "title": "Text"
+          }
+        },
+        "type": "object",
+        "required": [
+          "kind",
+          "text"
+        ],
+        "title": "Clue",
+        "description": "One thing that the ghost says. Words of its name are replaced by \"…\"."
       },
       "app__modules__suggestions__service__SuggestedRecipe": {
         "properties": {

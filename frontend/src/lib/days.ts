@@ -42,6 +42,11 @@ export function formatDay(day: string): string {
   return new Intl.DateTimeFormat(language, { day: 'numeric', month: 'long' }).format(toDate(day));
 }
 
+/** Write a day that can be years away. */
+export function formatLongDay(day: string): string {
+  return new Intl.DateTimeFormat(language, { dateStyle: 'long' }).format(toDate(day));
+}
+
 export function formatWeekday(day: string): string {
   return new Intl.DateTimeFormat(language, { weekday: 'long' }).format(toDate(day));
 }

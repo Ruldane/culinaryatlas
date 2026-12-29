@@ -145,4 +145,23 @@ export const help: Record<keyof typeof en, string> = {
   'help.weather.asks': 'Choisissez le ciel, la température et le mois.',
   'help.weather.gives':
     'Des plats qui réchauffent s’il fait froid, plus légers s’il fait chaud. Le site ne demande pas où vous êtes.',
+
+  'help.suppers.does': 'Il transforme un dîner chez vous en restaurant d’un soir.',
+  'help.suppers.asks':
+    'Donnez-lui un nom, écrivez une carte, choisissez la monnaie de la soirée (sourires, chansons, câlins). Puis envoyez le lien : vos amis réservent, sans compte.',
+  'help.suppers.gives':
+    'Les réservations avec ce que chacun évite, une carte à imprimer, et une addition pour rire par table. Personne ne paie rien.',
+
+  'help.ghosts.does': 'Elle cache le nom d’une recette, et vous le trouvez.',
+  'help.ghosts.asks':
+    'Appelez un fantôme. Il dit d’abord quels allergènes il contient, puis donne des indices : ingrédients, pays, étapes. Dites un nom quand vous pensez savoir.',
+  'help.ghosts.gives':
+    'La recette, dès que vous la nommez ou abandonnez. Vos goûts sont respectés, et une recette ne revient jamais.',
+
+  'help.capsules.does':
+    'Elle garde des mots, une voix et un plat pour quelqu’un, jusqu’au jour que vous choisissez.',
+  'help.capsules.asks':
+    'Écrivez un prénom, vos mots et un jour, jusqu’à 30 ans plus tard. Enregistrez votre voix si vous voulez. Puis fermez le bocal.',
+  'help.capsules.gives':
+    'Un lien à donner. Avant le jour, il compte seulement les jours : vous non plus ne pouvez pas lire la capsule. Vous pouvez la supprimer à tout moment. Elle vit aussi longtemps que ce site et votre compte.',
 };

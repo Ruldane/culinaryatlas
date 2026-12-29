@@ -56,6 +56,9 @@ Priority: P0 = core launch foundation; P1 = community and household expansion; P
 | F41 | P2 | Around the world in 80 dinners | A road from country to country, a map that fills, and a notebook to print. |
 | F42 | P2 | The duel of the grandmothers | Two versions of one dish face to face; those who cooked both vote. |
 | F43 | P2 | The weather on the plate | What people cook in the countries where this month usually looks like your sky. |
+| F44 | P2 | A restaurant for one evening | A menu with play money, bookings by a private link, a menu and bills to print. |
+| F45 | P2 | The ghost recipe | A recipe without its name: clues one by one, then a guess. |
+| F46 | P2 | The capsule | Words, a voice and a dish, closed until a day. |
 
 The owner asked for F27 to F36 on 2026-12-29, together with three things that belong to no single feature: a basket that turns recipes into a shopping list on paper (PDF), classics of nearly every country, and a site that feels alive. F37 to F46, the ten little wonders, were asked the same day, each one also in the MCP server.
 

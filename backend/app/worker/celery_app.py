@@ -5,7 +5,14 @@ from collections.abc import Callable
 from celery import Celery
 
 from app.core.config import Settings
-from app.worker.tasks import DISPATCH_OUTBOX, FORGET, PURGE_ACCOUNTS, PURGE_MEDIA, register_tasks
+from app.worker.tasks import (
+    ANNOUNCE,
+    DISPATCH_OUTBOX,
+    FORGET,
+    PURGE_ACCOUNTS,
+    PURGE_MEDIA,
+    register_tasks,
+)
 
 SOFT_LIMIT_SECONDS = 270
 HARD_LIMIT_SECONDS = 300
@@ -37,6 +44,7 @@ def create_celery(settings: Settings) -> Celery:
             "accounts": {"task": PURGE_ACCOUNTS, "schedule": 3600, "options": {"expires": 3600}},
             "media": {"task": PURGE_MEDIA, "schedule": 3600, "options": {"expires": 3600}},
             "forget": {"task": FORGET, "schedule": 3600, "options": {"expires": 3600}},
+            "capsules": {"task": ANNOUNCE, "schedule": 3600, "options": {"expires": 3600}},
         },
     )
     register_tasks(celery, settings)

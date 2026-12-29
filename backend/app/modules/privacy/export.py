@@ -10,10 +10,12 @@ from app.ai.kitchen.models import KitchenRequest
 from app.ai.orchestration.models import AiRun, AssistantThread
 from app.ai.photos.models import PantryPhoto
 from app.modules.accounts.models import ApiToken, Profile, User, UserSession
+from app.modules.capsules.models import Capsule
 from app.modules.catalog.models import Recipe, RecipeIngredient, RecipeStep, RecipeVersion
 from app.modules.community.models import Block, Comment, CommunitySettings, Follow, Reaction
 from app.modules.dinners.models import Dinner
 from app.modules.duels.models import Duel, DuelVote
+from app.modules.ghosts.models import Ghost
 from app.modules.household.models import PantryItem, UserPreferences
 from app.modules.journal.models import CookedMeal
 from app.modules.journeys.models import Journey
@@ -25,6 +27,7 @@ from app.modules.notifications.models import MutedKinds, Notification
 from app.modules.planning.models import MealPlanEntry, ShoppingItem, ShoppingList
 from app.modules.postcards.models import Postcard
 from app.modules.studio.models import RecipeDraft
+from app.modules.suppers.models import Supper, SupperBooking, SupperDish
 
 Rows = list[dict[str, Any]]
 # A question that returns any number of columns.
@@ -80,6 +83,7 @@ def _recipes(user_id: UUID) -> dict[str, Query]:
 
 def _kitchen(user_id: UUID) -> dict[str, Query]:
     lists = select(ShoppingList.id).where(ShoppingList.user_id == user_id)
+    suppers = select(Supper.id).where(Supper.user_id == user_id)
     collections = select(Collection.id).where(Collection.user_id == user_id)
     return {
         "favorites": select(Recipe.slug, Favorite.created_at)
@@ -116,6 +120,24 @@ def _kitchen(user_id: UUID) -> dict[str, Query]:
             Duel.user_id == user_id
         ),
         "duel_votes": _all_of(DuelVote, DuelVote.user_id == user_id),
+        "ghost_recipes": select(
+            Recipe.slug, Ghost.status, Ghost.revealed, Ghost.guesses, Ghost.created_at
+        )
+        .join(Recipe, Recipe.id == Ghost.recipe_id)
+        .where(Ghost.user_id == user_id),
+        # Everything, even before the day: the law gives this copy, and the game stops there.
+        "capsules": select(
+            Capsule.recipient,
+            Capsule.words,
+            Capsule.voice_type,
+            Capsule.opens_on,
+            Capsule.created_at,
+        ).where(Capsule.user_id == user_id),
+        "restaurants": select(
+            Supper.id, Supper.name, Supper.opens_at, Supper.seats, Supper.coin, Supper.created_at
+        ).where(Supper.user_id == user_id),
+        "restaurant_dishes": _all_of(SupperDish, SupperDish.supper_id.in_(suppers)),
+        "restaurant_bookings": _all_of(SupperBooking, SupperBooking.supper_id.in_(suppers)),
         "shopping_lists": _all_of(ShoppingList, ShoppingList.user_id == user_id),
         "shopping_items": _all_of(ShoppingItem, ShoppingItem.list_id.in_(lists)),
         "kitchen_requests": _all_of(KitchenRequest, KitchenRequest.user_id == user_id),
