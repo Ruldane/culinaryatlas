@@ -75,17 +75,19 @@ What was written after the backup is lost: up to 24 hours with one backup each n
 
 ## A new version
 
-1. Run `python scripts/check.py` and `python scripts/rehearse_production.py` on that version.
+1. On that version, run `check.py`, `check_browsers.py`, `check_security.py` and `rehearse_production.py`, all in `scripts/`.
 2. On the server: `backup.py create`, take the new version, change `SITE_VERSION`, and run the start command again. The migrations run once, before the new API. The site is away for some seconds.
 3. Look at `/admin/status` and open a recipe.
 
 To go back: take the previous version and the previous `SITE_VERSION`, then start again. That is enough when the release has no new file in `backend/alembic/versions`. Otherwise restore the backup of step 2. Migrations are not undone on a live site: a correction is a new migration.
 
+Once a month, even without a new version, run the same command with `build --pull --no-cache` instead of `up -d --build --wait`, then the start command. The images then receive the corrections of their systems.
+
 ## When something goes wrong
 
 | Sign | First thing to do |
 |---|---|
-| The site does not answer | `docker compose ... ps`, then `logs --tail 100` of the part that is not healthy |
+| The site does not answer | `docker compose ... ps`, then `logs --tail 100` of the part that is not healthy. The worker is unhealthy about two minutes after it loses the queue |
 | `work_late`, `work_failed` | `logs worker`; the mail server is the usual reason |
 | `ai_failing`, `ai_budget_spent` | the assistant searches without the model meanwhile; check the key and the budget |
 | `vectors_missing` | `logs embeddings`, then `reindex` |

@@ -122,9 +122,9 @@ services:
       redis: { condition: service_healthy }
       mail: { condition: service_healthy }
     healthcheck:
-      test: [CMD-SHELL, "celery -A app.worker.main inspect ping --destination celery@$$HOSTNAME --timeout 5"]
+      test: [CMD-SHELL, "find /tmp/worker-alive -newermt '-20 seconds' | grep -q ."]
       interval: 5s
-      timeout: 12s
+      timeout: 3s
       retries: 10
       start_interval: 2s
       start_period: 20s
@@ -139,9 +139,11 @@ services:
       redis: { condition: service_healthy }
     healthcheck:
       test: [CMD, python, -c, "import urllib.request as r; r.urlopen('http://127.0.0.1:8000/ready', timeout=5)"]
-      interval: 1s
+      interval: 15s
       timeout: 5s
-      retries: 30
+      retries: 4
+      start_period: 30s
+      start_interval: 1s
 
   web:
     profiles: [e2e]

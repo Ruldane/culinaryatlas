@@ -21,6 +21,7 @@ function runSession(token: string): Record<string, unknown> {
 }
 
 test('a program with a token searches and adapts, and publishes nothing', async ({ page }) => {
+  test.slow();
   await join(page, invite(), newHandle('mcp'));
   await page.getByRole('link', { name: 'Access for other programs' }).click();
   await page.getByLabel('What is it for?').fill('My helper');

@@ -2,9 +2,9 @@
 
 from typing import Annotated
 
-from fastapi import APIRouter, Depends, Query
+from fastapi import APIRouter, Depends, Query, Request
 
-from app.api.v1.dependencies import Db
+from app.api.v1.dependencies import Db, Limiter, client_address
 from app.api.v1.token_access import read_recipes
 from app.modules.catalog import atlas, reading
 from app.modules.catalog.models import TermKind
@@ -23,8 +23,12 @@ router = APIRouter(tags=["catalog"], dependencies=[Depends(read_recipes)])
 
 
 @router.get("/recipes", operation_id="listRecipes")
-def list_recipes(filters: Annotated[RecipeFilters, Query()], db: Db) -> RecipeList:
+def list_recipes(
+    filters: Annotated[RecipeFilters, Query()], request: Request, db: Db, limiter: Limiter
+) -> RecipeList:
     """Search the published recipes. Without words, the newest come first."""
+    if filters.query:
+        limiter.hit("search", client_address(request), limit=240, seconds=60)
     return search_recipes(db, filters)
 
 

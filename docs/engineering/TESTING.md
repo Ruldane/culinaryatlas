@@ -59,6 +59,16 @@ U = unit; I = integration/API; C = frontend component; E = Playwright end-to-end
 | Tool list, results, failures, stdio transport | mcp/tests |
 | File-size gate | scripts/tests |
 
+## Release coverage
+
+| Behavior | Check |
+|---|---|
+| The browser journeys in Firefox, Safari's engine and an iPhone | `python scripts/check_browsers.py`: the browsers run in the container of Playwright, because Safari's engine does not start on every computer |
+| Production: HTTPS, second factor, backup, destruction, restore, deleted accounts | `python scripts/rehearse_production.py` |
+| Many recipes and many readers | [PERFORMANCE](PERFORMANCE.md) |
+| Forgotten secrets, known flaws in the images | `python scripts/check_security.py` |
+| Real answers of the model | `evaluate-assistant` and `evaluate-photos`, with the owner's key |
+
 ## Playwright implementation
 
 - Tests grouped by domain: auth, atlas, recipes, assistant, studio, community, messaging, household, administration.
@@ -66,7 +76,7 @@ U = unit; I = integration/API; C = frontend component; E = Playwright end-to-end
 - Real API, DB, Redis and object storage in isolated Compose test stack; fake AI provider for deterministic responses.
 - Use test data factories, fixtures, role-specific storage state (or isolated browser contexts) and accessible locators.
 - Avoid arbitrary sleeps; assert visible state and network/DOM conditions. Use trace, screenshot and video on failure.
-- Run Chromium PR smoke/full critical suite; Firefox and WebKit scheduled or release checks. Mobile project with representative viewport.
+- Chromium, desktop and mobile, runs in `check.py`. Firefox and WebKit run before a release. A journey must not depend on the first recipe of a list: other journeys publish and remove recipes.
 - Cover two browser contexts for messaging/following and authorization, negative cases including direct URL/API checks.
 - Verify network errors, retry, loading, empty results, keyboard navigation and no layout overflow.
 - Use axe on representative core screens; separately inspect motion and screenshot regressions.

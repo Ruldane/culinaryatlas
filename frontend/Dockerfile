@@ -17,7 +17,13 @@ COPY --chown=node:node . .
 RUN npm run build
 
 # Static files behind nginx, which also forwards the API paths: one origin for the browser.
-FROM nginxinc/nginx-unprivileged:1.29-alpine AS production
+# The official image, because the one without root waits for weeks after a security release.
+FROM nginx:1.30.9-alpine AS production
+# Corrections of Alpine published after the image, then what a start without root needs.
+RUN apk upgrade --no-cache \
+    && sed -i -e '/^user /d' -e 's#^pid .*#pid /tmp/nginx.pid;#' /etc/nginx/nginx.conf \
+    && chown -R nginx /etc/nginx/conf.d /var/cache/nginx
+USER nginx
 COPY nginx/default.conf.template /etc/nginx/templates/default.conf.template
 COPY nginx/security-headers.conf /etc/nginx/snippets/security-headers.conf
 COPY --from=build /srv/frontend/dist /usr/share/nginx/html

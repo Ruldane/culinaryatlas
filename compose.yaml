@@ -116,9 +116,11 @@ services:
       redis: { condition: service_healthy }
     healthcheck:
       test: [CMD, python, -c, "import urllib.request as r; r.urlopen('http://127.0.0.1:8000/ready', timeout=5)"]
-      interval: 5s
+      interval: 15s
       timeout: 8s
-      retries: 12
+      retries: 4
+      start_period: 60s
+      start_interval: 1s
     restart: unless-stopped
     develop:
       watch:
@@ -130,9 +132,9 @@ services:
     command: [celery, -A, app.worker.main, worker, --concurrency, "4", --beat, --schedule, /tmp/beat]
     depends_on: *backend-dependencies
     healthcheck:
-      test: [CMD-SHELL, "celery -A app.worker.main inspect ping --destination celery@$$HOSTNAME --timeout 5"]
+      test: [CMD-SHELL, "find /tmp/worker-alive -newermt '-20 seconds' | grep -q ."]
       interval: 15s
-      timeout: 12s
+      timeout: 3s
       retries: 5
       start_period: 20s
       start_interval: 3s

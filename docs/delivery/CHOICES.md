@@ -130,3 +130,7 @@ How it works, its safety rules and its settings are in [ASSISTANT](../ai/ASSISTA
 - Production is one server with Docker Compose, not a cluster: the site is small, and one person can operate it. A new version stops it for some seconds.
 - Caddy is the door, because it renews certificates by itself. nginx keeps serving the pages, as in development.
 - One backup each night, kept 30 days. Losing a day of writing is accepted.
+- One address can search 240 times a minute and ask what to cook 60 times. People who share an address, in a school for example, share the limit. A guess to adjust.
+- Caddy is compiled here for as long as its image waits for security corrections, and the site is served by the official nginx image.
+- The search by meaning reads every vector, without an approximate index: exact, and fast enough for this catalog.
+- The rules page links to the licenses of the fonts and the programs.

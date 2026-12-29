@@ -44,7 +44,7 @@ Every send checks again that the follower still follows, that the recipient stil
 | ingredients | slug, common name; allergens are read from `app/modules/catalog/foods.txt` |
 | recipe_ingredients | version_id, position, section, ingredient_id, quantity and quantity_max (decimals), unit, name, note, text; without a quantity only the text is shown |
 | recipe_steps | version_id, position, instruction, duration_seconds |
-| recipe_search | recipe_id, document (weighted words without accents), names (for close spellings), foods, words and groups (what the ingredient lines hold); written in the transaction that publishes, rebuilt by `python -m app.manage reindex` |
+| recipe_search | recipe_id, document (weighted words without accents), names (for close spellings, with a trigram index), foods, words and groups (what the ingredient lines hold); written in the transaction that publishes, rebuilt by `python -m app.manage reindex` |
 | recipe_countries, recipe_terms | version links; the countries keep their order |
 | recipe_equipment | version_id, appliance/equipment reference; comes with F12 |
 | media_assets | owner_id, folder (random), status, width, height |

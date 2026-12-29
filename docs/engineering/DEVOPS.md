@@ -56,9 +56,24 @@ Ensure the first-start ordering works with migrations and healthchecks; if migra
 6. Build Docker images and frontend.
 7. Boot seeded stack, run Playwright; retain traces/screenshots/reports on failure.
 8. Scan known dependency vulnerabilities, secrets and container images; handle findings explicitly.
-9. On release, run full browser matrix, AI quality evaluation and accessibility/security checks.
+9. On release, start the workflow `release.yml` by hand: every browser, and the rehearsal of production. The AI evaluation needs the key, so the owner runs it.
 
 Use separate CI jobs with caches where helpful, explicit timeouts and job logs. Fake AI is default for CI. Real-provider runs require explicitly scoped secrets, budgets and controlled input.
+
+## Known flaws
+
+`python scripts/check_security.py` reads every commit for secrets, builds the four production images from fresh bases, and fails when a serious flaw has a correction that we did not take. A flaw without a correction is counted, not hidden. `ACCEPTED` in the script takes an exception with its reason; it is empty.
+
+- The images take the corrections of Alpine at build time. The site is served by the official nginx image, because the one without root waits for weeks after a security release.
+- Caddy is compiled in `deploy/Dockerfile` with the corrected Go and libraries. Go back to the plain image when the script accepts it.
+- `.gitleaksignore` names one invented key of a test.
+
+On 2026-12-29: no secret, and nothing late in the images. Without a correction yet:
+
+- Pillow 13.0.0, GHSA-rr9w-vmjp-9cg9, moderate: a division in `ImageMath` can crash the program. The site never calls it, and refuses the TIFF files that it needs. The CI ignores this one by name.
+- The two Python images count 2 critical and 65 high flaws in Debian packages. The two critical ones are in Perl (CVE-2026-151128 and CVE-2026-151129), which comes with Debian and which the site never runs. The high ones were counted, not studied one by one.
+
+ PostgreSQL, Redis, SeaweedFS and the embedding model are not scanned: they are not published, and we do not build them.
 
 ## Observability and operations
 

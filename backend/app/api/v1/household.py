@@ -2,10 +2,10 @@
 
 from typing import Annotated
 
-from fastapi import APIRouter, Query
+from fastapi import APIRouter, Query, Request
 from pydantic import BaseModel, Field
 
-from app.api.v1.dependencies import CurrentUser, Db
+from app.api.v1.dependencies import CurrentUser, Db, Limiter, client_address
 from app.api.v1.token_access import RecipeReader
 from app.modules.catalog.foods import FoodGroup, read_foods
 from app.modules.catalog.matching import LeftOut, Match, find_matches
@@ -48,9 +48,14 @@ def patch_preferences(body: PreferencesChange, user: CurrentUser, db: Db) -> Pre
 
 @router.get("/matches", operation_id="matchIngredients")
 def match_ingredients(
-    kitchen: Annotated[Kitchen, Query()], visitor: RecipeReader, db: Db
+    kitchen: Annotated[Kitchen, Query()],
+    visitor: RecipeReader,
+    request: Request,
+    db: Db,
+    limiter: Limiter,
 ) -> MatchList:
     """Find recipes for what is at hand. What a signed-in person leaves out always applies."""
+    limiter.hit("match", client_address(request), limit=60, seconds=60)
     left_out = LeftOut(frozenset(kitchen.without_group), frozenset(kitchen.without))
     if visitor:
         saved = read_preferences(db, visitor.id)

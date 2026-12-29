@@ -14,7 +14,8 @@ export default defineConfig({
   resolve: { alias: { '@': fileURLToPath(new URL('./src', import.meta.url)) } },
   server: { host: true, port: 5173, strictPort: true, proxy },
   // Nothing is inlined, so that the content security policy can stay strict.
-  build: { assetsInlineLimit: 0 },
+  // The licenses of what the browser receives must travel with it.
+  build: { assetsInlineLimit: 0, license: { fileName: 'licenses.txt' } },
   test: {
     environment: 'jsdom',
     // tokens.test.ts reads the real style sheet.

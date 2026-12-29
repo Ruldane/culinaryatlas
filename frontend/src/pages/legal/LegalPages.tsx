@@ -42,6 +42,11 @@ export function RulesPage() {
           <p>{t(`rules.${rule}.text`)}</p>
         </Part>
       ))}
+      <Part title={t('rules.made.title')}>
+        <p>{t('rules.made.text')}</p>
+        {/* Written by the build: see vite.config.ts. */}
+        <a href="/licenses.txt">{t('rules.made.go')}</a>
+      </Part>
     </FormPage>
   );
 }

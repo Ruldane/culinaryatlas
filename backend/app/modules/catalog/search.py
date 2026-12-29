@@ -29,6 +29,7 @@ from app.modules.catalog.schemas import RecipeList
 # How close a misspelled word must be: "tajine" is at 0.4 of "tagine", "leek" at 0.2 of
 # "lemon".
 SIMILARITY = 0.4
+THRESHOLD = "pg_trgm.strict_word_similarity_threshold"
 
 ShortText = Annotated[str, StringConstraints(strip_whitespace=True, max_length=100)]
 
@@ -95,8 +96,11 @@ def _match_words(db: Session, matches: Select[Any], words: str) -> tuple[Select[
     exact = indexed.where(RecipeSearch.document.bool_op("@@")(query))
     if db.scalar(select(exact.exists())):
         return exact, _rounded(func.ts_rank(RecipeSearch.document, query)), False
-    closeness = func.strict_word_similarity(func.lower(func.unaccent(words)), RecipeSearch.names)
-    return indexed.where(closeness >= SIMILARITY), _rounded(closeness), True
+    # The operator uses the index, and reads its threshold from this setting.
+    db.execute(select(func.set_config(THRESHOLD, str(SIMILARITY), True)))
+    asked = func.lower(func.unaccent(words))
+    closeness = func.strict_word_similarity(asked, RecipeSearch.names)
+    return indexed.where(asked.bool_op("<<%")(RecipeSearch.names)), _rounded(closeness), True
 
 
 def _rounded(rank: Any) -> Any:  # noqa: ANN401

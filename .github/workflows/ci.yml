@@ -41,6 +41,15 @@ jobs:
             frontend/playwright-report
             frontend/test-results
 
+  security:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      # The whole history, because a secret stays in it.
+      - uses: actions/checkout@v7
+        with: { persist-credentials: false, fetch-depth: 0 }
+      - run: python3 scripts/check_security.py
+
   dependencies:
     runs-on: ubuntu-24.04
     timeout-minutes: 10
@@ -49,10 +58,12 @@ jobs:
         with: { persist-credentials: false }
       - run: npm audit --audit-level=high --package-lock-only
         working-directory: frontend
+      # GHSA-rr9w-vmjp-9cg9, Pillow: no correction yet. It needs ImageMath, which the site
+      # never calls, and a TIFF file, which it refuses. Take this out with the next Pillow.
       - name: Python packages
         run: |
           pipx install uv==0.13.7
           for project in backend mcp; do
             uv export --project "$project" --locked --no-emit-project --quiet --output-file "$project.txt"
-            uvx pip-audit==2.10.1 --require-hashes --disable-pip -r "$project.txt"
+            uvx pip-audit==2.10.1 --require-hashes --disable-pip --ignore-vuln GHSA-rr9w-vmjp-9cg9 -r "$project.txt"
           done

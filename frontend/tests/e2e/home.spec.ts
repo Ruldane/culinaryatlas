@@ -77,6 +77,7 @@ for (const width of [840, 1024, 1440, 1920]) {
   test(`the title stays clear of the plate at ${width}px`, async ({ page }) => {
     await page.setViewportSize({ width, height: 900 });
     await page.goto('/');
+    await expect(page.getByRole('heading', { level: 1 })).toBeVisible();
     await page.evaluate(() => document.fonts.ready);
 
     const gap = await page.evaluate(() => {
@@ -90,6 +91,13 @@ for (const width of [840, 1024, 1440, 1920]) {
     expect(gap).toBeGreaterThan(0);
   });
 }
+
+test('the licenses of the fonts and the programs travel with the site', async ({ page }) => {
+  await page.goto('/licenses.txt');
+
+  await expect(page.locator('body')).toContainText('SIL OPEN FONT LICENSE');
+  await expect(page.locator('body')).toContainText('react-dom');
+});
 
 test('nothing moves when the reader asks for reduced motion', async ({ page }) => {
   await page.emulateMedia({ reducedMotion: 'reduce' });

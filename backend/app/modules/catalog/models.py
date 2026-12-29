@@ -248,6 +248,7 @@ class RecipeSearch(Base):
     __table_args__ = (
         Index(None, "document", postgresql_using="gin"),
         Index(None, "foods", postgresql_using="gin"),
+        Index(None, "names", postgresql_using="gin", postgresql_ops={"names": "gin_trgm_ops"}),
     )
 
     recipe_id: Mapped[UUID] = mapped_column(

@@ -7,15 +7,15 @@ from pathlib import Path
 
 import pytest
 
-ROOT = Path(__file__).resolve().parents[2]
-sys.path.insert(0, str(ROOT / "backend"))
-sys.path.insert(0, str(ROOT / "scripts"))
+sys.path.insert(0, str(Path(__file__).resolve().parents[2] / "backend"))
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
 from app.ai.photos.service import KEPT_FOR as SHELF
 from app.modules.privacy import retention
 
 import backup
 
+ROOT = Path(__file__).resolve().parents[2]
 PROMISES = [
     ("shelf", SHELF, timedelta(days=1), ("one day", "un jour")),
     ("assistant", retention.ASSISTANT, timedelta(days=180), ("180 days", "180 jours")),

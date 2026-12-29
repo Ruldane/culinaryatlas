@@ -14,5 +14,9 @@ test('every page leads to the privacy page and to the rules, marked as drafts', 
 
   await userEvent.click(screen.getByRole('link', { name: 'House rules' }));
   expect(await screen.findByRole('heading', { name: 'With food' })).toBeVisible();
+  expect(screen.getByRole('link', { name: 'Read the licenses' })).toHaveAttribute(
+    'href',
+    '/licenses.txt',
+  );
   expect(screen.getByText(/^Draft\./)).toBeVisible();
 });

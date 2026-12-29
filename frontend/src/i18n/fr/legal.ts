@@ -59,4 +59,8 @@ export const legal: Record<keyof typeof en, string> = {
   'rules.after.title': 'Quand une règle est brisée',
   'rules.after.text':
     'Tout le monde peut signaler une recette, un commentaire, un message ou une personne. L’administration peut le cacher ou suspendre le compte, et dit pourquoi. Vous pouvez répondre une fois à chaque décision.',
+  'rules.made.title': 'De quoi ce site est fait',
+  'rules.made.text':
+    'Chaque recette et chaque photo nomme son auteur et sa licence. La carte vient de Natural Earth, dans le domaine public. Les caractères et les programmes ont leurs propres licences.',
+  'rules.made.go': 'Lire les licences',
 };

@@ -5,7 +5,7 @@ from dataclasses import dataclass, field
 from typing import Any
 
 from pydantic import BaseModel
-from sqlalchemy import ColumnElement, Text, and_, cast, not_, select
+from sqlalchemy import ColumnElement, Text, and_, any_, cast, func, not_, select
 from sqlalchemy.dialects.postgresql import ARRAY
 from sqlalchemy.orm import Session, selectinload
 
@@ -14,8 +14,8 @@ from app.modules.catalog.models import Recipe, RecipeSearch, RecipeVersion
 from app.modules.catalog.reading import is_public, summarize
 from app.modules.catalog.schemas import RecipeSummary
 
-# Enough to rank well, small enough to read at once.
-CANDIDATES = 300
+# The lines of this many recipes are read, to rank them well.
+CANDIDATES = 60
 
 
 @dataclass(frozen=True)
@@ -103,17 +103,24 @@ def unchecked(version: RecipeVersion) -> list[str]:
     return [line.name for line in version.ingredients if not read_foods(line.text).checked]
 
 
+def _share(foods: Any) -> Any:  # noqa: ANN401
+    """Say how much of a recipe is at hand, as the database can tell without reading lines."""
+    food = func.unnest(RecipeSearch.foods).column_valued("food")
+    shared = select(func.count()).where(food == any_(foods)).correlate(RecipeSearch)
+    return shared.scalar_subquery() * 1.0 / func.cardinality(RecipeSearch.foods)
+
+
 def find_matches(
     db: Session, have: list[str], left_out: LeftOut, max_time: int | None, limit: int
 ) -> list[Match]:
     """Return the recipes that use the most of what is there and ask for the least."""
-    foods = {food for item in have for food in read_foods(item).foods}
+    foods = _array({food for item in have for food in read_foods(item).foods})
     query = (
         select(Recipe.slug, RecipeVersion)
         .join(RecipeVersion, RecipeVersion.id == Recipe.published_version_id)
         .join(RecipeSearch, RecipeSearch.recipe_id == Recipe.id)
-        .where(is_public(), allows(left_out), RecipeSearch.foods.bool_op("&&")(_array(foods)))
-        .order_by(Recipe.published_at.desc())
+        .where(is_public(), allows(left_out), RecipeSearch.foods.bool_op("&&")(foods))
+        .order_by(_share(foods).desc(), Recipe.published_at.desc())
         .limit(CANDIDATES)
         .options(
             selectinload(RecipeVersion.countries),

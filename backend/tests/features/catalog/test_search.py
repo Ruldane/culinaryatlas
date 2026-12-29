@@ -191,3 +191,12 @@ def test_lists_only_what_can_be_found(browser: Browser) -> None:
     assert [term["slug"] for term in specialties] == ["tagine"]
     assert browser.get("/cuisines").json() == {"items": []}
     assert {"slug": "leek", "name": "Leek"} in ingredients
+
+
+def test_one_address_cannot_search_without_end(browser: Browser) -> None:
+    codes = {browser.get("/recipes?query=soup").status_code for _ in range(240)}
+
+    assert codes == {200}
+    assert browser.get("/recipes?query=soup").status_code == 429
+    # Reading the atlas costs little, and stays open.
+    assert browser.get("/recipes").status_code == 200

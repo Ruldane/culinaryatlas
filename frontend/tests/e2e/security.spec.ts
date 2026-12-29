@@ -54,7 +54,7 @@ test('a second proof protects the account, and a recovery code replaces the phon
   }
 });
 
-test('a person takes a copy of their data, then closes the account', async ({ page }) => {
+test('a person takes a copy of their data, then closes the account', async ({ page }, testInfo) => {
   test.slow();
   const handle = newHandle('grace');
   const email = await join(page, invite(), handle);
@@ -65,7 +65,9 @@ test('a person takes a copy of their data, then closes the account', async ({ pa
   await page.getByRole('button', { name: 'Download my data' }).click();
   const file = await waiting;
   expect(file.suggestedFilename()).toBe('culinary-atlas.json');
-  const data = JSON.parse(await readFile(await file.path(), 'utf8')) as {
+  const copy = testInfo.outputPath('copy.json');
+  await file.saveAs(copy);
+  const data = JSON.parse(await readFile(copy, 'utf8')) as {
     account: { email: string }[];
   };
   expect(data.account[0]?.email).toBe(email);

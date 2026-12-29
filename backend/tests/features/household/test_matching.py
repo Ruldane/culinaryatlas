@@ -4,6 +4,7 @@ from typing import Any
 
 import pytest
 
+from app.modules.catalog import matching
 from app.modules.catalog.publication import retract
 from tests.features.browser import Browser
 from tests.features.catalog.recipes import AddRecipe
@@ -45,6 +46,23 @@ def test_the_closest_recipe_comes_first_and_says_what_is_missing(browser: Browse
         ["salt"],
     )
     assert second["missing"] == ["spaghetti", "pecorino"]
+
+
+def test_the_best_recipe_is_found_behind_many_newer_ones(
+    browser: Browser, monkeypatch: pytest.MonkeyPatch
+) -> None:
+    # Carbonara is newer than Eggs and bacon, and shares a food too.
+    monkeypatch.setattr(matching, "CANDIDATES", 1)
+
+    answer = browser.get("/matches", params={"have": ["eggs", "bacon"]})
+
+    assert _titles(answer) == ["Eggs and bacon"]
+
+
+def test_one_address_cannot_ask_without_end(browser: Browser) -> None:
+    codes = [browser.get("/matches", params={"have": "eggs"}).status_code for _ in range(61)]
+
+    assert codes == [200] * 60 + [429]
 
 
 def test_other_names_of_a_food_are_known(browser: Browser) -> None:

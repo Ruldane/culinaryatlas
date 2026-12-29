@@ -55,4 +55,8 @@ export const legal = {
   'rules.after.title': 'When a rule is broken',
   'rules.after.text':
     'Anyone can report a recipe, a comment, a message or a person. An administrator can hide it or suspend the account, and says why. You can answer each decision once.',
+  'rules.made.title': 'What this site is made of',
+  'rules.made.text':
+    'Each recipe and photo names its author and its license. The map comes from Natural Earth, in the public domain. The letters and the programs have their own licenses.',
+  'rules.made.go': 'Read the licenses',
 } as const;

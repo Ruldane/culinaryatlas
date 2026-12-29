@@ -20,13 +20,13 @@ All endpoints are under /api/v1 except health/readiness and generated documentat
 |---|---|
 | F01 (built) | POST /auth/register, /auth/login, /auth/logout, /auth/verify, /auth/verification, /auth/recover, /auth/reset; GET /auth/session; GET/PATCH /me; GET /profiles/{handle}; GET/POST /admin/invitations |
 | F02 | GET /countries, /countries/{code}, /cuisines, /regions, /specialties |
-| F03 | GET /recipes?query=&country=&term=&ingredient=&max_time=&difficulty=&cursor=&limit=, GET /ingredients; `ingredient` can be repeated and all must be present; an unknown time never passes `max_time`; `approximate` says that only close spellings were found |
+| F03 | GET /recipes?query=&country=&term=&ingredient=&max_time=&difficulty=&cursor=&limit=, GET /ingredients; `ingredient` can be repeated and all must be present; an unknown time never passes `max_time`; `approximate` says that only close spellings were found. With words, 240 requests a minute for each address |
 | F04 | GET /recipes/{slug}; the browser scales the quantities, without AI |
 | F05 | GET/POST /studio/recipes; GET/PATCH/DELETE /studio/recipes/{id}; GET /studio/recipes/{id}/preview; POST /studio/recipes/{id}/submit, /withdraw; GET /admin/reviews, /admin/reviews/{id}; POST /admin/reviews/{id}/approve, /return; GET /admin/recipes/hidden; POST /admin/recipes/{slug}/visibility. A save carries the `revision` it started from; a decision carries the `version_id` that was read |
 | F06 | POST /media; GET /media/{id}; GET /media/{id}/{small, medium or large} |
 | F07 | GET /me/favorites; PUT/DELETE /me/favorites/{slug}; GET/POST /me/collections; GET/PATCH/DELETE /me/collections/{id}; PUT/DELETE /me/collections/{id}/recipes/{slug}; GET /me/kept/{slug} says where one recipe is kept |
 | F08 | GET/POST /admin/imports; the recipes then use the review, visibility and deletion endpoints of F05 |
-| F10 (built) | GET /matches?have=&without_group=&without=&max_time=&limit=; `have`, `without_group` and `without` can be repeated. What a signed-in person saved as left out always applies. Each match lists what is there, missing, a staple, or not checked |
+| F10 (built) | GET /matches?have=&without_group=&without=&max_time=&limit=; `have`, `without_group` and `without` can be repeated. What a signed-in person saved as left out always applies. Each match lists what is there, missing, a staple, or not checked. 60 requests a minute for each address |
 | F09, F11, F12 (built) | POST /assistant/runs (202, with an `Idempotency-Key`); GET /assistant/runs/{id}; POST /assistant/runs/{id}/cancel, /save; GET /assistant/threads; GET/DELETE /assistant/threads/{id}. With `recipe`, a run adapts that recipe. Read the run until its status is final |
 | F13, F14 (built) | GET /profiles/{handle} with counts, /profiles/{handle}/relation; PUT/DELETE /profiles/{handle}/follow; GET /me/following, /me/feed; GET /recipes?cook={handle} |
 | F15 (built) | GET/POST /recipes/{slug}/comments; PATCH/DELETE /comments/{id}; GET /recipes/{slug}/reactions; PUT/DELETE /recipes/{slug}/reactions/{loved or cooked} |

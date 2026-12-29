@@ -6,11 +6,10 @@ import { invite, join, newHandle } from './people';
 test('a person keeps a recipe as a favorite and in a collection', async ({ page, browser }) => {
   test.slow();
   await join(page, invite(), newHandle('ada'));
-  await page.goto('/recipes');
-  const first = page.getByRole('main').getByRole('listitem').getByRole('link').first();
-  const title = (await first.textContent()) ?? '';
-  await first.click();
-  const address = page.url();
+  // Not the first of the list: other journeys publish recipes, then take them back.
+  const address = '/recipes/jollof-rice';
+  await page.goto(address);
+  const title = (await page.getByRole('heading', { level: 1 }).textContent()) ?? '';
 
   await page.getByRole('button', { name: 'Favorite' }).click();
   await page.getByText('Collections', { exact: true }).click();

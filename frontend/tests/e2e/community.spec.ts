@@ -4,10 +4,11 @@ import { type Browser, expect, type Page, test } from '@playwright/test';
 import { publish, unpublish } from './dishes';
 import { invite, join, newHandle } from './people';
 
-async function arrive(browser: Browser, prefix: string, role?: 'administrator') {
+// The invitation comes first: its command stops this process, and with it a page that loads.
+async function arrive(browser: Browser, prefix: string, invitation: string) {
   const handle = newHandle(prefix);
   const page = await (await browser.newContext()).newPage();
-  await join(page, invite(role), handle);
+  await join(page, invitation, handle);
   return { page, handle, name: `Cook ${handle}` };
 }
 
@@ -18,10 +19,10 @@ async function expectAccessible(page: Page) {
 test('a reader follows a cook, comments, and they write to each other', async ({ browser }) => {
   test.setTimeout(150_000);
   const [ada, bob, eve, chief] = await Promise.all([
-    arrive(browser, 'ada'),
-    arrive(browser, 'bob'),
-    arrive(browser, 'eve'),
-    arrive(browser, 'chief', 'administrator'),
+    arrive(browser, 'ada', invite()),
+    arrive(browser, 'bob', invite()),
+    arrive(browser, 'eve', invite()),
+    arrive(browser, 'chief', invite('administrator')),
   ]);
   const dish = `Lentils of ${ada.handle}`;
   const address = await publish(ada.page, chief.page, dish);
@@ -91,9 +92,9 @@ test('a reader follows a cook, comments, and they write to each other', async ({
 test('a reported comment is hidden, and its author answers', async ({ browser }) => {
   test.setTimeout(150_000);
   const [ada, bob, chief] = await Promise.all([
-    arrive(browser, 'ada'),
-    arrive(browser, 'bob'),
-    arrive(browser, 'chief', 'administrator'),
+    arrive(browser, 'ada', invite()),
+    arrive(browser, 'bob', invite()),
+    arrive(browser, 'chief', invite('administrator')),
   ]);
   const dish = `Soup of ${ada.handle}`;
   const address = await publish(ada.page, chief.page, dish);

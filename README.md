@@ -52,9 +52,11 @@ docker compose -f compose.test.yaml run --rm --no-deps backend-tools python -m a
 npm run api:generate --prefix frontend
 ```
 
+Before a release, there is more: `check_browsers.py` for Firefox and Safari, `check_security.py` for secrets and known flaws, both in `scripts/`, and the [load measure](docs/engineering/PERFORMANCE.md).
+
 ## Put it online
 
-Read [OPERATIONS](docs/engineering/OPERATIONS.md). Before that, rehearse on your computer. The script starts the production site under another name, destroys it, restores it, and removes what it made:
+Read the [launch report](docs/delivery/LAUNCH.md), then [OPERATIONS](docs/engineering/OPERATIONS.md). Before that, rehearse on your computer. The script starts the production site under another name, destroys it, restores it, and removes what it made:
 
 ```bash
 python scripts/rehearse_production.py
