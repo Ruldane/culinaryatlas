@@ -83,6 +83,21 @@ def test_the_classics_wait_for_approval(
     assert recipes["Yam pottage"]["ingredients"][1]["quantity_max"] == "3"
 
 
+def test_a_general_article_gives_no_photo(
+    chief: Browser, mailbox: Mailbox, db: Session, folder: Path
+) -> None:
+    ghana = {"country": "GH", "imports": [], "recipes": [_dish("Ampesi", pictured=False)]}
+    (folder / "GH.json").write_text(json.dumps(ghana), encoding="utf-8")
+    mailbox.library.articles = {"Ampesi (dish)": "Market.jpg"}
+
+    classics.request_classics(db, ["GH"])
+    db.commit()
+    mailbox.deliver()
+
+    [item] = chief.get("/admin/reviews").json()["items"]
+    assert (item["title"], item["card"]["photo"]) == ("Ampesi", None)
+
+
 def test_asking_twice_adds_nothing(chief: Browser, mailbox: Mailbox, db: Session) -> None:
     for _ in range(2):
         classics.request_classics(db, None)

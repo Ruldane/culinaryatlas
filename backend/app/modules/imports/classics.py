@@ -39,6 +39,8 @@ class Classic(RecipeContent):
     """A recipe written for this site, and the article that speaks of the dish."""
 
     wikipedia: str
+    # False when the picture of the article shows something else than this dish.
+    pictured: bool = True
 
 
 class CountryClassics(BaseModel):
@@ -92,7 +94,7 @@ def request_sample_photos(db: Session) -> int:
 
 def to_draft(classic: Classic) -> DraftContent:
     """Write a classic as the editor holds it, so that an administrator can correct it."""
-    values = classic.model_dump(mode="json", exclude={"wikipedia", "source", "photo"})
+    values = classic.model_dump(mode="json", exclude={"wikipedia", "pictured", "source", "photo"})
     lines = []
     for line in classic.ingredients:
         said = (line.text or "").partition(", ")[2]
@@ -145,7 +147,9 @@ class ClassicsWork:
             if db.scalar(known.where(*same).limit(1)):
                 return
         classic = next(one for one in read_country(code).recipes if one.title == title)
-        photo = self._photos.fetch_for_article(classic.wikipedia, title)
+        photo = None
+        if classic.pictured:
+            photo = self._photos.fetch_for_article(classic.wikipedia, title)
         with self._factory.begin() as db:
             content = to_draft(classic).model_copy(update={"photo": photo})
             submit(db, create_draft(db, None, content, origin=Origin.AI))

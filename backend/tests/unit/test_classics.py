@@ -37,3 +37,16 @@ def test_no_dish_comes_twice(world: list[CountryClassics]) -> None:
     pages = Counter(page for one in world for page in one.imports)
 
     assert [name for name, count in (titles + pages).items() if count > 1] == []
+
+
+def test_an_article_about_several_dishes_gives_no_photo(world: list[CountryClassics]) -> None:
+    recipes = [classic for one in world for classic in one.recipes]
+    uses = Counter(classic.wikipedia.lower() for classic in recipes)
+
+    wrong = [
+        classic.title
+        for classic in recipes
+        if classic.pictured
+        and (uses[classic.wikipedia.lower()] > 1 or "cuisine" in classic.wikipedia.lower())
+    ]
+    assert wrong == []
