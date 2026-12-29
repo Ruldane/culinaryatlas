@@ -12,9 +12,9 @@ export const legal: Record<keyof typeof en, string> = {
   'privacy.keep.account':
     'Votre adresse e-mail, pour vous connecter et vous écrire au sujet de votre compte. Personne d’autre ne la voit. Votre mot de passe est gardé sous une forme impossible à relire.',
   'privacy.keep.words':
-    'Ce que vous écrivez ou choisissez : profil, recettes, photos, commentaires, réactions, messages, listes, garde-manger, repas, goûts et questions à l’assistant.',
+    'Ce que vous écrivez ou choisissez : profil, recettes, photos, commentaires, réactions, messages, listes, garde-manger, repas, carnet de cuisine, goûts et questions à l’assistant.',
   'privacy.keep.cookie':
-    'Un seul cookie, qui vous garde connecté pendant 30 jours. Votre langue reste dans votre navigateur. Pas de publicité, pas de mesure des visites, aucune autre entreprise dans les pages.',
+    'Un seul cookie, qui vous garde connecté pendant 30 jours. Votre langue, votre panier et votre choix de pages calmes restent dans votre navigateur. Pas de publicité, pas de mesure des visites, aucune autre entreprise dans les pages.',
   'privacy.keep.photo': 'Les photos perdent le lieu et la date que l’appareil y cache.',
   'privacy.see.title': 'Qui le voit',
   'privacy.see.public':
@@ -22,14 +22,16 @@ export const legal: Record<keyof typeof en, string> = {
   'privacy.see.messages':
     'Les messages sont pour les deux personnes qui les écrivent. Ils ne sont pas chiffrés de bout en bout. L’administration lit un message seulement quand l’une des deux le signale.',
   'privacy.see.private':
-    'Vos listes, votre garde-manger, vos repas et vos goûts sont pour vous seul. Rien n’est vendu, et rien n’entraîne un modèle.',
+    'Vos listes, votre garde-manger, vos repas, votre carnet de cuisine et vos goûts sont pour vous seul. Rien n’est vendu, et rien n’entraîne un modèle.',
   'privacy.assistant.title': 'L’assistant',
   'privacy.assistant.text':
-    'Une question à l’assistant, ou une photo de votre étagère, part chez Anthropic, l’entreprise qui fait le modèle, avec ce que vous écartez de vos repas, le nombre de personnes et les recettes trouvées. Votre nom, votre adresse et vos messages ne sont jamais envoyés. Anthropic peut garder ces demandes 30 jours, pour la sécurité.',
+    'Une question à l’assistant, une photo de votre étagère ou d’une fiche de recette, une recette racontée ou un appel à l’aide en cuisine part chez Anthropic, l’entreprise qui fait le modèle, avec ce que vous écartez de vos repas, le nombre de personnes et les recettes trouvées. Votre nom, votre adresse et vos messages ne sont jamais envoyés. Anthropic peut garder ces demandes 30 jours, pour la sécurité.',
   'privacy.time.title': 'Combien de temps',
   'privacy.time.account':
     'Votre compte et ce que vous avez écrit : jusqu’à ce que vous les supprimiez.',
   'privacy.time.shelf': 'Les photos de votre étagère : le temps de les lire, un jour au plus.',
+  'privacy.time.kitchen':
+    'Les recettes racontées ou photographiées, et les appels à l’aide en cuisine : 7 jours. La photo d’une fiche part dès qu’elle est lue.',
   'privacy.time.assistant':
     'Les conversations avec l’assistant : 180 jours après la dernière question.',
   'privacy.time.news': 'Les nouvelles sur votre page : 90 jours.',

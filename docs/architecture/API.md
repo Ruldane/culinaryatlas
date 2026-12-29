@@ -39,6 +39,12 @@ All endpoints are under /api/v1 except health/readiness and generated documentat
 | F22 (built) | POST /assistant/ingredient-images (the photo is the body, 202); GET /assistant/ingredient-images/{id} until its status is final |
 | F23 (built) | GET /recipes/{slug}/translations/{language}, public; POST the same address to ask for one (202) |
 | F24 (built) | No route: the voice stays between the person and their browser |
+| F27, F28 (built) | GET/POST /me/journal; PATCH/DELETE /me/journal/{id}; GET /me/passport |
+| F29, F30, F31 (built) | POST /assistant/family-recipes (the photo is the body), /assistant/told-recipes, /assistant/rescues (202); GET /assistant/kitchen-help/{id} until its status is final; POST /assistant/kitchen-help/{id}/save makes a draft |
+| F32, F33 (built) | GET /me/ideas/waste?start&days, /me/ideas/next-buys |
+| F34, F35, F36 (built) | POST /ideas/table; GET /ideas/timeline?slug= (repeated); GET /recipes/{slug}/cousins; public |
+| Basket (built) | POST /basket answers the lines by aisle, POST /basket/pdf?today&language the same on paper; public, and nothing is stored. POST /me/shopping-lists/from-basket keeps it as a list |
+| Review queue (built) | GET /admin/reviews?country= with a card and the count of each country; POST /admin/reviews/approve takes up to 200 recipes, each with the version that was shown, and answers those that changed meanwhile |
 | Accounts, Phase 5 (built) | `code` in /auth/login: 401 `code_required` only after a right password. POST /me/second-factor (password, answers a secret), /me/second-factor/confirm (first code, answers 10 recovery codes), /me/second-factor/remove (password and code). GET /me/export; POST /me/delete (password, and a code when it is on) |
 | Operation, Phase 5 (built) | GET /admin/status: numbers and codes of problems, never words of anybody |
 | F26 (built) | GET/POST /me/tokens; DELETE /me/tokens/{id}. With `Authorization: Bearer`, a token opens the public catalog and /matches (`recipe:read`), POST /assistant/runs and GET /assistant/runs/{id} (`assistant:run`) |

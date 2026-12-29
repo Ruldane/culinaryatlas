@@ -39,8 +39,8 @@
 .field {
   position: absolute;
   z-index: -1;
-  inset: -8rem 0 auto 30%;
-  block-size: calc(8rem + 88vw);
+  inset: -16rem 0 auto 30%;
+  block-size: calc(16rem + 88vw);
   overflow: hidden;
   border-end-start-radius: 40vw;
   background: var(--field);

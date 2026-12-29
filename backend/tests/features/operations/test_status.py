@@ -151,3 +151,13 @@ def test_a_deletion_is_repeated_after_a_restore(
 
     assert scalar("SELECT count(*) FROM users") == 0
     assert capsys.readouterr().out.split("\n")[:2] == [f"{number}: erased", f"{number}: not here"]
+
+
+def test_the_operator_invites_a_whole_table_at_once(
+    feature_settings: Settings, capsys: pytest.CaptureFixture[str]
+) -> None:
+    run(feature_settings, "invite", "--count", "3")
+
+    links = capsys.readouterr().out.split()
+    assert len(set(links)) == 3
+    assert all("/register#invitation=" in link for link in links)

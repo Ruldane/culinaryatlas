@@ -39,6 +39,18 @@ Priority: P0 = core launch foundation; P1 = community and household expansion; P
 | F24 | P2 | Voice cooking | Read steps, provide hands-free navigation with explicit consent and fallback controls. |
 | F25 | P2 | Advanced recommendations | Personalized discovery with user controls and explainable preferences. |
 | F26 | P0 | Product MCP | Authorized clients can search/read recipe resources and request supported AI operations through controlled tools. |
+| F27 | P2 | Cooking journal | Write down what was cooked, how it went and what to change; the recipe recalls the last time; private. |
+| F28 | P2 | Culinary passport | A stamp for each country cooked, what is left on each continent, and dishes to go further. |
+| F29 | P2 | Family recipe card | Read a photo of a handwritten card into a draft; the words of the card stay beside it; doubts are asked, never filled in. |
+| F30 | P2 | Told recipe | Turn a recipe told in one's own words into a draft, with the same rules as F29. |
+| F31 | P2 | Dish rescue | Help at the step that went wrong; say first when food must be thrown away. |
+| F32 | P2 | Dinners against waste | Plan dinners around the foods whose date comes first; nothing enters the week without a yes. |
+| F33 | P2 | Next purchase | Say which single food opens the most recipes with this pantry. |
+| F34 | P2 | A table for everyone | Find dishes for guests with different exclusions, or the smallest change; names never leave the page. |
+| F35 | P2 | Everything hot at once | One timeline for several recipes, counted back from dinner; estimates are labeled. |
+| F36 | P2 | Cousins around the world | Recipes of other countries that share the main foods, and which ones. |
+
+The owner asked for F27 to F36 on 2026-12-29, together with three things that belong to no single feature: a basket that turns recipes into a shopping list on paper (PDF), classics of nearly every country, and a site that feels alive.
 
 ## Core flows
 

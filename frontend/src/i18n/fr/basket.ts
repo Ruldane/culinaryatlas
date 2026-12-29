@@ -1,7 +1,7 @@
 /** Les textes du panier. */
 export const basket = {
   'nav.basket': 'Panier',
-  'nav.basket.count': 'Panier, recettes dedans : {count}',
+  'nav.basket.count': 'recettes dedans :',
 
   'basket.push': 'Ajouter au panier',
   'basket.push.label': 'Ajouter {title} au panier',
@@ -21,7 +21,7 @@ export const basket = {
   'basket.servings.label': 'Personnes pour {title}',
   'basket.servings.unknown': 'Dans les quantités de la recette',
   'basket.remove': 'Retirer',
-  'basket.remove.label': 'Retirer {title}',
+  'basket.remove.label': 'Retirer : {title}',
   'basket.together': 'Les cuisiner ensemble : voir quoi faire, et quand',
   'basket.clear': 'Vider le panier',
   'basket.clear.question': 'Retirer toutes les recettes ?',

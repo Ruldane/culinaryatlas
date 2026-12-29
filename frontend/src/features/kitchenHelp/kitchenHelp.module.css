@@ -53,6 +53,7 @@
 }
 
 .rescue {
+  padding-inline: var(--page-gutter);
   max-inline-size: 60ch;
 }
 

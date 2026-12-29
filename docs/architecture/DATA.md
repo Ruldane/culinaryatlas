@@ -79,6 +79,8 @@ Do not retain raw third-party page text if rights do not permit it. Use versione
 | pantry_items | user_id, name, key (its words in the singular), quantity, unit, expires_on; unique user, key, unit and date, so the same thing grows |
 | meal_plan_entries | user_id, recipe_id, day, slot (breakfast, lunch, dinner, snack), servings; null when the recipe does not say how many it serves |
 | shopping_lists | user_id, name |
+| cooked_meals | user_id, recipe_id (empty once the recipe is gone), title, cooked_on, rating, note, next_time |
+| kitchen_requests | user_id, kind (photo, story, rescue), question, status, answer (JSON), error, saved_recipe_id |
 | shopping_items | list_id, name, quantity, unit, sources (titles), at_home (pantry, staple: to check, not to buy), bought |
 
 `user_preferences.personal_suggestions` is the consent to suggestions made from favorites, collections, reactions and follows. It is false until the person agrees.
@@ -91,6 +93,7 @@ Do not retain raw third-party page text if rights do not permit it. Use versione
 |---|---|
 | Account, words, lists, messages | the person deletes them |
 | Photo of a pantry | it was read; its list and any leftover file go after 1 day |
+| Told or photographed recipe, call for help | 7 days; the photo goes once it is read |
 | Conversation with the assistant | 180 days after the last question |
 | News | 90 days |
 | Closed reports, decisions | 1 year, 2 years |

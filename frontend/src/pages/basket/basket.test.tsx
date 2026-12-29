@@ -43,7 +43,7 @@ test('a recipe pushed for six people fills the basket', async () => {
 
   await userEvent.click(await screen.findByRole('button', { name: 'Push to basket' }));
   expect(screen.getByText(/In your basket, for 6/)).toBeInTheDocument();
-  await userEvent.click(screen.getByRole('link', { name: 'Basket, recipes inside: 1' }));
+  await userEvent.click(screen.getByRole('link', { name: /Basket.*recipes inside: 1/ }));
 
   const produce = await screen.findByRole('region', { name: 'Fruit and vegetables' });
   expect(within(produce).getByText('preserved lemon')).toBeInTheDocument();
@@ -57,7 +57,7 @@ test('from a list, a recipe comes for the people it was written for', async () =
   await userEvent.click(
     await screen.findByRole('button', { name: 'Push Chicken tagine to the basket' }),
   );
-  await userEvent.click(screen.getByRole('link', { name: 'Basket, recipes inside: 1' }));
+  await userEvent.click(screen.getByRole('link', { name: /Basket.*recipes inside: 1/ }));
 
   const people = await screen.findByRole('group', { name: 'People for Chicken tagine' });
   await userEvent.click(within(people).getByRole('button', { name: /more/i }));
@@ -117,7 +117,7 @@ test('a recipe can be taken out, and an empty basket leads to the recipes', asyn
   localStorage.setItem('basket', '[{"slug":"chicken-tagine","title":"Tagine","servings":4}]');
   renderApp('/basket');
 
-  await userEvent.click(await screen.findByRole('button', { name: 'Take Tagine out' }));
+  await userEvent.click(await screen.findByRole('button', { name: 'Take out: Tagine' }));
 
   expect(await screen.findByRole('link', { name: 'Find a recipe' })).toBeInTheDocument();
 });

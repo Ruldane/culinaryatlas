@@ -16,7 +16,7 @@ test('from the recipe to the last step, with other servings', async ({ page, isM
   await page.getByRole('button', { name: 'Finish' }).click();
   await expect(page.getByRole('heading', { name: 'Ready to serve' })).toBeVisible();
   // The plate is served beside the words, never under the buttons.
-  const plate = await page.locator('main svg').boundingBox();
+  const plate = await page.locator('main section > svg').boundingBox();
   const words = await page.getByRole('heading', { name: 'Ready to serve' }).boundingBox();
   if (!isMobile) expect(plate?.x).toBeGreaterThan((words?.x ?? 0) + (words?.width ?? 0));
 

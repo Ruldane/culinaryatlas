@@ -48,11 +48,12 @@ def _need_model(settings: Settings) -> LanguageModel:
 
 
 def invite(settings: Settings, options: Namespace) -> None:
-    """Create an invitation and print its link."""
+    """Create invitations and print their links."""
     role = Role.ADMINISTRATOR if options.administrator else Role.MEMBER
     with _change(settings) as db:
-        token = create_invitation(db, role=role, created_by=None)
-    print(f"{settings.app_base_url}/register#invitation={token}")
+        tokens = [create_invitation(db, role=role, created_by=None) for _ in range(options.count)]
+    for token in tokens:
+        print(f"{settings.app_base_url}/register#invitation={token}")
 
 
 def prepare_storage(settings: Settings, _: Namespace) -> None:

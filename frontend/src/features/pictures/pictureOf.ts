@@ -15,11 +15,15 @@ const NAMES: readonly (readonly [RegExp, Food])[] = [
     'nut',
   ],
   [/vinegar|sauce|\boil\b|huile|vinaigre|tamari|ghee/, 'oil'],
+  [/buttermilk/, 'milk'],
+  [/butter ?beans?/, 'bean'],
+  [/butternut/, 'carrot'],
   [/butter|beurre|margarine|lard\b/, 'butter'],
   [/cheese|parmesan|feta|mozzarella|paneer|pecorino|ricotta|fromage|cheddar|gruy/, 'cheese'],
   [/milk|cream|yogh?urt|lait|crème|yaourt/, 'milk'],
   [/\beggs?\b|yolk|œuf|oeuf/, 'egg'],
   [/eggplant|aubergine/, 'eggplant'],
+  [/cucumber|zucchini|courgette|concombre|gherkin/, 'cucumber'],
   [/garlic|\bail\b/, 'garlic'],
   [/onion|shallot|leek|scallion|oignon|échalote|poireau/, 'onion'],
   [/chicken|poultry|turkey|duck|hen\b|poulet|canard|dinde/, 'poultry'],
@@ -57,7 +61,7 @@ const NAMES: readonly (readonly [RegExp, Food])[] = [
   ],
   [/salt|\bsel\b/, 'salt'],
   [
-    /cabbage|spinach|lettuce|kale|collard|chard|okra|cucumber|zucchini|courgette|broccoli|cauliflower|chou|épinard|salade|gombo|greens|celery|avocado|leaves of/,
+    /cabbage|spinach|lettuce|kale|collard|chard|okra|broccoli|cauliflower|chou|épinard|salade|gombo|greens|celery|avocado|leaves of/,
     'greens',
   ],
   [
@@ -95,6 +99,7 @@ export const MOODS = [
 export type Mood = (typeof MOODS)[number];
 
 const TINTS: Partial<Record<Food, Mood>> = {
+  cucumber: 'herb',
   tomato: 'tomato', chili: 'tomato', pepper: 'tomato', meat: 'tomato',
   fish: 'sea', shell: 'sea', shrimp: 'rose', fruit: 'rose', onion: 'rose',
   herb: 'herb', greens: 'herb', lemon: 'saffron', corn: 'saffron', honey: 'saffron',

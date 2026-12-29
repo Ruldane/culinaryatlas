@@ -3,7 +3,7 @@ export type Action = 'knife' | 'oven' | 'pot' | 'pan' | 'spoon' | 'clock' | 'pla
 
 const VERBS: readonly (readonly [Action, RegExp])[] = [
   ['oven', /\b(bake|roast|oven|broil|four|enfourn\w*|rôti\w*)\b/i],
-  ['pan', /\b(fry|fries|sauté\w*|sear|brown|grill|toast|frire|dor\w+r|saisi\w*|poêle)\b/i],
+  ['pan', /\b(fry|fries|sauté\w*|sear|brown|soften|grill|toast|frire|dor\w+r|saisi\w*|poêle)\b/i],
   [
     'pot',
     /\b(boil|simmer|stew|steam|poach|blanch|braise|cook|cuire|cuisez|mijot\w*|bouill\w*|porte\w* à ébullition)\b/i,

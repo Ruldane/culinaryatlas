@@ -66,12 +66,15 @@ A recipe without a photo gets a drawn plate: the outline of its first country is
 
 ## Motion language
 
-- A short entrance sequence for hero imagery and country cards.
-- Shared visual transitions between atlas, result and recipe details where practical.
-- Small press/hover feedback, ingredient completion and saved-state animations.
-- Subtle animated assistant progress indicators; avoid distracting permanent movement.
-- Limit ordinary transitions to roughly 150–350ms, use transforms/opacity, no scroll hijacking.
-- Respect prefers-reduced-motion and provide static alternatives. No essential information conveyed only by motion.
+The owner asked for a site that is alive (2026-12-29), so motion is part of the design and not a garnish.
+
+- **Foods are the actors.** Some forty drawings, each a few paths in the colors of the site, stand for the ingredients. They turn around the plates, fall into a bowl when a line is ticked, fly to the basket, and walk along the foot of every page. A food without a drawing gets none, rather than a wrong one.
+- **Steps show their gesture.** A knife, a pan, an oven or a clock, chosen from the words of the step. On a recipe, only the step under the pointer moves.
+- **Things arrive from somewhere.** A plate rolls from its line in a list to its place on the page. Pages rise as a dish put on a table.
+- **The welcome table reacts.** The plate fills as an address is typed, and the cover shuts its eyes at the password.
+- Transforms only. Text is never faded, so its contrast holds at every moment, and nothing takes over the scroll.
+- Two ways to stop it all: the setting of the device, and the "Calm the page" button at the foot of every page. No information is given by motion alone.
+- Measured on 2026-12-29 in Chromium: 60 images a second on home, sign-in, recipe, atlas and search, with at most 11% of one processor core for the page.
 
 ## Implementation
 

@@ -10,8 +10,8 @@
   content: '';
   position: absolute;
   z-index: -1;
-  inset: -8rem 0 auto 34%;
-  block-size: calc(8rem + 84vw);
+  inset: -16rem 0 auto 34%;
+  block-size: calc(16rem + 84vw);
   border-end-start-radius: 40vw;
   background: var(--color-warm);
 }

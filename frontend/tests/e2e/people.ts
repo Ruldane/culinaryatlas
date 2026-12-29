@@ -6,15 +6,32 @@ const MAIL = `http://localhost:${process.env.E2E_MAIL_PORT ?? '5182'}`;
 
 export const PASSWORD = 'plum tart at noon';
 
-/** Create an invitation as the operator does, from the command line of the server. */
-export function invite(role: 'member' | 'administrator' = 'member'): string {
+type Role = 'member' | 'administrator';
+
+const AT_ONCE = { member: 12, administrator: 4 };
+const ready: Record<Role, string[]> = { member: [], administrator: [] };
+
+/** Take an invitation. Several are made at once, because each command starts a whole program. */
+export function invite(role: Role = 'member'): string {
+  if (ready[role].length === 0) ready[role] = createInvitations(role, AT_ONCE[role]);
+  return ready[role].pop() ?? '';
+}
+
+/** Create invitations as the operator does, from the command line of the server. */
+function createInvitations(role: Role, count: number): string[] {
   const command = ['compose', '-f', '../compose.test.yaml', '--profile', 'e2e', 'exec', '-T'];
-  const flags = role === 'administrator' ? ['--administrator'] : [];
+  const flags = [
+    '--count',
+    String(count),
+    ...(role === 'administrator' ? ['--administrator'] : []),
+  ];
   return execFileSync(
     'docker',
     [...command, 'api', 'python', '-m', 'app.manage', 'invite', ...flags],
     { encoding: 'utf8' },
-  ).trim();
+  )
+    .trim()
+    .split(/\s+/);
 }
 
 /** Wait for the latest email of an address and return the link in it. */

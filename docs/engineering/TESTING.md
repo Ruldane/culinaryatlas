@@ -46,6 +46,16 @@ U = unit; I = integration/API; C = frontend component; E = Playwright end-to-end
 | F24 | U/I/C/E/Q | Start/stop voice, consent, next step, unsupported browser and manual fallback; mock speech APIs in CI |
 | F25 | U/I/C/E/Q | Ranking, preference changes, opt-out, private scope, cold start and explainability |
 | F26 | U/I | MCP discovery/tool call, scoped auth, no source hallucination, denied tool, bad schema, timeout |
+| F27 | I/C/E | Write, change, delete; the recipe recalls the last time; another person sees nothing |
+| F28 | I/C/E | One stamp for each country, continents, no stamp for a hidden recipe |
+| F29, F30 | I/C/Q | Doubts kept, original words kept, draft saved once, unreadable photo, spent budget |
+| F31 | I/C/Q | Throw away first, step of the recipe, unsafe advice refused |
+| F32, F33 | I/C | Dates first, exclusions, nothing planned without a yes |
+| F34 | I/C/E | Several guests, smallest change, names never sent |
+| F35 | U/I/C/E | Hands on one dish at a time, estimates labeled |
+| F36 | I/C | Other countries only, shared foods named |
+| Basket | U/I/C/E | Units added, scaled servings, pantry left out, PDF in both languages, withdrawn recipe |
+| Motion | C/E | Calm button kept, reduced motion of the device, contrast while things move |
 
 ## Phase 0 foundation coverage
 

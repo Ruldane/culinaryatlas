@@ -10,15 +10,14 @@ import { BasketDrawing } from './PushToBasket';
 export function BasketLink() {
   const count = useBasket().length;
   return (
-    <Link
-      to="/basket"
-      className={styles.link}
-      data-basket=""
-      aria-label={count > 0 ? t('nav.basket.count', { count }) : undefined}
-    >
+    <Link to="/basket" className={styles.link} data-basket="">
       <BasketDrawing key={count} className={count > 0 ? styles.jump : styles.icon} />
-      {t('nav.basket')}
-      {count > 0 && <span className={styles.count}>{count}</span>}
+      {t('nav.basket')}{' '}
+      {count > 0 && (
+        <span className={styles.count}>
+          <span className="visually-hidden">{t('nav.basket.count')}</span> {count}
+        </span>
+      )}
     </Link>
   );
 }

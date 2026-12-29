@@ -10,6 +10,7 @@ import pytest
 sys.path.insert(0, str(Path(__file__).resolve().parents[2] / "backend"))
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
+from app.ai.kitchen.service import KEPT_FOR as KITCHEN
 from app.ai.photos.service import KEPT_FOR as SHELF
 from app.modules.privacy import retention
 
@@ -18,6 +19,7 @@ import backup
 ROOT = Path(__file__).resolve().parents[2]
 PROMISES = [
     ("shelf", SHELF, timedelta(days=1), ("one day", "un jour")),
+    ("kitchen", KITCHEN, timedelta(days=7), ("7 days", "7 jours")),
     ("assistant", retention.ASSISTANT, timedelta(days=180), ("180 days", "180 jours")),
     ("news", retention.NEWS, timedelta(days=90), ("90 days", "90 jours")),
     ("reports", retention.CLOSED_REPORTS, timedelta(days=365), ("one year", "un an")),

@@ -11,8 +11,8 @@
   content: '';
   position: absolute;
   z-index: -1;
-  inset: -8rem 0 auto;
-  block-size: calc(8rem + 92vw);
+  inset: -16rem 0 auto;
+  block-size: calc(16rem + 92vw);
   background:
     repeating-linear-gradient(90deg, rgb(255 253 248 / 34%) 0 3rem, transparent 3rem 6rem),
     repeating-linear-gradient(rgb(255 253 248 / 34%) 0 3rem, transparent 3rem 6rem),

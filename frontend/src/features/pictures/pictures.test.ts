@@ -16,6 +16,15 @@ test.each([
   ['fresh coriander', 'herb'],
   ['gousses d’ail', 'garlic'],
   ['œufs', 'egg'],
+  ['courgettes', 'cucumber'],
+  ['butternut squash', 'carrot'],
+  ['sweet potatoes', 'potato'],
+  ['pomegranate seeds', undefined],
+  ['ground beef', 'meat'],
+  ['ginger', undefined],
+  ['butter beans', 'bean'],
+  ['buttermilk', 'milk'],
+  ['oyster sauce', 'oil'],
 ])('%s is drawn as %s', (name, food) => {
   expect(pictureOf(name)).toBe(food);
 });
@@ -44,6 +53,7 @@ test.each([
   ['Faites mijoter une heure.', 'pot'],
   ['Leave the dough to rest.', 'clock'],
   ['Taste.', 'spoon'],
+  ['Soften the onions in the oil.', 'pan'],
 ])('%s shows %s', (instruction, action) => {
   expect(actionOf(instruction)).toBe(action);
 });

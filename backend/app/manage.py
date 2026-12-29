@@ -23,6 +23,7 @@ def read_arguments(arguments: Sequence[str] | None = None) -> argparse.Namespace
     command.add_argument(
         "--administrator", action="store_true", help="the person can also administer the site"
     )
+    command.add_argument("--count", type=int, default=1, help="how many links, one a line")
     command = add(
         "reset-second-factor", commands.reset_second_factor, "for someone who lost their phone"
     )

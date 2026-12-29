@@ -1,7 +1,7 @@
 /** Texts about the basket. */
 export const basket = {
   'nav.basket': 'Basket',
-  'nav.basket.count': 'Basket, recipes inside: {count}',
+  'nav.basket.count': 'recipes inside:',
 
   'basket.push': 'Push to basket',
   'basket.push.label': 'Push {title} to the basket',
@@ -21,7 +21,7 @@ export const basket = {
   'basket.servings.label': 'People for {title}',
   'basket.servings.unknown': 'In the quantities of the recipe',
   'basket.remove': 'Take out',
-  'basket.remove.label': 'Take {title} out',
+  'basket.remove.label': 'Take out: {title}',
   'basket.together': 'Cook them together: see who does what, and when',
   'basket.clear': 'Empty the basket',
   'basket.clear.question': 'Take every recipe out?',

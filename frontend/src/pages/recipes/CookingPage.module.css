@@ -79,6 +79,11 @@
   inline-size: min(70vw, 26rem);
 }
 
+/* The gesture of the step, in motion. */
+.scene {
+  inline-size: clamp(6rem, 18vw, 16rem);
+}
+
 /* Always within reach of a thumb. */
 .controls {
   position: sticky;
@@ -159,11 +164,7 @@
   }
 
   .step:not(:has(.done)) {
-    grid-template-columns: auto 1fr;
+    grid-template-columns: auto 1fr auto;
     align-items: start;
   }
-}
-
-.scene {
-  inline-size: clamp(5rem, 14vw, 11rem);
 }
