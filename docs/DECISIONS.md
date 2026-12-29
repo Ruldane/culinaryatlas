@@ -91,12 +91,16 @@ The owner asked for ten more features, a basket with a PDF, classics of nearly e
 - **The basket stays in the browser.** The server computes and forgets, so no table and no account are needed.
 - **Approval of many recipes at once** carries the version of each one that was on the screen. A recipe that changed meanwhile stays in the queue.
 
+## License (2026-12-29)
+
+The owner chose the [MIT license](../LICENSE) for the project. Imported recipes, photos, fonts and libraries keep their own: see [RIGHTS](product/RIGHTS.md).
+
 ## Owner decisions still needed
 
 - (Before launch) Product/brand name and final visual identity.
 - (To turn the AI on) Anthropic key and budget.
 - (Before launch) Opening of registration, production region and hosting, mail service.
-- (Before launch) Reading of the privacy and rules pages by someone who knows the law, name of the publisher, license of the project.
+- (Before launch) Reading of the privacy and rules pages by someone who knows the law, name of the publisher.
 - (Final review) The messaging policy and the other details in [CHOICES](delivery/CHOICES.md), which were decided alone.
 
 ## ADR template

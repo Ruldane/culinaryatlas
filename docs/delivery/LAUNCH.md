@@ -21,7 +21,7 @@
 4. **Have the privacy and rules pages read by someone who knows the law,** and add the name and address of the publisher. Then take the word "Draft" away.
 5. **Choose and pay** a server, a domain and a mail service, then follow [OPERATIONS](../engineering/OPERATIONS.md).
 6. **Connect an alert.** The site says when something is wrong, but tells nobody by itself.
-7. **Choose the name, the look, and the license of the project.** "Culinary Atlas" is a working title.
+7. **Choose the name and the look of the project.** "Culinary Atlas" is a working title.
 8. **Read the [choices](CHOICES.md) made alone,** then tick the features in PROGRESS.
 
 ## Risks

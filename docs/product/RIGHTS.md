@@ -30,6 +30,8 @@ The first 41 photos came from Wikimedia Commons with the imported recipes. The c
 
 ## Software
 
+The owner chose the [MIT license](../../LICENSE) for this project on 2026-12-29. It does not cover what is below, the recipes imported from Wikibooks, or the photos, including the one of jollof rice in the pictures of the README.
+
 | What | License | What it asks |
 |---|---|---|
 | Libraries in the browser | MIT, ISC | their text travels with the site, at `/licenses.txt`, written by the build |
@@ -46,6 +48,5 @@ Borders on a map are never neutral. The shapes are those of Natural Earth, and t
 
 ## For the owner to decide
 
-- The license of this project. Without a file, nobody else may reuse it.
 - The name and the address of the publisher, and an address for claims about rights. The law of most countries asks for them.
 - What people allow when they publish. The rules page says what they may publish, not what the site may do with it: ask the person who reads the page as a lawyer.

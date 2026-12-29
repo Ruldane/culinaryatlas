@@ -8,7 +8,7 @@
 
 ![A recipe page: the foods turn around the plate, then fly to the basket](docs/images/alive.webp)
 
-![Python 3.13](https://img.shields.io/badge/Python-3.13-20362b) ![FastAPI](https://img.shields.io/badge/FastAPI-20362b) ![React 19](https://img.shields.io/badge/React-19-20362b) ![TypeScript](https://img.shields.io/badge/TypeScript-strict-20362b) ![PostgreSQL 18](https://img.shields.io/badge/PostgreSQL-18-20362b) ![Claude](https://img.shields.io/badge/AI-Claude-b84b2a)
+![Python 3.13](https://img.shields.io/badge/Python-3.13-20362b) ![FastAPI](https://img.shields.io/badge/FastAPI-20362b) ![React 19](https://img.shields.io/badge/React-19-20362b) ![TypeScript](https://img.shields.io/badge/TypeScript-strict-20362b) ![PostgreSQL 18](https://img.shields.io/badge/PostgreSQL-18-20362b) ![Claude](https://img.shields.io/badge/AI-Claude-b84b2a) [![License: MIT](https://img.shields.io/badge/License-MIT-b84b2a)](LICENSE)
 
 [See it](#see-it) · [What it does](#what-it-does) · [Start](#start) · [How it is built](#how-it-is-built) · [Check](#check) · [Honest limits](#honest-limits)
 
@@ -165,6 +165,6 @@ The whole list is in the [launch report](docs/delivery/LAUNCH.md), the state of 
 
 Recipes from the [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook:Table_of_Contents) are under CC BY-SA 4.0, and each page names its authors. Photos come from Wikimedia Commons under free licenses, with their authors. Map shapes: Natural Earth. Fonts: Caprasimo and Hanken Grotesk, OFL. The dish in the pictures above is jollof rice, by Noahalorwu, CC BY-SA 4.0. Details in [RIGHTS](docs/product/RIGHTS.md).
 
-The owner has not chosen a license for the code yet. Until then, all rights are reserved.
+The code is under the [MIT license](LICENSE): reuse it, change it, and keep the notice. This does not cover the work of other people. Recipes imported from Wikibooks, photos, fonts and libraries keep their own licenses.
 
 Rules for contributors and agents are in [AGENTS.md](AGENTS.md).
