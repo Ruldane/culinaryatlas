@@ -52,6 +52,11 @@ import { RecipesPage } from '@/pages/recipes/RecipesPage';
 import { DraftPage } from '@/pages/studio/DraftPage';
 import { PreviewPage } from '@/pages/studio/PreviewPage';
 import { StudioPage } from '@/pages/studio/StudioPage';
+import { DinnersPage } from '@/pages/dinners/DinnersPage';
+import { DinnerPage } from '@/pages/dinners/DinnerPage';
+import { TogetherPage } from '@/pages/dinners/TogetherPage';
+import { PostcardsPage } from '@/pages/postcards/PostcardsPage';
+import { CardPage } from '@/pages/postcards/CardPage';
 
 import { Layout } from './Layout';
 import { RouteError } from './RouteError';
@@ -102,6 +107,11 @@ export const routes: RouteObject[] = [
       { path: '/journal', element: <JournalPage /> },
       { path: '/passport', element: <PassportPage /> },
       { path: '/family', element: <FamilyPage /> },
+      { path: '/dinners', element: <DinnersPage /> },
+      { path: '/dinners/:id', element: <DinnerPage /> },
+      { path: '/together', element: <TogetherPage /> },
+      { path: '/postcards', element: <PostcardsPage /> },
+      { path: '/card', element: <CardPage /> },
       { path: '/preferences', element: <PreferencesPage /> },
       { path: '/saved', element: <SavedPage /> },
       { path: '/saved/:id', element: <CollectionPage /> },

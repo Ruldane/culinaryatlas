@@ -13,6 +13,7 @@ from tests.features.mailbox import Mailbox
 from tests.features.people import Join
 
 READ, RUN = "recipe:read", "assistant:run"
+KITCHEN, CHANGE = "kitchen:read", "kitchen:write"
 
 
 def create(cook: Browser, *scopes: str, days: int = 30) -> str:
@@ -66,7 +67,14 @@ def test_a_token_reads_recipes_and_adapts_them(
 
 
 @pytest.mark.parametrize(
-    ("scope", "path"), [(RUN, "/recipes"), (RUN, "/matches?have=egg"), (READ, "/assistant/runs")]
+    ("scope", "path"),
+    [
+        (RUN, "/recipes"),
+        (RUN, "/matches?have=egg"),
+        (READ, "/assistant/runs"),
+        (READ, "/me/dinners"),
+        (CHANGE, "/me/dinners"),
+    ],
 )
 def test_a_token_does_only_what_it_was_made_for(
     scope: str, path: str, join: Join, browser: Browser
@@ -79,8 +87,30 @@ def test_a_token_does_only_what_it_was_made_for(
     assert (response.status_code, error_code(response)) == (403, "scope_missing")
 
 
+def test_reading_the_kitchen_and_changing_it_are_two_permissions(
+    join: Join, browser: Browser, add_recipe: AddRecipe
+) -> None:
+    add_recipe()
+    ada = join()
+    body = {"slug": "chicken-tagine", "serve_at": "2999-01-01T20:00:00Z"}
+    reads, changes = create(ada, KITCHEN), create(ada, CHANGE)
+
+    assert call(browser, reads, "/me/dinners").status_code == 200
+    assert error_code(call(browser, reads, "/me/dinners", body)) == "scope_missing"
+    # Too far away, so refused by the dinner itself: the permission was enough.
+    assert error_code(call(browser, changes, "/me/dinners", body)) == "invalid_request"
+
+
 @pytest.mark.parametrize(
-    "path", ["/me", "/me/tokens", "/me/preferences", "/studio/recipes", "/assistant/threads"]
+    "path",
+    [
+        "/me",
+        "/me/tokens",
+        "/me/preferences",
+        "/studio/recipes",
+        "/assistant/threads",
+        "/me/journal",
+    ],
 )
 def test_a_token_opens_nothing_else(path: str, join: Join, browser: Browser) -> None:
     token = create(join())

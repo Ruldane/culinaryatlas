@@ -8,6 +8,7 @@ from app.ai.translation import models as translation
 from app.modules.accounts import models as accounts
 from app.modules.catalog import models as catalog
 from app.modules.community import models as community
+from app.modules.dinners import models as dinners
 from app.modules.household import models as household
 from app.modules.imports import models as imports
 from app.modules.journal import models as journal
@@ -18,6 +19,7 @@ from app.modules.moderation import models as moderation
 from app.modules.notifications import models as notifications
 from app.modules.outbox import models as outbox
 from app.modules.planning import models as planning
+from app.modules.postcards import models as postcards
 from app.modules.privacy import models as privacy
 from app.modules.studio import models as studio
 
@@ -26,6 +28,7 @@ __all__ = [
     "assistant",
     "catalog",
     "community",
+    "dinners",
     "household",
     "imports",
     "journal",
@@ -38,6 +41,7 @@ __all__ = [
     "outbox",
     "photos",
     "planning",
+    "postcards",
     "privacy",
     "retrieval",
     "studio",

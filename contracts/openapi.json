@@ -3797,6 +3797,601 @@
         }
       }
     },
+    "/api/v1/me/dinners": {
+      "get": {
+        "tags": [
+          "dinners"
+        ],
+        "summary": "List Dinners",
+        "description": "Return the dinners that the person planned.",
+        "operationId": "listDinners",
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/PlannedDinners"
+                }
+              }
+            }
+          },
+          "4XX": {
+            "description": "The request was refused",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "tags": [
+          "dinners"
+        ],
+        "summary": "Plan Dinner",
+        "description": "Plan a dinner. The person sends the link themself: the site writes to nobody.",
+        "operationId": "planDinner",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/NewDinner"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "201": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/DinnerCreated"
+                }
+              }
+            }
+          },
+          "4XX": {
+            "description": "The request was refused",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/me/dinners/{dinner_id}": {
+      "get": {
+        "tags": [
+          "dinners"
+        ],
+        "summary": "Get Dinner",
+        "description": "Return the dinner as both kitchens see it.",
+        "operationId": "getDinner",
+        "parameters": [
+          {
+            "name": "dinner_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "uuid",
+              "title": "Dinner Id"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Room"
+                }
+              }
+            }
+          },
+          "4XX": {
+            "description": "The request was refused",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      },
+      "delete": {
+        "tags": [
+          "dinners"
+        ],
+        "summary": "Delete Dinner",
+        "description": "Forget a dinner. Its link stops.",
+        "operationId": "deleteDinner",
+        "parameters": [
+          {
+            "name": "dinner_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "uuid",
+              "title": "Dinner Id"
+            }
+          }
+        ],
+        "responses": {
+          "204": {
+            "description": "Successful Response"
+          },
+          "4XX": {
+            "description": "The request was refused",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/me/dinners/{dinner_id}/link": {
+      "post": {
+        "tags": [
+          "dinners"
+        ],
+        "summary": "Renew Dinner Link",
+        "description": "Make another link. The old one stops.",
+        "operationId": "renewDinnerLink",
+        "parameters": [
+          {
+            "name": "dinner_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "uuid",
+              "title": "Dinner Id"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/SecretLink"
+                }
+              }
+            }
+          },
+          "4XX": {
+            "description": "The request was refused",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/me/dinners/{dinner_id}/move": {
+      "post": {
+        "tags": [
+          "dinners"
+        ],
+        "summary": "Move Dinner",
+        "description": "Eat earlier or later, both together.",
+        "operationId": "moveDinner",
+        "parameters": [
+          {
+            "name": "dinner_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "uuid",
+              "title": "Dinner Id"
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/Move"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Room"
+                }
+              }
+            }
+          },
+          "4XX": {
+            "description": "The request was refused",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/me/dinners/{dinner_id}/progress": {
+      "post": {
+        "tags": [
+          "dinners"
+        ],
+        "summary": "Note Dinner Progress",
+        "description": "Tell the other kitchen where the host is.",
+        "operationId": "noteDinnerProgress",
+        "parameters": [
+          {
+            "name": "dinner_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "uuid",
+              "title": "Dinner Id"
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/Progress"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Room"
+                }
+              }
+            }
+          },
+          "4XX": {
+            "description": "The request was refused",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/dinners/guest": {
+      "get": {
+        "tags": [
+          "dinners"
+        ],
+        "summary": "Get Guest Dinner",
+        "description": "Return the dinner that a link opens.",
+        "operationId": "getGuestDinner",
+        "parameters": [
+          {
+            "name": "X-Link-Secret",
+            "in": "header",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "minLength": 20,
+              "maxLength": 100,
+              "title": "X-Link-Secret"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Room"
+                }
+              }
+            }
+          },
+          "4XX": {
+            "description": "The request was refused",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/dinners/guest/progress": {
+      "post": {
+        "tags": [
+          "dinners"
+        ],
+        "summary": "Note Guest Progress",
+        "description": "Tell the host where the guest is.",
+        "operationId": "noteGuestProgress",
+        "parameters": [
+          {
+            "name": "X-Link-Secret",
+            "in": "header",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "minLength": 20,
+              "maxLength": 100,
+              "title": "X-Link-Secret"
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/GuestProgress"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Room"
+                }
+              }
+            }
+          },
+          "4XX": {
+            "description": "The request was refused",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/me/postcards": {
+      "get": {
+        "tags": [
+          "postcards"
+        ],
+        "summary": "List Postcards",
+        "description": "Return the cards that the person wrote.",
+        "operationId": "listPostcards",
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Postcards"
+                }
+              }
+            }
+          },
+          "4XX": {
+            "description": "The request was refused",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "tags": [
+          "postcards"
+        ],
+        "summary": "Write Postcard",
+        "description": "Write a card. The person sends the link themself: the site writes to nobody.",
+        "operationId": "writePostcard",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/NewPostcard"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "201": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/PostcardCreated"
+                }
+              }
+            }
+          },
+          "4XX": {
+            "description": "The request was refused",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/me/postcards/{card_id}": {
+      "delete": {
+        "tags": [
+          "postcards"
+        ],
+        "summary": "Delete Postcard",
+        "description": "Take a card back. Its link stops.",
+        "operationId": "deletePostcard",
+        "parameters": [
+          {
+            "name": "card_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "uuid",
+              "title": "Card Id"
+            }
+          }
+        ],
+        "responses": {
+          "204": {
+            "description": "Successful Response"
+          },
+          "4XX": {
+            "description": "The request was refused",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/postcards/open": {
+      "post": {
+        "tags": [
+          "postcards"
+        ],
+        "summary": "Open Postcard",
+        "description": "Open a card. A button asks for it: mail programs visit links in advance.",
+        "operationId": "openPostcard",
+        "parameters": [
+          {
+            "name": "X-Link-Secret",
+            "in": "header",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "minLength": 20,
+              "maxLength": 100,
+              "title": "X-Link-Secret"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/OpenPostcard"
+                }
+              }
+            }
+          },
+          "4XX": {
+            "description": "The request was refused",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/postcards/throw-away": {
+      "post": {
+        "tags": [
+          "postcards"
+        ],
+        "summary": "Throw Postcard Away",
+        "description": "Delete a card that one did not want.",
+        "operationId": "throwPostcardAway",
+        "parameters": [
+          {
+            "name": "X-Link-Secret",
+            "in": "header",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "minLength": 20,
+              "maxLength": 100,
+              "title": "X-Link-Secret"
+            }
+          }
+        ],
+        "responses": {
+          "204": {
+            "description": "Successful Response"
+          },
+          "4XX": {
+            "description": "The request was refused",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
     "/api/v1/me/pantry/items": {
       "get": {
         "tags": [
@@ -7577,6 +8172,24 @@
         "title": "Decision",
         "description": "What to do about a report. The author reads the note, unless nothing changes."
       },
+      "DinnerCreated": {
+        "properties": {
+          "secret": {
+            "type": "string",
+            "title": "Secret"
+          },
+          "dinner": {
+            "$ref": "#/components/schemas/Room"
+          }
+        },
+        "type": "object",
+        "required": [
+          "secret",
+          "dinner"
+        ],
+        "title": "DinnerCreated",
+        "description": "The dinner, with the secret for the guest."
+      },
       "Draft": {
         "properties": {
           "id": {
@@ -8340,6 +8953,52 @@
         "title": "Guest",
         "description": "What one guest does not eat. No name: the page keeps it."
       },
+      "GuestProgress": {
+        "properties": {
+          "steps_done": {
+            "anyOf": [
+              {
+                "type": "integer",
+                "maximum": 200.0,
+                "minimum": 0.0
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Steps Done"
+          },
+          "seated": {
+            "anyOf": [
+              {
+                "type": "boolean"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Seated"
+          },
+          "name": {
+            "anyOf": [
+              {
+                "type": "string",
+                "maxLength": 40,
+                "minLength": 1,
+                "pattern": "^[^\\x00-\\x1f<>]*$"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Name"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "title": "GuestProgress",
+        "description": "The guest can also say who they are."
+      },
       "Health": {
         "properties": {
           "status": {
@@ -9005,7 +9664,9 @@
           "message",
           "approved",
           "returned",
-          "moderation"
+          "moderation",
+          "dinner",
+          "postcard"
         ],
         "title": "Kind",
         "description": "What happened."
@@ -9556,6 +10217,23 @@
         "title": "ModerationDesk",
         "description": "What waits for an administrator, the oldest first, and the latest decisions."
       },
+      "Move": {
+        "properties": {
+          "minutes": {
+            "type": "integer",
+            "maximum": 120.0,
+            "minimum": -120.0,
+            "title": "Minutes"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "minutes"
+        ],
+        "title": "Move",
+        "description": "Later, or earlier with a negative number."
+      },
       "NewCookedMeal": {
         "properties": {
           "slug": {
@@ -9604,6 +10282,28 @@
         ],
         "title": "NewCookedMeal",
         "description": "A recipe that was cooked."
+      },
+      "NewDinner": {
+        "properties": {
+          "slug": {
+            "type": "string",
+            "maxLength": 200,
+            "title": "Slug"
+          },
+          "serve_at": {
+            "type": "string",
+            "format": "date-time",
+            "title": "Serve At"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "slug",
+          "serve_at"
+        ],
+        "title": "NewDinner",
+        "description": "A dish and the hour when both tables sit down."
       },
       "NewDraft": {
         "properties": {
@@ -9847,6 +10547,52 @@
         ],
         "title": "NewPantryItems",
         "description": "Things to add at once. What is there already grows."
+      },
+      "NewPostcard": {
+        "properties": {
+          "slug": {
+            "type": "string",
+            "maxLength": 200,
+            "title": "Slug"
+          },
+          "to": {
+            "type": "string",
+            "maxLength": 40,
+            "minLength": 1,
+            "pattern": "^[^\\x00-\\x1f]*$",
+            "title": "To"
+          },
+          "words": {
+            "type": "string",
+            "maxLength": 600,
+            "minLength": 1,
+            "pattern": "^[^\\x00]*$",
+            "title": "Words"
+          },
+          "signature": {
+            "anyOf": [
+              {
+                "type": "string",
+                "maxLength": 40,
+                "minLength": 1,
+                "pattern": "^[^\\x00-\\x1f]*$"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Signature"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "slug",
+          "to",
+          "words"
+        ],
+        "title": "NewPostcard",
+        "description": "What the person writes. Without a signature, it is their public name."
       },
       "NewReport": {
         "properties": {
@@ -10101,6 +10847,60 @@
         ],
         "title": "NotificationPage",
         "description": "One page, the latest first."
+      },
+      "OpenPostcard": {
+        "properties": {
+          "to": {
+            "type": "string",
+            "title": "To"
+          },
+          "words": {
+            "type": "string",
+            "title": "Words"
+          },
+          "signature": {
+            "type": "string",
+            "title": "Signature"
+          },
+          "country": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/CountryName"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "description": "The country of the stamp."
+          },
+          "recipe": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/RecipeSummary"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "description": "Null when it is no longer public."
+          },
+          "written_at": {
+            "type": "string",
+            "format": "date-time",
+            "title": "Written At"
+          }
+        },
+        "type": "object",
+        "required": [
+          "to",
+          "words",
+          "signature",
+          "country",
+          "recipe",
+          "written_at"
+        ],
+        "title": "OpenPostcard",
+        "description": "The card, for whoever holds the link."
       },
       "OwnDecision": {
         "properties": {
@@ -10654,6 +11454,173 @@
         "title": "PlanToBuy",
         "description": "Turn the meals of a period into a list."
       },
+      "PlannedDinner": {
+        "properties": {
+          "id": {
+            "type": "string",
+            "format": "uuid",
+            "title": "Id"
+          },
+          "recipe": {
+            "$ref": "#/components/schemas/RecipeSummary"
+          },
+          "serve_at": {
+            "type": "string",
+            "format": "date-time",
+            "title": "Serve At"
+          },
+          "guest_name": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Guest Name"
+          },
+          "guest_joined": {
+            "type": "boolean",
+            "title": "Guest Joined"
+          }
+        },
+        "type": "object",
+        "required": [
+          "id",
+          "recipe",
+          "serve_at",
+          "guest_name",
+          "guest_joined"
+        ],
+        "title": "PlannedDinner",
+        "description": "A dinner in the list of its host."
+      },
+      "PlannedDinners": {
+        "properties": {
+          "items": {
+            "items": {
+              "$ref": "#/components/schemas/PlannedDinner"
+            },
+            "type": "array",
+            "title": "Items"
+          }
+        },
+        "type": "object",
+        "required": [
+          "items"
+        ],
+        "title": "PlannedDinners",
+        "description": "The dinners of a person, the latest first."
+      },
+      "PostcardCreated": {
+        "properties": {
+          "postcard": {
+            "$ref": "#/components/schemas/PostcardItem"
+          },
+          "secret": {
+            "type": "string",
+            "title": "Secret"
+          }
+        },
+        "type": "object",
+        "required": [
+          "postcard",
+          "secret"
+        ],
+        "title": "PostcardCreated",
+        "description": "The card, and the secret of its link. It is shown once."
+      },
+      "PostcardItem": {
+        "properties": {
+          "to": {
+            "type": "string",
+            "title": "To"
+          },
+          "words": {
+            "type": "string",
+            "title": "Words"
+          },
+          "signature": {
+            "type": "string",
+            "title": "Signature"
+          },
+          "country": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/CountryName"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "description": "The country of the stamp."
+          },
+          "recipe": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/RecipeSummary"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "description": "Null when it is no longer public."
+          },
+          "written_at": {
+            "type": "string",
+            "format": "date-time",
+            "title": "Written At"
+          },
+          "id": {
+            "type": "string",
+            "format": "uuid",
+            "title": "Id"
+          },
+          "opened_at": {
+            "anyOf": [
+              {
+                "type": "string",
+                "format": "date-time"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Opened At"
+          }
+        },
+        "type": "object",
+        "required": [
+          "to",
+          "words",
+          "signature",
+          "country",
+          "recipe",
+          "written_at",
+          "id",
+          "opened_at"
+        ],
+        "title": "PostcardItem",
+        "description": "A card in the list of its sender."
+      },
+      "Postcards": {
+        "properties": {
+          "items": {
+            "items": {
+              "$ref": "#/components/schemas/PostcardItem"
+            },
+            "type": "array",
+            "title": "Items"
+          }
+        },
+        "type": "object",
+        "required": [
+          "items"
+        ],
+        "title": "Postcards",
+        "description": "The cards of a person, the latest first."
+      },
       "Preferences": {
         "properties": {
           "household_size": {
@@ -10781,6 +11748,38 @@
         "type": "object",
         "title": "ProfileUpdate",
         "description": "Fields of the own profile. Those left out do not change."
+      },
+      "Progress": {
+        "properties": {
+          "steps_done": {
+            "anyOf": [
+              {
+                "type": "integer",
+                "maximum": 200.0,
+                "minimum": 0.0
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Steps Done"
+          },
+          "seated": {
+            "anyOf": [
+              {
+                "type": "boolean"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Seated"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "title": "Progress",
+        "description": "What changed in one kitchen. What is left out stays as it is."
       },
       "ReactionKind": {
         "type": "string",
@@ -11540,6 +12539,69 @@
         "title": "ReviewPage",
         "description": "A waiting recipe as readers would see it."
       },
+      "Room": {
+        "properties": {
+          "id": {
+            "type": "string",
+            "format": "uuid",
+            "title": "Id"
+          },
+          "recipe": {
+            "$ref": "#/components/schemas/RecipeSummary"
+          },
+          "serve_at": {
+            "type": "string",
+            "format": "date-time",
+            "title": "Serve At"
+          },
+          "now": {
+            "type": "string",
+            "format": "date-time",
+            "title": "Now",
+            "description": "The clock of the server, the same for both."
+          },
+          "seconds": {
+            "type": "integer",
+            "title": "Seconds",
+            "description": "Seconds between the first step and the meal."
+          },
+          "steps": {
+            "items": {
+              "$ref": "#/components/schemas/TimedStep"
+            },
+            "type": "array",
+            "title": "Steps"
+          },
+          "host": {
+            "$ref": "#/components/schemas/Seat"
+          },
+          "guest": {
+            "$ref": "#/components/schemas/Seat"
+          },
+          "mine": {
+            "type": "string",
+            "enum": [
+              "host",
+              "guest"
+            ],
+            "title": "Mine"
+          }
+        },
+        "type": "object",
+        "required": [
+          "id",
+          "recipe",
+          "serve_at",
+          "now",
+          "seconds",
+          "steps",
+          "host",
+          "guest",
+          "mine"
+        ],
+        "title": "Room",
+        "description": "The dinner, as both kitchens see it."
+      },
       "Run": {
         "properties": {
           "id": {
@@ -11851,10 +12913,48 @@
         "type": "string",
         "enum": [
           "recipe:read",
-          "assistant:run"
+          "assistant:run",
+          "kitchen:read",
+          "kitchen:write"
         ],
         "title": "Scope",
         "description": "What a token opens."
+      },
+      "Seat": {
+        "properties": {
+          "name": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Name"
+          },
+          "joined": {
+            "type": "boolean",
+            "title": "Joined"
+          },
+          "steps_done": {
+            "type": "integer",
+            "title": "Steps Done"
+          },
+          "seated": {
+            "type": "boolean",
+            "title": "Seated"
+          }
+        },
+        "type": "object",
+        "required": [
+          "name",
+          "joined",
+          "steps_done",
+          "seated"
+        ],
+        "title": "Seat",
+        "description": "One of the two kitchens."
       },
       "SecondFactorSetup": {
         "properties": {
@@ -11875,6 +12975,20 @@
         ],
         "title": "SecondFactorSetup",
         "description": "What an authenticator application needs. Shown once."
+      },
+      "SecretLink": {
+        "properties": {
+          "secret": {
+            "type": "string",
+            "title": "Secret"
+          }
+        },
+        "type": "object",
+        "required": [
+          "secret"
+        ],
+        "title": "SecretLink",
+        "description": "The secret of a link. It is shown once: the site only keeps its hash."
       },
       "SeenRecipe": {
         "properties": {

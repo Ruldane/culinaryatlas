@@ -12,6 +12,7 @@ from app.ai.photos.models import PantryPhoto
 from app.modules.accounts.models import ApiToken, Profile, User, UserSession
 from app.modules.catalog.models import Recipe, RecipeIngredient, RecipeStep, RecipeVersion
 from app.modules.community.models import Block, Comment, CommunitySettings, Follow, Reaction
+from app.modules.dinners.models import Dinner
 from app.modules.household.models import PantryItem, UserPreferences
 from app.modules.journal.models import CookedMeal
 from app.modules.library.models import Collection, CollectionItem, Favorite
@@ -20,6 +21,7 @@ from app.modules.messaging.models import Conversation, Message
 from app.modules.moderation.models import Appeal, ModerationAction, Report
 from app.modules.notifications.models import MutedKinds, Notification
 from app.modules.planning.models import MealPlanEntry, ShoppingItem, ShoppingList
+from app.modules.postcards.models import Postcard
 from app.modules.studio.models import RecipeDraft
 
 Rows = list[dict[str, Any]]
@@ -99,6 +101,14 @@ def _kitchen(user_id: UUID) -> dict[str, Query]:
             CookedMeal.next_time,
             CookedMeal.created_at,
         ).where(CookedMeal.user_id == user_id),
+        "shared_dinners": select(Recipe.slug, Dinner.serve_at, Dinner.guest_name, Dinner.created_at)
+        .join(Recipe, Recipe.id == Dinner.recipe_id)
+        .where(Dinner.user_id == user_id),
+        "postcards": select(
+            Recipe.slug, Postcard.recipient, Postcard.words, Postcard.signature, Postcard.created_at
+        )
+        .join(Recipe, Recipe.id == Postcard.recipe_id)
+        .where(Postcard.user_id == user_id),
         "shopping_lists": _all_of(ShoppingList, ShoppingList.user_id == user_id),
         "shopping_items": _all_of(ShoppingItem, ShoppingItem.list_id.in_(lists)),
         "kitchen_requests": _all_of(KitchenRequest, KitchenRequest.user_id == user_id),

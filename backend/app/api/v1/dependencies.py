@@ -114,6 +114,10 @@ def require_administrator(user: CurrentUser) -> User:
 Administrator = Annotated[User, Depends(require_administrator)]
 
 
+# The secret of a link stands after its "#": the address that is logged never holds it.
+LinkSecret = Annotated[str, Header(alias="X-Link-Secret", min_length=20, max_length=100)]
+
+
 def client_address(request: Request) -> str:
     """Return the address of the visitor, as reported by our own web server."""
     return request.client.host if request.client else "unknown"

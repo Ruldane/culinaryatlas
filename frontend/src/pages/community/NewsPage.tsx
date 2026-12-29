@@ -66,6 +66,8 @@ function sayWhat({ kind, actor, recipe }: NotificationItem): string {
 function addressOf({ kind, actor, recipe }: NotificationItem): string {
   if (kind === 'moderation') return '/account/decisions';
   if (kind === 'message') return `/messages/${actor?.handle ?? ''}`;
+  if (kind === 'dinner') return '/dinners';
+  if (kind === 'postcard') return '/postcards';
   if (kind === 'follow') return `/cooks/${actor?.handle ?? ''}`;
   return recipe?.slug ? `/recipes/${recipe.slug}` : `/studio/${recipe?.id ?? ''}`;
 }

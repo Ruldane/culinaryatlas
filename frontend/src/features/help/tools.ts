@@ -16,6 +16,8 @@ export const TOOLS = {
   studio: '/studio',
   feed: '/feed',
   messages: '/messages',
+  dinners: '/dinners',
+  postcards: '/postcards',
   preferences: '/preferences',
 } as const;
 

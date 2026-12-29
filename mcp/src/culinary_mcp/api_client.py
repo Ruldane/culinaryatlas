@@ -22,10 +22,15 @@ HOW_TO_CONNECT = (
 _REFUSALS = {
     "token_invalid": "The access token is wrong, expired or revoked. Create a new one on the site.",
     "scope_missing": "The access token does not allow this. Create one with the scope it needs.",
-    "not_found": "Nothing public has this name. Use a slug that search_recipes returned.",
+    "not_found": (
+        "Nothing public has this name, or it is not the person's. "
+        "Use a slug or an id that another tool returned."
+    ),
     "assistant_busy": "An answer is already being written. Read it with get_assistant_run first.",
     "assistant_off": "The part that writes recipes is not open to this person yet.",
     "too_many_threads": "Too many conversations. The person must delete one on the site.",
+    "too_many_dinners": "Too many dinners are planned. The person must delete one on the site.",
+    "too_many_postcards": "Too many postcards. The person must delete one on the site.",
     "invalid_request": "The API refused these values.",
 }
 

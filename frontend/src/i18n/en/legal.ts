@@ -11,7 +11,7 @@ export const legal = {
   'privacy.keep.account':
     'Your email address, to sign you in and to write to you about your account. Nobody else sees it. Your password is stored in a form that cannot be read back.',
   'privacy.keep.words':
-    'What you write or choose: your profile, recipes, photos, comments, reactions, messages, lists, pantry, meals, cooking journal, tastes and questions to the assistant.',
+    'What you write or choose: your profile, recipes, photos, comments, reactions, messages, lists, pantry, meals, cooking journal, tastes, shared dinners, postcards and questions to the assistant.',
   'privacy.keep.cookie':
     'One cookie, which keeps you signed in for 30 days. Your language, your basket and the way you like the pages stay in your browser. No advertising, no measuring of visitors, no other company in the pages.',
   'privacy.keep.photo': 'Photos lose the place and the date that a camera hides in them.',
@@ -29,6 +29,8 @@ export const legal = {
   'privacy.time.shelf': 'Photos of your shelf: until they are read, one day at most.',
   'privacy.time.kitchen':
     'Recipes that you told or photographed, and calls for help while cooking: 7 days. The photo of a card goes as soon as it is read.',
+  'privacy.time.links':
+    'Shared dinners, with the first name that a guest gave: 30 days after the dinner. Postcards: 90 days. The person who receives one can delete it.',
   'privacy.time.assistant': 'Conversations with the assistant: 180 days after the last question.',
   'privacy.time.news': 'News on your page: 90 days.',
   'privacy.time.reports':

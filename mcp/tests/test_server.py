@@ -23,6 +23,33 @@ TOOLS = {
     "get_recipe",
     "request_adaptation",
     "get_assistant_run",
+    "plan_shared_dinner",
+    "list_shared_dinners",
+    "get_shared_dinner",
+    "move_shared_dinner",
+    "list_postcards",
+    "write_postcard",
+}
+# None of them can publish, send, or delete.
+CHANGING = {
+    "write_postcard",
+    "request_adaptation",
+    "plan_shared_dinner",
+    "move_shared_dinner",
+}
+# The routes behind the tools, as the contract writes them.
+ROUTES = {
+    "get": [
+        "me/postcards",
+        "recipes",
+        "recipes/{slug}",
+        "cuisines",
+        "matches",
+        "assistant/runs/{run_id}",
+        "me/dinners",
+        "me/dinners/{dinner_id}",
+    ],
+    "post": ["me/postcards", "assistant/runs", "me/dinners", "me/dinners/{dinner_id}/move"],
 }
 
 Connect = Callable[..., Client]
@@ -41,7 +68,7 @@ async def test_exposes_only_the_agreed_tools(connect: Connect) -> None:
     # Nothing publishes, administers, reads private messages, or runs a command or a query.
     assert set(tools) == TOOLS
     changing = {name for name, tool in tools.items() if not (tool.annotations or 1).read_only_hint}
-    assert changing == {"request_adaptation"}
+    assert changing == CHANGING
     assert all(tool.description and tool.output_schema for tool in tools.values())
     for tool in tools.values():
         properties = tool.input_schema.get("properties", {})
@@ -54,8 +81,9 @@ def test_the_choices_are_those_of_the_api() -> None:
 
     assert list(get_args(discovery.Group)) == schemas["FoodGroup"]["enum"]
     assert set(get_args(assistant.Appliance)) < set(schemas["Appliance"]["enum"])
-    for path in ("recipes", "recipes/{slug}", "cuisines", "matches", "assistant/runs/{run_id}"):
-        assert "get" in contract["paths"][f"/api/v1/{path}"]
+    for method, paths in ROUTES.items():
+        for path in paths:
+            assert method in contract["paths"][f"/api/v1/{path}"]
 
 
 @pytest.mark.anyio

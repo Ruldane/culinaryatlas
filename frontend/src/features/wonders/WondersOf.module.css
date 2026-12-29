@@ -1,0 +1,52 @@
+.wonders {
+  padding: var(--space-5) var(--page-gutter);
+}
+
+.wonders h2 {
+  margin: 0 0 var(--space-4);
+  font-size: var(--text-title);
+}
+
+.wonders ul {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 17rem), 1fr));
+  gap: var(--space-3);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.wonders li {
+  position: relative;
+  display: grid;
+  grid-template-columns: 3rem 1fr;
+  gap: var(--space-3);
+  align-items: center;
+  padding: var(--space-3) var(--space-4);
+  border-radius: 1.2rem;
+  background: var(--color-surface);
+  transition: background-color 260ms;
+}
+
+.wonders li:hover {
+  background: var(--color-warm);
+}
+
+.wonders li svg {
+  transition: transform 420ms var(--ease-serve);
+}
+
+.wonders li:hover svg {
+  transform: rotate(-12deg) scale(1.15);
+}
+
+.wonders a {
+  font-weight: 650;
+  text-decoration: none;
+}
+
+.wonders a::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+}

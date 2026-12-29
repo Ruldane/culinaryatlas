@@ -12,7 +12,7 @@ export const legal: Record<keyof typeof en, string> = {
   'privacy.keep.account':
     'Votre adresse e-mail, pour vous connecter et vous écrire au sujet de votre compte. Personne d’autre ne la voit. Votre mot de passe est gardé sous une forme impossible à relire.',
   'privacy.keep.words':
-    'Ce que vous écrivez ou choisissez : profil, recettes, photos, commentaires, réactions, messages, listes, garde-manger, repas, carnet de cuisine, goûts et questions à l’assistant.',
+    'Ce que vous écrivez ou choisissez : profil, recettes, photos, commentaires, réactions, messages, listes, garde-manger, repas, carnet de cuisine, goûts, dîners partagés, cartes postales et questions à l’assistant.',
   'privacy.keep.cookie':
     'Un seul cookie, qui vous garde connecté pendant 30 jours. Votre langue, votre panier et vos préférences d’affichage restent dans votre navigateur. Pas de publicité, pas de mesure des visites, aucune autre entreprise dans les pages.',
   'privacy.keep.photo': 'Les photos perdent le lieu et la date que l’appareil y cache.',
@@ -32,6 +32,8 @@ export const legal: Record<keyof typeof en, string> = {
   'privacy.time.shelf': 'Les photos de votre étagère : le temps de les lire, un jour au plus.',
   'privacy.time.kitchen':
     'Les recettes racontées ou photographiées, et les appels à l’aide en cuisine : 7 jours. La photo d’une fiche part dès qu’elle est lue.',
+  'privacy.time.links':
+    'Dîners partagés, avec le prénom donné par un invité : 30 jours après le dîner. Cartes postales : 90 jours. La personne qui en reçoit une peut la supprimer.',
   'privacy.time.assistant':
     'Les conversations avec l’assistant : 180 jours après la dernière question.',
   'privacy.time.news': 'Les nouvelles sur votre page : 90 jours.',

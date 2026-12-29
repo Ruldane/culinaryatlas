@@ -95,4 +95,16 @@ export const help = {
     'Tick your allergens, diets and foods, the size of your table and your machines.',
   'help.preferences.gives':
     'Suggestions without those foods, and the right number of servings. It reads names, not labels: with an allergy, check the packages.',
+
+  'help.dinners.does': 'It lets two distant kitchens cook the same dish at the same time.',
+  'help.dinners.asks':
+    'Choose a dish and an hour, then send the link to the other person. They need no account.',
+  'help.dinners.gives':
+    'One table on two screens: the same steps at the same hours, how far the other one is, and the same second to sit down. The site sends nothing by itself.',
+
+  'help.postcards.does': 'It turns a dish into a postcard with a stamp of its country.',
+  'help.postcards.asks':
+    'Choose the dish, write a first name and a few words, then send the link by the way you like.',
+  'help.postcards.gives':
+    'A card that opens without an account for 90 days. You learn when it is opened, and whoever receives it can throw it away.',
 } as const;

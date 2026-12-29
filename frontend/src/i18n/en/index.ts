@@ -5,6 +5,7 @@ import { basket } from './basket';
 import { common } from './common';
 import { community } from './community';
 import { cooking } from './cooking';
+import { dinners } from './dinners';
 import { help } from './help';
 import { household } from './household';
 import { ideas } from './ideas';
@@ -14,6 +15,7 @@ import { legal } from './legal';
 import { library } from './library';
 import { operations } from './operations';
 import { planning } from './planning';
+import { postcards } from './postcards';
 import { reading } from './reading';
 import { recipes } from './recipes';
 import { security } from './security';
@@ -41,6 +43,8 @@ export const subjects = [
   basket,
   ideas,
   journal,
+  dinners,
+  postcards,
 ];
 
 /** Every text of the interface. */
@@ -65,4 +69,6 @@ export const texts = {
   ...basket,
   ...ideas,
   ...journal,
+  ...dinners,
+  ...postcards,
 };

@@ -1,5 +1,6 @@
 """The few routes that an access token opens. All the others know sessions only."""
 
+from collections.abc import Callable
 from typing import Annotated
 
 from fastapi import Depends, Header, Request
@@ -53,24 +54,28 @@ def read_recipes(
     return _read_token(db, limiter, settings, authorization, Scope.RECIPE_READ)
 
 
-def run_assistant(
-    request: Request,
-    db: Db,
-    limiter: Limiter,
-    settings: AppSettings,
-    visitor: Visitor,
-    session: SessionToken = None,
-    x_csrf_token: Annotated[str, Header(include_in_schema=False)] = "",
-    authorization: Authorization = None,
-) -> User:
-    """Return the person behind the token or the session.
+def _act(scope: Scope) -> Callable[..., User]:
+    """Accept a session, or a token that has this scope."""
 
-    A browser never adds a token by itself, so only the session needs the CSRF proof.
-    """
-    if authorization is None:
-        return require_user(request, visitor, session, x_csrf_token)
-    return _read_token(db, limiter, settings, authorization, Scope.ASSISTANT_RUN)
+    def find_person(
+        request: Request,
+        db: Db,
+        limiter: Limiter,
+        settings: AppSettings,
+        visitor: Visitor,
+        session: SessionToken = None,
+        x_csrf_token: Annotated[str, Header(include_in_schema=False)] = "",
+        authorization: Authorization = None,
+    ) -> User:
+        # A browser never adds a token by itself, so only the session needs the CSRF proof.
+        if authorization is None:
+            return require_user(request, visitor, session, x_csrf_token)
+        return _read_token(db, limiter, settings, authorization, scope)
+
+    return find_person
 
 
 RecipeReader = Annotated[User | None, Depends(read_recipes)]
-AssistantUser = Annotated[User, Depends(run_assistant)]
+AssistantUser = Annotated[User, Depends(_act(Scope.ASSISTANT_RUN))]
+KitchenReader = Annotated[User, Depends(_act(Scope.KITCHEN_READ))]
+KitchenWriter = Annotated[User, Depends(_act(Scope.KITCHEN_WRITE))]

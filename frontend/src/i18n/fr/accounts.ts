@@ -75,6 +75,9 @@ export const accounts: Record<keyof typeof en, string> = {
   'tokens.name.hint': 'Par exemple : mon aide à la maison.',
   'tokens.scopes': 'Ce qu’il peut faire',
   'tokens.scope.recipe:read': 'Chercher des recettes, sans ce que j’écarte',
+  'tokens.scope.kitchen:read': 'Lire mes petites merveilles : dîners partagés, voyages et le reste',
+  'tokens.scope.kitchen:write':
+    'Y ajouter des choses pour moi. Il ne supprime, n’envoie et ne publie rien',
   'tokens.scope.assistant:run': 'Interroger l’assistant pour moi et lire ses réponses',
   'tokens.days': 'Il marche pendant',
   'tokens.days.7': '7 jours',

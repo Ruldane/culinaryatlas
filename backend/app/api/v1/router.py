@@ -8,6 +8,7 @@ from app.api.v1 import (
     auth,
     basket,
     community,
+    dinners,
     household,
     ideas,
     imports,
@@ -21,6 +22,7 @@ from app.api.v1 import (
     pantry,
     photos,
     planning,
+    postcards,
     privacy,
     profiles,
     recipes,
@@ -57,6 +59,8 @@ router.include_router(moderation.router)
 router.include_router(moderation.admin_router)
 router.include_router(household.router)
 router.include_router(ideas.router)
+router.include_router(dinners.router)
+router.include_router(postcards.router)
 router.include_router(pantry.router)
 router.include_router(basket.router)
 router.include_router(planning.router)

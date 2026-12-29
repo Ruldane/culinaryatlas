@@ -74,6 +74,8 @@ export const accounts = {
   'tokens.name.hint': 'For example: my helper at home.',
   'tokens.scopes': 'What it can do',
   'tokens.scope.recipe:read': 'Search recipes, applying what I leave out',
+  'tokens.scope.kitchen:read': 'Read my little wonders: shared dinners, journeys, and the rest',
+  'tokens.scope.kitchen:write': 'Add to them for me. It never deletes, sends or publishes',
   'tokens.scope.assistant:run': 'Ask the assistant for me, and read its answers',
   'tokens.days': 'It works for',
   'tokens.days.7': '7 days',

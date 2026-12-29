@@ -100,4 +100,17 @@ export const help: Record<keyof typeof en, string> = {
     'Cochez vos allergènes, régimes et aliments, la taille de votre table et vos appareils.',
   'help.preferences.gives':
     'Des propositions sans ces aliments, et le bon nombre de parts. Le site lit des noms, pas des étiquettes : en cas d’allergie, vérifiez les emballages.',
+
+  'help.dinners.does':
+    'Il permet à deux cuisines éloignées de préparer le même plat en même temps.',
+  'help.dinners.asks':
+    'Choisissez un plat et une heure, puis envoyez le lien à l’autre personne. Elle n’a pas besoin de compte.',
+  'help.dinners.gives':
+    'Une seule table sur deux écrans : les mêmes étapes aux mêmes heures, où en est l’autre, et la même seconde pour passer à table. Le site n’envoie rien tout seul.',
+
+  'help.postcards.does': 'Il transforme un plat en carte postale, avec le timbre de son pays.',
+  'help.postcards.asks':
+    'Choisissez le plat, écrivez un prénom et quelques mots, puis envoyez le lien par le moyen que vous aimez.',
+  'help.postcards.gives':
+    'Une carte qui s’ouvre sans compte pendant 90 jours. Vous apprenez quand elle est ouverte, et la personne qui la reçoit peut la jeter.',
 };

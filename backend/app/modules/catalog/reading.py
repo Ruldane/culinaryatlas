@@ -22,7 +22,7 @@ def summarize(slug: str, version: RecipeVersion) -> RecipeSummary:
     return RecipeSummary.model_validate(fields | {"slug": slug})
 
 
-def get_recipe(db: Session, slug: str) -> RecipeDetail:
+def find_public(db: Session, slug: str) -> tuple[Recipe, RecipeVersion]:
     """Return a published recipe. A hidden one looks as if it did not exist."""
     row = db.execute(
         select(Recipe, RecipeVersion)
@@ -32,7 +32,12 @@ def get_recipe(db: Session, slug: str) -> RecipeDetail:
     if row is None:
         raise ApiError(404, "not_found", "This recipe does not exist.")
     recipe, version = row
-    return describe_version(db, recipe, version)
+    return recipe, version
+
+
+def get_recipe(db: Session, slug: str) -> RecipeDetail:
+    """Return a published recipe as its page shows it."""
+    return describe_version(db, *find_public(db, slug))
 
 
 def describe_version(db: Session, recipe: Recipe, version: RecipeVersion) -> RecipeDetail:

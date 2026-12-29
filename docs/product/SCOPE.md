@@ -49,8 +49,10 @@ Priority: P0 = core launch foundation; P1 = community and household expansion; P
 | F34 | P2 | A table for everyone | Find dishes for guests with different exclusions, or the smallest change; names never leave the page. |
 | F35 | P2 | Everything hot at once | One timeline for several recipes, counted back from dinner; estimates are labeled. |
 | F36 | P2 | Cousins around the world | Recipes of other countries that share the main foods, and which ones. |
+| F37 | P2 | Dinner together, far apart | Two distant kitchens follow the same steps on one clock and sit down together; the guest needs no account. |
+| F38 | P2 | Edible postcards | A dish with a few words and a stamp, opened from a private link. |
 
-The owner asked for F27 to F36 on 2026-12-29, together with three things that belong to no single feature: a basket that turns recipes into a shopping list on paper (PDF), classics of nearly every country, and a site that feels alive.
+The owner asked for F27 to F36 on 2026-12-29, together with three things that belong to no single feature: a basket that turns recipes into a shopping list on paper (PDF), classics of nearly every country, and a site that feels alive. F37 to F46, the ten little wonders, were asked the same day, each one also in the MCP server.
 
 ## Core flows
 

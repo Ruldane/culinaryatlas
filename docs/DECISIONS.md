@@ -104,6 +104,13 @@ The owner found `/recipes` hard to read and asked for filters such as quick and 
 - **"No meat or fish" reads the food list.** It is a help to choose, not a promise about a diet, and the page says so.
 - The API only gained optional parameters and one field, so older clients keep working.
 
+## Programs and the little wonders (2026-12-29)
+
+- **Asked by the owner:** every feature is also a tool of the MCP server.
+- **Two new token scopes**, `kitchen:read` and `kitchen:write`, chosen one by one on the page of the tokens. Older tokens do not have them. They open only the routes that use `KitchenReader` and `KitchenWriter` in [token_access.py](../backend/app/api/v1/token_access.py).
+- **Refused:** one scope for everything (a program that reads would also write), and tools that delete or send.
+- **Private links** hold their secret after the `#`, and the API receives it in a header. An address with the secret would stay in logs.
+
 ## License (2026-12-29)
 
 The owner chose the [MIT license](../LICENSE) for the project. Imported recipes, photos, fonts and libraries keep their own: see [RIGHTS](product/RIGHTS.md).

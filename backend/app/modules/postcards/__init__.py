@@ -1,0 +1,1 @@
+"""Dishes sent as postcards."""

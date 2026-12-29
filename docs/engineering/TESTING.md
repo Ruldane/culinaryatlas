@@ -54,6 +54,8 @@ U = unit; I = integration/API; C = frontend component; E = Playwright end-to-end
 | F34 | I/C/E | Several guests, smallest change, names never sent |
 | F35 | U/I/C/E | Hands on one dish at a time, estimates labeled |
 | F36 | I/C | Other countries only, shared foods named |
+| F37 | U/I/C/E | One clock, link without account, new link closes the old one, another person sees nothing, bounds of time and steps |
+| F38 | I/C/E | Opened by a button, opened once for the sender, thrown away, no link inside, recipe withdrawn, 90 days |
 | Basket | U/I/C/E | Units added, scaled servings, pantry left out, PDF in both languages, withdrawn recipe |
 | Motion | C/E | Calm button kept, reduced motion of the device, contrast while things move |
 

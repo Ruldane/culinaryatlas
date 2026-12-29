@@ -17,10 +17,16 @@ The server calls the API with the access token of one person. It holds no busine
 | match_ingredients | Recipes ranked by what is at hand | recipe:read |
 | request_adaptation | Ask for a private new version; nothing is published | assistant:run |
 | get_assistant_run | The checked answer of one's own request | assistant:run |
+| list_shared_dinners, get_shared_dinner | Dinners of two distant kitchens (F37) | kitchen:read |
+| plan_shared_dinner, move_shared_dinner | Plan one and get the link for the guest, or change its hour | kitchen:write |
+| list_postcards | Postcards, and which ones were opened (F38) | kitchen:read |
+| write_postcard | Write one and get its link | kitchen:write |
 
 Resources: `culinary://recipes/{slug}` and `culinary://cuisines`, with the scope recipe:read.
 
-A future pantry tool requires separate consent, identity scoping and an ADR. Private messages, administration, fetching of an address, shell, SQL and publication are never exposed.
+A future pantry tool requires separate consent, identity scoping and an ADR. A tool that gives a private link gives it to the person: no tool sends anything. Nothing deletes either: that stays on the site.
+
+Private messages, administration, fetching of an address, shell, SQL and publication are never exposed.
 
 ### Set it up
 

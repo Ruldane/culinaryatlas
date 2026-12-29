@@ -761,6 +761,19 @@ export type Decision = {
 };
 
 /**
+ * DinnerCreated
+ *
+ * The dinner, with the secret for the guest.
+ */
+export type DinnerCreated = {
+    /**
+     * Secret
+     */
+    secret: string;
+    dinner: Room;
+};
+
+/**
  * Draft
  *
  * Everything the editor needs. Send `revision` back with the next save.
@@ -1157,6 +1170,26 @@ export type Guest = {
 };
 
 /**
+ * GuestProgress
+ *
+ * The guest can also say who they are.
+ */
+export type GuestProgress = {
+    /**
+     * Steps Done
+     */
+    steps_done?: number | null;
+    /**
+     * Seated
+     */
+    seated?: boolean | null;
+    /**
+     * Name
+     */
+    name?: string | null;
+};
+
+/**
  * Health
  *
  * The process is alive.
@@ -1547,7 +1580,7 @@ export type KeptState = {
  *
  * What happened.
  */
-export type Kind = 'follow' | 'comment' | 'message' | 'approved' | 'returned' | 'moderation';
+export type Kind = 'follow' | 'comment' | 'message' | 'approved' | 'returned' | 'moderation' | 'dinner' | 'postcard';
 
 /**
  * KitchenHelp
@@ -1883,6 +1916,18 @@ export type ModerationDesk = {
 };
 
 /**
+ * Move
+ *
+ * Later, or earlier with a negative number.
+ */
+export type Move = {
+    /**
+     * Minutes
+     */
+    minutes: number;
+};
+
+/**
  * NewCookedMeal
  *
  * A recipe that was cooked.
@@ -1908,6 +1953,22 @@ export type NewCookedMeal = {
      * Next Time
      */
     next_time?: string;
+};
+
+/**
+ * NewDinner
+ *
+ * A dish and the hour when both tables sit down.
+ */
+export type NewDinner = {
+    /**
+     * Slug
+     */
+    slug: string;
+    /**
+     * Serve At
+     */
+    serve_at: string;
 };
 
 /**
@@ -2021,6 +2082,30 @@ export type NewPantryItems = {
      * Items
      */
     items: Array<NewPantryItem>;
+};
+
+/**
+ * NewPostcard
+ *
+ * What the person writes. Without a signature, it is their public name.
+ */
+export type NewPostcard = {
+    /**
+     * Slug
+     */
+    slug: string;
+    /**
+     * To
+     */
+    to: string;
+    /**
+     * Words
+     */
+    words: string;
+    /**
+     * Signature
+     */
+    signature?: string | null;
 };
 
 /**
@@ -2166,6 +2251,38 @@ export type NotificationPage = {
      * Next Cursor
      */
     next_cursor: string | null;
+};
+
+/**
+ * OpenPostcard
+ *
+ * The card, for whoever holds the link.
+ */
+export type OpenPostcard = {
+    /**
+     * To
+     */
+    to: string;
+    /**
+     * Words
+     */
+    words: string;
+    /**
+     * Signature
+     */
+    signature: string;
+    /**
+     * The country of the stamp.
+     */
+    country: CountryName | null;
+    /**
+     * Null when it is no longer public.
+     */
+    recipe: RecipeSummary | null;
+    /**
+     * Written At
+     */
+    written_at: string;
 };
 
 /**
@@ -2485,6 +2602,108 @@ export type PlanToBuy = {
 };
 
 /**
+ * PlannedDinner
+ *
+ * A dinner in the list of its host.
+ */
+export type PlannedDinner = {
+    /**
+     * Id
+     */
+    id: string;
+    recipe: RecipeSummary;
+    /**
+     * Serve At
+     */
+    serve_at: string;
+    /**
+     * Guest Name
+     */
+    guest_name: string | null;
+    /**
+     * Guest Joined
+     */
+    guest_joined: boolean;
+};
+
+/**
+ * PlannedDinners
+ *
+ * The dinners of a person, the latest first.
+ */
+export type PlannedDinners = {
+    /**
+     * Items
+     */
+    items: Array<PlannedDinner>;
+};
+
+/**
+ * PostcardCreated
+ *
+ * The card, and the secret of its link. It is shown once.
+ */
+export type PostcardCreated = {
+    postcard: PostcardItem;
+    /**
+     * Secret
+     */
+    secret: string;
+};
+
+/**
+ * PostcardItem
+ *
+ * A card in the list of its sender.
+ */
+export type PostcardItem = {
+    /**
+     * To
+     */
+    to: string;
+    /**
+     * Words
+     */
+    words: string;
+    /**
+     * Signature
+     */
+    signature: string;
+    /**
+     * The country of the stamp.
+     */
+    country: CountryName | null;
+    /**
+     * Null when it is no longer public.
+     */
+    recipe: RecipeSummary | null;
+    /**
+     * Written At
+     */
+    written_at: string;
+    /**
+     * Id
+     */
+    id: string;
+    /**
+     * Opened At
+     */
+    opened_at: string | null;
+};
+
+/**
+ * Postcards
+ *
+ * The cards of a person, the latest first.
+ */
+export type Postcards = {
+    /**
+     * Items
+     */
+    items: Array<PostcardItem>;
+};
+
+/**
  * Preferences
  *
  * What the person confirmed. An empty list of appliances means that nothing was said.
@@ -2556,6 +2775,22 @@ export type ProfileUpdate = {
      * Biography
      */
     biography?: string;
+};
+
+/**
+ * Progress
+ *
+ * What changed in one kitchen. What is left out stays as it is.
+ */
+export type Progress = {
+    /**
+     * Steps Done
+     */
+    steps_done?: number | null;
+    /**
+     * Seated
+     */
+    seated?: boolean | null;
 };
 
 /**
@@ -2946,6 +3181,45 @@ export type ReviewPage = {
 };
 
 /**
+ * Room
+ *
+ * The dinner, as both kitchens see it.
+ */
+export type Room = {
+    /**
+     * Id
+     */
+    id: string;
+    recipe: RecipeSummary;
+    /**
+     * Serve At
+     */
+    serve_at: string;
+    /**
+     * Now
+     *
+     * The clock of the server, the same for both.
+     */
+    now: string;
+    /**
+     * Seconds
+     *
+     * Seconds between the first step and the meal.
+     */
+    seconds: number;
+    /**
+     * Steps
+     */
+    steps: Array<TimedStep>;
+    host: Seat;
+    guest: Seat;
+    /**
+     * Mine
+     */
+    mine: 'host' | 'guest';
+};
+
+/**
  * Run
  *
  * A request and, once it is done, its answer. Ask again until `status` is final.
@@ -3096,7 +3370,31 @@ export type SavedRecipe = {
  *
  * What a token opens.
  */
-export type Scope = 'recipe:read' | 'assistant:run';
+export type Scope = 'recipe:read' | 'assistant:run' | 'kitchen:read' | 'kitchen:write';
+
+/**
+ * Seat
+ *
+ * One of the two kitchens.
+ */
+export type Seat = {
+    /**
+     * Name
+     */
+    name: string | null;
+    /**
+     * Joined
+     */
+    joined: boolean;
+    /**
+     * Steps Done
+     */
+    steps_done: number;
+    /**
+     * Seated
+     */
+    seated: boolean;
+};
 
 /**
  * SecondFactorSetup
@@ -3114,6 +3412,18 @@ export type SecondFactorSetup = {
      * The content of the QR code.
      */
     address: string;
+};
+
+/**
+ * SecretLink
+ *
+ * The secret of a link. It is shown once: the site only keeps its hash.
+ */
+export type SecretLink = {
+    /**
+     * Secret
+     */
+    secret: string;
 };
 
 /**
@@ -6681,6 +6991,410 @@ export type GetCousinsResponses = {
 };
 
 export type GetCousinsResponse = GetCousinsResponses[keyof GetCousinsResponses];
+
+export type ListDinnersData = {
+    body?: never;
+    path?: never;
+    query?: never;
+    url: '/api/v1/me/dinners';
+};
+
+export type ListDinnersErrors = {
+    /**
+     * The request was refused
+     */
+    '4XX': ErrorResponse;
+};
+
+export type ListDinnersError = ListDinnersErrors[keyof ListDinnersErrors];
+
+export type ListDinnersResponses = {
+    /**
+     * Successful Response
+     */
+    200: PlannedDinners;
+};
+
+export type ListDinnersResponse = ListDinnersResponses[keyof ListDinnersResponses];
+
+export type PlanDinnerData = {
+    body: NewDinner;
+    path?: never;
+    query?: never;
+    url: '/api/v1/me/dinners';
+};
+
+export type PlanDinnerErrors = {
+    /**
+     * The request was refused
+     */
+    '4XX': ErrorResponse;
+};
+
+export type PlanDinnerError = PlanDinnerErrors[keyof PlanDinnerErrors];
+
+export type PlanDinnerResponses = {
+    /**
+     * Successful Response
+     */
+    201: DinnerCreated;
+};
+
+export type PlanDinnerResponse = PlanDinnerResponses[keyof PlanDinnerResponses];
+
+export type DeleteDinnerData = {
+    body?: never;
+    path: {
+        /**
+         * Dinner Id
+         */
+        dinner_id: string;
+    };
+    query?: never;
+    url: '/api/v1/me/dinners/{dinner_id}';
+};
+
+export type DeleteDinnerErrors = {
+    /**
+     * The request was refused
+     */
+    '4XX': ErrorResponse;
+};
+
+export type DeleteDinnerError = DeleteDinnerErrors[keyof DeleteDinnerErrors];
+
+export type DeleteDinnerResponses = {
+    /**
+     * Successful Response
+     */
+    204: void;
+};
+
+export type DeleteDinnerResponse = DeleteDinnerResponses[keyof DeleteDinnerResponses];
+
+export type GetDinnerData = {
+    body?: never;
+    path: {
+        /**
+         * Dinner Id
+         */
+        dinner_id: string;
+    };
+    query?: never;
+    url: '/api/v1/me/dinners/{dinner_id}';
+};
+
+export type GetDinnerErrors = {
+    /**
+     * The request was refused
+     */
+    '4XX': ErrorResponse;
+};
+
+export type GetDinnerError = GetDinnerErrors[keyof GetDinnerErrors];
+
+export type GetDinnerResponses = {
+    /**
+     * Successful Response
+     */
+    200: Room;
+};
+
+export type GetDinnerResponse = GetDinnerResponses[keyof GetDinnerResponses];
+
+export type RenewDinnerLinkData = {
+    body?: never;
+    path: {
+        /**
+         * Dinner Id
+         */
+        dinner_id: string;
+    };
+    query?: never;
+    url: '/api/v1/me/dinners/{dinner_id}/link';
+};
+
+export type RenewDinnerLinkErrors = {
+    /**
+     * The request was refused
+     */
+    '4XX': ErrorResponse;
+};
+
+export type RenewDinnerLinkError = RenewDinnerLinkErrors[keyof RenewDinnerLinkErrors];
+
+export type RenewDinnerLinkResponses = {
+    /**
+     * Successful Response
+     */
+    200: SecretLink;
+};
+
+export type RenewDinnerLinkResponse = RenewDinnerLinkResponses[keyof RenewDinnerLinkResponses];
+
+export type MoveDinnerData = {
+    body: Move;
+    path: {
+        /**
+         * Dinner Id
+         */
+        dinner_id: string;
+    };
+    query?: never;
+    url: '/api/v1/me/dinners/{dinner_id}/move';
+};
+
+export type MoveDinnerErrors = {
+    /**
+     * The request was refused
+     */
+    '4XX': ErrorResponse;
+};
+
+export type MoveDinnerError = MoveDinnerErrors[keyof MoveDinnerErrors];
+
+export type MoveDinnerResponses = {
+    /**
+     * Successful Response
+     */
+    200: Room;
+};
+
+export type MoveDinnerResponse = MoveDinnerResponses[keyof MoveDinnerResponses];
+
+export type NoteDinnerProgressData = {
+    body: Progress;
+    path: {
+        /**
+         * Dinner Id
+         */
+        dinner_id: string;
+    };
+    query?: never;
+    url: '/api/v1/me/dinners/{dinner_id}/progress';
+};
+
+export type NoteDinnerProgressErrors = {
+    /**
+     * The request was refused
+     */
+    '4XX': ErrorResponse;
+};
+
+export type NoteDinnerProgressError = NoteDinnerProgressErrors[keyof NoteDinnerProgressErrors];
+
+export type NoteDinnerProgressResponses = {
+    /**
+     * Successful Response
+     */
+    200: Room;
+};
+
+export type NoteDinnerProgressResponse = NoteDinnerProgressResponses[keyof NoteDinnerProgressResponses];
+
+export type GetGuestDinnerData = {
+    body?: never;
+    headers: {
+        /**
+         * X-Link-Secret
+         */
+        'X-Link-Secret': string;
+    };
+    path?: never;
+    query?: never;
+    url: '/api/v1/dinners/guest';
+};
+
+export type GetGuestDinnerErrors = {
+    /**
+     * The request was refused
+     */
+    '4XX': ErrorResponse;
+};
+
+export type GetGuestDinnerError = GetGuestDinnerErrors[keyof GetGuestDinnerErrors];
+
+export type GetGuestDinnerResponses = {
+    /**
+     * Successful Response
+     */
+    200: Room;
+};
+
+export type GetGuestDinnerResponse = GetGuestDinnerResponses[keyof GetGuestDinnerResponses];
+
+export type NoteGuestProgressData = {
+    body: GuestProgress;
+    headers: {
+        /**
+         * X-Link-Secret
+         */
+        'X-Link-Secret': string;
+    };
+    path?: never;
+    query?: never;
+    url: '/api/v1/dinners/guest/progress';
+};
+
+export type NoteGuestProgressErrors = {
+    /**
+     * The request was refused
+     */
+    '4XX': ErrorResponse;
+};
+
+export type NoteGuestProgressError = NoteGuestProgressErrors[keyof NoteGuestProgressErrors];
+
+export type NoteGuestProgressResponses = {
+    /**
+     * Successful Response
+     */
+    200: Room;
+};
+
+export type NoteGuestProgressResponse = NoteGuestProgressResponses[keyof NoteGuestProgressResponses];
+
+export type ListPostcardsData = {
+    body?: never;
+    path?: never;
+    query?: never;
+    url: '/api/v1/me/postcards';
+};
+
+export type ListPostcardsErrors = {
+    /**
+     * The request was refused
+     */
+    '4XX': ErrorResponse;
+};
+
+export type ListPostcardsError = ListPostcardsErrors[keyof ListPostcardsErrors];
+
+export type ListPostcardsResponses = {
+    /**
+     * Successful Response
+     */
+    200: Postcards;
+};
+
+export type ListPostcardsResponse = ListPostcardsResponses[keyof ListPostcardsResponses];
+
+export type WritePostcardData = {
+    body: NewPostcard;
+    path?: never;
+    query?: never;
+    url: '/api/v1/me/postcards';
+};
+
+export type WritePostcardErrors = {
+    /**
+     * The request was refused
+     */
+    '4XX': ErrorResponse;
+};
+
+export type WritePostcardError = WritePostcardErrors[keyof WritePostcardErrors];
+
+export type WritePostcardResponses = {
+    /**
+     * Successful Response
+     */
+    201: PostcardCreated;
+};
+
+export type WritePostcardResponse = WritePostcardResponses[keyof WritePostcardResponses];
+
+export type DeletePostcardData = {
+    body?: never;
+    path: {
+        /**
+         * Card Id
+         */
+        card_id: string;
+    };
+    query?: never;
+    url: '/api/v1/me/postcards/{card_id}';
+};
+
+export type DeletePostcardErrors = {
+    /**
+     * The request was refused
+     */
+    '4XX': ErrorResponse;
+};
+
+export type DeletePostcardError = DeletePostcardErrors[keyof DeletePostcardErrors];
+
+export type DeletePostcardResponses = {
+    /**
+     * Successful Response
+     */
+    204: void;
+};
+
+export type DeletePostcardResponse = DeletePostcardResponses[keyof DeletePostcardResponses];
+
+export type OpenPostcardData = {
+    body?: never;
+    headers: {
+        /**
+         * X-Link-Secret
+         */
+        'X-Link-Secret': string;
+    };
+    path?: never;
+    query?: never;
+    url: '/api/v1/postcards/open';
+};
+
+export type OpenPostcardErrors = {
+    /**
+     * The request was refused
+     */
+    '4XX': ErrorResponse;
+};
+
+export type OpenPostcardError = OpenPostcardErrors[keyof OpenPostcardErrors];
+
+export type OpenPostcardResponses = {
+    /**
+     * Successful Response
+     */
+    200: OpenPostcard;
+};
+
+export type OpenPostcardResponse = OpenPostcardResponses[keyof OpenPostcardResponses];
+
+export type ThrowPostcardAwayData = {
+    body?: never;
+    headers: {
+        /**
+         * X-Link-Secret
+         */
+        'X-Link-Secret': string;
+    };
+    path?: never;
+    query?: never;
+    url: '/api/v1/postcards/throw-away';
+};
+
+export type ThrowPostcardAwayErrors = {
+    /**
+     * The request was refused
+     */
+    '4XX': ErrorResponse;
+};
+
+export type ThrowPostcardAwayError = ThrowPostcardAwayErrors[keyof ThrowPostcardAwayErrors];
+
+export type ThrowPostcardAwayResponses = {
+    /**
+     * Successful Response
+     */
+    204: void;
+};
+
+export type ThrowPostcardAwayResponse = ThrowPostcardAwayResponses[keyof ThrowPostcardAwayResponses];
 
 export type ListPantryData = {
     body?: never;

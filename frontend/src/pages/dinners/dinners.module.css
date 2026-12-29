@@ -1,0 +1,32 @@
+.ready,
+.host {
+  display: grid;
+  gap: var(--space-4);
+  justify-items: start;
+}
+
+.host {
+  padding-block-start: var(--space-4);
+  border-block-start: 2px solid var(--color-ink);
+}
+
+.planned {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.planned li {
+  display: grid;
+  gap: var(--space-1);
+  padding-block: var(--space-3);
+  border-block-start: 1px solid var(--color-control-border);
+}
+
+.planned a {
+  font-weight: 650;
+}
+
+.planned small {
+  color: var(--color-muted);
+}

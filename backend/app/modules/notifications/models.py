@@ -23,6 +23,10 @@ class Kind(StrEnum):
     RETURNED = "returned"
     # A decision about something that the person wrote.
     MODERATION = "moderation"
+    # Someone opened the link of a shared dinner.
+    DINNER = "dinner"
+    # Someone opened a postcard for the first time.
+    POSTCARD = "postcard"
 
 
 # A person can refuse these. The others are about their own recipes and rights.

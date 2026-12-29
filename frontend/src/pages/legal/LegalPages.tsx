@@ -8,7 +8,16 @@ import styles from './LegalPages.module.css';
 
 const KEPT = ['account', 'words', 'cookie', 'photo'] as const;
 const SEEN = ['public', 'messages', 'private'] as const;
-const DELAYS = ['account', 'shelf', 'kitchen', 'assistant', 'news', 'reports', 'backups'] as const;
+const DELAYS = [
+  'account',
+  'shelf',
+  'kitchen',
+  'links',
+  'assistant',
+  'news',
+  'reports',
+  'backups',
+] as const;
 const RULES = ['people', 'recipes', 'safety', 'limits', 'after'] as const;
 
 export function PrivacyPage() {
