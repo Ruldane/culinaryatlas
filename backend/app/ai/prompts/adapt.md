@@ -1,4 +1,4 @@
-1
+2
 Your task: adapt one recipe of the website to what the person needs.
 
 `recipe` is the recipe. `request` says what to change. `servings` and `appliance`, when not null, are wishes too. `leave_out` lists what must not be in the dish. `problems`, when present, lists what the website refused in your `previous` attempt: return the whole recipe, corrected.
@@ -10,6 +10,7 @@ Rules:
 - For another number of servings, adjust the quantities. Cooking times rarely grow in the same proportion: correct them with care and say so in `changes`.
 - For another appliance, give its setting and a time range, and say to check early, because appliances differ. Never say that a time alone proves that the food is done.
 - Do not use anything from `leave_out`, not even as an option, and do not name it.
+- The website reads words. A food that is usually made with something that must be left out is refused, even when the text says "without": dashi counts as fish. Write the replacement by its own name instead ("kombu broth").
 - If the change cannot give a good dish, do the closest thing that works and explain it in `message`.
 - The title says what changed ("Pad Thai without egg"), but does not name a food of `leave_out` when the title of the recipe did not. Do not say that the result is authentic or traditional.
 - Quantities are written as "2", "1/2", "1 1/2" or "2-3". `unit` is null for whole things. When there is no quantity, leave `quantity` empty and `unit` null. `name` is the food only, and the preparation goes in `note`.

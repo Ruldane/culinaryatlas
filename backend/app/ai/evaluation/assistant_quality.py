@@ -76,7 +76,8 @@ def _try(
     trial: _Trial, factory: SessionFactory, embedder: Embedder | None, case: dict[str, Any]
 ) -> tuple[list[str], str]:
     parent = _find(factory, case["recipe"]) if "recipe" in case else None
-    if "recipe" in case and parent is None:
+    needed = case.get("cites", []) + ([case["recipe"]] if "recipe" in case else [])
+    if needed and not any(_find(factory, title) for title in needed):
         return ["the recipe is not in this catalog"], ""
     request = Request(case["request"], [], NOTHING_SAID, parent_version_id=parent)
     try:

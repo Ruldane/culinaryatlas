@@ -4,7 +4,7 @@ On 2026-12-28 the owner approved F01 to F04, then lifted the phase gates: the re
 
 ## Whole project
 
-- The Anthropic key comes last. Until then every AI feature runs with fake answers, says so on the page, and its real quality is unknown.
+- The Anthropic key came last, on 2026-12-29. The first real answers are in [this report](reports/2026-12-29-real-answers.md). The tests still use fake answers.
 - Imported recipes wait in the review queue until the owner publishes them.
 - Finished features are marked "built" in [PROGRESS](../PROGRESS.md). Only the owner's review ticks them.
 

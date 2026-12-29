@@ -177,4 +177,6 @@ def test_the_evaluation_judges_with_fixed_rules(
     assert "of 17 pass. Cost: 0.00 dollars." in report
     assert "expected declined, got" in report
     assert "the recipe is not in this catalog" in report
+    # A recipe that waits for its review is no fault of the assistant.
+    assert "soupe à l'oignon gratinée [question]\n    the recipe is not in this catalog" in report
     assert scalar("SELECT count(*) FROM ai_calls") == 0

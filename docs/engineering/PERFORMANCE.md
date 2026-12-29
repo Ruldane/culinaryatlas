@@ -35,4 +35,4 @@ With one reader at a time, the database part of the search by meaning takes 82 m
 
 - The search by meaning compares the question with every vector. That is exact, and fast enough here. Think about an approximate index beyond about 50,000 recipes, and measure the quality again if you add one.
 - The first page is about 200 KB of scripts and 10 KB of styles, compressed. The map (74 KB) and the French texts (18 KB) come only when they are needed.
-- The cost of the model is unknown until the key is there. `AI_DAILY_BUDGET` is the ceiling, `/admin/status` shows what was spent, and `evaluate-assistant` prints the cost of 17 requests.
+- A real question costs about 0.03 dollars, a written recipe 0.04 to 0.10, a translation 0.01 ([measures](../delivery/reports/2026-12-29-real-answers.md)). `AI_DAILY_BUDGET` is the ceiling, `/admin/status` shows what was spent, and `evaluate-assistant` prints the cost of 17 requests.

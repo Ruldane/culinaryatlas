@@ -15,7 +15,7 @@
 
 ## Must be done before the public comes
 
-1. **Put the key, then read real answers.** No real answer, photo or translation was ever produced: every test uses a fake model. Follow [ASSISTANT](../ai/ASSISTANT.md#before-opening-it-to-everyone). The site also works without a key: the assistant then only searches.
+1. **Read real answers.** The key works locally, and the [first real answers and translations](reports/2026-12-29-real-answers.md) are good. No real photo was tried, and production needs its own key. Follow [ASSISTANT](../ai/ASSISTANT.md#before-opening-it-to-everyone). The site also works without a key: the assistant then only searches.
 2. **Fill the catalog.** A new production site has no recipe: the samples are refused there. Import from `/admin/imports`, read each recipe, and approve it.
 3. **Have the food safety read by a specialist:** the temperatures, the refusals, and the list of foods and allergens. An AI wrote them.
 4. **Have the privacy and rules pages read by someone who knows the law,** and add the name and address of the publisher. Then take the word "Draft" away.

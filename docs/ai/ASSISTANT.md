@@ -60,4 +60,4 @@ When the model declines a harmless request, the API may ask another model of the
 3. Read the answers. The fixed rules see a forbidden food, not a bad dish.
 4. Try it as an administrator, then set `AI_OPEN_TO=everyone`.
 
-The tests of the project use a fake model. They prove the rules above, and say nothing about the quality of real answers.
+The tests of the project use a fake model. They prove the rules above, and say nothing about the quality of real answers. The first real ones are in [this report](../delivery/reports/2026-12-29-real-answers.md).

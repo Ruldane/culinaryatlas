@@ -45,6 +45,7 @@ For each feature, check only after implementation, required tests, docs and acce
 ## Latest evidence
 
 - [Launch report](delivery/LAUNCH.md): what is ready, what is not, and what only the owner can do.
+- [First real answers](delivery/reports/2026-12-29-real-answers.md): what the real model gave, its time and its cost.
 - [Phase 5 report](delivery/reports/2026-12-29-phase-5.md): security, production, measures, browsers and scans.
 - [Phase 4 report](delivery/reports/2026-12-28-phase-4.md): F18 to F20 and F22 to F25, gate evidence and limits.
 - [Phase 3 report](delivery/reports/2026-12-28-phase-3.md): F13 to F17 and F21, gate evidence and limits.
@@ -56,7 +57,7 @@ For each feature, check only after implementation, required tests, docs and acce
 
 - The CI workflows have never run on GitHub: no remote repository exists yet.
 - The 57 imported recipes wait for the owner at `/admin/reviews`. Their license is checked, their cooking is not.
-- Real AI quality cannot be confirmed before the Anthropic key is there.
+- Real AI was measured on a few requests only, never on a photo, and stays reserved to administrators until the owner opens it.
 - The rest is in the [launch report](delivery/LAUNCH.md).
 
 Archive detailed completed slice reports in docs/delivery/reports/ as separate focused Markdown files rather than growing this tracker indefinitely.
