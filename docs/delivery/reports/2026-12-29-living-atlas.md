@@ -28,7 +28,7 @@ Scope: F27 to F36, the basket with its PDF, classics of nearly every country, ph
 
 | Command | Result |
 |---|---|
-| `python scripts/check.py` | every step passes: 967 backend tests (243 of them check one file of classics each), 37 MCP tests, 293 screen tests, 142 browser tests |
+| `python scripts/check.py` | every step passes: 967 backend tests (243 of them check one file of classics each), 37 MCP tests, 294 screen tests, 142 browser tests |
 | `python scripts/check_security.py` | no secret in the history, no late correction. Flaws without a correction remain in the base images, 2 of them critical |
 | The three helps with the real model | a handwritten card in French, a told soup, and rice left out all night: three good answers, about 10 seconds each |
 | Animations | 60 images a second, at most 11% of a processor core |
@@ -39,6 +39,7 @@ Two full runs failed before the one that passed. Three browser tests failed in t
 
 - A told quantity such as "2 pots" was written twice. The instructions to the model now forbid it.
 - "Do not eat it" came without a reason when the site decided alone.
+- The first run on GitHub caught the words of a button in the middle of a fade, too pale to read. Buttons do not fade any more, and a test keeps it so.
 - Courgettes were drawn as carrots, and butter beans as butter.
 - The link of the basket had a name that did not match its visible words.
 

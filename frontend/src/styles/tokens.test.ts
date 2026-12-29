@@ -1,5 +1,6 @@
 import { expect, test } from 'vitest';
 
+import base from './base.css?raw';
 import css from './tokens.css?raw';
 
 function luminance(token: string): number {
@@ -29,4 +30,11 @@ test.each([
   ['control-border', 'surface', 3],
 ])('%s on %s has a contrast of at least %d', (foreground, background, minimum) => {
   expect(contrast(foreground, background)).toBeGreaterThanOrEqual(minimum);
+});
+
+test('the words of a button never fade, so their contrast holds at every moment', () => {
+  const transitions = [...base.matchAll(/transition:([^;]+);/g)].map(([, value]) => value);
+
+  expect(transitions).not.toHaveLength(0);
+  expect(transitions.join()).not.toMatch(/opacity|all/);
 });

@@ -39,7 +39,6 @@ button,
   font: inherit;
   cursor: pointer;
   transition:
-    opacity var(--duration-feedback),
     transform 260ms var(--ease-serve),
     box-shadow 260ms var(--ease-glide);
 }
