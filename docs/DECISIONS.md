@@ -119,6 +119,14 @@ The owner found `/recipes` hard to read and asked for filters such as quick and 
 - **A basket hides the pantry from programs.** `recipe:read` opens `/basket`, so only a session takes away what is at home.
 - **Refused:** changing or deleting, setting the exclusions, and anything that speaks to other people.
 
+## Prices of a shop (2026-12-29)
+
+- **Asked by the owner:** the person chooses a shop in the basket and sees approximate prices, found online over MCP or by the AI of the site.
+- **The program of the person searches first.** The MCP server opens no page: the program uses its own search and writes what it read, with the address. It costs the site nothing.
+- **The model of the site can search too,** with the web search of the same provider, inside the same daily budget and open to the same people as the other AI features.
+- **The shops belong to the household,** so `household:read` and `household:write` open them, for tokens that already have these scopes too. The page of the tokens says so.
+- **Refused:** reading the sites of the shops with our own code (their rules, and fragile), and a price without a source from a program or a model.
+
 ## License (2026-12-29)
 
 The owner chose the [MIT license](../LICENSE) for the project. Imported recipes, photos, fonts and libraries keep their own: see [RIGHTS](product/RIGHTS.md).

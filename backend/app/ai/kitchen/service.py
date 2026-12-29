@@ -11,6 +11,7 @@ from sqlalchemy.orm import Session
 
 from app.ai.kitchen.memory import solve
 from app.ai.kitchen.models import HelpKind, KitchenRequest
+from app.ai.kitchen.shopping import find_prices
 from app.ai.kitchen.tasks import listen, read_card, rescue
 from app.ai.orchestration.meter import Meter
 from app.ai.orchestration.models import RunStatus
@@ -90,9 +91,9 @@ def find_request(
 def find_help(
     db: Session, user_id: UUID, request_id: UUID, *, lock: bool = False
 ) -> KitchenRequest:
-    """Return a request that is not the search of a memory, which has its own page."""
+    """Return a request about a recipe. The others have their own page."""
     request = find_request(db, user_id, request_id, lock=lock)
-    if request.kind == HelpKind.MEMORY:
+    if request.kind in (HelpKind.MEMORY, HelpKind.PRICES):
         raise ApiError(404, "not_found", "This request is not here.")
     return request
 
@@ -161,6 +162,8 @@ class KitchenWork:
                 return lambda: listen(self._meter, question["story"])
             if request.kind == HelpKind.MEMORY:
                 return lambda: solve(self._factory, self._embedder, self._meter, question)
+            if request.kind == HelpKind.PRICES:
+                return lambda: find_prices(self._factory, self._meter, question)
             if request.kind == HelpKind.RESCUE:
                 saved = read_preferences(db, request.user_id)
                 left_out = LeftOut(

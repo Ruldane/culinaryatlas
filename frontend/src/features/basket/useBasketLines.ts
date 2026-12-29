@@ -26,8 +26,8 @@ export function useBasketLines(order: Basket) {
 }
 
 /** Make the shopping list on paper, and hand it to the browser. */
-export async function downloadBasket(order: Basket): Promise<void> {
-  const query = { today: today(), language };
+export async function downloadBasket(order: Basket, shop?: string): Promise<void> {
+  const query = { today: today(), language, shop };
   const file = await dataOf(printBasket({ body: order, query, parseAs: 'blob' }));
   saveFile(`shopping-${today()}.pdf`, file, 'application/pdf');
 }

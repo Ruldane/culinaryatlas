@@ -1,11 +1,12 @@
 """Talk to the assistant, with a model whose answers the test writes."""
 
+from collections.abc import Iterable
 from typing import Any
 from uuid import uuid4
 
 from pydantic import BaseModel
 
-from app.ai.providers.base import ModelError, Reply, Task, Usage
+from app.ai.providers.base import ModelError, Reply, Task, Usage, Web
 from app.ai.providers.fake import FakeModel
 from tests.features.browser import Browser
 from tests.features.mailbox import Mailbox
@@ -16,22 +17,26 @@ class Scripted:
 
     name = "fake"
 
-    def __init__(self, *answers: dict[str, Any] | ModelError) -> None:
+    def __init__(self, *answers: dict[str, Any] | ModelError, sources: Iterable[str] = ()) -> None:
         self._answers = list(answers)
+        self._sources = frozenset(sources)
         self.asked: list[tuple[str, dict[str, Any]]] = []
         self.images: list[bytes | None] = []
+        self.webs: list[Web | None] = []
 
     def answer[Output: BaseModel](
         self, task: Task[Output], data: dict[str, Any], seconds: float, image: bytes | None = None
     ) -> Reply[Output]:
         """Check the shape as the real provider does."""
-        assert 0 < seconds <= 120
+        assert 0 < seconds <= (180 if task.web else 120)
         self.asked.append((task.name, data))
         self.images.append(image)
+        self.webs.append(task.web)
         answer = self._answers.pop(0)
         if isinstance(answer, ModelError):
             raise answer
-        return Reply(task.output.model_validate(answer), Usage("claude-opus-5-6", 1000, 100))
+        usage = Usage("claude-opus-5-6", 1000, 100)
+        return Reply(task.output.model_validate(answer), usage, self._sources)
 
 
 def understood(**changes: Any) -> dict[str, Any]:  # noqa: ANN401

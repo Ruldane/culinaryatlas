@@ -37,6 +37,12 @@ export const help: Record<keyof typeof en, string> = {
   'help.pantry.gives':
     'Ce qu’il faut utiliser d’abord, et les recettes possibles maintenant. Un aliment dont la date est passée n’est plus compté.',
 
+  'help.basket.does': 'Transforme les recettes que vous y mettez en une seule liste de courses.',
+  'help.basket.asks':
+    'Les recettes, pour combien de personnes et, si vous voulez, le magasin où vous allez.',
+  'help.basket.gives':
+    'Ce qu’il faut acheter, rayon par rayon, sur papier ou sur votre téléphone, et ce que cela coûte à peu près dans ce magasin. Chaque prix dit où il a été vu, et quand.',
+
   'help.shopping.does': 'Garde vos listes de courses.',
   'help.shopping.asks':
     'Une semaine de repas prévus, qui remplit la liste pour vous, ou des lignes que vous écrivez.',

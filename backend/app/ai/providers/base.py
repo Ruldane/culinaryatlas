@@ -1,9 +1,17 @@
 """What any language model must offer."""
 
-from dataclasses import dataclass
-from typing import Any, Literal, Protocol
+from dataclasses import dataclass, replace
+from typing import Any, Literal, Protocol, Self
 
 from pydantic import BaseModel
+
+
+@dataclass(frozen=True)
+class Web:
+    """Lets the model search the web, in one country, for a few searches only."""
+
+    country: str
+    most_searches: int
 
 
 @dataclass(frozen=True)
@@ -15,6 +23,8 @@ class Task[Output: BaseModel]:
     # Includes the thinking of the model.
     max_tokens: int
     effort: Literal["low", "medium", "high"] = "medium"
+    # Nothing: the model reads its data, and nothing else.
+    web: Web | None = None
 
 
 @dataclass(frozen=True)
@@ -26,6 +36,18 @@ class Usage:
     output_tokens: int = 0
     cache_read_tokens: int = 0
     cache_write_tokens: int = 0
+    web_searches: int = 0
+
+    def __add__(self, other: Self) -> Self:
+        """Add a call to the ones before it. The last model gives the price."""
+        return replace(
+            other,
+            input_tokens=self.input_tokens + other.input_tokens,
+            output_tokens=self.output_tokens + other.output_tokens,
+            cache_read_tokens=self.cache_read_tokens + other.cache_read_tokens,
+            cache_write_tokens=self.cache_write_tokens + other.cache_write_tokens,
+            web_searches=self.web_searches + other.web_searches,
+        )
 
 
 @dataclass(frozen=True)
@@ -34,6 +56,8 @@ class Reply[Output: BaseModel]:
 
     output: Output
     usage: Usage
+    # The pages that the web search really gave. Any other address was made up.
+    sources: frozenset[str] = frozenset()
 
 
 class ModelError(Exception):
@@ -46,7 +70,10 @@ class ModelError(Exception):
 
 
 class LanguageModel(Protocol):
-    """Answers one task. It has no tool, no memory and no access to the data of the site."""
+    """Answers one task. It has no memory and no access to the data of the site.
+
+    Its only tool is the web search of a task that asks for it.
+    """
 
     name: str
 

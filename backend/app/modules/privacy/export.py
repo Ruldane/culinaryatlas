@@ -26,6 +26,7 @@ from app.modules.moderation.models import Appeal, ModerationAction, Report
 from app.modules.notifications.models import MutedKinds, Notification
 from app.modules.planning.models import MealPlanEntry, ShoppingItem, ShoppingList
 from app.modules.postcards.models import Postcard
+from app.modules.shops.models import Shop, ShopPrice
 from app.modules.studio.models import RecipeDraft
 from app.modules.suppers.models import Supper, SupperBooking, SupperDish
 
@@ -83,6 +84,7 @@ def _recipes(user_id: UUID) -> dict[str, Query]:
 
 def _kitchen(user_id: UUID) -> dict[str, Query]:
     lists = select(ShoppingList.id).where(ShoppingList.user_id == user_id)
+    shops = select(Shop.id).where(Shop.user_id == user_id)
     suppers = select(Supper.id).where(Supper.user_id == user_id)
     collections = select(Collection.id).where(Collection.user_id == user_id)
     return {
@@ -140,6 +142,8 @@ def _kitchen(user_id: UUID) -> dict[str, Query]:
         "restaurant_bookings": _all_of(SupperBooking, SupperBooking.supper_id.in_(suppers)),
         "shopping_lists": _all_of(ShoppingList, ShoppingList.user_id == user_id),
         "shopping_items": _all_of(ShoppingItem, ShoppingItem.list_id.in_(lists)),
+        "shops": _all_of(Shop, Shop.user_id == user_id),
+        "shop_prices": _all_of(ShopPrice, ShopPrice.shop_id.in_(shops)),
         "kitchen_requests": _all_of(KitchenRequest, KitchenRequest.user_id == user_id),
         "assistant_conversations": _all_of(AssistantThread, AssistantThread.user_id == user_id),
         "assistant_requests": select(

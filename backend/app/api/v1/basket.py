@@ -2,11 +2,13 @@
 
 from datetime import date
 from typing import Annotated, Any
+from uuid import UUID
 
 from fastapi import APIRouter, Depends, Query, Request, Response
 
 from app.api.v1.dependencies import Db, Limiter, Visitor, client_address
 from app.api.v1.token_access import HouseholdWriter, read_recipes
+from app.core.errors import ApiError
 from app.infrastructure.paper import Language
 from app.modules.planning.basket import (
     Basket,
@@ -18,6 +20,9 @@ from app.modules.planning.basket import (
 from app.modules.planning.basket_pdf import draw_basket
 from app.modules.planning.schemas import Shopping
 from app.modules.planning.shopping import describe
+from app.modules.shops.estimate import estimate_lines
+from app.modules.shops.paper import write_estimate
+from app.modules.shops.service import find_shop
 
 router = APIRouter(tags=["basket"])
 
@@ -46,12 +51,19 @@ def print_basket(
     limiter: Limiter,
     today: date,
     language: Annotated[Language, Query()] = "en",
+    shop: Annotated[UUID | None, Query(description="A shop of the person: adds its price.")] = None,
 ) -> Response:
     """Return the same list as a PDF, to print or to keep on a phone."""
     limiter.hit("basket-pdf", client_address(request), limit=20, seconds=60)
     answer = fill_basket(db, body, visitor.id if visitor else None)
+    estimate = None
+    if shop:
+        if visitor is None:
+            raise ApiError(401, "unauthorized", "Sign in first.")
+        lines = [line for line in answer.lines if line.at_home is None]
+        estimate = estimate_lines(db, find_shop(db, visitor.id, shop), lines)
     return Response(
-        draw_basket(answer, language, today),
+        draw_basket(answer, language, today, write_estimate(estimate, language)),
         media_type="application/pdf",
         headers={
             "Content-Disposition": f'attachment; filename="shopping-list-{today}.pdf"',

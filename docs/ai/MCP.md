@@ -52,6 +52,10 @@ The server calls the API with the access token of one person. It holds no busine
 | get_meal_plan, plan_meal | The meals of the week (F19) | household:read, household:write |
 | list_shopping_lists, get_shopping_list, keep_shopping_list | The shopping lists (F19) | household:read, household:write |
 | read_cooking_journal, write_in_journal | What was cooked, and how it went (F27) | household:read, household:write |
+| list_shops, add_shop | The shops of the person (F47) | household:read, household:write |
+| estimate_basket | What some recipes cost in a shop, roughly, and the foods without a price (F47) | household:read |
+| note_shop_prices | Writes prices that the program read online, each with its page (F47) | household:write |
+| search_shop_prices, get_price_search | The model of the site searches instead, for a program that cannot (F47) | assistant:run |
 | get_passport | The countries cooked so far (F28) | household:read |
 | list_favorites, keep_recipe | The favorites (F07) | household:read, household:write |
 | get_suggestions | Recipes to discover, each with its reason (F25) | household:read |
@@ -121,4 +125,5 @@ Use the actual versioned Playwright E2E suite under frontend/tests/e2e for repro
 - [test_tools.py](../../mcp/tests/test_tools.py): what each tool sends and returns, links, credits, safety notes and resources.
 - [test_api_tokens.py](../../backend/tests/features/accounts/test_api_tokens.py): scopes, expiry, revocation, limits, and the routes that a token does not open.
 - [test_household_tokens.py](../../backend/tests/features/accounts/test_household_tokens.py): what a program reads and adds at home, that it changes and deletes nothing, and that a basket never shows it the pantry.
+- [test_shops.py](../../mcp/tests/test_shops.py): a price needs its page, and what an estimate says.
 - [mcp.spec.ts](../../frontend/tests/e2e/mcp.spec.ts): a token created in the browser, a real client over stdio, an adaptation with the fake model, nothing published, then the token revoked.

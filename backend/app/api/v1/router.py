@@ -28,11 +28,13 @@ from app.api.v1 import (
     photos,
     planning,
     postcards,
+    price_searches,
     privacy,
     profiles,
     recipes,
     reviews,
     second_factor,
+    shops,
     studio,
     suggestions,
     suppers,
@@ -79,6 +81,8 @@ router.include_router(timetravel.router)
 router.include_router(postcards.router)
 router.include_router(pantry.router)
 router.include_router(basket.router)
+router.include_router(shops.router)
+router.include_router(price_searches.router)
 router.include_router(planning.router)
 router.include_router(journal.router)
 router.include_router(suggestions.router)

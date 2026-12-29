@@ -90,15 +90,17 @@ class _Sheet:
         self.y = self.top
 
 
-def draw_basket(basket: BasketAnswer, language: Language, today: date) -> bytes:
-    """Return the file."""
+def draw_basket(
+    basket: BasketAnswer, language: Language, today: date, note: str | None = None
+) -> bytes:
+    """Return the file. The note goes under the dishes, for example what it all costs."""
     load_fonts()
     words, output = WORDS[language], BytesIO()
     canvas = Canvas(output, pagesize=A4, pageCompression=1, lang=language)
     canvas.setTitle(words["title"])
     canvas.setAuthor("Culinary Atlas")
     sheet = _Sheet(canvas, words)
-    _draw_head(sheet, basket, today)
+    _draw_head(sheet, basket, today, note)
     to_buy = [line for line in basket.lines if not line.at_home]
     if not to_buy:
         sheet.text(MARGIN, sheet.y - 14, words["empty"], 12, INK)
@@ -112,7 +114,7 @@ def draw_basket(basket: BasketAnswer, language: Language, today: date) -> bytes:
     return output.getvalue()
 
 
-def _draw_head(sheet: _Sheet, basket: BasketAnswer, today: date) -> None:
+def _draw_head(sheet: _Sheet, basket: BasketAnswer, today: date, note: str | None) -> None:
     sheet.text(MARGIN, HEIGHT - 84, sheet.words["title"], 34, INK, DISPLAY)
     sheet.canvas.setFont(BODY, 11)
     sheet.canvas.setFillColor(MUTED)
@@ -130,6 +132,9 @@ def _draw_head(sheet: _Sheet, basket: BasketAnswer, today: date) -> None:
             sheet.page += 1
             sheet._paint()
             y = HEIGHT - MARGIN
+    for text in fit_text(note, 11, WIDTH - 2 * MARGIN) if note else []:
+        sheet.text(MARGIN, y - 4, text, 11, ACCENT)
+        y -= 16
     sheet.canvas.setStrokeColor(LINE)
     sheet.canvas.line(MARGIN, y, WIDTH - MARGIN, y)
     sheet.top = sheet.y = y - 10

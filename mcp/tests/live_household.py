@@ -1,5 +1,6 @@
 """The part of the live session that uses the household of the person."""
 
+import asyncio
 from collections.abc import Awaitable, Callable
 from datetime import UTC, datetime, timedelta
 from typing import Any
@@ -30,7 +31,8 @@ async def keep_house(use: Use, slug: str) -> dict[str, Any]:
     timeline = await use("plan_timeline", slugs=[slug])
     cousins = await use("find_cousins", slug=slug)
     basket = await use("fill_basket", recipes=[{"slug": slug}])
-    return {
+    priced = await _price(use, slug)
+    return priced | {
         "pantry": [item["name"] for item in pantry["items"]],
         "waste": isinstance(waste["ideas"], list),
         "plan": [meal["recipe"]["slug"] for meal in plan["items"]],
@@ -43,4 +45,27 @@ async def keep_house(use: Use, slug: str) -> dict[str, Any]:
         "table": len(table["suits"]) > 0,
         "steps": len(timeline["steps"]) > 0,
         "basket": len(basket["lines"]) > 0,
+    }
+
+
+async def _price(use: Use, slug: str) -> dict[str, Any]:
+    """Choose a shop, note a price that a page showed, and let the site look for the rest."""
+    shop = await use("add_shop", name="Corner Market", country="FR", currency="EUR")
+    (known,) = (await use("list_shops"))["items"]
+    basket = {"shop_id": shop["id"], "recipes": [{"slug": slug}], "use_pantry": False}
+    food = (await use("estimate_basket", **basket))["missing"][0]["name"]
+    page = "https://shop.example/food"
+    seen = {"food": food, "price": 2.35, "quantity": 1, "unit": "kg", "source": page}
+    await use("note_shop_prices", shop_id=shop["id"], prices=[seen])
+    estimate = await use("estimate_basket", **basket)
+    search = await use("search_shop_prices", **basket)
+    for _ in range(30):
+        if search["status"] in ("succeeded", "failed"):
+            break
+        await asyncio.sleep(1)
+        search = await use("get_price_search", search_id=search["id"])
+    return {
+        "shop": [known["name"], known["currency"]],
+        "priced": [estimate["foods"][0]["price"]["found_by"], float(estimate["total"]) > 0],
+        "searched": search["status"],
     }

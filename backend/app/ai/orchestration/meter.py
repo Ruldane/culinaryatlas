@@ -12,11 +12,13 @@ from sqlalchemy import func, select
 
 from app.ai.orchestration.models import AiCall, AiRun
 from app.ai.prompts import read_prompt
-from app.ai.providers.base import LanguageModel, ModelError, Task, Usage
+from app.ai.providers.base import LanguageModel, ModelError, Reply, Task, Usage
 from app.ai.providers.prices import cost_micros
 from app.infrastructure.orm import SessionFactory
 
 LONGEST_CALL_SECONDS = 120.0
+# Searching takes longer than writing. Still shorter than the limit of the worker.
+LONGEST_SEARCH_SECONDS = 180.0
 
 
 class Meter:
@@ -43,7 +45,22 @@ class Meter:
         image: bytes | None = None,
         run_id: UUID | None = None,
     ) -> Output:
-        """Ask once. A call that fails is counted too, because it can be paid."""
+        """Ask once, and return the answer."""
+        return self._send(task, data, seconds, image, run_id).output
+
+    def search[Output: BaseModel](self, task: Task[Output], data: dict[str, Any]) -> Reply[Output]:
+        """Ask a task that may search the web. The reply holds the pages that it saw."""
+        return self._send(task, data, LONGEST_SEARCH_SECONDS, None, None)
+
+    def _send[Output: BaseModel](
+        self,
+        task: Task[Output],
+        data: dict[str, Any],
+        seconds: float,
+        image: bytes | None,
+        run_id: UUID | None,
+    ) -> Reply[Output]:
+        # A call that fails is counted too, because it can be paid.
         if self._model is None:
             raise ModelError("model_off")
         self._check_budget()
@@ -55,7 +72,7 @@ class Meter:
             self._record(run_id, task.name, error.code, usage, start)
             raise
         self._record(run_id, task.name, "answered", reply.usage, start)
-        return reply.output
+        return reply
 
     def _check_budget(self) -> None:
         with self._factory() as db:

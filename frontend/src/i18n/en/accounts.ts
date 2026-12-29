@@ -77,7 +77,7 @@ export const accounts = {
   'tokens.scope.kitchen:read': 'Read my little wonders: shared dinners, journeys, and the rest',
   'tokens.scope.kitchen:write': 'Add to them for me. It never deletes, sends or publishes',
   'tokens.scope.household:read':
-    'Read what I keep at home: pantry, meals, lists, journal, kept recipes',
+    'Read what I keep at home: pantry, meals, lists, journal, kept recipes, shops and their prices',
   'tokens.scope.household:write': 'Add to what I keep at home, and see it. It never deletes',
   'tokens.scope.assistant:run': 'Ask the assistant for me, and read its answers',
   'tokens.days': 'It works for',

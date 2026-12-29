@@ -56,10 +56,12 @@ For each feature, check only after implementation, required tests, docs and acce
 - [ ] F44 A restaurant for one evening, built: [API tests](../backend/tests/features/suppers), [screen tests](../frontend/src/pages/suppers/suppers.test.tsx), [MCP tests](../mcp/tests/test_restaurants.py), [browser journey](../frontend/tests/e2e/evenings.spec.ts).
 - [ ] F45 The ghost recipe, built: [API tests](../backend/tests/features/ghosts), [screen tests](../frontend/src/pages/ghosts/ghosts.test.tsx), [MCP tests](../mcp/tests/test_ghosts.py), [browser journey](../frontend/tests/e2e/evenings.spec.ts).
 - [ ] F46 The capsule, built: [API tests](../backend/tests/features/capsules), [screen tests](../frontend/src/pages/capsules/capsules.test.tsx), [MCP tests](../mcp/tests/test_capsules.py), [browser journey](../frontend/tests/e2e/evenings.spec.ts).
+- [ ] F47 What the basket costs, built: [rules](../backend/tests/unit/test_pricing.py), [API tests](../backend/tests/features/shops/test_shops.py), [search tests](../backend/tests/features/ai/test_price_search.py), [screen tests](../frontend/src/pages/basket/shop.test.tsx), [MCP tests](../mcp/tests/test_shops.py), [browser journey](../frontend/tests/e2e/shops.spec.ts).
 - [ ] Basket and PDF, classics of the world, living site, built: [screen tests](../frontend/src/pages/basket/basket.test.tsx), [classics tests](../backend/tests/unit/test_classics.py), [browser journey](../frontend/tests/e2e/living.spec.ts).
 
 ## Latest evidence
 
+- F47: every check of `scripts/check.py` and `scripts/check_security.py` passed on 2026-12-29. In an earlier run on a busy computer, two migration tests went over their 30 seconds; alone they take 2 to 6. One real search found 4 prices of 4. Choices and limits: [CHOICES-3](delivery/CHOICES-3.md).
 - [Ten wonders report](delivery/reports/2026-12-29-ten-wonders.md): F37 to F46, and nearly every feature as a tool for programs.
 - F44 to F46: API, screen, MCP and browser journeys passed on 2026-12-29, on desktop and phone. Choices and limits: [CHOICES-3](delivery/CHOICES-3.md).
 - F41 to F43: API, screen, MCP and browser journeys passed on 2026-12-29, on desktop and phone. Choices and limits: [CHOICES-3](delivery/CHOICES-3.md).

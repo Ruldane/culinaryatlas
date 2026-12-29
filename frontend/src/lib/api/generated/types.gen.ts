@@ -150,6 +150,13 @@ export type AuthorName = {
 };
 
 /**
+ * Basis
+ *
+ * Where a price was seen.
+ */
+export type Basis = 'shop' | 'other';
+
+/**
  * Basket
  *
  * What the person pushed in, in order.
@@ -1295,6 +1302,31 @@ export type ErrorResponse = {
 };
 
 /**
+ * Estimate
+ *
+ * What a basket costs in a shop, roughly. It never counts what it does not know.
+ */
+export type Estimate = {
+    shop: ShopItem;
+    /**
+     * Total
+     */
+    total: string;
+    /**
+     * Used
+     */
+    used: string;
+    /**
+     * Foods
+     */
+    foods: Array<PricedFood>;
+    /**
+     * Missing
+     */
+    missing: Array<UnpricedFood>;
+};
+
+/**
  * ExpiringFood
  *
  * Something of the pantry that has a date.
@@ -1426,6 +1458,61 @@ export type FoodPhoto = {
      */
     error: string | null;
 };
+
+/**
+ * FoodPrice
+ *
+ * A price, where it comes from, and since when.
+ */
+export type FoodPrice = {
+    /**
+     * Id
+     */
+    id: string;
+    /**
+     * Product
+     */
+    product: string;
+    /**
+     * Price
+     */
+    price: string;
+    /**
+     * Quantity
+     */
+    quantity: string;
+    /**
+     * Unit
+     */
+    unit: string | null;
+    /**
+     * Loose
+     */
+    loose: boolean;
+    basis: Basis;
+    /**
+     * Source
+     */
+    source: string | null;
+    found_by: FoundBy;
+    /**
+     * Found On
+     */
+    found_on: string;
+    /**
+     * Old
+     *
+     * Seen more than 60 days ago.
+     */
+    old: boolean;
+};
+
+/**
+ * FoundBy
+ *
+ * Who wrote a price.
+ */
+export type FoundBy = 'person' | 'program' | 'assistant';
 
 /**
  * FoundFood
@@ -2869,6 +2956,70 @@ export type NewPostcard = {
 };
 
 /**
+ * NewPrice
+ *
+ * The price of a packet, or of a weight.
+ */
+export type NewPrice = {
+    /**
+     * Food
+     *
+     * The name that the basket gives.
+     */
+    food: string;
+    /**
+     * Price
+     *
+     * In the currency of the shop.
+     */
+    price: number | string;
+    /**
+     * Quantity
+     *
+     * What this price pays for: 1 with kg, 12 without a unit for a box of eggs.
+     */
+    quantity: number | string;
+    /**
+     * Unit
+     */
+    unit?: 'g' | 'kg' | 'ml' | 'l' | 'tsp' | 'tbsp' | 'cup' | 'oz' | 'lb' | 'clove' | 'slice' | 'sprig' | 'bunch' | 'can' | null;
+    /**
+     * Loose
+     *
+     * Weighed for each client, as fruit often is.
+     */
+    loose?: boolean;
+    /**
+     * Product
+     *
+     * What the shop calls it.
+     */
+    product?: string;
+    /**
+     * other: seen in another shop of the country.
+     */
+    basis?: Basis;
+    /**
+     * Source
+     *
+     * The page that shows this price.
+     */
+    source?: string | null;
+};
+
+/**
+ * NewPrices
+ *
+ * Several prices of one shop.
+ */
+export type NewPrices = {
+    /**
+     * Prices
+     */
+    prices: Array<NewPrice>;
+};
+
+/**
  * NewReport
  *
  * What to look at. The name is an address: a recipe or a person; else an identifier.
@@ -2884,6 +3035,45 @@ export type NewReport = {
      * Note
      */
     note?: string;
+};
+
+/**
+ * NewSearch
+ *
+ * A basket, and the shop where it is bought.
+ */
+export type NewSearch = {
+    /**
+     * Shop Id
+     */
+    shop_id: string;
+    basket: Basket;
+};
+
+/**
+ * NewShop
+ *
+ * A shop, in the words of the person.
+ */
+export type NewShop = {
+    /**
+     * Name
+     */
+    name: string;
+    /**
+     * Place
+     *
+     * A town, or nothing.
+     */
+    place?: string;
+    /**
+     * Country
+     */
+    country: string;
+    /**
+     * Currency
+     */
+    currency: string;
 };
 
 /**
@@ -3559,6 +3749,97 @@ export type PreferencesChange = {
      * Personal Suggestions
      */
     personal_suggestions?: boolean;
+};
+
+/**
+ * PriceSearch
+ *
+ * A search. Ask again until `status` is final. The prices are then in the estimate.
+ */
+export type PriceSearch = {
+    /**
+     * Id
+     */
+    id: string;
+    /**
+     * Shop Id
+     */
+    shop_id: string;
+    /**
+     * Status
+     */
+    status: 'queued' | 'running' | 'succeeded' | 'failed';
+    /**
+     * Error
+     */
+    error: string | null;
+    /**
+     * Asked
+     */
+    asked: Array<string>;
+    /**
+     * Found
+     */
+    found: Array<string>;
+    /**
+     * Not Found
+     */
+    not_found: Array<string>;
+};
+
+/**
+ * PricedFood
+ *
+ * One food of the basket that has a price.
+ */
+export type PricedFood = {
+    /**
+     * Name
+     */
+    name: string;
+    /**
+     * Needed
+     */
+    needed: string;
+    /**
+     * Packs
+     *
+     * Nothing for what is weighed.
+     */
+    packs: number | null;
+    /**
+     * Cost
+     */
+    cost: string;
+    /**
+     * Used
+     *
+     * The part that goes in the dishes.
+     */
+    used: string;
+    /**
+     * Rough
+     *
+     * The amounts could not be compared well.
+     */
+    rough: boolean;
+    price: FoodPrice;
+};
+
+/**
+ * PricesNoted
+ *
+ * What was written, and what the person had read themselves and keeps.
+ */
+export type PricesNoted = {
+    /**
+     * Noted
+     */
+    noted: Array<string>;
+    /**
+     * Kept
+     */
+    kept: Array<string>;
 };
 
 /**
@@ -4365,6 +4646,34 @@ export type SessionState = {
 };
 
 /**
+ * ShopItem
+ *
+ * A shop of the person.
+ */
+export type ShopItem = {
+    /**
+     * Id
+     */
+    id: string;
+    /**
+     * Name
+     */
+    name: string;
+    /**
+     * Place
+     */
+    place: string;
+    /**
+     * Country
+     */
+    country: string;
+    /**
+     * Currency
+     */
+    currency: string;
+};
+
+/**
  * Shopping
  *
  * A list with its lines.
@@ -4386,6 +4695,22 @@ export type Shopping = {
      * Items
      */
     items: Array<Item>;
+};
+
+/**
+ * Shops
+ *
+ * The shops, and whether the site can look for prices by itself.
+ */
+export type Shops = {
+    /**
+     * Items
+     */
+    items: Array<ShopItem>;
+    /**
+     * Can Search
+     */
+    can_search: boolean;
 };
 
 /**
@@ -5109,6 +5434,22 @@ export type Trouble = {
      * Problem
      */
     problem: string;
+};
+
+/**
+ * UnpricedFood
+ *
+ * One food whose price nobody knows yet.
+ */
+export type UnpricedFood = {
+    /**
+     * Name
+     */
+    name: string;
+    /**
+     * Needed
+     */
+    needed: string;
 };
 
 /**
@@ -9729,6 +10070,12 @@ export type PrintBasketData = {
          * Language
          */
         language?: 'en' | 'fr';
+        /**
+         * Shop
+         *
+         * A shop of the person: adds its price.
+         */
+        shop?: string | null;
     };
     url: '/api/v1/basket/pdf';
 };
@@ -9775,6 +10122,235 @@ export type KeepBasketResponses = {
 };
 
 export type KeepBasketResponse = KeepBasketResponses[keyof KeepBasketResponses];
+
+export type ListShopsData = {
+    body?: never;
+    path?: never;
+    query?: never;
+    url: '/api/v1/me/shops';
+};
+
+export type ListShopsErrors = {
+    /**
+     * The request was refused
+     */
+    '4XX': ErrorResponse;
+};
+
+export type ListShopsError = ListShopsErrors[keyof ListShopsErrors];
+
+export type ListShopsResponses = {
+    /**
+     * Successful Response
+     */
+    200: Shops;
+};
+
+export type ListShopsResponse = ListShopsResponses[keyof ListShopsResponses];
+
+export type AddShopData = {
+    body: NewShop;
+    path?: never;
+    query?: never;
+    url: '/api/v1/me/shops';
+};
+
+export type AddShopErrors = {
+    /**
+     * The request was refused
+     */
+    '4XX': ErrorResponse;
+};
+
+export type AddShopError = AddShopErrors[keyof AddShopErrors];
+
+export type AddShopResponses = {
+    /**
+     * Successful Response
+     */
+    201: ShopItem;
+};
+
+export type AddShopResponse = AddShopResponses[keyof AddShopResponses];
+
+export type RemoveShopData = {
+    body?: never;
+    path: {
+        /**
+         * Shop Id
+         */
+        shop_id: string;
+    };
+    query?: never;
+    url: '/api/v1/me/shops/{shop_id}';
+};
+
+export type RemoveShopErrors = {
+    /**
+     * The request was refused
+     */
+    '4XX': ErrorResponse;
+};
+
+export type RemoveShopError = RemoveShopErrors[keyof RemoveShopErrors];
+
+export type RemoveShopResponses = {
+    /**
+     * Successful Response
+     */
+    204: void;
+};
+
+export type RemoveShopResponse = RemoveShopResponses[keyof RemoveShopResponses];
+
+export type EstimateBasketData = {
+    body: Basket;
+    path: {
+        /**
+         * Shop Id
+         */
+        shop_id: string;
+    };
+    query?: never;
+    url: '/api/v1/me/shops/{shop_id}/estimate';
+};
+
+export type EstimateBasketErrors = {
+    /**
+     * The request was refused
+     */
+    '4XX': ErrorResponse;
+};
+
+export type EstimateBasketError = EstimateBasketErrors[keyof EstimateBasketErrors];
+
+export type EstimateBasketResponses = {
+    /**
+     * Successful Response
+     */
+    200: Estimate;
+};
+
+export type EstimateBasketResponse = EstimateBasketResponses[keyof EstimateBasketResponses];
+
+export type NotePricesData = {
+    body: NewPrices;
+    path: {
+        /**
+         * Shop Id
+         */
+        shop_id: string;
+    };
+    query?: never;
+    url: '/api/v1/me/shops/{shop_id}/prices';
+};
+
+export type NotePricesErrors = {
+    /**
+     * The request was refused
+     */
+    '4XX': ErrorResponse;
+};
+
+export type NotePricesError = NotePricesErrors[keyof NotePricesErrors];
+
+export type NotePricesResponses = {
+    /**
+     * Successful Response
+     */
+    200: PricesNoted;
+};
+
+export type NotePricesResponse = NotePricesResponses[keyof NotePricesResponses];
+
+export type ForgetPriceData = {
+    body?: never;
+    path: {
+        /**
+         * Price Id
+         */
+        price_id: string;
+        /**
+         * Shop Id
+         */
+        shop_id: string;
+    };
+    query?: never;
+    url: '/api/v1/me/shops/{shop_id}/prices/{price_id}';
+};
+
+export type ForgetPriceErrors = {
+    /**
+     * The request was refused
+     */
+    '4XX': ErrorResponse;
+};
+
+export type ForgetPriceError = ForgetPriceErrors[keyof ForgetPriceErrors];
+
+export type ForgetPriceResponses = {
+    /**
+     * Successful Response
+     */
+    204: void;
+};
+
+export type ForgetPriceResponse = ForgetPriceResponses[keyof ForgetPriceResponses];
+
+export type SearchPricesData = {
+    body: NewSearch;
+    path?: never;
+    query?: never;
+    url: '/api/v1/assistant/price-searches';
+};
+
+export type SearchPricesErrors = {
+    /**
+     * The request was refused
+     */
+    '4XX': ErrorResponse;
+};
+
+export type SearchPricesError = SearchPricesErrors[keyof SearchPricesErrors];
+
+export type SearchPricesResponses = {
+    /**
+     * Successful Response
+     */
+    202: PriceSearch;
+};
+
+export type SearchPricesResponse = SearchPricesResponses[keyof SearchPricesResponses];
+
+export type GetPriceSearchData = {
+    body?: never;
+    path: {
+        /**
+         * Search Id
+         */
+        search_id: string;
+    };
+    query?: never;
+    url: '/api/v1/assistant/price-searches/{search_id}';
+};
+
+export type GetPriceSearchErrors = {
+    /**
+     * The request was refused
+     */
+    '4XX': ErrorResponse;
+};
+
+export type GetPriceSearchError = GetPriceSearchErrors[keyof GetPriceSearchErrors];
+
+export type GetPriceSearchResponses = {
+    /**
+     * Successful Response
+     */
+    200: PriceSearch;
+};
+
+export type GetPriceSearchResponse = GetPriceSearchResponses[keyof GetPriceSearchResponses];
 
 export type GetMealPlanData = {
     body?: never;

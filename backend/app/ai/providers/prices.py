@@ -23,6 +23,8 @@ PRICES = {
 # Another model may answer when the first one declines. The highest price is then assumed.
 UNKNOWN = Price(8, 40, 0.8, 10)
 FREE = Price(0, 0, 0, 0)
+# Ten dollars for a thousand searches, whatever the model.
+WEB_SEARCH = 10_000
 
 
 def cost_micros(usage: Usage) -> int:
@@ -33,5 +35,6 @@ def cost_micros(usage: Usage) -> int:
         + usage.output_tokens * price.output
         + usage.cache_read_tokens * price.cache_read
         + usage.cache_write_tokens * price.cache_write
+        + usage.web_searches * WEB_SEARCH
     )
     return -int(-total // 1)

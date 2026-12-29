@@ -13,11 +13,18 @@ At most 3 calls and 200 seconds for each run.
 
 ## What the model receives and can do
 
-It has no tool and no access to the site. It receives the request, the earlier questions of the conversation, and the public recipes that were found. It never receives a name, an address or an account. Text inside a request or a recipe is marked as data. An answer can only name recipes by the short names of its own request, so an invented recipe is dropped.
+It has no tool and no access to the site, with one exception: the [search for prices](#prices-of-a-shop-f47). It receives the request, the earlier questions of the conversation, and the public recipes that were found. It never receives a name, an address or an account. Text inside a request or a recipe is marked as data. An answer can only name recipes by the short names of its own request, so an invented recipe is dropped.
 
 ## When it does not answer
 
 Without a key, above the budget, or when the model fails or declines, the person gets the results of the search, and the page says that no AI wrote them. An adaptation has no such substitute, so it fails with its reason.
+
+## Prices of a shop (F47)
+
+- Only this task has a tool: the web search of Anthropic, 6 searches and 8 foods at most. It receives the name, town and country of the shop, and the foods. Nothing about the person.
+- A price is kept only for a food that was asked, in the currency of the shop, and with an address that the search really returned. The rest is dropped and shown as not found.
+- It counts in `AI_DAILY_BUDGET`, searches included. One real run on 2026-12-29 found 4 foods of 4 in 8 seconds, for about 0.25 dollars.
+- Prompt: [find_prices.md](../../backend/app/ai/prompts/find_prices.md). Code: [shopping.py](../../backend/app/ai/kitchen/shopping.py).
 
 ## Recipes that it writes
 

@@ -33,6 +33,11 @@ export const help = {
   'help.pantry.gives':
     'What to use first, and the recipes that you can cook now. Foods past their date are no longer counted.',
 
+  'help.basket.does': 'It turns the recipes that you push in into one list for the shop.',
+  'help.basket.asks': 'The recipes, for how many people, and if you like the shop where you go.',
+  'help.basket.gives':
+    'What to buy, aisle by aisle, on paper or on your phone, and roughly what it costs in that shop. Each price says where it was seen and when.',
+
   'help.shopping.does': 'It keeps your lists of what to buy.',
   'help.shopping.asks':
     'A week of planned meals, which makes the list for you, or lines that you write.',

@@ -5,6 +5,7 @@ export const TOOLS = {
   discover: '/discover',
   table: '/table',
   pantry: '/pantry',
+  basket: '/basket',
   shopping: '/shopping',
   plan: '/plan',
   waste: '/waste',

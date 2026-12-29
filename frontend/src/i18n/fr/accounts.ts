@@ -79,7 +79,7 @@ export const accounts: Record<keyof typeof en, string> = {
   'tokens.scope.kitchen:write':
     'Y ajouter des choses pour moi. Il ne supprime, n’envoie et ne publie rien',
   'tokens.scope.household:read':
-    'Lire ce que je garde chez moi : placard, repas, listes, carnet, recettes gardées',
+    'Lire ce que je garde chez moi : placard, repas, listes, carnet, recettes gardées, magasins et leurs prix',
   'tokens.scope.household:write':
     'Y ajouter des choses pour moi, et les voir. Il ne supprime jamais rien',
   'tokens.scope.assistant:run': 'Interroger l’assistant pour moi et lire ses réponses',

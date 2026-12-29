@@ -6296,6 +6296,25 @@
               "default": "en",
               "title": "Language"
             }
+          },
+          {
+            "name": "shop",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "format": "uuid"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "description": "A shop of the person: adds its price.",
+              "title": "Shop"
+            },
+            "description": "A shop of the person: adds its price."
           }
         ],
         "requestBody": {
@@ -6358,6 +6377,356 @@
               "application/json": {
                 "schema": {
                   "$ref": "#/components/schemas/Shopping"
+                }
+              }
+            }
+          },
+          "4XX": {
+            "description": "The request was refused",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/me/shops": {
+      "get": {
+        "tags": [
+          "shops"
+        ],
+        "summary": "List Shops",
+        "description": "Return the shops of the person.",
+        "operationId": "listShops",
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Shops"
+                }
+              }
+            }
+          },
+          "4XX": {
+            "description": "The request was refused",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "tags": [
+          "shops"
+        ],
+        "summary": "Add Shop",
+        "description": "Add a shop. The same one twice stays one.",
+        "operationId": "addShop",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/NewShop"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "201": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ShopItem"
+                }
+              }
+            }
+          },
+          "4XX": {
+            "description": "The request was refused",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/me/shops/{shop_id}": {
+      "delete": {
+        "tags": [
+          "shops"
+        ],
+        "summary": "Remove Shop",
+        "description": "Forget a shop and its prices.",
+        "operationId": "removeShop",
+        "parameters": [
+          {
+            "name": "shop_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "uuid",
+              "title": "Shop Id"
+            }
+          }
+        ],
+        "responses": {
+          "204": {
+            "description": "Successful Response"
+          },
+          "4XX": {
+            "description": "The request was refused",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/me/shops/{shop_id}/estimate": {
+      "post": {
+        "tags": [
+          "shops"
+        ],
+        "summary": "Estimate",
+        "description": "Say what a basket costs in this shop, roughly. Nothing is stored.",
+        "operationId": "estimateBasket",
+        "parameters": [
+          {
+            "name": "shop_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "uuid",
+              "title": "Shop Id"
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/Basket"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Estimate"
+                }
+              }
+            }
+          },
+          "4XX": {
+            "description": "The request was refused",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/me/shops/{shop_id}/prices": {
+      "post": {
+        "tags": [
+          "shops"
+        ],
+        "summary": "Note Prices",
+        "description": "Write prices that were read in the shop or online. A program must give the page.",
+        "operationId": "notePrices",
+        "parameters": [
+          {
+            "name": "shop_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "uuid",
+              "title": "Shop Id"
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/NewPrices"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/PricesNoted"
+                }
+              }
+            }
+          },
+          "4XX": {
+            "description": "The request was refused",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/me/shops/{shop_id}/prices/{price_id}": {
+      "delete": {
+        "tags": [
+          "shops"
+        ],
+        "summary": "Forget Price",
+        "description": "Delete a price that is wrong.",
+        "operationId": "forgetPrice",
+        "parameters": [
+          {
+            "name": "price_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "uuid",
+              "title": "Price Id"
+            }
+          },
+          {
+            "name": "shop_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "uuid",
+              "title": "Shop Id"
+            }
+          }
+        ],
+        "responses": {
+          "204": {
+            "description": "Successful Response"
+          },
+          "4XX": {
+            "description": "The request was refused",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/assistant/price-searches": {
+      "post": {
+        "tags": [
+          "assistant"
+        ],
+        "summary": "Search Prices",
+        "description": "Look for the prices that this basket misses, a few at a time. Each search is paid.",
+        "operationId": "searchPrices",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/NewSearch"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "202": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/PriceSearch"
+                }
+              }
+            }
+          },
+          "4XX": {
+            "description": "The request was refused",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/assistant/price-searches/{search_id}": {
+      "get": {
+        "tags": [
+          "assistant"
+        ],
+        "summary": "Get Price Search",
+        "description": "Return a search and what it found.",
+        "operationId": "getPriceSearch",
+        "parameters": [
+          {
+            "name": "search_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "uuid",
+              "title": "Search Id"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/PriceSearch"
                 }
               }
             }
@@ -8846,6 +9215,15 @@
         "title": "AuthorName",
         "description": "The cook who wrote a recipe on this site."
       },
+      "Basis": {
+        "type": "string",
+        "enum": [
+          "shop",
+          "other"
+        ],
+        "title": "Basis",
+        "description": "Where a price was seen."
+      },
       "Basket": {
         "properties": {
           "recipes": {
@@ -10695,6 +11073,45 @@
         "title": "ErrorResponse",
         "description": "Envelope of every error."
       },
+      "Estimate": {
+        "properties": {
+          "shop": {
+            "$ref": "#/components/schemas/ShopItem"
+          },
+          "total": {
+            "type": "string",
+            "title": "Total"
+          },
+          "used": {
+            "type": "string",
+            "title": "Used"
+          },
+          "foods": {
+            "items": {
+              "$ref": "#/components/schemas/PricedFood"
+            },
+            "type": "array",
+            "title": "Foods"
+          },
+          "missing": {
+            "items": {
+              "$ref": "#/components/schemas/UnpricedFood"
+            },
+            "type": "array",
+            "title": "Missing"
+          }
+        },
+        "type": "object",
+        "required": [
+          "shop",
+          "total",
+          "used",
+          "foods",
+          "missing"
+        ],
+        "title": "Estimate",
+        "description": "What a basket costs in a shop, roughly. It never counts what it does not know."
+      },
       "ExpiringFood": {
         "properties": {
           "name": {
@@ -10917,6 +11334,95 @@
         ],
         "title": "FoodPhoto",
         "description": "A photo being read. Ask again until `status` is final."
+      },
+      "FoodPrice": {
+        "properties": {
+          "id": {
+            "type": "string",
+            "format": "uuid",
+            "title": "Id"
+          },
+          "product": {
+            "type": "string",
+            "title": "Product"
+          },
+          "price": {
+            "type": "string",
+            "title": "Price"
+          },
+          "quantity": {
+            "type": "string",
+            "title": "Quantity"
+          },
+          "unit": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Unit"
+          },
+          "loose": {
+            "type": "boolean",
+            "title": "Loose"
+          },
+          "basis": {
+            "$ref": "#/components/schemas/Basis"
+          },
+          "source": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Source"
+          },
+          "found_by": {
+            "$ref": "#/components/schemas/FoundBy"
+          },
+          "found_on": {
+            "type": "string",
+            "format": "date-time",
+            "title": "Found On"
+          },
+          "old": {
+            "type": "boolean",
+            "title": "Old",
+            "description": "Seen more than 60 days ago."
+          }
+        },
+        "type": "object",
+        "required": [
+          "id",
+          "product",
+          "price",
+          "quantity",
+          "unit",
+          "loose",
+          "basis",
+          "source",
+          "found_by",
+          "found_on",
+          "old"
+        ],
+        "title": "FoodPrice",
+        "description": "A price, where it comes from, and since when."
+      },
+      "FoundBy": {
+        "type": "string",
+        "enum": [
+          "person",
+          "program",
+          "assistant"
+        ],
+        "title": "FoundBy",
+        "description": "Who wrote a price."
       },
       "FoundFood": {
         "properties": {
@@ -13402,6 +13908,136 @@
         "title": "NewPostcard",
         "description": "What the person writes. Without a signature, it is their public name."
       },
+      "NewPrice": {
+        "properties": {
+          "food": {
+            "type": "string",
+            "maxLength": 200,
+            "minLength": 1,
+            "pattern": "^[^\\x00]*$",
+            "title": "Food",
+            "description": "The name that the basket gives."
+          },
+          "price": {
+            "anyOf": [
+              {
+                "type": "number",
+                "exclusiveMaximum": 10000000.0,
+                "exclusiveMinimum": 0.0
+              },
+              {
+                "type": "string"
+              }
+            ],
+            "title": "Price",
+            "description": "In the currency of the shop."
+          },
+          "quantity": {
+            "anyOf": [
+              {
+                "type": "number",
+                "maximum": 100000.0,
+                "exclusiveMinimum": 0.0
+              },
+              {
+                "type": "string"
+              }
+            ],
+            "title": "Quantity",
+            "description": "What this price pays for: 1 with kg, 12 without a unit for a box of eggs."
+          },
+          "unit": {
+            "anyOf": [
+              {
+                "type": "string",
+                "enum": [
+                  "g",
+                  "kg",
+                  "ml",
+                  "l",
+                  "tsp",
+                  "tbsp",
+                  "cup",
+                  "oz",
+                  "lb",
+                  "clove",
+                  "slice",
+                  "sprig",
+                  "bunch",
+                  "can"
+                ]
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Unit"
+          },
+          "loose": {
+            "type": "boolean",
+            "title": "Loose",
+            "description": "Weighed for each client, as fruit often is.",
+            "default": false
+          },
+          "product": {
+            "type": "string",
+            "maxLength": 160,
+            "minLength": 0,
+            "pattern": "^[^\\x00]*$",
+            "title": "Product",
+            "description": "What the shop calls it.",
+            "default": ""
+          },
+          "basis": {
+            "$ref": "#/components/schemas/Basis",
+            "description": "other: seen in another shop of the country.",
+            "default": "shop"
+          },
+          "source": {
+            "anyOf": [
+              {
+                "type": "string",
+                "maxLength": 1000,
+                "pattern": "^https://[^\\s/@\\\\\\\"'<>]+\\.[^\\s@\\\\\\\"'<>]+$"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Source",
+            "description": "The page that shows this price."
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "food",
+          "price",
+          "quantity"
+        ],
+        "title": "NewPrice",
+        "description": "The price of a packet, or of a weight."
+      },
+      "NewPrices": {
+        "properties": {
+          "prices": {
+            "items": {
+              "$ref": "#/components/schemas/NewPrice"
+            },
+            "type": "array",
+            "maxItems": 60,
+            "minItems": 1,
+            "title": "Prices"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "prices"
+        ],
+        "title": "NewPrices",
+        "description": "Several prices of one shop."
+      },
       "NewReport": {
         "properties": {
           "target": {
@@ -13434,6 +14070,65 @@
         ],
         "title": "NewReport",
         "description": "What to look at. The name is an address: a recipe or a person; else an identifier."
+      },
+      "NewSearch": {
+        "properties": {
+          "shop_id": {
+            "type": "string",
+            "format": "uuid",
+            "title": "Shop Id"
+          },
+          "basket": {
+            "$ref": "#/components/schemas/Basket"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "shop_id",
+          "basket"
+        ],
+        "title": "NewSearch",
+        "description": "A basket, and the shop where it is bought."
+      },
+      "NewShop": {
+        "properties": {
+          "name": {
+            "type": "string",
+            "maxLength": 80,
+            "minLength": 1,
+            "pattern": "^[^\\x00]*$",
+            "title": "Name"
+          },
+          "place": {
+            "type": "string",
+            "maxLength": 80,
+            "minLength": 0,
+            "pattern": "^[^\\x00]*$",
+            "title": "Place",
+            "description": "A town, or nothing.",
+            "default": ""
+          },
+          "country": {
+            "type": "string",
+            "pattern": "^[A-Z]{2}$",
+            "title": "Country"
+          },
+          "currency": {
+            "type": "string",
+            "pattern": "^[A-Z]{3}$",
+            "title": "Currency"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "name",
+          "country",
+          "currency"
+        ],
+        "title": "NewShop",
+        "description": "A shop, in the words of the person."
       },
       "NewSupper": {
         "properties": {
@@ -14603,6 +15298,152 @@
         "type": "object",
         "title": "PreferencesChange",
         "description": "The fields to change. Those left out stay as they are."
+      },
+      "PriceSearch": {
+        "properties": {
+          "id": {
+            "type": "string",
+            "format": "uuid",
+            "title": "Id"
+          },
+          "shop_id": {
+            "type": "string",
+            "format": "uuid",
+            "title": "Shop Id"
+          },
+          "status": {
+            "type": "string",
+            "enum": [
+              "queued",
+              "running",
+              "succeeded",
+              "failed"
+            ],
+            "title": "Status"
+          },
+          "error": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Error"
+          },
+          "asked": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Asked"
+          },
+          "found": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Found"
+          },
+          "not_found": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Not Found"
+          }
+        },
+        "type": "object",
+        "required": [
+          "id",
+          "shop_id",
+          "status",
+          "error",
+          "asked",
+          "found",
+          "not_found"
+        ],
+        "title": "PriceSearch",
+        "description": "A search. Ask again until `status` is final. The prices are then in the estimate."
+      },
+      "PricedFood": {
+        "properties": {
+          "name": {
+            "type": "string",
+            "title": "Name"
+          },
+          "needed": {
+            "type": "string",
+            "title": "Needed"
+          },
+          "packs": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Packs",
+            "description": "Nothing for what is weighed."
+          },
+          "cost": {
+            "type": "string",
+            "title": "Cost"
+          },
+          "used": {
+            "type": "string",
+            "title": "Used",
+            "description": "The part that goes in the dishes."
+          },
+          "rough": {
+            "type": "boolean",
+            "title": "Rough",
+            "description": "The amounts could not be compared well."
+          },
+          "price": {
+            "$ref": "#/components/schemas/FoodPrice"
+          }
+        },
+        "type": "object",
+        "required": [
+          "name",
+          "needed",
+          "packs",
+          "cost",
+          "used",
+          "rough",
+          "price"
+        ],
+        "title": "PricedFood",
+        "description": "One food of the basket that has a price."
+      },
+      "PricesNoted": {
+        "properties": {
+          "noted": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Noted"
+          },
+          "kept": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Kept"
+          }
+        },
+        "type": "object",
+        "required": [
+          "noted",
+          "kept"
+        ],
+        "title": "PricesNoted",
+        "description": "What was written, and what the person had read themselves and keeps."
       },
       "PrintOrder": {
         "properties": {
@@ -16080,6 +16921,41 @@
         "title": "SessionState",
         "description": "Who is signed in, and the token that every change must carry."
       },
+      "ShopItem": {
+        "properties": {
+          "id": {
+            "type": "string",
+            "format": "uuid",
+            "title": "Id"
+          },
+          "name": {
+            "type": "string",
+            "title": "Name"
+          },
+          "place": {
+            "type": "string",
+            "title": "Place"
+          },
+          "country": {
+            "type": "string",
+            "title": "Country"
+          },
+          "currency": {
+            "type": "string",
+            "title": "Currency"
+          }
+        },
+        "type": "object",
+        "required": [
+          "id",
+          "name",
+          "place",
+          "country",
+          "currency"
+        ],
+        "title": "ShopItem",
+        "description": "A shop of the person."
+      },
       "Shopping": {
         "properties": {
           "id": {
@@ -16113,6 +16989,28 @@
         ],
         "title": "Shopping",
         "description": "A list with its lines."
+      },
+      "Shops": {
+        "properties": {
+          "items": {
+            "items": {
+              "$ref": "#/components/schemas/ShopItem"
+            },
+            "type": "array",
+            "title": "Items"
+          },
+          "can_search": {
+            "type": "boolean",
+            "title": "Can Search"
+          }
+        },
+        "type": "object",
+        "required": [
+          "items",
+          "can_search"
+        ],
+        "title": "Shops",
+        "description": "The shops, and whether the site can look for prices by itself."
       },
       "SiteStatus": {
         "properties": {
@@ -17205,6 +18103,25 @@
         ],
         "title": "Trouble",
         "description": "What goes wrong, and where."
+      },
+      "UnpricedFood": {
+        "properties": {
+          "name": {
+            "type": "string",
+            "title": "Name"
+          },
+          "needed": {
+            "type": "string",
+            "title": "Needed"
+          }
+        },
+        "type": "object",
+        "required": [
+          "name",
+          "needed"
+        ],
+        "title": "UnpricedFood",
+        "description": "One food whose price nobody knows yet."
       },
       "Unread": {
         "properties": {

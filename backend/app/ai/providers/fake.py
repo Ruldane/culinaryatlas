@@ -19,8 +19,9 @@ class FakeModel:
         """Build an answer that depends only on the data."""
         del seconds, image
         values = getattr(self, f"_{task.name}")(data)
+        sources = frozenset(one["source"] for one in values["prices"]) if task.web else frozenset()
         usage = Usage(self.name, input_tokens=100, output_tokens=50)
-        return Reply(task.output.model_validate(values), usage)
+        return Reply(task.output.model_validate(values), usage, sources)
 
     def _understand(self, data: dict[str, Any]) -> dict[str, Any]:
         request = data["request"].lower()
@@ -124,6 +125,26 @@ class FakeModel:
             "message": f"It can be saved: {data['problem']}",
             "now": ["Take the pan off the heat.", "Add a peeled potato and wait ten minutes."],
             "next_time": "Season at the end, and taste first.",
+        }
+
+    def _find_prices(self, data: dict[str, Any]) -> dict[str, Any]:
+        # The last food stays without a price, as it happens in a real search.
+        foods = [food["food"] for food in data["foods"]]
+        return {
+            "prices": [
+                {
+                    "food": food,
+                    "product": f"{food}, one kilo",
+                    "price": 2.5,
+                    "currency": data["currency"],
+                    "quantity": 1,
+                    "unit": "kg",
+                    "loose": False,
+                    "basis": "shop",
+                    "source": f"https://shop.example/{number}",
+                }
+                for number, food in enumerate(foods[:-1] or foods)
+            ]
         }
 
     def _translate(self, data: dict[str, Any]) -> dict[str, Any]:

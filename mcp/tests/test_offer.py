@@ -69,9 +69,18 @@ TOOLS = {
     "rescue_dish",
     "tell_family_recipe",
     "keep_family_recipe",
+    "list_shops",
+    "add_shop",
+    "estimate_basket",
+    "note_shop_prices",
+    "search_shop_prices",
+    "get_price_search",
 }
 # None of them can publish, send, or delete.
 CHANGING = {
+    "add_shop",
+    "note_shop_prices",
+    "search_shop_prices",
     "add_to_pantry",
     "plan_meal",
     "keep_shopping_list",
@@ -100,6 +109,8 @@ CHANGING = {
 # The routes behind the tools, as the contract writes them.
 ROUTES = {
     "get": [
+        "me/shops",
+        "assistant/price-searches/{search_id}",
         "recipes/{slug}/cousins",
         "ideas/timeline",
         "me/pantry/items",
@@ -133,6 +144,10 @@ ROUTES = {
     ],
     "put": ["me/favorites/{slug}"],
     "post": [
+        "me/shops",
+        "me/shops/{shop_id}/estimate",
+        "me/shops/{shop_id}/prices",
+        "assistant/price-searches",
         "ideas/table",
         "basket",
         "me/pantry/items",

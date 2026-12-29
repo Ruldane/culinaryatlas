@@ -20,16 +20,16 @@ export const legal = {
   'privacy.see.messages':
     'Messages are for the two people who write them. They are not encrypted end to end. An administrator reads a message only when one of you reports it.',
   'privacy.see.private':
-    'Your lists, pantry, meals, cooking journal and tastes are yours alone. Nothing is sold, and nothing trains a model.',
+    'Your lists, pantry, meals, cooking journal, shops and tastes are yours alone. Nothing is sold, and nothing trains a model.',
   'privacy.assistant.title': 'The assistant',
   'privacy.assistant.text':
-    'A question to the assistant, a photo of your shelf or of a recipe card, a recipe that you tell, a recipe that you send for approval without its time, servings or difficulty, or a call for help while cooking goes to Anthropic, the company that makes the model, with what you leave out of your meals, the number of people and the recipes found. Your name, address and messages are never sent. Anthropic can keep these requests for 30 days, for safety.',
+    'A question to the assistant, a photo of your shelf or of a recipe card, a recipe that you tell, a recipe that you send for approval without its time, servings or difficulty, or a call for help while cooking goes to Anthropic, the company that makes the model, with what you leave out of your meals, the number of people and the recipes found. When you ask it to find prices, the name, the town and the country of the shop and the foods go there too, and Anthropic searches the web with them. Your name, address and messages are never sent. Anthropic can keep these requests for 30 days, for safety.',
   'privacy.time.title': 'For how long',
   'privacy.time.account':
     'Your account and what you wrote: until you delete them. That is also true of a capsule, whatever its day, and of the voice in it.',
   'privacy.time.shelf': 'Photos of your shelf: until they are read, one day at most.',
   'privacy.time.kitchen':
-    'Recipes that you told or photographed, memories of a lost dish, and calls for help while cooking: 7 days. The photo of a card goes as soon as it is read.',
+    'Recipes that you told or photographed, memories of a lost dish, calls for help while cooking, and searches for prices: 7 days. The photo of a card goes as soon as it is read.',
   'privacy.time.links':
     'Shared dinners, with the first name that a guest gave: 30 days after the dinner. Restaurants of one evening, with what each guest gave (first name, number, foods to avoid): 30 days after the evening. Postcards: 90 days. The person who receives one can delete it.',
   'privacy.time.assistant': 'Conversations with the assistant: 180 days after the last question.',

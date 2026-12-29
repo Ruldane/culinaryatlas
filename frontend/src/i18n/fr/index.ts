@@ -24,6 +24,7 @@ import { postcards } from './postcards';
 import { reading } from './reading';
 import { recipes } from './recipes';
 import { security } from './security';
+import { shops } from './shops';
 import { studio } from './studio';
 import { suppers } from './suppers';
 import { time } from './time';
@@ -49,6 +50,7 @@ export const subjects = [
   operations,
   legal,
   basket,
+  shops,
   ideas,
   journal,
 ];
@@ -73,6 +75,7 @@ export const texts = {
   ...operations,
   ...legal,
   ...basket,
+  ...shops,
   ...ideas,
   ...journal,
   ...dinners,

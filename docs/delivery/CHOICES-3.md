@@ -1,4 +1,4 @@
-# Choices made alone, third part: the ten little wonders (F37 to F46)
+# Choices made alone, third part: the ten little wonders and the prices (F37 to F47)
 
 The owner asked for these ten ideas on 2026-12-29, in this order, each one on the site and in the MCP server, and let the details be decided alone. The first parts are in [CHOICES](CHOICES.md) and [CHOICES-2](CHOICES-2.md).
 
@@ -86,3 +86,13 @@ The owner asked for these ten ideas on 2026-12-29, in this order, each one on th
 - The voice is recorded by the browser: two minutes, 5 MB at most, in a private store. The database backup holds the words; the store of files has its own backup.
 - A voice cannot be recorded over MCP. The tool closes words, and the site adds the voice.
 - The words are required, so that someone who does not hear can read the capsule.
+
+## What the basket costs (F47)
+
+- Always "about": nobody knows the price at the till. A food without a price is listed, never guessed.
+- Two amounts: what is paid at the till, in whole packets, and the part that the dishes use.
+- When units do not compare (three courgettes, a price for a kilo), one packet is counted and the page says that it is rough.
+- A price is called old after 60 days. The price that the person wrote is not replaced before that day.
+- 10 shops for each person, 8 foods in each search, 10 searches in an hour.
+- The chosen shop stays in the browser. The shops and their prices are private: they are not shared between people.
+- The currency follows the country, and can be changed.

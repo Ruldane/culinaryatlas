@@ -25,6 +25,7 @@ from app.modules.outbox import models as outbox
 from app.modules.planning import models as planning
 from app.modules.postcards import models as postcards
 from app.modules.privacy import models as privacy
+from app.modules.shops import models as shops
 from app.modules.studio import models as studio
 from app.modules.suppers import models as suppers
 
@@ -53,6 +54,7 @@ __all__ = [
     "postcards",
     "privacy",
     "retrieval",
+    "shops",
     "studio",
     "suppers",
     "translation",

@@ -49,6 +49,7 @@ Prefer stillness? One button at the foot of every page calms everything, and the
 - *One thing to buy*: the single food that opens the most recipes.
 - *A table for everyone*: dishes for guests who do not eat the same things.
 - A week of meals, shopping lists, and the basket with its PDF.
+- *What it costs*: choose your shop and see about what the basket costs there. Each price shows its page and its day, and nothing is guessed.
 
 **Keep and share**
 - Photograph a grandmother's handwritten card, or tell a recipe in your own words. Doubts come back as questions, never as inventions.
@@ -69,7 +70,7 @@ Prefer stillness? One button at the foot of every page calms everything, and the
 
 **Ask**
 - An assistant answers from the recipes of the site and links each one it used. It can adapt or translate a recipe, and fixed food safety rules read its answers.
-- Nearly all of this is also a tool for your own AI, through an [MCP server](mcp) with 57 tools. You choose what each token opens. None of them deletes, sends or publishes ([list](docs/ai/MCP.md)).
+- Nearly all of this is also a tool for your own AI, through an [MCP server](mcp) with 63 tools. You choose what each token opens. None of them deletes, sends or publishes ([list](docs/ai/MCP.md)).
 
 The interface speaks English and French.
 

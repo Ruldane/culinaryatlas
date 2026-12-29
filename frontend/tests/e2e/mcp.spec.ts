@@ -72,6 +72,9 @@ test('a program with a token searches and adapts, and publishes nothing', async 
     table: true,
     steps: true,
     basket: true,
+    shop: ['Corner Market', 'EUR'],
+    priced: ['program', true],
+    searched: 'succeeded',
   });
 
   // The answer waits in the conversations of the person, and nowhere public.

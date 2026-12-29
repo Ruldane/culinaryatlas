@@ -1,4 +1,4 @@
-import { useId } from 'react';
+import { type ReactNode, useId } from 'react';
 
 import { FoodPicture } from '@/features/pictures/FoodPicture';
 import { pictureOf } from '@/features/pictures/pictureOf';
@@ -21,8 +21,14 @@ const AISLES = [
   'other',
 ] as const satisfies readonly Aisle[];
 
+interface BasketAislesProps {
+  lines: BasketLine[];
+  /** What a food costs, under its first line. */
+  price?: (name: string) => ReactNode;
+}
+
 /** The lines to buy by aisle, then what is probably at home. */
-export function BasketAisles({ lines }: { lines: BasketLine[] }) {
+export function BasketAisles({ lines, price }: BasketAislesProps) {
   const wanted = lines.filter(({ at_home }) => at_home === null);
   const home = lines.filter(({ at_home }) => at_home !== null);
   return (
@@ -30,20 +36,26 @@ export function BasketAisles({ lines }: { lines: BasketLine[] }) {
       {wanted.length === 0 && <p>{t('basket.nothing')}</p>}
       {AISLES.map((aisle) => {
         const found = wanted.filter((line) => line.aisle === aisle);
-        return found.length > 0 && <Shelf key={aisle} title={t(`aisle.${aisle}`)} lines={found} />;
+        return (
+          found.length > 0 && (
+            <Shelf key={aisle} title={t(`aisle.${aisle}`)} lines={found} price={price} />
+          )
+        );
       })}
       {home.length > 0 && <Shelf title={t('basket.home')} lines={home} />}
     </div>
   );
 }
 
-function Shelf({ title, lines }: { title: string; lines: BasketLine[] }) {
+function Shelf({ title, lines, price }: BasketAislesProps & { title: string }) {
   const id = useId();
   return (
     <section aria-labelledby={id}>
       <h3 id={id}>{title}</h3>
       <ul>
-        {lines.map((line) => {
+        {lines.map((line, index) => {
+          // One food in two lines, such as grams and spoons, is paid once.
+          const isFirst = lines.findIndex(({ name }) => name === line.name) === index;
           const food = pictureOf(line.name);
           return (
             <li key={`${line.name} ${line.unit ?? ''}`}>
@@ -55,6 +67,7 @@ function Shelf({ title, lines }: { title: string; lines: BasketLine[] }) {
                 {line.name}
               </span>
               <small>{joinNames(line.sources)}</small>
+              {isFirst && price?.(line.name)}
             </li>
           );
         })}

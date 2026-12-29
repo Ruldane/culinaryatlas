@@ -157,3 +157,23 @@ class TranslatedRecipe(_Output):
     description: str
     ingredients: list[TranslatedLine]
     steps: list[str]
+
+
+class FoundPrice(_Output):
+    """A price that a page shows."""
+
+    food: str
+    product: Annotated[str, Field(max_length=160)]
+    price: float
+    currency: str
+    quantity: float
+    unit: Unit | None
+    loose: bool
+    basis: Literal["shop", "other"]
+    source: str
+
+
+class FoundPrices(_Output):
+    """What the search found. A food without a price is left out."""
+
+    prices: list[FoundPrice]

@@ -25,6 +25,8 @@ class HelpKind(StrEnum):
     RESCUE = "rescue"
     # A dish that someone remembers.
     MEMORY = "memory"
+    # What a basket costs in a shop.
+    PRICES = "prices"
 
 
 class KitchenRequest(Base):
@@ -32,7 +34,7 @@ class KitchenRequest(Base):
 
     __tablename__ = "kitchen_requests"
     __table_args__ = (
-        CheckConstraint("kind IN ('photo', 'story', 'rescue', 'memory')", name="kind"),
+        CheckConstraint("kind IN ('photo', 'story', 'rescue', 'memory', 'prices')", name="kind"),
         CheckConstraint("status IN ('queued', 'running', 'succeeded', 'failed')", name="status"),
     )
 

@@ -6,7 +6,7 @@
 
 | Subject | Evidence |
 |---|---|
-| F01 to F46 are built | [PROGRESS](../PROGRESS.md), with the tests of each one |
+| F01 to F47 are built | [PROGRESS](../PROGRESS.md), with the tests of each one |
 | Every check passes | [Ten wonders report](reports/2026-12-29-ten-wonders.md) |
 | Chromium, Firefox, Safari's engine, and phones | the same browser journeys in each |
 | The production version starts, is destroyed and comes back from a backup | rehearsed on a developer's computer, in about 70 seconds |

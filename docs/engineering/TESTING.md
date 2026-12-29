@@ -64,6 +64,7 @@ U = unit; I = integration/API; C = frontend component; E = Playwright end-to-end
 | F44 | U/I/C/E | Seats never overbooked, no booking after the opening, guests read by the host alone, nothing to pay |
 | F45 | U/I/C/E | The name never leaves the server before the end, spelling forgiven, exclusions respected, one ghost at a time |
 | F46 | U/I/C/E | Nothing given before the day by the clock of the server, voice recognized by its bytes, file erased with the capsule and the account |
+| F47 | U/I/C/E/Q | Packets rounded up, units that do not compare said, missing prices listed, own price kept, address really returned by the search, shop of another person refused |
 | Basket | U/I/C/E | Units added, scaled servings, pantry left out, PDF in both languages, withdrawn recipe |
 | Motion | C/E | Calm button kept, reduced motion of the device, contrast while things move |
 

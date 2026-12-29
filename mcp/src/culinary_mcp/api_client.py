@@ -52,6 +52,10 @@ _REFUSALS = {
     "list_full": "This list has too many lines.",
     "pantry_full": "The pantry holds too many different things.",
     "journal_full": "The journal holds too many dishes.",
+    "too_many_shops": "The person has ten shops. They take one out on the site first.",
+    "too_many_prices": "This shop has too many prices.",
+    "source_needed": "Give the page that shows each price.",
+    "prices_known": "Every food of this basket has a price. Read estimate_basket.",
     "nothing_to_save": "There is no recipe to keep. Read the answer first.",
     "invalid_request": "The API refused these values.",
 }
