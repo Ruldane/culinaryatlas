@@ -116,3 +116,80 @@ test('a memory leads to a dish, by questions', async ({ page }) => {
   await page.getByRole('link', { name: 'Open its recipe' }).click();
   await expect(page.getByRole('heading', { level: 1 })).toBeVisible();
 });
+
+/** Write in the journal that a dish was cooked today. */
+async function cookIt(page: Page, slug: string) {
+  await page.goto(`/recipes/${slug}`);
+  await page.getByText('I cooked it', { exact: true }).click();
+  await page.getByRole('button', { name: 'Write it down' }).click();
+  await expect(page.getByRole('link', { name: 'See the passport' })).toBeVisible();
+}
+
+test('a dinner moves the journey, and the notebook is printed', async ({ page }) => {
+  test.setTimeout(60_000);
+  await join(page, invite(), newHandle('fogg'));
+  await page.goto('/journey');
+  await page.getByRole('button', { name: 'Leave today' }).click();
+  await expect(page.getByRole('heading', { name: 'Dinner 1: France' })).toBeVisible();
+
+  await cookIt(page, 'ratatouille');
+  await page.goto('/journey');
+
+  await expect(page.getByRole('heading', { name: /^Dinner 2: / })).toBeVisible();
+  await expect(page.getByText(/^Ratatouille,/)).toBeVisible();
+  await expectAccessible(page);
+  await page.waitForTimeout(1800);
+  await page.screenshot({
+    path: `test-results/journey-${test.info().project.name}.png`,
+    fullPage: true,
+  });
+  const download = page.waitForEvent('download');
+  await page.getByRole('button', { name: 'Print the notebook' }).click();
+  await (await download).saveAs(`test-results/journey-${test.info().project.name}.pdf`);
+});
+
+test('who cooked both dishes votes, and sees the score', async ({ page }) => {
+  test.setTimeout(60_000);
+  const [first, second] =
+    test.info().project.name === 'mobile'
+      ? ['cacio-e-pepe', 'focaccia-genovese']
+      : ['red-lentil-soup', 'tortilla-soup'];
+  await join(page, invite(), newHandle('judge'));
+  await cookIt(page, first);
+  await cookIt(page, second);
+  await page.goto(`/duels?recipe=${first}`);
+  await page.getByLabel('Its rival').fill(second.replaceAll('-', ' '));
+  await page.getByRole('list', { name: 'Dishes found' }).getByRole('button').first().click();
+  await page.getByRole('button', { name: 'Start the duel' }).click();
+  const ring = page
+    .getByRole('article')
+    .filter({ has: page.locator(`[href="/recipes/${first}"]`) });
+  await expect(ring.getByText('You cooked it')).toHaveCount(2);
+  await ring
+    .getByRole('button', { name: /is better/ })
+    .first()
+    .click();
+  await expect(ring.getByText('Votes: 1')).toBeVisible();
+  await expectAccessible(page);
+  await page.waitForTimeout(900);
+  await page.screenshot({
+    path: `test-results/duel-${test.info().project.name}.png`,
+    fullPage: true,
+  });
+  await ring.getByRole('button', { name: 'Take this duel back' }).click();
+  await ring.getByRole('button', { name: 'Take this duel back' }).click();
+  await expect(ring).toBeHidden();
+});
+
+test('the weather leads to the countries that know it', async ({ page }) => {
+  await page.goto('/weather?t=28&sky=rain&month=7');
+  await expect(page.getByText(/^The same sky as you: /)).toBeVisible();
+  await page.getByRole('radio', { name: 'Snow' }).check();
+  await expect(page).toHaveURL(/sky=snow/);
+  await expectAccessible(page);
+  await page.waitForTimeout(900);
+  await page.screenshot({
+    path: `test-results/weather-${test.info().project.name}.png`,
+    fullPage: true,
+  });
+});

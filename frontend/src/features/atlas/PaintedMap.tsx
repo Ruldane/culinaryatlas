@@ -1,7 +1,7 @@
-import type { CSSProperties, MouseEvent } from 'react';
+import type { CSSProperties, MouseEvent, ReactNode } from 'react';
 
 import styles from './PaintedMap.module.css';
-import { useWorld } from './shapes';
+import { useWorld, type World } from './shapes';
 
 interface PaintedMapProps {
   /** How much color each country has, from 0 to 1. A country that is not here stays empty. */
@@ -9,13 +9,15 @@ interface PaintedMapProps {
   /** Code of the country that the page talks about. */
   chosen?: string | undefined;
   onChoose?: (code: string) => void;
+  /** What is drawn over the countries. */
+  children?: (world: World) => ReactNode;
 }
 
 /**
  * A map that is painted by numbers. It is for the eyes and the pointer: each page that shows it
  * also says the same in words, with a control for the keyboard.
  */
-export function PaintedMap({ shares, chosen, onChoose }: PaintedMapProps) {
+export function PaintedMap({ shares, chosen, onChoose, children }: PaintedMapProps) {
   const world = useWorld();
 
   function choose(event: MouseEvent) {
@@ -61,6 +63,7 @@ export function PaintedMap({ shares, chosen, onChoose }: PaintedMapProps) {
               />
             );
           })}
+        {world && children?.(world)}
       </svg>
     </div>
   );

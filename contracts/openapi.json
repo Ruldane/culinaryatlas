@@ -4200,6 +4200,422 @@
         }
       }
     },
+    "/api/v1/weather": {
+      "get": {
+        "tags": [
+          "weather"
+        ],
+        "summary": "Cook For Weather",
+        "description": "Return dishes of the countries whose usual month is like this weather.",
+        "operationId": "cookForWeather",
+        "parameters": [
+          {
+            "name": "temperature",
+            "in": "query",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "maximum": 50,
+              "minimum": -40,
+              "description": "In Celsius.",
+              "title": "Temperature"
+            },
+            "description": "In Celsius."
+          },
+          {
+            "name": "sky",
+            "in": "query",
+            "required": true,
+            "schema": {
+              "enum": [
+                "sun",
+                "clouds",
+                "rain",
+                "snow"
+              ],
+              "type": "string",
+              "title": "Sky"
+            }
+          },
+          {
+            "name": "month",
+            "in": "query",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "maximum": 12,
+              "minimum": 1,
+              "title": "Month"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/WeatherPlate"
+                }
+              }
+            }
+          },
+          "4XX": {
+            "description": "The request was refused",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/duels": {
+      "get": {
+        "tags": [
+          "duels"
+        ],
+        "summary": "List Duels",
+        "description": "List the duels. A score is hidden until the person votes.",
+        "operationId": "listDuels",
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Duels"
+                }
+              }
+            }
+          },
+          "4XX": {
+            "description": "The request was refused",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "tags": [
+          "duels"
+        ],
+        "summary": "Start Duel",
+        "description": "Put two public recipes face to face. Two dishes meet once.",
+        "operationId": "startDuel",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/NewDuel"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "201": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/DuelView"
+                }
+              }
+            }
+          },
+          "4XX": {
+            "description": "The request was refused",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/duels/{duel_id}/vote": {
+      "post": {
+        "tags": [
+          "duels"
+        ],
+        "summary": "Vote",
+        "description": "Choose the better dish. Both must be in the journal of the person.",
+        "operationId": "voteInDuel",
+        "parameters": [
+          {
+            "name": "duel_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "uuid",
+              "title": "Duel Id"
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/NewVote"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/DuelView"
+                }
+              }
+            }
+          },
+          "4XX": {
+            "description": "The request was refused",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/duels/{duel_id}": {
+      "delete": {
+        "tags": [
+          "duels"
+        ],
+        "summary": "Withdraw Duel",
+        "description": "Take a duel back, while nobody else has voted.",
+        "operationId": "withdrawDuel",
+        "parameters": [
+          {
+            "name": "duel_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "uuid",
+              "title": "Duel Id"
+            }
+          }
+        ],
+        "responses": {
+          "204": {
+            "description": "Successful Response"
+          },
+          "4XX": {
+            "description": "The request was refused",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/me/journey": {
+      "get": {
+        "tags": [
+          "journey"
+        ],
+        "summary": "Get Journey",
+        "description": "Return the road, the dinners so far and the next stop.",
+        "operationId": "getJourney",
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/JourneyPage"
+                }
+              }
+            }
+          },
+          "4XX": {
+            "description": "The request was refused",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "tags": [
+          "journey"
+        ],
+        "summary": "Start Journey",
+        "description": "Leave today. The road holds the countries that have a recipe now.",
+        "operationId": "startJourney",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/NewJourney"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "201": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/JourneyPage"
+                }
+              }
+            }
+          },
+          "4XX": {
+            "description": "The request was refused",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      },
+      "delete": {
+        "tags": [
+          "journey"
+        ],
+        "summary": "End Journey",
+        "description": "Forget the road. The dinners stay in the journal.",
+        "operationId": "endJourney",
+        "responses": {
+          "204": {
+            "description": "Successful Response"
+          },
+          "4XX": {
+            "description": "The request was refused",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/me/journey/dinners": {
+      "post": {
+        "tags": [
+          "journey"
+        ],
+        "summary": "Add Dinner",
+        "description": "Write a dinner of the road in the journal.",
+        "operationId": "addJourneyDinner",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/JourneyDinner"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "201": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/JourneyPage"
+                }
+              }
+            }
+          },
+          "4XX": {
+            "description": "The request was refused",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/me/journey/notebook": {
+      "post": {
+        "tags": [
+          "journey"
+        ],
+        "summary": "Print Journey",
+        "description": "Return the notebook as a PDF, at any point of the journey.",
+        "operationId": "printJourney",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/PrintedNotebook"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/pdf": {
+                "schema": {
+                  "type": "string",
+                  "format": "binary"
+                }
+              }
+            }
+          },
+          "4XX": {
+            "description": "The request was refused",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
     "/api/v1/assistant/memories": {
       "post": {
         "tags": [
@@ -8261,6 +8677,38 @@
         "title": "CookedMealChange",
         "description": "The fields to change. Those left out stay as they are."
       },
+      "Corner": {
+        "properties": {
+          "recipe": {
+            "$ref": "#/components/schemas/RecipeSummary"
+          },
+          "cooked": {
+            "type": "boolean",
+            "title": "Cooked",
+            "description": "The person has it in their journal."
+          },
+          "votes": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Votes",
+            "description": "Null until the person votes, or until the end."
+          }
+        },
+        "type": "object",
+        "required": [
+          "recipe",
+          "cooked",
+          "votes"
+        ],
+        "title": "Corner",
+        "description": "One of the two dishes, for the person who asks."
+      },
       "CountryDetail": {
         "properties": {
           "code": {
@@ -8570,6 +9018,26 @@
         ],
         "title": "Decision",
         "description": "What to do about a report. The author reads the note, unless nothing changes."
+      },
+      "Dinner": {
+        "properties": {
+          "title": {
+            "type": "string",
+            "title": "Title"
+          },
+          "cooked_on": {
+            "type": "string",
+            "format": "date",
+            "title": "Cooked On"
+          }
+        },
+        "type": "object",
+        "required": [
+          "title",
+          "cooked_on"
+        ],
+        "title": "Dinner",
+        "description": "What was cooked at a stop."
       },
       "DinnerCreated": {
         "properties": {
@@ -9034,6 +9502,87 @@
         "type": "object",
         "title": "DraftTerm",
         "description": "A cuisine, a region or a specialty."
+      },
+      "DuelView": {
+        "properties": {
+          "id": {
+            "type": "string",
+            "format": "uuid",
+            "title": "Id"
+          },
+          "left": {
+            "$ref": "#/components/schemas/Corner"
+          },
+          "right": {
+            "$ref": "#/components/schemas/Corner"
+          },
+          "closes_on": {
+            "type": "string",
+            "format": "date",
+            "title": "Closes On"
+          },
+          "closed": {
+            "type": "boolean",
+            "title": "Closed"
+          },
+          "voters": {
+            "type": "integer",
+            "title": "Voters"
+          },
+          "my_vote": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "My Vote",
+            "description": "The slug of the dish that the person chose."
+          },
+          "can_vote": {
+            "type": "boolean",
+            "title": "Can Vote",
+            "description": "The vote is open, and the person cooked both."
+          },
+          "can_withdraw": {
+            "type": "boolean",
+            "title": "Can Withdraw",
+            "description": "The person proposed it, and nobody else voted."
+          }
+        },
+        "type": "object",
+        "required": [
+          "id",
+          "left",
+          "right",
+          "closes_on",
+          "closed",
+          "voters",
+          "my_vote",
+          "can_vote",
+          "can_withdraw"
+        ],
+        "title": "DuelView",
+        "description": "A duel, as one person sees it."
+      },
+      "Duels": {
+        "properties": {
+          "items": {
+            "items": {
+              "$ref": "#/components/schemas/DuelView"
+            },
+            "type": "array",
+            "title": "Items"
+          }
+        },
+        "type": "object",
+        "required": [
+          "items"
+        ],
+        "title": "Duels",
+        "description": "The open duels, the first to close first, then the last closed ones."
       },
       "EmailRequest": {
         "properties": {
@@ -10076,6 +10625,135 @@
         "title": "JournalEntry",
         "description": "A dish on a day. Its recipe is null when it is no longer public."
       },
+      "JourneyDinner": {
+        "properties": {
+          "slug": {
+            "type": "string",
+            "maxLength": 200,
+            "title": "Slug"
+          },
+          "cooked_on": {
+            "type": "string",
+            "format": "date",
+            "title": "Cooked On"
+          },
+          "rating": {
+            "anyOf": [
+              {
+                "type": "integer",
+                "maximum": 5.0,
+                "minimum": 1.0
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Rating"
+          },
+          "note": {
+            "type": "string",
+            "maxLength": 1000,
+            "pattern": "^[^\\x00]*$",
+            "title": "Note",
+            "default": ""
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "slug",
+          "cooked_on"
+        ],
+        "title": "JourneyDinner",
+        "description": "A dinner of the journey. It also goes into the journal."
+      },
+      "JourneyPage": {
+        "properties": {
+          "journey": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/JourneyState"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "ready": {
+            "type": "integer",
+            "title": "Ready"
+          }
+        },
+        "type": "object",
+        "required": [
+          "journey",
+          "ready"
+        ],
+        "title": "JourneyPage",
+        "description": "The journey, or how many stops a new one would have."
+      },
+      "JourneyState": {
+        "properties": {
+          "started_on": {
+            "type": "string",
+            "format": "date",
+            "title": "Started On"
+          },
+          "cooked": {
+            "type": "integer",
+            "title": "Cooked"
+          },
+          "finished_on": {
+            "anyOf": [
+              {
+                "type": "string",
+                "format": "date"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Finished On"
+          },
+          "stops": {
+            "items": {
+              "$ref": "#/components/schemas/Stop"
+            },
+            "type": "array",
+            "title": "Stops"
+          },
+          "next": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/Stop"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "description": "The first stop of the road without a dinner."
+          },
+          "recipes": {
+            "items": {
+              "$ref": "#/components/schemas/RecipeSummary"
+            },
+            "type": "array",
+            "title": "Recipes",
+            "description": "Some dishes for the next stop."
+          }
+        },
+        "type": "object",
+        "required": [
+          "started_on",
+          "cooked",
+          "finished_on",
+          "stops",
+          "next",
+          "recipes"
+        ],
+        "title": "JourneyState",
+        "description": "Where the person is. The stops can be cooked in any order."
+      },
       "KeptRecipeAnswer": {
         "properties": {
           "recipe": {
@@ -11003,6 +11681,34 @@
         "title": "NewDraft",
         "description": "Start an empty recipe, or change the published one that has this address."
       },
+      "NewDuel": {
+        "properties": {
+          "left": {
+            "type": "string",
+            "maxLength": 200,
+            "title": "Left"
+          },
+          "right": {
+            "type": "string",
+            "maxLength": 200,
+            "title": "Right"
+          },
+          "closes_on": {
+            "type": "string",
+            "format": "date",
+            "title": "Closes On"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "left",
+          "right",
+          "closes_on"
+        ],
+        "title": "NewDuel",
+        "description": "Two public recipes, and the last day of the vote."
+      },
       "NewInvitation": {
         "properties": {
           "link": {
@@ -11077,6 +11783,22 @@
         ],
         "title": "NewItem",
         "description": "A line to add by hand."
+      },
+      "NewJourney": {
+        "properties": {
+          "started_on": {
+            "type": "string",
+            "format": "date",
+            "title": "Started On"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "started_on"
+        ],
+        "title": "NewJourney",
+        "description": "The day of departure, as the calendar of the person says it."
       },
       "NewList": {
         "properties": {
@@ -11324,6 +12046,22 @@
         ],
         "title": "NewToken",
         "description": "The only answer that ever holds the token."
+      },
+      "NewVote": {
+        "properties": {
+          "slug": {
+            "type": "string",
+            "maxLength": 200,
+            "title": "Slug"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "slug"
+        ],
+        "title": "NewVote",
+        "description": "The better one of the two."
       },
       "NextBuy": {
         "properties": {
@@ -12407,6 +13145,37 @@
         "type": "object",
         "title": "PreferencesChange",
         "description": "The fields to change. Those left out stay as they are."
+      },
+      "PrintedNotebook": {
+        "properties": {
+          "language": {
+            "type": "string",
+            "enum": [
+              "en",
+              "fr"
+            ],
+            "title": "Language",
+            "default": "en"
+          },
+          "names": {
+            "patternProperties": {
+              "^[A-Z]{2}$": {
+                "type": "string",
+                "maxLength": 80,
+                "minLength": 1,
+                "pattern": "^[^\\x00]*$"
+              }
+            },
+            "type": "object",
+            "maxProperties": 300,
+            "title": "Names",
+            "default": {}
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "title": "PrintedNotebook",
+        "description": "How to print it. The names of the countries come in the language of the page."
       },
       "ProfileUpdate": {
         "properties": {
@@ -13640,6 +14409,45 @@
         "title": "RunRequest",
         "description": "A question, or with `recipe` a change to make to that recipe."
       },
+      "SameSky": {
+        "properties": {
+          "code": {
+            "type": "string",
+            "title": "Code"
+          },
+          "name": {
+            "type": "string",
+            "title": "Name"
+          },
+          "temperature": {
+            "type": "integer",
+            "title": "Temperature",
+            "description": "Usual mean of this month, in Celsius."
+          },
+          "rain": {
+            "type": "integer",
+            "title": "Rain",
+            "description": "Usual rain or melted snow of this month, in millimeters."
+          },
+          "recipes": {
+            "items": {
+              "$ref": "#/components/schemas/RecipeSummary"
+            },
+            "type": "array",
+            "title": "Recipes"
+          }
+        },
+        "type": "object",
+        "required": [
+          "code",
+          "name",
+          "temperature",
+          "rain",
+          "recipes"
+        ],
+        "title": "SameSky",
+        "description": "A country whose usual month looks like the weather that was given."
+      },
       "SavedRecipe": {
         "properties": {
           "recipe_id": {
@@ -14060,6 +14868,41 @@
         ],
         "title": "StepItem",
         "description": "One step of the method."
+      },
+      "Stop": {
+        "properties": {
+          "code": {
+            "type": "string",
+            "title": "Code"
+          },
+          "name": {
+            "type": "string",
+            "title": "Name"
+          },
+          "place": {
+            "type": "integer",
+            "title": "Place"
+          },
+          "dinner": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/Dinner"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          }
+        },
+        "type": "object",
+        "required": [
+          "code",
+          "name",
+          "place",
+          "dinner"
+        ],
+        "title": "Stop",
+        "description": "A country of the road."
       },
       "Story": {
         "properties": {
@@ -14977,6 +15820,38 @@
         ],
         "title": "WastePlan",
         "description": "Meals for the free evenings, and what no recipe could use in time."
+      },
+      "WeatherPlate": {
+        "properties": {
+          "countries": {
+            "items": {
+              "$ref": "#/components/schemas/SameSky"
+            },
+            "type": "array",
+            "title": "Countries"
+          },
+          "source": {
+            "type": "string",
+            "title": "Source"
+          },
+          "credit": {
+            "type": "string",
+            "title": "Credit"
+          },
+          "license": {
+            "type": "string",
+            "title": "License"
+          }
+        },
+        "type": "object",
+        "required": [
+          "countries",
+          "source",
+          "credit",
+          "license"
+        ],
+        "title": "WeatherPlate",
+        "description": "What people cook under the same sky, the closest countries first."
       },
       "WorldPast": {
         "properties": {

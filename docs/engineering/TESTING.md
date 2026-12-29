@@ -58,6 +58,9 @@ U = unit; I = integration/API; C = frontend component; E = Playwright end-to-end
 | F38 | I/C/E | Opened by a button, opened once for the sender, thrown away, no link inside, recipe withdrawn, 90 days |
 | F39 | U/I/C/E | Every date has a source, every country one region, unknown foods said, hidden recipes left out |
 | F40 | I/C/E/Q | Questions then a dish, invented recipes dropped, last round guesses, answers fit the questions, private |
+| F41 | U/I/C/E | Road without a double, journal counted from the departure, one journey each, notebook at any point, exclusions kept |
+| F42 | U/I/C/E | Vote only with both dishes in the journal, hidden score, one vote each, closing day, two dishes meet once |
+| F43 | U/I/C/E | Each sky finds a country that knows it, source always shown, values out of range refused |
 | Basket | U/I/C/E | Units added, scaled servings, pantry left out, PDF in both languages, withdrawn recipe |
 | Motion | C/E | Calm button kept, reduced motion of the device, contrast while things move |
 

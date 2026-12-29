@@ -34,6 +34,13 @@ _REFUSALS = {
     "case_closed": "This round waits for no answer. Read it, or start again with find_lost_dish.",
     "wrong_answers": "Give one answer for each question, in order. It can be an empty text.",
     "model_off": "The part that uses a model is not open to this person yet.",
+    "journey_running": "A journey has already started. Read it with get_world_journey.",
+    "no_road": "No country has a recipe yet.",
+    "not_on_the_road": "The country of this dish is not on the road.",
+    "too_many_duels": "Too many duels are open. The person must wait for one to end.",
+    "duel_exists": "These two dishes have already met. Read list_duels.",
+    "duel_closed": "The vote is over.",
+    "cook_both_first": "The person must cook both dishes and have them in their journal first.",
     "invalid_request": "The API refused these values.",
 }
 

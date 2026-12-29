@@ -119,4 +119,23 @@ export const help = {
     'Tell the memory, then answer up to three questions a round, four rounds at most.',
   'help.memories.gives':
     'Leads with a word of confidence, tied to a recipe of the atlas when there is one. An AI does the guessing, and says so. The case is forgotten after 7 days.',
+
+  'help.journey.does':
+    'It takes you around the world in 80 dinners, or as many as there are countries here.',
+  'help.journey.asks':
+    'Leave, cook a dish of the next country, and say so on its page. The balloon flies on.',
+  'help.journey.gives':
+    'A map that fills with color, and a notebook to print whenever you like. The dinners also stay in your journal.',
+
+  'help.duels.does': 'It settles family quarrels: which of two versions of a dish is the best?',
+  'help.duels.asks':
+    'Choose two recipes and a last day. Cook both, write them in your journal, then vote.',
+  'help.duels.gives':
+    'A score that shows after your vote, and a winner at the end. Your name is never shown.',
+
+  'help.weather.does':
+    'It finds the countries where this month usually looks like your sky, and what they cook.',
+  'help.weather.asks': 'Choose the sky, the temperature and the month.',
+  'help.weather.gives':
+    'Warm bowls first when it is cold, lighter dishes when it is hot. The site does not ask where you are.',
 } as const;

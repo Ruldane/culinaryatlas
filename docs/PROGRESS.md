@@ -50,10 +50,14 @@ For each feature, check only after implementation, required tests, docs and acce
 - [ ] F38 Edible postcards, built: [API tests](../backend/tests/features/postcards), [screen tests](../frontend/src/pages/postcards/postcards.test.tsx), [MCP tests](../mcp/tests/test_postcards.py), [browser journey](../frontend/tests/e2e/wonders.spec.ts).
 - [ ] F39 The time machine, built: [dates and sources](../backend/app/modules/timetravel/arrivals.json), [API tests](../backend/tests/features/timetravel), [screen tests](../frontend/src/pages/time/time.test.tsx), [MCP tests](../mcp/tests/test_timetravel.py), [browser journey](../frontend/tests/e2e/wonders.spec.ts).
 - [ ] F40 The dish of your life, built: [API tests](../backend/tests/features/ai/test_memories.py), [screen tests](../frontend/src/pages/memories/memories.test.tsx), [MCP tests](../mcp/tests/test_memories.py), [browser journey](../frontend/tests/e2e/wonders.spec.ts).
+- [ ] F41 Around the world in 80 dinners, built: [API tests](../backend/tests/features/journeys), [screen tests](../frontend/src/pages/journeys/journeys.test.tsx), [MCP tests](../mcp/tests/test_journeys.py), [browser journey](../frontend/tests/e2e/wonders.spec.ts).
+- [ ] F42 The duel of the grandmothers, built: [API tests](../backend/tests/features/duels), [screen tests](../frontend/src/pages/duels/duels.test.tsx), [MCP tests](../mcp/tests/test_duels.py), [browser journey](../frontend/tests/e2e/wonders.spec.ts).
+- [ ] F43 The weather on the plate, built: [climate table](../backend/app/modules/weather/climate.LICENSE.md), [API tests](../backend/tests/features/weather), [screen tests](../frontend/src/pages/weather/weather.test.tsx), [MCP tests](../mcp/tests/test_weather.py), [browser journey](../frontend/tests/e2e/wonders.spec.ts).
 - [ ] Basket and PDF, classics of the world, living site, built: [screen tests](../frontend/src/pages/basket/basket.test.tsx), [classics tests](../backend/tests/unit/test_classics.py), [browser journey](../frontend/tests/e2e/living.spec.ts).
 
 ## Latest evidence
 
+- F41 to F43: API, screen, MCP and browser journeys passed on 2026-12-29, on desktop and phone. Choices and limits: [CHOICES-3](delivery/CHOICES-3.md).
 - F39: dates read twice for the most visible ones, tests and browser journeys passed. Choices and limits: [CHOICES-3](delivery/CHOICES-3.md).
 - F37 and F38: every check of `scripts/check.py` and `scripts/check_security.py` passed on 2026-12-29, browser journeys on desktop and phone included. Choices: [CHOICES-3](delivery/CHOICES-3.md).
 - [My kitchen](delivery/reports/2026-12-29-kitchen.md): two views, and a help in each of the 17 tools.

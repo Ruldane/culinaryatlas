@@ -27,6 +27,11 @@ async def _wonders(client: Client, slug: str) -> dict[str, Any]:
     serve_at = (datetime.now(UTC) + timedelta(hours=5)).isoformat()
     dinner = await _use(client, "plan_shared_dinner", slug=slug, serve_at=serve_at)
     card = await _use(client, "write_postcard", slug=slug, to="Rose", words="Think of us.")
+    today = datetime.now(UTC).date()
+    await _use(client, "start_world_journey", today=today.isoformat())
+    journey = await _use(client, "cook_journey_stop", slug=slug, cooked_on=today.isoformat())
+    duels = await _use(client, "list_duels")
+    weather = await _use(client, "cook_for_weather", temperature=8, sky="rain", month=11)
     past = await _use(client, "travel_in_time", country="ES", year=1400)
     case = await _use(client, "find_lost_dish", memory="My aunt cut thick wedges of potato.")
     deadline = time.monotonic() + 30
@@ -37,6 +42,9 @@ async def _wonders(client: Client, slug: str) -> dict[str, Any]:
         "lost_dish": case["answer"]["guesses"][0]["name"],
         "dinner": dinner["link"],
         "card": card["link"],
+        "cooked": journey["journey"]["cooked"],
+        "duels": isinstance(duels["items"], list),
+        "weather": len(weather["countries"]),
         "past": [food["name"] for food in past["missing"]],
     }
 

@@ -34,9 +34,20 @@ TOOLS = {
     "get_lost_dish",
     "find_lost_dish",
     "answer_lost_dish",
+    "get_world_journey",
+    "start_world_journey",
+    "cook_journey_stop",
+    "list_duels",
+    "start_duel",
+    "vote_in_duel",
+    "cook_for_weather",
 }
 # None of them can publish, send, or delete.
 CHANGING = {
+    "vote_in_duel",
+    "start_duel",
+    "cook_journey_stop",
+    "start_world_journey",
     "answer_lost_dish",
     "find_lost_dish",
     "write_postcard",
@@ -47,6 +58,9 @@ CHANGING = {
 # The routes behind the tools, as the contract writes them.
 ROUTES = {
     "get": [
+        "weather",
+        "duels",
+        "me/journey",
         "assistant/memories/{round_id}",
         "countries/{code}/time",
         "recipes/{slug}/time",
@@ -60,6 +74,10 @@ ROUTES = {
         "me/dinners/{dinner_id}",
     ],
     "post": [
+        "duels",
+        "duels/{duel_id}/vote",
+        "me/journey",
+        "me/journey/dinners",
         "assistant/memories",
         "assistant/memories/{round_id}/answers",
         "me/postcards",

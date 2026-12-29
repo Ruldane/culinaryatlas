@@ -1,6 +1,6 @@
 import { queryOptions, useQuery } from '@tanstack/react-query';
 
-interface World {
+export interface World {
   height: number;
   /** Paths by country code, 4000 units wide. */
   countries: Record<string, string>;

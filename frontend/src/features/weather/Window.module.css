@@ -1,0 +1,160 @@
+/* A window with four panes. */
+.window {
+  position: relative;
+  min-block-size: 19rem;
+  overflow: hidden;
+  border: 0.75rem solid var(--color-ink);
+  background: var(--color-warm);
+  transition: background 600ms linear;
+}
+
+.window::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(var(--color-ink), var(--color-ink)) center / 0.5rem 100% no-repeat,
+    linear-gradient(var(--color-ink), var(--color-ink)) center / 100% 0.5rem no-repeat;
+}
+
+.window[data-sky='clouds'] {
+  background: #d9d4c6;
+}
+
+.window[data-sky='rain'] {
+  background: #a9bcc0;
+}
+
+.window[data-sky='snow'] {
+  background: #dfe8e8;
+}
+
+.sun {
+  position: absolute;
+  inset-block-start: 12%;
+  inset-inline-end: 14%;
+  inline-size: 5.5rem;
+  block-size: 5.5rem;
+  border-radius: 50%;
+  background: var(--color-accent);
+  transition: transform 700ms var(--ease-serve);
+}
+
+.window:not([data-sky='sun']) .sun {
+  transform: translateY(-14rem);
+}
+
+.cloud {
+  position: absolute;
+  inset-block-start: 14%;
+  inset-inline-start: 8%;
+  inline-size: 9rem;
+  block-size: 3rem;
+  border-radius: 3rem;
+  background: var(--color-surface);
+  animation: drift 9s ease-in-out infinite alternate;
+  transition: opacity 500ms linear;
+}
+
+.cloud + .cloud {
+  inset-block-start: 26%;
+  inset-inline-start: 48%;
+  inline-size: 7rem;
+  animation-duration: 13s;
+}
+
+.window[data-sky='sun'] .cloud {
+  opacity: 0;
+}
+
+.window i {
+  position: absolute;
+  inset-block-start: -1rem;
+  inset-inline-start: var(--x);
+  inline-size: 0.2rem;
+  block-size: 1.1rem;
+  border-radius: 1rem;
+  background: var(--color-ink);
+  animation: fall 1.1s linear var(--late) infinite;
+}
+
+.window[data-sky='snow'] i {
+  inline-size: 0.6rem;
+  block-size: 0.6rem;
+  background: var(--color-surface);
+  animation-duration: 5s;
+}
+
+.window strong {
+  position: absolute;
+  z-index: 1;
+  inset-block-start: var(--space-3);
+  inset-inline-start: var(--space-3);
+  padding: 0 var(--space-2);
+  background: var(--color-surface);
+  font-family: var(--font-display);
+  font-size: 2rem;
+  font-weight: 400;
+}
+
+.window svg {
+  position: absolute;
+  z-index: 1;
+  inset-block-end: 0;
+  inset-inline-start: 50%;
+  inline-size: 12rem;
+  transform: translateX(-50%);
+  fill: var(--color-ink);
+}
+
+.steam {
+  fill: none;
+  stroke: var(--color-surface);
+  stroke-linecap: round;
+  stroke-width: 4;
+  opacity: 0;
+}
+
+.window [data-steam] .steam {
+  animation: steam 2.4s ease-in-out infinite alternate;
+}
+
+@keyframes drift {
+  to {
+    transform: translateX(3rem);
+  }
+}
+
+@keyframes fall {
+  to {
+    transform: translateY(22rem);
+  }
+}
+
+@keyframes steam {
+  from {
+    opacity: 0.2;
+    transform: translateY(6px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(-4px);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .cloud,
+  .window i,
+  .window [data-steam] .steam {
+    animation: none;
+  }
+
+  .window i {
+    inset-block-start: calc(var(--x) * 0.8);
+  }
+
+  .window [data-steam] .steam {
+    opacity: 1;
+  }
+}

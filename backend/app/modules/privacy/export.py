@@ -13,8 +13,10 @@ from app.modules.accounts.models import ApiToken, Profile, User, UserSession
 from app.modules.catalog.models import Recipe, RecipeIngredient, RecipeStep, RecipeVersion
 from app.modules.community.models import Block, Comment, CommunitySettings, Follow, Reaction
 from app.modules.dinners.models import Dinner
+from app.modules.duels.models import Duel, DuelVote
 from app.modules.household.models import PantryItem, UserPreferences
 from app.modules.journal.models import CookedMeal
+from app.modules.journeys.models import Journey
 from app.modules.library.models import Collection, CollectionItem, Favorite
 from app.modules.media.models import MediaAsset
 from app.modules.messaging.models import Conversation, Message
@@ -109,6 +111,11 @@ def _kitchen(user_id: UUID) -> dict[str, Query]:
         )
         .join(Recipe, Recipe.id == Postcard.recipe_id)
         .where(Postcard.user_id == user_id),
+        "world_journey": _all_of(Journey, Journey.user_id == user_id),
+        "duels": select(Duel.left_id, Duel.right_id, Duel.closes_on, Duel.created_at).where(
+            Duel.user_id == user_id
+        ),
+        "duel_votes": _all_of(DuelVote, DuelVote.user_id == user_id),
         "shopping_lists": _all_of(ShoppingList, ShoppingList.user_id == user_id),
         "shopping_items": _all_of(ShoppingItem, ShoppingItem.list_id.in_(lists)),
         "kitchen_requests": _all_of(KitchenRequest, KitchenRequest.user_id == user_id),

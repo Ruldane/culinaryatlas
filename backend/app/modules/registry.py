@@ -9,9 +9,11 @@ from app.modules.accounts import models as accounts
 from app.modules.catalog import models as catalog
 from app.modules.community import models as community
 from app.modules.dinners import models as dinners
+from app.modules.duels import models as duels
 from app.modules.household import models as household
 from app.modules.imports import models as imports
 from app.modules.journal import models as journal
+from app.modules.journeys import models as journeys
 from app.modules.library import models as library
 from app.modules.media import models as media
 from app.modules.messaging import models as messaging
@@ -29,9 +31,11 @@ __all__ = [
     "catalog",
     "community",
     "dinners",
+    "duels",
     "household",
     "imports",
     "journal",
+    "journeys",
     "kitchen",
     "library",
     "media",

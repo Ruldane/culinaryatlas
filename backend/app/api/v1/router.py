@@ -9,10 +9,12 @@ from app.api.v1 import (
     basket,
     community,
     dinners,
+    duels,
     household,
     ideas,
     imports,
     journal,
+    journeys,
     kitchen,
     library,
     media,
@@ -34,6 +36,7 @@ from app.api.v1 import (
     timetravel,
     tokens,
     translations,
+    weather,
 )
 from app.api.v1.dependencies import check_origin
 from app.core.errors import ErrorResponse
@@ -62,6 +65,9 @@ router.include_router(moderation.admin_router)
 router.include_router(household.router)
 router.include_router(ideas.router)
 router.include_router(dinners.router)
+router.include_router(weather.router)
+router.include_router(duels.router)
+router.include_router(journeys.router)
 router.include_router(memories.router)
 router.include_router(timetravel.router)
 router.include_router(postcards.router)

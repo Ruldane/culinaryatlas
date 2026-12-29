@@ -12,7 +12,7 @@ export const legal: Record<keyof typeof en, string> = {
   'privacy.keep.account':
     'Votre adresse e-mail, pour vous connecter et vous écrire au sujet de votre compte. Personne d’autre ne la voit. Votre mot de passe est gardé sous une forme impossible à relire.',
   'privacy.keep.words':
-    'Ce que vous écrivez ou choisissez : profil, recettes, photos, commentaires, réactions, messages, listes, garde-manger, repas, carnet de cuisine, goûts, dîners partagés, cartes postales et questions à l’assistant.',
+    'Ce que vous écrivez ou choisissez : profil, recettes, photos, commentaires, réactions, messages, listes, garde-manger, repas, carnet de cuisine, goûts, dîners partagés, cartes postales, votre voyage, duels et votes, et questions à l’assistant.',
   'privacy.keep.cookie':
     'Un seul cookie, qui vous garde connecté pendant 30 jours. Votre langue, votre panier et vos préférences d’affichage restent dans votre navigateur. Pas de publicité, pas de mesure des visites, aucune autre entreprise dans les pages.',
   'privacy.keep.photo': 'Les photos perdent le lieu et la date que l’appareil y cache.',

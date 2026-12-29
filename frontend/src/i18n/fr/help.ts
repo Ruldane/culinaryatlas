@@ -125,4 +125,24 @@ export const help: Record<keyof typeof en, string> = {
     'Racontez le souvenir, puis répondez à trois questions au plus par tour, en quatre tours au plus.',
   'help.memories.gives':
     'Des pistes avec leur degré de confiance, liées à une recette de l’atlas quand elle existe. C’est une IA qui suppose, et elle le dit. L’enquête est oubliée après 7 jours.',
+
+  'help.journey.does':
+    'Il vous emmène autour du monde en 80 dîners, ou autant qu’il y a de pays ici.',
+  'help.journey.asks':
+    'Partez, cuisinez un plat du pays suivant, et dites-le sur sa page. Le ballon repart.',
+  'help.journey.gives':
+    'Une carte qui se colore, et un carnet à imprimer quand vous voulez. Les dîners restent aussi dans votre journal.',
+
+  'help.duels.does':
+    'Il règle les querelles de famille : laquelle des deux versions d’un plat est la meilleure ?',
+  'help.duels.asks':
+    'Choisissez deux recettes et un dernier jour. Cuisinez les deux, notez-les dans votre journal, puis votez.',
+  'help.duels.gives':
+    'Un score visible après votre vote, et un vainqueur à la fin. Votre nom n’est jamais montré.',
+
+  'help.weather.does':
+    'Il trouve les pays où ce mois ressemble d’habitude à votre ciel, et ce qu’on y cuisine.',
+  'help.weather.asks': 'Choisissez le ciel, la température et le mois.',
+  'help.weather.gives':
+    'Des plats qui réchauffent s’il fait froid, plus légers s’il fait chaud. Le site ne demande pas où vous êtes.',
 };

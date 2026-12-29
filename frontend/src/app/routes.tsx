@@ -59,6 +59,9 @@ import { PostcardsPage } from '@/pages/postcards/PostcardsPage';
 import { CardPage } from '@/pages/postcards/CardPage';
 import { TimePage } from '@/pages/time/TimePage';
 import { LostDishPage } from '@/pages/memories/LostDishPage';
+import { JourneyPage } from '@/pages/journeys/JourneyPage';
+import { DuelsPage } from '@/pages/duels/DuelsPage';
+import { WeatherPage } from '@/pages/weather/WeatherPage';
 
 import { Layout } from './Layout';
 import { RouteError } from './RouteError';
@@ -116,6 +119,9 @@ export const routes: RouteObject[] = [
       { path: '/card', element: <CardPage /> },
       { path: '/time', element: <TimePage /> },
       { path: '/lost-dish', element: <LostDishPage /> },
+      { path: '/journey', element: <JourneyPage /> },
+      { path: '/duels', element: <DuelsPage /> },
+      { path: '/weather', element: <WeatherPage /> },
       { path: '/preferences', element: <PreferencesPage /> },
       { path: '/saved', element: <SavedPage /> },
       { path: '/saved/:id', element: <CollectionPage /> },

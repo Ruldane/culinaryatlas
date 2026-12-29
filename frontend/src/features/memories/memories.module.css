@@ -17,6 +17,7 @@
   background: var(--color-surface);
   box-shadow: 0 0.4rem 1.2rem rgb(32 54 43 / 16%);
   transform-origin: 50% 0;
+  max-inline-size: 26rem;
   animation: hang 900ms var(--ease-serve) both;
 }
 

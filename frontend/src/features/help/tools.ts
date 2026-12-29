@@ -20,6 +20,9 @@ export const TOOLS = {
   postcards: '/postcards',
   time: '/time',
   memories: '/lost-dish',
+  journey: '/journey',
+  duels: '/duels',
+  weather: '/weather',
   preferences: '/preferences',
 } as const;
 

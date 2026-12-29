@@ -2,21 +2,28 @@
 
 from collections.abc import Callable
 from datetime import date
-from functools import cache
 from io import BytesIO
 from itertools import groupby
-from pathlib import Path
-from typing import Literal
 
-from reportlab.lib.colors import Color, HexColor
+from reportlab.lib.colors import Color
 from reportlab.lib.pagesizes import A4
-from reportlab.pdfbase import pdfmetrics
-from reportlab.pdfbase.ttfonts import TTFont
 from reportlab.pdfgen.canvas import Canvas
 
+from app.infrastructure.paper import (
+    ACCENT,
+    BODY,
+    DISPLAY,
+    INK,
+    LINE,
+    MUTED,
+    PAPER,
+    WARM,
+    Language,
+    fit_text,
+    load_fonts,
+)
 from app.modules.planning.basket import BasketAnswer, BasketLine, write_amount
 
-Language = Literal["en", "fr"]
 WORDS: dict[Language, dict[str, str]] = {
     "en": {
         "title": "Shopping list", "for": "for {n}", "home": "Check at home first",
@@ -36,38 +43,10 @@ WORDS: dict[Language, dict[str, str]] = {
     },
 }  # fmt: skip
 
-DISPLAY, BODY = "Caprasimo", "HankenGrotesk"
-PAPER, INK, ACCENT = HexColor("#faf6ee"), HexColor("#20362b"), HexColor("#b84b2a")
-WARM, MUTED, LINE = HexColor("#e2a933"), HexColor("#58655b"), HexColor("#d8cfbf")
 WIDTH, HEIGHT = A4
 MARGIN, GAP = 48.0, 26.0
 COLUMN = (WIDTH - 2 * MARGIN - GAP) / 2
 BOTTOM = 62.0
-
-
-@cache
-def _load_fonts() -> None:
-    folder = Path(__file__).with_name("fonts")
-    for name in (DISPLAY, BODY):
-        pdfmetrics.registerFont(TTFont(name, str(folder / f"{name}-Regular.ttf")))
-
-
-def _fit(text: str, size: float, width: float) -> list[str]:
-    """Cut a text into lines that fit. A word longer than the line is cut too."""
-    lines: list[str] = []
-    line = ""
-    for word in text.split():
-        while pdfmetrics.stringWidth(word, BODY, size) > width:
-            cut = len(word) - 1
-            while pdfmetrics.stringWidth(word[:cut], BODY, size) > width:
-                cut -= 1
-            lines, line, word = [*lines, *([line] if line else []), word[:cut]], "", word[cut:]
-        longer = f"{line} {word}".strip()
-        if pdfmetrics.stringWidth(longer, BODY, size) > width:
-            lines.append(line)
-            longer = word
-        line = longer
-    return [*lines, line] if line else lines
 
 
 class _Sheet:
@@ -113,7 +92,7 @@ class _Sheet:
 
 def draw_basket(basket: BasketAnswer, language: Language, today: date) -> bytes:
     """Return the file."""
-    _load_fonts()
+    load_fonts()
     words, output = WORDS[language], BytesIO()
     canvas = Canvas(output, pagesize=A4, pageCompression=1, lang=language)
     canvas.setTitle(words["title"])
@@ -141,7 +120,7 @@ def _draw_head(sheet: _Sheet, basket: BasketAnswer, today: date) -> None:
     y = HEIGHT - 110
     for dish in basket.dishes:
         people = sheet.words["for"].format(n=dish.servings) if dish.servings else ""
-        for text in _fit(f"{dish.title} {people}".strip(), 11.5, WIDTH - 2 * MARGIN - 16):
+        for text in fit_text(f"{dish.title} {people}".strip(), 11.5, WIDTH - 2 * MARGIN - 16):
             sheet.text(MARGIN + 16, y, text, 11.5, INK)
             y -= 16
         sheet.canvas.setFillColor(ACCENT)
@@ -168,8 +147,8 @@ def _draw_part(sheet: _Sheet, title: str, lines: list[BasketLine], color: Color)
 
 def _draw_line(sheet: _Sheet, line: BasketLine) -> None:
     amount = write_amount(line.quantity, line.unit)
-    names = _fit(line.name, 11, COLUMN - 86)
-    sources = _fit(" · ".join(line.sources), 8, COLUMN - 86)[:2]
+    names = fit_text(line.name, 11, COLUMN - 86)
+    sources = fit_text(" · ".join(line.sources), 8, COLUMN - 86)[:2]
     height = 14 * len(names) + 10 * len(sources) + 8
     sheet.need(height)
     canvas, x, y = sheet.canvas, sheet.x, sheet.y

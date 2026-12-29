@@ -1,0 +1,48 @@
+.page {
+  display: grid;
+  gap: var(--space-6);
+  padding: var(--space-5) var(--page-gutter) var(--space-7);
+}
+
+.page > * {
+  min-inline-size: 0;
+}
+
+.page h1 {
+  margin: 0;
+  font-size: var(--text-title);
+}
+
+.page header p,
+.start p {
+  max-inline-size: 60ch;
+}
+
+.start {
+  margin-inline: calc(-1 * var(--page-gutter));
+  padding: var(--space-5) var(--page-gutter);
+  background: var(--color-warm);
+}
+
+.start h2 {
+  margin: 0;
+}
+
+.pickers {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 20rem), 1fr));
+  gap: var(--space-5);
+  margin-block: var(--space-4);
+}
+
+.rings {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 32rem), 1fr));
+  gap: var(--space-5);
+  padding: 0;
+  list-style: none;
+}
+
+.start small {
+  color: inherit;
+}

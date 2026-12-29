@@ -39,3 +39,26 @@ The owner asked for these ten ideas on 2026-12-29, in this order, each one on th
 - Three questions at most in a round. An empty answer is allowed: forgetting is part of the game.
 - A guess says "strong", "possible" or "faint", and why. It links to a recipe only when the atlas has this very dish.
 - The words of the memory go to the AI provider, as those of the assistant do. The site forgets them after 7 days.
+
+## Around the world in 80 dinners (F41)
+
+- The road is written by hand, from neighbor to neighbor, and always toward the east. It is an opinion, not a fact.
+- It keeps the countries that have a public recipe on the day of departure, 80 at most. With fewer countries, the page says how many.
+- The stops can be cooked in any order, and the journal alone decides what is done. Nothing is written twice.
+- The notebook can be printed at any time, not only at the end.
+- The MCP tool gives titles and dates. The private notes of the journal stay on the site.
+
+## The duel of the grandmothers (F42)
+
+- A duel holds no free text and no name, so there is nothing to moderate.
+- The site cannot taste: it trusts the journal. Someone can write a dish that they did not cook.
+- The score is hidden until the person votes, so that it does not lead them.
+- The site does not check that the two recipes are one dish. The person who starts the duel decides.
+- A deleted account takes its votes away. Its duels stay, without a name.
+
+## The weather on the plate (F43)
+
+- The person says what they see. The site asks no weather service and does not learn where they are.
+- The table holds the usual months of whole countries, from 1991 to 2020. A large country has many climates, and only their mean is here.
+- The climate data has its own license (ODbL), written next to the file.
+- "Rain" means a month of 100 mm or more, "sun" a month under 50 mm. These limits are my choice.

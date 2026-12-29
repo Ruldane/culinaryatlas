@@ -25,6 +25,11 @@ The server calls the API with the access token of one person. It holds no busine
 | get_recipe_history | Which foods of a dish came from elsewhere, and when | recipe:read |
 | find_lost_dish, answer_lost_dish | Look for the dish of a memory, round after round (F40) | assistant:run |
 | get_lost_dish | The questions and the guesses of a round | assistant:run |
+| get_world_journey | Where the person is, and what to cook next (F41); the notes stay on the site | kitchen:read |
+| start_world_journey, cook_journey_stop | Leave, and write a dinner of the road in the journal | kitchen:write |
+| list_duels | The duels, and whether the person can vote (F42) | kitchen:read |
+| start_duel, vote_in_duel | Start one, or vote for the choice of the person | kitchen:write |
+| cook_for_weather | What people cook under the same sky (F43) | recipe:read |
 
 Resources: `culinary://recipes/{slug}` and `culinary://cuisines`, with the scope recipe:read.
 

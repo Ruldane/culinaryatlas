@@ -17,10 +17,13 @@ from culinary_mcp.tools.annotations import READS
 from culinary_mcp.tools.assistant import add_assistant
 from culinary_mcp.tools.dinners import add_dinners
 from culinary_mcp.tools.discovery import add_discovery
+from culinary_mcp.tools.duels import add_duels
+from culinary_mcp.tools.journeys import add_journeys
 from culinary_mcp.tools.memories import add_memories
 from culinary_mcp.tools.postcards import add_postcards
 from culinary_mcp.tools.recipes import add_recipes
 from culinary_mcp.tools.timetravel import add_timetravel
+from culinary_mcp.tools.weather import add_weather
 
 INSTRUCTIONS = """\
 Recipes of a cooking platform. Cite each recipe by its title and its link, and say when its
@@ -50,6 +53,9 @@ def create_server(
     add_postcards(server, api)
     add_timetravel(server, api)
     add_memories(server, api)
+    add_journeys(server, api)
+    add_duels(server, api)
+    add_weather(server, api)
     add_catalog(server, api)
     return server
 

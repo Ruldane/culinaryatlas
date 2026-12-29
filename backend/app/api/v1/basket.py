@@ -6,6 +6,7 @@ from typing import Annotated, Any
 from fastapi import APIRouter, Query, Request, Response
 
 from app.api.v1.dependencies import CurrentUser, Db, Limiter, Visitor, client_address
+from app.infrastructure.paper import Language
 from app.modules.planning.basket import (
     Basket,
     BasketAnswer,
@@ -13,7 +14,7 @@ from app.modules.planning.basket import (
     fill_basket,
     keep_basket,
 )
-from app.modules.planning.basket_pdf import Language, draw_basket
+from app.modules.planning.basket_pdf import draw_basket
 from app.modules.planning.schemas import Shopping
 from app.modules.planning.shopping import describe
 

@@ -628,6 +628,27 @@ export type CookedMealChange = {
 };
 
 /**
+ * Corner
+ *
+ * One of the two dishes, for the person who asks.
+ */
+export type Corner = {
+    recipe: RecipeSummary;
+    /**
+     * Cooked
+     *
+     * The person has it in their journal.
+     */
+    cooked: boolean;
+    /**
+     * Votes
+     *
+     * Null until the person votes, or until the end.
+     */
+    votes: number | null;
+};
+
+/**
  * CountryDetail
  *
  * A country and what its recipes are about.
@@ -851,6 +872,22 @@ export type Decision = {
      * Note
      */
     note: string;
+};
+
+/**
+ * Dinner
+ *
+ * What was cooked at a stop.
+ */
+export type Dinner = {
+    /**
+     * Title
+     */
+    title: string;
+    /**
+     * Cooked On
+     */
+    cooked_on: string;
 };
 
 /**
@@ -1080,6 +1117,62 @@ export type DraftTerm = {
      * Country
      */
     country?: string | null;
+};
+
+/**
+ * DuelView
+ *
+ * A duel, as one person sees it.
+ */
+export type DuelView = {
+    /**
+     * Id
+     */
+    id: string;
+    left: Corner;
+    right: Corner;
+    /**
+     * Closes On
+     */
+    closes_on: string;
+    /**
+     * Closed
+     */
+    closed: boolean;
+    /**
+     * Voters
+     */
+    voters: number;
+    /**
+     * My Vote
+     *
+     * The slug of the dish that the person chose.
+     */
+    my_vote: string | null;
+    /**
+     * Can Vote
+     *
+     * The vote is open, and the person cooked both.
+     */
+    can_vote: boolean;
+    /**
+     * Can Withdraw
+     *
+     * The person proposed it, and nobody else voted.
+     */
+    can_withdraw: boolean;
+};
+
+/**
+ * Duels
+ *
+ * The open duels, the first to close first, then the last closed ones.
+ */
+export type Duels = {
+    /**
+     * Items
+     */
+    items: Array<DuelView>;
 };
 
 /**
@@ -1681,6 +1774,77 @@ export type JournalEntry = {
 };
 
 /**
+ * JourneyDinner
+ *
+ * A dinner of the journey. It also goes into the journal.
+ */
+export type JourneyDinner = {
+    /**
+     * Slug
+     */
+    slug: string;
+    /**
+     * Cooked On
+     */
+    cooked_on: string;
+    /**
+     * Rating
+     */
+    rating?: number | null;
+    /**
+     * Note
+     */
+    note?: string;
+};
+
+/**
+ * JourneyPage
+ *
+ * The journey, or how many stops a new one would have.
+ */
+export type JourneyPage = {
+    journey: JourneyState | null;
+    /**
+     * Ready
+     */
+    ready: number;
+};
+
+/**
+ * JourneyState
+ *
+ * Where the person is. The stops can be cooked in any order.
+ */
+export type JourneyState = {
+    /**
+     * Started On
+     */
+    started_on: string;
+    /**
+     * Cooked
+     */
+    cooked: number;
+    /**
+     * Finished On
+     */
+    finished_on: string | null;
+    /**
+     * Stops
+     */
+    stops: Array<Stop>;
+    /**
+     * The first stop of the road without a dinner.
+     */
+    next: Stop | null;
+    /**
+     * Recipes
+     *
+     * Some dishes for the next stop.
+     */
+    recipes: Array<RecipeSummary>;
+};
+
+/**
  * KeptRecipeAnswer
  *
  * The recipe of the person, put in order, and what to check.
@@ -2253,6 +2417,26 @@ export type NewDraft = {
 };
 
 /**
+ * NewDuel
+ *
+ * Two public recipes, and the last day of the vote.
+ */
+export type NewDuel = {
+    /**
+     * Left
+     */
+    left: string;
+    /**
+     * Right
+     */
+    right: string;
+    /**
+     * Closes On
+     */
+    closes_on: string;
+};
+
+/**
  * NewInvitation
  *
  * The link, shown once.
@@ -2282,6 +2466,18 @@ export type NewItem = {
      * Name
      */
     name: string;
+};
+
+/**
+ * NewJourney
+ *
+ * The day of departure, as the calendar of the person says it.
+ */
+export type NewJourney = {
+    /**
+     * Started On
+     */
+    started_on: string;
 };
 
 /**
@@ -2406,6 +2602,18 @@ export type NewToken = {
      */
     token: string;
     item: TokenItem;
+};
+
+/**
+ * NewVote
+ *
+ * The better one of the two.
+ */
+export type NewVote = {
+    /**
+     * Slug
+     */
+    slug: string;
 };
 
 /**
@@ -3028,6 +3236,24 @@ export type PreferencesChange = {
      * Personal Suggestions
      */
     personal_suggestions?: boolean;
+};
+
+/**
+ * PrintedNotebook
+ *
+ * How to print it. The names of the countries come in the language of the page.
+ */
+export type PrintedNotebook = {
+    /**
+     * Language
+     */
+    language?: 'en' | 'fr';
+    /**
+     * Names
+     */
+    names?: {
+        [key: string]: unknown | string;
+    };
 };
 
 /**
@@ -3666,6 +3892,38 @@ export type RunRequest = {
 };
 
 /**
+ * SameSky
+ *
+ * A country whose usual month looks like the weather that was given.
+ */
+export type SameSky = {
+    /**
+     * Code
+     */
+    code: string;
+    /**
+     * Name
+     */
+    name: string;
+    /**
+     * Temperature
+     *
+     * Usual mean of this month, in Celsius.
+     */
+    temperature: number;
+    /**
+     * Rain
+     *
+     * Usual rain or melted snow of this month, in millimeters.
+     */
+    rain: number;
+    /**
+     * Recipes
+     */
+    recipes: Array<RecipeSummary>;
+};
+
+/**
  * SavedRecipe
  *
  * The private draft made from an answer.
@@ -3952,6 +4210,27 @@ export type StepItem = {
      * Duration Seconds
      */
     duration_seconds: number | null;
+};
+
+/**
+ * Stop
+ *
+ * A country of the road.
+ */
+export type Stop = {
+    /**
+     * Code
+     */
+    code: string;
+    /**
+     * Name
+     */
+    name: string;
+    /**
+     * Place
+     */
+    place: number;
+    dinner: Dinner | null;
 };
 
 /**
@@ -4560,6 +4839,30 @@ export type WastePlan = {
      * Left
      */
     left: Array<ExpiringFood>;
+};
+
+/**
+ * WeatherPlate
+ *
+ * What people cook under the same sky, the closest countries first.
+ */
+export type WeatherPlate = {
+    /**
+     * Countries
+     */
+    countries: Array<SameSky>;
+    /**
+     * Source
+     */
+    source: string;
+    /**
+     * Credit
+     */
+    credit: string;
+    /**
+     * License
+     */
+    license: string;
 };
 
 /**
@@ -7585,6 +7888,281 @@ export type NoteGuestProgressResponses = {
 };
 
 export type NoteGuestProgressResponse = NoteGuestProgressResponses[keyof NoteGuestProgressResponses];
+
+export type CookForWeatherData = {
+    body?: never;
+    path?: never;
+    query: {
+        /**
+         * Temperature
+         *
+         * In Celsius.
+         */
+        temperature: number;
+        /**
+         * Sky
+         */
+        sky: 'sun' | 'clouds' | 'rain' | 'snow';
+        /**
+         * Month
+         */
+        month: number;
+    };
+    url: '/api/v1/weather';
+};
+
+export type CookForWeatherErrors = {
+    /**
+     * The request was refused
+     */
+    '4XX': ErrorResponse;
+};
+
+export type CookForWeatherError = CookForWeatherErrors[keyof CookForWeatherErrors];
+
+export type CookForWeatherResponses = {
+    /**
+     * Successful Response
+     */
+    200: WeatherPlate;
+};
+
+export type CookForWeatherResponse = CookForWeatherResponses[keyof CookForWeatherResponses];
+
+export type ListDuelsData = {
+    body?: never;
+    path?: never;
+    query?: never;
+    url: '/api/v1/duels';
+};
+
+export type ListDuelsErrors = {
+    /**
+     * The request was refused
+     */
+    '4XX': ErrorResponse;
+};
+
+export type ListDuelsError = ListDuelsErrors[keyof ListDuelsErrors];
+
+export type ListDuelsResponses = {
+    /**
+     * Successful Response
+     */
+    200: Duels;
+};
+
+export type ListDuelsResponse = ListDuelsResponses[keyof ListDuelsResponses];
+
+export type StartDuelData = {
+    body: NewDuel;
+    path?: never;
+    query?: never;
+    url: '/api/v1/duels';
+};
+
+export type StartDuelErrors = {
+    /**
+     * The request was refused
+     */
+    '4XX': ErrorResponse;
+};
+
+export type StartDuelError = StartDuelErrors[keyof StartDuelErrors];
+
+export type StartDuelResponses = {
+    /**
+     * Successful Response
+     */
+    201: DuelView;
+};
+
+export type StartDuelResponse = StartDuelResponses[keyof StartDuelResponses];
+
+export type VoteInDuelData = {
+    body: NewVote;
+    path: {
+        /**
+         * Duel Id
+         */
+        duel_id: string;
+    };
+    query?: never;
+    url: '/api/v1/duels/{duel_id}/vote';
+};
+
+export type VoteInDuelErrors = {
+    /**
+     * The request was refused
+     */
+    '4XX': ErrorResponse;
+};
+
+export type VoteInDuelError = VoteInDuelErrors[keyof VoteInDuelErrors];
+
+export type VoteInDuelResponses = {
+    /**
+     * Successful Response
+     */
+    200: DuelView;
+};
+
+export type VoteInDuelResponse = VoteInDuelResponses[keyof VoteInDuelResponses];
+
+export type WithdrawDuelData = {
+    body?: never;
+    path: {
+        /**
+         * Duel Id
+         */
+        duel_id: string;
+    };
+    query?: never;
+    url: '/api/v1/duels/{duel_id}';
+};
+
+export type WithdrawDuelErrors = {
+    /**
+     * The request was refused
+     */
+    '4XX': ErrorResponse;
+};
+
+export type WithdrawDuelError = WithdrawDuelErrors[keyof WithdrawDuelErrors];
+
+export type WithdrawDuelResponses = {
+    /**
+     * Successful Response
+     */
+    204: void;
+};
+
+export type WithdrawDuelResponse = WithdrawDuelResponses[keyof WithdrawDuelResponses];
+
+export type EndJourneyData = {
+    body?: never;
+    path?: never;
+    query?: never;
+    url: '/api/v1/me/journey';
+};
+
+export type EndJourneyErrors = {
+    /**
+     * The request was refused
+     */
+    '4XX': ErrorResponse;
+};
+
+export type EndJourneyError = EndJourneyErrors[keyof EndJourneyErrors];
+
+export type EndJourneyResponses = {
+    /**
+     * Successful Response
+     */
+    204: void;
+};
+
+export type EndJourneyResponse = EndJourneyResponses[keyof EndJourneyResponses];
+
+export type GetJourneyData = {
+    body?: never;
+    path?: never;
+    query?: never;
+    url: '/api/v1/me/journey';
+};
+
+export type GetJourneyErrors = {
+    /**
+     * The request was refused
+     */
+    '4XX': ErrorResponse;
+};
+
+export type GetJourneyError = GetJourneyErrors[keyof GetJourneyErrors];
+
+export type GetJourneyResponses = {
+    /**
+     * Successful Response
+     */
+    200: JourneyPage;
+};
+
+export type GetJourneyResponse = GetJourneyResponses[keyof GetJourneyResponses];
+
+export type StartJourneyData = {
+    body: NewJourney;
+    path?: never;
+    query?: never;
+    url: '/api/v1/me/journey';
+};
+
+export type StartJourneyErrors = {
+    /**
+     * The request was refused
+     */
+    '4XX': ErrorResponse;
+};
+
+export type StartJourneyError = StartJourneyErrors[keyof StartJourneyErrors];
+
+export type StartJourneyResponses = {
+    /**
+     * Successful Response
+     */
+    201: JourneyPage;
+};
+
+export type StartJourneyResponse = StartJourneyResponses[keyof StartJourneyResponses];
+
+export type AddJourneyDinnerData = {
+    body: JourneyDinner;
+    path?: never;
+    query?: never;
+    url: '/api/v1/me/journey/dinners';
+};
+
+export type AddJourneyDinnerErrors = {
+    /**
+     * The request was refused
+     */
+    '4XX': ErrorResponse;
+};
+
+export type AddJourneyDinnerError = AddJourneyDinnerErrors[keyof AddJourneyDinnerErrors];
+
+export type AddJourneyDinnerResponses = {
+    /**
+     * Successful Response
+     */
+    201: JourneyPage;
+};
+
+export type AddJourneyDinnerResponse = AddJourneyDinnerResponses[keyof AddJourneyDinnerResponses];
+
+export type PrintJourneyData = {
+    body: PrintedNotebook;
+    path?: never;
+    query?: never;
+    url: '/api/v1/me/journey/notebook';
+};
+
+export type PrintJourneyErrors = {
+    /**
+     * The request was refused
+     */
+    '4XX': ErrorResponse;
+};
+
+export type PrintJourneyError = PrintJourneyErrors[keyof PrintJourneyErrors];
+
+export type PrintJourneyResponses = {
+    /**
+     * Successful Response
+     */
+    200: Blob | File;
+};
+
+export type PrintJourneyResponse = PrintJourneyResponses[keyof PrintJourneyResponses];
 
 export type TellMemoryData = {
     body: Memory;

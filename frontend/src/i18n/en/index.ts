@@ -6,11 +6,13 @@ import { common } from './common';
 import { community } from './community';
 import { cooking } from './cooking';
 import { dinners } from './dinners';
+import { duels } from './duels';
 import { help } from './help';
 import { household } from './household';
 import { ideas } from './ideas';
 import { imports } from './imports';
 import { journal } from './journal';
+import { journeys } from './journeys';
 import { legal } from './legal';
 import { library } from './library';
 import { memories } from './memories';
@@ -22,6 +24,7 @@ import { recipes } from './recipes';
 import { security } from './security';
 import { studio } from './studio';
 import { time } from './time';
+import { weather } from './weather';
 
 /** The texts by subject. No key stands in two of them. */
 export const subjects = [
@@ -49,6 +52,9 @@ export const subjects = [
   postcards,
   time,
   memories,
+  journeys,
+  duels,
+  weather,
 ];
 
 /** Every text of the interface. */
@@ -77,4 +83,7 @@ export const texts = {
   ...postcards,
   ...time,
   ...memories,
+  ...journeys,
+  ...duels,
+  ...weather,
 };
