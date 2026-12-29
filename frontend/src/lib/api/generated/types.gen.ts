@@ -528,7 +528,7 @@ export type CommunityChange = {
     /**
      * Muted
      */
-    muted?: Array<'follow' | 'comment' | 'message'> | null;
+    muted?: Array<'follow' | 'comment' | 'message' | 'reminder'> | null;
 };
 
 /**
@@ -541,7 +541,7 @@ export type CommunityChoices = {
     /**
      * Muted
      */
-    muted: Array<'follow' | 'comment' | 'message'>;
+    muted: Array<'follow' | 'comment' | 'message' | 'reminder'>;
 };
 
 /**
@@ -985,6 +985,22 @@ export type DinnerCreated = {
 };
 
 /**
+ * Door
+ *
+ * What someone reads before they come in.
+ */
+export type Door = {
+    /**
+     * Name
+     */
+    name: string;
+    /**
+     * Members
+     */
+    members: Array<string>;
+};
+
+/**
  * Draft
  *
  * Everything the editor needs. Send `revision` back with the next save.
@@ -1255,6 +1271,13 @@ export type Duels = {
      */
     items: Array<DuelView>;
 };
+
+/**
+ * EarlyKind
+ *
+ * What to do before.
+ */
+export type EarlyKind = 'thaw' | 'soak' | 'marinate' | 'chill' | 'rest';
 
 /**
  * EmailRequest
@@ -1746,6 +1769,46 @@ export type HiddenRecipe = {
 };
 
 /**
+ * HomeLink
+ *
+ * The secret of the link. It is shown once.
+ */
+export type HomeLink = {
+    /**
+     * Secret
+     */
+    secret: string;
+    /**
+     * Until
+     */
+    until: string;
+};
+
+/**
+ * HomeView
+ *
+ * A home, as its people see it. The first one can take someone out.
+ */
+export type HomeView = {
+    /**
+     * Name
+     */
+    name: string;
+    /**
+     * Members
+     *
+     * The first one came first.
+     */
+    members: Array<Mate>;
+    /**
+     * Link Until
+     *
+     * A link waits for someone until then.
+     */
+    link_until: string | null;
+};
+
+/**
  * ImportList
  *
  * The latest pages first.
@@ -2163,7 +2226,7 @@ export type KeptState = {
  *
  * What happened.
  */
-export type Kind = 'follow' | 'comment' | 'message' | 'approved' | 'returned' | 'moderation' | 'dinner' | 'postcard' | 'booking' | 'capsule';
+export type Kind = 'follow' | 'comment' | 'message' | 'approved' | 'returned' | 'moderation' | 'dinner' | 'postcard' | 'booking' | 'capsule' | 'home' | 'vote' | 'winner' | 'reminder';
 
 /**
  * KitchenHelp
@@ -2326,6 +2389,30 @@ export type MatchList = {
      * Left Out Foods
      */
     left_out_foods: Array<string>;
+};
+
+/**
+ * Mate
+ *
+ * Someone of the home.
+ */
+export type Mate = {
+    /**
+     * Handle
+     */
+    handle: string;
+    /**
+     * Display Name
+     */
+    display_name: string;
+    /**
+     * You
+     */
+    you: boolean;
+    /**
+     * Joined At
+     */
+    joined_at: string;
 };
 
 /**
@@ -2687,6 +2774,27 @@ export type Move = {
 };
 
 /**
+ * MyHome
+ *
+ * The home of the person, or nothing.
+ */
+export type MyHome = {
+    home: HomeView | null;
+};
+
+/**
+ * NewBallot
+ *
+ * The dish that the person wants.
+ */
+export type NewBallot = {
+    /**
+     * Slug
+     */
+    slug: string;
+};
+
+/**
  * NewBooking
  *
  * A table, without an account.
@@ -2819,6 +2927,18 @@ export type NewGuess = {
 };
 
 /**
+ * NewHome
+ *
+ * The name on the door.
+ */
+export type NewHome = {
+    /**
+     * Name
+     */
+    name: string;
+};
+
+/**
  * NewInvitation
  *
  * The link, shown once.
@@ -2917,6 +3037,12 @@ export type NewPantryItem = {
      * Expires On
      */
     expires_on?: string | null;
+    /**
+     * Frozen
+     *
+     * It is in the freezer.
+     */
+    frozen?: boolean;
 };
 
 /**
@@ -3407,6 +3533,10 @@ export type PantryChange = {
      * Expires On
      */
     expires_on?: string | null;
+    /**
+     * Frozen
+     */
+    frozen?: boolean;
 };
 
 /**
@@ -3435,6 +3565,10 @@ export type PantryEntry = {
      * Expires On
      */
     expires_on: string | null;
+    /**
+     * Frozen
+     */
+    frozen: boolean;
 };
 
 /**
@@ -4220,6 +4354,56 @@ export type Relation = {
      * May Write
      */
     may_write: boolean;
+};
+
+/**
+ * Reminder
+ *
+ * Something to do before the day of a meal.
+ */
+export type Reminder = {
+    /**
+     * Due
+     */
+    due: string;
+    kind: EarlyKind;
+    /**
+     * Must
+     *
+     * False: the recipe says that it is better, not needed.
+     */
+    must: boolean;
+    /**
+     * Late
+     *
+     * Its day is over: the meal should wait, or be another one.
+     */
+    late: boolean;
+    /**
+     * Text
+     *
+     * The words of the recipe, or the name of what is frozen.
+     */
+    text: string;
+    /**
+     * Step
+     *
+     * The step of the recipe. Null: it is an ingredient.
+     */
+    step: number | null;
+    meal: Meal;
+};
+
+/**
+ * Reminders
+ *
+ * What to do for the meals of the next days, the most urgent first.
+ */
+export type Reminders = {
+    /**
+     * Items
+     */
+    items: Array<Reminder>;
 };
 
 /**
@@ -5478,6 +5662,119 @@ export type Visibility = {
      * Note
      */
     note: string;
+};
+
+/**
+ * Vote
+ *
+ * A vote, as one person sees it.
+ */
+export type Vote = {
+    /**
+     * Id
+     */
+    id: string;
+    /**
+     * Day
+     */
+    day: string;
+    /**
+     * Started By
+     */
+    started_by: string;
+    /**
+     * Yours
+     *
+     * True: this person started it and can stop it.
+     */
+    yours: boolean;
+    /**
+     * Closes At
+     */
+    closes_at: string;
+    /**
+     * Open
+     */
+    open: boolean;
+    /**
+     * Dishes
+     */
+    dishes: Array<VotedDish>;
+    /**
+     * Voted
+     */
+    voted: number;
+    /**
+     * Members
+     */
+    members: number;
+    /**
+     * Mine
+     *
+     * The dish that this person chose.
+     */
+    mine: string | null;
+    /**
+     * Winner
+     *
+     * With equal counts, the first in the list.
+     */
+    winner: string | null;
+};
+
+/**
+ * VoteQuestion
+ *
+ * Two to four dishes. Without any, the site chooses three.
+ */
+export type VoteQuestion = {
+    /**
+     * Slugs
+     */
+    slugs?: Array<string>;
+    /**
+     * Day
+     */
+    day: string;
+    /**
+     * Minutes
+     *
+     * How long the vote is open.
+     */
+    minutes?: number;
+};
+
+/**
+ * VotedDish
+ *
+ * A dish of the vote.
+ */
+export type VotedDish = {
+    recipe: RecipeSummary;
+    /**
+     * Votes
+     *
+     * Null while the vote is open.
+     */
+    votes: number | null;
+    /**
+     * Left Out
+     *
+     * What it holds although this reader leaves it out.
+     */
+    left_out: Array<string>;
+};
+
+/**
+ * Votes
+ *
+ * The latest votes of the home.
+ */
+export type Votes = {
+    /**
+     * Items
+     */
+    items: Array<Vote>;
 };
 
 /**
@@ -8268,6 +8565,422 @@ export type MatchIngredientsResponses = {
 
 export type MatchIngredientsResponse = MatchIngredientsResponses[keyof MatchIngredientsResponses];
 
+export type LeaveHomeData = {
+    body?: never;
+    path?: never;
+    query?: never;
+    url: '/api/v1/me/home';
+};
+
+export type LeaveHomeErrors = {
+    /**
+     * The request was refused
+     */
+    '4XX': ErrorResponse;
+};
+
+export type LeaveHomeError = LeaveHomeErrors[keyof LeaveHomeErrors];
+
+export type LeaveHomeResponses = {
+    /**
+     * Successful Response
+     */
+    204: void;
+};
+
+export type LeaveHomeResponse = LeaveHomeResponses[keyof LeaveHomeResponses];
+
+export type GetHomeData = {
+    body?: never;
+    path?: never;
+    query?: never;
+    url: '/api/v1/me/home';
+};
+
+export type GetHomeErrors = {
+    /**
+     * The request was refused
+     */
+    '4XX': ErrorResponse;
+};
+
+export type GetHomeError = GetHomeErrors[keyof GetHomeErrors];
+
+export type GetHomeResponses = {
+    /**
+     * Successful Response
+     */
+    200: MyHome;
+};
+
+export type GetHomeResponse = GetHomeResponses[keyof GetHomeResponses];
+
+export type RenameHomeData = {
+    body: NewHome;
+    path?: never;
+    query?: never;
+    url: '/api/v1/me/home';
+};
+
+export type RenameHomeErrors = {
+    /**
+     * The request was refused
+     */
+    '4XX': ErrorResponse;
+};
+
+export type RenameHomeError = RenameHomeErrors[keyof RenameHomeErrors];
+
+export type RenameHomeResponses = {
+    /**
+     * Successful Response
+     */
+    204: void;
+};
+
+export type RenameHomeResponse = RenameHomeResponses[keyof RenameHomeResponses];
+
+export type StartHomeData = {
+    body: NewHome;
+    path?: never;
+    query?: never;
+    url: '/api/v1/me/home';
+};
+
+export type StartHomeErrors = {
+    /**
+     * The request was refused
+     */
+    '4XX': ErrorResponse;
+};
+
+export type StartHomeError = StartHomeErrors[keyof StartHomeErrors];
+
+export type StartHomeResponses = {
+    /**
+     * Successful Response
+     */
+    201: MyHome;
+};
+
+export type StartHomeResponse = StartHomeResponses[keyof StartHomeResponses];
+
+export type StopHomeLinkData = {
+    body?: never;
+    path?: never;
+    query?: never;
+    url: '/api/v1/me/home/link';
+};
+
+export type StopHomeLinkErrors = {
+    /**
+     * The request was refused
+     */
+    '4XX': ErrorResponse;
+};
+
+export type StopHomeLinkError = StopHomeLinkErrors[keyof StopHomeLinkErrors];
+
+export type StopHomeLinkResponses = {
+    /**
+     * Successful Response
+     */
+    204: void;
+};
+
+export type StopHomeLinkResponse = StopHomeLinkResponses[keyof StopHomeLinkResponses];
+
+export type InviteHomeData = {
+    body?: never;
+    path?: never;
+    query?: never;
+    url: '/api/v1/me/home/link';
+};
+
+export type InviteHomeErrors = {
+    /**
+     * The request was refused
+     */
+    '4XX': ErrorResponse;
+};
+
+export type InviteHomeError = InviteHomeErrors[keyof InviteHomeErrors];
+
+export type InviteHomeResponses = {
+    /**
+     * Successful Response
+     */
+    200: HomeLink;
+};
+
+export type InviteHomeResponse = InviteHomeResponses[keyof InviteHomeResponses];
+
+export type TakeOutOfHomeData = {
+    body?: never;
+    path: {
+        /**
+         * Handle
+         */
+        handle: string;
+    };
+    query?: never;
+    url: '/api/v1/me/home/members/{handle}';
+};
+
+export type TakeOutOfHomeErrors = {
+    /**
+     * The request was refused
+     */
+    '4XX': ErrorResponse;
+};
+
+export type TakeOutOfHomeError = TakeOutOfHomeErrors[keyof TakeOutOfHomeErrors];
+
+export type TakeOutOfHomeResponses = {
+    /**
+     * Successful Response
+     */
+    204: void;
+};
+
+export type TakeOutOfHomeResponse = TakeOutOfHomeResponses[keyof TakeOutOfHomeResponses];
+
+export type ReadHomeLinkData = {
+    body?: never;
+    headers: {
+        /**
+         * X-Link-Secret
+         */
+        'X-Link-Secret': string;
+    };
+    path?: never;
+    query?: never;
+    url: '/api/v1/homes/held';
+};
+
+export type ReadHomeLinkErrors = {
+    /**
+     * The request was refused
+     */
+    '4XX': ErrorResponse;
+};
+
+export type ReadHomeLinkError = ReadHomeLinkErrors[keyof ReadHomeLinkErrors];
+
+export type ReadHomeLinkResponses = {
+    /**
+     * Successful Response
+     */
+    200: Door;
+};
+
+export type ReadHomeLinkResponse = ReadHomeLinkResponses[keyof ReadHomeLinkResponses];
+
+export type JoinHomeData = {
+    body?: never;
+    headers: {
+        /**
+         * X-Link-Secret
+         */
+        'X-Link-Secret': string;
+    };
+    path?: never;
+    query?: never;
+    url: '/api/v1/homes/held/join';
+};
+
+export type JoinHomeErrors = {
+    /**
+     * The request was refused
+     */
+    '4XX': ErrorResponse;
+};
+
+export type JoinHomeError = JoinHomeErrors[keyof JoinHomeErrors];
+
+export type JoinHomeResponses = {
+    /**
+     * Successful Response
+     */
+    200: MyHome;
+};
+
+export type JoinHomeResponse = JoinHomeResponses[keyof JoinHomeResponses];
+
+export type ListRemindersData = {
+    body?: never;
+    path?: never;
+    query: {
+        /**
+         * Today
+         */
+        today: string;
+    };
+    url: '/api/v1/me/reminders';
+};
+
+export type ListRemindersErrors = {
+    /**
+     * The request was refused
+     */
+    '4XX': ErrorResponse;
+};
+
+export type ListRemindersError = ListRemindersErrors[keyof ListRemindersErrors];
+
+export type ListRemindersResponses = {
+    /**
+     * Successful Response
+     */
+    200: Reminders;
+};
+
+export type ListRemindersResponse = ListRemindersResponses[keyof ListRemindersResponses];
+
+export type DownloadRemindersData = {
+    body?: never;
+    path?: never;
+    query: {
+        /**
+         * Today
+         */
+        today: string;
+        /**
+         * Language
+         */
+        language?: 'en' | 'fr';
+    };
+    url: '/api/v1/me/reminders/calendar';
+};
+
+export type DownloadRemindersErrors = {
+    /**
+     * The request was refused
+     */
+    '4XX': ErrorResponse;
+};
+
+export type DownloadRemindersError = DownloadRemindersErrors[keyof DownloadRemindersErrors];
+
+export type DownloadRemindersResponses = {
+    /**
+     * Successful Response
+     */
+    200: string;
+};
+
+export type DownloadRemindersResponse = DownloadRemindersResponses[keyof DownloadRemindersResponses];
+
+export type ListVotesData = {
+    body?: never;
+    path?: never;
+    query?: never;
+    url: '/api/v1/me/home/votes';
+};
+
+export type ListVotesErrors = {
+    /**
+     * The request was refused
+     */
+    '4XX': ErrorResponse;
+};
+
+export type ListVotesError = ListVotesErrors[keyof ListVotesErrors];
+
+export type ListVotesResponses = {
+    /**
+     * Successful Response
+     */
+    200: Votes;
+};
+
+export type ListVotesResponse = ListVotesResponses[keyof ListVotesResponses];
+
+export type StartVoteData = {
+    body: VoteQuestion;
+    path?: never;
+    query?: never;
+    url: '/api/v1/me/home/votes';
+};
+
+export type StartVoteErrors = {
+    /**
+     * The request was refused
+     */
+    '4XX': ErrorResponse;
+};
+
+export type StartVoteError = StartVoteErrors[keyof StartVoteErrors];
+
+export type StartVoteResponses = {
+    /**
+     * Successful Response
+     */
+    201: Vote;
+};
+
+export type StartVoteResponse = StartVoteResponses[keyof StartVoteResponses];
+
+export type CastVoteData = {
+    body: NewBallot;
+    path: {
+        /**
+         * Vote Id
+         */
+        vote_id: string;
+    };
+    query?: never;
+    url: '/api/v1/me/home/votes/{vote_id}/ballot';
+};
+
+export type CastVoteErrors = {
+    /**
+     * The request was refused
+     */
+    '4XX': ErrorResponse;
+};
+
+export type CastVoteError = CastVoteErrors[keyof CastVoteErrors];
+
+export type CastVoteResponses = {
+    /**
+     * Successful Response
+     */
+    200: Vote;
+};
+
+export type CastVoteResponse = CastVoteResponses[keyof CastVoteResponses];
+
+export type StopVoteData = {
+    body?: never;
+    path: {
+        /**
+         * Vote Id
+         */
+        vote_id: string;
+    };
+    query?: never;
+    url: '/api/v1/me/home/votes/{vote_id}';
+};
+
+export type StopVoteErrors = {
+    /**
+     * The request was refused
+     */
+    '4XX': ErrorResponse;
+};
+
+export type StopVoteError = StopVoteErrors[keyof StopVoteErrors];
+
+export type StopVoteResponses = {
+    /**
+     * Successful Response
+     */
+    204: void;
+};
+
+export type StopVoteResponse = StopVoteResponses[keyof StopVoteResponses];
+
 export type PlanAgainstWasteData = {
     body?: never;
     path?: never;
@@ -10734,13 +11447,13 @@ export type ChangeShoppingItemData = {
     body: ItemChange;
     path: {
         /**
-         * Item Id
-         */
-        item_id: string;
-        /**
          * List Id
          */
         list_id: string;
+        /**
+         * Item Id
+         */
+        item_id: string;
     };
     query?: never;
     url: '/api/v1/me/shopping-lists/{list_id}/items/{item_id}';

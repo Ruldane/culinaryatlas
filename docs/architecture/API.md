@@ -54,11 +54,15 @@ All endpoints are under /api/v1 except health/readiness and generated documentat
 | F45 (built) | GET, POST /me/ghost; POST /me/ghost/clue, /guess, /give-up |
 | F46 (built) | GET, POST /me/capsules; PUT, GET /me/capsules/{id}/voice; POST /me/capsules/{id}/link; DELETE /me/capsules/{id}; GET /capsules/held, /capsules/held/voice with X-Link-Secret |
 | F47 (built) | GET, POST /me/shops; DELETE /me/shops/{id}; POST /me/shops/{id}/estimate, /prices; DELETE /me/shops/{id}/prices/{id}; POST /assistant/price-searches (202), GET /assistant/price-searches/{id}; `shop` in /basket/pdf |
+| F48 (built) | GET, POST, PATCH, DELETE /me/home; POST, DELETE /me/home/link; DELETE /me/home/members/{handle}; GET /homes/held, POST /homes/held/join with X-Link-Secret |
+| F49 (built) | GET, POST /me/home/votes; POST /me/home/votes/{id}/ballot; DELETE /me/home/votes/{id} |
+| F50 (built) | GET /me/reminders?today=, GET /me/reminders/calendar?today=&language= (iCalendar); `frozen` on the items of the pantry |
+| F51 (built) | No route of its own. A token with `household:write` may now tick or correct a line of a list, PATCH /me/shopping-lists/{id}/items/{id} |
 | Basket (built) | POST /basket answers the lines by aisle, POST /basket/pdf?today&language the same on paper; public, and nothing is stored. POST /me/shopping-lists/from-basket keeps it as a list |
 | Review queue (built) | GET /admin/reviews?country= with a card and the count of each country; POST /admin/reviews/approve takes up to 200 recipes, each with the version that was shown, and answers those that changed meanwhile |
 | Accounts, Phase 5 (built) | `code` in /auth/login: 401 `code_required` only after a right password. POST /me/second-factor (password, answers a secret), /me/second-factor/confirm (first code, answers 10 recovery codes), /me/second-factor/remove (password and code). GET /me/export; POST /me/delete (password, and a code when it is on) |
 | Operation, Phase 5 (built) | GET /admin/status: numbers and codes of problems, never words of anybody |
-| F26 (built) | GET/POST /me/tokens; DELETE /me/tokens/{id}. With `Authorization: Bearer`, a token opens the public catalog and /matches (`recipe:read`), POST /assistant/runs and GET /assistant/runs/{id} (`assistant:run`), and the routes of F37 to F46 under /me (`kitchen:read`, `kitchen:write`). `household:read` and `household:write` open the readings and the additions of pantry, meals, lists, journal, passport, favorites and suggestions, never a change or a deletion |
+| F26 (built) | GET/POST /me/tokens; DELETE /me/tokens/{id}. With `Authorization: Bearer`, a token opens the public catalog and /matches (`recipe:read`), POST /assistant/runs and GET /assistant/runs/{id} (`assistant:run`), and the routes of F37 to F46 under /me (`kitchen:read`, `kitchen:write`). `household:read` and `household:write` open the readings and the additions of pantry, meals, lists, journal, passport, favorites and suggestions, never a deletion, and no change except a line of a list (F51) and a vote (F49) |
 
 Exact naming is provisional. Record final API contract in an ADR before publishing externally.
 

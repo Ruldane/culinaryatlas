@@ -70,6 +70,9 @@ function addressOf({ kind, actor, recipe }: NotificationItem): string {
   if (kind === 'postcard') return '/postcards';
   if (kind === 'booking') return '/restaurant';
   if (kind === 'capsule') return '/capsules';
+  if (kind === 'reminder') return '/reminders';
+  if (kind === 'home') return '/our-home';
+  if (kind === 'vote' || kind === 'winner') return '/vote';
   if (kind === 'follow') return `/cooks/${actor?.handle ?? ''}`;
   return recipe?.slug ? `/recipes/${recipe.slug}` : `/studio/${recipe?.id ?? ''}`;
 }

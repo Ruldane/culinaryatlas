@@ -1,6 +1,10 @@
 import { useMutation, useQuery, useQueryClient } from '@tanstack/react-query';
 
+import { useCurrentUser } from '@/features/accounts/useSession';
+import { addTick, dropTick, withTicks } from '@/features/pocket/ticks';
+import { useTicks } from '@/features/pocket/usePocket';
 import {
+  ApiFailure,
   changeShoppingItem,
   dataOf,
   getMealPlan,
@@ -46,19 +50,37 @@ export function useShoppingLists() {
 const listKey = (id: string) => [...PLANNING, 'list', id];
 
 export function useShoppingList(id: string) {
+  const ticks = useTicks();
   return useQuery({
     queryKey: listKey(id),
     queryFn: ({ signal }) => dataOf(getShoppingList({ path: { list_id: id }, signal })),
+    // What was ticked without network counts, whatever the site still says.
+    select: (list) => withTicks(list, ticks),
   });
 }
 
-/** Tick at once, because a shop often has a poor connection. A refusal takes the tick back. */
+/**
+ * Tick at once, because a shop often has a poor connection. A refusal takes the tick back.
+ * Without network the tick waits on this device: see useTellTicks.
+ */
 export function useChangeItem(listId: string) {
   const queries = useQueryClient();
   const queryKey = listKey(listId);
+  const person = useCurrentUser()?.handle ?? '';
   return useMutation({
-    mutationFn: ({ id, ...body }: ItemChange & { id: string }) =>
-      dataOf(changeShoppingItem({ path: { list_id: listId, item_id: id }, body })),
+    mutationFn: async ({ id, ...body }: ItemChange & { id: string }) => {
+      const tick = { person, list: listId, item: id, bought: body.bought === true };
+      try {
+        await dataOf(changeShoppingItem({ path: { list_id: listId, item_id: id }, body }));
+        // An older word on the same line has nothing left to say.
+        dropTick(tick);
+        dropTick({ ...tick, bought: !tick.bought });
+      } catch (error) {
+        const unreachable = error instanceof ApiFailure && error.code === 'unreachable';
+        if (body.bought === undefined || !unreachable) throw error;
+        addTick(tick);
+      }
+    },
     onMutate: async ({ id, bought }) => {
       if (bought === undefined) return {};
       await queries.cancelQueries({ queryKey });

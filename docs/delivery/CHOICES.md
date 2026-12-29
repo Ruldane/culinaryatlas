@@ -2,7 +2,7 @@
 
 On 2026-12-28 the owner approved F01 to F04, then lifted the phase gates: the remaining features are built to the end without waiting, and the details are decided along the way. Every such choice is listed here for the owner's final review. Anything that spends money, leaves the computer or goes online still needs an explicit yes.
 
-The choices about F27 to F36, the basket, the classics and the animations are in the [second part](CHOICES-2.md), and those about the ten little wonders and the prices, F37 to F47, in the [third part](CHOICES-3.md).
+The choices about F27 to F36, the basket, the classics and the animations are in the [second part](CHOICES-2.md), and those about the ten little wonders and the prices, F37 to F47, in the [third part](CHOICES-3.md). The [fourth part](CHOICES-4.md) covers F48 to F57.
 
 ## Whole project
 

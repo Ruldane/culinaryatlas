@@ -12,6 +12,7 @@ from app.api.v1 import (
     dinners,
     duels,
     ghosts,
+    homes,
     household,
     ideas,
     imports,
@@ -32,6 +33,7 @@ from app.api.v1 import (
     privacy,
     profiles,
     recipes,
+    reminders,
     reviews,
     second_factor,
     shops,
@@ -41,6 +43,7 @@ from app.api.v1 import (
     timetravel,
     tokens,
     translations,
+    votes,
     weather,
 )
 from app.api.v1.dependencies import check_origin
@@ -68,6 +71,9 @@ router.include_router(messages.router)
 router.include_router(moderation.router)
 router.include_router(moderation.admin_router)
 router.include_router(household.router)
+router.include_router(homes.router)
+router.include_router(reminders.router)
+router.include_router(votes.router)
 router.include_router(ideas.router)
 router.include_router(dinners.router)
 router.include_router(capsules.router)

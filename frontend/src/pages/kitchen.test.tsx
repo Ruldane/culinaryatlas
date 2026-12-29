@@ -105,5 +105,5 @@ test('the tools of the kitchen explain themselves on their doors', async () => {
 
   const office = await screen.findByRole('region', { name: 'Administration' });
   expect(within(office).queryByRole('button')).not.toBeInTheDocument();
-  expect(screen.getAllByRole('button', { name: /^How it works: / })).toHaveLength(27);
+  expect(screen.getAllByRole('button', { name: /^How it works: / })).toHaveLength(31);
 });

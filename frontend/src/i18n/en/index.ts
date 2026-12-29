@@ -10,6 +10,7 @@ import { dinners } from './dinners';
 import { duels } from './duels';
 import { ghosts } from './ghosts';
 import { help } from './help';
+import { homes } from './homes';
 import { household } from './household';
 import { ideas } from './ideas';
 import { imports } from './imports';
@@ -22,7 +23,9 @@ import { operations } from './operations';
 import { planning } from './planning';
 import { postcards } from './postcards';
 import { reading } from './reading';
+import { pocket } from './pocket';
 import { recipes } from './recipes';
+import { reminders } from './reminders';
 import { security } from './security';
 import { shops } from './shops';
 import { studio } from './studio';
@@ -34,7 +37,9 @@ import { weather } from './weather';
 export const subjects = [
   common,
   accounts,
+  pocket,
   recipes,
+  reminders,
   atlas,
   assistant,
   community,
@@ -43,6 +48,7 @@ export const subjects = [
   library,
   imports,
   help,
+  homes,
   household,
   planning,
   reading,
@@ -69,7 +75,9 @@ export const subjects = [
 export const texts = {
   ...common,
   ...accounts,
+  ...pocket,
   ...recipes,
+  ...reminders,
   ...atlas,
   ...assistant,
   ...community,
@@ -78,6 +86,7 @@ export const texts = {
   ...library,
   ...imports,
   ...help,
+  ...homes,
   ...household,
   ...planning,
   ...reading,

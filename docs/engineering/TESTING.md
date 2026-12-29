@@ -65,6 +65,10 @@ U = unit; I = integration/API; C = frontend component; E = Playwright end-to-end
 | F45 | U/I/C/E | The name never leaves the server before the end, spelling forgiven, exclusions respected, one ghost at a time |
 | F46 | U/I/C/E | Nothing given before the day by the clock of the server, voice recognized by its bytes, file erased with the capsule and the account |
 | F47 | U/I/C/E/Q | Packets rounded up, units that do not compare said, missing prices listed, own price kept, address really returned by the search, shop of another person refused |
+| F48 | U/I/C/E | Link of one use, who reads and changes what, nothing private shared, leaving takes one's own rows, last person closes the home |
+| F49 | U/I/C/E | Hidden score, one vote each, closing by the last vote or the hour, exclusions of everyone, winner told once |
+| F50 | U/I/C/E | Real steps of the catalog, "better" is not "must", late meals said, told once, calendar file, freezer |
+| F51 | C/E | Real browser without network: list, recipe and tick; the tick told later; everything erased at sign-out |
 | Basket | U/I/C/E | Units added, scaled servings, pantry left out, PDF in both languages, withdrawn recipe |
 | Motion | C/E | Calm button kept, reduced motion of the device, contrast while things move |
 

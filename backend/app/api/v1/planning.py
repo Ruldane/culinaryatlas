@@ -46,6 +46,14 @@ def _own_item(item_id: UUID, own_list: OwnList, db: Db) -> ShoppingItem:
 OwnItem = Annotated[ShoppingItem, Depends(_own_item)]
 
 
+def _item_to_change(list_id: UUID, item_id: UUID, user: HouseholdWriter, db: Db) -> ShoppingItem:
+    return shopping.find_item(db, shopping.find_list(db, user.id, list_id), item_id)
+
+
+# A token may tick or correct a line. It takes none out.
+ItemToChange = Annotated[ShoppingItem, Depends(_item_to_change)]
+
+
 @router.get("/meal-plan", operation_id="getMealPlan")
 def get_meal_plan(period: Annotated[Period, Query()], user: HouseholdReader, db: Db) -> MealPlan:
     """Return the meals of a period, at most 35 days."""
@@ -120,7 +128,7 @@ def add_shopping_item(body: NewItem, own_list: OwnList, db: Db) -> Item:
 
 
 @router.patch("/shopping-lists/{list_id}/items/{item_id}", operation_id="changeShoppingItem")
-def change_shopping_item(body: ItemChange, item: OwnItem, db: Db) -> Item:
+def change_shopping_item(body: ItemChange, item: ItemToChange, db: Db) -> Item:
     """Correct a line, or tick it."""
     return Item.model_validate(shopping.change_item(db, item, body))
 

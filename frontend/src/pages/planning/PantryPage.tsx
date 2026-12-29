@@ -30,6 +30,10 @@ import { daysBetween, formatDay, today } from '@/lib/days';
 import styles from './planning.module.css';
 
 const SOON_DAYS = 3;
+const PLACES = [
+  ['shelf', t('pantry.place.shelf')],
+  ['freezer', t('pantry.place.freezer')],
+] as const;
 
 export function PantryPage() {
   return <RequireUser>{() => <Pantry />}</RequireUser>;
@@ -70,8 +74,13 @@ function Pantry() {
 }
 
 function readItem(values: Record<string, string>) {
-  const { name = '', expires_on } = values;
-  return { name, ...readMeasure(values), expires_on: expires_on ? expires_on : null };
+  const { name = '', expires_on, place } = values;
+  return {
+    name,
+    ...readMeasure(values),
+    expires_on: expires_on ? expires_on : null,
+    frozen: place === 'freezer',
+  };
 }
 
 function ItemFields({ item, focused }: { item?: PantryEntry; focused: boolean }) {
@@ -94,6 +103,12 @@ function ItemFields({ item, focused }: { item?: PantryEntry; focused: boolean })
         type="date"
         label={t('pantry.date')}
         defaultValue={item?.expires_on ?? ''}
+      />
+      <Field
+        name="place"
+        label={t('pantry.place')}
+        choices={PLACES}
+        defaultValue={item?.frozen ? 'freezer' : 'shelf'}
       />
     </div>
   );
@@ -153,6 +168,7 @@ function Jar({ item }: { item: PantryEntry }) {
       <span>
         <b>{item.name}</b> {formatQuantity({ ...item, quantity_max: null })}
       </span>
+      {item.frozen && <small>{t('pantry.frozen')}</small>}
       {item.expires_on && <DateNote day={item.expires_on} />}
       {remove.error && <p role="alert">{describeProblem(remove.error)}</p>}
       <div className={styles.buttons}>

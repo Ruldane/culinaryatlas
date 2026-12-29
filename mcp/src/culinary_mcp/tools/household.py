@@ -14,6 +14,7 @@ from culinary_mcp.answers.household import (
     NextBuys,
     Pantry,
     Passport,
+    Reminders,
     ShoppingList,
     ShoppingLists,
     Suggestions,
@@ -31,6 +32,13 @@ def add_household(server: MCPServer, api: CulinaryApi) -> None:
     async def get_pantry() -> Pantry:
         """List what the person has at home, what must be used first at the top."""
         return await api.get(Pantry, "/me/pantry/items")
+
+    @server.tool(annotations=READS)
+    async def get_reminders(
+        today: Annotated[date, Field(description="Today, for the person.")],
+    ) -> Reminders:
+        """Say what to soak, thaw or marinate before the meals of the next ten days."""
+        return await api.get(Reminders, "/me/reminders", {"today": today.isoformat()})
 
     @server.tool(annotations=READS)
     async def plan_against_waste(

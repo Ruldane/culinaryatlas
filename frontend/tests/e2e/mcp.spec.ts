@@ -23,6 +23,11 @@ function runSession(token: string): Record<string, unknown> {
 test('a program with a token searches and adapts, and publishes nothing', async ({ page }) => {
   test.slow();
   await join(page, invite(), newHandle('mcp'));
+  await page.goto('/our-home');
+  await page.getByLabel('Name on the door').fill('Rue des Lilas');
+  await page.getByRole('button', { name: 'Start our home' }).click();
+  await expect(page.getByRole('heading', { level: 1 })).toHaveText('Rue des Lilas');
+  await page.goto('/account');
   await page.getByRole('link', { name: 'Access for other programs' }).click();
   await page.getByLabel('What is it for?').fill('My helper');
   await page.getByLabel('Ask the assistant for me, and read its answers').check();
@@ -64,7 +69,8 @@ test('a program with a token searches and adapts, and publishes nothing', async 
     waste: true,
     plan: [ours],
     lists: ['Friday'],
-    to_buy: true,
+    ticked: [true],
+    reminders: true,
     journal: true,
     stamps: true,
     favorites: [ours],
@@ -75,6 +81,8 @@ test('a program with a token searches and adapts, and publishes nothing', async 
     shop: ['Corner Market', 'EUR'],
     priced: ['program', true],
     searched: 'succeeded',
+    home: 'Rue des Lilas',
+    vote: [3, true],
   });
 
   // The answer waits in the conversations of the person, and nowhere public.

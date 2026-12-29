@@ -1,0 +1,63 @@
+import { useQueryClient } from '@tanstack/react-query';
+import { useEffect, useSyncExternalStore } from 'react';
+
+import { sessionQuery, useCurrentUser } from '@/features/accounts/useSession';
+import { ApiFailure, changeShoppingItem, dataOf } from '@/lib/api';
+
+import { dropTick, onTicks, readTicks } from './ticks';
+
+function onNetwork(listener: () => void) {
+  window.addEventListener('online', listener);
+  window.addEventListener('offline', listener);
+  return () => {
+    window.removeEventListener('online', listener);
+    window.removeEventListener('offline', listener);
+  };
+}
+
+export function useOnline(): boolean {
+  return useSyncExternalStore(onNetwork, () => navigator.onLine);
+}
+
+export function useTicks() {
+  return useSyncExternalStore(onTicks, readTicks);
+}
+
+/** A line that is gone, or a list that is no longer theirs: there is nothing left to tell. */
+const isOver = (error: unknown) => error instanceof ApiFailure && [404, 422].includes(error.status);
+
+/** Tell the site what was ticked without network, as soon as it answers again. */
+export function useTellTicks() {
+  const queries = useQueryClient();
+  const handle = useCurrentUser()?.handle;
+  const online = useOnline();
+  const waiting = useTicks().some(({ person }) => person === handle);
+  useEffect(() => {
+    if (!handle || !online || !waiting) return;
+    let left = false;
+    const tell = async () => {
+      // The device may have remembered the session: its token must come from the site.
+      const session = await queries.query({ ...sessionQuery, staleTime: 0 });
+      if (session.user?.handle !== handle || !session.csrf_token) return;
+      for (const tick of readTicks().filter(({ person }) => person === handle)) {
+        if (left) return;
+        const path = { list_id: tick.list, item_id: tick.item };
+        try {
+          await dataOf(changeShoppingItem({ path, body: { bought: tick.bought } }));
+          dropTick(tick);
+        } catch (error) {
+          if (!isOver(error)) return;
+          dropTick(tick);
+        }
+      }
+      await queries.invalidateQueries({ queryKey: ['planning'] });
+    };
+    // A network that says it is back does not always answer.
+    const again = setInterval(() => void tell().catch(() => undefined), 30_000);
+    void tell().catch(() => undefined);
+    return () => {
+      left = true;
+      clearInterval(again);
+    };
+  }, [handle, online, queries, waiting]);
+}

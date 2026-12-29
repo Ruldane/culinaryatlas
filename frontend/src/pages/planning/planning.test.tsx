@@ -37,9 +37,16 @@ function listen(method: 'post' | 'patch' | 'delete', path: string, answer: () =>
 test('the pantry shows what to use first, and takes a new item', async () => {
   signedInAs(ada);
   const items: PantryEntry[] = [
-    { id: 'a', name: 'Cream', quantity: '20', unit: 'ml', expires_on: addDays(today(), -1) },
-    { id: 'b', name: 'Milk', quantity: '1', unit: 'l', expires_on: today() },
-    { id: 'c', name: 'Rice', quantity: null, unit: null, expires_on: null },
+    {
+      id: 'a',
+      name: 'Cream',
+      quantity: '20',
+      unit: 'ml',
+      expires_on: addDays(today(), -1),
+      frozen: false,
+    },
+    { id: 'b', name: 'Milk', quantity: '1', unit: 'l', expires_on: today(), frozen: false },
+    { id: 'c', name: 'Rice', quantity: null, unit: null, expires_on: null, frozen: false },
   ];
   server.use(
     http.get('*/api/v1/me/pantry/items', () => HttpResponse.json({ items, reads_photos: false })),
@@ -80,13 +87,20 @@ test('the pantry shows what to use first, and takes a new item', async () => {
     expect(screen.getByLabelText('What is it?')).toHaveValue('');
   });
   expect(sent).toEqual([
-    { items: [{ name: 'Lentils', quantity: '1.5', unit: 'kg', expires_on: null }] },
+    { items: [{ name: 'Lentils', quantity: '1.5', unit: 'kg', expires_on: null, frozen: false }] },
   ]);
 });
 
 test('an item is corrected, and a refusal is explained', async () => {
   signedInAs(ada);
-  const rice = { id: 'c', name: 'Rice', quantity: '1', unit: 'kg', expires_on: null };
+  const rice = {
+    id: 'c',
+    name: 'Rice',
+    quantity: '1',
+    unit: 'kg',
+    expires_on: null,
+    frozen: false,
+  };
   server.use(
     http.get('*/api/v1/me/pantry/items', () =>
       HttpResponse.json({ items: [rice], reads_photos: false }),
@@ -106,7 +120,9 @@ test('an item is corrected, and a refusal is explained', async () => {
   await userEvent.click(screen.getByRole('button', { name: 'Save' }));
 
   expect(await screen.findByText(/is already there/)).toBeInTheDocument();
-  expect(sent).toEqual([{ name: 'Rice', quantity: '800', unit: 'kg', expires_on: null }]);
+  expect(sent).toEqual([
+    { name: 'Rice', quantity: '800', unit: 'kg', expires_on: null, frozen: false },
+  ]);
 });
 
 test('the week shows its meals and becomes a shopping list', async () => {

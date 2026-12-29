@@ -1,0 +1,14 @@
+.note {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-1) var(--space-4);
+  margin: 0;
+  padding: var(--space-3) var(--page-gutter);
+  border-block: 2px solid var(--color-ink);
+  background: var(--color-warm);
+  color: var(--color-ink);
+}
+
+.note a {
+  color: inherit;
+}

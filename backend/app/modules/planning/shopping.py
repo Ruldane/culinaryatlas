@@ -1,4 +1,4 @@
-"""Shopping lists. Every function takes the owner, and never touches the rows of others."""
+"""Shopping lists. Every function takes a person, and stays within their home."""
 
 from collections.abc import Iterable
 from uuid import UUID
@@ -7,6 +7,7 @@ from sqlalchemy import delete, func, select
 from sqlalchemy.orm import Session
 
 from app.core.errors import ApiError
+from app.modules.homes.sharing import is_ours, live_together
 from app.modules.household import pantry
 from app.modules.household.schemas import NewPantryItem
 from app.modules.planning.gathering import Line, make_lines
@@ -67,7 +68,7 @@ def store_lines(db: Session, shopping: ShoppingList, lines: Iterable[Line]) -> N
 
 
 def list_lists(db: Session, user_id: UUID) -> list[ListSummary]:
-    """Return the lists of a person, the latest first."""
+    """Return the lists of a home, the latest first."""
     to_buy = ~ShoppingItem.bought & ShoppingItem.at_home.is_(None)
     rows = db.execute(
         select(
@@ -78,7 +79,7 @@ def list_lists(db: Session, user_id: UUID) -> list[ListSummary]:
             func.count().filter(ShoppingItem.bought).label("bought"),
         )
         .outerjoin(ShoppingItem, ShoppingItem.list_id == ShoppingList.id)
-        .where(ShoppingList.user_id == user_id)
+        .where(is_ours(ShoppingList.user_id, user_id))
         .group_by(ShoppingList.id)
         .order_by(ShoppingList.id.desc())
     )
@@ -86,9 +87,9 @@ def list_lists(db: Session, user_id: UUID) -> list[ListSummary]:
 
 
 def find_list(db: Session, user_id: UUID, list_id: UUID) -> ShoppingList:
-    """Return a list of this person. That of someone else does not exist."""
+    """Return a list of this home. That of another does not exist."""
     shopping = db.get(ShoppingList, list_id)
-    if shopping is None or shopping.user_id != user_id:
+    if shopping is None or not live_together(db, user_id, shopping.user_id):
         raise ApiError(404, "not_found", "This list does not exist.")
     return shopping
 

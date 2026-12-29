@@ -127,6 +127,15 @@ The owner found `/recipes` hard to read and asked for filters such as quick and 
 - **The shops belong to the household,** so `household:read` and `household:write` open them, for tokens that already have these scopes too. The page of the tokens says so.
 - **Refused:** reading the sites of the shops with our own code (their rules, and fragile), and a price without a source from a program or a model.
 
+## The kitchen of every day (2026-12-29)
+
+The owner asked for F48 to F57 without a stop, which covers these decisions:
+
+- **People of one home read and change each other's pantry, meals and lists.** Each row keeps its owner; the right comes from living together, checked on every request by [sharing.py](../backend/app/modules/homes/sharing.py). A program with a token of one person therefore sees the shared rows too, and the page of the tokens says so.
+- **A token with `household:write` may tick or correct a line of a list.** It still deletes nothing.
+- **The browser keeps recipes and lists for later,** erased at sign-out. The content policy now allows the manifest and the worker of the site itself.
+- Details and limits: [CHOICES-4](delivery/CHOICES-4.md).
+
 ## License (2026-12-29)
 
 The owner chose the [MIT license](../LICENSE) for the project. Imported recipes, photos, fonts and libraries keep their own: see [RIGHTS](product/RIGHTS.md).

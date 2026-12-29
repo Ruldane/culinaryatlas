@@ -24,6 +24,9 @@ import { FeedPage } from '@/pages/community/FeedPage';
 import { NewsPage } from '@/pages/community/NewsPage';
 import { BasketPage } from '@/pages/basket/BasketPage';
 import { HomePage } from '@/pages/HomePage';
+import { JoinPage } from '@/pages/homes/JoinPage';
+import { OurHomePage } from '@/pages/homes/OurHomePage';
+import { VotePage } from '@/pages/homes/VotePage';
 import { MatchPage } from '@/pages/household/MatchPage';
 import { PreferencesPage } from '@/pages/household/PreferencesPage';
 import { NextBuysPage } from '@/pages/ideas/NextBuysPage';
@@ -43,6 +46,8 @@ import { NotFoundPage } from '@/pages/NotFoundPage';
 import { DiscoverPage } from '@/pages/planning/DiscoverPage';
 import { PantryPage } from '@/pages/planning/PantryPage';
 import { PlanPage } from '@/pages/planning/PlanPage';
+import { PocketPage } from '@/pages/pocket/PocketPage';
+import { RemindersPage } from '@/pages/planning/RemindersPage';
 import { ShelfPhotoPage } from '@/pages/planning/ShelfPhotoPage';
 import { ShoppingListPage } from '@/pages/planning/ShoppingListPage';
 import { ShoppingPage } from '@/pages/planning/ShoppingPage';
@@ -105,9 +110,14 @@ export const routes: RouteObject[] = [
       { path: '/assistant', element: <AssistantPage key="new" /> },
       { path: '/assistant/:id', element: <AssistantPage key="thread" /> },
       { path: '/match', element: <MatchPage /> },
+      { path: '/our-home', element: <OurHomePage /> },
+      { path: '/join', element: <JoinPage /> },
+      { path: '/vote', element: <VotePage /> },
       { path: '/pantry', element: <PantryPage /> },
       { path: '/pantry/photo', element: <ShelfPhotoPage /> },
       { path: '/plan', element: <PlanPage /> },
+      { path: '/pocket', element: <PocketPage /> },
+      { path: '/reminders', element: <RemindersPage /> },
       { path: '/shopping', element: <ShoppingPage /> },
       { path: '/shopping/:id', element: <ShoppingListPage key="list" /> },
       { path: '/discover', element: <DiscoverPage /> },

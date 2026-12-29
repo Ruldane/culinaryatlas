@@ -7,10 +7,12 @@ from celery import Celery
 from app.core.config import Settings
 from app.worker.tasks import (
     ANNOUNCE,
+    COUNT_VOTES,
     DISPATCH_OUTBOX,
     FORGET,
     PURGE_ACCOUNTS,
     PURGE_MEDIA,
+    REMIND,
     register_tasks,
 )
 
@@ -44,6 +46,8 @@ def create_celery(settings: Settings) -> Celery:
             "accounts": {"task": PURGE_ACCOUNTS, "schedule": 3600, "options": {"expires": 3600}},
             "media": {"task": PURGE_MEDIA, "schedule": 3600, "options": {"expires": 3600}},
             "forget": {"task": FORGET, "schedule": 3600, "options": {"expires": 3600}},
+            "reminders": {"task": REMIND, "schedule": 1800, "options": {"expires": 1800}},
+            "votes": {"task": COUNT_VOTES, "schedule": 60, "options": {"expires": 60}},
             "capsules": {"task": ANNOUNCE, "schedule": 3600, "options": {"expires": 3600}},
         },
     )

@@ -82,6 +82,8 @@ Do not retain raw third-party page text if rights do not permit it. Use versione
 | cooked_meals | user_id, recipe_id (empty once the recipe is gone), title, cooked_on, rating, note, next_time |
 | shops | user_id, name, place, country, currency; 10 at most for each person |
 | shop_prices | shop_id, key, food, product, price, quantity, unit, loose, basis (shop, other), source, found_by (person, program, assistant), found_on; unique shop and key |
+| homes, home_members | name, link_hash, link_until; user_id is the key of a member, so that nobody lives twice |
+| home_votes, home_vote_dishes, home_ballots | home_id, user_id, day, closes_at, announced_at; one ballot for each person |
 | kitchen_requests | user_id, kind (photo, story, rescue, prices), question, status, answer (JSON), error, saved_recipe_id |
 | shopping_items | list_id, name, quantity, unit, sources (titles), at_home (pantry, staple: to check, not to buy), bought |
 

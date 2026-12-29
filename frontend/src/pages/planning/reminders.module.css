@@ -1,0 +1,61 @@
+/* The evening before: the only dark corner of the page is its moon. */
+.evening {
+  display: grid;
+  gap: var(--space-3);
+}
+
+.evening > * {
+  margin: 0;
+}
+
+.evening h2 {
+  display: flex;
+  gap: var(--space-3);
+  align-items: center;
+  font-size: var(--text-lead);
+}
+
+.evening h2::before {
+  content: '';
+  inline-size: 1.5rem;
+  block-size: 1.5rem;
+  border-radius: 50%;
+  box-shadow: inset -0.45rem 0.15rem 0 0.1rem var(--color-warm);
+}
+
+.evening ul {
+  display: grid;
+  gap: var(--space-4);
+  padding: 0;
+  list-style: none;
+}
+
+.evening li {
+  display: grid;
+  gap: var(--space-2);
+  padding: var(--space-4);
+  border-inline-start: 0.5rem solid var(--color-leaf);
+  background: var(--color-surface);
+  overflow-wrap: anywhere;
+}
+
+.evening li[data-kind='thaw'] {
+  border-color: var(--paint-sea);
+}
+
+.evening li[data-kind='marinate'] {
+  border-color: var(--color-accent);
+}
+
+.evening li[data-kind='rest'] {
+  border-color: var(--color-warm);
+}
+
+.evening li > * {
+  margin: 0;
+}
+
+.evening h3 {
+  font-family: var(--font-display);
+  font-size: var(--text-lead);
+}

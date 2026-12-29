@@ -3,6 +3,7 @@ import { Link, Outlet, ScrollRestoration, useLocation } from 'react-router';
 
 import { BasketLink } from '@/features/basket/BasketLink';
 import { AccountLink } from '@/features/accounts/AccountLink';
+import { PocketNote } from '@/features/pocket/PocketNote';
 import { ServiceStatus } from '@/features/status/ServiceStatus';
 import { t } from '@/i18n';
 import { isCalm } from '@/lib/calm';
@@ -34,6 +35,7 @@ export function Layout() {
           <AccountLink />
         </nav>
       </header>
+      <PocketNote />
       <main ref={main} id="content" tabIndex={-1} className={styles.main}>
         <Outlet />
       </main>

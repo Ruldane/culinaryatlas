@@ -21,6 +21,7 @@ from culinary_mcp.tools.discovery import add_discovery
 from culinary_mcp.tools.duels import add_duels
 from culinary_mcp.tools.ghosts import add_ghosts
 from culinary_mcp.tools.helping import add_helping
+from culinary_mcp.tools.homes import add_homes
 from culinary_mcp.tools.household import add_household
 from culinary_mcp.tools.housekeeping import add_housekeeping
 from culinary_mcp.tools.ideas import add_ideas
@@ -73,6 +74,7 @@ def create_server(
     add_housekeeping(server, api)
     add_helping(server, api)
     add_shops(server, api)
+    add_homes(server, api)
     add_catalog(server, api)
     return server
 

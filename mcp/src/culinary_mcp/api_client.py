@@ -56,6 +56,10 @@ _REFUSALS = {
     "too_many_prices": "This shop has too many prices.",
     "source_needed": "Give the page that shows each price.",
     "prices_known": "Every food of this basket has a price. Read estimate_basket.",
+    "no_home": "The person shares no home yet. They start one on the site, under Our home.",
+    "vote_open": "Another vote of the home is open. Read list_dinner_votes.",
+    "vote_closed": "The vote is over.",
+    "no_dishes": "The site did not find enough dishes. Give two to four slugs.",
     "nothing_to_save": "There is no recipe to keep. Read the answer first.",
     "invalid_request": "The API refused these values.",
 }
@@ -84,6 +88,12 @@ class CulinaryApi:
     ) -> Answer:
         """Ask for something to be done for the person behind the token."""
         return await self._call(answer, "POST", path, {}, body)
+
+    async def patch[Answer: BaseModel](
+        self, answer: type[Answer], path: str, body: dict[str, Any]
+    ) -> Answer:
+        """Change something of the person."""
+        return await self._call(answer, "PATCH", path, {}, body)
 
     async def put(self, path: str) -> None:
         """Set something of the person. The answer is empty."""

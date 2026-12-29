@@ -90,6 +90,7 @@ class NewPantryItem(Measured):
 
     name: FoodName
     expires_on: date | None = None
+    frozen: Annotated[bool, Field(description="It is in the freezer.")] = False
 
 
 class NewPantryItems(BaseModel):
@@ -109,6 +110,7 @@ class PantryChange(BaseModel):
     quantity: NewQuantity | None = None
     unit: Unit | None = None
     expires_on: date | None = None
+    frozen: bool = False
 
 
 class PantryEntry(BaseModel):
@@ -121,6 +123,7 @@ class PantryEntry(BaseModel):
     quantity: Quantity | None
     unit: str | None
     expires_on: date | None
+    frozen: bool
 
 
 class Pantry(BaseModel):

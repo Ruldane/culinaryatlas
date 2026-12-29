@@ -1,0 +1,26 @@
+{
+  "name": "Culinary Atlas",
+  "short_name": "Atlas",
+  "description": "Recipes of the world, your pantry and your shopping lists, even without network.",
+  "id": "/",
+  "start_url": "/kitchen",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#FAF6EE",
+  "theme_color": "#FAF6EE",
+  "icons": [
+    { "src": "/icon.svg", "sizes": "any", "type": "image/svg+xml" },
+    { "src": "/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    {
+      "src": "/icon-maskable.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    { "name": "Shopping", "url": "/shopping" },
+    { "name": "Meals of the week", "url": "/plan" }
+  ]
+}

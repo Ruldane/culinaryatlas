@@ -23,7 +23,7 @@ import {
 
 import styles from './community.module.css';
 
-const KINDS = ['follow', 'comment', 'message'] as const;
+const KINDS = ['follow', 'comment', 'message', 'reminder'] as const;
 const WRITERS = ['nobody', 'followers'] as const satisfies MessagesFrom[];
 
 export function CommunityPage() {

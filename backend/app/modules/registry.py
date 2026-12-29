@@ -12,6 +12,7 @@ from app.modules.community import models as community
 from app.modules.dinners import models as dinners
 from app.modules.duels import models as duels
 from app.modules.ghosts import models as ghosts
+from app.modules.homes import models as homes
 from app.modules.household import models as household
 from app.modules.imports import models as imports
 from app.modules.journal import models as journal
@@ -28,6 +29,7 @@ from app.modules.privacy import models as privacy
 from app.modules.shops import models as shops
 from app.modules.studio import models as studio
 from app.modules.suppers import models as suppers
+from app.modules.votes import models as votes
 
 __all__ = [
     "accounts",
@@ -38,6 +40,7 @@ __all__ = [
     "dinners",
     "duels",
     "ghosts",
+    "homes",
     "household",
     "imports",
     "journal",
@@ -58,4 +61,5 @@ __all__ = [
     "studio",
     "suppers",
     "translation",
+    "votes",
 ]

@@ -68,6 +68,12 @@ Prefer stillness? One button at the foot of every page calms everything, and the
 - *The ghost recipe*: a dish that lost its name, and gives it back clue by clue.
 - *The capsule*: a recipe, your words and your voice, sealed until the day you choose.
 
+**Every day, together**
+- *The shared home*: one pantry, one week and one shopping list for everyone who lives there.
+- *The vote of the evening*: a few dishes, one vote each, and the site announces the winner.
+- *The evening before*: "soak the chickpeas tonight", read in the recipe itself.
+- *The site in the pocket*: it installs like an app, and your lists open in a shop without network.
+
 **Ask**
 - An assistant answers from the recipes of the site and links each one it used. It can adapt or translate a recipe, and fixed food safety rules read its answers.
 - Nearly all of this is also a tool for your own AI, through an [MCP server](mcp) with 63 tools. You choose what each token opens. None of them deletes, sends or publishes ([list](docs/ai/MCP.md)).

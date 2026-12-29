@@ -1,4 +1,4 @@
-"""The meals to come. Every function takes the owner, and never touches the rows of others."""
+"""The meals to come. Every function takes a person, and stays within their home."""
 
 from collections.abc import Sequence
 from uuid import UUID
@@ -9,6 +9,7 @@ from sqlalchemy.orm import Session, selectinload
 from app.core.errors import ApiError
 from app.modules.catalog.models import Recipe, RecipeVersion
 from app.modules.catalog.reading import is_public, summarize
+from app.modules.homes.sharing import is_ours, live_together
 from app.modules.household.preferences import read_preferences
 from app.modules.planning.models import MealPlanEntry, Slot
 from app.modules.planning.schemas import Meal, MealChange, NewMeal, Period
@@ -26,7 +27,8 @@ def read_plan(db: Session, user_id: UUID, period: Period) -> Sequence[Planned]:
         .outerjoin(Recipe, (Recipe.id == MealPlanEntry.recipe_id) & is_public())
         .outerjoin(RecipeVersion, RecipeVersion.id == Recipe.published_version_id)
         .where(
-            MealPlanEntry.user_id == user_id, MealPlanEntry.day.between(period.start, period.end)
+            is_ours(MealPlanEntry.user_id, user_id),
+            MealPlanEntry.day.between(period.start, period.end),
         )
         .order_by(MealPlanEntry.day, _SLOT_ORDER, MealPlanEntry.id)
         .options(selectinload(RecipeVersion.countries), selectinload(RecipeVersion.photo))
@@ -52,7 +54,7 @@ def add_meal(db: Session, user_id: UUID, meal: NewMeal) -> Meal:
     if row is None:
         raise ApiError(404, "not_found", "This recipe does not exist.")
     recipe, version = row
-    same_day = (MealPlanEntry.user_id == user_id) & (MealPlanEntry.day == meal.day)
+    same_day = is_ours(MealPlanEntry.user_id, user_id) & (MealPlanEntry.day == meal.day)
     count = db.scalar(select(func.count()).select_from(MealPlanEntry).where(same_day)) or 0
     if count >= MOST_MEALS_A_DAY:
         raise ApiError(409, "day_full", "This day has too many meals.")
@@ -70,9 +72,9 @@ def add_meal(db: Session, user_id: UUID, meal: NewMeal) -> Meal:
 
 
 def find_meal(db: Session, user_id: UUID, entry_id: UUID) -> MealPlanEntry:
-    """Return a meal of this person. That of someone else does not exist."""
+    """Return a meal of this home. That of another does not exist."""
     entry = db.get(MealPlanEntry, entry_id)
-    if entry is None or entry.user_id != user_id:
+    if entry is None or not live_together(db, user_id, entry.user_id):
         raise ApiError(404, "not_found", "This meal is not planned.")
     return entry
 
@@ -82,6 +84,8 @@ def change_meal(db: Session, entry: MealPlanEntry, change: MealChange) -> Meal:
     values = change.model_dump(exclude_unset=True)
     if entry.servings is None:
         values.pop("servings", None)
+    if values.get("day", entry.day) != entry.day:
+        entry.reminded_at = None
     for name, value in values.items():
         setattr(entry, name, value)
     db.flush()

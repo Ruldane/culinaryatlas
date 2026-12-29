@@ -1,6 +1,6 @@
 .shell {
   display: grid;
-  grid-template: auto 1fr auto auto / minmax(0, 1fr);
+  grid-template: auto auto 1fr auto auto / minmax(0, 1fr);
   min-block-size: 100dvb;
   /* The saffron field of the home page runs behind the header and off the right edge. */
   overflow-x: clip;

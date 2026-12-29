@@ -11,6 +11,7 @@ import { RequireUser } from '@/features/accounts/RequireUser';
 import { SLOT_CHOICES } from '@/features/planning/slots';
 import { useMealPlan, useRefreshPlanning } from '@/features/planning/usePlanning';
 import { HowItWorks } from '@/features/help/HowItWorks';
+import { TonightNote } from '@/features/reminders/TonightNote';
 import { t } from '@/i18n';
 import { changeMeal, dataOf, type Meal, removeMeal, shopForPlan } from '@/lib/api';
 import { addDays, formatDay, formatWeekday, isDay, today, weekOf } from '@/lib/days';
@@ -40,6 +41,7 @@ function Plan() {
           <Link to={`/plan?week=${addDays(start, 7)}`}>{t('plan.next')}</Link>
         </nav>
       </header>
+      <TonightNote />
       {error && <p role="alert">{describeProblem(error)}</p>}
       {!meals && !error && <Waiting />}
       {meals && (

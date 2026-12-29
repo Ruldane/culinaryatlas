@@ -21,7 +21,10 @@ async def keep_house(use: Use, slug: str) -> dict[str, Any]:
     waste = await use("plan_against_waste", start=day)
     plan = await use("get_meal_plan", start=day, end=day)
     lists = await use("list_shopping_lists")
+    line = shopping["items"][0]["id"]
+    await use("tick_shopping_item", list_id=shopping["id"], item_id=line)
     kept = await use("get_shopping_list", list_id=shopping["id"])
+    reminders = await use("get_reminders", today=day)
     journal = await use("read_cooking_journal", slug=slug)
     passport = await use("get_passport")
     favorites = await use("list_favorites")
@@ -32,20 +35,28 @@ async def keep_house(use: Use, slug: str) -> dict[str, Any]:
     cousins = await use("find_cousins", slug=slug)
     basket = await use("fill_basket", recipes=[{"slug": slug}])
     priced = await _price(use, slug)
-    return priced | {
-        "pantry": [item["name"] for item in pantry["items"]],
-        "waste": isinstance(waste["ideas"], list),
-        "plan": [meal["recipe"]["slug"] for meal in plan["items"]],
-        "lists": [item["name"] for item in lists["items"]],
-        "to_buy": len(kept["items"]) > 0,
-        "journal": "Crisp." in [entry["note"] for entry in journal["items"]],
-        "stamps": len(passport["stamps"]) > 0,
-        "favorites": [recipe["slug"] for recipe in favorites["items"]],
-        "ideas": all(isinstance(found["items"], list) for found in (buys, suggestions, cousins)),
-        "table": len(table["suits"]) > 0,
-        "steps": len(timeline["steps"]) > 0,
-        "basket": len(basket["lines"]) > 0,
-    }
+    home = await _live_together(use, day)
+    return (
+        priced
+        | home
+        | {
+            "pantry": [item["name"] for item in pantry["items"]],
+            "waste": isinstance(waste["ideas"], list),
+            "plan": [meal["recipe"]["slug"] for meal in plan["items"]],
+            "lists": [item["name"] for item in lists["items"]],
+            "ticked": [item["bought"] for item in kept["items"] if item["id"] == line],
+            "reminders": isinstance(reminders["items"], list),
+            "journal": "Crisp." in [entry["note"] for entry in journal["items"]],
+            "stamps": len(passport["stamps"]) > 0,
+            "favorites": [recipe["slug"] for recipe in favorites["items"]],
+            "ideas": all(
+                isinstance(found["items"], list) for found in (buys, suggestions, cousins)
+            ),
+            "table": len(table["suits"]) > 0,
+            "steps": len(timeline["steps"]) > 0,
+            "basket": len(basket["lines"]) > 0,
+        }
+    )
 
 
 async def _price(use: Use, slug: str) -> dict[str, Any]:
@@ -69,3 +80,13 @@ async def _price(use: Use, slug: str) -> dict[str, Any]:
         "priced": [estimate["foods"][0]["price"]["found_by"], float(estimate["total"]) > 0],
         "searched": search["status"],
     }
+
+
+async def _live_together(use: Use, day: str) -> dict[str, Any]:
+    """Ask the home, which has one person, and vote: the last voice ends it."""
+    home = (await use("get_home"))["home"]
+    vote = await use("start_dinner_vote", day=day)
+    asked = [dish["recipe"]["slug"] for dish in vote["dishes"]]
+    done = await use("vote_for_dinner", vote_id=vote["id"], slug=asked[0])
+    (seen,) = (await use("list_dinner_votes"))["items"]
+    return {"home": home["name"], "vote": [len(asked), seen["winner"] == done["mine"]]}

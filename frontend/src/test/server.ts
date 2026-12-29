@@ -37,6 +37,9 @@ export const server = setupServer(
     HttpResponse.json({ loved: 0, cooked: 0, mine: [] }),
   ),
   http.get('*/api/v1/recipes/:slug/cousins', () => HttpResponse.json({ items: [] })),
+  http.get('*/api/v1/me/reminders', () => HttpResponse.json({ items: [] })),
+  http.get('*/api/v1/me/home', () => HttpResponse.json({ home: null })),
+  http.get('*/api/v1/me/home/votes', () => HttpResponse.json({ items: [] })),
   http.get('*/api/v1/me/dinners', () => HttpResponse.json({ items: [] })),
   http.get('*/api/v1/time', () =>
     HttpResponse.json({ first_year: 1000, last_year: 2000, countries: [] }),

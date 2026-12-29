@@ -3575,6 +3575,580 @@
         }
       }
     },
+    "/api/v1/me/home": {
+      "get": {
+        "tags": [
+          "home"
+        ],
+        "summary": "Get Home",
+        "description": "Return the home of the person and who shares it, or nothing.",
+        "operationId": "getHome",
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/MyHome"
+                }
+              }
+            }
+          },
+          "4XX": {
+            "description": "The request was refused",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "tags": [
+          "home"
+        ],
+        "summary": "Start Home",
+        "description": "Start a home. Nobody else is there yet.",
+        "operationId": "startHome",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/NewHome"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "201": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/MyHome"
+                }
+              }
+            }
+          },
+          "4XX": {
+            "description": "The request was refused",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      },
+      "delete": {
+        "tags": [
+          "home"
+        ],
+        "summary": "Leave Home",
+        "description": "Leave. Each one keeps what they wrote.",
+        "operationId": "leaveHome",
+        "responses": {
+          "204": {
+            "description": "Successful Response"
+          },
+          "4XX": {
+            "description": "The request was refused",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      },
+      "patch": {
+        "tags": [
+          "home"
+        ],
+        "summary": "Rename Home",
+        "description": "Change the name on the door.",
+        "operationId": "renameHome",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/NewHome"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "204": {
+            "description": "Successful Response"
+          },
+          "4XX": {
+            "description": "The request was refused",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/me/home/link": {
+      "post": {
+        "tags": [
+          "home"
+        ],
+        "summary": "Invite",
+        "description": "Make a link for one person, for 7 days. The older one stops.",
+        "operationId": "inviteHome",
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HomeLink"
+                }
+              }
+            }
+          },
+          "4XX": {
+            "description": "The request was refused",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      },
+      "delete": {
+        "tags": [
+          "home"
+        ],
+        "summary": "Stop Link",
+        "description": "Forget the link.",
+        "operationId": "stopHomeLink",
+        "responses": {
+          "204": {
+            "description": "Successful Response"
+          },
+          "4XX": {
+            "description": "The request was refused",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/me/home/members/{handle}": {
+      "delete": {
+        "tags": [
+          "home"
+        ],
+        "summary": "Take Out",
+        "description": "Take someone out. For the first person of the home.",
+        "operationId": "takeOutOfHome",
+        "parameters": [
+          {
+            "name": "handle",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "title": "Handle"
+            }
+          }
+        ],
+        "responses": {
+          "204": {
+            "description": "Successful Response"
+          },
+          "4XX": {
+            "description": "The request was refused",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/homes/held": {
+      "get": {
+        "tags": [
+          "home"
+        ],
+        "summary": "Read Link",
+        "description": "Say which home a link opens, before anyone comes in.",
+        "operationId": "readHomeLink",
+        "parameters": [
+          {
+            "name": "X-Link-Secret",
+            "in": "header",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "minLength": 20,
+              "maxLength": 100,
+              "title": "X-Link-Secret"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Door"
+                }
+              }
+            }
+          },
+          "4XX": {
+            "description": "The request was refused",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/homes/held/join": {
+      "post": {
+        "tags": [
+          "home"
+        ],
+        "summary": "Join Home",
+        "description": "Come in. The link stops.",
+        "operationId": "joinHome",
+        "parameters": [
+          {
+            "name": "X-Link-Secret",
+            "in": "header",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "minLength": 20,
+              "maxLength": 100,
+              "title": "X-Link-Secret"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/MyHome"
+                }
+              }
+            }
+          },
+          "4XX": {
+            "description": "The request was refused",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/me/reminders": {
+      "get": {
+        "tags": [
+          "planning"
+        ],
+        "summary": "Get Reminders",
+        "description": "Return what the meals of the next ten days ask for before their day.",
+        "operationId": "listReminders",
+        "parameters": [
+          {
+            "name": "today",
+            "in": "query",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "date",
+              "title": "Today"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Reminders"
+                }
+              }
+            }
+          },
+          "4XX": {
+            "description": "The request was refused",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/me/reminders/calendar": {
+      "get": {
+        "tags": [
+          "planning"
+        ],
+        "summary": "Get Calendar",
+        "description": "Return the same as a calendar file, with an alarm at seven in the evening.",
+        "operationId": "downloadReminders",
+        "parameters": [
+          {
+            "name": "today",
+            "in": "query",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "date",
+              "title": "Today"
+            }
+          },
+          {
+            "name": "language",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "enum": [
+                "en",
+                "fr"
+              ],
+              "type": "string",
+              "default": "en",
+              "title": "Language"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "text/calendar": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            }
+          },
+          "4XX": {
+            "description": "The request was refused",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/me/home/votes": {
+      "get": {
+        "tags": [
+          "home"
+        ],
+        "summary": "List Votes",
+        "description": "Return the latest votes of the home. The counts are there once a vote is over.",
+        "operationId": "listVotes",
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Votes"
+                }
+              }
+            }
+          },
+          "4XX": {
+            "description": "The request was refused",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "tags": [
+          "home"
+        ],
+        "summary": "Start Vote",
+        "description": "Ask the home to choose. Without dishes, the site takes three.",
+        "operationId": "startVote",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/VoteQuestion"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "201": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Vote"
+                }
+              }
+            }
+          },
+          "4XX": {
+            "description": "The request was refused",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/me/home/votes/{vote_id}/ballot": {
+      "post": {
+        "tags": [
+          "home"
+        ],
+        "summary": "Cast Vote",
+        "description": "Choose a dish, or another one while the vote is open.",
+        "operationId": "castVote",
+        "parameters": [
+          {
+            "name": "vote_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "uuid",
+              "title": "Vote Id"
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/NewBallot"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Vote"
+                }
+              }
+            }
+          },
+          "4XX": {
+            "description": "The request was refused",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/me/home/votes/{vote_id}": {
+      "delete": {
+        "tags": [
+          "home"
+        ],
+        "summary": "Stop Vote",
+        "description": "Take the question back. For the one who asked.",
+        "operationId": "stopVote",
+        "parameters": [
+          {
+            "name": "vote_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "uuid",
+              "title": "Vote Id"
+            }
+          }
+        ],
+        "responses": {
+          "204": {
+            "description": "Successful Response"
+          },
+          "4XX": {
+            "description": "The request was refused",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
     "/api/v1/me/ideas/waste": {
       "get": {
         "tags": [
@@ -7275,16 +7849,6 @@
         "operationId": "changeShoppingItem",
         "parameters": [
           {
-            "name": "item_id",
-            "in": "path",
-            "required": true,
-            "schema": {
-              "type": "string",
-              "format": "uuid",
-              "title": "Item Id"
-            }
-          },
-          {
             "name": "list_id",
             "in": "path",
             "required": true,
@@ -7292,6 +7856,16 @@
               "type": "string",
               "format": "uuid",
               "title": "List Id"
+            }
+          },
+          {
+            "name": "item_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "uuid",
+              "title": "Item Id"
             }
           }
         ],
@@ -9813,7 +10387,8 @@
                   "enum": [
                     "follow",
                     "comment",
-                    "message"
+                    "message",
+                    "reminder"
                   ]
                 },
                 "type": "array",
@@ -9842,7 +10417,8 @@
               "enum": [
                 "follow",
                 "comment",
-                "message"
+                "message",
+                "reminder"
               ]
             },
             "type": "array",
@@ -10471,6 +11047,28 @@
         "title": "DinnerCreated",
         "description": "The dinner, with the secret for the guest."
       },
+      "Door": {
+        "properties": {
+          "name": {
+            "type": "string",
+            "title": "Name"
+          },
+          "members": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Members"
+          }
+        },
+        "type": "object",
+        "required": [
+          "name",
+          "members"
+        ],
+        "title": "Door",
+        "description": "What someone reads before they come in."
+      },
       "Draft": {
         "properties": {
           "id": {
@@ -10997,6 +11595,18 @@
         ],
         "title": "Duels",
         "description": "The open duels, the first to close first, then the last closed ones."
+      },
+      "EarlyKind": {
+        "type": "string",
+        "enum": [
+          "thaw",
+          "soak",
+          "marinate",
+          "chill",
+          "rest"
+        ],
+        "title": "EarlyKind",
+        "description": "What to do before."
       },
       "EmailRequest": {
         "properties": {
@@ -11829,6 +12439,63 @@
         "title": "HiddenRecipe",
         "description": "A published recipe that readers no longer see."
       },
+      "HomeLink": {
+        "properties": {
+          "secret": {
+            "type": "string",
+            "title": "Secret"
+          },
+          "until": {
+            "type": "string",
+            "format": "date-time",
+            "title": "Until"
+          }
+        },
+        "type": "object",
+        "required": [
+          "secret",
+          "until"
+        ],
+        "title": "HomeLink",
+        "description": "The secret of the link. It is shown once."
+      },
+      "HomeView": {
+        "properties": {
+          "name": {
+            "type": "string",
+            "title": "Name"
+          },
+          "members": {
+            "items": {
+              "$ref": "#/components/schemas/Mate"
+            },
+            "type": "array",
+            "title": "Members",
+            "description": "The first one came first."
+          },
+          "link_until": {
+            "anyOf": [
+              {
+                "type": "string",
+                "format": "date-time"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Link Until",
+            "description": "A link waits for someone until then."
+          }
+        },
+        "type": "object",
+        "required": [
+          "name",
+          "members",
+          "link_until"
+        ],
+        "title": "HomeView",
+        "description": "A home, as its people see it. The first one can take someone out."
+      },
       "ImportList": {
         "properties": {
           "items": {
@@ -12572,7 +13239,11 @@
           "dinner",
           "postcard",
           "booking",
-          "capsule"
+          "capsule",
+          "home",
+          "vote",
+          "winner",
+          "reminder"
         ],
         "title": "Kind",
         "description": "What happened."
@@ -12859,6 +13530,36 @@
         ],
         "title": "MatchList",
         "description": "The best matches first."
+      },
+      "Mate": {
+        "properties": {
+          "handle": {
+            "type": "string",
+            "title": "Handle"
+          },
+          "display_name": {
+            "type": "string",
+            "title": "Display Name"
+          },
+          "you": {
+            "type": "boolean",
+            "title": "You"
+          },
+          "joined_at": {
+            "type": "string",
+            "format": "date-time",
+            "title": "Joined At"
+          }
+        },
+        "type": "object",
+        "required": [
+          "handle",
+          "display_name",
+          "you",
+          "joined_at"
+        ],
+        "title": "Mate",
+        "description": "Someone of the home."
       },
       "Me": {
         "properties": {
@@ -13410,6 +14111,42 @@
         "title": "Move",
         "description": "Later, or earlier with a negative number."
       },
+      "MyHome": {
+        "properties": {
+          "home": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/HomeView"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          }
+        },
+        "type": "object",
+        "required": [
+          "home"
+        ],
+        "title": "MyHome",
+        "description": "The home of the person, or nothing."
+      },
+      "NewBallot": {
+        "properties": {
+          "slug": {
+            "type": "string",
+            "maxLength": 200,
+            "title": "Slug"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "slug"
+        ],
+        "title": "NewBallot",
+        "description": "The dish that the person wants."
+      },
       "NewBooking": {
         "properties": {
           "name": {
@@ -13620,6 +14357,24 @@
         ],
         "title": "NewGuess",
         "description": "The name that the person thinks of."
+      },
+      "NewHome": {
+        "properties": {
+          "name": {
+            "type": "string",
+            "maxLength": 60,
+            "minLength": 1,
+            "pattern": "^[^\\x00]*$",
+            "title": "Name"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "name"
+        ],
+        "title": "NewHome",
+        "description": "The name on the door."
       },
       "NewInvitation": {
         "properties": {
@@ -13832,6 +14587,12 @@
               }
             ],
             "title": "Expires On"
+          },
+          "frozen": {
+            "type": "boolean",
+            "title": "Frozen",
+            "description": "It is in the freezer.",
+            "default": false
           }
         },
         "additionalProperties": false,
@@ -14705,6 +15466,11 @@
               }
             ],
             "title": "Expires On"
+          },
+          "frozen": {
+            "type": "boolean",
+            "title": "Frozen",
+            "default": false
           }
         },
         "additionalProperties": false,
@@ -14756,6 +15522,10 @@
               }
             ],
             "title": "Expires On"
+          },
+          "frozen": {
+            "type": "boolean",
+            "title": "Frozen"
           }
         },
         "type": "object",
@@ -14764,7 +15534,8 @@
           "name",
           "quantity",
           "unit",
-          "expires_on"
+          "expires_on",
+          "frozen"
         ],
         "title": "PantryEntry",
         "description": "Something at home."
@@ -16172,6 +16943,77 @@
         ],
         "title": "Relation",
         "description": "What the signed-in person decided about someone. The other one never sees it."
+      },
+      "Reminder": {
+        "properties": {
+          "due": {
+            "type": "string",
+            "format": "date",
+            "title": "Due"
+          },
+          "kind": {
+            "$ref": "#/components/schemas/EarlyKind"
+          },
+          "must": {
+            "type": "boolean",
+            "title": "Must",
+            "description": "False: the recipe says that it is better, not needed."
+          },
+          "late": {
+            "type": "boolean",
+            "title": "Late",
+            "description": "Its day is over: the meal should wait, or be another one."
+          },
+          "text": {
+            "type": "string",
+            "title": "Text",
+            "description": "The words of the recipe, or the name of what is frozen."
+          },
+          "step": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Step",
+            "description": "The step of the recipe. Null: it is an ingredient."
+          },
+          "meal": {
+            "$ref": "#/components/schemas/Meal"
+          }
+        },
+        "type": "object",
+        "required": [
+          "due",
+          "kind",
+          "must",
+          "late",
+          "text",
+          "step",
+          "meal"
+        ],
+        "title": "Reminder",
+        "description": "Something to do before the day of a meal."
+      },
+      "Reminders": {
+        "properties": {
+          "items": {
+            "items": {
+              "$ref": "#/components/schemas/Reminder"
+            },
+            "type": "array",
+            "title": "Items"
+          }
+        },
+        "type": "object",
+        "required": [
+          "items"
+        ],
+        "title": "Reminders",
+        "description": "What to do for the meals of the next days, the most urgent first."
       },
       "ReportItem": {
         "properties": {
@@ -18157,6 +18999,179 @@
         ],
         "title": "Visibility",
         "description": "Hide a published recipe, or show it again."
+      },
+      "Vote": {
+        "properties": {
+          "id": {
+            "type": "string",
+            "format": "uuid",
+            "title": "Id"
+          },
+          "day": {
+            "type": "string",
+            "format": "date",
+            "title": "Day"
+          },
+          "started_by": {
+            "type": "string",
+            "title": "Started By"
+          },
+          "yours": {
+            "type": "boolean",
+            "title": "Yours",
+            "description": "True: this person started it and can stop it."
+          },
+          "closes_at": {
+            "type": "string",
+            "format": "date-time",
+            "title": "Closes At"
+          },
+          "open": {
+            "type": "boolean",
+            "title": "Open"
+          },
+          "dishes": {
+            "items": {
+              "$ref": "#/components/schemas/VotedDish"
+            },
+            "type": "array",
+            "title": "Dishes"
+          },
+          "voted": {
+            "type": "integer",
+            "title": "Voted"
+          },
+          "members": {
+            "type": "integer",
+            "title": "Members"
+          },
+          "mine": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Mine",
+            "description": "The dish that this person chose."
+          },
+          "winner": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Winner",
+            "description": "With equal counts, the first in the list."
+          }
+        },
+        "type": "object",
+        "required": [
+          "id",
+          "day",
+          "started_by",
+          "yours",
+          "closes_at",
+          "open",
+          "dishes",
+          "voted",
+          "members",
+          "mine",
+          "winner"
+        ],
+        "title": "Vote",
+        "description": "A vote, as one person sees it."
+      },
+      "VoteQuestion": {
+        "properties": {
+          "slugs": {
+            "items": {
+              "type": "string",
+              "maxLength": 200
+            },
+            "type": "array",
+            "maxItems": 4,
+            "title": "Slugs",
+            "default": []
+          },
+          "day": {
+            "type": "string",
+            "format": "date",
+            "title": "Day"
+          },
+          "minutes": {
+            "type": "integer",
+            "maximum": 2880.0,
+            "minimum": 5.0,
+            "title": "Minutes",
+            "description": "How long the vote is open.",
+            "default": 120
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "day"
+        ],
+        "title": "VoteQuestion",
+        "description": "Two to four dishes. Without any, the site chooses three."
+      },
+      "VotedDish": {
+        "properties": {
+          "recipe": {
+            "$ref": "#/components/schemas/RecipeSummary"
+          },
+          "votes": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Votes",
+            "description": "Null while the vote is open."
+          },
+          "left_out": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Left Out",
+            "description": "What it holds although this reader leaves it out."
+          }
+        },
+        "type": "object",
+        "required": [
+          "recipe",
+          "votes",
+          "left_out"
+        ],
+        "title": "VotedDish",
+        "description": "A dish of the vote."
+      },
+      "Votes": {
+        "properties": {
+          "items": {
+            "items": {
+              "$ref": "#/components/schemas/Vote"
+            },
+            "type": "array",
+            "title": "Items"
+          }
+        },
+        "type": "object",
+        "required": [
+          "items"
+        ],
+        "title": "Votes",
+        "description": "The latest votes of the home."
       },
       "WaitingCountry": {
         "properties": {

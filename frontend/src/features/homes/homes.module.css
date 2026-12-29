@@ -1,0 +1,134 @@
+.sides {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr));
+  gap: var(--space-4);
+}
+
+.sides section {
+  padding: var(--space-4);
+  border-block-start: 0.5rem solid var(--color-leaf);
+  background: var(--color-surface);
+}
+
+.sides section + section {
+  border-color: var(--color-accent);
+}
+
+.sides h2 {
+  margin-block: 0 var(--space-3);
+  font-size: var(--text-lead);
+}
+
+.sides ul {
+  display: grid;
+  gap: var(--space-2);
+  margin: 0;
+  padding-inline-start: 1.1em;
+}
+
+.people {
+  display: grid;
+  gap: var(--space-3);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.people li {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2) var(--space-4);
+  align-items: center;
+  justify-content: space-between;
+  padding-block: var(--space-3);
+  border-block-end: 1px solid var(--color-border);
+}
+
+.people small {
+  display: block;
+  color: var(--color-muted);
+}
+
+.vote {
+  display: grid;
+  gap: var(--space-4);
+  padding: var(--space-5) var(--space-4);
+  border-block-start: 0.5rem solid var(--color-warm);
+  background: var(--color-surface);
+}
+
+.vote > * {
+  margin: 0;
+}
+
+.vote h2 {
+  font-size: var(--text-lead);
+}
+
+.dishes {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 13rem), 1fr));
+  gap: var(--space-5);
+  padding: 0;
+  list-style: none;
+}
+
+.dishes li {
+  display: grid;
+  gap: var(--space-2);
+  align-content: start;
+  justify-items: center;
+  min-inline-size: 0;
+  text-align: center;
+}
+
+.dishes li > * {
+  max-inline-size: 100%;
+  margin: 0;
+  overflow-wrap: break-word;
+}
+
+.plate {
+  inline-size: min(100%, 12rem);
+  transition: transform 500ms var(--ease-serve);
+}
+
+.dishes [data-won] .plate {
+  filter: drop-shadow(0 0 0.75rem var(--color-warm));
+  transform: scale(1.06);
+}
+
+.dishes [aria-pressed='true'] {
+  background: var(--color-ink);
+  color: var(--color-surface);
+}
+
+.winner {
+  font-family: var(--font-display);
+  font-size: var(--text-title);
+  text-align: center;
+  overflow-wrap: anywhere;
+  animation: arrive 600ms var(--ease-serve) backwards;
+}
+
+.old {
+  display: grid;
+  gap: var(--space-5);
+}
+
+@keyframes arrive {
+  from {
+    opacity: 0;
+    transform: scale(0.7) rotate(-4deg);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .winner {
+    animation: none;
+  }
+
+  .plate {
+    transition: none;
+  }
+}

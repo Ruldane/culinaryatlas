@@ -66,6 +66,7 @@ TOOLS = {
     "keep_shopping_list",
     "write_in_journal",
     "keep_recipe",
+    "tick_shopping_item",
     "rescue_dish",
     "tell_family_recipe",
     "keep_family_recipe",
@@ -75,9 +76,16 @@ TOOLS = {
     "note_shop_prices",
     "search_shop_prices",
     "get_price_search",
+    "get_home",
+    "get_reminders",
+    "list_dinner_votes",
+    "start_dinner_vote",
+    "vote_for_dinner",
 }
 # None of them can publish, send, or delete.
 CHANGING = {
+    "start_dinner_vote",
+    "vote_for_dinner",
     "add_shop",
     "note_shop_prices",
     "search_shop_prices",
@@ -86,6 +94,7 @@ CHANGING = {
     "keep_shopping_list",
     "write_in_journal",
     "keep_recipe",
+    "tick_shopping_item",
     "rescue_dish",
     "tell_family_recipe",
     "keep_family_recipe",
@@ -109,6 +118,9 @@ CHANGING = {
 # The routes behind the tools, as the contract writes them.
 ROUTES = {
     "get": [
+        "me/home",
+        "me/reminders",
+        "me/home/votes",
         "me/shops",
         "assistant/price-searches/{search_id}",
         "recipes/{slug}/cousins",
@@ -144,6 +156,8 @@ ROUTES = {
     ],
     "put": ["me/favorites/{slug}"],
     "post": [
+        "me/home/votes",
+        "me/home/votes/{vote_id}/ballot",
         "me/shops",
         "me/shops/{shop_id}/estimate",
         "me/shops/{shop_id}/prices",

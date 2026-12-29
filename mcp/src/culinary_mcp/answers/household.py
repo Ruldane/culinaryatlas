@@ -18,6 +18,7 @@ class PantryEntry(BaseModel):
     quantity: float | None
     unit: str | None
     expires_on: date | None
+    frozen: bool
 
 
 class Pantry(BaseModel):
@@ -150,6 +151,7 @@ class ShoppingLists(BaseModel):
 class ShoppingItem(BaseModel):
     """One line."""
 
+    id: UUID
     name: str
     quantity: float | None
     unit: str | None
@@ -201,3 +203,21 @@ class Suggestions(BaseModel):
 
     personal: bool = Field(description="False: only the newest, the person did not agree to more.")
     items: list[SuggestedRecipe]
+
+
+class Reminder(BaseModel):
+    """Something to do before the day of a meal, in the words of the recipe."""
+
+    due: date
+    kind: Literal["thaw", "soak", "marinate", "chill", "rest"]
+    must: bool = Field(description="False: better, not needed.")
+    late: bool = Field(description="Its evening is over: the meal should wait.")
+    text: str
+    step: int | None = Field(description="Null: it is an ingredient, or something frozen.")
+    meal: Meal
+
+
+class Reminders(BaseModel):
+    """The most urgent first."""
+
+    items: list[Reminder]

@@ -1,5 +1,6 @@
 """Jobs of the worker. Each one delegates to an application service."""
 
+from datetime import UTC, datetime
 from typing import Any
 
 from celery import Celery
@@ -30,6 +31,8 @@ from app.modules.imports.work import ImportWork
 from app.modules.media.service import MediaWork, purge_unused
 from app.modules.outbox.service import process_outbox
 from app.modules.privacy.retention import forget_old
+from app.modules.reminders.service import tell_people
+from app.modules.votes.service import announce as announce_winners
 
 CHECK_DEPENDENCIES = "system.check_dependencies"
 DISPATCH_OUTBOX = "outbox.dispatch"
@@ -37,6 +40,8 @@ PURGE_ACCOUNTS = "accounts.purge_expired"
 PURGE_MEDIA = "media.purge_unused"
 FORGET = "privacy.forget_old"
 ANNOUNCE = "capsules.announce"
+COUNT_VOTES = "votes.announce"
+REMIND = "reminders.tell"
 
 
 def register_tasks(celery: Celery, settings: Settings) -> None:
@@ -98,3 +103,15 @@ def register_tasks(celery: Celery, settings: Settings) -> None:
         """Tell the authors whose capsule opens today."""
         with open_sessions(settings) as factory, factory.begin() as db:
             announce(db)
+
+    @celery.task(name=COUNT_VOTES, shared=False, ignore_result=True)
+    def count_votes() -> None:
+        """Name the winners of the votes whose hour has passed."""
+        with open_sessions(settings) as factory, factory.begin() as db:
+            announce_winners(db)
+
+    @celery.task(name=REMIND, shared=False, ignore_result=True)
+    def remind() -> None:
+        """Say in the evening what the meals of the next days ask for."""
+        with open_sessions(settings) as factory, factory.begin() as db:
+            tell_people(db, datetime.now(UTC))

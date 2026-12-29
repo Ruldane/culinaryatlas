@@ -58,6 +58,26 @@ def test_a_program_never_deletes_or_changes_what_is_there(join: Join, browser: B
     assert ada.get("/me/pantry/items").json()["items"][0]["name"] == "leeks"
 
 
+def test_a_program_ticks_a_line_and_takes_none_out(join: Join, browser: Browser) -> None:
+    ada, eve = join("ada"), join("eve")
+    kept = ada.post("/me/shopping-lists", {"name": "Friday"}).json()
+    line = ada.post(f"/me/shopping-lists/{kept['id']}/items", {"name": "leeks"}).json()
+    path = f"/api/v1/me/shopping-lists/{kept['id']}/items/{line['id']}"
+
+    def send(token: str, method: str) -> int:
+        headers = {"Authorization": f"Bearer {token}"}
+        body = {"bought": True} if method == "PATCH" else None
+        return browser.client.request(method, path, headers=headers, json=body).status_code
+
+    assert send(create(ada, HOUSEHOLD), "PATCH") == 403
+    assert send(create(eve, FILL), "PATCH") == 404
+    filling = create(ada, FILL)
+    assert send(filling, "PATCH") == 200
+    assert send(filling, "DELETE") in (401, 403)
+    (seen,) = ada.get(f"/me/shopping-lists/{kept['id']}").json()["items"]
+    assert (seen["name"], seen["bought"]) == ("leeks", True)
+
+
 def test_a_list_of_someone_else_is_not_found(
     join: Join, browser: Browser, add_recipe: AddRecipe
 ) -> None:

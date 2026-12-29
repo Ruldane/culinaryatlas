@@ -38,6 +38,29 @@ export const help = {
   'help.basket.gives':
     'What to buy, aisle by aisle, on paper or on your phone, and roughly what it costs in that shop. Each price says where it was seen and when.',
 
+  'help.home.does':
+    'It puts the people you live with around one pantry, one week and one shopping list.',
+  'help.home.asks':
+    'A name for the door, then one link for each person. They need their own account.',
+  'help.home.gives':
+    'What one ticks, all see. Tastes, allergies, journal and messages stay personal.',
+
+  'help.vote.does': 'It asks everyone at home which dish to cook.',
+  'help.vote.asks': 'Two or three dishes, or none, and the time to answer. Then one voice each.',
+  'help.vote.gives': 'A winner that you put on the plan with one button.',
+
+  'help.reminders.does':
+    'It says what to do the evening before, so that the chickpeas have soaked and the meat has thawed.',
+  'help.reminders.asks': 'Planned meals, and in the pantry a word on what is in the freezer.',
+  'help.reminders.gives':
+    'The right line of the recipe on the right evening, a line in your news, and a file for the calendar of your phone.',
+
+  'help.pocket.does':
+    'It keeps your lists and your last recipes on this device, for a place without network.',
+  'help.pocket.asks': 'One visit with the network. Installing the site is a choice.',
+  'help.pocket.gives':
+    'An icon on your screen, recipes that open anywhere, and ticks that are never lost.',
+
   'help.shopping.does': 'It keeps your lists of what to buy.',
   'help.shopping.asks':
     'A week of planned meals, which makes the list for you, or lines that you write.',

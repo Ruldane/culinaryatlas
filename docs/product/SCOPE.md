@@ -60,8 +60,12 @@ Priority: P0 = core launch foundation; P1 = community and household expansion; P
 | F45 | P2 | The ghost recipe | A recipe without its name: clues one by one, then a guess. |
 | F46 | P2 | The capsule | Words, a voice and a dish, closed until a day. |
 | F47 | P2 | What the basket costs | The person chooses a shop and sees about what the basket costs there. Every price shows its page and its day, and a food without a price is never guessed. |
+| F48 | P1 | The shared home | Several people on the same pantry, week and lists. The page says who sees what before anybody joins. |
+| F49 | P2 | The vote of the evening | A few dishes, one vote each on their own phone, and the site announces the winner, ready for the week. |
+| F50 | P1 | The evening before | What to soak, thaw or marinate for tomorrow, read in the steps of the recipe, and a file for the calendar. |
+| F51 | P1 | The site in the pocket | Installs like an app. Lists and opened recipes work without network, and ticks are told later. |
 
-The owner asked for F27 to F36 on 2026-12-29, together with three things that belong to no single feature: a basket that turns recipes into a shopping list on paper (PDF), classics of nearly every country, and a site that feels alive. F37 to F46, the ten little wonders, were asked the same day, each one also in the MCP server. F47 followed on 2026-12-29: prices found online by the program of the person over MCP, or by the model of the site.
+The owner asked for F27 to F36 on 2026-12-29, together with three things that belong to no single feature: a basket that turns recipes into a shopping list on paper (PDF), classics of nearly every country, and a site that feels alive. F37 to F46, the ten little wonders, were asked the same day, each one also in the MCP server. F47 followed on 2026-12-29: prices found online by the program of the person over MCP, or by the model of the site. The ten ideas for the kitchen of every day, F48 to F57, came the same day, each one also in the MCP server.
 
 ## Core flows
 

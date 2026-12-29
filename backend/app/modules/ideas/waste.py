@@ -9,6 +9,7 @@ from sqlalchemy import select
 from sqlalchemy.orm import Session
 
 from app.modules.catalog.matching import Kitchen, LeftOut, Match, compare, find_candidates
+from app.modules.homes.sharing import is_ours
 from app.modules.household import pantry
 from app.modules.household.models import PantryItem
 from app.modules.household.preferences import read_preferences
@@ -84,7 +85,7 @@ def _free_evenings(db: Session, user_id: UUID, start: date, days: int) -> list[d
     taken = set(
         db.scalars(
             select(MealPlanEntry.day).where(
-                MealPlanEntry.user_id == user_id,
+                is_ours(MealPlanEntry.user_id, user_id),
                 MealPlanEntry.slot == Slot.DINNER,
                 MealPlanEntry.day.between(period[0], period[-1]),
             )

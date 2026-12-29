@@ -19,7 +19,14 @@ const retryDelay = (count: number) => 500 * 2 ** count;
 /** Providers of the whole application. The router is given, so tests can choose the address. */
 export function App({ router }: AppProps) {
   const [queryClient] = useState(
-    () => new QueryClient({ defaultOptions: { queries: { retry, retryDelay } } }),
+    () =>
+      new QueryClient({
+        defaultOptions: {
+          // Always asked: without network, public/sw.js answers with what this device kept.
+          queries: { retry, retryDelay, networkMode: 'always', refetchOnReconnect: true },
+          mutations: { networkMode: 'always' },
+        },
+      }),
   );
   return (
     <QueryClientProvider client={queryClient}>

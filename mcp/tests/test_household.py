@@ -10,7 +10,13 @@ from tests.conftest import FakeApi
 from tests.test_tools import SUMMARY, Connect, use
 
 ID = "0198c0de-0000-7000-8000-000000000021"
-FOOD = {"name": "leeks", "quantity": "2", "unit": None, "expires_on": "2026-12-30"}
+FOOD = {
+    "name": "leeks",
+    "quantity": "2",
+    "unit": None,
+    "expires_on": "2026-12-30",
+    "frozen": False,
+}
 EXPIRING = {"name": "leeks", "expires_on": "2026-12-30"}
 MATCH = {"recipe": SUMMARY, "have": ["leeks"], "missing": [], "staples": [], "unchecked": []}
 ENTRY: dict[str, Any] = {
@@ -48,6 +54,15 @@ STAMP = {
     "first_on": "2026-12-28",
     "dishes": ["Lentil soup"],
 }
+REMINDER = {
+    "due": "2026-12-29",
+    "kind": "soak",
+    "must": True,
+    "late": False,
+    "text": "Soak the lentils overnight.",
+    "step": 1,
+    "meal": MEAL,
+}
 REASON = {"kind": "food", "name": "lentils", "because": "Dal"}
 
 
@@ -56,6 +71,12 @@ REASON = {"kind": "food", "name": "lentils", "because": "Dal"}
     ("tool", "arguments", "path", "answer"),
     [
         ("get_pantry", {}, "/me/pantry/items", {"items": [FOOD], "reads_photos": True}),
+        (
+            "get_reminders",
+            {"today": "2026-12-29"},
+            "/me/reminders?today=2026-12-29",
+            {"items": [REMINDER]},
+        ),
         (
             "plan_against_waste",
             {"start": "2026-12-29", "days": 3},
@@ -134,7 +155,13 @@ async def test_each_reading_tool_asks_for_one_page(
             "/me/pantry/items",
             {
                 "items": [
-                    {"name": "leeks", "quantity": 2.0, "unit": None, "expires_on": "2026-12-30"}
+                    {
+                        "name": "leeks",
+                        "quantity": 2.0,
+                        "unit": None,
+                        "expires_on": "2026-12-30",
+                        "frozen": False,
+                    }
                 ]
             },
             {"items": [FOOD]},
@@ -212,3 +239,16 @@ async def test_a_refused_recipe_is_not_said_to_be_kept(connect: Connect, api: Fa
 
     assert result.is_error
     assert "Nothing public has this name" in str(result.content)
+
+
+@pytest.mark.anyio
+async def test_a_line_is_ticked_and_nothing_else_changes(connect: Connect, api: FakeApi) -> None:
+    api.answer = httpx.Response(200, json=LINE | {"bought": True})
+
+    line = await use(connect, "tick_shopping_item", {"list_id": ID, "item_id": ID})
+
+    assert line["bought"] is True
+    (request,) = api.requests
+    path = f"/api/v1/me/shopping-lists/{ID}/items/{ID}"
+    assert (request.method, request.url.path) == ("PATCH", path)
+    assert json.loads(request.content) == {"bought": True}

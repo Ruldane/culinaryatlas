@@ -16,6 +16,7 @@ from app.modules.community.models import Block, Comment, CommunitySettings, Foll
 from app.modules.dinners.models import Dinner
 from app.modules.duels.models import Duel, DuelVote
 from app.modules.ghosts.models import Ghost
+from app.modules.homes.models import Home, HomeMember
 from app.modules.household.models import PantryItem, UserPreferences
 from app.modules.journal.models import CookedMeal
 from app.modules.journeys.models import Journey
@@ -29,6 +30,7 @@ from app.modules.postcards.models import Postcard
 from app.modules.shops.models import Shop, ShopPrice
 from app.modules.studio.models import RecipeDraft
 from app.modules.suppers.models import Supper, SupperBooking, SupperDish
+from app.modules.votes.models import Ballot, HomeVote
 
 Rows = list[dict[str, Any]]
 # A question that returns any number of columns.
@@ -95,6 +97,15 @@ def _kitchen(user_id: UUID) -> dict[str, Query]:
         "collection_recipes": select(CollectionItem.collection_id, Recipe.slug)
         .join(Recipe, Recipe.id == CollectionItem.recipe_id)
         .where(CollectionItem.collection_id.in_(collections)),
+        "home": select(Home.name, HomeMember.joined_at)
+        .join(HomeMember, HomeMember.home_id == Home.id)
+        .where(HomeMember.user_id == user_id),
+        "home_votes_started": select(HomeVote.day, HomeVote.created_at).where(
+            HomeVote.user_id == user_id
+        ),
+        "home_ballots": select(Recipe.slug, Ballot.vote_id)
+        .join(Recipe, Recipe.id == Ballot.recipe_id)
+        .where(Ballot.user_id == user_id),
         "pantry": _all_of(PantryItem, PantryItem.user_id == user_id),
         "pantry_photos": _all_of(PantryPhoto, PantryPhoto.user_id == user_id),
         "meals": select(MealPlanEntry.day, MealPlanEntry.slot, MealPlanEntry.servings, Recipe.slug)

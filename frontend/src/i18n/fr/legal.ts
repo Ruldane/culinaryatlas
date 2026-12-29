@@ -14,7 +14,7 @@ export const legal: Record<keyof typeof en, string> = {
   'privacy.keep.words':
     'Ce que vous écrivez ou choisissez : profil, recettes, photos, commentaires, réactions, messages, listes, garde-manger, repas, carnet de cuisine, goûts, dîners partagés, cartes postales, votre voyage, duels et votes, restaurants d’un soir avec les réservations de vos invités, recettes fantômes, capsules avec leurs mots et leur voix, et questions à l’assistant.',
   'privacy.keep.cookie':
-    'Un seul cookie, qui vous garde connecté pendant 30 jours. Votre langue, votre panier et vos préférences d’affichage restent dans votre navigateur. Pas de publicité, pas de mesure des visites, aucune autre entreprise dans les pages.',
+    'Un seul cookie, qui vous garde connecté pendant 30 jours. Votre langue, votre panier et vos préférences d’affichage restent dans votre navigateur, avec une copie de vos listes et des dernières recettes ouvertes, pour un endroit sans réseau. La déconnexion efface cette copie. Pas de publicité, pas de mesure des visites, aucune autre entreprise dans les pages.',
   'privacy.keep.photo': 'Les photos perdent le lieu et la date que l’appareil y cache.',
   'privacy.see.title': 'Qui le voit',
   'privacy.see.public':
@@ -22,7 +22,7 @@ export const legal: Record<keyof typeof en, string> = {
   'privacy.see.messages':
     'Les messages sont pour les deux personnes qui les écrivent. Ils ne sont pas chiffrés de bout en bout. L’administration lit un message seulement quand l’une des deux le signale.',
   'privacy.see.private':
-    'Vos listes, votre garde-manger, vos repas, votre carnet de cuisine, vos magasins et vos goûts sont pour vous seul. Rien n’est vendu, et rien n’entraîne un modèle.',
+    'Vos listes, votre garde-manger, vos repas, votre carnet de cuisine, vos magasins et vos goûts sont pour vous seul. Si vous rejoignez un foyer partagé, les personnes de ce foyer voient et changent le garde-manger, les repas et les listes, et rien d’autre. Rien n’est vendu, et rien n’entraîne un modèle.',
   'privacy.assistant.title': 'L’assistant',
   'privacy.assistant.text':
     'Une question à l’assistant, une photo de votre étagère ou d’une fiche de recette, une recette racontée, une recette envoyée sans son temps, ses portions ou sa difficulté, ou un appel à l’aide en cuisine part chez Anthropic, l’entreprise qui fait le modèle, avec ce que vous écartez de vos repas, le nombre de personnes et les recettes trouvées. Quand vous lui demandez de trouver des prix, le nom, la ville et le pays du magasin et les aliments y partent aussi, et Anthropic cherche sur le web avec eux. Votre nom, votre adresse et vos messages ne sont jamais envoyés. Anthropic peut garder ces demandes 30 jours, pour la sécurité.',

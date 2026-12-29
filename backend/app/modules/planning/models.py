@@ -1,4 +1,4 @@
-"""Tables of the plan and of the shopping lists. Nobody but the owner ever reads them."""
+"""Tables of the plan and of the shopping lists. Only the owner and their home read them."""
 
 from datetime import date, datetime
 from decimal import Decimal
@@ -47,6 +47,8 @@ class MealPlanEntry(Base):
     slot: Mapped[str]
     # Nothing when the recipe does not say how many it serves: it is then cooked as written.
     servings: Mapped[int | None]
+    # When the home was told what to do the evening before.
+    reminded_at: Mapped[datetime | None]
 
 
 class ShoppingList(Base):

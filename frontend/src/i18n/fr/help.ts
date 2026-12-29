@@ -43,6 +43,29 @@ export const help: Record<keyof typeof en, string> = {
   'help.basket.gives':
     'Ce qu’il faut acheter, rayon par rayon, sur papier ou sur votre téléphone, et ce que cela coûte à peu près dans ce magasin. Chaque prix dit où il a été vu, et quand.',
 
+  'help.home.does':
+    'Il réunit ceux qui vivent avec vous autour d’un placard, d’une semaine et d’une liste de courses.',
+  'help.home.asks': 'Un nom pour la porte, puis un lien par personne. Chacune a son propre compte.',
+  'help.home.gives':
+    'Ce que l’un coche, tous le voient. Goûts, allergies, journal et messages restent personnels.',
+
+  'help.vote.does': 'Il demande à tout le foyer quel plat cuisiner.',
+  'help.vote.asks':
+    'Deux ou trois plats, ou aucun, et le temps pour répondre. Puis une voix chacun.',
+  'help.vote.gives': 'Un gagnant, que vous mettez au menu avec un bouton.',
+
+  'help.reminders.does':
+    'Il dit quoi faire la veille, pour que les pois chiches aient trempé et que la viande soit décongelée.',
+  'help.reminders.asks': 'Des repas prévus et, dans le placard, ce qui est au congélateur.',
+  'help.reminders.gives':
+    'La bonne ligne de la recette le bon soir, une ligne dans vos nouvelles, et un fichier pour l’agenda de votre téléphone.',
+
+  'help.pocket.does':
+    'Il garde vos listes et vos dernières recettes sur cet appareil, pour un endroit sans réseau.',
+  'help.pocket.asks': 'Une visite avec le réseau. Installer le site est un choix.',
+  'help.pocket.gives':
+    'Une icône sur votre écran, des recettes qui s’ouvrent partout, et des coches jamais perdues.',
+
   'help.shopping.does': 'Garde vos listes de courses.',
   'help.shopping.asks':
     'Une semaine de repas prévus, qui remplit la liste pour vous, ou des lignes que vous écrivez.',

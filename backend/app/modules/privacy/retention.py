@@ -8,6 +8,7 @@ from sqlalchemy.orm import Session
 from app.ai.orchestration.models import AiCall, AssistantThread
 from app.modules.accounts.models import Invitation
 from app.modules.dinners.models import Dinner
+from app.modules.homes.service import close_empty
 from app.modules.moderation.models import ModerationAction, Report
 from app.modules.notifications.models import Notification
 from app.modules.outbox.models import OutboxEvent
@@ -51,3 +52,4 @@ def forget_old(db: Session) -> None:
         ),
     ):
         db.execute(statement)
+    close_empty(db)

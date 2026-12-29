@@ -2,6 +2,7 @@
 
 from datetime import date
 from typing import Annotated, Literal
+from uuid import UUID
 
 from mcp.server import MCPServer
 from pydantic import BaseModel, Field
@@ -11,6 +12,7 @@ from culinary_mcp.answers.household import (
     KeptRecipe,
     Meal,
     Pantry,
+    ShoppingItem,
     ShoppingList,
     Slot,
 )
@@ -47,6 +49,7 @@ class PantryFood(BaseModel):
     expires_on: Annotated[
         date | None, Field(description="The date that the person read on it. Never guess it.")
     ] = None
+    frozen: Annotated[bool, Field(description="It is in the freezer.")] = False
 
 
 def add_housekeeping(server: MCPServer, api: CulinaryApi) -> None:
@@ -78,6 +81,16 @@ def add_housekeeping(server: MCPServer, api: CulinaryApi) -> None:
         dishes = [recipe.model_dump() for recipe in recipes]
         body = {"name": name, "recipes": dishes, "use_pantry": use_pantry}
         return await api.post(ShoppingList, "/me/shopping-lists/from-basket", body)
+
+    @server.tool(annotations=ADDS)
+    async def tick_shopping_item(
+        list_id: UUID,
+        item_id: Annotated[UUID, Field(description="As get_shopping_list gives it.")],
+        bought: Annotated[bool, Field(description="False takes the tick back.")] = True,
+    ) -> ShoppingItem:
+        """Tick a line when the person says that they have it. Their home sees it at once."""
+        path = f"/me/shopping-lists/{list_id}/items/{item_id}"
+        return await api.patch(ShoppingItem, path, {"bought": bought})
 
     @server.tool(annotations=ADDS)
     async def keep_recipe(slug: Slug) -> KeptRecipe:

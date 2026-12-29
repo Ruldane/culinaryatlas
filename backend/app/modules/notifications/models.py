@@ -31,10 +31,18 @@ class Kind(StrEnum):
     BOOKING = "booking"
     # The day of a capsule has come.
     CAPSULE = "capsule"
+    # Someone joined the home.
+    HOME = "home"
+    # The home is asked what to eat.
+    VOTE = "vote"
+    # The home has chosen a dish.
+    WINNER = "winner"
+    # Something must be done today for a meal of the next days.
+    REMINDER = "reminder"
 
 
 # A person can refuse these. The others are about their own recipes and rights.
-Mutable = Literal["follow", "comment", "message"]
+Mutable = Literal["follow", "comment", "message", "reminder"]
 
 
 class Notification(Base):

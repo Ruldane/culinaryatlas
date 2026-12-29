@@ -1,4 +1,4 @@
-"""Tables of a household. Nobody else ever reads them."""
+"""Tables of a household. The preferences are personal; the home shares the pantry."""
 
 from datetime import date, datetime
 from decimal import Decimal
@@ -51,7 +51,7 @@ class PantryItem(Base):
     __table_args__ = (
         # Two packets with the same date are one item with a larger quantity.
         UniqueConstraint(
-            "user_id", "key", "unit", "expires_on", postgresql_nulls_not_distinct=True
+            "user_id", "key", "unit", "expires_on", "frozen", postgresql_nulls_not_distinct=True
         ),
         CheckConstraint("quantity > 0", name="quantity"),
         CheckConstraint("unit IS NULL OR quantity IS NOT NULL", name="unit"),
@@ -65,3 +65,4 @@ class PantryItem(Base):
     quantity: Mapped[Decimal | None] = mapped_column(Numeric)
     unit: Mapped[str | None]
     expires_on: Mapped[date | None]
+    frozen: Mapped[bool] = mapped_column(server_default=text("false"))

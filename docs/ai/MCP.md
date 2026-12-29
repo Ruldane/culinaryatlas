@@ -51,6 +51,10 @@ The server calls the API with the access token of one person. It holds no busine
 | plan_against_waste, find_next_buys | Dinners around what expires, and the food that opens the most recipes (F32, F33) | household:read |
 | get_meal_plan, plan_meal | The meals of the week (F19) | household:read, household:write |
 | list_shopping_lists, get_shopping_list, keep_shopping_list | The shopping lists (F19) | household:read, household:write |
+| tick_shopping_item | Ticks a line, or takes the tick back; the whole home sees it (F51) | household:write |
+| get_home | Who shares the kitchen (F48). Joining and leaving stay on the site | household:read |
+| list_dinner_votes, start_dinner_vote, vote_for_dinner | The vote of the evening (F49) | household:read, household:write |
+| get_reminders | What to soak, thaw or marinate the evening before (F50) | household:read |
 | read_cooking_journal, write_in_journal | What was cooked, and how it went (F27) | household:read, household:write |
 | list_shops, add_shop | The shops of the person (F47) | household:read, household:write |
 | estimate_basket | What some recipes cost in a shop, roughly, and the foods without a price (F47) | household:read |
@@ -124,6 +128,7 @@ Use the actual versioned Playwright E2E suite under frontend/tests/e2e for repro
 - [test_server.py](../../mcp/tests/test_server.py): missing or refused token, missing scope, unknown recipe, invalid arguments, busy, too many calls, API down or slow, answer too long, and no secret in errors or logs.
 - [test_tools.py](../../mcp/tests/test_tools.py): what each tool sends and returns, links, credits, safety notes and resources.
 - [test_api_tokens.py](../../backend/tests/features/accounts/test_api_tokens.py): scopes, expiry, revocation, limits, and the routes that a token does not open.
-- [test_household_tokens.py](../../backend/tests/features/accounts/test_household_tokens.py): what a program reads and adds at home, that it changes and deletes nothing, and that a basket never shows it the pantry.
+- [test_household_tokens.py](../../backend/tests/features/accounts/test_household_tokens.py): what a program reads and adds at home, that it ticks a line but deletes nothing, and that a basket never shows it the pantry.
 - [test_shops.py](../../mcp/tests/test_shops.py): a price needs its page, and what an estimate says.
+- [test_homes.py](../../mcp/tests/test_homes.py): the home without private details, and votes that hide the score.
 - [mcp.spec.ts](../../frontend/tests/e2e/mcp.spec.ts): a token created in the browser, a real client over stdio, an adaptation with the fake model, nothing published, then the token revoked.
