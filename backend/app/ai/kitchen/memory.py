@@ -6,11 +6,12 @@ from typing import Any
 from sqlalchemy import select
 from sqlalchemy.orm import Session, selectinload
 
-from app.ai.orchestration.meter import Meter
 from app.ai.providers.base import ModelError, Task
 from app.ai.retrieval.search import Limits, search
-from app.ai.safety import has_link, is_dangerous
+from app.ai.runs.meter import Meter
+from app.ai.safety import is_dangerous
 from app.ai.schemas.outputs import MemoryCase
+from app.core.links import has_link
 from app.infrastructure.embeddings import Embedder
 from app.infrastructure.orm import SessionFactory
 from app.modules.catalog.models import Country, Recipe, RecipeVersion

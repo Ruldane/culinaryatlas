@@ -14,9 +14,9 @@ from pydantic import BaseModel
 from sqlalchemy import select
 
 from app.ai.orchestration.flow import Request, adapt, ask
-from app.ai.orchestration.job import MOST_CALLS, Job
 from app.ai.providers.base import LanguageModel, ModelError, Task
 from app.ai.providers.prices import cost_micros
+from app.ai.runs.job import MOST_CALLS, Job
 from app.ai.schemas.results import RunResult
 from app.infrastructure.embeddings import Embedder
 from app.infrastructure.orm import SessionFactory

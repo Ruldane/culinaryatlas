@@ -10,7 +10,7 @@ from sqlalchemy.orm import Session, sessionmaker
 
 from app.core.config import Settings
 from app.infrastructure.storage import FileStore
-from app.modules.operations.files import read_archive, write_archive
+from app.sitewide.operations.files import read_archive, write_archive
 from tests.features.operations.test_status import run
 from tests.features.people import PASSWORD, Join
 

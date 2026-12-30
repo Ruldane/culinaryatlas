@@ -13,9 +13,9 @@ from app.ai.agents.discover import (
     describe_recipe,
     find_evidence,
 )
-from app.ai.orchestration.job import Job
 from app.ai.providers.base import ModelError
 from app.ai.retrieval.search import Limits
+from app.ai.runs.job import Job
 from app.ai.safety import is_dangerous, notes_for
 from app.ai.schemas.outputs import Understood
 from app.ai.schemas.results import RunResult, Suggestion

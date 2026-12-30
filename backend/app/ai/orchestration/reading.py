@@ -6,7 +6,7 @@ from pydantic import BaseModel, Field
 from sqlalchemy import select
 from sqlalchemy.orm import Session
 
-from app.ai.orchestration.models import AiRun
+from app.ai.runs.models import AiRun
 from app.ai.schemas.results import Note, RunResult
 from app.modules.accounts.models import User
 from app.modules.catalog.foods import FoodGroup

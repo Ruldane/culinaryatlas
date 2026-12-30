@@ -12,10 +12,10 @@ from sqlalchemy import text
 from sqlalchemy.orm import Session, sessionmaker
 
 from app.ai.evaluation.photo_quality import evaluate_photos
-from app.ai.orchestration.meter import Meter
 from app.ai.photos.service import purge_photos
 from app.ai.providers.base import ModelError
 from app.ai.providers.fake import FakeModel
+from app.ai.runs.meter import Meter
 from app.core.config import Settings
 from app.infrastructure.storage import FileStore
 from tests.features.ai.conversation import Scripted

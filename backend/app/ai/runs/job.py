@@ -9,9 +9,9 @@ from uuid import UUID
 from pydantic import BaseModel
 from sqlalchemy import update
 
-from app.ai.orchestration.meter import LONGEST_CALL_SECONDS, Meter
-from app.ai.orchestration.models import AiRun, RunStatus
 from app.ai.providers.base import LanguageModel, ModelError, Task
+from app.ai.runs.meter import LONGEST_CALL_SECONDS, Meter
+from app.ai.runs.models import AiRun, RunStatus
 from app.infrastructure.orm import SessionFactory
 
 # The worker stops any work after 270 seconds. A run must end by itself before.

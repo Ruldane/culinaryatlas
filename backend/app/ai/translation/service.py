@@ -8,9 +8,9 @@ from sqlalchemy import select, update
 from sqlalchemy.dialects.postgresql import insert
 from sqlalchemy.orm import Session
 
-from app.ai.orchestration.meter import Meter
-from app.ai.orchestration.models import RunStatus
 from app.ai.providers.base import ModelError, Task
+from app.ai.runs.meter import Meter
+from app.ai.runs.models import RunStatus
 from app.ai.schemas.outputs import TranslatedRecipe
 from app.ai.translation.checks import describe, is_faithful
 from app.ai.translation.models import RecipeTranslation

@@ -4,10 +4,10 @@ import re
 from collections import Counter
 
 from app.ai.schemas.outputs import TranslatedRecipe
+from app.core.links import has_link
 from app.modules.catalog.models import RecipeVersion
 
 _NUMBER = re.compile(r"\d+(?:[.,]\d+)?|[¼½¾⅓⅔⅛⅜⅝⅞]")
-_LINK = re.compile(r"https?:|www\.|<[a-z/]", re.IGNORECASE)
 
 
 def _numbers(text: str) -> Counter[str]:
@@ -51,5 +51,5 @@ def _same(old: str, new: str) -> bool:
         bool(old.strip()) == bool(new.strip())
         and _numbers(old) == _numbers(new)
         and len(new) <= 3 * len(old) + 40
-        and bool(_LINK.search(new)) <= bool(_LINK.search(old))
+        and has_link(new) <= has_link(old)
     )

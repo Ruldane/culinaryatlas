@@ -12,9 +12,9 @@ from sqlalchemy.orm import Session
 from app.ai.evaluation.assistant_quality import evaluate_assistant
 from app.ai.evaluation.photo_quality import evaluate_photos
 from app.ai.evaluation.search_quality import evaluate_search
-from app.ai.orchestration.meter import Meter
 from app.ai.providers import create_model
 from app.ai.providers.base import LanguageModel
+from app.ai.runs.meter import Meter
 from app.core.config import Settings
 from app.infrastructure.embeddings import create_embedder
 from app.infrastructure.orm import open_sessions
@@ -27,10 +27,10 @@ from app.modules.catalog.samples import load_samples
 from app.modules.catalog.search_index import ask_for_vectors, index_recipes
 from app.modules.imports.classics import request_classics, request_sample_photos
 from app.modules.imports.service import request_imports
-from app.modules.operations.files import read_archive, write_archive
-from app.modules.operations.status import read_status
-from app.modules.privacy.erasure import erase
-from app.modules.privacy.models import ErasedAccount
+from app.sitewide.operations.files import read_archive, write_archive
+from app.sitewide.operations.status import read_status
+from app.sitewide.privacy.erasure import erase
+from app.sitewide.privacy.models import ErasedAccount
 
 Command = Callable[[Settings, Namespace], None]
 

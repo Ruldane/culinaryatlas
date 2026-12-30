@@ -7,10 +7,9 @@ from sqlalchemy import ColumnElement, Select, or_, select
 from sqlalchemy.orm import Session, aliased
 
 from app.ai.kitchen.models import KitchenRequest
-from app.ai.orchestration.models import AiRun, AssistantThread
 from app.ai.photos.models import PantryPhoto
+from app.ai.runs.models import AiRun, AssistantThread
 from app.modules.accounts.models import ApiToken, Profile, User, UserSession
-from app.modules.books.models import FamilyBook, FamilyBookRecipe
 from app.modules.capsules.models import Capsule
 from app.modules.catalog.models import Recipe, RecipeIngredient, RecipeStep, RecipeVersion
 from app.modules.community.models import Block, Comment, CommunitySettings, Follow, Reaction
@@ -32,6 +31,7 @@ from app.modules.shops.models import Shop, ShopPrice
 from app.modules.studio.models import RecipeDraft
 from app.modules.suppers.models import Supper, SupperBooking, SupperDish
 from app.modules.votes.models import Ballot, HomeVote
+from app.sitewide.books.models import FamilyBook, FamilyBookRecipe
 
 Rows = list[dict[str, Any]]
 # A question that returns any number of columns.

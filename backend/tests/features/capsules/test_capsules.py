@@ -143,7 +143,7 @@ def test_the_voice_leaves_with_the_account(join: Join, db: Session) -> None:
     send_voice(ada, f"{MINE}/{seal(ada).json()['capsule']['id']}")
     user_id = db.scalar(text("SELECT user_id FROM capsules"))
 
-    from app.modules.privacy.erasure import erase
+    from app.sitewide.privacy.erasure import erase
 
     assert erase(db, user_id)
 

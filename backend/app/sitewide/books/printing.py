@@ -14,9 +14,9 @@ from app.infrastructure.paper import (
     Language,
     fit_text,
 )
-from app.modules.books.contents import Page
-from app.modules.books.sheets import INNER, MARGIN, WIDTH, Sheets, open_photo
-from app.modules.books.words import WORDS, write_credits, write_facts, write_line
+from app.sitewide.books.contents import Page
+from app.sitewide.books.sheets import INNER, MARGIN, WIDTH, Sheets, open_photo
+from app.sitewide.books.words import WORDS, write_credits, write_facts, write_line
 
 PHOTO_HEIGHT = 168.0
 PLATE = 122.0

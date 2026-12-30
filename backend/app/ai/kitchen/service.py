@@ -13,9 +13,9 @@ from app.ai.kitchen.memory import solve
 from app.ai.kitchen.models import HelpKind, KitchenRequest
 from app.ai.kitchen.shopping import find_prices
 from app.ai.kitchen.tasks import listen, read_card, rescue
-from app.ai.orchestration.meter import Meter
-from app.ai.orchestration.models import RunStatus
 from app.ai.providers.base import ModelError
+from app.ai.runs.meter import Meter
+from app.ai.runs.models import RunStatus
 from app.core.errors import ApiError
 from app.infrastructure.embeddings import Embedder
 from app.infrastructure.orm import SessionFactory

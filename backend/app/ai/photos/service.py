@@ -8,11 +8,11 @@ from uuid import UUID
 from sqlalchemy import func, select, update
 from sqlalchemy.orm import Session
 
-from app.ai.orchestration.meter import Meter
-from app.ai.orchestration.models import RunStatus
 from app.ai.photos.models import PantryPhoto, PhotoKind
 from app.ai.photos.receipts import read_receipt
 from app.ai.providers.base import ModelError, Task
+from app.ai.runs.meter import Meter
+from app.ai.runs.models import RunStatus
 from app.ai.schemas.outputs import SeenFood, SeenFoods
 from app.core.errors import ApiError
 from app.infrastructure.orm import SessionFactory

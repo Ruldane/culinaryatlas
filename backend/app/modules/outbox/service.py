@@ -9,6 +9,7 @@ from typing import Any
 from sqlalchemy import func, select, update
 from sqlalchemy.orm import Session
 
+from app.core.retry import TryLaterError
 from app.infrastructure.orm import SessionFactory
 from app.modules.outbox.models import OutboxEvent
 
@@ -25,14 +26,6 @@ LEASE = timedelta(minutes=5)
 FIRST_DELAY = timedelta(seconds=15)
 
 HAS_WORK = "outbox_has_work"
-
-
-class TryLaterError(Exception):
-    """Another service cannot answer now. All the work of this kind waits before it asks again."""
-
-    def __init__(self, message: str, *, seconds: int = 60) -> None:
-        super().__init__(message)
-        self.seconds = seconds
 
 
 def enqueue(db: Session, kind: str, payload: dict[str, Any]) -> None:

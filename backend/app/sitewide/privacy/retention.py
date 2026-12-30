@@ -5,7 +5,7 @@ from datetime import timedelta
 from sqlalchemy import delete, func
 from sqlalchemy.orm import Session
 
-from app.ai.orchestration.models import AiCall, AssistantThread
+from app.ai.runs.models import AiCall, AssistantThread
 from app.modules.accounts.models import Invitation
 from app.modules.dinners.models import Dinner
 from app.modules.homes.service import close_empty
@@ -14,8 +14,8 @@ from app.modules.notifications.models import Notification
 from app.modules.outbox.models import OutboxEvent
 from app.modules.postcards.models import Postcard
 from app.modules.postcards.service import LIFETIME as POSTCARDS
-from app.modules.privacy.models import ErasedAccount
 from app.modules.suppers.models import Supper
+from app.sitewide.privacy.models import ErasedAccount
 
 ASSISTANT = timedelta(days=180)
 NEWS = timedelta(days=90)

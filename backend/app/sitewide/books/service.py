@@ -8,9 +8,12 @@ from sqlalchemy.orm import Session
 
 from app.core.errors import ApiError
 from app.infrastructure.storage import FileStore
-from app.modules.books.contents import Page, find_printable, read_pages
-from app.modules.books.models import FamilyBook, FamilyBookRecipe
-from app.modules.books.schemas import (
+from app.modules.catalog.models import Recipe
+from app.modules.journal.models import CookedMeal
+from app.modules.library.models import Favorite
+from app.sitewide.books.contents import Page, find_printable, read_pages
+from app.sitewide.books.models import FamilyBook, FamilyBookRecipe
+from app.sitewide.books.schemas import (
     MOST_RECIPES,
     BookAddition,
     BookChange,
@@ -18,9 +21,6 @@ from app.modules.books.schemas import (
     BookPage,
     PrintedBook,
 )
-from app.modules.catalog.models import Recipe
-from app.modules.journal.models import CookedMeal
-from app.modules.library.models import Favorite
 
 
 def read_book(db: Session, user_id: UUID) -> BookPage:

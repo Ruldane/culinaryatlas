@@ -11,7 +11,7 @@ from app.core.config import Settings
 from app.infrastructure.storage import FileStore
 from app.modules.accounts.models import Role
 from app.modules.catalog.publication import retract
-from app.modules.media.service import purge_unused
+from app.modules.studio.photos import purge_unused
 from tests.features.browser import Browser
 from tests.features.catalog.recipes import AddRecipe
 from tests.features.mailbox import Mailbox

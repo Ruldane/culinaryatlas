@@ -9,7 +9,7 @@ from sqlalchemy.orm import Session, sessionmaker
 from app.core.config import Settings
 from app.infrastructure.storage import FileStore
 from app.modules.accounts.models import Role
-from app.modules.privacy.retention import forget_old
+from app.sitewide.privacy.retention import forget_old
 from tests.features.browser import Browser, error_code
 from tests.features.community.conftest import Published, accept_followers, send
 from tests.features.mailbox import Mailbox

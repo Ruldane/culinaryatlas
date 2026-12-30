@@ -8,8 +8,8 @@ from app.api.v1.auth import forget_session
 from app.api.v1.dependencies import AppSettings, CurrentUser, Db, Limiter
 from app.modules.accounts.schemas import CurrentPassword
 from app.modules.accounts.service import confirm_password
-from app.modules.privacy.erasure import erase_account
-from app.modules.privacy.export import export_person
+from app.sitewide.privacy.erasure import erase_account
+from app.sitewide.privacy.export import export_person
 
 router = APIRouter(prefix="/me", tags=["accounts"])
 

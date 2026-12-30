@@ -10,10 +10,10 @@ from sqlalchemy.orm import Session
 from app.ai.translation.models import RecipeTranslation
 from app.infrastructure.paper import Language
 from app.modules.accounts.models import Profile
-from app.modules.books.words import write_line
 from app.modules.catalog.models import Origin, Recipe
 from app.modules.catalog.publication import retract
 from app.modules.catalog.schemas import IngredientItem
+from app.sitewide.books.words import write_line
 from tests.features.accounts.test_api_tokens import FILL, HOUSEHOLD, call, create
 from tests.features.browser import Browser, error_code
 from tests.features.catalog.recipes import AddRecipe

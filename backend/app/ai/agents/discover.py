@@ -5,9 +5,9 @@ from uuid import UUID
 from sqlalchemy import select
 from sqlalchemy.orm import Session
 
-from app.ai.orchestration.job import Job
 from app.ai.providers.base import Task
 from app.ai.retrieval.search import Limits, search
+from app.ai.runs.job import Job
 from app.ai.schemas.outputs import Answer, Understood
 from app.ai.schemas.results import Suggestion
 from app.infrastructure.embeddings import Embedder

@@ -3,7 +3,7 @@
 from dataclasses import dataclass
 from typing import Protocol
 
-from app.modules.outbox.service import TryLaterError
+from app.core.retry import TryLaterError
 
 
 class SourceUnavailableError(TryLaterError):

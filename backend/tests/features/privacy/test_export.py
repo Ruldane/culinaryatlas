@@ -6,7 +6,7 @@ from sqlalchemy import Table
 from sqlalchemy.sql import visitors
 
 from app.infrastructure.orm import Base
-from app.modules.privacy.export import export_queries
+from app.sitewide.privacy.export import export_queries
 from tests.features.browser import Browser, error_code
 from tests.features.community.conftest import Published, accept_followers, send
 from tests.features.people import PASSWORD, Join

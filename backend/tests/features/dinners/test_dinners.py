@@ -7,7 +7,7 @@ import pytest
 from sqlalchemy import text
 from sqlalchemy.orm import Session
 
-from app.modules.privacy.retention import forget_old
+from app.sitewide.privacy.retention import forget_old
 from tests.features.browser import Browser, error_code
 from tests.features.catalog.recipes import AddRecipe
 from tests.features.community.conftest import kinds

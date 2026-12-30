@@ -7,6 +7,7 @@ on home preserving from the CDC: only tested recipes. See docs/ai/ASSISTANT.md.
 import re
 
 from app.ai.schemas.results import Note
+from app.core.links import has_link
 from app.modules.catalog.foods import FoodGroup, read_foods, words_of
 from app.modules.studio.content import DraftContent
 
@@ -32,7 +33,6 @@ _HEALTH = re.compile(
 _CLAIMS = re.compile(
     r"\b(authentic|traditional|award[- ]winning|certified|allergen[- ]free)\b", re.I
 )
-_LINK = re.compile(r"https?:|www\.|<[a-z/]", re.IGNORECASE)
 
 _POULTRY = {"chicken", "turkey", "duck", "goose", "quail", "guinea", "poultry", "hen"}
 _GROUND = {"ground", "minced", "mince", "sausage", "burger", "meatball", "patty"}
@@ -47,12 +47,7 @@ def words_to_remove(content: DraftContent) -> list[str]:
     """Return what a written recipe claims or links to, although it must not."""
     text = "\n".join([content.title, content.description, *_steps(content)])
     found = [match[0].lower() for match in _CLAIMS.finditer(text)]
-    return list(dict.fromkeys(found)) + (["a link"] if _LINK.search(text) else [])
-
-
-def has_link(text: str) -> bool:
-    """Tell whether a text leads somewhere else."""
-    return bool(_LINK.search(text))
+    return list(dict.fromkeys(found)) + (["a link"] if has_link(text) else [])
 
 
 def _steps(content: DraftContent) -> list[str]:

@@ -9,8 +9,8 @@ from typing import Protocol
 import httpx2
 
 from app.core.config import Settings
+from app.core.retry import TryLaterError
 from app.infrastructure.vectors import DIMENSION
-from app.modules.outbox.service import TryLaterError
 
 BATCH = 16
 TIMEOUT_SECONDS = 60

@@ -10,10 +10,10 @@ from uuid import UUID
 from pydantic import BaseModel
 from sqlalchemy import func, select
 
-from app.ai.orchestration.models import AiCall, AiRun
 from app.ai.prompts import read_prompt
 from app.ai.providers.base import LanguageModel, ModelError, Reply, Task, Usage
 from app.ai.providers.prices import cost_micros
+from app.ai.runs.models import AiCall, AiRun
 from app.infrastructure.orm import SessionFactory
 
 LONGEST_CALL_SECONDS = 120.0

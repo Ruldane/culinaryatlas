@@ -11,7 +11,7 @@ from reportlab.pdfbase.ttfonts import TTFont
 Language = Literal["en", "fr"]
 
 DISPLAY, BODY = "Caprasimo", "HankenGrotesk"
-PAPER, INK, ACCENT = HexColor("#faf6ee"), HexColor("#20362b"), HexColor("#b84b2a")
+PAPER, INK, ACCENT = HexColor("#faf6ee"), HexColor("#20362b"), HexColor("#b34727")
 WARM, MUTED, LINE = HexColor("#e2a933"), HexColor("#58655b"), HexColor("#d8cfbf")
 
 

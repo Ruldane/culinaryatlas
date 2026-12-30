@@ -3,7 +3,7 @@
 from fastapi import APIRouter, Depends
 
 from app.api.v1.dependencies import AppSettings, Db, require_administrator
-from app.modules.operations.status import SiteStatus, read_status
+from app.sitewide.operations.status import SiteStatus, read_status
 
 router = APIRouter(prefix="/admin", tags=["admin"], dependencies=[Depends(require_administrator)])
 

@@ -7,11 +7,11 @@ from celery import Celery
 
 from app.ai.estimates.service import EstimateWork
 from app.ai.kitchen.service import KitchenWork, purge_requests
-from app.ai.orchestration.meter import Meter
 from app.ai.orchestration.work import AssistantWork
 from app.ai.photos.service import PhotoWork, purge_photos
 from app.ai.providers import create_model
 from app.ai.retrieval.indexing import EmbeddingWork
+from app.ai.runs.meter import Meter
 from app.ai.translation.service import TranslationWork
 from app.core.config import Settings
 from app.core.readiness import check_readiness
@@ -20,19 +20,20 @@ from app.infrastructure.embeddings import create_embedder
 from app.infrastructure.mail import create_mailer
 from app.infrastructure.orm import open_sessions
 from app.infrastructure.storage import FileStore
-from app.infrastructure.wikimedia import Wikimedia
 from app.modules.accounts.emails import AccountEmails
 from app.modules.accounts.service import purge_expired
 from app.modules.capsules.service import announce
 from app.modules.capsules.voice import VoiceWork
 from app.modules.imports.classics import ClassicsWork
 from app.modules.imports.photos import PhotoFinder
+from app.modules.imports.wikimedia import Wikimedia
 from app.modules.imports.work import ImportWork
-from app.modules.media.service import MediaWork, purge_unused
+from app.modules.media.service import MediaWork
 from app.modules.outbox.service import process_outbox
-from app.modules.privacy.retention import forget_old
 from app.modules.reminders.service import tell_people
+from app.modules.studio.photos import purge_unused
 from app.modules.votes.service import announce as announce_winners
+from app.sitewide.privacy.retention import forget_old
 
 CHECK_DEPENDENCIES = "system.check_dependencies"
 DISPATCH_OUTBOX = "outbox.dispatch"

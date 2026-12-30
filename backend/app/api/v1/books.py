@@ -6,9 +6,9 @@ from fastapi import APIRouter, Response
 
 from app.api.v1.dependencies import CurrentUser, Db, Limiter, Store
 from app.api.v1.token_access import HouseholdReader, HouseholdWriter
-from app.modules.books import service
-from app.modules.books.printing import draw_book
-from app.modules.books.schemas import BookAddition, BookChange, BookPage, PrintedBook
+from app.sitewide.books import service
+from app.sitewide.books.printing import draw_book
+from app.sitewide.books.schemas import BookAddition, BookChange, BookPage, PrintedBook
 
 router = APIRouter(prefix="/me/book", tags=["book"])
 

@@ -13,9 +13,10 @@ from app.modules.catalog.estimates import ask_for_estimates
 from app.modules.catalog.models import Origin, Recipe, RecipePhoto, RecipeVersion
 from app.modules.catalog.publication import add_version
 from app.modules.media.models import MediaAsset
-from app.modules.media.service import find_asset, remove_assets
+from app.modules.media.service import remove_assets
 from app.modules.studio.content import DraftContent, complete, from_version
 from app.modules.studio.models import DraftStatus, RecipeDraft
+from app.modules.studio.photos import find_asset
 
 MAX_RECIPES = 500
 

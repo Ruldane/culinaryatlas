@@ -12,7 +12,7 @@ from pydantic import (
     StringConstraints,
 )
 
-from app.ai.safety import has_link
+from app.core.links import has_link
 from app.modules.catalog.schemas import CountryName, RecipeSummary
 
 

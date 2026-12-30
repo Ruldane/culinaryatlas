@@ -7,7 +7,7 @@ from sqlalchemy.orm import Session
 from app.ai.kitchen.memory import ROUNDS
 from app.ai.kitchen.models import HelpKind, KitchenRequest
 from app.ai.kitchen.service import find_request, start_request
-from app.ai.orchestration.models import RunStatus
+from app.ai.runs.models import RunStatus
 from app.core.errors import ApiError
 
 

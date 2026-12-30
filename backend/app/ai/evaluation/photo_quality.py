@@ -6,9 +6,9 @@ out of the repository: they show the kitchens of real people.
 
 from pathlib import Path
 
-from app.ai.orchestration.meter import Meter
 from app.ai.photos.service import read_photo
 from app.ai.providers.base import ModelError
+from app.ai.runs.meter import Meter
 from app.modules.catalog.foods import words_of
 
 SUFFIXES = {".jpg", ".jpeg", ".png", ".webp"}

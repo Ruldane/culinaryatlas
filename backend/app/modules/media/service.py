@@ -1,28 +1,20 @@
 """Receive photos, prepare the copies in the background, and serve them."""
 
 import secrets
-from datetime import timedelta
 from typing import Any
 from uuid import UUID
 
-from sqlalchemy import exists, func, select
 from sqlalchemy.orm import Session
 
 from app.core.errors import ApiError
 from app.infrastructure.orm import SessionFactory
 from app.infrastructure.storage import FileStore
-from app.modules.accounts.models import User
-from app.modules.catalog.models import Recipe, RecipePhoto
-from app.modules.catalog.reading import is_public
 from app.modules.media.images import SIZES, ImageRefusedError, check_image, render_copies
 from app.modules.media.models import MediaAsset, MediaStatus
 from app.modules.outbox.service import Handler, enqueue
-from app.modules.studio.models import RecipeDraft
 
 PROCESS = "media.process"
 DELETE = "media.delete"
-# A photo that no recipe uses is forgotten after this delay.
-UNUSED_AFTER = timedelta(days=7)
 
 _REFUSALS = {
     "image_type": "This file is not a JPEG, PNG or WebP image.",
@@ -60,27 +52,6 @@ def receive(db: Session, store: FileStore, content: bytes, owner_id: UUID | None
     return asset
 
 
-def find_asset(db: Session, media_id: UUID, visitor: User | None) -> MediaAsset:
-    """Return a photo that this person may see. Any other one looks as if it did not exist."""
-    asset = db.get(MediaAsset, media_id)
-    if asset and (_is_own(asset, visitor) or _is_published(db, media_id)):
-        return asset
-    raise ApiError(404, "not_found", "This photo does not exist.")
-
-
-def _is_own(asset: MediaAsset, visitor: User | None) -> bool:
-    return visitor is not None and (asset.owner_id == visitor.id or visitor.is_administrator)
-
-
-def _is_published(db: Session, media_id: UUID) -> bool:
-    shown = (
-        select(RecipePhoto.version_id)
-        .join(Recipe, Recipe.published_version_id == RecipePhoto.version_id)
-        .where(RecipePhoto.media_id == media_id, is_public())
-    )
-    return bool(db.scalar(select(shown.exists())))
-
-
 def is_ready(db: Session, media_id: UUID) -> bool:
     """Tell whether the copies can be shown."""
     return db.get_one(MediaAsset, media_id).status == MediaStatus.READY
@@ -99,16 +70,6 @@ def remove_assets(db: Session, assets: list[MediaAsset]) -> None:
     for asset in assets:
         enqueue(db, DELETE, {"folder": asset.folder})
         db.delete(asset)
-
-
-def purge_unused(db: Session) -> None:
-    """Forget the photos that were uploaded and never used."""
-    unused = select(MediaAsset).where(
-        MediaAsset.created_at < func.now() - UNUSED_AFTER,
-        ~exists().where(RecipePhoto.media_id == MediaAsset.id),
-        ~exists().where(RecipeDraft.media_id == MediaAsset.id),
-    )
-    remove_assets(db, list(db.scalars(unused.with_for_update(skip_locked=True))))
 
 
 class MediaWork:

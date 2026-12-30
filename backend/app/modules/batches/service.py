@@ -8,8 +8,8 @@ from sqlalchemy import delete, func, select
 from sqlalchemy.orm import Session, selectinload
 
 from app.core.errors import ApiError
-from app.modules.batches.rules import Dish, Keeping, place, read_keeping
 from app.modules.batches.schemas import MOST_DAYS, BatchDish, BatchMeal, BatchPlan, NewBatch
+from app.modules.catalog.keeping import Dish, Keeping, place, read_keeping
 from app.modules.catalog.models import Recipe, RecipeVersion
 from app.modules.catalog.reading import is_public, summarize
 from app.modules.homes.sharing import is_ours

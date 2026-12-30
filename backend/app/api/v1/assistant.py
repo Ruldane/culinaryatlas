@@ -8,8 +8,8 @@ from fastapi import APIRouter, Header, Response
 from pydantic import BaseModel, ConfigDict, Field, StringConstraints
 
 from app.ai.orchestration import service
-from app.ai.orchestration.models import AiRun, AssistantThread
 from app.ai.orchestration.reading import RunAnswer, read_answer
+from app.ai.runs.models import AiRun, AssistantThread
 from app.api.v1.dependencies import AppSettings, CurrentUser, Db, Limiter
 from app.api.v1.model_access import may_use_model
 from app.api.v1.token_access import AssistantUser

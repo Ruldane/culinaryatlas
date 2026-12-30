@@ -8,10 +8,10 @@ import pytest
 from sqlalchemy import text
 from sqlalchemy.orm import Session, sessionmaker
 
+from app.core.retry import TryLaterError
 from app.modules.outbox import service
 from app.modules.outbox.service import (
     MAX_ATTEMPTS,
-    TryLaterError,
     enqueue,
     process_outbox,
 )

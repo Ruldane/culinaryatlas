@@ -8,7 +8,7 @@ from sqlalchemy import case, func, select
 from sqlalchemy.orm import Session, selectinload
 
 from app.core.errors import ApiError
-from app.modules.batches.rules import SHORT_FRIDGE_DAYS, Dish, Keeping, Kept, place, read_keeping
+from app.modules.catalog.keeping import SHORT_FRIDGE_DAYS, Dish, Keeping, Kept, place, read_keeping
 from app.modules.catalog.models import Recipe, RecipeVersion
 from app.modules.catalog.reading import is_public, summarize
 from app.modules.homes.sharing import is_ours, live_together

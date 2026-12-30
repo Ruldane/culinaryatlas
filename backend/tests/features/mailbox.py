@@ -7,12 +7,12 @@ from sqlalchemy.orm import Session, sessionmaker
 
 from app.ai.estimates.service import EstimateWork
 from app.ai.kitchen.service import KitchenWork
-from app.ai.orchestration.meter import Meter
 from app.ai.orchestration.work import AssistantWork
 from app.ai.photos.service import PhotoWork
 from app.ai.providers.base import LanguageModel
 from app.ai.providers.fake import FakeModel
 from app.ai.retrieval.indexing import EmbeddingWork
+from app.ai.runs.meter import Meter
 from app.ai.translation.service import TranslationWork
 from app.core.config import Settings
 from app.infrastructure.embeddings import FakeEmbedder

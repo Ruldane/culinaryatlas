@@ -8,8 +8,8 @@ from io import BytesIO
 
 import pytest
 
-from app.infrastructure.wikimedia import MAX_PHOTO_BYTES, Wikimedia
 from app.modules.imports.source import PhotoFile, SourceUnavailableError
+from app.modules.imports.wikimedia import MAX_PHOTO_BYTES, Wikimedia
 
 PAGE = {
     "query": {

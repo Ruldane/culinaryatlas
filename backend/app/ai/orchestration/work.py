@@ -8,10 +8,10 @@ from uuid import UUID
 from sqlalchemy import func, select, update
 
 from app.ai.orchestration.flow import Request, adapt, ask
-from app.ai.orchestration.job import CanceledError, Job
-from app.ai.orchestration.models import AiRun, RunKind, RunStatus
 from app.ai.orchestration.service import RUN
 from app.ai.providers.base import LanguageModel, ModelError
+from app.ai.runs.job import CanceledError, Job
+from app.ai.runs.models import AiRun, RunKind, RunStatus
 from app.ai.schemas.results import RunResult
 from app.infrastructure.embeddings import Embedder
 from app.infrastructure.orm import SessionFactory

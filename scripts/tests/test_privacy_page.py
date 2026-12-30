@@ -12,7 +12,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
 from app.ai.kitchen.service import KEPT_FOR as KITCHEN
 from app.ai.photos.service import KEPT_FOR as SHELF
-from app.modules.privacy import retention
+from app.sitewide.privacy import retention
 
 import backup
 

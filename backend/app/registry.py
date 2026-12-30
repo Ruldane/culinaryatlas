@@ -1,12 +1,11 @@
 """Import every model, so that relationships and checks know the whole schema."""
 
 from app.ai.kitchen import models as kitchen
-from app.ai.orchestration import models as assistant
 from app.ai.photos import models as photos
 from app.ai.retrieval import models as retrieval
+from app.ai.runs import models as assistant
 from app.ai.translation import models as translation
 from app.modules.accounts import models as accounts
-from app.modules.books import models as books
 from app.modules.capsules import models as capsules
 from app.modules.catalog import models as catalog
 from app.modules.community import models as community
@@ -26,11 +25,12 @@ from app.modules.notifications import models as notifications
 from app.modules.outbox import models as outbox
 from app.modules.planning import models as planning
 from app.modules.postcards import models as postcards
-from app.modules.privacy import models as privacy
 from app.modules.shops import models as shops
 from app.modules.studio import models as studio
 from app.modules.suppers import models as suppers
 from app.modules.votes import models as votes
+from app.sitewide.books import models as books
+from app.sitewide.privacy import models as privacy
 
 __all__ = [
     "accounts",

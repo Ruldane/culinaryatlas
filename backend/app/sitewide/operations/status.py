@@ -9,8 +9,8 @@ from pydantic import BaseModel, Field
 from sqlalchemy import func, select
 from sqlalchemy.orm import Session
 
-from app.ai.orchestration.models import AiCall
 from app.ai.retrieval.models import RetrievalChunk
+from app.ai.runs.models import AiCall
 from app.modules.accounts.models import User
 from app.modules.catalog.models import Recipe
 from app.modules.moderation.models import Appeal, Report

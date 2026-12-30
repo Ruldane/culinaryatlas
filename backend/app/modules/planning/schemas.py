@@ -6,9 +6,9 @@ from uuid import UUID
 
 from pydantic import BaseModel, ConfigDict, Field, StringConstraints, model_validator
 
-from app.modules.batches.rules import Kept
 from app.modules.catalog.content import Quantity as NewQuantity
 from app.modules.catalog.content import Unit
+from app.modules.catalog.keeping import Kept
 from app.modules.catalog.schemas import Quantity, RecipeSummary
 from app.modules.household.schemas import Measured
 from app.modules.planning.models import AtHome, Slot

@@ -6,7 +6,7 @@ from uuid import UUID
 from sqlalchemy import func, select
 from sqlalchemy.orm import Session
 
-from app.ai.orchestration.models import ACTIVE, AiRun, AssistantThread, RunKind, RunStatus
+from app.ai.runs.models import ACTIVE, AiRun, AssistantThread, RunKind, RunStatus
 from app.ai.schemas.results import RunResult
 from app.core.errors import ApiError
 from app.modules.accounts.models import User

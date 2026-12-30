@@ -8,13 +8,12 @@ from uuid import UUID
 from sqlalchemy import exists, or_, select
 from sqlalchemy.orm import Session
 
-from app.ai.orchestration.models import RunStatus
+from app.ai.runs.models import RunStatus
 from app.ai.schemas.outputs import TranslatedRecipe
 from app.ai.translation.models import RecipeTranslation
 from app.core.errors import ApiError
 from app.infrastructure.paper import Language
 from app.infrastructure.storage import FileStore
-from app.modules.books.schemas import BookRecipe
 from app.modules.catalog.models import Recipe, RecipeSource, RecipeVersion
 from app.modules.catalog.reading import describe_version, is_public
 from app.modules.catalog.schemas import PhotoCredit, RecipeDetail
@@ -24,6 +23,7 @@ from app.modules.media.models import MediaAsset
 from app.modules.media.service import read_copy
 from app.modules.studio.models import RecipeDraft
 from app.modules.studio.preview import preview_draft
+from app.sitewide.books.schemas import BookRecipe
 
 MOST_NOTES = 6
 

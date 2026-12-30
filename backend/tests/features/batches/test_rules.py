@@ -4,7 +4,7 @@ from datetime import date
 
 import pytest
 
-from app.modules.batches.rules import Dish, Keeping, KeepNote, Kept, place, read_keeping
+from app.modules.catalog.keeping import Dish, Keeping, KeepNote, Kept, place, read_keeping
 
 
 def read(title: str, *lines: str, steps: tuple[str, ...] = ("Simmer.",)) -> Keeping | None:

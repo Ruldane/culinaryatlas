@@ -2,8 +2,8 @@
 
 from typing import Any
 
-from app.ai.orchestration.job import Job
 from app.ai.providers.base import ModelError, Task
+from app.ai.runs.job import Job
 from app.ai.safety import is_dangerous, words_to_remove
 from app.ai.schemas.outputs import WrittenRecipe
 from app.core.errors import ApiError

@@ -15,9 +15,9 @@ from app.modules.media.models import MediaAsset
 from app.modules.media.service import remove_assets
 from app.modules.moderation.models import Appeal, ModerationAction, Report
 from app.modules.outbox.service import enqueue
-from app.modules.privacy.models import ErasedAccount
 from app.modules.studio.models import RecipeDraft
 from app.modules.studio.service import delete_recipe
+from app.sitewide.privacy.models import ErasedAccount
 
 logger = logging.getLogger(__name__)
 

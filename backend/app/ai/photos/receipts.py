@@ -4,10 +4,10 @@ from datetime import date
 from decimal import Decimal
 from typing import Any
 
-from app.ai.orchestration.meter import Meter
 from app.ai.providers.base import Task
-from app.ai.safety import has_link
+from app.ai.runs.meter import Meter
 from app.ai.schemas.outputs import BoughtFood, SeenReceipt
+from app.core.links import has_link
 from app.modules.catalog.foods import read_foods
 from app.modules.media.images import render_copies
 

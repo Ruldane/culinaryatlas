@@ -5,7 +5,7 @@ from typing import Annotated, Self
 
 from pydantic import BaseModel, ConfigDict, Field, model_validator
 
-from app.modules.batches.rules import KeepNote, Kept
+from app.modules.catalog.keeping import KeepNote, Kept
 from app.modules.catalog.schemas import RecipeSummary
 from app.modules.planning.models import Slot
 

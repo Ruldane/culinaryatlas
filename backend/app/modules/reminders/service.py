@@ -7,8 +7,8 @@ from uuid import UUID
 from sqlalchemy import ColumnElement, and_, or_, select
 from sqlalchemy.orm import Session, selectinload
 
-from app.modules.batches.rules import Kept
 from app.modules.catalog.foods import FoodGroup, read_foods
+from app.modules.catalog.keeping import Kept
 from app.modules.catalog.matching import Kitchen
 from app.modules.catalog.models import Recipe, RecipeVersion
 from app.modules.catalog.reading import is_public

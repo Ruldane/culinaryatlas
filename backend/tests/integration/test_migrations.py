@@ -7,7 +7,7 @@ from alembic.autogenerate import compare_metadata
 from alembic.migration import MigrationContext
 from sqlalchemy import Engine, text
 
-import app.modules.registry  # noqa: F401
+import app.registry  # noqa: F401
 from app.infrastructure.orm import Base
 
 StartAlembic = Callable[..., subprocess.Popen[str]]
