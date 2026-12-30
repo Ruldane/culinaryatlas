@@ -1,6 +1,6 @@
 import { screen, waitFor, within } from '@testing-library/react';
 import userEvent from '@testing-library/user-event';
-import { http, HttpResponse } from 'msw';
+import { delay, http, HttpResponse } from 'msw';
 import { afterEach, expect, test, vi } from 'vitest';
 
 import { addTick, dropTicks, readTicks, withTicks } from '@/lib/ticks';
@@ -35,12 +35,14 @@ test('a tick without network stays, waits, and is told when the network is back'
   let reachable = false;
   let bought = false;
   server.use(
-    http.get('*/api/v1/me/shopping-lists/l1', () =>
-      HttpResponse.json({
+    http.get('*/api/v1/me/shopping-lists/l1', async () => {
+      // The new list comes a moment after the tick was told: the box must not blink meanwhile.
+      if (bought) await delay(300);
+      return HttpResponse.json({
         ...list,
         items: list.items.map((item) => (item.id === 'i1' ? { ...item, bought } : item)),
-      }),
-    ),
+      });
+    }),
     http.patch(LINE, async ({ request, params }) => {
       if (!reachable) return HttpResponse.error();
       told.push([params.id, await request.json()]);

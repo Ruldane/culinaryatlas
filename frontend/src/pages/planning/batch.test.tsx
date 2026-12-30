@@ -1,6 +1,6 @@
-import { fireEvent, screen, within } from '@testing-library/react';
+import { fireEvent, screen, waitFor, within } from '@testing-library/react';
 import userEvent from '@testing-library/user-event';
-import { http, HttpResponse } from 'msw';
+import { delay, http, HttpResponse } from 'msw';
 import { expect, test } from 'vitest';
 
 import type { BatchPlan, Meal, NewBatch } from '@/lib/api';
@@ -108,7 +108,10 @@ test('the plan says where each portion waits', async () => {
     meal('3', wednesday, 'freezer'),
   ];
   server.use(
-    http.get('*/api/v1/me/meal-plan', () => HttpResponse.json({ items })),
+    http.get('*/api/v1/me/meal-plan', async () => {
+      if (items.length === 0) await delay(300);
+      return HttpResponse.json({ items });
+    }),
     http.delete('*/api/v1/me/meal-plan/batches/b1', () => {
       items = [];
       return new HttpResponse(null, { status: 204 });
@@ -128,5 +131,7 @@ test('the plan says where each portion waits', async () => {
   await userEvent.click(screen.getByRole('button', { name: 'Remove this whole cooking' }));
   const dialog = within(document.body);
   await userEvent.click(dialog.getByRole('button', { name: 'Remove them all' }));
-  expect(await screen.findAllByText('Nothing yet')).toHaveLength(7);
+  await waitFor(() => {
+    expect(screen.getAllByText('Nothing yet')).toHaveLength(7);
+  });
 });

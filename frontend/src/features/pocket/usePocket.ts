@@ -2,9 +2,8 @@ import { useQueryClient } from '@tanstack/react-query';
 import { useEffect, useSyncExternalStore } from 'react';
 
 import { sessionQuery, useCurrentUser } from '@/features/accounts/useSession';
-import { ApiFailure, changeShoppingItem, dataOf } from '@/lib/api';
-
-import { dropTick, onTicks, readTicks } from '@/lib/ticks';
+import { ApiFailure, changeShoppingItem, dataOf, type Shopping } from '@/lib/api';
+import { dropTick, onTicks, readTicks, withTicks } from '@/lib/ticks';
 
 function onNetwork(listener: () => void) {
   window.addEventListener('online', listener);
@@ -46,6 +45,10 @@ export function useTellTicks() {
         const path = { list_id: tick.list, item_id: tick.item };
         try {
           await dataOf(changeShoppingItem({ path, body: { bought: tick.bought } }));
+          // The list on screen learns it first: without the tick, the box would blink.
+          const queryKey = ['planning', 'list', tick.list];
+          await queries.cancelQueries({ queryKey });
+          queries.setQueryData<Shopping>(queryKey, (list) => list && withTicks(list, [tick]));
           dropTick(tick);
         } catch (error) {
           if (!isOver(error)) return;
