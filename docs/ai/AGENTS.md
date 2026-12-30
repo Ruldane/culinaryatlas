@@ -45,7 +45,8 @@ For ordinary query: one extraction and at most one answer generation call initia
 
 ## Implementation boundaries
 
-- app/ai/orchestration: routing, run state, bounded execution, budgets.
+- app/ai/runs: the state of a run, its budget, the choice of a model.
+- app/ai/orchestration: routing and bounded execution, on top of the runs and the agents.
 - app/ai/agents: capability-specific prompts, validators and workflow code split by responsibility.
 - app/ai/retrieval: filters, lexical/vector repositories, fusion, ranking, evidence.
 - app/ai/providers: provider-specific generation and embedding implementations.

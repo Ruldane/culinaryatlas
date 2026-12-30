@@ -35,7 +35,7 @@ The owner chose the [MIT license](../../LICENSE) for this project on 2026-12-29.
 | What | License | What it asks |
 |---|---|---|
 | Libraries in the browser | MIT, ISC | their text travels with the site, at `/licenses.txt`, written by the build |
-| Fonts Caprasimo and Hanken Grotesk | OFL 1.1 | the same. They cannot be sold alone |
+| Fonts Caprasimo, Fraunces and Hanken Grotesk | OFL 1.1 | the same. They cannot be sold alone |
 | ReportLab, for the PDF | BSD | nothing |
 | Drawings of foods | made for this project | nothing |
 | Shapes of the map | Natural Earth, public domain | nothing; the rules page names it |

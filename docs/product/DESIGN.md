@@ -1,4 +1,4 @@
-# Original design direction — The Living Culinary Atlas
+# Design direction: The Living Culinary Atlas
 
 Working visual concept, not a final brand name. Design should feel like an illustrated travel journal meets a modern cooking studio, not a clone of a recipe portal.
 
@@ -11,23 +11,48 @@ Working visual concept, not a final brand name. Design should feel like an illus
 - An AI assistant as a contextual cooking companion, not a generic chat page pasted into the product.
 - Avoid uniform card-grid overload, excessive gradients, glassmorphism, gratuitous copy, decorative badges and generic dashboard aesthetics.
 
-## Proposed tokens (validate contrast before implementation)
+## Tokens
+
+Every value lives in [tokens.css](../../frontend/src/styles/tokens.css), and `/admin/design` shows them all to administrators, with the components.
 
 | Token | Starting value |
 |---|---|
 | background | #FAF6EE |
 | surface | #FFFDF8 |
 | ink | #20362B |
-| accent | #B84B2A |
+| accent | #B34727 |
 | warm accent | #E2A933 (fills only, with ink text) |
 | muted text | #58655B |
 | border | #E2D9CB (decorative lines only) |
 | control border | #7D8A80 (inputs and controls) |
 | leaf | #6D8A45 (drawings only) |
+| tint, sun | #F3EBDB, #FBECC4 (quiet and warm grounds for ink text) |
 
-Measured contrast on the background: ink 12.0, muted text 5.7, accent 4.8, control border 3.3, warm accent 2.0, border 1.3. Text needs 4.5 and control outlines need 3.0. Ink on the warm accent reaches 6.1. A unit test keeps these ratios in place.
+Measured contrast on the background: ink 12.0, muted text 5.7, accent 5.1, control border 3.3, warm accent 2.0, border 1.3. Text needs 4.5 and control outlines need 3.0. Ink on the warm accent reaches 6.1. A unit test keeps these ratios in place.
 
-Use CSS custom properties / design tokens for colors, typography, spacing, radii, shadows and motion. Choose licensed or locally bundled fonts with readable system fallbacks. Do not rely on color alone for meaning.
+Titles use Caprasimo and everything else Hanken Grotesk. Caprasimo has no Vietnamese letters: Fraunces, from which it was drawn, supplies the missing ones. Do not rely on color alone for meaning.
+
+## Components
+
+| Need | Use | Never |
+|---|---|---|
+| Something to press | `Button`, `ButtonLink`, `ButtonAnchor`: one `primary` for each task, the rest `secondary`, a small help `plain` | a raw `<button>`: ESLint refuses it |
+| A page | `Page` and `PageHeader`: same margin, same title, actions at the end of the line | a margin or a title in the CSS of the page |
+| A tool of the kitchen or a wonder | `ToolPage`: the header, the drawing of its door and its help | another place for the help |
+| Things that go together, a form | `Panel`, or `FormPage` for a whole page | a box of its own |
+| A part of a page, a list | `Section`, `List`, `ListRow` | |
+| A state, a choice of view | `Tag`, `Segmented` | a color without a word |
+| Nothing to show yet | `EmptyPlate` with the next step | an empty page |
+
+- The CSS of these components sits in the cascade layer `ui`, so a feature adjusts one without a fight.
+- Black lines are for drawings. A sheet has a thin border, without a thick colored side and without a hard shadow.
+- [system.test.ts](../../frontend/src/styles/system.test.ts) refuses a raw color, a page title or a `z-index` number in the CSS of a feature. [tokens.test.ts](../../frontend/src/styles/tokens.test.ts) measures the contrasts.
+
+## Finding the way
+
+- **Five places:** Recipes, Atlas, My kitchen, Wonders, Ask. The current one is marked. On a phone they are a bar under the thumb. Basket, news and account stay at the top.
+- **My kitchen** starts with where the person stands (next meal, food to use soon, basket), then five sheets by intention: plan the week, stock and shop, find and cook, my recipes, home and people.
+- **Every tool** shows its group, its neighbors and the way back. Its help is open at the first visit until "Got it". On a phone it waits to be asked, so that the tool itself comes first.
 
 ## Screen design priorities
 
@@ -79,7 +104,7 @@ The owner asked for a site that is alive (2026-12-29), so motion is part of the 
 ## Implementation
 
 - React + TypeScript, reusable design system components and feature-local composition.
-- CSS variables + utility/styling solution and Motion library (confirm through ADR). Use native accessible controls or accessible headless primitives.
+- CSS Modules and custom properties, without a CSS framework or a motion library. Native controls first.
 - Realistic licensed food photography or clearly labeled generated imagery with curated art direction. No copying proprietary UI assets.
 - Route-based code splitting, optimized responsive media, lazy-load below-fold imagery.
 - Responsive testing at mobile, tablet and desktop widths; touch-friendly controls.

@@ -70,6 +70,7 @@ Use dependency inversion at meaningful boundaries (repository, model provider, s
 │   ├── app/
 │   │   ├── main.py
 │   │   ├── api/v1/            # router aggregation and shared dependencies
+│   │   ├── registry.py        # the list of every module, for the migrations and the API
 │   │   ├── core/              # config, errors, logging, auth dependencies
 │   │   ├── modules/
 │   │   │   ├── accounts/
@@ -83,6 +84,7 @@ Use dependency inversion at meaningful boundaries (repository, model provider, s
 │   │   │   ├── pantry/
 │   │   │   └── meal_planning/
 │   │   ├── ai/
+│   │   │   ├── runs/          # state, budget and model of one run
 │   │   │   ├── orchestration/
 │   │   │   ├── agents/
 │   │   │   ├── retrieval/
@@ -90,6 +92,7 @@ Use dependency inversion at meaningful boundaries (repository, model provider, s
 │   │   │   ├── prompts/
 │   │   │   ├── schemas/
 │   │   │   └── evaluation/
+│   │   ├── sitewide/          # privacy, family book, state of the site: they read every module
 │   │   ├── infrastructure/    # shared adapters, DB, cache, storage
 │   │   └── worker/            # Celery entry, tasks and job wiring
 │   └── tests/
@@ -108,6 +111,15 @@ Use dependency inversion at meaningful boundaries (repository, model provider, s
 ```
 
 Create modules only when their phase needs them; avoid empty speculative boilerplate. Each feature can own components/hooks/api/types/tests in frontend and routes/schemas/service/repository/models in backend as appropriate. Split larger modules by use case.
+
+## Direction of the imports
+
+A file imports from the left, never from the right, and two neighbors never import each other in a circle.
+
+- Backend: `core` < `infrastructure` < `modules` < `ai` < `sitewide` < `api`, `worker`, `commands`. Guard: [test_architecture.py](../../backend/tests/unit/test_architecture.py).
+- Frontend: `lib` < `i18n` < `components` < `features` < `pages` < `app`. A page never borrows the style sheet of another folder. Guard: [boundaries.test.ts](../../frontend/src/app/boundaries.test.ts).
+
+Each page of the site is its own file, loaded when someone opens it ([routes](../../frontend/src/app/routes/index.tsx)). The pages that must open without network are fetched in the background after the first one ([offline.ts](../../frontend/src/app/routes/offline.ts)).
 
 ## Execution model (ADR 004)
 

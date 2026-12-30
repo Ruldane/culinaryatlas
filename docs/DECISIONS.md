@@ -136,6 +136,16 @@ The owner asked for F48 to F57 without a stop, which covers these decisions:
 - **The browser keeps recipes and lists for later,** erased at sign-out. The content policy now allows the manifest and the worker of the site itself.
 - Details and limits: [CHOICES-4](delivery/CHOICES-4.md).
 
+## Clean boundaries and one design system (2026-12-30)
+
+The owner asked for a clean architecture, a design system without a flaw and a new design of what was ugly or hard to understand. The [plan](delivery/PLAN-CLEAN-DESIGN.md) holds the audit. Nothing changed in the API, the data or the permissions.
+
+- **Imports go one way,** in the backend and in the frontend, and a test on each side fails when one does not ([SYSTEM](architecture/SYSTEM.md#direction-of-the-imports)). What reads every module now lives in `app/sitewide`.
+- **Shared looks belong to components,** in a cascade layer, instead of being written again in 54 style sheets ([DESIGN](product/DESIGN.md#components)).
+- **Each page loads alone.** The offline pages are fetched after the first one, because the worker of the pocket only keeps files that were loaded.
+- **The design world stays:** colors, drawings, plates, atlas and motion. The layout, the menu and the kitchen changed.
+- **No new library** and no CSS framework (ADR 018 stands). Fraunces, already installed, supplies the letters that Caprasimo lacks.
+
 ## License (2026-12-29)
 
 The owner chose the [MIT license](../LICENSE) for the project. Imported recipes, photos, fonts and libraries keep their own: see [RIGHTS](product/RIGHTS.md).

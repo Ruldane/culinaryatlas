@@ -68,6 +68,7 @@ For each feature, check only after implementation, required tests, docs and acce
 
 ## Latest evidence
 
+- 2026-12-30, clean boundaries and one design system ([plan](delivery/PLAN-CLEAN-DESIGN.md)): 1,444 server and MCP tests, the screen tests, types, lint and the build passed. All the pages were photographed at 1440, 390 and 320 px, without overflow or page error. In the last full run, 193 browser journeys of 194 passed on desktop and phone; the import journey went over its 20 seconds on a busy computer, then passed 8 times of 8. An earlier run found a red text at 4.39 of contrast on the new warm ground: the accent is a little darker, and a test now measures it on every ground. Not done: the pictures of the README still show the old menu, and nobody but the author has judged the new design.
 - 2026-12-29, F52 to F57: the 15 steps of `scripts/check.py` passed, all browser journeys on desktop and phone included. `scripts/check_security.py` then found two invented links in a test of F48; they are named in `.gitleaksignore`. Reading a receipt was never tried with the real model.
 - 2026-12-29, F48 to F51: 14 of the 15 steps of `scripts/check.py` passed. In the last one, 179 browser tests of 180 passed: the vote journey chose the recipe of another test, whose author closed the account meanwhile. The journey now votes for a lasting dish (6 of 6), a server test covers a dish that disappears, and `scripts/check_security.py` passed.
 - F48 to F57: choices and limits in [CHOICES-4](delivery/CHOICES-4.md).

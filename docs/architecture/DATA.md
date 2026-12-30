@@ -92,7 +92,7 @@ Do not retain raw third-party page text if rights do not permit it. Use versione
 
 ## How long it is kept
 
-`app/modules/privacy/retention.py` holds the delays, and the worker applies them every hour. A test compares them with the privacy page.
+`app/sitewide/privacy/retention.py` holds the delays, and the worker applies them every hour. A test compares them with the privacy page.
 
 | What | Until |
 |---|---|
