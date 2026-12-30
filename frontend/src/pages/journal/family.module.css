@@ -1,16 +1,7 @@
 .page {
   display: grid;
+  grid-template-columns: minmax(0, 1fr);
   gap: var(--space-6);
-  padding: var(--space-5) var(--page-gutter) var(--space-7);
-}
-
-.page > * {
-  min-inline-size: 0;
-}
-
-.page h1 {
-  margin: 0;
-  font-size: var(--text-hero);
 }
 
 .page section > h2 {
@@ -24,10 +15,6 @@
 
 .page section > form {
   max-inline-size: 44rem;
-}
-
-.page header p {
-  font-size: var(--text-lead);
 }
 
 .choose {
@@ -53,9 +40,5 @@
   .page {
     grid-template-columns: 1fr 1fr;
     align-items: start;
-  }
-
-  .page > header {
-    grid-column: 1 / -1;
   }
 }

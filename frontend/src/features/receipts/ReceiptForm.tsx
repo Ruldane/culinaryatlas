@@ -3,6 +3,7 @@ import { useState } from 'react';
 
 import { Field } from '@/components/forms/Field';
 import { Form } from '@/components/forms/Form';
+import { Button } from '@/components/ui/Button';
 import { useRefreshPlanning } from '@/features/planning/usePlanning';
 import { readMeasure, UNIT_CHOICES } from '@/features/recipes/units';
 import { ShopForm } from '@/features/shops/ShopForm';
@@ -16,7 +17,7 @@ import {
   type ShopItem,
   type SeenLine,
 } from '@/lib/api';
-import { addDays, today } from '@/lib/days';
+import { addDays, today } from '@/i18n/days';
 
 import styles from './receipts.module.css';
 
@@ -139,16 +140,15 @@ export function ReceiptForm({ lines: read, shop = '', day, onKept }: ReceiptForm
           ))}
         </ul>
         <div>
-          <button
-            type="button"
-            className="quiet"
+          <Button
+            variant="secondary"
             onClick={() => {
               setLines([...lines, BLANK]);
               setTicked([...ticked, true]);
             }}
           >
             {t('receipt.more')}
-          </button>
+          </Button>
         </div>
         {!ticked.includes(true) && <p>{t('shelf.tick')}</p>}
       </Form>

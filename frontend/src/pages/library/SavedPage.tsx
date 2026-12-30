@@ -1,16 +1,15 @@
 import { Link } from 'react-router';
 
 import { describeProblem } from '@/components/forms/problems';
-import { PageTitle } from '@/components/ui/PageTitle';
 import { RequireUser } from '@/features/accounts/RequireUser';
 import { useCollections, useFavorites } from '@/features/library/useLibrary';
 import { RecipeRows } from '@/features/recipes/RecipeRows';
 import { EmptyPlate } from '@/features/pictures/EmptyPlate';
-import { HowItWorks } from '@/features/help/HowItWorks';
 import { countRecipes, t } from '@/i18n';
 
 import styles from './library.module.css';
 import { MoreButton } from '@/components/ui/MoreButton';
+import { ToolPage } from '@/features/kitchen/ToolPage';
 
 export function SavedPage() {
   return <RequireUser>{() => <Saved />}</RequireUser>;
@@ -23,10 +22,7 @@ function Saved() {
   const recipes = favorites.data?.pages.flatMap((page) => page.items);
   const problem = favorites.error ?? collections.error;
   return (
-    <div className={styles.page}>
-      <PageTitle>{t('saved.title')}</PageTitle>
-      <h1>{t('saved.title')}</h1>
-      <HowItWorks tool="saved" />
+    <ToolPage tool="saved" title={t('saved.title')} className={styles.page}>
       {problem && <p role="alert">{describeProblem(problem)}</p>}
       <section aria-labelledby="collections-title">
         <h2 id="collections-title">{t('saved.collections')}</h2>
@@ -52,6 +48,6 @@ function Saved() {
         {recipes && <RecipeRows recipes={recipes} />}
         <MoreButton query={favorites} />
       </section>
-    </div>
+    </ToolPage>
   );
 }

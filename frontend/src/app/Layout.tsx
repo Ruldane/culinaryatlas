@@ -2,16 +2,18 @@ import { useEffect, useRef } from 'react';
 import { Link, Outlet, ScrollRestoration, useLocation } from 'react-router';
 
 import { BasketLink } from '@/features/basket/BasketLink';
-import { AccountLink } from '@/features/accounts/AccountLink';
+import { RoomNav } from '@/features/kitchen/RoomNav';
 import { PocketNote } from '@/features/pocket/PocketNote';
 import { ServiceStatus } from '@/features/status/ServiceStatus';
 import { t } from '@/i18n';
 import { isCalm } from '@/lib/calm';
 
+import { AccountLink } from './AccountLink';
 import { LanguageChoice } from './LanguageChoice';
 import styles from './Layout.module.css';
 import { MotionChoice } from './MotionChoice';
 import { Parade } from './Parade';
+import { PlaceLinks } from './PlaceLinks';
 
 /** Header, content and footer shared by every page. */
 export function Layout() {
@@ -26,16 +28,14 @@ export function Layout() {
         <Link className={styles.brand} to="/">
           {t('app.name')}
         </Link>
-        <nav aria-label={t('nav.label')} className={styles.nav}>
-          <Link to="/atlas">{t('nav.atlas')}</Link>
-          <Link to="/recipes">{t('nav.recipes')}</Link>
-          <Link to="/wonders">{t('nav.wonders')}</Link>
-          <Link to="/assistant">{t('nav.assistant')}</Link>
+        <PlaceLinks />
+        <nav aria-label={t('nav.yours')} className={styles.yours}>
           <BasketLink />
           <AccountLink />
         </nav>
       </header>
       <PocketNote />
+      <RoomNav />
       <main ref={main} id="content" tabIndex={-1} className={styles.main}>
         <Outlet />
       </main>

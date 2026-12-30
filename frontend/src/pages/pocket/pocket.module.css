@@ -20,7 +20,7 @@
 
 .recipes li {
   padding: var(--space-3) var(--space-4);
-  border-inline-start: 0.5rem solid var(--color-leaf);
-  background: var(--color-surface);
+  border-radius: var(--radius-card);
+  background: var(--color-sun);
   overflow-wrap: anywhere;
 }

@@ -4,17 +4,17 @@ import { Field } from '@/components/forms/Field';
 import { Form } from '@/components/forms/Form';
 import { describeProblem } from '@/components/forms/problems';
 import { LinkToSend } from '@/components/links/LinkToSend';
-import { PageTitle } from '@/components/ui/PageTitle';
+import { Button } from '@/components/ui/Button';
 import { RequireUser } from '@/features/accounts/RequireUser';
 import { Jar } from '@/features/capsules/Jar';
 import { MyCapsule } from '@/features/capsules/MyCapsule';
 import { useAddVoice, useCapsules, useSealCapsule } from '@/features/capsules/useCapsules';
 import { VoiceField } from '@/features/capsules/VoiceField';
-import { HowItWorks } from '@/features/help/HowItWorks';
+import { ToolPage } from '@/features/kitchen/ToolPage';
 import { RecipePicker } from '@/features/recipes/RecipePicker';
 import { usePickedRecipe } from '@/features/recipes/usePickedRecipe';
 import { t } from '@/i18n';
-import { addDays, today } from '@/lib/days';
+import { addDays, today } from '@/i18n/days';
 
 import styles from './capsules.module.css';
 
@@ -28,13 +28,12 @@ function Shelf() {
   const { data: capsules, error } = useCapsules();
   const [round, setRound] = useState(0);
   return (
-    <div className={styles.page}>
-      <header>
-        <PageTitle>{t('capsule.title')}</PageTitle>
-        <h1>{t('capsule.title')}</h1>
-        <HowItWorks tool="capsules" />
-        <p>{t('capsule.text')}</p>
-      </header>
+    <ToolPage
+      tool="capsules"
+      title={t('capsule.title')}
+      text={t('capsule.text')}
+      className={styles.page}
+    >
       <Sealing
         key={round}
         onAnother={() => {
@@ -50,7 +49,7 @@ function Shelf() {
           ))}
         </section>
       )}
-    </div>
+    </ToolPage>
   );
 }
 
@@ -73,15 +72,14 @@ function Sealing({ onAnother }: { onAnother: () => void }) {
             <p role={speak.error ? 'alert' : 'status'}>
               {speak.error ? describeProblem(speak.error) : t('capsule.voice.sending')}{' '}
               {speak.error && (
-                <button
-                  type="button"
-                  className="quiet"
+                <Button
+                  variant="secondary"
                   onClick={() => {
                     speak.mutate({ id: capsule.id, voice });
                   }}
                 >
                   {t('capsule.voice.send')}
-                </button>
+                </Button>
               )}
             </p>
           )}
@@ -91,9 +89,9 @@ function Sealing({ onAnother }: { onAnother: () => void }) {
             secret={secret}
             subject={t('capsule.mail')}
           />
-          <button type="button" className="quiet" onClick={onAnother}>
+          <Button variant="secondary" onClick={onAnother}>
             {t('capsule.another')}
-          </button>
+          </Button>
         </div>
       </section>
     );

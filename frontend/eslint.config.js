@@ -38,6 +38,20 @@ export default defineConfig([
     },
   },
   {
+    // docs/product/DESIGN.md: buttons and page titles come from components/ui.
+    files: ['src/**/*.tsx'],
+    ignores: ['src/components/ui/**', 'src/**/*.test.tsx'],
+    rules: {
+      'no-restricted-syntax': [
+        'error',
+        {
+          selector: "JSXOpeningElement[name.name='button']",
+          message: 'Use Button from @/components/ui/Button, or Segmented.',
+        },
+      ],
+    },
+  },
+  {
     files: ['**/*.{js,mjs}'],
     extends: [ts.configs.disableTypeChecked],
     languageOptions: { globals: globals.node, parserOptions: { projectService: false } },

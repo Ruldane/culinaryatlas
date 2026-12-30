@@ -1,4 +1,5 @@
-import { MOST_SERVINGS } from '@/features/recipes/scaling';
+import { Button } from '@/components/ui/Button';
+import { MOST_SERVINGS } from '@/lib/servings';
 import { t } from '@/i18n';
 
 import { type BasketItem, changeServings } from './basket';
@@ -10,9 +11,8 @@ export function ServingsStepper({ item }: { item: BasketItem }) {
   if (servings === null) return <small>{t('basket.servings.unknown')}</small>;
   return (
     <div className={styles.stepper} role="group" aria-label={t('basket.servings.label', { title })}>
-      <button
-        type="button"
-        className="quiet"
+      <Button
+        variant="secondary"
         aria-label={t('scale.less')}
         aria-disabled={servings <= 1}
         onClick={() => {
@@ -20,11 +20,10 @@ export function ServingsStepper({ item }: { item: BasketItem }) {
         }}
       >
         −
-      </button>
+      </Button>
       <output aria-label={t('basket.servings', { servings })}>{servings}</output>
-      <button
-        type="button"
-        className="quiet"
+      <Button
+        variant="secondary"
         aria-label={t('scale.more')}
         aria-disabled={servings >= MOST_SERVINGS}
         onClick={() => {
@@ -32,7 +31,7 @@ export function ServingsStepper({ item }: { item: BasketItem }) {
         }}
       >
         +
-      </button>
+      </Button>
     </div>
   );
 }

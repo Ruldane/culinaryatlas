@@ -7,7 +7,7 @@ import { useCurrentUser } from '@/features/accounts/useSession';
 import { usePreferences } from '@/features/household/usePreferences';
 import { t } from '@/i18n';
 import { addMeal, dataOf, type NewMeal, type RecipeDetail } from '@/lib/api';
-import { formatDay, today } from '@/lib/days';
+import { formatDay, today } from '@/i18n/days';
 
 import { SLOT_CHOICES } from './slots';
 import styles from './planning.module.css';

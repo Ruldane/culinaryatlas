@@ -2,12 +2,11 @@ import { useId } from 'react';
 
 import { Field } from '@/components/forms/Field';
 import { Form } from '@/components/forms/Form';
-import { PageTitle } from '@/components/ui/PageTitle';
 import { RequireUser } from '@/features/accounts/RequireUser';
+import { ToolPage } from '@/features/kitchen/ToolPage';
 import { HelpProblem } from '@/features/kitchenHelp/HelpProblem';
 import { KeptRecipe } from '@/features/kitchenHelp/KeptRecipe';
 import { useKitchenHelp } from '@/features/kitchenHelp/useKitchenHelp';
-import { HowItWorks } from '@/features/help/HowItWorks';
 import { t } from '@/i18n';
 import { dataOf, readRecipeCard, tellRecipe } from '@/lib/api';
 
@@ -17,16 +16,15 @@ export function FamilyPage() {
   return (
     <RequireUser>
       {() => (
-        <div className={styles.page}>
-          <PageTitle>{t('family.title')}</PageTitle>
-          <header>
-            <h1>{t('family.title')}</h1>
-            <HowItWorks tool="family" />
-            <p>{t('family.text')}</p>
-          </header>
+        <ToolPage
+          tool="family"
+          title={t('family.title')}
+          text={t('family.text')}
+          className={styles.page}
+        >
           <CardReader />
           <StoryTeller />
-        </div>
+        </ToolPage>
       )}
     </RequireUser>
   );

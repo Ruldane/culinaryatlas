@@ -4,7 +4,7 @@ import { http, HttpResponse } from 'msw';
 import { afterEach, expect, test } from 'vitest';
 
 import type { PlateCost, SeenLine, ShopItem } from '@/lib/api';
-import { today } from '@/lib/days';
+import { today } from '@/i18n/days';
 import { tagine } from '@/test/recipes';
 import { renderApp } from '@/test/render';
 import { ada, server, signedInAs } from '@/test/server';

@@ -1,22 +1,28 @@
-import { PageTitle } from '@/components/ui/PageTitle';
+import { Page } from '@/components/ui/Page';
+import { PageHeader } from '@/components/ui/PageHeader';
+import { WONDERS } from '@/features/kitchen/map';
 import { Rooms } from '@/features/kitchen/Rooms';
 import { useView, ViewChoice } from '@/features/kitchen/ViewChoice';
-import { WONDERS } from '@/features/kitchen/wonders';
 import { t } from '@/i18n';
-
-import styles from './wonders.module.css';
 
 /** The ten little wonders, one click from every page. */
 export function WondersPage() {
   const [view, setView] = useView();
   return (
-    <div className={styles.page}>
-      <PageTitle>{t('kitchen.group.wonders')}</PageTitle>
-      <header>
-        <h1>{t('kitchen.group.wonders')}</h1>
-        <ViewChoice view={view} onChoose={setView} />
-      </header>
-      <Rooms title={t('kitchen.group.wonders')} rooms={WONDERS} view={view} titled={false} />
-    </div>
+    <Page title={t('kitchen.group.wonders')}>
+      <PageHeader
+        title={t('kitchen.group.wonders')}
+        text={t('wonders.text')}
+        actions={<ViewChoice view={view} onChoose={setView} />}
+      />
+      <Rooms
+        title={t('kitchen.group.wonders')}
+        tone="wonders"
+        rooms={WONDERS}
+        view={view}
+        shape="tiles"
+        titled={false}
+      />
+    </Page>
   );
 }

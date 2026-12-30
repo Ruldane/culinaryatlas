@@ -3,8 +3,8 @@ import { useState } from 'react';
 import { Field } from '@/components/forms/Field';
 import { Form } from '@/components/forms/Form';
 import { describeProblem } from '@/components/forms/problems';
-import { PageTitle } from '@/components/ui/PageTitle';
 import { Waiting } from '@/components/ui/Waiting';
+import { Panel } from '@/components/ui/Panel';
 import { RequireUser } from '@/features/accounts/RequireUser';
 import {
   ALLERGENS,
@@ -14,11 +14,12 @@ import {
   useChangePreferences,
   usePreferences,
 } from '@/features/household/usePreferences';
-import { HowItWorks } from '@/features/help/HowItWorks';
 import { t } from '@/i18n';
 import type { Appliance, FoodGroup, Preferences } from '@/lib/api';
 
 import { Choices } from '@/components/forms/Choices';
+import { Button } from '@/components/ui/Button';
+import { ToolPage } from '@/features/kitchen/ToolPage';
 import styles from './household.module.css';
 
 const APPLIANCES = [
@@ -44,14 +45,17 @@ function Loaded() {
   if (error) return <p role="alert">{describeProblem(error)}</p>;
   if (!data) return <Waiting />;
   return (
-    <div className={styles.page}>
-      <PageTitle>{t('preferences.title')}</PageTitle>
-      <h1>{t('preferences.title')}</h1>
-      <HowItWorks tool="preferences" />
-      <p>{t('preferences.intro')}</p>
-      <p className={styles.safety}>{t('preferences.safety')}</p>
-      <Editor saved={data} />
-    </div>
+    <ToolPage
+      tool="preferences"
+      title={t('preferences.title')}
+      text={t('preferences.intro')}
+      className={styles.page}
+    >
+      <Panel>
+        <p className={styles.safety}>{t('preferences.safety')}</p>
+        <Editor saved={data} />
+      </Panel>
+    </ToolPage>
   );
 }
 
@@ -76,16 +80,16 @@ function Editor({ saved }: { saved: Preferences }) {
       <div className={styles.diets} role="group" aria-label={t('preferences.diets')}>
         <span aria-hidden="true">{t('preferences.diets')}</span>
         {(['vegetarian', 'vegan'] as const).map((diet) => (
-          <button
+          <Button
             key={diet}
-            type="button"
-            className="quiet"
+
+            variant="secondary"
             onClick={() => {
               setGroups([...new Set([...groups, ...DIETS[diet]])]);
             }}
           >
             {t(`preferences.diet.${diet}`)}
-          </button>
+          </Button>
         ))}
       </div>
       <Choices

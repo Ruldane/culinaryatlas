@@ -5,11 +5,10 @@ import { Form } from '@/components/forms/Form';
 import { FormPage } from '@/components/forms/FormPage';
 import { describeProblem } from '@/components/forms/problems';
 import { RequireUser } from '@/features/accounts/RequireUser';
+import styles from '@/features/community/decisions.module.css';
 import { COMMUNITY, useRefreshCommunity } from '@/features/community/useCommunity';
 import { formatDate, t } from '@/i18n';
 import { appeal, dataOf, listOwnDecisions, type OwnDecision } from '@/lib/api';
-
-import styles from './community.module.css';
 
 export function DecisionsPage() {
   return <RequireUser>{() => <Decisions />}</RequireUser>;

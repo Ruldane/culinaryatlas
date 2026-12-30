@@ -1,11 +1,13 @@
 import { useEffect, useState } from 'react';
 import { Link, useParams } from 'react-router';
 
+import { PageHeader } from '@/components/ui/PageHeader';
+import { Page } from '@/components/ui/Page';
 import { Field } from '@/components/forms/Field';
 import { Form } from '@/components/forms/Form';
 import { describeProblem } from '@/components/forms/problems';
+import { Button } from '@/components/ui/Button';
 import { Notice } from '@/components/ui/Notice';
-import { PageTitle } from '@/components/ui/PageTitle';
 import { Waiting } from '@/components/ui/Waiting';
 import { RequireUser } from '@/features/accounts/RequireUser';
 import { ReportForm } from '@/features/community/ReportForm';
@@ -43,18 +45,15 @@ function Conversation({ handle }: { handle: string }) {
   const { person } = first;
   const title = t('messages.with', { name: person.display_name });
   return (
-    <div className={styles.conversation}>
-      <PageTitle>{title}</PageTitle>
-      <p>
-        <Link to="/messages">{t('messages.back')}</Link>
-      </p>
-      <h1>
-        <Link to={`/cooks/${person.handle}`}>{person.display_name}</Link>
-      </h1>
+    <Page title={title} className={styles.conversation}>
+      <PageHeader
+        title={<Link to={`/cooks/${person.handle}`}>{person.display_name}</Link>}
+        actions={<Link to="/messages">{t('messages.back')}</Link>}
+      />
       {conversation.hasNextPage && (
-        <button type="button" className="quiet" onClick={() => void conversation.fetchNextPage()}>
+        <Button variant="secondary" onClick={() => void conversation.fetchNextPage()}>
           {t('messages.older')}
-        </button>
+        </Button>
       )}
       {messages.length === 0 && <p>{t('messages.none')}</p>}
       <ol className={styles.messages} aria-label={title} aria-live="polite">
@@ -76,7 +75,7 @@ function Conversation({ handle }: { handle: string }) {
       ) : (
         <p>{t('messages.closed')}</p>
       )}
-    </div>
+    </Page>
   );
 }
 

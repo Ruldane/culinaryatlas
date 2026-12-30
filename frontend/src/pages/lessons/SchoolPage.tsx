@@ -1,10 +1,10 @@
 import { useState } from 'react';
 
-import { PageTitle } from '@/components/ui/PageTitle';
+import { Button } from '@/components/ui/Button';
 import { GestureDialog } from '@/features/gestures/GestureDialog';
 import { GestureScene } from '@/features/gestures/GestureScene';
 import { useGestures } from '@/features/gestures/useGestures';
-import { HowItWorks } from '@/features/help/HowItWorks';
+import { ToolPage } from '@/features/kitchen/ToolPage';
 import { t } from '@/i18n';
 
 import styles from './school.module.css';
@@ -15,19 +15,17 @@ export function SchoolPage() {
   const [open, setOpen] = useState<string>();
   const gesture = gestures.find(({ id }) => id === open);
   return (
-    <div className={styles.page}>
-      <PageTitle>{t('school.title')}</PageTitle>
-      <header>
-        <h1>{t('school.title')}</h1>
-        <HowItWorks tool="school" />
-        <p>{t('school.text')}</p>
-      </header>
+    <ToolPage
+      tool="school"
+      title={t('school.title')}
+      text={t('school.text')}
+      className={styles.page}
+    >
       <ul>
         {gestures.map(({ id, name, what }) => (
           <li key={id}>
-            <button
-              type="button"
-              className="quiet"
+            <Button
+              variant="secondary"
               onClick={() => {
                 setOpen(id);
               }}
@@ -35,7 +33,7 @@ export function SchoolPage() {
               <GestureScene id={id} />
               <strong>{name}</strong>
               <span>{what}</span>
-            </button>
+            </Button>
           </li>
         ))}
       </ul>
@@ -47,6 +45,6 @@ export function SchoolPage() {
           }}
         />
       )}
-    </div>
+    </ToolPage>
   );
 }

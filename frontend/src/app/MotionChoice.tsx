@@ -1,3 +1,4 @@
+import { Button } from '@/components/ui/Button';
 import { t } from '@/i18n';
 import { setCalm, useCalm } from '@/lib/calm';
 
@@ -8,15 +9,15 @@ export function MotionChoice() {
   const calm = useCalm();
   return (
     <div className={styles.choice}>
-      <button
-        type="button"
+      <Button
+        variant="plain"
         aria-pressed={calm}
         onClick={() => {
           setCalm(!calm);
         }}
       >
         {t('app.calm')}
-      </button>
+      </Button>
     </div>
   );
 }

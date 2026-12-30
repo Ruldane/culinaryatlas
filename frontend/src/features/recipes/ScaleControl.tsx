@@ -1,9 +1,12 @@
 import { useId } from 'react';
 
+import { Button } from '@/components/ui/Button';
 import { t } from '@/i18n';
 
 import styles from './ScaleControl.module.css';
-import { FACTORS, MOST_SERVINGS, type Scale } from './scaling';
+import { MOST_SERVINGS } from '@/lib/servings';
+
+import { FACTORS, type Scale } from './scaling';
 
 interface ScaleControlProps extends Scale {
   /** Servings of the recipe as written. */
@@ -55,9 +58,8 @@ function Servings({ written, servings, household, onChange }: ServingsProps) {
   return (
     <div className={styles.servings} role="group" aria-labelledby={id}>
       <span id={id}>{t('scale.label')}</span>
-      <button
-        type="button"
-        className="quiet"
+      <Button
+        variant="secondary"
         aria-label={t('scale.less')}
         aria-disabled={least}
         onClick={() => {
@@ -65,11 +67,10 @@ function Servings({ written, servings, household, onChange }: ServingsProps) {
         }}
       >
         −
-      </button>
+      </Button>
       <output>{servings}</output>
-      <button
-        type="button"
-        className="quiet"
+      <Button
+        variant="secondary"
         aria-label={t('scale.more')}
         aria-disabled={most}
         onClick={() => {
@@ -77,28 +78,26 @@ function Servings({ written, servings, household, onChange }: ServingsProps) {
         }}
       >
         +
-      </button>
+      </Button>
       {servings !== written && (
-        <button
-          type="button"
+        <Button
           className={styles.reset}
           onClick={() => {
             change(written);
           }}
         >
           {t('scale.reset', { servings: written })}
-        </button>
+        </Button>
       )}
       {household !== servings && household !== written && (
-        <button
-          type="button"
+        <Button
           className={styles.reset}
           onClick={() => {
             change(household);
           }}
         >
           {t('scale.household', { servings: household })}
-        </button>
+        </Button>
       )}
     </div>
   );

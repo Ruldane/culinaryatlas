@@ -1,0 +1,30 @@
+/* What most people come for: cook it, or buy what it needs. */
+.first {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: start;
+  gap: var(--space-3);
+}
+
+/* Everything else, two by two. What is opened takes the whole width. */
+.more {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 13rem), 1fr));
+  align-items: baseline;
+  gap: var(--space-1) var(--space-5);
+  max-inline-size: 34rem;
+}
+
+.more > * {
+  justify-self: start;
+  min-inline-size: 0;
+}
+
+.more > a {
+  padding-block: var(--space-2);
+}
+
+.more > :is(details[open], :has(details[open])) {
+  grid-column: 1 / -1;
+  justify-self: stretch;
+}

@@ -1,7 +1,7 @@
 import { t } from '@/i18n';
 import type { RecipeSummary } from '@/lib/api';
 
-import { formatMinutes } from './quantity';
+import { formatMinutes } from '@/i18n/quantity';
 
 /** The whole time, with "about" when an AI estimated it. */
 export function describeTime({

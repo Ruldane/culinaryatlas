@@ -2,11 +2,11 @@ import { useDeferredValue, useId } from 'react';
 import { Link } from 'react-router';
 
 import { describeProblem } from '@/components/forms/problems';
-import { PageTitle } from '@/components/ui/PageTitle';
+import { Button } from '@/components/ui/Button';
 import { Waiting } from '@/components/ui/Waiting';
 import { PaintedMap } from '@/features/atlas/PaintedMap';
 import { useCountries } from '@/features/atlas/useAtlas';
-import { HowItWorks } from '@/features/help/HowItWorks';
+import { ToolPage } from '@/features/kitchen/ToolPage';
 import { RecipeCards } from '@/features/recipes/RecipeCards';
 import { Arrivals } from '@/features/time/Arrivals';
 import { useCountryPast, useWorldPast } from '@/features/time/useTime';
@@ -22,16 +22,10 @@ const START = '1400';
 export function TimePage() {
   const { data: world, error } = useWorldPast();
   return (
-    <div className={styles.page}>
-      <PageTitle>{t('time.title')}</PageTitle>
-      <header>
-        <h1>{t('time.title')}</h1>
-        <HowItWorks tool="time" />
-        <p>{t('time.text')}</p>
-      </header>
+    <ToolPage tool="time" title={t('time.title')} text={t('time.text')} className={styles.page}>
       {error && <p role="alert">{describeProblem(error)}</p>}
       {world ? <Machine world={world} /> : !error && <Waiting />}
-    </div>
+    </ToolPage>
   );
 }
 
@@ -72,17 +66,17 @@ function Machine({ world }: { world: WorldPast }) {
           />
           <div className={styles.jumps}>
             {[1000, 1490, 1550, 1700, 1900].map((stop) => (
-              <button
+              <Button
                 key={stop}
-                type="button"
-                className="quiet"
+
+                variant="secondary"
                 aria-pressed={stop === year}
                 onClick={() => {
                   change('year', String(stop));
                 }}
               >
                 {stop}
-              </button>
+              </Button>
             ))}
           </div>
         </div>

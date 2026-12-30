@@ -1,0 +1,27 @@
+/*
+ * Caprasimo has no letters for Vietnamese and a few other languages. A title that needs them
+ * takes these two sets of Fraunces, which has the same soft and heavy shapes. The ranges leave
+ * out the letters that Caprasimo has, so a plain title never downloads them.
+ */
+@font-face {
+  font-family: 'Fraunces Variable';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 100 900;
+  src: url('@fontsource-variable/fraunces/files/fraunces-vietnamese-soft-normal.woff2')
+    format('woff2-variations');
+  unicode-range:
+    U+102-103, U+110-111, U+128-129, U+168-169, U+1A0-1A1, U+1AF-1B0, U+300-301, U+303, U+309,
+    U+323, U+1EA0-1EF9, U+20AB;
+}
+
+@font-face {
+  font-family: 'Fraunces Variable';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 100 900;
+  src: url('@fontsource-variable/fraunces/files/fraunces-latin-ext-soft-normal.woff2')
+    format('woff2-variations');
+  unicode-range:
+    U+100-101, U+104-127, U+12A-130, U+132-148, U+14A-151, U+154-167, U+16A-17E, U+218-21B, U+1E9E;
+}

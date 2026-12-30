@@ -27,7 +27,10 @@ test('a cook writes a recipe with a photo, and readers see it once approved', as
   const cook = newHandle('cook');
   const dish = `Lentils of ${cook}`;
   await join(page, invite(), cook);
-  await page.getByRole('navigation').getByRole('link', { name: 'My kitchen' }).click();
+  await page
+    .getByRole('navigation', { name: 'Main' })
+    .getByRole('link', { name: 'My kitchen' })
+    .click();
   await page.getByRole('link', { name: 'Studio' }).click();
   await page.getByRole('button', { name: 'Write a recipe' }).click();
 

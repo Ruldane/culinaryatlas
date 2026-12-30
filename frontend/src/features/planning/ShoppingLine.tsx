@@ -4,7 +4,8 @@ import { useState } from 'react';
 import { Field } from '@/components/forms/Field';
 import { Form } from '@/components/forms/Form';
 import { describeProblem } from '@/components/forms/problems';
-import { formatQuantity } from '@/features/recipes/quantity';
+import { Button } from '@/components/ui/Button';
+import { formatQuantity } from '@/i18n/quantity';
 import { readMeasure } from '@/features/recipes/units';
 import { joinNames, t } from '@/i18n';
 import { dataOf, type Item, removeShoppingItem } from '@/lib/api';
@@ -41,20 +42,18 @@ export function ShoppingLine({ listId, item }: { listId: string; item: Item }) {
         </label>
         <div className={styles.buttons}>
           {item.at_home && (
-            <button
-              type="button"
-              className="quiet"
+            <Button
+              variant="secondary"
               aria-label={t('shopping.buyIt.label', { name })}
               onClick={() => {
                 change.mutate({ id, at_home: null });
               }}
             >
               {t('shopping.buyIt')}
-            </button>
+            </Button>
           )}
-          <button
-            type="button"
-            className="quiet"
+          <Button
+            variant="secondary"
             aria-expanded={changing}
             aria-label={t('pantry.change.label', { name })}
             onClick={() => {
@@ -62,17 +61,16 @@ export function ShoppingLine({ listId, item }: { listId: string; item: Item }) {
             }}
           >
             {t('pantry.change')}
-          </button>
-          <button
-            type="button"
-            className="quiet"
+          </Button>
+          <Button
+            variant="secondary"
             aria-label={t('pantry.remove.label', { name })}
             onClick={() => {
               remove.mutate();
             }}
           >
             {t('pantry.remove')}
-          </button>
+          </Button>
         </div>
       </div>
       {sources.length > 0 && <small>{t('shopping.for', { names: joinNames(sources) })}</small>}

@@ -7,6 +7,7 @@
 
 .left {
   font-family: var(--font-display);
+  font-weight: var(--weight-display);
   font-size: var(--text-title);
   line-height: 1;
   font-variant-numeric: tabular-nums;

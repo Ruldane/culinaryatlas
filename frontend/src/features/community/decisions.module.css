@@ -1,0 +1,45 @@
+/* The record of what was reported and decided, for the desk and for the person. */
+.desk {
+  display: grid;
+  gap: var(--space-6);
+}
+
+.decisions {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.decisions > li {
+  display: grid;
+  gap: var(--space-2);
+  padding-block: var(--space-5);
+  border-block-end: 1px solid var(--color-border);
+}
+
+.decisions > li > * {
+  min-inline-size: 0;
+  margin: 0;
+}
+
+.decisions h2,
+.decisions h3 {
+  font-size: var(--text-lead);
+}
+
+.decisions small {
+  color: var(--color-muted);
+}
+
+.decisions blockquote {
+  padding: var(--space-3) var(--space-4);
+  border-radius: var(--radius-control);
+  background: var(--color-tint);
+  overflow-wrap: anywhere;
+  white-space: pre-line;
+}
+
+.decisions summary {
+  padding-block: var(--space-3);
+  cursor: pointer;
+}

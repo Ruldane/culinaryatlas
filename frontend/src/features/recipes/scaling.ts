@@ -1,5 +1,7 @@
 import { useSearchParams } from 'react-router';
 
+import { MOST_SERVINGS } from '@/lib/servings';
+
 /** Choices for a recipe that does not say how many it serves. */
 export const FACTORS = [
   [0.5, 'half'],
@@ -7,8 +9,6 @@ export const FACTORS = [
   [2, 'double'],
   [3, 'triple'],
 ] as const;
-
-export const MOST_SERVINGS = 100;
 
 export interface Scale {
   /** Null when the recipe does not say how many it serves. */

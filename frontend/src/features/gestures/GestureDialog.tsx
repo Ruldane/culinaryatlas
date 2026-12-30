@@ -1,6 +1,7 @@
 import { useEffect, useId, useRef } from 'react';
 import { createPortal } from 'react-dom';
 
+import { Button } from '@/components/ui/Button';
 import { language, t } from '@/i18n';
 import type { Gesture } from '@/lib/api';
 
@@ -47,9 +48,7 @@ export function GestureDialog({ gesture, onClose }: GestureDialogProps) {
     >
       <div>
         <GestureLesson gesture={gesture} titleId={id} />
-        <button type="button" onClick={onClose}>
-          {t('gesture.close')}
-        </button>
+        <Button onClick={onClose}>{t('gesture.close')}</Button>
       </div>
     </dialog>,
     document.body,

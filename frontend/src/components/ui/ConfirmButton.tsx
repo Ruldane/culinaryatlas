@@ -2,6 +2,7 @@ import { useState } from 'react';
 
 import { t } from '@/i18n';
 
+import { Button } from './Button';
 import styles from './ConfirmButton.module.css';
 import { focusOnShow } from './focus';
 
@@ -18,34 +19,30 @@ export function ConfirmButton({ label, question, confirmLabel, onConfirm }: Conf
   const [asking, setAsking] = useState(false);
   if (!asking) {
     return (
-      <button
-        type="button"
-        className="quiet"
+      <Button
+        variant="secondary"
         onClick={() => {
           setAsking(true);
         }}
       >
         {label}
-      </button>
+      </Button>
     );
   }
   return (
     <div className={styles.question} role="group" aria-label={question}>
       <p>{question}</p>
-      <button type="button" onClick={onConfirm}>
-        {confirmLabel}
-      </button>
+      <Button onClick={onConfirm}>{confirmLabel}</Button>
       {/* The safe answer has the focus. */}
-      <button
-        type="button"
-        className="quiet"
+      <Button
+        variant="secondary"
         ref={focusOnShow}
         onClick={() => {
           setAsking(false);
         }}
       >
         {t('confirm.keep')}
-      </button>
+      </Button>
     </div>
   );
 }

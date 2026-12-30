@@ -1,0 +1,23 @@
+@layer ui {
+  .tag {
+    display: inline-block;
+    padding: 0.1em 0.65em;
+    border-radius: var(--radius-pill);
+    font-size: var(--text-small);
+    font-weight: 600;
+    line-height: 1.5;
+  }
+
+  .quiet {
+    background: var(--color-tint);
+  }
+
+  .waiting {
+    background: var(--color-warm);
+  }
+
+  .done {
+    background: var(--color-ink);
+    color: var(--color-background);
+  }
+}

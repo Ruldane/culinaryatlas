@@ -4,18 +4,19 @@ import { Link } from 'react-router';
 
 import { Field } from '@/components/forms/Field';
 import { Form } from '@/components/forms/Form';
-import { FormPage } from '@/components/forms/FormPage';
 import { describeProblem } from '@/components/forms/problems';
+import { Button } from '@/components/ui/Button';
+import { Panel } from '@/components/ui/Panel';
 import { RequireUser } from '@/features/accounts/RequireUser';
-import { HowItWorks } from '@/features/help/HowItWorks';
 import { usePreferences } from '@/features/household/usePreferences';
+import { ToolPage } from '@/features/kitchen/ToolPage';
 import { SLOT_CHOICES } from '@/features/planning/slots';
 import { useRefreshPlanning } from '@/features/planning/usePlanning';
 import { type PickedRecipe, RecipePicker } from '@/features/recipes/RecipePicker';
 import { usePickedRecipe } from '@/features/recipes/usePickedRecipe';
 import { t } from '@/i18n';
 import { type BatchPlan, dataOf, keepBatch, type NewBatch, previewBatch } from '@/lib/api';
-import { today, weekOf } from '@/lib/days';
+import { today, weekOf } from '@/i18n/days';
 
 import styles from './batch.module.css';
 import { BatchWeek } from './BatchWeek';
@@ -60,90 +61,96 @@ function Batch() {
   }
   if (!preferences) return null;
   return (
-    <FormPage title={t('batch.title')} text={t('batch.text')} help={<HowItWorks tool="batch" />}>
-      <div className={styles.page}>
-        <Form
-          submitLabel={t('batch.show')}
-          onSubmit={async (values) => {
-            if (slugs.length === 0) return;
-            keep.reset();
-            await show.mutateAsync({
-              slugs,
-              cooked_on: values.day ?? '',
-              slot: values.slot as NewBatch['slot'],
-              people: Number(values.people),
-              meals: Number(values.meals),
-            });
-          }}
-        >
-          {PLACES.slice(0, slugs.length + 1).map((label, index) => (
-            <RecipePicker
-              key={label}
-              label={label}
-              chosen={chosen[index] ?? null}
-              onChoose={(recipe) => {
-                pick(index, recipe);
-              }}
+    <ToolPage tool="batch" title={t('batch.title')} text={t('batch.text')}>
+      <Panel>
+        <div className={styles.page}>
+          <Form
+            submitLabel={t('batch.show')}
+            onSubmit={async (values) => {
+              if (slugs.length === 0) return;
+              keep.reset();
+              await show.mutateAsync({
+                slugs,
+                cooked_on: values.day ?? '',
+                slot: values.slot as NewBatch['slot'],
+                people: Number(values.people),
+                meals: Number(values.meals),
+              });
+            }}
+          >
+            {PLACES.slice(0, slugs.length + 1).map((label, index) => (
+              <RecipePicker
+                key={label}
+                label={label}
+                chosen={chosen[index] ?? null}
+                onChoose={(recipe) => {
+                  pick(index, recipe);
+                }}
+              />
+            ))}
+            {slugs.length === 0 && <p>{t('batch.pick')}</p>}
+            <Field
+              name="day"
+              type="date"
+              label={t('batch.day')}
+              defaultValue={weekOf(today())[6]}
+              min={today()}
+              required
             />
-          ))}
-          {slugs.length === 0 && <p>{t('batch.pick')}</p>}
-          <Field
-            name="day"
-            type="date"
-            label={t('batch.day')}
-            defaultValue={weekOf(today())[6]}
-            min={today()}
-            required
-          />
-          <Field name="slot" label={t('plan.slot')} choices={SLOT_CHOICES} defaultValue="dinner" />
-          <Field name="meals" label={t('batch.meals')} choices={MEALS} defaultValue="4" />
-          <Field
-            name="people"
-            type="number"
-            label={t('batch.people')}
-            min={1}
-            max={12}
-            defaultValue={Math.min(preferences.household_size ?? 2, 12)}
-            required
-          />
-        </Form>
-        {shown && (
-          <BatchWeek
-            plan={shown.plan}
-            cookedOn={shown.wanted.cooked_on}
-            onMove={
-              keep.isSuccess
-                ? undefined
-                : (days) => {
-                    show.mutate({ ...shown.wanted, days });
-                  }
-            }
-          />
-        )}
-        {shown && show.error && <p role="alert">{describeProblem(show.error)}</p>}
-        {shown && !keep.isSuccess && (
-          <div>
-            <button
-              type="button"
-              aria-disabled={keep.isPending || show.isPending}
-              onClick={() => {
-                if (!keep.isPending && !show.isPending) keep.mutate(shown.wanted);
-              }}
-            >
-              {t('batch.keep')}
-            </button>
-          </div>
-        )}
-        {keep.error && <p role="alert">{describeProblem(keep.error)}</p>}
-        <p role="status">
-          {shown && keep.isSuccess && (
-            <>
-              {t('batch.kept')}{' '}
-              <Link to={`/plan?week=${shown.wanted.cooked_on}`}>{t('plan.recipe.see')}</Link>
-            </>
+            <Field
+              name="slot"
+              label={t('plan.slot')}
+              choices={SLOT_CHOICES}
+              defaultValue="dinner"
+            />
+            <Field name="meals" label={t('batch.meals')} choices={MEALS} defaultValue="4" />
+            <Field
+              name="people"
+              type="number"
+              label={t('batch.people')}
+              min={1}
+              max={12}
+              defaultValue={Math.min(preferences.household_size ?? 2, 12)}
+              required
+            />
+          </Form>
+          {shown && (
+            <BatchWeek
+              plan={shown.plan}
+              cookedOn={shown.wanted.cooked_on}
+              onMove={
+                keep.isSuccess
+                  ? undefined
+                  : (days) => {
+                      show.mutate({ ...shown.wanted, days });
+                    }
+              }
+            />
           )}
-        </p>
-      </div>
-    </FormPage>
+          {shown && show.error && <p role="alert">{describeProblem(show.error)}</p>}
+          {shown && !keep.isSuccess && (
+            <div>
+              <Button
+                aria-disabled={keep.isPending || show.isPending}
+                onClick={() => {
+                  if (!keep.isPending && !show.isPending) keep.mutate(shown.wanted);
+                }}
+              >
+                {t('batch.keep')}
+              </Button>
+            </div>
+          )}
+          {keep.error && <p role="alert">{describeProblem(keep.error)}</p>}
+          <p role="status">
+            {shown && keep.isSuccess && (
+              <>
+                {t('batch.kept')}{' '}
+                <Link to={`/plan?week=${shown.wanted.cooked_on}`}>{t('plan.recipe.see')}</Link>
+              </>
+            )}
+          </p>
+        </div>
+      </Panel>
+    </ToolPage>
   );
 }

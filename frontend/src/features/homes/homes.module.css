@@ -98,13 +98,9 @@
   transform: scale(1.06);
 }
 
-.dishes [aria-pressed='true'] {
-  background: var(--color-ink);
-  color: var(--color-surface);
-}
-
 .winner {
   font-family: var(--font-display);
+  font-weight: var(--weight-display);
   font-size: var(--text-title);
   text-align: center;
   overflow-wrap: anywhere;

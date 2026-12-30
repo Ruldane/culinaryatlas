@@ -1,5 +1,6 @@
 import { useEffect, useState } from 'react';
 
+import { Button } from '@/components/ui/Button';
 import { ConfirmButton } from '@/components/ui/ConfirmButton';
 import { type Language, t } from '@/i18n';
 
@@ -35,24 +36,23 @@ export function VoiceControls({ text, lang, onMove }: VoiceControlsProps) {
   return (
     <div className={styles.voice}>
       {canSpeak() ? (
-        <button
-          type="button"
-          className="quiet"
+        <Button
+          variant="secondary"
           aria-pressed={aloud}
           onClick={() => {
             setAloud(!aloud);
           }}
         >
           {t('voice.read')}
-        </button>
+        </Button>
       ) : (
         <p>{t('voice.read.none')}</p>
       )}
       {!listening.supported && <p>{t('voice.listen.none')}</p>}
       {listening.supported && listening.on && (
-        <button type="button" className="quiet" onClick={listening.stop}>
+        <Button variant="secondary" onClick={listening.stop}>
           {t('voice.listen.stop')}
-        </button>
+        </Button>
       )}
       {listening.supported && !listening.on && (
         <ConfirmButton

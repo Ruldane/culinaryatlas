@@ -1,7 +1,7 @@
 import { useQuery } from '@tanstack/react-query';
 
 import { dataOf, listReminders } from '@/lib/api';
-import { today } from '@/lib/days';
+import { today } from '@/i18n/days';
 
 /** They come from the plan and the freezer, so they follow every change of the planning. */
 export function useReminders(wanted = true) {

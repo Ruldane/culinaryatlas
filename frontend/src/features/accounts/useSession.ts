@@ -1,6 +1,6 @@
 import { queryOptions, useMutation, useQuery, useQueryClient } from '@tanstack/react-query';
 
-import { dropTicks } from '@/features/pocket/ticks';
+import { dropTicks } from '@/lib/ticks';
 import { dataOf, getSession, type SessionState, setCsrfToken, signIn, signOut } from '@/lib/api';
 import { forgetKept } from '@/lib/pocket';
 

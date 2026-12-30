@@ -1,6 +1,7 @@
 import { Link } from 'react-router';
 
 import { describeProblem } from '@/components/forms/problems';
+import { Button } from '@/components/ui/Button';
 import { Contains } from '@/features/recipes/Contains';
 import { IngredientList } from '@/features/recipes/IngredientList';
 import { Credits, OriginLabel } from '@/features/recipes/Provenance';
@@ -51,15 +52,14 @@ export function WrittenRecipe({ run, recipe, changes }: WrittenRecipeProps) {
           {t('assistant.saved')} <Link to={`/studio/${savedId}`}>{t('assistant.open')}</Link>
         </p>
       ) : (
-        <button
-          type="button"
+        <Button
           aria-disabled={save.isPending}
           onClick={() => {
             if (!save.isPending) save.mutate(run);
           }}
         >
           {t('assistant.save')}
-        </button>
+        </Button>
       )}
       {save.error && <p role="alert">{describeProblem(save.error)}</p>}
       <Credits recipe={recipe} />

@@ -1,22 +1,7 @@
 .page {
   display: grid;
+  grid-template-columns: minmax(0, 1fr);
   gap: var(--space-6);
-  padding: var(--space-5) var(--page-gutter) var(--space-7);
-}
-
-.page > * {
-  min-inline-size: 0;
-}
-
-.page h1 {
-  margin: 0;
-  font-size: var(--text-title);
-  overflow-wrap: anywhere;
-}
-
-.page section > h2 {
-  margin-block: 0 var(--space-3);
-  font-size: var(--text-lead);
 }
 
 .page p {
@@ -37,6 +22,7 @@
 .label .fields {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(min(100%, 9rem), 1fr));
+  align-items: end;
   gap: var(--space-3);
 }
 
@@ -134,7 +120,7 @@
   display: grid;
   gap: var(--space-2) var(--space-5);
   padding-block: var(--space-4);
-  border-block-end: 2px solid var(--color-ink);
+  border-block-end: 1px solid var(--color-border);
 }
 
 .days h2 {
@@ -181,7 +167,7 @@
 .consent {
   max-inline-size: 44rem;
   padding: var(--space-4);
-  border: 2px solid var(--color-ink);
+  border: 1px solid var(--color-border);
   border-radius: var(--radius-control);
   background: var(--color-surface);
 }

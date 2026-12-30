@@ -1,3 +1,4 @@
+import { Button } from '@/components/ui/Button';
 import { chooseLanguage, language, LANGUAGES, t } from '@/i18n';
 
 import styles from './LanguageChoice.module.css';
@@ -7,9 +8,10 @@ export function LanguageChoice() {
   return (
     <div className={styles.choice} role="group" aria-label={t('language.label')}>
       {LANGUAGES.map(([code, name]) => (
-        <button
+        <Button
+          variant="plain"
           key={code}
-          type="button"
+
           lang={code}
           aria-pressed={code === language}
           onClick={() => {
@@ -17,7 +19,7 @@ export function LanguageChoice() {
           }}
         >
           {name}
-        </button>
+        </Button>
       ))}
     </div>
   );

@@ -2,11 +2,12 @@ import { useMutation, useQuery } from '@tanstack/react-query';
 import { useState } from 'react';
 import { Link } from 'react-router';
 
-import { FormPage } from '@/components/forms/FormPage';
 import { describeProblem } from '@/components/forms/problems';
+import { Button } from '@/components/ui/Button';
+import { Panel } from '@/components/ui/Panel';
 import { Waiting } from '@/components/ui/Waiting';
 import { RequireUser } from '@/features/accounts/RequireUser';
-import { HowItWorks } from '@/features/help/HowItWorks';
+import { ToolPage } from '@/features/kitchen/ToolPage';
 import { describeReason, isRead, PhotoInput } from '@/features/planning/PhotoInput';
 import { usePantry } from '@/features/planning/usePlanning';
 import { ReceiptForm } from '@/features/receipts/ReceiptForm';
@@ -21,24 +22,26 @@ function Loaded() {
   const { data: pantry, error } = usePantry();
   const [kept, setKept] = useState<PutAway>();
   return (
-    <FormPage
+    <ToolPage
+      tool="receipt"
       title={t('receipt.title')}
       text={t('receipt.text')}
-      help={<HowItWorks tool="receipt" />}
       aside={<Link to="/pantry">{t('pantry.title')}</Link>}
     >
-      {error && <p role="alert">{describeProblem(error)}</p>}
-      {!pantry && !error && <Waiting />}
-      {kept && (
-        <Kept
-          kept={kept}
-          onAgain={() => {
-            setKept(undefined);
-          }}
-        />
-      )}
-      {pantry && !kept && <Reader reads={pantry.reads_photos} onKept={setKept} />}
-    </FormPage>
+      <Panel>
+        {error && <p role="alert">{describeProblem(error)}</p>}
+        {!pantry && !error && <Waiting />}
+        {kept && (
+          <Kept
+            kept={kept}
+            onAgain={() => {
+              setKept(undefined);
+            }}
+          />
+        )}
+        {pantry && !kept && <Reader reads={pantry.reads_photos} onKept={setKept} />}
+      </Panel>
+    </ToolPage>
   );
 }
 
@@ -51,9 +54,9 @@ function Kept({ kept: { added, priced }, onAgain }: { kept: PutAway; onAgain: ()
           ? t('receipt.priced', { names: joinNames(priced) })
           : t('receipt.noPrice')}
       </p>
-      <button type="button" className="quiet" onClick={onAgain}>
+      <Button variant="secondary" onClick={onAgain}>
         {t('receipt.again')}
-      </button>
+      </Button>
     </div>
   );
 }
@@ -116,15 +119,14 @@ function Reader({ reads, onKept }: ReaderProps) {
       )}
       {!reading && photo?.status !== 'succeeded' && (
         <div>
-          <button
-            type="button"
-            className="quiet"
+          <Button
+            variant="secondary"
             onClick={() => {
               setByHand(true);
             }}
           >
             {t('receipt.byHand')}
-          </button>
+          </Button>
         </div>
       )}
     </>

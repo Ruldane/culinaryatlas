@@ -1,4 +1,5 @@
 import { Field } from '@/components/forms/Field';
+import { Button } from '@/components/ui/Button';
 import { t } from '@/i18n';
 
 import styles from './SearchForm.module.css';
@@ -27,7 +28,7 @@ export function SearchForm({ words, onSearch }: SearchFormProps) {
           defaultValue={words}
           maxLength={100}
         />
-        <button type="submit">{t('search.submit')}</button>
+        <Button type="submit">{t('search.submit')}</Button>
       </form>
     </search>
   );

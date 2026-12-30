@@ -2,6 +2,7 @@ import { Link, useNavigate, useParams } from 'react-router';
 
 import { describeProblem } from '@/components/forms/problems';
 import { LinkToSend } from '@/components/links/LinkToSend';
+import { Button } from '@/components/ui/Button';
 import { ConfirmButton } from '@/components/ui/ConfirmButton';
 import { Notice } from '@/components/ui/Notice';
 import { PageTitle } from '@/components/ui/PageTitle';
@@ -36,15 +37,14 @@ function Host({ id }: { id: string }) {
       <DinnerRoom room={room.data} receivedAt={room.dataUpdatedAt} onProgress={note.mutate}>
         {problem && <p role="alert">{describeProblem(problem)}</p>}
         <section className={styles.host} aria-label={t('dinners.host')}>
-          <button
-            type="button"
-            className="quiet"
+          <Button
+            variant="secondary"
             onClick={() => {
               move.mutate(10);
             }}
           >
             {t('dinners.later')}
-          </button>
+          </Button>
           {renew.data ? (
             <LinkToSend
               text={t('dinners.link', { recipe: room.data.recipe.title })}

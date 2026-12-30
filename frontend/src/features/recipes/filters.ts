@@ -1,7 +1,7 @@
 import { t } from '@/i18n';
 import type { ListRecipesData } from '@/lib/api';
 
-import { formatMinutes } from './quantity';
+import { formatMinutes } from '@/i18n/quantity';
 
 type Query = NonNullable<ListRecipesData['query']>;
 type Difficulty = NonNullable<Query['difficulty']>;

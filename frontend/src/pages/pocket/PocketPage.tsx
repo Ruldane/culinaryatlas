@@ -1,15 +1,16 @@
 import { useMutation, useQuery, useQueryClient } from '@tanstack/react-query';
 import { Link } from 'react-router';
 
-import { FormPage } from '@/components/forms/FormPage';
 import { describeProblem } from '@/components/forms/problems';
+import { Button } from '@/components/ui/Button';
 import { ConfirmButton } from '@/components/ui/ConfirmButton';
+import { Panel } from '@/components/ui/Panel';
 import { RequireUser } from '@/features/accounts/RequireUser';
-import { HowItWorks } from '@/features/help/HowItWorks';
+import { ToolPage } from '@/features/kitchen/ToolPage';
 import { useInstall } from '@/features/pocket/useInstall';
 import { t } from '@/i18n';
 import { dataOf, getMealPlan, getRecipe, getShoppingList, listShoppingLists } from '@/lib/api';
-import { addDays, today } from '@/lib/days';
+import { addDays, today } from '@/i18n/days';
 import { canKeep, forgetKept, listKept } from '@/lib/pocket';
 
 import styles from './pocket.module.css';
@@ -20,15 +21,17 @@ export function PocketPage() {
 
 function Pocket() {
   return (
-    <FormPage
+    <ToolPage
+      tool="pocket"
       title={t('pocket.title')}
       text={t('pocket.text')}
-      help={<HowItWorks tool="pocket" />}
       aside={<Link to="/shopping">{t('shopping.title')}</Link>}
     >
-      <Install />
-      {canKeep() ? <Kept /> : <p>{t('pocket.cannot')}</p>}
-    </FormPage>
+      <Panel>
+        <Install />
+        {canKeep() ? <Kept /> : <p>{t('pocket.cannot')}</p>}
+      </Panel>
+    </ToolPage>
   );
 }
 
@@ -38,9 +41,7 @@ function Install() {
     <section className={styles.part} aria-labelledby="install-title">
       <h2 id="install-title">{t('pocket.install')}</h2>
       {install ? (
-        <button type="button" onClick={() => void install()}>
-          {t('pocket.install.now')}
-        </button>
+        <Button onClick={() => void install()}>{t('pocket.install.now')}</Button>
       ) : (
         <ul>
           <li>{t('pocket.install.iphone')}</li>
@@ -76,15 +77,14 @@ function Kept() {
       <h2 id="kept-title">{t('pocket.kept')}</h2>
       <p>{t('pocket.kept.text')}</p>
       <div>
-        <button
-          type="button"
+        <Button
           aria-disabled={week.isPending}
           onClick={() => {
             if (!week.isPending) week.mutate();
           }}
         >
           {t('pocket.week')}
-        </button>
+        </Button>
       </div>
       {week.data !== undefined && (
         <p role="status">{t('pocket.week.done', { count: week.data })}</p>

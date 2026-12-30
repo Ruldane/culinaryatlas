@@ -1,14 +1,13 @@
 import { Link } from 'react-router';
 
 import { describeProblem } from '@/components/forms/problems';
-import { PageTitle } from '@/components/ui/PageTitle';
 import { Waiting } from '@/components/ui/Waiting';
 import { RequireUser } from '@/features/accounts/RequireUser';
 import { useNextBuys } from '@/features/ideas/useIdeas';
+import { ToolPage } from '@/features/kitchen/ToolPage';
 import { FoodPicture } from '@/features/pictures/FoodPicture';
 import { pictureOf } from '@/features/pictures/pictureOf';
 import { EmptyPlate } from '@/features/pictures/EmptyPlate';
-import { HowItWorks } from '@/features/help/HowItWorks';
 import { countRecipes, t } from '@/i18n';
 import type { NextBuy } from '@/lib/api';
 
@@ -21,15 +20,15 @@ export function NextBuysPage() {
 function NextBuys() {
   const { data, error } = useNextBuys();
   return (
-    <div className={styles.page}>
-      <PageTitle>{t('nextBuys.title')}</PageTitle>
-      <header>
-        <h1>{t('nextBuys.title')}</h1>
-        <HowItWorks tool="nextBuys" />
-        {data && data.items.length > 0 && (
-          <p>{t('nextBuys.text', { ready: countRecipes(data.ready) })}</p>
-        )}
-      </header>
+    <ToolPage
+      tool="nextBuys"
+      title={t('nextBuys.title')}
+      actions={
+        data &&
+        data.items.length > 0 && <p>{t('nextBuys.text', { ready: countRecipes(data.ready) })}</p>
+      }
+      className={styles.page}
+    >
       {error && <p role="alert">{describeProblem(error)}</p>}
       {!data && !error && <Waiting />}
       {data?.items.length === 0 && (
@@ -46,7 +45,7 @@ function NextBuys() {
           ))}
         </ul>
       )}
-    </div>
+    </ToolPage>
   );
 }
 

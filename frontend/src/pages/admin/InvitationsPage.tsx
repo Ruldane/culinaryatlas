@@ -2,6 +2,7 @@ import { useMutation, useQuery, useQueryClient } from '@tanstack/react-query';
 
 import { FormPage } from '@/components/forms/FormPage';
 import { describeProblem } from '@/components/forms/problems';
+import { Button } from '@/components/ui/Button';
 import { ShownOnce } from '@/components/ui/ShownOnce';
 import { RequireUser } from '@/features/accounts/RequireUser';
 import { formatDate, t } from '@/i18n';
@@ -35,15 +36,14 @@ function Invitations() {
     <FormPage
       title={t('invitations.title')}
       text={t('invitations.text')}
-      aside={
-        <button
-          type="button"
+      actions={
+        <Button
           onClick={() => {
             create.mutate();
           }}
         >
           {t('invitations.create')}
-        </button>
+        </Button>
       }
     >
       {problem && <p role="alert">{describeProblem(problem)}</p>}

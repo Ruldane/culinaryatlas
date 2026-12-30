@@ -1,6 +1,7 @@
 import { Link } from 'react-router';
 
 import { describeProblem } from '@/components/forms/problems';
+import { Button } from '@/components/ui/Button';
 import { ConfirmButton } from '@/components/ui/ConfirmButton';
 import { t } from '@/i18n';
 import type { Cook } from '@/lib/api';
@@ -20,28 +21,26 @@ export function CookActions({ cook }: { cook: Cook }) {
       {blocked ? (
         <>
           <p>{t('cook.blocked')}</p>
-          <button
-            type="button"
-            className="quiet"
+          <Button
+            variant="secondary"
             onClick={() => {
               change.mutate('unblock');
             }}
           >
             {t('cook.unblock')}
-          </button>
+          </Button>
         </>
       ) : (
         <>
-          <button
-            type="button"
-            className={following ? 'quiet' : undefined}
+          <Button
+            variant={following ? 'secondary' : 'primary'}
             aria-pressed={following}
             onClick={() => {
               if (!change.isPending) change.mutate(following ? 'unfollow' : 'follow');
             }}
           >
             {t(following ? 'cook.following' : 'cook.follow')}
-          </button>
+          </Button>
           {relation.may_write && <Link to={`/messages/${cook.handle}`}>{t('cook.write')}</Link>}
           <ConfirmButton
             label={t('cook.block')}

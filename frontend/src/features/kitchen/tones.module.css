@@ -1,0 +1,28 @@
+/* A place keeps its color from its door to its pages. Ink is readable on each of them. */
+.plan {
+  --tone: var(--paint-sprout);
+}
+
+.shop {
+  --tone: var(--paint-lemon);
+}
+
+.cook {
+  --tone: var(--paint-rose);
+}
+
+.book {
+  --tone: var(--paint-sea);
+}
+
+.people {
+  --tone: var(--paint-toast);
+}
+
+.wonders {
+  --tone: var(--color-warm);
+}
+
+.office {
+  --tone: var(--color-border);
+}

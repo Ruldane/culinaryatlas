@@ -3,15 +3,15 @@ import { Link } from 'react-router';
 
 import { Form } from '@/components/forms/Form';
 import { describeProblem } from '@/components/forms/problems';
+import { Button } from '@/components/ui/Button';
 import { ConfirmButton } from '@/components/ui/ConfirmButton';
-import { PageTitle } from '@/components/ui/PageTitle';
 import { Waiting } from '@/components/ui/Waiting';
 import { RequireUser } from '@/features/accounts/RequireUser';
 import { MealFields, readMeal } from '@/features/journal/MealFields';
 import { useChangeMeal, useDeleteMeal, useJournal } from '@/features/journal/useJournal';
+import { ToolPage } from '@/features/kitchen/ToolPage';
 import { RecipePlate } from '@/features/recipes/RecipePlate';
 import { EmptyPlate } from '@/features/pictures/EmptyPlate';
-import { HowItWorks } from '@/features/help/HowItWorks';
 import { formatDate, t } from '@/i18n';
 import type { JournalEntry } from '@/lib/api';
 
@@ -25,13 +25,12 @@ function Journal() {
   const { data, error, hasNextPage, isFetchingNextPage, fetchNextPage } = useJournal();
   const meals = data?.pages.flatMap((page) => page.items);
   return (
-    <div className={styles.page}>
-      <PageTitle>{t('journal.title')}</PageTitle>
-      <header>
-        <h1>{t('journal.title')}</h1>
-        <HowItWorks tool="journal" />
-        <Link to="/passport">{t('journal.done.passport')}</Link>
-      </header>
+    <ToolPage
+      tool="journal"
+      title={t('journal.title')}
+      actions={<Link to="/passport">{t('journal.done.passport')}</Link>}
+      className={styles.page}
+    >
       {error && <p role="alert">{describeProblem(error)}</p>}
       {!meals && !error && <Waiting />}
       {meals?.length === 0 && (
@@ -50,18 +49,17 @@ function Journal() {
       )}
       {hasNextPage && (
         <p>
-          <button
-            type="button"
+          <Button
             aria-disabled={isFetchingNextPage}
             onClick={() => {
               if (!isFetchingNextPage) void fetchNextPage();
             }}
           >
             {t('journal.more')}
-          </button>
+          </Button>
         </p>
       )}
-    </div>
+    </ToolPage>
   );
 }
 
@@ -102,15 +100,14 @@ function Meal({ meal }: { meal: JournalEntry }) {
         )}
         <div className={styles.tools}>
           {!changing && (
-            <button
-              type="button"
-              className="quiet"
+            <Button
+              variant="secondary"
               onClick={() => {
                 setChanging(true);
               }}
             >
               {t('journal.change')}
-            </button>
+            </Button>
           )}
           <ConfirmButton
             label={t('journal.delete')}

@@ -1,6 +1,7 @@
 import { useFieldArray, useFormContext } from 'react-hook-form';
 
 import { Field } from '@/components/forms/Field';
+import { Button } from '@/components/ui/Button';
 import { useCountries } from '@/features/atlas/useAtlas';
 import { t } from '@/i18n';
 
@@ -32,15 +33,14 @@ export function PlaceFields() {
         {countries.fields.map((field, index) => (
           <li key={field.id}>
             {names.get(field.code) ?? field.code}
-            <button
-              type="button"
+            <Button
               aria-label={t('row.remove', { name: names.get(field.code) ?? field.code })}
               onClick={() => {
                 countries.remove(index);
               }}
             >
               ×
-            </button>
+            </Button>
           </li>
         ))}
       </ul>
@@ -60,29 +60,27 @@ export function PlaceFields() {
           <li key={field.id}>
             <Field label={t('term.kind')} choices={KINDS} {...register(`terms.${index}.kind`)} />
             <Field label={t('term.name')} maxLength={80} {...register(`terms.${index}.name`)} />
-            <button
-              type="button"
-              className="quiet"
+            <Button
+              variant="secondary"
               aria-label={t('row.remove', { name: t('term.title', { number: index + 1 }) })}
               onClick={() => {
                 terms.remove(index);
               }}
             >
               ×
-            </button>
+            </Button>
           </li>
         ))}
       </ul>
       {terms.fields.length < 10 && (
-        <button
-          type="button"
-          className="quiet"
+        <Button
+          variant="secondary"
           onClick={() => {
             terms.append({ kind: 'specialty', name: '', country: null });
           }}
         >
           {t('term.add')}
-        </button>
+        </Button>
       )}
     </section>
   );

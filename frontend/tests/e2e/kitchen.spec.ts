@@ -7,7 +7,7 @@ import { invite, join, newHandle } from './people';
 /** Pages that only hold doors: they have no help. */
 const DOORS = ['/', '/wonders', '/kitchen'];
 
-test('the kitchen becomes a list, and a tool explains itself', async ({ page }) => {
+test('the kitchen becomes a list, and a tool explains itself', async ({ page, isMobile }) => {
   await join(page, invite(), newHandle('kim'));
   await page.goto('/kitchen');
   await page.getByRole('button', { name: 'List', exact: true }).click();
@@ -19,17 +19,20 @@ test('the kitchen becomes a list, and a tool explains itself', async ({ page }) 
   expect((await new AxeBuilder({ page }).analyze()).violations).toEqual([]);
 
   await page
-    .getByRole('region', { name: 'At home' })
+    .getByRole('region', { name: 'Plan the week' })
     .getByRole('link', { name: 'Nothing wasted' })
     .click();
   const help = page.getByRole('button', { name: 'How it works', exact: true });
-  await help.focus();
-  await page.keyboard.press('Enter');
   const result = page.getByText(/Nothing enters your week before you say yes/);
+  // A wide screen explains the tool at once. A phone shows the tool, and explains when asked.
+  if (isMobile) await help.click();
   await expect(result).toBeVisible();
   expect((await new AxeBuilder({ page }).analyze()).violations).toEqual([]);
   await page.keyboard.press('Escape');
   await expect(result).toBeHidden();
+  await help.focus();
+  await page.keyboard.press('Enter');
+  await expect(result).toBeVisible();
 });
 
 test('the kitchen and its help fit a phone', async ({ page }) => {
@@ -52,7 +55,7 @@ test('the kitchen and its help fit a phone', async ({ page }) => {
   }
 });
 
-test('the menu leads anyone to the ten wonders', async ({ page }) => {
+test('the menu leads anyone to the ten wonders', async ({ page, isMobile }) => {
   await page.goto('/');
   await page
     .getByRole('navigation', { name: 'Main' })
@@ -79,6 +82,7 @@ test('the menu leads anyone to the ten wonders', async ({ page }) => {
   // The page of a wonder explains itself until the person has understood.
   await wonders.getByRole('link', { name: 'The weather on the plate' }).click();
   await expect(page.getByRole('radio', { name: 'Snow' })).toBeVisible();
+  if (isMobile) await page.getByRole('button', { name: 'How it works', exact: true }).click();
   await expect(page.getByText(/^It finds the countries where this month/)).toBeVisible();
   expect((await new AxeBuilder({ page }).analyze()).violations).toEqual([]);
   await page.screenshot({ path: `test-results/wonders-first-${test.info().project.name}.png` });

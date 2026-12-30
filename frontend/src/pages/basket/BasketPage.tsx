@@ -5,15 +5,15 @@ import { Link, useNavigate } from 'react-router';
 import { Field } from '@/components/forms/Field';
 import { Form } from '@/components/forms/Form';
 import { describeProblem } from '@/components/forms/problems';
+import { Button, ButtonLink } from '@/components/ui/Button';
 import { ConfirmButton } from '@/components/ui/ConfirmButton';
-import { PageTitle } from '@/components/ui/PageTitle';
 import { Waiting } from '@/components/ui/Waiting';
 import { useCurrentUser } from '@/features/accounts/useSession';
 import { type BasketItem, emptyBasket, takeOut, useBasket } from '@/features/basket/basket';
 import { BasketAisles } from '@/features/basket/BasketAisles';
 import { ServingsStepper } from '@/features/basket/ServingsStepper';
 import { downloadBasket, toOrder, useBasketLines } from '@/features/basket/useBasketLines';
-import { HowItWorks } from '@/features/help/HowItWorks';
+import { ToolPage } from '@/features/kitchen/ToolPage';
 import { useRefreshPlanning } from '@/features/planning/usePlanning';
 import { EmptyPlate } from '@/features/pictures/EmptyPlate';
 import { PriceNote } from '@/features/shops/PriceNote';
@@ -21,7 +21,7 @@ import { ShopBill } from '@/features/shops/ShopBill';
 import { useEstimate, useShops } from '@/features/shops/useShops';
 import { joinNames, t } from '@/i18n';
 import { type Basket, dataOf, keepBasket } from '@/lib/api';
-import { formatDay, today } from '@/lib/days';
+import { formatDay, today } from '@/i18n/days';
 
 import styles from './BasketPage.module.css';
 
@@ -29,12 +29,9 @@ import styles from './BasketPage.module.css';
 export function BasketPage() {
   const items = useBasket();
   return (
-    <div className={styles.page}>
-      <PageTitle>{t('basket.title')}</PageTitle>
-      <h1>{t('basket.title')}</h1>
-      <HowItWorks tool="basket" />
+    <ToolPage tool="basket" title={t('basket.title')} className={styles.page}>
       {items.length > 0 ? <Filled items={items} /> : <Empty />}
-    </div>
+    </ToolPage>
   );
 }
 
@@ -43,9 +40,7 @@ function Empty() {
     <EmptyPlate foods={['tomato', 'carrot', 'bread', 'lemon', 'cheese']}>
       <p>{t('basket.empty')}</p>
       <p>
-        <Link className="button" to="/recipes">
-          {t('basket.find')}
-        </Link>
+        <ButtonLink to="/recipes">{t('basket.find')}</ButtonLink>
       </p>
     </EmptyPlate>
   );
@@ -74,16 +69,15 @@ function Filled({ items }: { items: readonly BasketItem[] }) {
               <ServingsStepper
                 item={{ ...item, servings: item.servings ?? written.get(item.slug) ?? null }}
               />
-              <button
-                type="button"
-                className="quiet"
+              <Button
+                variant="secondary"
                 aria-label={t('basket.remove.label', { title: item.title })}
                 onClick={() => {
                   takeOut(item.slug);
                 }}
               >
                 {t('basket.remove')}
-              </button>
+              </Button>
             </li>
           ))}
         </ul>
@@ -156,15 +150,14 @@ function Take({ order, shopId, signedIn }: TakeProps) {
   const print = useMutation({ mutationFn: () => downloadBasket(order, shopId) });
   return (
     <div className={styles.take}>
-      <button
-        type="button"
+      <Button
         aria-disabled={print.isPending}
         onClick={() => {
           if (!print.isPending) print.mutate();
         }}
       >
         {t('basket.pdf')}
-      </button>
+      </Button>
       <p role="status">{print.isSuccess && t('basket.pdf.done')}</p>
       {print.error && <p role="alert">{describeProblem(print.error)}</p>}
       {signedIn ? (

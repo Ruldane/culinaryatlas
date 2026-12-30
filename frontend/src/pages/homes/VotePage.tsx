@@ -1,22 +1,21 @@
 import { useState } from 'react';
-import { Link } from 'react-router';
 
 import { Field } from '@/components/forms/Field';
 import { Form } from '@/components/forms/Form';
-import { FormPage } from '@/components/forms/FormPage';
 import { describeProblem } from '@/components/forms/problems';
-import { Notice } from '@/components/ui/Notice';
+import { ButtonLink } from '@/components/ui/Button';
+import { Panel } from '@/components/ui/Panel';
 import { Waiting } from '@/components/ui/Waiting';
 import { RequireUser } from '@/features/accounts/RequireUser';
-import { HowItWorks } from '@/features/help/HowItWorks';
 import styles from '@/features/homes/homes.module.css';
 import { useChangeVotes, useVotes } from '@/features/homes/useHome';
 import { VoteCard } from '@/features/homes/VoteCard';
+import { ToolPage } from '@/features/kitchen/ToolPage';
 import { type PickedRecipe, RecipePicker } from '@/features/recipes/RecipePicker';
 import { usePickedRecipe } from '@/features/recipes/usePickedRecipe';
 import { t } from '@/i18n';
 import { ApiFailure } from '@/lib/api';
-import { addDays, today } from '@/lib/days';
+import { addDays, today } from '@/i18n/days';
 
 export function VotePage() {
   return <RequireUser>{() => <Loaded />}</RequireUser>;
@@ -26,28 +25,31 @@ function Loaded() {
   const { data: votes, error } = useVotes();
   if (error instanceof ApiFailure && error.code === 'no_home') {
     return (
-      <Notice title={t('vote.title')} text={t('vote.alone')}>
-        <HowItWorks tool="vote" />
-        <Link to="/our-home">{t('vote.home')}</Link>
-      </Notice>
+      <ToolPage tool="vote" title={t('vote.title')} text={t('vote.alone')}>
+        <p>
+          <ButtonLink to="/our-home">{t('vote.home')}</ButtonLink>
+        </p>
+      </ToolPage>
     );
   }
   const current = votes?.find(({ open }) => open);
   const old = votes?.filter((vote) => vote !== current) ?? [];
   return (
-    <FormPage title={t('vote.title')} text={t('vote.text')} help={<HowItWorks tool="vote" />}>
-      {error && <p role="alert">{describeProblem(error)}</p>}
-      {!votes && !error && <Waiting />}
-      {votes && (current ? <VoteCard key={current.id} vote={current} /> : <NewVote />)}
-      {old.length > 0 && (
-        <section aria-labelledby="old-title" className={styles.old}>
-          <h2 id="old-title">{t('vote.old')}</h2>
-          {old.map((vote) => (
-            <VoteCard key={vote.id} vote={vote} />
-          ))}
-        </section>
-      )}
-    </FormPage>
+    <ToolPage tool="vote" title={t('vote.title')} text={t('vote.text')}>
+      <Panel>
+        {error && <p role="alert">{describeProblem(error)}</p>}
+        {!votes && !error && <Waiting />}
+        {votes && (current ? <VoteCard key={current.id} vote={current} /> : <NewVote />)}
+        {old.length > 0 && (
+          <section aria-labelledby="old-title" className={styles.old}>
+            <h2 id="old-title">{t('vote.old')}</h2>
+            {old.map((vote) => (
+              <VoteCard key={vote.id} vote={vote} />
+            ))}
+          </section>
+        )}
+      </Panel>
+    </ToolPage>
   );
 }
 

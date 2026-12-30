@@ -57,6 +57,7 @@
   background: var(--color-ink);
   color: var(--color-surface);
   font-family: var(--font-display);
+  font-weight: var(--weight-display);
   transform: translateX(-50%) rotate(-8deg);
 }
 
@@ -72,11 +73,6 @@
   background: var(--color-accent);
   transform: scaleX(var(--share));
   transition: transform 700ms var(--ease-serve);
-}
-
-.corner [aria-pressed='true'] {
-  background: var(--color-ink);
-  color: var(--color-surface);
 }
 
 .state {

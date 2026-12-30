@@ -31,10 +31,6 @@
   gap: var(--space-3);
 }
 
-.reactions [aria-pressed='true'] {
-  background: var(--color-warm);
-}
-
 .comments {
   display: grid;
   gap: var(--space-4);

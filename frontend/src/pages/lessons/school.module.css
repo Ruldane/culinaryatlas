@@ -2,23 +2,6 @@
   display: grid;
   grid-template-columns: minmax(0, 1fr);
   gap: var(--space-6);
-  padding: var(--space-5) var(--page-gutter) var(--space-7);
-}
-
-.page h1 {
-  margin: 0;
-  font-size: var(--text-title);
-}
-
-.page header {
-  display: grid;
-  justify-items: start;
-  gap: var(--space-4);
-}
-
-.page header p {
-  max-inline-size: 52ch;
-  margin: 0;
 }
 
 .page ul {
@@ -38,8 +21,8 @@
   inline-size: 100%;
   block-size: 100%;
   padding: var(--space-5) var(--space-4) var(--space-4);
-  border: 2px solid var(--color-ink);
-  border-radius: 0.4rem;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-control);
   background: var(--color-surface);
   text-align: start;
   transition: transform 320ms var(--ease-serve);
@@ -62,7 +45,7 @@
 .page li strong {
   font-family: var(--font-display);
   font-size: var(--text-lead);
-  font-weight: 400;
+  font-weight: var(--weight-display);
 }
 
 .page li span {

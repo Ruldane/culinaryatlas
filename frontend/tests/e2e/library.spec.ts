@@ -22,7 +22,10 @@ test('a person keeps a recipe as a favorite and in a collection', async ({ page,
     'true',
   );
 
-  await page.getByRole('navigation').getByRole('link', { name: 'My kitchen' }).click();
+  await page
+    .getByRole('navigation', { name: 'Main' })
+    .getByRole('link', { name: 'My kitchen' })
+    .click();
   await page.getByRole('link', { name: 'Saved recipes' }).click();
   await expect(page.getByRole('region', { name: 'Favorites' })).toContainText(title);
   expect((await new AxeBuilder({ page }).analyze()).violations).toEqual([]);

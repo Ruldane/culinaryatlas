@@ -3,6 +3,7 @@ import { Link, useLocation } from 'react-router';
 import { Field } from '@/components/forms/Field';
 import { Form } from '@/components/forms/Form';
 import { describeProblem } from '@/components/forms/problems';
+import { Button } from '@/components/ui/Button';
 import { useCurrentUser } from '@/features/accounts/useSession';
 import { t } from '@/i18n';
 import { createCollection, dataOf } from '@/lib/api';
@@ -33,16 +34,16 @@ function KeepControls({ slug }: { slug: string }) {
   if (!kept) return null;
   return (
     <div className={styles.keep}>
-      <button
-        type="button"
-        className={`quiet ${styles.favorite ?? ''}`}
+      <Button
+        variant="secondary"
+        className={styles.favorite}
         aria-pressed={kept.favorite}
         onClick={() => {
           favorite.mutate(!kept.favorite);
         }}
       >
         <span aria-hidden="true">{kept.favorite ? '★' : '☆'}</span> {t('keep.favorite')}
-      </button>
+      </Button>
       <details className={styles.collections}>
         <summary>{t('keep.collections')}</summary>
         <div className={styles.panel}>

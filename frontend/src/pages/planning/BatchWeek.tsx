@@ -3,7 +3,7 @@ import { Link } from 'react-router';
 
 import { t } from '@/i18n';
 import type { BatchPlan } from '@/lib/api';
-import { addDays, formatDay, formatWeekday } from '@/lib/days';
+import { addDays, formatDay, formatWeekday } from '@/i18n/days';
 
 import styles from './batch.module.css';
 

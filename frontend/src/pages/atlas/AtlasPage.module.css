@@ -1,13 +1,13 @@
-/* The sea is saffron. It also runs behind the header, up to the top of the window. */
+/* The sea is saffron. */
 .sea {
   position: relative;
-  padding: var(--space-4) var(--page-gutter) var(--space-6);
+  padding: var(--space-6) var(--page-gutter) var(--space-6);
 }
 
 .sea::before {
   content: '';
   position: absolute;
-  inset: -12rem 0 0;
+  inset: 0;
   z-index: -1;
   background: var(--color-warm);
 }

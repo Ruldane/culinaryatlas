@@ -1,3 +1,4 @@
+import { Button } from '@/components/ui/Button';
 import { t } from '@/i18n';
 
 import styles from './TimerBar.module.css';
@@ -25,14 +26,13 @@ export function TimerBar({ timers, now, change, current, onOpen }: TimerBarProps
         {over.map(({ step }) => (
           <p key={step}>
             {t('timer.over', { step })}{' '}
-            <button
-              type="button"
+            <Button
               onClick={() => {
                 change('reset', step, 0);
               }}
             >
               {t('timer.stop')}
-            </button>
+            </Button>
           </p>
         ))}
       </div>
@@ -40,15 +40,14 @@ export function TimerBar({ timers, now, change, current, onOpen }: TimerBarProps
         <ul className={styles.others} aria-label={t('timer.all')}>
           {others.map(({ step, left }) => (
             <li key={step}>
-              <button
-                type="button"
-                className="quiet"
+              <Button
+                variant="secondary"
                 onClick={() => {
                   onOpen(step);
                 }}
               >
                 {t('timer.goTo', { step })} <strong>{formatCountdown(left)}</strong>
-              </button>
+              </Button>
             </li>
           ))}
         </ul>

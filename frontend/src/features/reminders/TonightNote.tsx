@@ -1,7 +1,7 @@
 import { Link } from 'react-router';
 
 import { t } from '@/i18n';
-import { today } from '@/lib/days';
+import { today } from '@/i18n/days';
 
 import { useReminders } from './useReminders';
 

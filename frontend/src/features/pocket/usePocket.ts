@@ -4,7 +4,7 @@ import { useEffect, useSyncExternalStore } from 'react';
 import { sessionQuery, useCurrentUser } from '@/features/accounts/useSession';
 import { ApiFailure, changeShoppingItem, dataOf } from '@/lib/api';
 
-import { dropTick, onTicks, readTicks } from './ticks';
+import { dropTick, onTicks, readTicks } from '@/lib/ticks';
 
 function onNetwork(listener: () => void) {
   window.addEventListener('online', listener);

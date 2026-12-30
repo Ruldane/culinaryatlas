@@ -1,7 +1,8 @@
 import { Link, useSearchParams } from 'react-router';
 
+import { PageHeader } from '@/components/ui/PageHeader';
+import { Page } from '@/components/ui/Page';
 import { Field } from '@/components/forms/Field';
-import { PageTitle } from '@/components/ui/PageTitle';
 import { useCountries } from '@/features/atlas/useAtlas';
 import { CourseBar } from '@/features/recipes/CourseBar';
 import { FilterPanel } from '@/features/recipes/FilterPanel';
@@ -30,9 +31,8 @@ export function RecipesPage() {
     setAddress(writeFilters(wanted), { preventScrollReset: true });
   };
   return (
-    <div className={styles.page}>
-      <PageTitle>{filters.query ?? t('search.title')}</PageTitle>
-      <h1>{t('search.title')}</h1>
+    <Page title={filters.query ?? t('search.title')} className={styles.page}>
+      <PageHeader title={t('search.title')} />
       <SearchForm
         // Other words in the address mean other words in the box.
         key={filters.query}
@@ -86,6 +86,6 @@ export function RecipesPage() {
           </RecipeResults>
         </div>
       </div>
-    </div>
+    </Page>
   );
 }

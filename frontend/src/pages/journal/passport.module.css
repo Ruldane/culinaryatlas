@@ -1,21 +1,7 @@
 .page {
   display: grid;
+  grid-template-columns: minmax(0, 1fr);
   gap: var(--space-6);
-  padding: var(--space-5) var(--page-gutter) var(--space-7);
-}
-
-.page > * {
-  min-inline-size: 0;
-}
-
-.page h1 {
-  margin: 0;
-  font-size: var(--text-hero);
-}
-
-.page h2 {
-  margin-block: 0 var(--space-4);
-  font-size: var(--text-title);
 }
 
 .page p {
@@ -25,8 +11,8 @@
 /* The pages of the passport: fine waves, as on the paper of a real one. */
 .book {
   padding: var(--space-5);
-  border: 2px solid var(--color-ink);
-  border-radius: 1.2rem;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-card);
   background:
     repeating-radial-gradient(
       circle at 20% -30%,
@@ -89,7 +75,7 @@
 .book strong {
   font-family: var(--font-display);
   font-size: var(--text-lead);
-  font-weight: 400;
+  font-weight: var(--weight-display);
 }
 
 .book small {

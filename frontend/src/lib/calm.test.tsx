@@ -13,7 +13,7 @@ afterEach(() => {
 
 test('a button stops all that moves, and the choice is kept', async () => {
   renderApp('/');
-  const button = screen.getByRole('button', { name: /Calm the page/ });
+  const button = await screen.findByRole('button', { name: /Calm the page/ });
   expect(button).toHaveAttribute('aria-pressed', 'false');
 
   await userEvent.click(button);

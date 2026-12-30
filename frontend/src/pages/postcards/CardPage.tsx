@@ -1,9 +1,9 @@
-import { Link } from 'react-router';
-
+import { PageHeader } from '@/components/ui/PageHeader';
+import { Page } from '@/components/ui/Page';
 import { describeProblem } from '@/components/forms/problems';
+import { Button, ButtonLink } from '@/components/ui/Button';
 import { ConfirmButton } from '@/components/ui/ConfirmButton';
 import { Notice } from '@/components/ui/Notice';
-import { PageTitle } from '@/components/ui/PageTitle';
 import { useLinkToken } from '@/features/accounts/useLinkToken';
 import { Postcard } from '@/features/postcards/Postcard';
 import { useReceivedCard } from '@/features/postcards/usePostcards';
@@ -29,23 +29,21 @@ function Received({ secret }: { secret: string }) {
   if (!open.data) {
     return (
       <Notice title={t('postcard.arrived')} text={t('postcard.arrived.text')}>
-        <button
-          type="button"
+        <Button
           aria-disabled={open.isPending}
           onClick={() => {
             if (!open.isPending) open.mutate();
           }}
         >
           {t('postcard.open')}
-        </button>
+        </Button>
       </Notice>
     );
   }
   const { to, words, signature, country, recipe, written_at } = open.data;
   return (
-    <div className={styles.page}>
-      <PageTitle>{t('postcard.arrived')}</PageTitle>
-      <h1>{t('postcard.hello', { name: to })}</h1>
+    <Page title={t('postcard.arrived')} className={styles.page}>
+      <PageHeader title={t('postcard.hello', { name: to })} />
       <Postcard
         to={to}
         words={words}
@@ -56,9 +54,7 @@ function Received({ secret }: { secret: string }) {
       />
       <div className={styles.after}>
         {recipe ? (
-          <Link className="button" to={`/recipes/${recipe.slug}`}>
-            {t('postcard.cook')}
-          </Link>
+          <ButtonLink to={`/recipes/${recipe.slug}`}>{t('postcard.cook')}</ButtonLink>
         ) : (
           <p>{t('postcard.gone')}</p>
         )}
@@ -70,6 +66,6 @@ function Received({ secret }: { secret: string }) {
           onConfirm={throwAway.mutate}
         />
       </div>
-    </div>
+    </Page>
   );
 }

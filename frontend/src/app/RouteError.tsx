@@ -1,3 +1,4 @@
+import { Button } from '@/components/ui/Button';
 import { Notice } from '@/components/ui/Notice';
 import { t } from '@/i18n';
 
@@ -6,14 +7,13 @@ export function RouteError() {
   return (
     <main>
       <Notice title={t('error.title')} text={t('error.text')}>
-        <button
-          type="button"
+        <Button
           onClick={() => {
             window.location.reload();
           }}
         >
           {t('error.reload')}
-        </button>
+        </Button>
       </Notice>
     </main>
   );

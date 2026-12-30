@@ -5,7 +5,7 @@ import { language, t } from '@/i18n';
 import type { StepItem } from '@/lib/api';
 
 import styles from './MethodSteps.module.css';
-import { formatDuration } from './quantity';
+import { formatDuration } from '@/i18n/quantity';
 
 /** The steps along a dotted road. The drawing of each one does what the words ask. */
 export function MethodSteps({ steps, lang }: { steps: StepItem[]; lang?: string }) {

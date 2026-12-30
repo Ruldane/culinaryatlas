@@ -1,3 +1,4 @@
+import { Button } from '@/components/ui/Button';
 import { t } from '@/i18n';
 
 import styles from './rows.module.css';
@@ -19,34 +20,31 @@ export function RowTools({ name, index, count, onMove, onRemove }: RowToolsProps
   };
   return (
     <div className={styles.tools}>
-      <button
-        type="button"
-        className="quiet"
+      <Button
+        variant="secondary"
         aria-label={t('row.up', { name })}
         aria-disabled={index === 0}
         onClick={move(-1)}
       >
         ↑
-      </button>
-      <button
-        type="button"
-        className="quiet"
+      </Button>
+      <Button
+        variant="secondary"
         aria-label={t('row.down', { name })}
         aria-disabled={index === count - 1}
         onClick={move(1)}
       >
         ↓
-      </button>
-      <button
-        type="button"
-        className="quiet"
+      </Button>
+      <Button
+        variant="secondary"
         aria-label={t('row.remove', { name })}
         onClick={() => {
           onRemove(index);
         }}
       >
         ×
-      </button>
+      </Button>
     </div>
   );
 }

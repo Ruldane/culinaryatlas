@@ -2,6 +2,7 @@ import { useNavigate } from 'react-router';
 
 import { FormPage } from '@/components/forms/FormPage';
 import { describeProblem } from '@/components/forms/problems';
+import { Button } from '@/components/ui/Button';
 import { Notice } from '@/components/ui/Notice';
 import { Waiting } from '@/components/ui/Waiting';
 import { RequireUser } from '@/features/accounts/RequireUser';
@@ -31,8 +32,7 @@ function Door({ secret }: { secret: string }) {
     >
       <WhoSeesWhat />
       <div>
-        <button
-          type="button"
+        <Button
           aria-disabled={join.isPending}
           onClick={() => {
             if (join.isPending) return;
@@ -44,7 +44,7 @@ function Door({ secret }: { secret: string }) {
           }}
         >
           {t('homes.join')}
-        </button>
+        </Button>
         {join.error && <p role="alert">{describeProblem(join.error)}</p>}
       </div>
     </FormPage>

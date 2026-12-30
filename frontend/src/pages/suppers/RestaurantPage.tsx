@@ -4,9 +4,9 @@ import { Field } from '@/components/forms/Field';
 import { Form } from '@/components/forms/Form';
 import { describeProblem } from '@/components/forms/problems';
 import { LinkToSend } from '@/components/links/LinkToSend';
-import { PageTitle } from '@/components/ui/PageTitle';
+import { Button } from '@/components/ui/Button';
 import { RequireUser } from '@/features/accounts/RequireUser';
-import { HowItWorks } from '@/features/help/HowItWorks';
+import { ToolPage } from '@/features/kitchen/ToolPage';
 import { RecipePicker } from '@/features/recipes/RecipePicker';
 import { type Coin, COINS } from '@/features/suppers/coins';
 import { MenuCard } from '@/features/suppers/MenuCard';
@@ -14,7 +14,7 @@ import { MyRestaurant } from '@/features/suppers/MyRestaurant';
 import { useOpenSupper, useSuppers } from '@/features/suppers/useSuppers';
 import { t } from '@/i18n';
 import type { Me } from '@/lib/api';
-import { addDays, today } from '@/lib/days';
+import { addDays, today } from '@/i18n/days';
 
 import styles from './suppers.module.css';
 
@@ -33,13 +33,12 @@ export function RestaurantPage() {
 function Restaurants({ user }: { user: Me }) {
   const { data: suppers, error } = useSuppers();
   return (
-    <div className={styles.page}>
-      <header>
-        <PageTitle>{t('supper.title')}</PageTitle>
-        <h1>{t('supper.title')}</h1>
-        <HowItWorks tool="suppers" />
-        <p>{t('supper.text')}</p>
-      </header>
+    <ToolPage
+      tool="suppers"
+      title={t('supper.title')}
+      text={t('supper.text')}
+      className={styles.page}
+    >
       <Opening host={user.display_name} />
       {error && <p role="alert">{describeProblem(error)}</p>}
       {suppers && suppers.length > 0 && (
@@ -50,7 +49,7 @@ function Restaurants({ user }: { user: Me }) {
           ))}
         </section>
       )}
-    </div>
+    </ToolPage>
   );
 }
 
@@ -100,15 +99,14 @@ function Opening({ host }: { host: string }) {
                   change(slug, Math.min(99, Math.max(0, Math.trunc(target.valueAsNumber || 0))));
                 }}
               />
-              <button
-                type="button"
-                className="quiet"
+              <Button
+                variant="secondary"
                 onClick={() => {
                   setDishes(dishes.filter((dish) => dish.slug !== slug));
                 }}
               >
                 {t('supper.remove')}
-              </button>
+              </Button>
             </span>
           )}
         />

@@ -1,3 +1,4 @@
+import { Button } from '@/components/ui/Button';
 import { t } from '@/i18n';
 import type { BookRecipe } from '@/lib/api';
 
@@ -26,27 +27,25 @@ export function BookRecipes({ recipes, gone, onChange }: BookRecipesProps) {
           <li key={slug}>
             <span>{title}</span>
             {place > 0 && (
-              <button
-                type="button"
-                className="quiet"
+              <Button
+                variant="secondary"
                 aria-label={t('book.up', { title })}
                 onClick={() => {
                   raise(place);
                 }}
               >
                 <span aria-hidden="true">↑</span>
-              </button>
+              </Button>
             )}
-            <button
-              type="button"
-              className="quiet"
+            <Button
+              variant="secondary"
               aria-label={t('book.remove', { title })}
               onClick={() => {
                 onChange(recipes.filter((one) => one.slug !== slug));
               }}
             >
               <span aria-hidden="true">×</span>
-            </button>
+            </Button>
           </li>
         ))}
       </ol>

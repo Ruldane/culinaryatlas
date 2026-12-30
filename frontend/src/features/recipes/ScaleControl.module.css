@@ -56,6 +56,7 @@
 .servings output {
   min-inline-size: 2ch;
   font-family: var(--font-display);
+  font-weight: var(--weight-display);
   font-size: var(--text-title);
   line-height: 1;
   text-align: center;

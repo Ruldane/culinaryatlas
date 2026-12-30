@@ -1,3 +1,4 @@
+import { Button } from '@/components/ui/Button';
 import { writeCountdown } from '@/features/dinners/clock';
 import { t } from '@/i18n';
 
@@ -35,32 +36,28 @@ export function VoiceField({ voice, onChange }: VoiceFieldProps) {
               most: writeCountdown(LONGEST),
             })}
           </span>
-          <button type="button" onClick={stop}>
-            {t('capsule.voice.stop')}
-          </button>
+          <Button onClick={stop}>{t('capsule.voice.stop')}</Button>
         </>
       ) : (
         <>
           {voice && <Sound voice={voice} label={t('capsule.voice.yours')} />}
-          <button
-            type="button"
-            className="quiet"
+          <Button
+            variant="secondary"
             onClick={() => {
               void start();
             }}
           >
             {t(voice ? 'capsule.voice.again' : 'capsule.voice.start')}
-          </button>
+          </Button>
           {voice && (
-            <button
-              type="button"
-              className="quiet"
+            <Button
+              variant="secondary"
               onClick={() => {
                 onChange(undefined);
               }}
             >
               {t('capsule.voice.without')}
-            </button>
+            </Button>
           )}
         </>
       )}

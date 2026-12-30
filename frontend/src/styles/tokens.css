@@ -1,19 +1,32 @@
 /* Design tokens from docs/product/DESIGN.md. tokens.test.ts guards the contrast ratios. */
+
+/* The style of a page or a feature always wins over a component, and a component over the base. */
+@layer base, ui;
+
 :root {
+  color-scheme: light;
+
+  /* Grounds, from the page to what lies on it. */
   --color-background: #faf6ee;
   --color-surface: #fffdf8;
+  --color-tint: #f3ebdb;
+  --color-sun: #fbecc4;
+
   --color-ink: #20362b;
-  --color-accent: #b84b2a;
+  --color-ink-soft: #35503f;
+  --color-muted: #58655b;
+  --color-accent: #b34727;
   /* For fills only: text on it is ink, and it is never text itself. */
   --color-warm: #e2a933;
   /* For drawings only, beside the two colors above. */
   --color-leaf: #6d8a45;
-  --color-muted: #58655b;
   /* For decorative lines only. Controls use --color-control-border. */
   --color-border: #e2d9cb;
   --color-control-border: #7d8a80;
+  /* Behind what floats above a page. */
+  --color-shade: rgb(32 54 43 / 45%);
 
-  /* Paints of the food drawings. Never for text. */
+  /* Paints of the food drawings, and grounds of the drawings. Never for text. */
   --paint-tomato: #cf4d2f;
   --paint-orange: #e58a35;
   --paint-lemon: #f0c944;
@@ -27,13 +40,19 @@
   --paint-cocoa: #8f5c39;
   --paint-toast: #d49a5b;
 
-  --font-display: 'Caprasimo', Georgia, serif;
+  /* Caprasimo has no Vietnamese letters: Fraunces, of the same family of shapes, lends its own. */
+  --font-display: 'Caprasimo', 'Fraunces Variable', Georgia, serif;
+  /* Caprasimo has one weight, drawn heavy. Its stand-in for other letters needs the same. */
+  --weight-display: 900;
   --font-body: 'Hanken Grotesk Variable', 'Segoe UI', sans-serif;
   --text-small: 0.9375rem;
   --text-body: clamp(1rem, 0.96rem + 0.2vw, 1.125rem);
   --text-lead: clamp(1.2rem, 1.1rem + 0.5vw, 1.5rem);
-  --text-title: clamp(2rem, 1.5rem + 2.4vw, 3.5rem);
+  --text-heading: clamp(1.45rem, 1.3rem + 0.7vw, 1.9rem);
+  --text-title: clamp(2rem, 1.6rem + 1.8vw, 3.25rem);
   --text-hero: clamp(3rem, 1.4rem + 5vw, 6.5rem);
+  /* A line longer than this is tiring to read. */
+  --measure: 65ch;
 
   --space-1: 0.25rem;
   --space-2: 0.5rem;
@@ -42,11 +61,35 @@
   --space-5: 2rem;
   --space-6: 3rem;
   --space-7: 5rem;
-  --page-gutter: clamp(1.25rem, 5vw, 5rem);
+  /* On a wide screen the page stops growing, and what is left goes to both sides. */
+  --page-width: 84rem;
+  --page-gutter: max(clamp(1.25rem, 5vw, 5rem), calc((100vw - var(--page-width)) / 2));
 
-  --radius-control: 0.4rem;
+  --radius-control: 0.6rem;
+  --radius-card: 1.25rem;
+  --radius-pill: 100rem;
+
+  /* One light, from above. The shadows are dark green, like the ink. */
+  --shadow-rest: 0 1px 2px rgb(32 54 43 / 8%), 0 2px 8px rgb(32 54 43 / 5%);
+  --shadow-raised: 0 2px 4px rgb(32 54 43 / 8%), 0 0.75rem 1.75rem rgb(32 54 43 / 14%);
+
+  --layer-raised: 1;
+  --layer-float: 5;
+  --layer-bar: 10;
+  --layer-skip: 20;
+
+  --header-height: 4.25rem;
+  /* The five places at the foot of a phone. A wide screen has them in the header. */
+  --bar-height: calc(3.75rem + env(safe-area-inset-bottom));
+
   --duration-feedback: 180ms;
   /* A plate that is put down: fast, then a small bounce. */
   --ease-serve: cubic-bezier(0.3, 1.5, 0.5, 1);
   --ease-glide: cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+@media (min-width: 60rem) {
+  :root {
+    --bar-height: 0rem;
+  }
 }

@@ -1,6 +1,7 @@
 import { useId, useState } from 'react';
 
 import { Field } from '@/components/forms/Field';
+import { Button } from '@/components/ui/Button';
 import { useCountries, useIngredients } from '@/features/atlas/useAtlas';
 import { t } from '@/i18n';
 
@@ -21,8 +22,7 @@ export function FilterPanel({ filters, count, onChange }: FilterPanelProps) {
   const id = useId();
   return (
     <section className={styles.panel} aria-label={t('search.filters')}>
-      <button
-        type="button"
+      <Button
         className={styles.opener}
         aria-expanded={open}
         aria-controls={id}
@@ -31,15 +31,15 @@ export function FilterPanel({ filters, count, onChange }: FilterPanelProps) {
         }}
       >
         {count > 0 ? t('search.filters.count', { count }) : t('search.filters')}
-      </button>
+      </Button>
       <div id={id} className={open ? styles.groups : styles.closed}>
         {listShortcuts().map(({ title, shortcuts }) => (
           <div key={title} role="group" aria-label={title} className={styles.group}>
             <h2>{title}</h2>
             {shortcuts.map((shortcut) => (
-              <button
+              <Button
                 key={shortcut.label}
-                type="button"
+
                 aria-pressed={isChosen(filters, shortcut)}
                 onClick={() => {
                   onChange(toggle(filters, shortcut));
@@ -47,7 +47,7 @@ export function FilterPanel({ filters, count, onChange }: FilterPanelProps) {
               >
                 {shortcut.label}
                 {shortcut.hint && <small> {shortcut.hint}</small>}
-              </button>
+              </Button>
             ))}
           </div>
         ))}
@@ -108,9 +108,9 @@ function IngredientChoice({ filters, onChange }: ChoiceProps) {
           <option key={slug} value={name} />
         ))}
       </datalist>
-      <button type="submit" className="quiet">
+      <Button type="submit" variant="secondary">
         {t('search.ingredient.add')}
-      </button>
+      </Button>
     </form>
   );
 }

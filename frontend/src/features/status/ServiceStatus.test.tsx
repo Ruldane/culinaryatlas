@@ -9,7 +9,7 @@ test('says so while it is still checking', async () => {
   server.use(http.get('*/ready', () => delay('infinite')));
   renderApp();
 
-  expect(await screen.findByRole('status')).toHaveTextContent('Checking the service');
+  expect(await screen.findByText(/Checking the service/)).toBeInTheDocument();
 });
 
 test('reports a service that is ready', async () => {

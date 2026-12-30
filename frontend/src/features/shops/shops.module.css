@@ -22,6 +22,7 @@
 
 .total strong {
   font-family: var(--font-display);
+  font-weight: var(--weight-display);
   font-size: var(--text-title);
   font-variant-numeric: tabular-nums;
 }

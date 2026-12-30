@@ -9,7 +9,7 @@ import {
   printJourney,
   startJourney,
 } from '@/lib/api';
-import { today } from '@/lib/days';
+import { today } from '@/i18n/days';
 import { saveFile } from '@/lib/download';
 
 // Under the journal: a dish that is written there moves the journey.

@@ -3,19 +3,18 @@ import { Link } from 'react-router';
 
 import { describeProblem } from '@/components/forms/problems';
 import { ConfirmButton } from '@/components/ui/ConfirmButton';
-import { PageTitle } from '@/components/ui/PageTitle';
 import { Waiting } from '@/components/ui/Waiting';
 import { RequireUser } from '@/features/accounts/RequireUser';
 import { MatchLines } from '@/features/household/MatchLines';
 import { usePreferences } from '@/features/household/usePreferences';
 import { useWastePlan } from '@/features/ideas/useIdeas';
+import { ToolPage } from '@/features/kitchen/ToolPage';
 import { useRefreshPlanning } from '@/features/planning/usePlanning';
 import { RecipePlate } from '@/features/recipes/RecipePlate';
 import { EmptyPlate } from '@/features/pictures/EmptyPlate';
-import { HowItWorks } from '@/features/help/HowItWorks';
 import { joinNames, t } from '@/i18n';
 import { addMeal, dataOf, type ExpiringFood, type WasteIdea } from '@/lib/api';
-import { formatDay, formatWeekday } from '@/lib/days';
+import { formatDay, formatWeekday } from '@/i18n/days';
 
 import styles from './ideas.module.css';
 
@@ -29,13 +28,7 @@ const nameFood = ({ name, expires_on }: ExpiringFood) =>
 function Waste() {
   const { data, error } = useWastePlan();
   return (
-    <div className={styles.page}>
-      <PageTitle>{t('waste.title')}</PageTitle>
-      <header>
-        <h1>{t('waste.title')}</h1>
-        <HowItWorks tool="waste" />
-        <p>{t('waste.text')}</p>
-      </header>
+    <ToolPage tool="waste" title={t('waste.title')} text={t('waste.text')} className={styles.page}>
       {error && <p role="alert">{describeProblem(error)}</p>}
       {!data && !error && <Waiting />}
       {data && data.ideas.length + data.left.length === 0 && (
@@ -58,7 +51,7 @@ function Waste() {
       {data && data.left.length > 0 && (
         <p>{t('waste.left', { names: joinNames(data.left.map(nameFood)) })}</p>
       )}
-    </div>
+    </ToolPage>
   );
 }
 

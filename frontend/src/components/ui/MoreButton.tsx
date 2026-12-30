@@ -1,5 +1,7 @@
 import { t } from '@/i18n';
 
+import { Button } from './Button';
+
 interface MoreButtonProps {
   query: { hasNextPage: boolean; isFetchingNextPage: boolean; fetchNextPage: () => unknown };
 }
@@ -8,14 +10,13 @@ interface MoreButtonProps {
 export function MoreButton({ query }: MoreButtonProps) {
   if (!query.hasNextPage) return null;
   return (
-    <button
-      type="button"
+    <Button
       aria-disabled={query.isFetchingNextPage}
       onClick={() => {
         if (!query.isFetchingNextPage) query.fetchNextPage();
       }}
     >
       {t('search.more')}
-    </button>
+    </Button>
   );
 }

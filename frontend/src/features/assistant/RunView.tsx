@@ -1,6 +1,7 @@
 import { Link } from 'react-router';
 
 import { describeProblem } from '@/components/forms/problems';
+import { Button } from '@/components/ui/Button';
 import { RecipeRows } from '@/features/recipes/RecipeRows';
 import { hasMessage, joinNames, t } from '@/i18n';
 import type { Run, RunAnswer } from '@/lib/api';
@@ -34,15 +35,14 @@ function Progress({ run }: { run: Run }) {
   return (
     <div className={styles.progress}>
       <p role="status">{hasMessage(key) ? t(key) : t('assistant.stage.waiting')}</p>
-      <button
-        type="button"
-        className="quiet"
+      <Button
+        variant="secondary"
         onClick={() => {
           cancel.mutate(run);
         }}
       >
         {t('assistant.stop')}
-      </button>
+      </Button>
       {cancel.error && <p role="alert">{describeProblem(cancel.error)}</p>}
     </div>
   );

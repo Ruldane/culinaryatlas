@@ -4,6 +4,7 @@ import { Link, useNavigate, useParams, useSearchParams } from 'react-router';
 import { Field } from '@/components/forms/Field';
 import { Form } from '@/components/forms/Form';
 import { describeProblem } from '@/components/forms/problems';
+import { Button } from '@/components/ui/Button';
 import { Notice } from '@/components/ui/Notice';
 import { PageTitle } from '@/components/ui/PageTitle';
 import { Waiting } from '@/components/ui/Waiting';
@@ -62,14 +63,13 @@ function Review() {
           {decide.error && !decide.variables.note && (
             <p role="alert">{describeProblem(decide.error)}</p>
           )}
-          <button
-            type="button"
+          <Button
             onClick={() => {
               if (!decide.isPending) decide.mutate({ version_id });
             }}
           >
             {t('review.approve')}
-          </button>
+          </Button>
         </div>
         <Form
           submitLabel={t('review.return')}

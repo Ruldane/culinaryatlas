@@ -3,13 +3,13 @@ import { useState } from 'react';
 import { Field } from '@/components/forms/Field';
 import { Form } from '@/components/forms/Form';
 import { describeProblem } from '@/components/forms/problems';
+import { Button } from '@/components/ui/Button';
 import { ConfirmButton } from '@/components/ui/ConfirmButton';
-import { PageTitle } from '@/components/ui/PageTitle';
 import { Waiting } from '@/components/ui/Waiting';
 import { RequireUser } from '@/features/accounts/RequireUser';
 import { GhostDrawing } from '@/features/ghosts/GhostDrawing';
 import { useGhost } from '@/features/ghosts/useGhost';
-import { HowItWorks } from '@/features/help/HowItWorks';
+import { ToolPage } from '@/features/kitchen/ToolPage';
 import { RecipeCards } from '@/features/recipes/RecipeCards';
 import { t } from '@/i18n';
 import type { GhostView } from '@/lib/api';
@@ -28,21 +28,22 @@ function Room() {
   const problem = page.error ?? meet.error ?? clue.error ?? release.error;
   const total = ghost ? ghost.clues.length + ghost.clues_left : 1;
   return (
-    <div className={styles.page}>
-      <header>
-        <PageTitle>{t('ghost.title')}</PageTitle>
-        <h1>{t('ghost.title')}</h1>
-        <HowItWorks tool="ghosts" />
-        <p>{t('ghost.text')}</p>
-        {page.data && (
+    <ToolPage
+      tool="ghosts"
+      title={t('ghost.title')}
+      text={t('ghost.text')}
+      actions={
+        page.data && (
           <p>
             {t('ghost.score', {
               found: String(page.data.found),
               escaped: String(page.data.escaped),
             })}
           </p>
-        )}
-      </header>
+        )
+      }
+      className={styles.page}
+    >
       <div className={styles.room}>
         <div className={styles.stage}>
           <GhostDrawing
@@ -54,15 +55,14 @@ function Room() {
           {problem && <p role="alert">{describeProblem(problem)}</p>}
           {page.isPending ? <Waiting /> : ghost ? <Talk game={game} ghost={ghost} /> : null}
           {page.data && ghost?.status !== 'open' && (
-            <button
-              type="button"
+            <Button
               aria-disabled={meet.isPending}
               onClick={() => {
                 if (!meet.isPending) meet.mutate();
               }}
             >
               {ghost ? t('ghost.next') : t('ghost.meet')}
-            </button>
+            </Button>
           )}
         </div>
       </div>
@@ -76,7 +76,7 @@ function Room() {
           <RecipeCards heading="h3" recipes={[ghost.recipe]} />
         </section>
       )}
-    </div>
+    </ToolPage>
   );
 }
 
@@ -122,16 +122,15 @@ function Talk({ game, ghost }: { game: Game; ghost: GhostView }) {
           </p>
           <div className={styles.tools}>
             {ghost.clues_left > 0 ? (
-              <button
-                type="button"
-                className="quiet"
+              <Button
+                variant="secondary"
                 aria-disabled={clue.isPending}
                 onClick={() => {
                   if (!clue.isPending) clue.mutate();
                 }}
               >
                 {t('ghost.clue', { left: String(ghost.clues_left) })}
-              </button>
+              </Button>
             ) : (
               <p>{t('ghost.silent')}</p>
             )}

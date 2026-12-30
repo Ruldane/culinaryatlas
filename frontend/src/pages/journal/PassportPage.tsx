@@ -1,13 +1,12 @@
 import { Link } from 'react-router';
 
 import { describeProblem } from '@/components/forms/problems';
-import { PageTitle } from '@/components/ui/PageTitle';
 import { Waiting } from '@/components/ui/Waiting';
 import { RequireUser } from '@/features/accounts/RequireUser';
 import { useOutline } from '@/features/atlas/shapes';
 import { usePassport } from '@/features/journal/useJournal';
+import { ToolPage } from '@/features/kitchen/ToolPage';
 import { RecipeRows } from '@/features/recipes/RecipeRows';
-import { HowItWorks } from '@/features/help/HowItWorks';
 import { formatDate, joinNames, nameContinent, nameCountry, t } from '@/i18n';
 import type { ContinentProgress, Stamp } from '@/lib/api';
 
@@ -20,14 +19,13 @@ export function PassportPage() {
 function Passport() {
   const { data, error } = usePassport();
   return (
-    <div className={styles.page}>
-      <PageTitle>{t('passport.title')}</PageTitle>
-      <header>
-        <h1>{t('passport.title')}</h1>
-        <HowItWorks tool="passport" />
-        <p>{t('passport.text')}</p>
-        <Link to="/journal">{t('journal.done.see')}</Link>
-      </header>
+    <ToolPage
+      tool="passport"
+      title={t('passport.title')}
+      text={t('passport.text')}
+      actions={<Link to="/journal">{t('journal.done.see')}</Link>}
+      className={styles.page}
+    >
       {error && <p role="alert">{describeProblem(error)}</p>}
       {!data && !error && <Waiting />}
       {data && (
@@ -57,7 +55,7 @@ function Passport() {
           )}
         </>
       )}
-    </div>
+    </ToolPage>
   );
 }
 

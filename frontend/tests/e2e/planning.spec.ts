@@ -21,7 +21,7 @@ test('from the pantry to a meal, to the shopping list, and back to the pantry', 
   test.setTimeout(90_000);
   await join(page, invite(), newHandle('home'));
   await page.goto('/kitchen');
-  await page.getByRole('link', { name: 'Pantry' }).click();
+  await page.getByRole('link', { name: 'Pantry', exact: true }).click();
   await addToPantry(page, 'Potatoes', '5', 'kg');
   await addToPantry(page, 'Olive oil');
   await expectAccessible(page);

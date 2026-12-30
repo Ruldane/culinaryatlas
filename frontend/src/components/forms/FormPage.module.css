@@ -1,27 +1,25 @@
-.page {
+.sides {
   display: grid;
-  gap: var(--space-5) var(--space-7);
-  padding: var(--space-5) var(--page-gutter) var(--space-7);
+  gap: var(--space-5) var(--space-6);
 }
 
-.words h1 {
-  max-inline-size: 12ch;
-  margin: 0;
-  font-size: var(--text-title);
-}
-
-.words p {
-  max-inline-size: 38ch;
-}
-
-.content {
+.sides > * {
   min-inline-size: 0;
-  max-inline-size: 34rem;
 }
 
-@media (min-width: 52rem) {
-  .page {
-    grid-template-columns: 5fr 7fr;
-    padding-block-start: var(--space-7);
+.aside {
+  display: grid;
+  align-content: start;
+  justify-items: start;
+  gap: var(--space-3);
+}
+
+.aside > * {
+  margin: 0;
+}
+
+@media (min-width: 60rem) {
+  .sides {
+    grid-template-columns: minmax(0, 52rem) minmax(12rem, 18rem);
   }
 }

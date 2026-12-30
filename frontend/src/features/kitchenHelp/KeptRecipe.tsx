@@ -2,6 +2,7 @@ import { useMutation } from '@tanstack/react-query';
 import { Link } from 'react-router';
 
 import { describeProblem } from '@/components/forms/problems';
+import { Button } from '@/components/ui/Button';
 import { t } from '@/i18n';
 import { dataOf, type KitchenHelp, saveKeptRecipe } from '@/lib/api';
 
@@ -60,15 +61,14 @@ export function KeptRecipe({ help }: { help: KitchenHelp }) {
           {t('family.saved')} <Link to={`/studio/${savedId}`}>{t('family.open')}</Link>
         </p>
       ) : (
-        <button
-          type="button"
+        <Button
           aria-disabled={save.isPending}
           onClick={() => {
             if (!save.isPending) save.mutate();
           }}
         >
           {t('family.save')}
-        </button>
+        </Button>
       )}
       {save.error && <p role="alert">{describeProblem(save.error)}</p>}
     </article>

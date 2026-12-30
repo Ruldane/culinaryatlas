@@ -1,3 +1,4 @@
+import { Button } from '@/components/ui/Button';
 import { t } from '@/i18n';
 
 import styles from './StepTimer.module.css';
@@ -22,35 +23,32 @@ export function StepTimer({ step, seconds, timers, now, change }: StepTimerProps
         {formatCountdown(left)}
       </span>
       {running && (
-        <button
-          type="button"
+        <Button
           onClick={() => {
             change('pause', step, seconds);
           }}
         >
           {t('timer.pause')}
-        </button>
+        </Button>
       )}
       {!running && left > 0 && (
-        <button
-          type="button"
+        <Button
           onClick={() => {
             change('start', step, seconds);
           }}
         >
           {t(start)}
-        </button>
+        </Button>
       )}
       {timer && (
-        <button
-          type="button"
-          className="quiet"
+        <Button
+          variant="secondary"
           onClick={() => {
             change('reset', step, seconds);
           }}
         >
           {t('timer.reset')}
-        </button>
+        </Button>
       )}
     </div>
   );

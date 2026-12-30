@@ -4,11 +4,12 @@ import { useSearchParams } from 'react-router';
 
 import { Field } from '@/components/forms/Field';
 import { Form } from '@/components/forms/Form';
-import { FormPage } from '@/components/forms/FormPage';
 import { describeProblem } from '@/components/forms/problems';
+import { Button } from '@/components/ui/Button';
+import { Panel } from '@/components/ui/Panel';
 import { Waiting } from '@/components/ui/Waiting';
 import { RequireUser } from '@/features/accounts/RequireUser';
-import { HowItWorks } from '@/features/help/HowItWorks';
+import { ToolPage } from '@/features/kitchen/ToolPage';
 import { RecipePicker } from '@/features/recipes/RecipePicker';
 import { useRecipe } from '@/features/recipes/useRecipe';
 import { language, t } from '@/i18n';
@@ -55,15 +56,17 @@ function Loader() {
     gcTime: 0,
   });
   return (
-    <FormPage
+    <ToolPage
+      tool="book"
       title={t('book.title')}
       text={t('book.text')}
-      help={<HowItWorks tool="book" />}
       aside={<p>{t('book.paper')}</p>}
     >
-      {error && <p role="alert">{describeProblem(error)}</p>}
-      {data && !isLoading ? <Editor book={data} brought={brought} /> : !error && <Waiting />}
-    </FormPage>
+      <Panel>
+        {error && <p role="alert">{describeProblem(error)}</p>}
+        {data && !isLoading ? <Editor book={data} brought={brought} /> : !error && <Waiting />}
+      </Panel>
+    </ToolPage>
   );
 }
 
@@ -133,15 +136,14 @@ function Editor({ book, brought }: { book: Book; brought?: RecipeName }) {
         />
       </Form>
       <div className={styles.print}>
-        <button
-          type="button"
+        <Button
           aria-disabled={print.isPending || recipes.length === 0}
           onClick={() => {
             if (!print.isPending && recipes.length > 0) print.mutate();
           }}
         >
           {t('book.print')}
-        </button>
+        </Button>
         <p role="status">
           {print.isPending
             ? t('book.printing')

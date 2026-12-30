@@ -1,5 +1,6 @@
 import { useDeferredValue, useId, useState } from 'react';
 
+import { Button } from '@/components/ui/Button';
 import { nameCountry, t } from '@/i18n';
 import type { RecipeSummary } from '@/lib/api';
 
@@ -29,15 +30,14 @@ export function RecipePicker({ label, chosen, onChoose }: RecipePickerProps) {
           <small>{label}</small>
           <strong>{chosen.title}</strong>
         </p>
-        <button
-          type="button"
-          className="quiet"
+        <Button
+          variant="secondary"
           onClick={() => {
             onChoose(null);
           }}
         >
           {t('picker.change')}
-        </button>
+        </Button>
       </div>
     );
   }
@@ -62,9 +62,8 @@ export function RecipePicker({ label, chosen, onChoose }: RecipePickerProps) {
       <ul aria-label={t('picker.results')}>
         {found.map((recipe) => (
           <li key={recipe.slug}>
-            <button
-              type="button"
-              className="quiet"
+            <Button
+              variant="secondary"
               onClick={() => {
                 onChoose(recipe);
               }}
@@ -74,7 +73,7 @@ export function RecipePicker({ label, chosen, onChoose }: RecipePickerProps) {
                 {recipe.title}
                 <small>{recipe.countries.map(nameCountry).join(', ')}</small>
               </span>
-            </button>
+            </Button>
           </li>
         ))}
       </ul>

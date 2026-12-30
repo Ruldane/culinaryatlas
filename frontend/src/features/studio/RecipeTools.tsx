@@ -4,6 +4,7 @@ import { useNavigate } from 'react-router';
 import { Field } from '@/components/forms/Field';
 import { Form } from '@/components/forms/Form';
 import { describeProblem } from '@/components/forms/problems';
+import { Button } from '@/components/ui/Button';
 import { useCurrentUser } from '@/features/accounts/useSession';
 import { ReportForm } from '@/features/community/ReportForm';
 import { t } from '@/i18n';
@@ -32,15 +33,14 @@ export function RecipeTools({ recipe }: { recipe: RecipeDetail }) {
   return (
     <aside className={styles.tools} aria-label={t('tools.label')}>
       {mayEdit && (
-        <button
-          type="button"
-          className="quiet"
+        <Button
+          variant="secondary"
           onClick={() => {
             edit.mutate(recipe.slug);
           }}
         >
           {t('tools.edit')}
-        </button>
+        </Button>
       )}
       {!mayEdit && <ReportForm target="recipe" name={recipe.slug} />}
       {edit.error && <p role="alert">{describeProblem(edit.error)}</p>}

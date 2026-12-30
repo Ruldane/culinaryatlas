@@ -1,7 +1,7 @@
 import { useMutation, useQuery, useQueryClient } from '@tanstack/react-query';
 
 import { useCurrentUser } from '@/features/accounts/useSession';
-import { addTick, dropTick, withTicks } from '@/features/pocket/ticks';
+import { addTick, dropTick, withTicks } from '@/lib/ticks';
 import { useTicks } from '@/features/pocket/usePocket';
 import {
   ApiFailure,

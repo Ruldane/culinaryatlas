@@ -2,13 +2,13 @@
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  gap: var(--space-6);
-  padding-block: var(--space-6);
+  gap: var(--space-4) var(--space-6);
+  padding-block: var(--space-3);
 }
 
 .table {
   flex: none;
-  inline-size: min(14rem, 60vw);
+  inline-size: clamp(7rem, 24vw, 11rem);
   margin: var(--space-4);
 }
 

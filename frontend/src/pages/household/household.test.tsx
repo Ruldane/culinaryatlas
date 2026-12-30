@@ -58,7 +58,7 @@ test('a visitor finds recipes for what is at hand', async () => {
   const asked = answerWith();
   renderApp('/match');
 
-  await userEvent.type(screen.getByLabelText('What do you have?'), 'chicken, lemon');
+  await userEvent.type(await screen.findByLabelText('What do you have?'), 'chicken, lemon');
   await userEvent.selectOptions(screen.getByLabelText('Ready in'), '45');
   await userEvent.click(screen.getByRole('button', { name: 'Find recipes' }));
 
@@ -74,7 +74,7 @@ test('an empty question is not sent', async () => {
   const asked = answerWith();
   renderApp('/match');
 
-  await userEvent.click(screen.getByRole('button', { name: 'Find recipes' }));
+  await userEvent.click(await screen.findByRole('button', { name: 'Find recipes' }));
 
   expect(await screen.findByText(/Write 1 to 30 ingredients/)).toBeInTheDocument();
   expect(asked).toEqual([]);

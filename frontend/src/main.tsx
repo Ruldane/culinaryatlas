@@ -1,4 +1,5 @@
 import '@fontsource/caprasimo';
+import './styles/fonts.css';
 import '@fontsource-variable/hanken-grotesk';
 import '@/styles/tokens.css';
 import '@/styles/base.css';
@@ -7,6 +8,7 @@ import { StrictMode } from 'react';
 import { createRoot } from 'react-dom/client';
 import { createBrowserRouter } from 'react-router';
 
+import { loadOfflinePages } from '@/app/routes/offline';
 import { listenForInstall } from '@/features/pocket/useInstall';
 import { loadTexts } from '@/i18n';
 import { startCalm } from '@/lib/calm';
@@ -27,4 +29,10 @@ createRoot(root).render(
   </StrictMode>,
 );
 
-void startPocket();
+// Once the first page is there: the files for a visit without network, then their keeper.
+window.addEventListener('load', prepareOffline);
+if (document.readyState === 'complete') prepareOffline();
+
+function prepareOffline() {
+  loadOfflinePages().then(startPocket, startPocket);
+}

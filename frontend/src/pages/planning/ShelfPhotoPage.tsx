@@ -2,10 +2,11 @@ import { useMutation, useQuery } from '@tanstack/react-query';
 import { useState } from 'react';
 import { Link, useNavigate } from 'react-router';
 
+import { PageHeader } from '@/components/ui/PageHeader';
+import { Page } from '@/components/ui/Page';
 import { Field } from '@/components/forms/Field';
 import { Form } from '@/components/forms/Form';
 import { describeProblem } from '@/components/forms/problems';
-import { PageTitle } from '@/components/ui/PageTitle';
 import { Waiting } from '@/components/ui/Waiting';
 import { RequireUser } from '@/features/accounts/RequireUser';
 import { MeasureFields } from '@/features/planning/MeasureFields';
@@ -24,9 +25,8 @@ export function ShelfPhotoPage() {
 function ShelfPhoto() {
   const { data: pantry, error } = usePantry();
   return (
-    <div className={styles.page}>
-      <PageTitle>{t('shelf.title')}</PageTitle>
-      <h1>{t('shelf.title')}</h1>
+    <Page title={t('shelf.title')} className={styles.page}>
+      <PageHeader title={t('shelf.title')} />
       {error && <p role="alert">{describeProblem(error)}</p>}
       {!pantry && !error && <Waiting />}
       {pantry?.reads_photos === false && <p>{t('shelf.off')}</p>}
@@ -34,7 +34,7 @@ function ShelfPhoto() {
       <p>
         <Link to="/pantry">{t('shelf.manual')}</Link>
       </p>
-    </div>
+    </Page>
   );
 }
 

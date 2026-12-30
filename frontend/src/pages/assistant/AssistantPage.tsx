@@ -1,12 +1,15 @@
 import { Link, useNavigate, useParams, useSearchParams } from 'react-router';
 
+import { PageHeader } from '@/components/ui/PageHeader';
+import { ButtonLink } from '@/components/ui/Button';
+import { Page } from '@/components/ui/Page';
 import { Field } from '@/components/forms/Field';
 import { Form } from '@/components/forms/Form';
 import { describeProblem } from '@/components/forms/problems';
 import { ConfirmButton } from '@/components/ui/ConfirmButton';
 import { Notice } from '@/components/ui/Notice';
-import { PageTitle } from '@/components/ui/PageTitle';
 import { Waiting } from '@/components/ui/Waiting';
+import { Panel } from '@/components/ui/Panel';
 import { RequireUser } from '@/features/accounts/RequireUser';
 import { RunView } from '@/features/assistant/RunView';
 import {
@@ -16,8 +19,8 @@ import {
   useThread,
   useThreads,
 } from '@/features/assistant/useAssistant';
+import { ToolPage } from '@/features/kitchen/ToolPage';
 import { useRecipe } from '@/features/recipes/useRecipe';
-import { HowItWorks } from '@/features/help/HowItWorks';
 import { formatDate, t } from '@/i18n';
 import { ApiFailure, type RunRequest } from '@/lib/api';
 
@@ -39,13 +42,16 @@ export function AssistantPage() {
 function NewConversation() {
   const threads = useThreads();
   return (
-    <div className={styles.page}>
-      <PageTitle>{t('assistant.title')}</PageTitle>
-      <h1>{t('assistant.title')}</h1>
-      <HowItWorks tool="assistant" />
-      <p>{t('assistant.intro')}</p>
+    <ToolPage
+      tool="assistant"
+      title={t('assistant.title')}
+      text={t('assistant.intro')}
+      className={styles.page}
+    >
       {threads.data?.writes === false && <p role="status">{t('assistant.off')}</p>}
-      <Ask label={t('assistant.question')} hint={t('assistant.question.hint')} />
+      <Panel>
+        <Ask label={t('assistant.question')} hint={t('assistant.question.hint')} />
+      </Panel>
       {threads.error && <p role="alert">{describeProblem(threads.error)}</p>}
       {threads.data && threads.data.items.length > 0 && (
         <section aria-labelledby="threads-title">
@@ -60,7 +66,7 @@ function NewConversation() {
           </ul>
         </section>
       )}
-    </div>
+    </ToolPage>
   );
 }
 
@@ -75,12 +81,16 @@ function Conversation({ id }: { id: string }) {
   if (!thread) return <Waiting />;
   const busy = isActive(thread.runs.at(-1));
   return (
-    <div className={styles.page}>
-      <PageTitle>{thread.title}</PageTitle>
-      <h1>{t('assistant.title')}</h1>
-      <p>
-        <Link to="/assistant">{t('assistant.new')}</Link>
-      </p>
+    <Page title={thread.title} className={styles.page}>
+      <PageHeader
+        title={t('assistant.title')}
+        text={thread.title}
+        actions={
+          <ButtonLink variant="secondary" to="/assistant">
+            {t('assistant.new')}
+          </ButtonLink>
+        }
+      />
       {thread.runs.map((run) => (
         <RunView key={run.id} run={run} />
       ))}
@@ -101,7 +111,7 @@ function Conversation({ id }: { id: string }) {
         }}
       />
       {remove.error && <p role="alert">{describeProblem(remove.error)}</p>}
-    </div>
+    </Page>
   );
 }
 
@@ -114,10 +124,11 @@ function Adapt({ slug }: { slug: string }) {
   if (error) return <Notice title={t('error.title')} text={describeProblem(error)} />;
   if (!recipe) return <Waiting />;
   return (
-    <div className={styles.page}>
-      <PageTitle>{t('assistant.adapt')}</PageTitle>
-      <h1>{t('assistant.adapt.title', { title: recipe.title })}</h1>
-      <p>{t('assistant.adapt.intro')}</p>
+    <Page title={t('assistant.adapt')} className={styles.page}>
+      <PageHeader
+        title={t('assistant.adapt.title', { title: recipe.title })}
+        text={t('assistant.adapt.intro')}
+      />
       {threads.data?.writes === false ? (
         <p role="status">{t('assistant.adapt.off')}</p>
       ) : (
@@ -126,7 +137,7 @@ function Adapt({ slug }: { slug: string }) {
       <p>
         <Link to={`/recipes/${slug}`}>{t('assistant.adapt.back')}</Link>
       </p>
-    </div>
+    </Page>
   );
 }
 

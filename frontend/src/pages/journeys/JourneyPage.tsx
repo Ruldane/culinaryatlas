@@ -2,11 +2,10 @@ import { useMutation } from '@tanstack/react-query';
 import { Link } from 'react-router';
 
 import { describeProblem } from '@/components/forms/problems';
+import { Button } from '@/components/ui/Button';
 import { ConfirmButton } from '@/components/ui/ConfirmButton';
-import { PageTitle } from '@/components/ui/PageTitle';
 import { Waiting } from '@/components/ui/Waiting';
 import { RequireUser } from '@/features/accounts/RequireUser';
-import { HowItWorks } from '@/features/help/HowItWorks';
 import { Road } from '@/features/journeys/Road';
 import {
   downloadNotebook,
@@ -14,6 +13,7 @@ import {
   useJourney,
   useStartJourney,
 } from '@/features/journeys/useJourney';
+import { ToolPage } from '@/features/kitchen/ToolPage';
 import { RecipeCards } from '@/features/recipes/RecipeCards';
 import { formatDate, nameCountry, t } from '@/i18n';
 import type { JourneyState } from '@/lib/api';
@@ -24,15 +24,14 @@ export function JourneyPage() {
   return (
     <RequireUser>
       {() => (
-        <div className={styles.page}>
-          <PageTitle>{t('journey.title')}</PageTitle>
-          <header>
-            <h1>{t('journey.title')}</h1>
-            <HowItWorks tool="journey" />
-            <p>{t('journey.text')}</p>
-          </header>
+        <ToolPage
+          tool="journey"
+          title={t('journey.title')}
+          text={t('journey.text')}
+          className={styles.page}
+        >
           <Journey />
-        </div>
+        </ToolPage>
       )}
     </RequireUser>
   );
@@ -52,15 +51,14 @@ function Departure({ ready }: { ready: number }) {
     <section className={styles.departure} aria-labelledby="departure-title">
       <h2 id="departure-title">{t('journey.departure')}</h2>
       <p>{t('journey.ready', { stops: String(ready) })}</p>
-      <button
-        type="button"
+      <Button
         aria-disabled={start.isPending}
         onClick={() => {
           if (!start.isPending) start.mutate();
         }}
       >
         {t('journey.start')}
-      </button>
+      </Button>
       {start.error && <p role="alert">{describeProblem(start.error)}</p>}
     </section>
   );
@@ -116,15 +114,14 @@ function Notebook({ journey }: { journey: JourneyState }) {
       <h2 id="notebook-title">{t('journey.notebook')}</h2>
       <p>{t('journey.notebook.text')}</p>
       <div>
-        <button
-          type="button"
+        <Button
           aria-disabled={print.isPending}
           onClick={() => {
             if (!print.isPending) print.mutate();
           }}
         >
           {t('journey.print')}
-        </button>
+        </Button>
         <ConfirmButton
           label={t('journey.end')}
           question={t('journey.end.question')}

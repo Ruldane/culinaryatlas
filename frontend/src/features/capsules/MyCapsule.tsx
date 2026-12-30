@@ -3,7 +3,7 @@ import { LinkToSend } from '@/components/links/LinkToSend';
 import { ConfirmButton } from '@/components/ui/ConfirmButton';
 import { t } from '@/i18n';
 import type { CapsuleItem } from '@/lib/api';
-import { formatLongDay } from '@/lib/days';
+import { formatLongDay } from '@/i18n/days';
 
 import { Inside } from './Inside';
 import { Jar } from './Jar';

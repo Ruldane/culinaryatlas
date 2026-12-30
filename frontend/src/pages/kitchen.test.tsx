@@ -1,23 +1,72 @@
 import { screen, within } from '@testing-library/react';
 import userEvent from '@testing-library/user-event';
+import { http, HttpResponse } from 'msw';
 import { beforeEach, expect, test } from 'vitest';
 
+import { addDays, today } from '@/i18n/days';
 import { renderApp } from '@/test/render';
-import { ada, signedInAs } from '@/test/server';
+import { ada, server, signedInAs } from '@/test/server';
 
 beforeEach(() => {
   localStorage.clear();
 });
 
-test('the doors of the kitchen stand in groups', async () => {
+test('the doors of the kitchen stand in groups, by what a person comes to do', async () => {
   signedInAs(ada);
   renderApp('/kitchen');
 
-  const home = await screen.findByRole('region', { name: 'At home' });
+  const shop = await screen.findByRole('region', { name: 'Stock and shop' });
 
-  expect(within(home).getByRole('link', { name: 'Pantry' })).toHaveAttribute('href', '/pantry');
-  expect(within(home).queryByRole('link', { name: 'Messages' })).not.toBeInTheDocument();
+  expect(within(shop).getByRole('link', { name: 'Pantry' })).toHaveAttribute('href', '/pantry');
+  expect(within(shop).queryByRole('link', { name: 'Messages' })).not.toBeInTheDocument();
   expect(screen.queryByRole('region', { name: 'Administration' })).not.toBeInTheDocument();
+});
+
+const MEAL = { id: 'm1', servings: 2, batch: null };
+const JAR = { id: 'p1', name: 'spinach', quantity: null, unit: null, frozen: false };
+
+test('the kitchen first says where the person stands', async () => {
+  signedInAs(ada);
+  const recipe = { slug: 'chicken-tagine', title: 'Chicken tagine' };
+  server.use(
+    http.get('*/api/v1/me/meal-plan', () =>
+      HttpResponse.json({
+        items: [{ ...MEAL, day: addDays(today(), 1), slot: 'dinner', recipe }],
+      }),
+    ),
+    http.get('*/api/v1/me/pantry/items', () =>
+      HttpResponse.json({
+        reads_photos: false,
+        items: [
+          { ...JAR, expires_on: addDays(today(), 1) },
+          { ...JAR, id: 'p2', name: 'rice', expires_on: addDays(today(), 60) },
+        ],
+      }),
+    ),
+  );
+  renderApp('/kitchen');
+
+  const now = within(await screen.findByRole('region', { name: 'Where you stand' }));
+  expect(await now.findByRole('link', { name: 'Chicken tagine' })).toHaveAttribute(
+    'href',
+    '/recipes/chicken-tagine',
+  );
+  expect(await now.findByText(/^spinach, before/)).toBeInTheDocument();
+  expect(now.queryByText(/rice/)).not.toBeInTheDocument();
+  expect(now.getByText('No recipe waits to be shopped for.')).toBeInTheDocument();
+});
+
+test('a tool shows its neighbors, the way back and the place in the menu', async () => {
+  signedInAs(ada);
+  renderApp('/pantry');
+
+  const near = within(await screen.findByRole('navigation', { name: 'Stock and shop' }));
+
+  expect(near.getByRole('link', { name: 'All the tools' })).toHaveAttribute('href', '/kitchen');
+  expect(near.getByRole('link', { name: 'Pantry' })).toHaveAttribute('aria-current', 'page');
+  expect(near.getByRole('link', { name: 'Shopping lists' })).not.toHaveAttribute('aria-current');
+  const menu = within(screen.getByRole('navigation', { name: 'Main' }));
+  expect(menu.getByRole('link', { name: 'My kitchen' })).toHaveAttribute('aria-current', 'page');
 });
 
 test('a short list replaces the pictures, and the next visit remembers it', async () => {
@@ -62,14 +111,14 @@ test.each(['/kitchen', '/', '/wonders'])('the ten wonders stand together on %s',
   expect(links.map((link) => [link.textContent, link.getAttribute('href')])).toEqual(TEN);
 });
 
-test('the wonders come first in the kitchen, and the menu leads to them', async () => {
-  signedInAs(ada);
-  renderApp('/kitchen');
-  await screen.findByRole('region', { name: 'Little wonders' });
+test('the menu leads to the wonders, and a wonder leads back to them', async () => {
+  renderApp('/ghost');
 
-  expect(screen.getAllByRole('region')[0]).toHaveAccessibleName('Little wonders');
-  const menu = screen.getByRole('navigation', { name: 'Main' });
-  expect(within(menu).getByRole('link', { name: 'Wonders' })).toHaveAttribute('href', '/wonders');
+  const menu = within(await screen.findByRole('navigation', { name: 'Main' }));
+  const link = menu.getByRole('link', { name: 'Wonders' });
+  expect(link).toHaveAttribute('href', '/wonders');
+  expect(link).toHaveAttribute('aria-current', 'page');
+  expect(screen.getByRole('link', { name: 'All the wonders' })).toHaveAttribute('href', '/wonders');
 });
 
 test('the wonders become a list too, with the same choice as the kitchen', async () => {
@@ -105,5 +154,5 @@ test('the tools of the kitchen explain themselves on their doors', async () => {
 
   const office = await screen.findByRole('region', { name: 'Administration' });
   expect(within(office).queryByRole('button')).not.toBeInTheDocument();
-  expect(screen.getAllByRole('button', { name: /^How it works: / })).toHaveLength(36);
+  expect(screen.getAllByRole('button', { name: /^How it works: / })).toHaveLength(37);
 });

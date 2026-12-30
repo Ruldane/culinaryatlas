@@ -8,7 +8,7 @@ test('every page leads to the privacy page and to the rules, marked as drafts', 
   renderApp('/');
 
   await userEvent.click(await screen.findByRole('link', { name: 'Privacy' }));
-  expect(await screen.findByRole('heading', { level: 1 })).toHaveTextContent('Privacy');
+  expect(await screen.findByRole('heading', { level: 1, name: 'Privacy' })).toBeVisible();
   expect(screen.getByText(/^Draft\./)).toBeVisible();
   expect(screen.getByRole('link', { name: 'Copy or delete my data' })).toBeVisible();
 

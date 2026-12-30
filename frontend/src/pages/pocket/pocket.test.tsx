@@ -3,7 +3,7 @@ import userEvent from '@testing-library/user-event';
 import { http, HttpResponse } from 'msw';
 import { afterEach, expect, test, vi } from 'vitest';
 
-import { addTick, dropTicks, readTicks, withTicks } from '@/features/pocket/ticks';
+import { addTick, dropTicks, readTicks, withTicks } from '@/lib/ticks';
 import type { Shopping } from '@/lib/api';
 import { renderApp } from '@/test/render';
 import { ada, server, signedInAs } from '@/test/server';

@@ -38,6 +38,7 @@
   border-radius: 0;
   background: none;
   font-family: var(--font-display);
+  font-weight: var(--weight-display);
   font-size: var(--text-title);
 }
 
@@ -90,8 +91,8 @@
 /* Saving stays under the thumb, however long the recipe is. */
 .bar {
   position: sticky;
-  inset-block-end: 0;
-  z-index: 1;
+  inset-block-end: var(--bar-height);
+  z-index: var(--layer-float);
   display: flex;
   flex-wrap: wrap;
   align-items: center;

@@ -1,11 +1,13 @@
 import { keepPreviousData, useMutation, useQuery, useQueryClient } from '@tanstack/react-query';
 import { Link, useSearchParams } from 'react-router';
 
+import { PageHeader } from '@/components/ui/PageHeader';
+import { List, ListRow } from '@/components/ui/List';
+import { Page } from '@/components/ui/Page';
 import { Field } from '@/components/forms/Field';
 import { Form } from '@/components/forms/Form';
 import { describeProblem } from '@/components/forms/problems';
 import { ConfirmButton } from '@/components/ui/ConfirmButton';
-import { PageTitle } from '@/components/ui/PageTitle';
 import { RequireUser } from '@/features/accounts/RequireUser';
 import { RecipePlate } from '@/features/recipes/RecipePlate';
 import { formatDate, joinNames, nameCountry, t } from '@/i18n';
@@ -19,7 +21,6 @@ import {
   type WaitingRecipe,
 } from '@/lib/api';
 import styles from './ReviewsPage.module.css';
-import studio from '@/pages/studio/studio.module.css';
 
 export function ReviewsPage() {
   return <RequireUser administrator>{() => <Reviews />}</RequireUser>;
@@ -41,12 +42,8 @@ function Reviews() {
   const problem = waiting.error ?? hidden.error;
   const { items = [], total = 0, countries = [] } = waiting.data ?? {};
   return (
-    <div className={styles.page}>
-      <PageTitle>{t('reviews.title')}</PageTitle>
-      <header>
-        <h1>{t('reviews.title')}</h1>
-        <p>{t('reviews.text')}</p>
-      </header>
+    <Page title={t('reviews.title')} className={styles.page}>
+      <PageHeader title={t('reviews.title')} text={t('reviews.text')} />
       {problem && <p role="alert">{describeProblem(problem)}</p>}
       {waiting.data?.items.length === 0 && <p>{t('reviews.empty')}</p>}
       {countries.length > 0 && (
@@ -83,14 +80,14 @@ function Reviews() {
       {hidden.data && hidden.data.length > 0 && (
         <section aria-labelledby="hidden-title">
           <h2 id="hidden-title">{t('reviews.hidden')}</h2>
-          <ul className={studio.recipes}>
+          <List>
             {hidden.data.map((item) => (
               <HiddenRow key={item.slug} item={item} />
             ))}
-          </ul>
+          </List>
         </section>
       )}
-    </div>
+    </Page>
   );
 }
 
@@ -155,8 +152,7 @@ function HiddenRow({ item }: { item: HiddenRecipe }) {
     onSuccess: () => queries.invalidateQueries(),
   });
   return (
-    <li>
-      <span className={studio.name}>{item.title}</span>
+    <ListRow title={item.title}>
       <small>{t('reviews.hidden.since', { date: formatDate(item.hidden_at) })}</small>
       <details>
         <summary>{t('reviews.show')}</summary>
@@ -167,6 +163,6 @@ function HiddenRow({ item }: { item: HiddenRecipe }) {
           <Field name="note" label={t('tools.hide.reason')} required />
         </Form>
       </details>
-    </li>
+    </ListRow>
   );
 }

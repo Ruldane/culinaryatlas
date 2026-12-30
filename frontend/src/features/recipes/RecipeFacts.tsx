@@ -2,7 +2,7 @@ import { t } from '@/i18n';
 import type { RecipeDetail } from '@/lib/api';
 
 import { describeTime } from './describeTime';
-import { formatMinutes } from './quantity';
+import { formatMinutes } from '@/i18n/quantity';
 import styles from './RecipeFacts.module.css';
 
 /** Servings, difficulty and time. What an AI estimated says so. An unknown fact takes no place. */

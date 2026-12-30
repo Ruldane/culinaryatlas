@@ -6,7 +6,7 @@ import { describeProblem } from '@/components/forms/problems';
 import { useCurrentUser } from '@/features/accounts/useSession';
 import { joinNames, t } from '@/i18n';
 import { costPlate, dataOf, type PlateCost as Cost } from '@/lib/api';
-import { formatMoney } from '@/lib/money';
+import { formatMoney } from '@/i18n/money';
 
 import styles from './PlateCost.module.css';
 import { useShops } from './useShops';

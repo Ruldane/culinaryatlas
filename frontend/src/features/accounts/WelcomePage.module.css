@@ -28,7 +28,7 @@
   border: 2px solid var(--color-ink);
   border-radius: 1.4rem;
   background: var(--color-surface);
-  box-shadow: 0.6rem 0.6rem 0 var(--color-ink);
+  box-shadow: var(--shadow-raised);
   animation: arrive 620ms var(--ease-serve) both;
 }
 

@@ -19,6 +19,12 @@
 .choices div {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(min(100%, 9.5rem), 1fr));
+  gap: 0 var(--space-4);
+}
+
+/* Whole sentences need the width of a line. */
+.choices div:has(> [data-long]) {
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 20rem), 1fr));
 }
 
 .choices label {
@@ -26,6 +32,8 @@
   align-items: center;
   gap: var(--space-3);
   min-block-size: 2.75rem;
+  padding-block: var(--space-1);
+  line-height: 1.35;
   cursor: pointer;
 }
 

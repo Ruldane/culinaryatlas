@@ -1,15 +1,16 @@
 import { Link } from 'react-router';
 
-import { FormPage } from '@/components/forms/FormPage';
 import { describeProblem } from '@/components/forms/problems';
+import { ButtonAnchor } from '@/components/ui/Button';
+import { Panel } from '@/components/ui/Panel';
 import { Waiting } from '@/components/ui/Waiting';
 import { RequireUser } from '@/features/accounts/RequireUser';
-import { HowItWorks } from '@/features/help/HowItWorks';
+import { ToolPage } from '@/features/kitchen/ToolPage';
 import { EmptyPlate } from '@/features/pictures/EmptyPlate';
 import { useReminders } from '@/features/reminders/useReminders';
 import { language, t } from '@/i18n';
 import type { Reminder } from '@/lib/api';
-import { formatDay, formatWeekday, today } from '@/lib/days';
+import { formatDay, formatWeekday, today } from '@/i18n/days';
 
 import styles from './reminders.module.css';
 
@@ -24,52 +25,53 @@ function Loaded() {
   const ahead = reminders?.filter((one) => !one.late) ?? [];
   const days = [...new Set(ahead.map(({ due }) => due))];
   return (
-    <FormPage
+    <ToolPage
+      tool="reminders"
       title={t('reminders.title')}
       text={t('reminders.text')}
-      help={<HowItWorks tool="reminders" />}
       aside={<Link to="/plan">{t('plan.title')}</Link>}
     >
-      {error && <p role="alert">{describeProblem(error)}</p>}
-      {!reminders && !error && <Waiting />}
-      {reminders?.length === 0 && (
-        <EmptyPlate foods={['lemon', 'bread', 'pepper']}>
-          <p>{t('reminders.none')}</p>
-        </EmptyPlate>
-      )}
-      {days.map((due) => (
-        <Evening
-          key={due}
-          id={due}
-          title={
-            due === day
-              ? t('reminders.tonight')
-              : t('reminders.on', { weekday: formatWeekday(due), day: formatDay(due) })
-          }
-          reminders={ahead.filter((one) => one.due === due)}
-        />
-      ))}
-      {late.length > 0 && (
-        <Evening
-          id="late"
-          title={t('reminders.late')}
-          text={t('reminders.late.text')}
-          reminders={late}
-        />
-      )}
-      {ahead.length > 0 && (
-        <p>
-          {/* A file for the calendar of the phone: the site itself wakes nobody up. */}
-          <a
-            className="button"
-            href={`/api/v1/me/reminders/calendar?today=${day}&language=${language}`}
-            download
-          >
-            {t('reminders.calendar')}
-          </a>
-        </p>
-      )}
-    </FormPage>
+      <Panel>
+        {error && <p role="alert">{describeProblem(error)}</p>}
+        {!reminders && !error && <Waiting />}
+        {reminders?.length === 0 && (
+          <EmptyPlate foods={['lemon', 'bread', 'pepper']}>
+            <p>{t('reminders.none')}</p>
+          </EmptyPlate>
+        )}
+        {days.map((due) => (
+          <Evening
+            key={due}
+            id={due}
+            title={
+              due === day
+                ? t('reminders.tonight')
+                : t('reminders.on', { weekday: formatWeekday(due), day: formatDay(due) })
+            }
+            reminders={ahead.filter((one) => one.due === due)}
+          />
+        ))}
+        {late.length > 0 && (
+          <Evening
+            id="late"
+            title={t('reminders.late')}
+            text={t('reminders.late.text')}
+            reminders={late}
+          />
+        )}
+        {ahead.length > 0 && (
+          <p>
+            {/* A file for the calendar of the phone: the site itself wakes nobody up. */}
+            <ButtonAnchor
+              href={`/api/v1/me/reminders/calendar?today=${day}&language=${language}`}
+              download
+            >
+              {t('reminders.calendar')}
+            </ButtonAnchor>
+          </p>
+        )}
+      </Panel>
+    </ToolPage>
   );
 }
 

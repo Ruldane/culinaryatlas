@@ -4,7 +4,8 @@ import { useParams } from 'react-router';
 import { describeProblem } from '@/components/forms/problems';
 import { MoreButton } from '@/components/ui/MoreButton';
 import { Notice } from '@/components/ui/Notice';
-import { PageTitle } from '@/components/ui/PageTitle';
+import { Page } from '@/components/ui/Page';
+import { PageHeader } from '@/components/ui/PageHeader';
 import { Waiting } from '@/components/ui/Waiting';
 import { useCurrentUser } from '@/features/accounts/useSession';
 import { CookActions } from '@/features/community/CookActions';
@@ -30,10 +31,8 @@ export function CookPage() {
   if (error) return <Notice title={t('error.title')} text={describeProblem(error)} />;
   if (!cook) return <Waiting />;
   return (
-    <article className={styles.cook}>
-      <PageTitle>{cook.display_name}</PageTitle>
-      <h1>{cook.display_name}</h1>
-      <p className={styles.handle}>@{cook.handle}</p>
+    <Page title={cook.display_name}>
+      <PageHeader title={cook.display_name} text={`@${cook.handle}`} />
       <p className={styles.biography}>{cook.biography || t('cook.empty')}</p>
       <p>
         {cook.follower_count === 1
@@ -42,7 +41,7 @@ export function CookPage() {
       </p>
       {user && <CookActions cook={cook} />}
       <CookRecipes handle={cook.handle} />
-    </article>
+    </Page>
   );
 }
 

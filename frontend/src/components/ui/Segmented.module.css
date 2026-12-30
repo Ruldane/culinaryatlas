@@ -1,0 +1,31 @@
+@layer ui {
+  .group {
+    display: inline-flex;
+    gap: var(--space-1);
+    padding: var(--space-1);
+    border-radius: var(--radius-control);
+    background: var(--color-tint);
+  }
+
+  .group button {
+    min-block-size: 2.75rem;
+    padding: var(--space-1) var(--space-4);
+    border: 0;
+    border-radius: calc(var(--radius-control) - var(--space-1) / 2);
+    background: transparent;
+    color: var(--color-ink);
+    font: inherit;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color var(--duration-feedback);
+  }
+
+  .group button:hover {
+    background: var(--color-border);
+  }
+
+  .group button[aria-pressed='true'] {
+    background: var(--color-surface);
+    box-shadow: var(--shadow-rest);
+  }
+}

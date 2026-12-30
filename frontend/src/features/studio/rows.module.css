@@ -43,6 +43,7 @@
   content: counter(step);
   color: var(--color-accent);
   font-family: var(--font-display);
+  font-weight: var(--weight-display);
   font-size: 2.5rem;
   line-height: 1;
 }

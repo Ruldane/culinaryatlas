@@ -9,6 +9,7 @@ import { capsules } from './capsules';
 import { common } from './common';
 import { community } from './community';
 import { cooking } from './cooking';
+import { design } from './design';
 import { dinners } from './dinners';
 import { duels } from './duels';
 import { ghosts } from './ghosts';
@@ -67,6 +68,7 @@ export const subjects = [
   shops,
   ideas,
   journal,
+  design,
   dinners,
   postcards,
   time,
@@ -109,6 +111,7 @@ export const texts = {
   ...shops,
   ...ideas,
   ...journal,
+  ...design,
   ...dinners,
   ...postcards,
   ...time,

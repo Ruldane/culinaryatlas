@@ -5,6 +5,7 @@ import { Link, useLocation } from 'react-router';
 import { Field } from '@/components/forms/Field';
 import { Form } from '@/components/forms/Form';
 import { describeProblem } from '@/components/forms/problems';
+import { Button } from '@/components/ui/Button';
 import { ConfirmButton } from '@/components/ui/ConfirmButton';
 import { MoreButton } from '@/components/ui/MoreButton';
 import { useCurrentUser } from '@/features/accounts/useSession';
@@ -103,15 +104,14 @@ function Comment({ comment, mayReport }: { comment: CommentItem; mayReport: bool
       )}
       {comment.mine ? (
         <div className={styles.actions}>
-          <button
-            type="button"
-            className="quiet"
+          <Button
+            variant="secondary"
             onClick={() => {
               setEditing(!editing);
             }}
           >
             {t(editing ? 'comments.cancel' : 'comments.edit')}
-          </button>
+          </Button>
           <ConfirmButton
             label={t('comments.delete')}
             question={t('comments.delete.question')}

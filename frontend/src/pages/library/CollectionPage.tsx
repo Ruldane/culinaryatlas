@@ -1,12 +1,14 @@
 import { useInfiniteQuery, useMutation } from '@tanstack/react-query';
 import { Link, useNavigate, useParams } from 'react-router';
 
+import { PageHeader } from '@/components/ui/PageHeader';
+import { Page } from '@/components/ui/Page';
 import { Field } from '@/components/forms/Field';
 import { Form } from '@/components/forms/Form';
 import { describeProblem } from '@/components/forms/problems';
+import { Button } from '@/components/ui/Button';
 import { ConfirmButton } from '@/components/ui/ConfirmButton';
 import { Notice } from '@/components/ui/Notice';
-import { PageTitle } from '@/components/ui/PageTitle';
 import { Waiting } from '@/components/ui/Waiting';
 import { RequireUser } from '@/features/accounts/RequireUser';
 import { collectionKey, useRefreshLibrary } from '@/features/library/useLibrary';
@@ -58,28 +60,23 @@ function Collection() {
   if (!first) return <Waiting />;
   const recipes = query.data?.pages.flatMap((page) => page.items) ?? [];
   return (
-    <div className={styles.page}>
-      <PageTitle>{first.name}</PageTitle>
-      <header>
-        <Link to="/saved">{t('saved.title')}</Link>
-        <h1>{first.name}</h1>
-      </header>
+    <Page title={first.name} className={styles.page}>
+      <PageHeader title={first.name} actions={<Link to="/saved">{t('saved.title')}</Link>} />
       {problem && <p role="alert">{describeProblem(problem)}</p>}
       {recipes.length === 0 && <p>{t('collection.empty')}</p>}
       <RecipeRows
         heading="h2"
         recipes={recipes}
         action={({ slug, title }) => (
-          <button
-            type="button"
-            className="quiet"
+          <Button
+            variant="secondary"
             aria-label={t('collection.takeOut.label', { title })}
             onClick={() => {
               takeOut.mutate(slug);
             }}
           >
             {t('collection.takeOut')}
-          </button>
+          </Button>
         )}
       />
       <MoreButton query={query} />
@@ -110,6 +107,6 @@ function Collection() {
           }}
         />
       </details>
-    </div>
+    </Page>
   );
 }

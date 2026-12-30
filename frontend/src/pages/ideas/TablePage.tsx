@@ -4,11 +4,11 @@ import { useState } from 'react';
 import { Choices } from '@/components/forms/Choices';
 import { Field } from '@/components/forms/Field';
 import { Form } from '@/components/forms/Form';
-import { PageTitle } from '@/components/ui/PageTitle';
+import { Button } from '@/components/ui/Button';
 import { LeftOutNote } from '@/features/household/LeftOutNote';
 import { ALLERGENS, OTHER_GROUPS, readList } from '@/features/household/usePreferences';
+import { ToolPage } from '@/features/kitchen/ToolPage';
 import { RecipeRows } from '@/features/recipes/RecipeRows';
-import { HowItWorks } from '@/features/help/HowItWorks';
 import { joinNames, t } from '@/i18n';
 import { dataOf, type FoodGroup, setTable, type TableAnswer, type TableDish } from '@/lib/api';
 
@@ -45,13 +45,7 @@ export function TablePage() {
     },
   });
   return (
-    <div className={styles.page}>
-      <PageTitle>{t('table.title')}</PageTitle>
-      <header>
-        <h1>{t('table.title')}</h1>
-        <HowItWorks tool="table" />
-        <p>{t('table.text')}</p>
-      </header>
+    <ToolPage tool="table" title={t('table.title')} text={t('table.text')} className={styles.page}>
       <Form submitLabel={t('table.submit')} onSubmit={(values) => find.mutateAsync(values)}>
         <ul className={styles.guests}>
           {seats.map((seat, place) => (
@@ -70,20 +64,19 @@ export function TablePage() {
           ))}
         </ul>
         {seats.length < MOST_GUESTS && (
-          <button
-            type="button"
-            className="quiet"
+          <Button
+            variant="secondary"
             onClick={() => {
               const id = Math.max(0, ...seats.map((seat) => seat.id)) + 1;
               setSeats([...seats, { id, groups: [] }]);
             }}
           >
             {t('table.add')}
-          </button>
+          </Button>
         )}
       </Form>
       {find.data && <Results answer={find.data} />}
-    </div>
+    </ToolPage>
   );
 }
 
@@ -119,9 +112,9 @@ function GuestSeat({ seat, number, alone, onGroups, onRemove }: GuestSeatProps) 
         autoComplete="off"
       />
       {!alone && (
-        <button type="button" className="quiet" onClick={onRemove}>
+        <Button variant="secondary" onClick={onRemove}>
           {t('table.remove', { name: title })}
-        </button>
+        </Button>
       )}
     </li>
   );

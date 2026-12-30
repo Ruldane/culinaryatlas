@@ -1,0 +1,50 @@
+.mark {
+  display: grid;
+  place-items: center;
+  inline-size: 1.5rem;
+  block-size: 1.5rem;
+  margin-inline-start: calc(-1 * var(--space-2));
+  border-radius: 50%;
+  background: var(--tone, var(--color-warm));
+  font-weight: 700;
+}
+
+.strip {
+  display: grid;
+  justify-items: start;
+  gap: var(--space-4);
+  padding: var(--space-4);
+  border-radius: var(--radius-card);
+  background: var(--color-tint);
+}
+
+.strip[hidden] {
+  display: none;
+}
+
+.words {
+  display: grid;
+  gap: var(--space-4) var(--space-5);
+  margin: 0;
+}
+
+.words dt {
+  font-weight: 700;
+}
+
+.words dd {
+  max-inline-size: 48ch;
+  margin: 0;
+}
+
+@media (min-width: 60rem) {
+  .strip {
+    grid-template-columns: minmax(0, 1fr) auto;
+    align-items: center;
+    padding: var(--space-4) var(--space-5);
+  }
+
+  .words {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}

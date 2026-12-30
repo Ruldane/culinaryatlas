@@ -7,6 +7,7 @@ import { Field } from '@/components/forms/Field';
 import { Form } from '@/components/forms/Form';
 import { FormPage } from '@/components/forms/FormPage';
 import { describeProblem } from '@/components/forms/problems';
+import { Button } from '@/components/ui/Button';
 import { Waiting } from '@/components/ui/Waiting';
 import { RequireUser } from '@/features/accounts/RequireUser';
 import { COMMUNITY, useRefreshCommunity } from '@/features/community/useCommunity';
@@ -96,16 +97,15 @@ function Blocks() {
         {people.map(({ handle, display_name }) => (
           <li key={handle}>
             <Link to={`/cooks/${handle}`}>{display_name}</Link>
-            <button
-              type="button"
-              className="quiet"
+            <Button
+              variant="secondary"
               aria-label={`${t('cook.unblock')} ${display_name}`}
               onClick={() => {
                 allow.mutate(handle);
               }}
             >
               {t('cook.unblock')}
-            </button>
+            </Button>
           </li>
         ))}
       </ul>

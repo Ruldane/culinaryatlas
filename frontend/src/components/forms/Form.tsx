@@ -1,6 +1,7 @@
 import { useMutation } from '@tanstack/react-query';
 import { type ReactNode, useEffect, useRef } from 'react';
 
+import { Button } from '@/components/ui/Button';
 import { ApiFailure } from '@/lib/api';
 
 import styles from './Form.module.css';
@@ -46,9 +47,9 @@ export function Form({ submitLabel, onSubmit, children, success }: FormProps) {
       <RefusedFields value={fields}>{children}</RefusedFields>
       <div className={styles.actions}>
         {/* Not disabled while it waits: that would take the focus away. */}
-        <button type="submit" aria-disabled={isPending}>
+        <Button type="submit" aria-disabled={isPending}>
           {submitLabel}
-        </button>
+        </Button>
         <p role="status" className={styles.success}>
           {isSuccess ? success : null}
         </p>

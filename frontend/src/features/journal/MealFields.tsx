@@ -1,7 +1,7 @@
 import { Field } from '@/components/forms/Field';
 import { t } from '@/i18n';
 import type { JournalEntry } from '@/lib/api';
-import { today } from '@/lib/days';
+import { today } from '@/i18n/days';
 
 const RATINGS = [
   ['', t('journal.rating.none')],

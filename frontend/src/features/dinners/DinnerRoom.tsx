@@ -1,9 +1,10 @@
 import { type ReactNode, useEffect, useRef, useState } from 'react';
 import { Link } from 'react-router';
 
+import { Button } from '@/components/ui/Button';
 import { type Bell, createBell } from '@/features/cooking/bell';
 import { useWakeLock } from '@/features/cooking/useWakeLock';
-import { formatDuration } from '@/features/recipes/quantity';
+import { formatDuration } from '@/i18n/quantity';
 import { RecipePlate } from '@/features/recipes/RecipePlate';
 import { formatMoment, t } from '@/i18n';
 import type { Progress, Room, Seat } from '@/lib/api';
@@ -52,16 +53,15 @@ export function DinnerRoom({ room, receivedAt, onProgress, children }: DinnerRoo
         {together ? t('dinners.enjoy') : due !== null && t('dinners.due', { step: due + 1 })}
       </p>
       <div className={styles.buttons}>
-        <button
-          type="button"
-          className={me.seated ? 'quiet' : undefined}
+        <Button
+          variant={me.seated ? 'secondary' : 'primary'}
           aria-pressed={me.seated}
           onClick={() => {
             onProgress({ seated: !me.seated });
           }}
         >
           {t(me.seated ? 'dinners.standUp' : 'dinners.sitDown')}
-        </button>
+        </Button>
         <Sound due={due} />
       </div>
       <Steps room={room} me={me} other={other} left={left} onProgress={onProgress} />
@@ -103,9 +103,8 @@ function Sound({ due }: { due: number | null }) {
     if (on && due !== null) bell.current?.ring();
   }, [on, due]);
   return (
-    <button
-      type="button"
-      className="quiet"
+    <Button
+      variant="secondary"
       aria-pressed={on}
       onClick={() => {
         bell.current ??= createBell();
@@ -114,7 +113,7 @@ function Sound({ due }: { due: number | null }) {
       }}
     >
       {t('dinners.bell')}
-    </button>
+    </Button>
   );
 }
 
@@ -147,9 +146,8 @@ function Steps({ room, me, other, left, onProgress }: StepsProps) {
                 </small>
               )}
             </div>
-            <button
-              type="button"
-              className={done ? 'quiet' : undefined}
+            <Button
+              variant={done ? 'secondary' : 'primary'}
               aria-pressed={done}
               aria-label={t('dinners.done.label', { step: index + 1 })}
               onClick={() => {
@@ -157,7 +155,7 @@ function Steps({ room, me, other, left, onProgress }: StepsProps) {
               }}
             >
               {t('dinners.done')}
-            </button>
+            </Button>
           </li>
         );
       })}

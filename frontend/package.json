@@ -20,6 +20,7 @@
     "shapes": "node scripts/shapes.mjs"
   },
   "dependencies": {
+    "@fontsource-variable/fraunces": "^6.0.2",
     "@fontsource-variable/hanken-grotesk": "^6.0.1",
     "@fontsource/caprasimo": "^6.0.0",
     "@tanstack/react-query": "^5.109.0",

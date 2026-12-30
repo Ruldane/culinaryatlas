@@ -1,6 +1,7 @@
 import type { ReactNode } from 'react';
 
 import { describeProblem } from '@/components/forms/problems';
+import { Button } from '@/components/ui/Button';
 import { countRecipes, t } from '@/i18n';
 
 import type { Filters } from './filters';
@@ -44,8 +45,7 @@ export function RecipeResults({ filters, main = false, children }: RecipeResults
         recipes={data?.pages.flatMap((page) => page.items) ?? []}
       />
       {hasNextPage && (
-        <button
-          type="button"
+        <Button
           className={styles.more}
           aria-disabled={isFetchingNextPage}
           onClick={() => {
@@ -53,7 +53,7 @@ export function RecipeResults({ filters, main = false, children }: RecipeResults
           }}
         >
           {t('search.more')}
-        </button>
+        </Button>
       )}
     </>
   );

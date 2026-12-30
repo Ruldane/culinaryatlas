@@ -5,17 +5,18 @@ import { Link } from 'react-router';
 import { Field } from '@/components/forms/Field';
 import { Form } from '@/components/forms/Form';
 import { describeProblem } from '@/components/forms/problems';
-import { PageTitle } from '@/components/ui/PageTitle';
+import { Button } from '@/components/ui/Button';
 import { Waiting } from '@/components/ui/Waiting';
+import { Panel } from '@/components/ui/Panel';
 import { RequireUser } from '@/features/accounts/RequireUser';
 import { LeftOutNote } from '@/features/household/LeftOutNote';
 import { MatchLines } from '@/features/household/MatchLines';
+import { ToolPage } from '@/features/kitchen/ToolPage';
 import { MeasureFields } from '@/features/planning/MeasureFields';
 import { PANTRY_MATCHES, usePantry, useRefreshPlanning } from '@/features/planning/usePlanning';
-import { formatQuantity } from '@/features/recipes/quantity';
+import { formatQuantity } from '@/i18n/quantity';
 import { RecipeRows } from '@/features/recipes/RecipeRows';
 import { readMeasure } from '@/features/recipes/units';
-import { HowItWorks } from '@/features/help/HowItWorks';
 import { joinNames, t } from '@/i18n';
 import {
   addToPantry,
@@ -25,7 +26,7 @@ import {
   type PantryEntry,
   removePantryItem,
 } from '@/lib/api';
-import { daysBetween, formatDay, today } from '@/lib/days';
+import { daysBetween, formatDay, today } from '@/i18n/days';
 
 import styles from './planning.module.css';
 
@@ -46,14 +47,13 @@ function Pantry() {
   // A new form after each item, with the first field ready for the next one.
   const [added, setAdded] = useState(0);
   return (
-    <div className={styles.page}>
-      <PageTitle>{t('pantry.title')}</PageTitle>
-      <header>
-        <h1>{t('pantry.title')}</h1>
-        <HowItWorks tool="pantry" />
-        {pantry?.reads_photos && <Link to="/pantry/photo">{t('shelf.link')}</Link>}
-      </header>
-      <div className={styles.label}>
+    <ToolPage
+      tool="pantry"
+      title={t('pantry.title')}
+      actions={pantry?.reads_photos && <Link to="/pantry/photo">{t('shelf.link')}</Link>}
+      className={styles.page}
+    >
+      <Panel className={styles.label}>
         <Form
           key={added}
           submitLabel={t('pantry.add')}
@@ -65,11 +65,11 @@ function Pantry() {
         >
           <ItemFields focused={added > 0} />
         </Form>
-      </div>
+      </Panel>
       {error && <p role="alert">{describeProblem(error)}</p>}
       {items ? <Shelves items={items} /> : !error && <Waiting />}
       {items && items.length > 0 && <Meals />}
-    </div>
+    </ToolPage>
   );
 }
 
@@ -151,15 +151,14 @@ function Jar({ item }: { item: PantryEntry }) {
         >
           <ItemFields item={item} focused />
         </Form>
-        <button
-          type="button"
-          className="quiet"
+        <Button
+          variant="secondary"
           onClick={() => {
             setChanging(false);
           }}
         >
           {t('pantry.keep')}
-        </button>
+        </Button>
       </div>
     );
   }
@@ -172,26 +171,24 @@ function Jar({ item }: { item: PantryEntry }) {
       {item.expires_on && <DateNote day={item.expires_on} />}
       {remove.error && <p role="alert">{describeProblem(remove.error)}</p>}
       <div className={styles.buttons}>
-        <button
-          type="button"
-          className="quiet"
+        <Button
+          variant="secondary"
           aria-label={t('pantry.change.label', { name: item.name })}
           onClick={() => {
             setChanging(true);
           }}
         >
           {t('pantry.change')}
-        </button>
-        <button
-          type="button"
-          className="quiet"
+        </Button>
+        <Button
+          variant="secondary"
           aria-label={t('pantry.remove.label', { name: item.name })}
           onClick={() => {
             remove.mutate();
           }}
         >
           {t('pantry.remove')}
-        </button>
+        </Button>
       </div>
     </div>
   );

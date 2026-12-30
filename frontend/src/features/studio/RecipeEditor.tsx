@@ -5,6 +5,7 @@ import { useNavigate } from 'react-router';
 
 import { Field } from '@/components/forms/Field';
 import { describeProblem, RefusedFields } from '@/components/forms/problems';
+import { Button } from '@/components/ui/Button';
 import { COURSES } from '@/features/recipes/filters';
 import { t } from '@/i18n';
 import { ApiFailure, dataOf, type Draft, saveDraft, submitDraft } from '@/lib/api';
@@ -145,7 +146,7 @@ export function RecipeEditor({ draft }: { draft: Draft }) {
               <input type="checkbox" required name="rights" />
               {t('studio.send.rights')}
             </label>
-            <button
+            <Button
               type="submit"
               onClick={(event) => {
                 // The other boxes are checked by the server. This one is a promise.
@@ -156,16 +157,16 @@ export function RecipeEditor({ draft }: { draft: Draft }) {
               }}
             >
               {t('studio.send.submit')}
-            </button>
+            </Button>
           </section>
           <div className={styles.bar}>
             <p role="status">{t(`studio.state.${state}`)}</p>
-            <button type="button" className="quiet" onClick={ask('preview')}>
+            <Button variant="secondary" onClick={ask('preview')}>
               {t('studio.preview')}
-            </button>
-            <button type="button" aria-disabled={isPending} onClick={ask('save')}>
+            </Button>
+            <Button aria-disabled={isPending} onClick={ask('save')}>
               {t('studio.save')}
-            </button>
+            </Button>
           </div>
         </form>
       </RefusedFields>

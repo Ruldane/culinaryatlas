@@ -1,12 +1,13 @@
 import { useId, useState } from 'react';
 import { Link, useSearchParams } from 'react-router';
 
+import { PageHeader } from '@/components/ui/PageHeader';
+import { Page } from '@/components/ui/Page';
 import { describeProblem } from '@/components/forms/problems';
-import { PageTitle } from '@/components/ui/PageTitle';
 import { Waiting } from '@/components/ui/Waiting';
 import { useBasket } from '@/features/basket/basket';
 import { useTimeline } from '@/features/ideas/useIdeas';
-import { formatDuration } from '@/features/recipes/quantity';
+import { formatDuration } from '@/i18n/quantity';
 import { t } from '@/i18n';
 import type { TimedStep, Timeline } from '@/lib/api';
 
@@ -23,12 +24,8 @@ export function TimelinePage() {
   const slugs = (asked.length > 0 ? asked : basket.map(({ slug }) => slug)).slice(0, MOST_DISHES);
   const { data, error } = useTimeline(slugs);
   return (
-    <div className={styles.page}>
-      <PageTitle>{t('timeline.title')}</PageTitle>
-      <header>
-        <h1>{t('timeline.title')}</h1>
-        <p>{t('timeline.text')}</p>
-      </header>
+    <Page title={t('timeline.title')} className={styles.page}>
+      <PageHeader title={t('timeline.title')} text={t('timeline.text')} />
       {slugs.length === 0 && (
         <p>
           {t('timeline.none')} <Link to="/basket">{t('timeline.toBasket')}</Link>
@@ -37,7 +34,7 @@ export function TimelinePage() {
       {error && <p role="alert">{describeProblem(error)}</p>}
       {slugs.length > 0 && !data && !error && <Waiting />}
       {data && <Plan timeline={data} />}
-    </div>
+    </Page>
   );
 }
 

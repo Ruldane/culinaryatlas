@@ -1,12 +1,15 @@
 import { useState } from 'react';
 
+import { Segmented } from '@/components/ui/Segmented';
 import { t } from '@/i18n';
 import { readStored, store } from '@/lib/stored';
 
-import type { View } from './Rooms';
-import styles from './ViewChoice.module.css';
+export type View = 'pictures' | 'list';
 
-const VIEWS = ['pictures', 'list'] as const satisfies readonly View[];
+const VIEWS = [
+  ['pictures', t('kitchen.view.pictures')],
+  ['list', t('kitchen.view.list')],
+] as const satisfies readonly (readonly [View, string])[];
 
 /** One choice for every page of doors, kept in this browser. */
 export function useView() {
@@ -25,22 +28,7 @@ interface ViewChoiceProps {
   onChoose: (view: View) => void;
 }
 
-/** Two halves of one switch: pictures, or a list. */
+/** Doors with what is behind them, or their names only. */
 export function ViewChoice({ view, onChoose }: ViewChoiceProps) {
-  return (
-    <div role="group" aria-label={t('kitchen.view')} className={styles.views}>
-      {VIEWS.map((name) => (
-        <button
-          key={name}
-          type="button"
-          aria-pressed={view === name}
-          onClick={() => {
-            onChoose(name);
-          }}
-        >
-          {t(`kitchen.view.${name}`)}
-        </button>
-      ))}
-    </div>
-  );
+  return <Segmented label={t('kitchen.view')} options={VIEWS} chosen={view} onChoose={onChoose} />;
 }

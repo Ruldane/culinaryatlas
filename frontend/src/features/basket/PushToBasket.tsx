@@ -1,6 +1,7 @@
 import { useRef, useState } from 'react';
 import { Link } from 'react-router';
 
+import { Button } from '@/components/ui/Button';
 import { FoodPicture } from '@/features/pictures/FoodPicture';
 import { picturesOf } from '@/features/pictures/pictureOf';
 import { t } from '@/i18n';
@@ -25,9 +26,8 @@ export function PushToBasket({ item, foods = [], small = false }: PushToBasketPr
   const label = t(inside ? 'basket.pushed.label' : 'basket.push.label', { title: item.title });
   return (
     <div className={small ? styles.pushSmall : styles.push}>
-      <button
-        type="button"
-        className={small ? 'quiet' : undefined}
+      <Button
+        variant={small ? 'secondary' : 'primary'}
         aria-label={small ? label : undefined}
         onClick={() => {
           const taken = pushToBasket(item);
@@ -42,7 +42,7 @@ export function PushToBasket({ item, foods = [], small = false }: PushToBasketPr
           {small && <BasketDrawing />}
         </span>
         {!small && t('basket.push')}
-      </button>
+      </Button>
       {small ? (
         <span>{full ? t('basket.full') : inside && t('basket.inside')}</span>
       ) : (

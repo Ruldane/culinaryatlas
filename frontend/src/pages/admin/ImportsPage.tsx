@@ -5,11 +5,12 @@ import { Field } from '@/components/forms/Field';
 import { Form } from '@/components/forms/Form';
 import { FormPage } from '@/components/forms/FormPage';
 import { describeProblem } from '@/components/forms/problems';
+import { List, ListRow } from '@/components/ui/List';
+import { Tag } from '@/components/ui/Tag';
 import { RequireUser } from '@/features/accounts/RequireUser';
 import { useCountries } from '@/features/atlas/useAtlas';
 import { hasMessage, t } from '@/i18n';
 import { dataOf, type ImportedPage, listImports, requestImports } from '@/lib/api';
-import studio from '@/pages/studio/studio.module.css';
 
 const QUERY_KEY = ['imports'];
 
@@ -57,11 +58,11 @@ function Imports() {
         <h2 id="imports-title">{t('imports.list')}</h2>
         {list.error && <p role="alert">{describeProblem(list.error)}</p>}
         {list.data?.length === 0 && <p>{t('imports.empty')}</p>}
-        <ul className={studio.recipes}>
+        <List>
           {list.data?.map((item) => (
             <ImportRow key={item.id} item={item} />
           ))}
-        </ul>
+        </List>
       </section>
     </FormPage>
   );
@@ -70,13 +71,12 @@ function Imports() {
 function ImportRow({ item }: { item: ImportedPage }) {
   const reason = `imports.reason.${item.reason ?? ''}`;
   return (
-    <li>
-      <span className={studio.name}>{item.page.replace(/^Cookbook:/, '')}</span>
-      <span className={studio.status}>{t(`imports.status.${item.status}`)}</span>
+    <ListRow title={item.page.replace(/^Cookbook:/, '')}>
+      <Tag>{t(`imports.status.${item.status}`)}</Tag>
       {hasMessage(reason) && <small>{t(reason)}</small>}
       {item.in_review && item.recipe_id && (
         <Link to={`/admin/reviews/${item.recipe_id}`}>{t('imports.read')}</Link>
       )}
-    </li>
+    </ListRow>
   );
 }

@@ -1,6 +1,7 @@
 import { type KeyboardEvent, useCallback } from 'react';
 import { type BlockerFunction, useBeforeUnload, useBlocker } from 'react-router';
 
+import { Button } from '@/components/ui/Button';
 import { focusOnShow } from '@/components/ui/focus';
 import { t } from '@/i18n';
 
@@ -40,8 +41,7 @@ export function LeaveGuard({ active }: { active: boolean }) {
     >
       <h2 id="leave-title">{t('leave.title')}</h2>
       <p id="leave-text">{t('leave.text')}</p>
-      <button
-        type="button"
+      <Button
         ref={focusOnShow}
         onKeyDown={onKeyDown}
         onClick={() => {
@@ -49,17 +49,16 @@ export function LeaveGuard({ active }: { active: boolean }) {
         }}
       >
         {t('leave.stay')}
-      </button>
-      <button
-        type="button"
-        className="quiet"
+      </Button>
+      <Button
+        variant="secondary"
         onKeyDown={onKeyDown}
         onClick={() => {
           blocker.proceed();
         }}
       >
         {t('leave.go')}
-      </button>
+      </Button>
     </div>
   );
 }

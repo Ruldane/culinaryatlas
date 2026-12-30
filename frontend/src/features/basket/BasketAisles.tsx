@@ -2,7 +2,7 @@ import { type ReactNode, useId } from 'react';
 
 import { FoodPicture } from '@/features/pictures/FoodPicture';
 import { pictureOf } from '@/features/pictures/pictureOf';
-import { formatQuantity } from '@/features/recipes/quantity';
+import { formatQuantity } from '@/i18n/quantity';
 import { joinNames, t } from '@/i18n';
 import type { Aisle, BasketLine } from '@/lib/api';
 

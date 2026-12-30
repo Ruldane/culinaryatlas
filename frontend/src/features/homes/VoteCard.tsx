@@ -2,11 +2,12 @@ import { useMutation } from '@tanstack/react-query';
 import { Link } from 'react-router';
 
 import { describeProblem } from '@/components/forms/problems';
+import { Button } from '@/components/ui/Button';
 import { ConfirmButton } from '@/components/ui/ConfirmButton';
 import { RecipePlate } from '@/features/recipes/RecipePlate';
 import { formatMoment, hasMessage, joinNames, t } from '@/i18n';
 import { addMeal, dataOf, type Vote } from '@/lib/api';
-import { formatDay } from '@/lib/days';
+import { formatDay } from '@/i18n/days';
 
 import styles from './homes.module.css';
 import { useChangeVotes } from './useHome';
@@ -42,16 +43,15 @@ export function VoteCard({ vote }: { vote: Vote }) {
             )}
             {votes !== null && <p>{t('vote.count', { votes: String(votes) })}</p>}
             {vote.open && (
-              <button
-                type="button"
-                className="quiet"
+              <Button
+                variant="secondary"
                 aria-pressed={vote.mine === recipe.slug}
                 onClick={() => {
                   if (!cast.isPending) cast.mutate({ id: vote.id, slug: recipe.slug });
                 }}
               >
                 {t('vote.want', { dish: recipe.title })}
-              </button>
+              </Button>
             )}
           </li>
         ))}
@@ -93,15 +93,14 @@ function Winner({ vote }: { vote: Vote }) {
         </p>
       ) : (
         <div>
-          <button
-            type="button"
+          <Button
             aria-disabled={plan.isPending}
             onClick={() => {
               if (!plan.isPending) plan.mutate(recipe.slug);
             }}
           >
             {t('vote.plan')}
-          </button>
+          </Button>
         </div>
       )}
       {plan.error && <p role="alert">{describeProblem(plan.error)}</p>}

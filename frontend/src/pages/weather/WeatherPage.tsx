@@ -2,9 +2,8 @@ import { useDeferredValue, useId } from 'react';
 import { Link } from 'react-router';
 
 import { describeProblem } from '@/components/forms/problems';
-import { PageTitle } from '@/components/ui/PageTitle';
 import { Waiting } from '@/components/ui/Waiting';
-import { HowItWorks } from '@/features/help/HowItWorks';
+import { ToolPage } from '@/features/kitchen/ToolPage';
 import { RecipeCards } from '@/features/recipes/RecipeCards';
 import { SKIES, type Sky, useWeather, type Weather } from '@/features/weather/useWeather';
 import { Window } from '@/features/weather/Window';
@@ -38,13 +37,12 @@ export function WeatherPage() {
   const weather = readWeather(address);
 
   return (
-    <div className={styles.page}>
-      <PageTitle>{t('weather.title')}</PageTitle>
-      <header>
-        <h1>{t('weather.title')}</h1>
-        <HowItWorks tool="weather" />
-        <p>{t('weather.text')}</p>
-      </header>
+    <ToolPage
+      tool="weather"
+      title={t('weather.title')}
+      text={t('weather.text')}
+      className={styles.page}
+    >
       <div className={styles.look}>
         <Window sky={weather.sky} temperature={weather.temperature} />
         <div className={styles.choices}>
@@ -93,7 +91,7 @@ export function WeatherPage() {
         </div>
       </div>
       <Plates weather={weather} />
-    </div>
+    </ToolPage>
   );
 }
 

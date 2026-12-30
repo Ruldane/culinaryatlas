@@ -7,6 +7,7 @@ import { Form } from '@/components/forms/Form';
 import { FormPage } from '@/components/forms/FormPage';
 import { describeProblem } from '@/components/forms/problems';
 import { RequireUser } from '@/features/accounts/RequireUser';
+import styles from '@/features/community/decisions.module.css';
 import { formatDate, t } from '@/i18n';
 import {
   type ActionItem,
@@ -19,7 +20,6 @@ import {
   type ReportItem,
   undoDecision,
 } from '@/lib/api';
-import styles from '@/pages/community/community.module.css';
 
 const ACTIONS = ['dismissed', 'hidden', 'suspended'] as const satisfies Decision['action'][];
 

@@ -2,6 +2,9 @@ import { useId } from 'react';
 
 import styles from './Choices.module.css';
 
+/** Longer than this, a choice is a sentence and takes a wide column. */
+const LONG = 24;
+
 interface ChoicesProps<Value extends string> {
   title: string;
   hint?: string;
@@ -20,7 +23,7 @@ export function Choices<Value extends string>(props: ChoicesProps<Value>) {
       {hint && <p id={id}>{hint}</p>}
       <div>
         {options.map(([value, label]) => (
-          <label key={value}>
+          <label key={value} data-long={label.length > LONG || undefined}>
             <input
               type="checkbox"
               checked={chosen.includes(value)}

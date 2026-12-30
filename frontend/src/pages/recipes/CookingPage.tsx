@@ -2,6 +2,7 @@ import { useEffect, useEffectEvent, useRef, useState } from 'react';
 import { Link, useParams, useSearchParams } from 'react-router';
 
 import { describeProblem } from '@/components/forms/problems';
+import { Button, ButtonLink } from '@/components/ui/Button';
 import { Notice } from '@/components/ui/Notice';
 import { PageTitle } from '@/components/ui/PageTitle';
 import { Waiting } from '@/components/ui/Waiting';
@@ -101,30 +102,28 @@ function Cooking({ recipe: original }: { recipe: RecipeDetail }) {
       </section>
       <nav className={styles.controls} aria-label={t('recipe.method')}>
         <progress value={Math.min(step, count)} max={count} aria-hidden="true" />
-        <button
-          type="button"
-          className="quiet"
+        <Button
+          variant="secondary"
           aria-disabled={step === 1}
           onClick={() => {
             move(-1);
           }}
         >
           {t('cook.previous')}
-        </button>
+        </Button>
         <p>{current ? t('cook.step', { step, count }) : ''}</p>
         {current ? (
-          <button
-            type="button"
+          <Button
             onClick={() => {
               move(1);
             }}
           >
             {step === count ? t('cook.finish') : t('cook.next')}
-          </button>
+          </Button>
         ) : (
-          <Link className="button" to={{ pathname: `/recipes/${recipe.slug}`, search }}>
+          <ButtonLink to={{ pathname: `/recipes/${recipe.slug}`, search }}>
             {t('cook.leave')}
-          </Link>
+          </ButtonLink>
         )}
       </nav>
       <VoiceControls

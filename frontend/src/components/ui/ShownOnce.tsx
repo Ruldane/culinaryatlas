@@ -2,6 +2,7 @@ import { useState } from 'react';
 
 import { t } from '@/i18n';
 
+import { Button } from './Button';
 import styles from './ShownOnce.module.css';
 
 /** A secret that the server will never show again, with a button to copy it. */
@@ -11,9 +12,8 @@ export function ShownOnce({ text, secret }: { text: string; secret: string }) {
     <div className={styles.box} role="status">
       <p>{text}</p>
       <code>{secret}</code>
-      <button
-        type="button"
-        className="quiet"
+      <Button
+        variant="secondary"
         onClick={() => {
           void navigator.clipboard.writeText(secret).then(() => {
             setCopied(true);
@@ -21,7 +21,7 @@ export function ShownOnce({ text, secret }: { text: string; secret: string }) {
         }}
       >
         {t(copied ? 'secret.copied' : 'secret.copy')}
-      </button>
+      </Button>
     </div>
   );
 }

@@ -1,4 +1,5 @@
 import { describeProblem } from '@/components/forms/problems';
+import { Button } from '@/components/ui/Button';
 import { language, t } from '@/i18n';
 
 import styles from './reading.module.css';
@@ -15,31 +16,29 @@ export function TranslationNote({ reading }: { reading: Reading }) {
       {status === 'succeeded' && (
         <>
           {shown && <p>{t('translate.done')}</p>}
-          <button
-            type="button"
-            className="quiet"
+          <Button
+            variant="secondary"
             onClick={() => {
               setWantsOriginal(shown);
             }}
           >
             {t(shown ? 'translate.original' : 'translate.translated')}
-          </button>
+          </Button>
         </>
       )}
       {(status === 'queued' || status === 'running') && <p>{t('translate.waiting')}</p>}
       {status === 'none' && !may_ask && <p>{t('translate.none')}</p>}
       {status === 'failed' && <p>{t('translate.failed')}</p>}
       {(status === 'none' || status === 'failed') && may_ask && (
-        <button
-          type="button"
-          className="quiet"
+        <Button
+          variant="secondary"
           aria-disabled={ask.isPending}
           onClick={() => {
             if (!ask.isPending) ask.mutate();
           }}
         >
           {t(status === 'none' ? 'translate.ask' : 'translate.again')}
-        </button>
+        </Button>
       )}
       {ask.error && <p role="alert">{describeProblem(ask.error)}</p>}
     </div>

@@ -1,5 +1,6 @@
 import { describeProblem } from '@/components/forms/problems';
 import { LinkToSend } from '@/components/links/LinkToSend';
+import { Button } from '@/components/ui/Button';
 import { ConfirmButton } from '@/components/ui/ConfirmButton';
 import { t } from '@/i18n';
 import type { SupperItem } from '@/lib/api';
@@ -63,25 +64,23 @@ export function MyRestaurant({ supper }: { supper: SupperItem }) {
         )}
         {problem && <p role="alert">{describeProblem(problem)}</p>}
         <div className={styles.tools}>
-          <button
-            type="button"
+          <Button
             aria-disabled={print.isPending}
             onClick={() => {
               if (!print.isPending) print.mutate('menu');
             }}
           >
             {t('supper.print.menu')}
-          </button>
+          </Button>
           {bookings.length > 0 && (
-            <button
-              type="button"
+            <Button
               aria-disabled={print.isPending}
               onClick={() => {
                 if (!print.isPending) print.mutate('bills');
               }}
             >
               {t('supper.print.bills')}
-            </button>
+            </Button>
           )}
           <ConfirmButton
             label={t('supper.renew')}

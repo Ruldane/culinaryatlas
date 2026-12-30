@@ -1,3 +1,4 @@
+import { Button } from '@/components/ui/Button';
 import { t } from '@/i18n';
 
 import styles from './CourseBar.module.css';
@@ -14,9 +15,9 @@ export function CourseBar({ chosen, onChoose }: CourseBarProps) {
   return (
     <div role="group" aria-label={t('recipe.course')} className={styles.bar}>
       {[undefined, ...COURSES].map((course) => (
-        <button
+        <Button
           key={course ?? 'all'}
-          type="button"
+
           aria-pressed={chosen === course}
           onClick={() => {
             onChoose(chosen === course ? undefined : course);
@@ -24,7 +25,7 @@ export function CourseBar({ chosen, onChoose }: CourseBarProps) {
         >
           <CoursePicture kind={course ?? 'all'} />
           {t(course ? `recipe.course.${course}` : 'recipe.course.all')}
-        </button>
+        </Button>
       ))}
     </div>
   );

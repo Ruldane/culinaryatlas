@@ -59,6 +59,7 @@
 .stepper output {
   min-inline-size: 2ch;
   font-family: var(--font-display);
+  font-weight: var(--weight-display);
   font-size: var(--text-lead);
   text-align: center;
 }

@@ -1,5 +1,6 @@
 import { useState } from 'react';
 
+import { Button } from '@/components/ui/Button';
 import { language, t } from '@/i18n';
 
 import { GestureDialog } from './GestureDialog';
@@ -17,9 +18,9 @@ export function GestureText({ text, lang = language }: { text: string; lang?: st
     <>
       {markGestures(text, known).map((part, index) =>
         part.gesture ? (
-          <button
+          <Button
             key={index}
-            type="button"
+
             className={styles.word}
             title={t('gesture.show')}
             onClick={() => {
@@ -27,7 +28,7 @@ export function GestureText({ text, lang = language }: { text: string; lang?: st
             }}
           >
             {part.text}
-          </button>
+          </Button>
         ) : (
           part.text
         ),

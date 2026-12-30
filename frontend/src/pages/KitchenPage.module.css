@@ -1,29 +1,17 @@
-.page {
-  padding: var(--space-4) var(--page-gutter) var(--space-7);
-}
-
-.page header {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  justify-content: space-between;
-  gap: var(--space-3);
-  margin-block-end: var(--space-5);
-}
-
-.page h1 {
-  margin: 0;
-  font-size: var(--text-title);
-}
-
-.pictures {
+/* Two sheets side by side, then the last ones over the whole width. */
+.groups {
   display: grid;
-  gap: var(--space-6);
-}
-
-/* The same doors as the lines of a menu: all of them at a glance. */
-.list {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 13rem), 1fr));
   gap: var(--space-5);
+}
+
+@media (min-width: 60rem) {
+  .groups {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .groups > :nth-child(n + 5) {
+    --columns: 3;
+
+    grid-column: 1 / -1;
+  }
 }

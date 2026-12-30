@@ -1,90 +1,100 @@
-*,
-*::before,
-*::after {
-  box-sizing: border-box;
-}
+@layer base {
+  *,
+  *::before,
+  *::after {
+    box-sizing: border-box;
+  }
 
-body {
-  margin: 0;
-  background: var(--color-background);
-  color: var(--color-ink);
-  font-family: var(--font-body);
-  font-size: var(--text-body);
-  line-height: 1.55;
-}
+  html {
+    /* What the keyboard reaches is never hidden under the header or the bar of a phone. */
+    scroll-padding-block: calc(var(--header-height) + var(--space-3))
+      calc(var(--bar-height) + var(--space-5));
+    scrollbar-color: var(--color-control-border) transparent;
+    text-size-adjust: 100%;
+  }
 
-h1,
-h2,
-h3 {
-  font-family: var(--font-display);
-  font-weight: 400;
-  line-height: 1.05;
-  text-wrap: balance;
-}
+  body {
+    margin: 0;
+    background: var(--color-background);
+    color: var(--color-ink);
+    font-family: var(--font-body);
+    font-size: var(--text-body);
+    line-height: 1.55;
+    font-synthesis-weight: none;
+    accent-color: var(--color-ink);
+    caret-color: var(--color-accent);
+  }
 
-a {
-  color: inherit;
-  text-decoration-thickness: 2px;
-  text-underline-offset: 0.2em;
-}
+  ::selection {
+    background: var(--color-warm);
+    color: var(--color-ink);
+  }
 
-button,
-.button {
-  min-block-size: 2.75rem;
-  padding: var(--space-2) var(--space-4);
-  border: 2px solid var(--color-ink);
-  border-radius: var(--radius-control);
-  background: var(--color-ink);
-  color: var(--color-background);
-  font: inherit;
-  cursor: pointer;
-  transition:
-    transform 260ms var(--ease-serve),
-    box-shadow 260ms var(--ease-glide);
-}
+  h1,
+  h2,
+  h3 {
+    font-family: var(--font-display);
+    font-weight: var(--weight-display);
+    line-height: 1.1;
+    text-wrap: balance;
+  }
 
-.button {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  text-decoration: none;
-}
+  p {
+    text-wrap: pretty;
+  }
 
-button.quiet {
-  background: transparent;
-  color: var(--color-ink);
-}
+  a {
+    color: inherit;
+    text-decoration-thickness: 2px;
+    text-underline-offset: 0.2em;
+  }
 
-button:hover,
-.button:hover {
-  box-shadow: 0 0.35rem 0 rgb(32 54 43 / 22%);
-  transform: translateY(-0.2rem);
-}
+  a:hover {
+    text-decoration-color: var(--color-accent);
+  }
 
-/* Under the finger, it goes down like a real key. */
-button:active,
-.button:active {
-  box-shadow: none;
-  transform: translateY(0.1rem) scale(0.97);
-}
+  input[type='file'] {
+    max-inline-size: 100%;
+    color: var(--color-muted);
+    font: inherit;
+  }
 
-button[aria-disabled='true']:is(:hover, :active) {
-  box-shadow: none;
-  transform: none;
-}
+  /* The button of a file looks like the other buttons. */
+  ::file-selector-button {
+    min-block-size: 2.75rem;
+    margin-inline-end: var(--space-3);
+    padding: var(--space-2) var(--space-4);
+    border: 1.5px solid var(--color-control-border);
+    border-radius: var(--radius-control);
+    background: var(--color-surface);
+    color: var(--color-ink);
+    font: inherit;
+    font-weight: 600;
+    cursor: pointer;
+  }
 
-.visually-hidden {
-  position: absolute;
-  inline-size: 1px;
-  block-size: 1px;
-  overflow: hidden;
-  clip-path: inset(50%);
-  white-space: nowrap;
-}
+  ::file-selector-button:hover {
+    border-color: var(--color-ink);
+    background: var(--color-tint);
+  }
 
-:focus-visible {
-  outline: 3px solid var(--color-accent);
-  outline-offset: 3px;
+  summary {
+    cursor: pointer;
+  }
+
+  :focus-visible {
+    outline: 3px solid var(--color-accent);
+    outline-offset: 3px;
+  }
+
+  .visually-hidden {
+    position: absolute;
+    inline-size: 1px;
+    block-size: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+  }
 }
 
 /* What comes into sight rises to its place. It is never faded: it must stay readable. */

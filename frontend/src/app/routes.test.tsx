@@ -40,7 +40,7 @@ test('an unknown address leads back home', async () => {
 
   expect(await screen.findByRole('heading', { level: 1 })).toHaveTextContent('Off the map');
   await userEvent.click(screen.getByRole('link', { name: 'Back to the home page' }));
-  expect(screen.getByRole('heading', { level: 1 })).toHaveTextContent('A cookbook');
+  expect(await screen.findByRole('heading', { level: 1, name: /^A cookbook/ })).toBeVisible();
 });
 
 test('a page that crashes shows a message without the technical cause', async () => {

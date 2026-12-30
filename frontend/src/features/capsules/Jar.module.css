@@ -30,6 +30,7 @@
 .closed text {
   fill: var(--color-ink);
   font-family: var(--font-display);
+  font-weight: var(--weight-display);
   font-size: 20px;
 }
 

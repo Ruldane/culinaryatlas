@@ -2,12 +2,14 @@ import { useMutation } from '@tanstack/react-query';
 import { useState } from 'react';
 import { Link, useNavigate, useParams } from 'react-router';
 
+import { PageHeader } from '@/components/ui/PageHeader';
+import { Page } from '@/components/ui/Page';
 import { Field } from '@/components/forms/Field';
 import { Form } from '@/components/forms/Form';
 import { describeProblem } from '@/components/forms/problems';
+import { Button } from '@/components/ui/Button';
 import { ConfirmButton } from '@/components/ui/ConfirmButton';
 import { Notice } from '@/components/ui/Notice';
-import { PageTitle } from '@/components/ui/PageTitle';
 import { Waiting } from '@/components/ui/Waiting';
 import { RequireUser } from '@/features/accounts/RequireUser';
 import { MeasureFields } from '@/features/planning/MeasureFields';
@@ -48,12 +50,8 @@ function List({ list }: { list: Shopping }) {
   const toBuy = list.items.filter((item) => item.at_home === null);
   const toCheck = list.items.filter((item) => item.at_home !== null);
   return (
-    <div className={styles.page}>
-      <PageTitle>{list.name}</PageTitle>
-      <header>
-        <Link to="/shopping">{t('shopping.title')}</Link>
-        <h1>{list.name}</h1>
-      </header>
+    <Page title={list.name} className={styles.page}>
+      <PageHeader title={list.name} actions={<Link to="/shopping">{t('shopping.title')}</Link>} />
       <section aria-labelledby="buy-title">
         <h2 id="buy-title">{t('shopping.toBuy')}</h2>
         {toBuy.length === 0 && <p>{t('shopping.toBuy.empty')}</p>}
@@ -65,15 +63,14 @@ function List({ list }: { list: Shopping }) {
       </section>
       {list.items.some((item) => item.bought) && (
         <div>
-          <button
-            type="button"
+          <Button
             aria-disabled={store.isPending}
             onClick={() => {
               if (!store.isPending) store.mutate();
             }}
           >
             {t('shopping.putAway')}
-          </button>
+          </Button>
           {store.error && <p role="alert">{describeProblem(store.error)}</p>}
         </div>
       )}
@@ -113,7 +110,7 @@ function List({ list }: { list: Shopping }) {
         </Form>
       </section>
       <Manage list={list} />
-    </div>
+    </Page>
   );
 }
 

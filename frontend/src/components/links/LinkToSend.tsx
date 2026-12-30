@@ -1,5 +1,6 @@
 import { QRCodeSVG } from 'qrcode.react';
 
+import { ButtonAnchor } from '@/components/ui/Button';
 import { ShownOnce } from '@/components/ui/ShownOnce';
 import { t } from '@/i18n';
 
@@ -25,9 +26,7 @@ export function LinkToSend({ text, page, secret, subject }: LinkToSendProps) {
       <div>
         <QRCodeSVG value={link} size={132} title={t('link.code')} />
         <p>
-          <a className="button" href={mail}>
-            {t('link.mail')}
-          </a>
+          <ButtonAnchor href={mail}>{t('link.mail')}</ButtonAnchor>
           <small>{t('link.once')}</small>
         </p>
       </div>

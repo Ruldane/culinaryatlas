@@ -1,0 +1,58 @@
+.news {
+  position: relative;
+}
+
+.bell {
+  inline-size: 1.75rem;
+  block-size: 1.75rem;
+  overflow: visible;
+  stroke: var(--color-ink);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: 1.3;
+}
+
+.count {
+  position: absolute;
+  inset: 0 auto auto 1.4rem;
+  min-inline-size: 1.5em;
+  padding-inline: 0.35em;
+  border-radius: var(--radius-pill);
+  background: var(--color-accent);
+  color: var(--color-surface);
+  font-size: 0.8125rem;
+  font-weight: 700;
+  line-height: 1.5;
+  text-align: center;
+}
+
+.account {
+  max-inline-size: 14rem;
+}
+
+.initial {
+  display: grid;
+  flex: none;
+  place-items: center;
+  inline-size: 2.25rem;
+  block-size: 2.25rem;
+  border-radius: 50%;
+  background: var(--color-warm);
+  font-weight: 700;
+}
+
+.name {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+/* On a narrow screen the first letter is enough to see. The name is still read aloud. */
+@media (max-width: 80rem) {
+  .name {
+    position: absolute;
+    inline-size: 1px;
+    block-size: 1px;
+    clip-path: inset(50%);
+  }
+}

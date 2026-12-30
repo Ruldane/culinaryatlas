@@ -1,3 +1,4 @@
+import { Button } from '@/components/ui/Button';
 import { t } from '@/i18n';
 import type { BookIdeas as Ideas, BookRecipe } from '@/lib/api';
 
@@ -23,16 +24,15 @@ export function BookIdeas({ ideas, chosen, onAdd }: BookIdeasProps) {
         <ul>
           {recipes.map((recipe) => (
             <li key={recipe.slug}>
-              <button
-                type="button"
-                className="quiet"
+              <Button
+                variant="secondary"
                 aria-label={t('book.add', { title: recipe.title })}
                 onClick={() => {
                   onAdd(recipe);
                 }}
               >
                 <span aria-hidden="true">+</span> {recipe.title}
-              </button>
+              </Button>
             </li>
           ))}
         </ul>

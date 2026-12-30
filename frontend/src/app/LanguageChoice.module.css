@@ -1,17 +1,14 @@
 .choice {
   display: flex;
-  gap: var(--space-4);
+  gap: var(--space-2);
+  margin-inline: calc(-1 * var(--space-2));
 }
 
 .choice button {
   min-block-size: 0;
-  padding: var(--space-1) 0;
-  border: 0;
-  background: none;
+  padding-block: var(--space-1);
   color: inherit;
   font-weight: inherit;
-  text-decoration: underline;
-  text-underline-offset: 0.2em;
 }
 
 .choice button[aria-pressed='true'] {

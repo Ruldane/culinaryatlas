@@ -3,15 +3,13 @@ import { Link } from 'react-router';
 
 import { describeProblem } from '@/components/forms/problems';
 import { MoreButton } from '@/components/ui/MoreButton';
-import { PageTitle } from '@/components/ui/PageTitle';
 import { RequireUser } from '@/features/accounts/RequireUser';
 import { COMMUNITY, useFeed } from '@/features/community/useCommunity';
+import { ToolPage } from '@/features/kitchen/ToolPage';
 import { RecipeRows } from '@/features/recipes/RecipeRows';
 import { EmptyPlate } from '@/features/pictures/EmptyPlate';
-import { HowItWorks } from '@/features/help/HowItWorks';
 import { t } from '@/i18n';
 import { dataOf, listFollowing } from '@/lib/api';
-import library from '@/pages/library/library.module.css';
 
 import styles from './community.module.css';
 
@@ -29,10 +27,7 @@ function Feed() {
   const items = feed.data?.pages.flatMap((page) => page.items) ?? [];
   const authors = new Map(items.map(({ recipe, author }) => [recipe.slug, author]));
   return (
-    <div className={library.page}>
-      <PageTitle>{t('feed.title')}</PageTitle>
-      <h1>{t('feed.title')}</h1>
-      <HowItWorks tool="feed" />
+    <ToolPage tool="feed" title={t('feed.title')}>
       {feed.error && <p role="alert">{describeProblem(feed.error)}</p>}
       {feed.data && items.length === 0 && (
         <EmptyPlate foods={['bread', 'tomato', 'shrimp']}>
@@ -66,6 +61,6 @@ function Feed() {
           </ul>
         </section>
       )}
-    </div>
+    </ToolPage>
   );
 }

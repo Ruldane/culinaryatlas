@@ -3,16 +3,15 @@ import { useState } from 'react';
 import { Field } from '@/components/forms/Field';
 import { Form } from '@/components/forms/Form';
 import { describeProblem } from '@/components/forms/problems';
-import { PageTitle } from '@/components/ui/PageTitle';
 import { Waiting } from '@/components/ui/Waiting';
 import { RequireUser } from '@/features/accounts/RequireUser';
 import { Ring } from '@/features/duels/Ring';
 import { useDuels, useStartDuel } from '@/features/duels/useDuels';
-import { HowItWorks } from '@/features/help/HowItWorks';
+import { ToolPage } from '@/features/kitchen/ToolPage';
 import { type PickedRecipe, RecipePicker } from '@/features/recipes/RecipePicker';
 import { usePickedRecipe } from '@/features/recipes/usePickedRecipe';
 import { t } from '@/i18n';
-import { addDays, today } from '@/lib/days';
+import { addDays, today } from '@/i18n/days';
 
 import styles from './duels.module.css';
 
@@ -20,16 +19,15 @@ export function DuelsPage() {
   return (
     <RequireUser>
       {() => (
-        <div className={styles.page}>
-          <PageTitle>{t('duel.title')}</PageTitle>
-          <header>
-            <h1>{t('duel.title')}</h1>
-            <HowItWorks tool="duels" />
-            <p>{t('duel.text')}</p>
-          </header>
+        <ToolPage
+          tool="duels"
+          title={t('duel.title')}
+          text={t('duel.text')}
+          className={styles.page}
+        >
           <NewDuel />
           <Rings />
-        </div>
+        </ToolPage>
       )}
     </RequireUser>
   );

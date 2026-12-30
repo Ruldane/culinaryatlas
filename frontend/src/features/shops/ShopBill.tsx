@@ -2,11 +2,12 @@ import { Link } from 'react-router';
 
 import { Field } from '@/components/forms/Field';
 import { describeProblem } from '@/components/forms/problems';
+import { Button } from '@/components/ui/Button';
 import { ConfirmButton } from '@/components/ui/ConfirmButton';
 import { Waiting } from '@/components/ui/Waiting';
 import { hasMessage, joinNames, t } from '@/i18n';
 import type { Basket, Estimate, PriceSearch, ShopItem } from '@/lib/api';
-import { formatMoney } from '@/lib/money';
+import { formatMoney } from '@/i18n/money';
 
 import { ShopForm } from './ShopForm';
 import styles from './shops.module.css';
@@ -116,15 +117,14 @@ function Search({
     <div className={styles.search}>
       {choice.canSearch && incomplete && (
         <>
-          <button
-            type="button"
+          <Button
             aria-disabled={working}
             onClick={() => {
               if (!working) start();
             }}
           >
             {t('shop.search')}
-          </button>
+          </Button>
           <p>{t('shop.search.hint')}</p>
         </>
       )}

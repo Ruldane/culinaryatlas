@@ -4,7 +4,7 @@ import { describeProblem } from '@/components/forms/problems';
 import { ConfirmButton } from '@/components/ui/ConfirmButton';
 import { t } from '@/i18n';
 import { dataOf, type MealBatch, removeBatch } from '@/lib/api';
-import { formatDay } from '@/lib/days';
+import { formatDay } from '@/i18n/days';
 
 import { useRefreshPlanning } from './usePlanning';
 

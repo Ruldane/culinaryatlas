@@ -2,7 +2,7 @@ import { keepPreviousData, useQuery } from '@tanstack/react-query';
 
 import { type Basket, dataOf, fillBasket, printBasket } from '@/lib/api';
 import { language } from '@/i18n';
-import { today } from '@/lib/days';
+import { today } from '@/i18n/days';
 import { saveFile } from '@/lib/download';
 
 import type { BasketItem } from './basket';

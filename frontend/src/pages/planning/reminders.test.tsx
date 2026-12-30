@@ -4,7 +4,7 @@ import { http, HttpResponse } from 'msw';
 import { expect, test } from 'vitest';
 
 import type { Reminder } from '@/lib/api';
-import { addDays, today } from '@/lib/days';
+import { addDays, today } from '@/i18n/days';
 import { tagineSummary } from '@/test/recipes';
 import { renderApp } from '@/test/render';
 import { ada, server, signedInAs } from '@/test/server';

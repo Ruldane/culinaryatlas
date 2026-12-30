@@ -2,6 +2,7 @@ import type { KeyboardEvent } from 'react';
 import { useFieldArray, useFormContext } from 'react-hook-form';
 
 import { Field } from '@/components/forms/Field';
+import { Button } from '@/components/ui/Button';
 import { UNIT_CHOICES } from '@/features/recipes/units';
 import { t } from '@/i18n';
 
@@ -72,15 +73,15 @@ export function IngredientFields() {
           </li>
         ))}
       </ul>
-      <button
-        type="button"
-        className={`quiet ${styles.add ?? ''}`}
+      <Button
+        variant="secondary"
+        className={styles.add}
         onClick={() => {
           append(EMPTY_LINE, { focusName: `ingredients.${String(fields.length)}.quantity` });
         }}
       >
         {t('line.add')}
-      </button>
+      </Button>
     </section>
   );
 }

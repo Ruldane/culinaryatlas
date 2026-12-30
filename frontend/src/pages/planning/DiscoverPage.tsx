@@ -1,13 +1,12 @@
 import { useQuery } from '@tanstack/react-query';
 
 import { describeProblem } from '@/components/forms/problems';
-import { PageTitle } from '@/components/ui/PageTitle';
 import { Waiting } from '@/components/ui/Waiting';
 import { RequireUser } from '@/features/accounts/RequireUser';
 import { useChangePreferences } from '@/features/household/usePreferences';
+import { ToolPage } from '@/features/kitchen/ToolPage';
 import { useRefreshPlanning } from '@/features/planning/usePlanning';
 import { RecipeRows } from '@/features/recipes/RecipeRows';
-import { HowItWorks } from '@/features/help/HowItWorks';
 import { t } from '@/i18n';
 import { dataOf, listSuggestions, type SuggestionReason } from '@/lib/api';
 
@@ -34,10 +33,7 @@ function Discover() {
   const chosen = agree.isError ? undefined : agree.variables?.personal_suggestions;
   const reasons = new Map(data?.items.map(({ recipe, reason }) => [recipe.slug, reason]));
   return (
-    <div className={styles.page}>
-      <PageTitle>{t('discover.title')}</PageTitle>
-      <h1>{t('discover.title')}</h1>
-      <HowItWorks tool="discover" />
+    <ToolPage tool="discover" title={t('discover.title')} className={styles.page}>
       {problem && <p role="alert">{describeProblem(problem)}</p>}
       {!data && !problem && <Waiting />}
       {data && (
@@ -70,6 +66,6 @@ function Discover() {
           />
         </>
       )}
-    </div>
+    </ToolPage>
   );
 }

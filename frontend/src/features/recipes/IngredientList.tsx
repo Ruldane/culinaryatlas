@@ -7,7 +7,7 @@ import type { IngredientItem } from '@/lib/api';
 
 import styles from './IngredientList.module.css';
 import { MixingBowl } from './MixingBowl';
-import { formatQuantity } from './quantity';
+import { formatQuantity } from '@/i18n/quantity';
 
 interface IngredientListProps {
   items: IngredientItem[];

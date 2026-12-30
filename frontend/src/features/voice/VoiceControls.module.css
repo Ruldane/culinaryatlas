@@ -16,8 +16,3 @@
 .voice p:empty {
   display: none;
 }
-
-.voice [aria-pressed='true'] {
-  background: var(--color-ink);
-  color: var(--color-background);
-}

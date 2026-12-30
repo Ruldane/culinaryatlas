@@ -2,6 +2,7 @@ import type { CSSProperties } from 'react';
 import { Link } from 'react-router';
 
 import { describeProblem } from '@/components/forms/problems';
+import { Button } from '@/components/ui/Button';
 import { ConfirmButton } from '@/components/ui/ConfirmButton';
 import { RecipePlate } from '@/features/recipes/RecipePlate';
 import { formatDate, t } from '@/i18n';
@@ -96,9 +97,9 @@ function CornerView({ corner, duel, won, onVote }: CornerViewProps) {
         </p>
       )}
       {duel.can_vote && (
-        <button type="button" className="quiet" aria-pressed={mine} onClick={onVote}>
+        <Button variant="secondary" aria-pressed={mine} onClick={onVote}>
           {t('duel.vote', { dish: recipe.title })}
-        </button>
+        </Button>
       )}
     </div>
   );

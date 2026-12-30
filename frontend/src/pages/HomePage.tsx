@@ -2,13 +2,15 @@ import { Link, useNavigate } from 'react-router';
 
 import { Field } from '@/components/forms/Field';
 import { AtlasPlate } from '@/components/ui/AtlasPlate';
+import { Button } from '@/components/ui/Button';
 import { PageTitle } from '@/components/ui/PageTitle';
+import { Section } from '@/components/ui/Section';
 import { useCountries } from '@/features/atlas/useAtlas';
 import { Rooms } from '@/features/kitchen/Rooms';
-import { WONDERS } from '@/features/kitchen/wonders';
+import { WONDERS } from '@/features/kitchen/map';
 import { readFilters, writeFilters } from '@/features/recipes/filters';
 import { Orbit } from '@/features/pictures/Orbit';
-import { RecipeRows } from '@/features/recipes/RecipeRows';
+import { RecipeCards } from '@/features/recipes/RecipeCards';
 import { useRecipes } from '@/features/recipes/useRecipes';
 import { t } from '@/i18n';
 
@@ -36,7 +38,14 @@ export function HomePage() {
         </div>
       </section>
       <div className={styles.wonders}>
-        <Rooms title={t('kitchen.group.wonders')} rooms={WONDERS} />
+        <Rooms
+          title={t('kitchen.group.wonders')}
+          text={t('wonders.text')}
+          tone="wonders"
+          rooms={WONDERS}
+          view="list"
+          shape="tiles"
+        />
       </div>
       <Countries />
       <Recent />
@@ -60,7 +69,7 @@ function QuickSearch() {
         }}
       >
         <Field name="query" type="search" label={t('search.query')} maxLength={100} />
-        <button type="submit">{t('search.submit')}</button>
+        <Button type="submit">{t('search.submit')}</Button>
       </form>
     </search>
   );
@@ -89,15 +98,15 @@ function Countries() {
 }
 
 function Recent() {
-  const recipes = useRecipes({}, 4).data?.pages[0]?.items ?? [];
+  const recipes = useRecipes({}, 5).data?.pages[0]?.items ?? [];
   if (recipes.length === 0) return null;
   return (
-    <section className={styles.recent} aria-labelledby="recent-title">
-      <h2 id="recent-title">{t('home.recent')}</h2>
-      <RecipeRows recipes={recipes} />
-      <p>
-        <Link to="/recipes">{t('home.allRecipes')}</Link>
-      </p>
-    </section>
+    <Section
+      title={t('home.recent')}
+      actions={<Link to="/recipes">{t('home.allRecipes')}</Link>}
+      className={styles.recent}
+    >
+      <RecipeCards recipes={recipes} heading="h3" />
+    </Section>
   );
 }

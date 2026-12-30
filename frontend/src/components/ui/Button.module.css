@@ -1,0 +1,96 @@
+@layer ui {
+  .button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: var(--space-2);
+    min-block-size: 2.75rem;
+    padding: var(--space-2) var(--space-4);
+    border: 1.5px solid transparent;
+    border-radius: var(--radius-control);
+    font: inherit;
+    font-weight: 600;
+    line-height: 1.25;
+    text-align: center;
+    text-decoration: none;
+    cursor: pointer;
+    transition:
+      transform 260ms var(--ease-serve),
+      box-shadow 260ms var(--ease-glide),
+      background-color var(--duration-feedback),
+      border-color var(--duration-feedback);
+  }
+
+  .large {
+    min-block-size: 3.5rem;
+    padding-inline: var(--space-5);
+    font-size: var(--text-lead);
+  }
+
+  .primary {
+    border-color: var(--color-ink);
+    background: var(--color-ink);
+    color: var(--color-background);
+  }
+
+  .secondary {
+    border-color: var(--color-control-border);
+    background: var(--color-surface);
+    color: var(--color-ink);
+  }
+
+  .plain {
+    padding-inline: var(--space-2);
+    background: transparent;
+    color: var(--color-ink);
+    text-decoration: underline;
+    text-decoration-thickness: 2px;
+    text-underline-offset: 0.2em;
+  }
+
+  .bare {
+    padding: 0;
+    border: 0;
+    background: none;
+    color: inherit;
+    font: inherit;
+    text-align: inherit;
+    cursor: pointer;
+  }
+
+  .primary:hover {
+    background: var(--color-ink-soft);
+    box-shadow: var(--shadow-raised);
+    transform: translateY(-1px);
+  }
+
+  .secondary:hover {
+    border-color: var(--color-ink);
+    background: var(--color-tint);
+  }
+
+  .plain:hover {
+    background: var(--color-tint);
+    text-decoration-color: var(--color-accent);
+  }
+
+  /* Under the finger, it goes down like a real key. */
+  .button:active {
+    box-shadow: none;
+    transform: translateY(1px) scale(0.98);
+  }
+
+  .secondary:is([aria-pressed='true'], [aria-checked='true']) {
+    border-color: var(--color-ink);
+    background: var(--color-ink);
+    color: var(--color-background);
+  }
+
+  /* It keeps the focus and says why it waits, so it is never truly disabled. */
+  .button[aria-disabled='true'] {
+    box-shadow: none;
+    opacity: 0.55;
+    transform: none;
+    cursor: not-allowed;
+  }
+}

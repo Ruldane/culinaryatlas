@@ -4,6 +4,7 @@ import { Link } from 'react-router';
 import { Field } from '@/components/forms/Field';
 import { Form } from '@/components/forms/Form';
 import { FormPage } from '@/components/forms/FormPage';
+import { Button } from '@/components/ui/Button';
 import { RequireUser } from '@/features/accounts/RequireUser';
 import { sessionQuery, useSignOut } from '@/features/accounts/useSession';
 import { t } from '@/i18n';
@@ -47,15 +48,14 @@ function Account({ user }: { user: Me }) {
               <Link to="/account/data">{t('account.data')}</Link>
             </li>
           </ul>
-          <button
-            type="button"
-            className="quiet"
+          <Button
+            variant="secondary"
             onClick={() => {
               signOut.mutate();
             }}
           >
             {t('account.signOut')}
-          </button>
+          </Button>
         </>
       }
     >

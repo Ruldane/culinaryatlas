@@ -1,6 +1,7 @@
 import { useFieldArray, useFormContext } from 'react-hook-form';
 
 import { Field } from '@/components/forms/Field';
+import { Button } from '@/components/ui/Button';
 import { t } from '@/i18n';
 
 import { type DraftValues, EMPTY_STEP } from './draftForm';
@@ -43,15 +44,15 @@ export function StepFields() {
           </li>
         ))}
       </ol>
-      <button
-        type="button"
-        className={`quiet ${styles.add ?? ''}`}
+      <Button
+        variant="secondary"
+        className={styles.add}
         onClick={() => {
           append(EMPTY_STEP, { focusName: `steps.${String(fields.length)}.instruction` });
         }}
       >
         {t('step.add')}
-      </button>
+      </Button>
     </section>
   );
 }

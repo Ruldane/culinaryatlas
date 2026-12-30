@@ -1,10 +1,10 @@
 import { useQuery } from '@tanstack/react-query';
 import { useState } from 'react';
 
-import { FormPage } from '@/components/forms/FormPage';
 import { describeProblem } from '@/components/forms/problems';
+import { Panel } from '@/components/ui/Panel';
 import { Waiting } from '@/components/ui/Waiting';
-import { HowItWorks } from '@/features/help/HowItWorks';
+import { ToolPage } from '@/features/kitchen/ToolPage';
 import { RecipePicker } from '@/features/recipes/RecipePicker';
 import { usePickedRecipe } from '@/features/recipes/usePickedRecipe';
 import { joinNames, t } from '@/i18n';
@@ -26,35 +26,37 @@ export function LittleChefsPage() {
     enabled: slug !== '',
   });
   return (
-    <FormPage
+    <ToolPage
+      tool="little-chefs"
       title={t('chefs.title')}
       text={t('chefs.text')}
-      help={<HowItWorks tool="little-chefs" />}
       aside={<p className={styles.warning}>{t('chefs.warning')}</p>}
     >
-      <div className={styles.page}>
-        <fieldset className={styles.ages}>
-          <legend>{t('chefs.age')}</legend>
-          {AGES.map((one) => (
-            <label key={one}>
-              <input
-                type="radio"
-                name="age"
-                checked={age === one}
-                onChange={() => {
-                  setAge(one);
-                }}
-              />
-              <span>{t(`chefs.age.${one}`)}</span>
-            </label>
-          ))}
-        </fieldset>
-        <RecipePicker label={t('chefs.recipe')} chosen={recipe} onChoose={pick} />
-        {error && <p role="alert">{describeProblem(error)}</p>}
-        {recipe && !data && !error && <Waiting />}
-        {recipe && data && <Steps steps={data.steps} age={age} />}
-      </div>
-    </FormPage>
+      <Panel>
+        <div className={styles.page}>
+          <fieldset className={styles.ages}>
+            <legend>{t('chefs.age')}</legend>
+            {AGES.map((one) => (
+              <label key={one}>
+                <input
+                  type="radio"
+                  name="age"
+                  checked={age === one}
+                  onChange={() => {
+                    setAge(one);
+                  }}
+                />
+                <span>{t(`chefs.age.${one}`)}</span>
+              </label>
+            ))}
+          </fieldset>
+          <RecipePicker label={t('chefs.recipe')} chosen={recipe} onChoose={pick} />
+          {error && <p role="alert">{describeProblem(error)}</p>}
+          {recipe && !data && !error && <Waiting />}
+          {recipe && data && <Steps steps={data.steps} age={age} />}
+        </div>
+      </Panel>
+    </ToolPage>
   );
 }
 

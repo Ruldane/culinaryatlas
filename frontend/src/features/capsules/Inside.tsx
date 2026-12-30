@@ -1,6 +1,7 @@
 import { useMutation } from '@tanstack/react-query';
 
 import { describeProblem } from '@/components/forms/problems';
+import { Button } from '@/components/ui/Button';
 import { RecipeCards } from '@/features/recipes/RecipeCards';
 import { t } from '@/i18n';
 import type { HeldCapsule } from '@/lib/api';
@@ -24,15 +25,14 @@ export function Inside({ capsule, hear, heading }: InsideProps) {
         (voice.data ? (
           <Sound voice={voice.data} label={t('capsule.voice.of', { name: capsule.sender })} />
         ) : (
-          <button
-            type="button"
+          <Button
             aria-disabled={voice.isPending}
             onClick={() => {
               if (!voice.isPending) voice.mutate();
             }}
           >
             {t('capsule.hear', { name: capsule.sender })}
-          </button>
+          </Button>
         ))}
       {voice.error && <p role="alert">{describeProblem(voice.error)}</p>}
       {capsule.recipe && <RecipeCards heading={heading} recipes={[capsule.recipe]} />}

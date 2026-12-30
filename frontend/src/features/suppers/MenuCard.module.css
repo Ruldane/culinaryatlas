@@ -34,6 +34,7 @@
 
 .menu .sign {
   font-family: var(--font-display);
+  font-weight: var(--weight-display);
   font-size: clamp(2rem, 7vw, 3.25rem);
   line-height: 1.05;
   overflow-wrap: anywhere;

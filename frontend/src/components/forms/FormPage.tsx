@@ -1,31 +1,30 @@
 import type { ReactNode } from 'react';
 
-import { PageTitle } from '@/components/ui/PageTitle';
+import { Page } from '@/components/ui/Page';
+import { PageHeader } from '@/components/ui/PageHeader';
+import { Panel } from '@/components/ui/Panel';
 
 import styles from './FormPage.module.css';
 
 interface FormPageProps {
   title: string;
   text?: string;
-  /** The button that explains the page, beside its title. */
-  help?: ReactNode;
+  /** What can be done with the whole page, beside its title. */
+  actions?: ReactNode;
   children: ReactNode;
-  /** Other ways on, under the text. */
+  /** Other ways on, beside the sheet. */
   aside?: ReactNode;
 }
 
-/** The words on one side, what there is to fill in on the other. */
-export function FormPage({ title, text, help, children, aside }: FormPageProps) {
+/** A page around one sheet of paper: something to fill in, to read or to decide. */
+export function FormPage({ title, text, actions, children, aside }: FormPageProps) {
   return (
-    <div className={styles.page}>
-      <PageTitle>{title}</PageTitle>
-      <div className={styles.words}>
-        <h1>{title}</h1>
-        {help}
-        {text && <p>{text}</p>}
-        {aside}
+    <Page title={title}>
+      <PageHeader title={title} text={text} actions={actions} />
+      <div className={styles.sides}>
+        <Panel>{children}</Panel>
+        {aside && <aside className={styles.aside}>{aside}</aside>}
       </div>
-      <div className={styles.content}>{children}</div>
-    </div>
+    </Page>
   );
 }

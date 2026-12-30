@@ -3,12 +3,13 @@ import { useMutation } from '@tanstack/react-query';
 import { Field } from '@/components/forms/Field';
 import { Form } from '@/components/forms/Form';
 import { describeProblem } from '@/components/forms/problems';
-import { formatQuantity } from '@/features/recipes/quantity';
+import { Button } from '@/components/ui/Button';
+import { formatQuantity } from '@/i18n/quantity';
 import { readMeasure, UNIT_CHOICES } from '@/features/recipes/units';
 import { t } from '@/i18n';
 import type { Estimate, PricedFood } from '@/lib/api';
-import { formatLongDay, toDay } from '@/lib/days';
-import { formatMoney } from '@/lib/money';
+import { formatLongDay, toDay } from '@/i18n/days';
+import { formatMoney } from '@/i18n/money';
 
 import styles from './shops.module.css';
 import { usePrices } from './useShops';
@@ -102,9 +103,8 @@ function Origin({ food, shop }: { food: PricedFood; shop: Estimate['shop'] }) {
       {price.basis === 'other' && <p>{t('price.other')}</p>}
       {price.old && <p>{t('price.old')}</p>}
       {forgetting.error && <p role="alert">{describeProblem(forgetting.error)}</p>}
-      <button
-        type="button"
-        className="quiet"
+      <Button
+        variant="secondary"
         aria-label={t('price.forget.label', { name: food.name })}
         aria-disabled={forgetting.isPending}
         onClick={() => {
@@ -112,7 +112,7 @@ function Origin({ food, shop }: { food: PricedFood; shop: Estimate['shop'] }) {
         }}
       >
         {t('price.forget')}
-      </button>
+      </Button>
     </div>
   );
 }

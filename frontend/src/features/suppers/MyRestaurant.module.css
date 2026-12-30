@@ -27,8 +27,8 @@
   display: grid;
   gap: var(--space-2);
   padding: var(--space-3);
-  border-inline-start: 6px solid var(--color-warm);
-  background: var(--color-surface);
+  border-radius: var(--radius-card);
+  background: var(--color-sun);
 }
 
 .room em {

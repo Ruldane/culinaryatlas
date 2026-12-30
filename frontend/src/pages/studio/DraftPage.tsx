@@ -1,7 +1,8 @@
 import { useMutation, useQueryClient } from '@tanstack/react-query';
-import { Link, useNavigate, useParams } from 'react-router';
+import { useNavigate, useParams } from 'react-router';
 
 import { describeProblem } from '@/components/forms/problems';
+import { Button, ButtonLink } from '@/components/ui/Button';
 import { ConfirmButton } from '@/components/ui/ConfirmButton';
 import { Notice } from '@/components/ui/Notice';
 import { PageTitle } from '@/components/ui/PageTitle';
@@ -60,18 +61,15 @@ function Submitted({ draft }: { draft: Draft }) {
     >
       {takeBack.error && <p role="alert">{describeProblem(takeBack.error)}</p>}
       <div className={styles.actions}>
-        <Link className="button" to={`/studio/${draft.id}/preview`}>
-          {t('studio.preview')}
-        </Link>
-        <button
-          type="button"
-          className="quiet"
+        <ButtonLink to={`/studio/${draft.id}/preview`}>{t('studio.preview')}</ButtonLink>
+        <Button
+          variant="secondary"
           onClick={() => {
             takeBack.mutate();
           }}
         >
           {t('studio.withdraw')}
-        </button>
+        </Button>
       </div>
     </Notice>
   );

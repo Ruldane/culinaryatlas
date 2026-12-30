@@ -7,7 +7,7 @@ import { Inside } from '@/features/capsules/Inside';
 import { Jar } from '@/features/capsules/Jar';
 import { useHeldCapsule } from '@/features/capsules/useCapsules';
 import { t } from '@/i18n';
-import { daysBetween, formatLongDay, today } from '@/lib/days';
+import { daysBetween, formatLongDay, today } from '@/i18n/days';
 
 import styles from './capsules.module.css';
 

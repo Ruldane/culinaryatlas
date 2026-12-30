@@ -1,9 +1,10 @@
 import { Field } from '@/components/forms/Field';
 import { Form } from '@/components/forms/Form';
 import { describeProblem } from '@/components/forms/problems';
-import { PageTitle } from '@/components/ui/PageTitle';
+import { Button } from '@/components/ui/Button';
+import { Panel } from '@/components/ui/Panel';
 import { RequireUser } from '@/features/accounts/RequireUser';
-import { HowItWorks } from '@/features/help/HowItWorks';
+import { ToolPage } from '@/features/kitchen/ToolPage';
 import { Guesses } from '@/features/memories/Guesses';
 import { useLostDish } from '@/features/memories/useLostDish';
 import { hasMessage, t } from '@/i18n';
@@ -15,15 +16,14 @@ export function LostDishPage() {
   return (
     <RequireUser>
       {() => (
-        <div className={styles.page}>
-          <PageTitle>{t('memory.title')}</PageTitle>
-          <header>
-            <h1>{t('memory.title')}</h1>
-            <HowItWorks tool="memories" />
-            <p>{t('memory.text')}</p>
-          </header>
+        <ToolPage
+          tool="memories"
+          title={t('memory.title')}
+          text={t('memory.text')}
+          className={styles.page}
+        >
           <Search />
-        </div>
+        </ToolPage>
       )}
     </RequireUser>
   );
@@ -33,7 +33,7 @@ function Search() {
   const { tell, answer, asked, round, error, working, startAgain } = useLostDish();
   if (!asked) {
     return (
-      <div className={styles.paper}>
+      <Panel className={styles.paper}>
         <Form submitLabel={t('memory.submit')} onSubmit={({ memory = '' }) => tell(memory)}>
           <Field
             name="memory"
@@ -46,7 +46,7 @@ function Search() {
           />
         </Form>
         <p className={styles.quiet}>{t('memory.privacy')}</p>
-      </div>
+      </Panel>
     );
   }
   const key = `problem.${round?.error ?? ''}`;
@@ -87,9 +87,9 @@ function Search() {
       )}
       {!working && (
         <p>
-          <button type="button" className="quiet" onClick={startAgain}>
+          <Button variant="secondary" onClick={startAgain}>
             {t('memory.again')}
-          </button>
+          </Button>
         </p>
       )}
     </>

@@ -5,17 +5,17 @@ import { Link, useNavigate, useSearchParams } from 'react-router';
 import { Field } from '@/components/forms/Field';
 import { Form } from '@/components/forms/Form';
 import { describeProblem } from '@/components/forms/problems';
-import { PageTitle } from '@/components/ui/PageTitle';
+import { Button } from '@/components/ui/Button';
 import { Waiting } from '@/components/ui/Waiting';
 import { RequireUser } from '@/features/accounts/RequireUser';
+import { ToolPage } from '@/features/kitchen/ToolPage';
 import { BatchNote } from '@/features/planning/BatchNote';
 import { SLOT_CHOICES } from '@/features/planning/slots';
 import { useMealPlan, useRefreshPlanning } from '@/features/planning/usePlanning';
-import { HowItWorks } from '@/features/help/HowItWorks';
 import { TonightNote } from '@/features/reminders/TonightNote';
 import { t } from '@/i18n';
 import { changeMeal, dataOf, type Meal, removeMeal, shopForPlan } from '@/lib/api';
-import { addDays, formatDay, formatWeekday, isDay, today, weekOf } from '@/lib/days';
+import { addDays, formatDay, formatWeekday, isDay, today, weekOf } from '@/i18n/days';
 
 import styles from './planning.module.css';
 
@@ -31,17 +31,18 @@ function Plan() {
   const [start = '', end = ''] = [week[0], week[6]];
   const { data: meals, error } = useMealPlan(start, end);
   return (
-    <div className={styles.page}>
-      <PageTitle>{t('plan.title')}</PageTitle>
-      <header>
-        <h1>{t('plan.title')}</h1>
-        <HowItWorks tool="plan" />
+    <ToolPage
+      tool="plan"
+      title={t('plan.title')}
+      actions={
         <nav className={styles.week} aria-label={t('plan.title')}>
           <p>{t('plan.week', { start: formatDay(start), end: formatDay(end) })}</p>
           <Link to={`/plan?week=${addDays(start, -7)}`}>{t('plan.previous')}</Link>
           <Link to={`/plan?week=${addDays(start, 7)}`}>{t('plan.next')}</Link>
         </nav>
-      </header>
+      }
+      className={styles.page}
+    >
       <TonightNote />
       {error && <p role="alert">{describeProblem(error)}</p>}
       {!meals && !error && <Waiting />}
@@ -56,7 +57,7 @@ function Plan() {
         <Link to="/recipes">{t('plan.find')}</Link>
       </p>
       {meals && meals.length > 0 && <ShopForWeek start={start} end={end} />}
-    </div>
+    </ToolPage>
   );
 }
 
@@ -111,9 +112,8 @@ function Dish({ meal }: { meal: Meal }) {
         )}
         <div className={styles.buttons}>
           {recipe && (
-            <button
-              type="button"
-              className="quiet"
+            <Button
+              variant="secondary"
               aria-expanded={changing}
               aria-label={t('plan.change.label', { title })}
               onClick={() => {
@@ -121,18 +121,17 @@ function Dish({ meal }: { meal: Meal }) {
               }}
             >
               {t('plan.change')}
-            </button>
+            </Button>
           )}
-          <button
-            type="button"
-            className="quiet"
+          <Button
+            variant="secondary"
             aria-label={t('plan.remove.label', { title })}
             onClick={() => {
               remove.mutate();
             }}
           >
             {t('plan.remove')}
-          </button>
+          </Button>
         </div>
       </div>
       {batch && <BatchNote batch={batch} />}

@@ -1,5 +1,6 @@
 import { Link } from 'react-router';
 
+import { ButtonLink } from '@/components/ui/Button';
 import { CountryPlate } from '@/features/atlas/CountryPlate';
 import { RecipePlate } from '@/features/recipes/RecipePlate';
 import { nameCountry, t } from '@/i18n';
@@ -26,9 +27,7 @@ export function Guesses({ guesses }: { guesses: Guess[] }) {
           <p>{why}</p>
           {recipe ? (
             <p>
-              <Link className="button" to={`/recipes/${recipe.slug}`}>
-                {t('memory.recipe')}
-              </Link>
+              <ButtonLink to={`/recipes/${recipe.slug}`}>{t('memory.recipe')}</ButtonLink>
             </p>
           ) : (
             <p>

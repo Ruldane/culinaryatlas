@@ -1,6 +1,7 @@
 import { Link, useParams } from 'react-router';
 
 import { describeProblem } from '@/components/forms/problems';
+import { ButtonLink } from '@/components/ui/Button';
 import { Notice } from '@/components/ui/Notice';
 import { PageTitle } from '@/components/ui/PageTitle';
 import { Waiting } from '@/components/ui/Waiting';
@@ -21,6 +22,8 @@ import { RecipePast } from '@/features/time/RecipePast';
 import { WondersOf } from '@/features/wonders/WondersOf';
 import { t } from '@/i18n';
 import { ApiFailure, type RecipeDetail } from '@/lib/api';
+
+import styles from './RecipePage.module.css';
 
 export function RecipePage() {
   const { slug = '' } = useParams();
@@ -46,20 +49,24 @@ function Reader({ recipe: original }: { recipe: RecipeDetail }) {
         actions={({ search, servings }) => (
           <>
             <TranslationNote reading={reading} />
-            <Link className="button" to={{ pathname: `/recipes/${recipe.slug}/cook`, search }}>
-              {t('cook.start')}
-            </Link>
-            <PushToBasket
-              item={{ slug: recipe.slug, title: recipe.title, servings }}
-              foods={original.ingredients.map(({ name }) => name)}
-            />
+            <div className={styles.first}>
+              <ButtonLink size="large" to={{ pathname: `/recipes/${recipe.slug}/cook`, search }}>
+                {t('cook.start')}
+              </ButtonLink>
+              <PushToBasket
+                item={{ slug: recipe.slug, title: recipe.title, servings }}
+                foods={original.ingredients.map(({ name }) => name)}
+              />
+            </div>
             <KeepRecipe slug={recipe.slug} />
-            <CookedIt slug={recipe.slug} />
-            <PlanRecipe recipe={recipe} />
-            <PlateCost slug={recipe.slug} servings={servings} />
-            <Link to={`/little-chefs?recipe=${recipe.slug}`}>{t('chefs.link')}</Link>
-            <Link to={`/book?recipe=${recipe.slug}`}>{t('book.link')}</Link>
-            <Link to={`/assistant?recipe=${recipe.slug}`}>{t('assistant.adapt')}</Link>
+            <div className={styles.more}>
+              <CookedIt slug={recipe.slug} />
+              <PlanRecipe recipe={recipe} />
+              <PlateCost slug={recipe.slug} servings={servings} />
+              <Link to={`/little-chefs?recipe=${recipe.slug}`}>{t('chefs.link')}</Link>
+              <Link to={`/book?recipe=${recipe.slug}`}>{t('book.link')}</Link>
+              <Link to={`/assistant?recipe=${recipe.slug}`}>{t('assistant.adapt')}</Link>
+            </div>
           </>
         )}
       />

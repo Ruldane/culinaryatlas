@@ -1,4 +1,5 @@
 import { describeProblem } from '@/components/forms/problems';
+import { Button } from '@/components/ui/Button';
 import { useCurrentUser } from '@/features/accounts/useSession';
 import { t } from '@/i18n';
 
@@ -19,17 +20,17 @@ export function Reactions({ slug }: { slug: string }) {
         const on = reactions.mine.includes(kind);
         if (!user) return <span key={kind}>{text}</span>;
         return (
-          <button
+          <Button
             key={kind}
-            type="button"
-            className="quiet"
+
+            variant="secondary"
             aria-pressed={on}
             onClick={() => {
               if (!change.isPending) change.mutate({ kind, on: !on });
             }}
           >
             {text}
-          </button>
+          </Button>
         );
       })}
       {change.error && <p role="alert">{describeProblem(change.error)}</p>}

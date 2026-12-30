@@ -4,6 +4,7 @@ import { useState } from 'react';
 
 import { Form } from '@/components/forms/Form';
 import { FormPage } from '@/components/forms/FormPage';
+import { Button } from '@/components/ui/Button';
 import { ShownOnce } from '@/components/ui/ShownOnce';
 import { focusOnShow } from '@/components/ui/focus';
 import { CodeField } from '@/features/accounts/CodeField';
@@ -118,18 +119,15 @@ function Codes({ codes, onKept }: { codes: string[]; onKept: () => void }) {
         ))}
       </ol>
       <div className={styles.actions}>
-        <button
-          type="button"
-          className="quiet"
+        <Button
+          variant="secondary"
           onClick={() => {
             void navigator.clipboard.writeText(codes.join('\n'));
           }}
         >
           {t('security.codes.copy')}
-        </button>
-        <button type="button" onClick={onKept}>
-          {t('security.codes.done')}
-        </button>
+        </Button>
+        <Button onClick={onKept}>{t('security.codes.done')}</Button>
       </div>
     </section>
   );

@@ -3,6 +3,7 @@ import { useFormContext, useWatch } from 'react-hook-form';
 
 import { Field } from '@/components/forms/Field';
 import { describeProblem } from '@/components/forms/problems';
+import { Button } from '@/components/ui/Button';
 import { CountryPlate } from '@/features/atlas/CountryPlate';
 import { photoAddress } from '@/features/recipes/RecipePlate';
 import { t } from '@/i18n';
@@ -80,15 +81,14 @@ export function PhotoField({ seed }: { seed: string }) {
               <Field type="url" label={t('photo.source_url')} {...register('photo.source_url')} />
             </>
           )}
-          <button
-            type="button"
-            className="quiet"
+          <Button
+            variant="secondary"
             onClick={() => {
               setValue('photo', null, { shouldDirty: true });
             }}
           >
             {t('photo.remove')}
-          </button>
+          </Button>
         </div>
       )}
     </section>

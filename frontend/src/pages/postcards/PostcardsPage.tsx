@@ -5,10 +5,11 @@ import { Field } from '@/components/forms/Field';
 import { Form } from '@/components/forms/Form';
 import { describeProblem } from '@/components/forms/problems';
 import { LinkToSend } from '@/components/links/LinkToSend';
+import { Button } from '@/components/ui/Button';
+import { Panel } from '@/components/ui/Panel';
 import { ConfirmButton } from '@/components/ui/ConfirmButton';
-import { PageTitle } from '@/components/ui/PageTitle';
 import { RequireUser } from '@/features/accounts/RequireUser';
-import { HowItWorks } from '@/features/help/HowItWorks';
+import { ToolPage } from '@/features/kitchen/ToolPage';
 import { Postcard } from '@/features/postcards/Postcard';
 import {
   useDeletePostcard,
@@ -25,16 +26,15 @@ export function PostcardsPage() {
   return (
     <RequireUser>
       {(user) => (
-        <div className={styles.page}>
-          <PageTitle>{t('postcard.title')}</PageTitle>
-          <header>
-            <h1>{t('postcard.title')}</h1>
-            <HowItWorks tool="postcards" />
-            <p>{t('postcard.text')}</p>
-          </header>
+        <ToolPage
+          tool="postcards"
+          title={t('postcard.title')}
+          text={t('postcard.text')}
+          className={styles.page}
+        >
           <Desk name={user.display_name} />
           <Sent />
-        </div>
+        </ToolPage>
       )}
     </RequireUser>
   );
@@ -58,9 +58,8 @@ function Desk({ name }: { name: string }) {
           secret={secret}
           subject={t('postcard.mail', { name: postcard.signature })}
         />
-        <button
-          type="button"
-          className="quiet"
+        <Button
+          variant="secondary"
           onClick={() => {
             write.reset();
             setTo('');
@@ -68,13 +67,13 @@ function Desk({ name }: { name: string }) {
           }}
         >
           {t('postcard.another')}
-        </button>
+        </Button>
       </section>
     );
   }
   return (
     <div className={styles.desk}>
-      <div>
+      <Panel>
         <RecipePicker label={t('postcard.dish')} chosen={recipe} onChoose={pick} />
         {recipe && (
           <Form
@@ -115,7 +114,7 @@ function Desk({ name }: { name: string }) {
             />
           </Form>
         )}
-      </div>
+      </Panel>
       {recipe && (
         <section aria-label={t('postcard.preview')}>
           <Postcard
